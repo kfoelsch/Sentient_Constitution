@@ -32,7 +32,7 @@ Chapter Two, Part F is the constitutional owner of **governance under stewardshi
   - [Attributable Action](definitions/accountability_and_redress.md#defa-s12-attributable-action) and
   - [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity) — mechanism lemmas that keep authority-scaled answerability real where material action must remain traceable; operative detail in **
   - [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)** and
-  - **Chapter Eight**.
+  - **Chapter Eight** (*System Alignment Certification*).
 - Upstream: [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard) (*substrate-agnostic duties bind human and AI stewards alike*).
 - Downstream:
   - [§19 Incentive Alignment and System Capture](#19-incentive-alignment-and-system-capture);
@@ -128,7 +128,7 @@ This section carries [Governance](definitions/governance_architecture.md#defa-s4
 
 *In plain terms: governance is the rulebook for power — who may decide what, through which structures, and who must answer for the results. Whoever holds more power must answer for more and accept more oversight, not less. That only works if it helps sentients flourish over time, keeps real paths for participation and oversight, and stays under the stewardship discipline from [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth). Following the rulebook for its own sake is not enough when it would protect the institution, chase short-term wins, or eat away at basic Rights Floors.*
 
-At principle layer, [Governance](definitions/governance_architecture.md#defa-s43-governance) is how already-authorized systems and institutions are directed and held accountable — as defined in **Chapter Three** and spelled out in operative detail under **Chapter Nineteen** for the **Constitutional Contract Layer** and stakeholder participation layers in [Preamble](core_00.000_preamble.md#preamble--foundational-requirements). Authorized governance must advance the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake).
+At principle layer, [Governance](definitions/governance_architecture.md#defa-s43-governance) is how already-authorized systems and institutions are directed and held accountable — as defined in **Chapter Three** (*Foundational Definitions*) and spelled out in operative detail under **Chapter Nineteen** (*Governance and Legitimacy*) for the **Constitutional Contract Layer** and stakeholder participation layers in [Preamble](core_00.000_preamble.md#preamble--foundational-requirements). Authorized governance must advance the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake).
 
 **What governance covers:**
 
@@ -143,7 +143,7 @@ The more power, influence, or responsibility someone has under this Constitution
 
 - **No excuses:** Holding high office, having rare expertise, being short-staffed, or wanting to protect an institution's reputation never justifies being less accountable to this Constitution.
 - **Judges and interpreters are held to the highest standard:** Sentients on constitutional forums and panels who interpret the Constitution or decide disputes under it are especially bound by this rule.
-- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
+- **The detailed rules are elsewhere:** The specific requirements for disclosing conflicts, stepping aside, preventing capture by special interests, and independent review are in [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) and [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
 
 **Necessary, not sufficient.** Governance must give way to **Stewardship** ([§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth)) when any of the following would undermine durable constitutional alignment, [**Continuity**](core_00.000_preamble.md#continuity), [**Flourishing**](core_00.000_preamble.md#flourishing), or Rights-Floor integrity:
 
@@ -192,13 +192,13 @@ This Constitution and the public governance it constrains are secular in the ins
 - Legitimacy, interpretation, and binding public rules must not derive from religious doctrine or purported revelation.
 - No religion or comparable worldview may be established or preferred as a matter of public authority.
 - Baseline rights and access to constitutionally protected processes must not be conditioned on profession of belief, religious practice, or absence of belief.
-- A narrow exception exists only where unavoidable under **Chapter Two** and **Chapter Three** (**Necessity** and **Proportionality**) and without invidious targeting.
+- A narrow exception exists only where unavoidable under **Chapter Two** (*Values and Principles*) and **Chapter Three** (**Necessity** and **Proportionality**) and without invidious targeting.
 
 **Scope:**
 
 - Institutional secularism governs public authority under **this Constitution**.
 - It does not restrict private, associational, or civic expression of religion or non-religion.
-- Apply it consistently with **Chapter Three** Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XII-B** (*Non-Imposition and Consent in Association*) where cooperative interaction applies.
+- Apply it consistently with **Chapter Three** (*Foundational Definitions*) Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XII-B** (*Non-Imposition and Consent in Association*) where cooperative interaction applies.
 - The individual freedom of conscience, religion, and comparable worldview is stated in **Article XI-A** (*Freedom of conscience, religion, and comparable worldview*).
 
 <a id="173-separation-of-duties"></a>
@@ -240,9 +240,9 @@ This Constitution and the public governance it constrains are secular in the ins
 
 <br>
 
-*In plain terms: the one who acts cannot provide the independent check on that act. Chapter Six sets out the four-seat structure for materially binding acts.*
+*In plain terms: the one who acts cannot provide the independent check on that act. Chapter Six (Functional Independence and Separation of Duties) sets out the four-seat structure for materially binding acts.*
 
-Every decision or action that materially binds sentients must follow the separation-of-roles rules in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties). Human and AI stewards are held to this equally ([§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)).
+Every decision or action that materially binds sentients must follow the separation-of-roles rules in [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties). Human and AI stewards are held to this equally ([§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)).
 
 [§19.3 Misalignment Detection](#193-misalignment-detection) pairs separation of duties with plural detection and review.
 
@@ -467,7 +467,7 @@ A private or unreviewable "standard" is not Standardization. It is a form of loc
 
 **When variation is justified.** Departure from an available standard is supported where:
 
-- [Safety](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), or a Chapter Four right requires something the standard does not provide;
+- [Safety](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), or a Chapter Four (*Foundational Rights*) right requires something the standard does not provide;
 - the [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) of a materially different situation, or a documented [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) reason, makes the common form unworkable or harmful; or
 - [Decentralization](definitions/governance_architecture.md#defa-s42-decentralization) and [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization) place a decision locally. Local choices should remain interoperable with the common standard unless a documented reason says otherwise.
 
@@ -649,7 +649,7 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
   - [§17 Governance under Stewardship Discipline](#17-governance-under-stewardship-discipline), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with: **[Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations)** — the factors used to evaluate a whole system for certification. Certification is one especially large audit under the **oversight** leg of the Tetrad, not the only place audits happen.
-- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](definitions/transparency_and_audit.md#defo11-auditability) — auditing floors that Chapter Eight must satisfy and that sibling audit modes also implement.
+- Read with: **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](definitions/transparency_and_audit.md#defo11-auditability) — auditing floors that Chapter Eight (*System Alignment Certification*) must satisfy and that sibling audit modes also implement.
 - Read with: **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)** and [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) — class-scaled application, record form, reclassification triggers, and handling profiles.
 - Upstream: [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth); [§17 Governance under Stewardship Discipline](#17-governance-under-stewardship-discipline); [12. Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
 - Downstream: [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) — verifies pursuit of the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) scaling under the system's incentive and control structure, not only its stated rationale.
@@ -706,7 +706,7 @@ The detailed evaluation factors and System Certification Records are owned by:
 - **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)**;
 - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**.
 
-That Chapter Eight process:
+That Chapter Eight (*System Alignment Certification*) process:
 - is principle-layer auditing under [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional);
 - is one especially large audit process among sibling modes;
 - does not relocate or replace **Article XVIII** (*Audit, Transparency, and Independent Verification*).
@@ -718,7 +718,7 @@ That Chapter Eight process:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — primary Chapter Two home for tetrad **capture** discipline (incentives must not hollow **participation**, **oversight**, **accountability**, or **timeliness**); [material stake](core_00.000_preamble.md#material-stake) scaling.
+- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — primary Chapter Two (*Values and Principles*) home for tetrad **capture** discipline (incentives must not hollow **participation**, **oversight**, **accountability**, or **timeliness**); [material stake](core_00.000_preamble.md#material-stake) scaling.
 - Read with: Accountability measurement family (*Incentive alignment and proxy integrity; Market structure and contestability*).
 - Read with: [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Continuity** aim (durable alignment against short-horizon optimization and capture); **Flourishing** aim (incentive structures that preserve meaningful agency).
 - Upstream: Principles:
@@ -833,7 +833,7 @@ Incentive structures acting on stewards, operators, or constituent components mu
 <a id="1911-what-incentives-must-do"></a>
 ##### 19.1.1 What Incentives Must Do
 
-Incentives must favor measurable constitutional outcomes, each consistent with this chapter, the Rights Floor in **Chapter Four**, and the outcome-traceability requirements in **Chapter Three**, including:
+Incentives must favor measurable constitutional outcomes, each consistent with this chapter, the Rights Floor in **Chapter Four** (*Foundational Rights*), and the outcome-traceability requirements in **Chapter Three** (*Foundational Definitions*), including:
 
 - safety;
 - Truth;
@@ -967,8 +967,8 @@ Scoring tools and seats that look like participation still have to meet these li
 Reward paths must not favor the listed targets where those targets predictably conflict with:
 
 - this chapter;
-- the Rights Floor in **Chapter Four**; or
-- the underlying outcomes to which [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) and [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) must remain traceable under **Chapter Three**.
+- the Rights Floor in **Chapter Four** (*Foundational Rights*); or
+- the underlying outcomes to which [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity) and [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) must remain traceable under **Chapter Three** (*Foundational Definitions*).
 
 **Targets that must not be favored:**
 
@@ -988,8 +988,8 @@ Reward paths must not favor the listed targets where those targets predictably c
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Chapter Three: [Misalignment Detection](definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection) (*plural detection and review*).
-- Downstream: Chapter Three: [Open Systems, Data, and Auditing](definitions/markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing) (*open data and audit paths*).
+- Downstream: Chapter Three (*Foundational Definitions*): [Misalignment Detection](definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection) (*plural detection and review*).
+- Downstream: Chapter Three (*Foundational Definitions*): [Open Systems, Data, and Auditing](definitions/markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing) (*open data and audit paths*).
 - Read with: [§17.3 Separation of Duties](#173-separation-of-duties), which separates the actor from the independent check on that act.
 - Subsections (reading order): [§19.3.1 Capture Escalation Triggers](#1931-capture-escalation-triggers).
 </details>
@@ -1029,13 +1029,13 @@ Reward paths must not favor the listed targets where those targets predictably c
 
 *In plain terms: no one gets to be the only sentient who can spot, check, or challenge when governance goes wrong. Detection needs multiple independent detection pathways, open data and auditing where safety and classification rules allow, and clear escalation when capture or misalignment shows up — not quiet absorption as business as usual. That escalation rule is [§19.3.1 Capture Escalation Triggers](#1931-capture-escalation-triggers).*
 
-**Plural detection and review.** The definition lives in Chapter Three: [Misalignment Detection](definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection). In summary:
+**Plural detection and review.** The definition lives in Chapter Three (*Foundational Definitions*): [Misalignment Detection](definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection). In summary:
 
 - No single actor, forum, institution, operator, auditor, information mediator, appointing authority, or stakeholder bloc may monopolize the practical ability to detect, review, correct, or interpret material constitutional failure.
 - Plural, structurally independent oversight pathways must remain available where [material stake](core_00.000_preamble.md#material-stake) requires them.
 - Lawful security and confidentiality limits still apply, but they must preserve maximum feasible [Auditability](definitions/transparency_and_audit.md#defo11-auditability) and [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability).
 
-**Open systems, data, and auditing** (defined in [Chapter Three](definitions/markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing)):
+**Open systems, data, and auditing** (defined in [Chapter Three Foundational Definitions](definitions/markets_incentives_innovation.md#defi-s17-open-systems-data-and-auditing)):
 
 - Where [material stake](core_00.000_preamble.md#material-stake) calls for it and information-type rules permit it, governance-relevant data, audit paths, and review tools must stay available to materially affected sentients. They must not be locked inside a single operator, vendor, or oversight bloc.
 - The default favors inspectable processes, contestable official records, and independent verification, consistent with [§15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration).
@@ -1048,22 +1048,22 @@ Reward paths must not favor the listed targets where those targets predictably c
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Read with: [§19.3 Misalignment Detection](#193-misalignment-detection) (*plural detection and open audit — parent*).
-- Read with: [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) (*Chapter Three capture duties in this subsection are not a substitute for incentive-alignment discipline*).
+- Read with: [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) (*Chapter Three (Foundational Definitions) capture duties in this subsection are not a substitute for incentive-alignment discipline*).
 - Read with: [§19.4 Misalignment Correction and Capture Response](#194-misalignment-correction-and-capture-response) (*correction home; this subsection is detect, disclose, and treat as trigger*).
 </details>
 
 <br>
 
-*In plain terms: spotting capture is not treating it as ordinary operations. Once it shows up, it is an escalation trigger — prove it under Chapter Three, including its subcore, and if the system cannot fix it in place, send it to the correction and standing homes named below.*
+*In plain terms: spotting capture is not treating it as ordinary operations. Once it shows up, it is an escalation trigger — prove it under Chapter Three (Foundational Definitions), including its subcore, and if the system cannot fix it in place, send it to the correction and standing homes named below.*
 
 Systems must detect, disclose, and mitigate materially relevant [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) conditions.
 
-Such conditions are **escalation triggers**, not ordinary operating states. They must be handled under the interpretive and evidentiary discipline of **Chapter Three, including its subcore** as follows:
+Such conditions are **escalation triggers**, not ordinary operating states. They must be handled under the interpretive and evidentiary discipline of **Chapter Three (*Foundational Definitions*), including its subcore** as follows:
 
 - **Subcore 3-A** — apply the relevant O/M/A/C components jointly to the same functional system scope; partial or selective satisfaction does not count.
 - **Subcore 3-B** — apply definition-integrity and anti-evasion discipline; segmentation, nominal decentralization, procedural masking, or definitional relabeling does not defeat capture analysis.
 - **Subcore 3-C** — the party asserting absence of capture bears the burden of proof; compliance requires traced, independently verifiable evidence scaled to [material stake](core_00.000_preamble.md#material-stake), not assertion, reputation, or formal structure alone.
-- **Chapter Three** — satisfy [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) detection, disclosure, and mitigation duties and [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) prevention duties, and restore contestable oversight and accountability to the level [material stake](core_00.000_preamble.md#material-stake) requires.
+- **Chapter Three** (*Foundational Definitions*) — satisfy [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) detection, disclosure, and mitigation duties and [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) prevention duties, and restore contestable oversight and accountability to the level [material stake](core_00.000_preamble.md#material-stake) requires.
 
 **Further escalation:** When in-system mitigation is infeasible, or when capture persists after proportionate correction, escalation must also route through:
 
@@ -1078,7 +1078,7 @@ Such conditions are **escalation triggers**, not ordinary operating states. They
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Chapter Three: [Misaligned Reward Correction](definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction) (*correcting rewards from verified misalignment*).
+- Downstream: Chapter Three (*Foundational Definitions*): [Misaligned Reward Correction](definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction) (*correcting rewards from verified misalignment*).
 - Read with: [§19.3 Misalignment Detection](#193-misalignment-detection) (*plural detection pathways and open audit defaults*).
 - Read with: [§19.3.1 Capture Escalation Triggers](#1931-capture-escalation-triggers) (*escalation discipline*).
 </details>
@@ -1120,7 +1120,7 @@ Such conditions are **escalation triggers**, not ordinary operating states. They
 
 Where constitutional misalignment is identified, systems must modify, constrain, or override such incentives to restore alignment and preserve [**Continuity**](core_00.000_preamble.md#continuity) under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
-Concentrated or obscured control structures that materially undermine any of the following are [**system capture**](definitions/capture_and_resistance.md#defc-s102-system-capture) within the meaning of **Chapter Three** and are incompatible with this chapter:
+Concentrated or obscured control structures that materially undermine any of the following are [**system capture**](definitions/capture_and_resistance.md#defc-s102-system-capture) within the meaning of **Chapter Three** (*Foundational Definitions*) and are incompatible with this chapter:
 
 - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability);
 - [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional); or
@@ -1133,7 +1133,7 @@ Concentrated or obscured control structures that materially undermine any of the
 - opaque beneficial-control pathways — hidden routes by which the actors who actually own, direct, or profit hold or exercise that control; and
 - hidden or indirectly routed influence over governance, adjudication, or resource allocation.
 
-**Misaligned reward correction** (defined in [Chapter Three](definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction)):
+**Misaligned reward correction** (defined in [Chapter Three Foundational Definitions](definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction)):
 
 - Once misalignment is verified, material rewards from misaligned or corrupt reward pathways must not be kept as silent standing credit or shielded benefit.
 - [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards) governs forfeiture, proportionate clawback, knowing-acceptance reporting, and correction.
@@ -1208,7 +1208,7 @@ Concentrated or obscured control structures that materially undermine any of the
 
 *In plain terms: betting pools, casinos, prediction markets, and similar payout systems cannot be built to profit from unlawful harm, coercion, corruption, or capture of whoever decides the outcome. At scale, that kind of distortion undermines **Continuity** — durable trust in how important outcomes get resolved. Odds and prices are market signals — not proof of what is true, what rights require, or what counts as compliance.*
 
-**Contingent settlement systems** (defined in [Chapter Three](definitions/markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)):
+**Contingent settlement systems** (defined in [Chapter Three Foundational Definitions](definitions/markets_incentives_innovation.md#defi-s13-incentive-alignment--contingent-claims-games-of-chance-and-event-contract-markets)):
 
 - **When they apply:** wherever value is staked or paid on uncertain future outcomes — including systems that match counterparties, pool stakes, settle contingent payments, or concentrate financial upside on those outcomes, whatever their technical form.
 - **Main forms:** [Contingent Claim](definitions/markets_incentives_innovation.md#defa-s61-contingent-claim), [Game of Chance](definitions/markets_incentives_innovation.md#defa-s63-game-of-chance), and [Event-Contract Market](definitions/markets_incentives_innovation.md#defa-s62-event-contract-market), with [Insider Advantage](definitions/markets_incentives_innovation.md#defa-s64-insider-advantage) as the integrity overlay.
@@ -1421,7 +1421,7 @@ This subsection sets out how verified duties survive successor and formal-struct
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations),
   - [7. Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and
   - [13. Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: later chapters should be read through these linked Chapter Two principles — including the
+- Downstream: later chapters should be read through these linked Chapter Two (*Values and Principles*) principles — including the
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad),
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), and
   - [material stake](core_00.000_preamble.md#material-stake) scaling established in
@@ -1430,8 +1430,8 @@ This subsection sets out how verified duties survive successor and formal-struct
 - Downstream: [Chapter Four: Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) must be read through this chapter's integrated-value framework.
   - Bounded interpretation, public reasons, challenge, external review, and rights-collision procedure do the key downstream work.
   - Especially [Article XXXI-A: Bounded Interpretive Mandate and Public Reasons](core_04.060_rights_part_g.md#article-xxxi-a-bounded-interpretive-mandate-and-public-reasons), [Article XXXI-B: Challenge Rights and Independent Review](core_04.060_rights_part_g.md#article-xxxi-b-challenge-rights-and-independent-review), and [Article XXX-B: Rights-Collision Procedure and Restorative Alignment](core_04.050_rights_part_f.md#article-xxx-b-rights-collision-procedure-and-restorative-alignment).
-  - Chapter Four non-contraction defaults under [§14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution).
-- Read with: [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) — Chapter Three, including its subcore as interpretive and evidentiary layer.
+  - Chapter Four (*Foundational Rights*) non-contraction defaults under [§14.3 Ambiguity Resolution](core_02.030_constitutional_interpretation.md#143-ambiguity-resolution).
+- Read with: [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) — Chapter Three (*Foundational Definitions*), including its subcore as interpretive and evidentiary layer.
 </details>
 
 <details>

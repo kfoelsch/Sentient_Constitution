@@ -65,7 +65,7 @@ The guarantees in Subcore 18-A hold only if the steps that carry them out hold t
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): what a household needs to live is protected, and no step reaches anyone but its target;
     - [Continuity](core_00.000_preamble.md#continuity): root-cause evaluation removes the causes of failure so they do not repeat;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process);
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
@@ -160,7 +160,7 @@ Responders must apply [Subcore 18-E — Trauma-Informed Participation, Safe Cont
 Only enforcement bodies authorized and trained for it may use force, and Subcore 18-A's floors bind every one of them. Where the authority comes from depends on the adopter:
 
 - **An adopter under another sovereign's law:** where the adopting body is subject to the law of a nation, state, or other external jurisdiction, force is used only by enforcement bodies that already hold that authority under that law. The issuing forum asks them to act, and the adopter arranges in advance how such requests will be made and met. Nothing in Subcore 18-A gives the adopter or its bodies a power to use force that the external law does not give.
-- **A sovereign adopter:** where the adopting body is not subject to an external jurisdiction, it may name and train its own enforcement body under Subcore 18-A, with the separation of duties in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), published rules on its use of force, and independent oversight of every use.
+- **A sovereign adopter:** where the adopting body is not subject to an external jurisdiction, it may name and train its own enforcement body under Subcore 18-A, with the separation of duties in [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), published rules on its use of force, and independent oversight of every use.
 
 How this Constitution relates to external law is set out in [Chapter Twenty-Two §7 Relation to Applicable External Law](core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
 
@@ -318,7 +318,7 @@ The evaluator must apply [Subcore 2-B — Root-Cause Analysis and Corrective Act
 - **Findings and follow-up:**
   - **Findings and plan:** findings are published, with personal information protected. Where they show a cause, the evaluator recommends a corrective plan, and the forum that referred the pattern orders the plan with deadlines.
   - **Durability link:** a finding that remedy capacity is missing or failing is a [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) failure, and a capacity-failure claim may also be heard under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
-  - **Feedback:** where a cause lies in this Constitution's own text, the finding is sent to the amendment process under [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) as a proposal for change.
+  - **Feedback:** where a cause lies in this Constitution's own text, the finding is sent to the amendment process under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) as a proposal for change.
 
 <a id="51-statistical-process-control"></a>
 #### 5.1 Statistical Process Control

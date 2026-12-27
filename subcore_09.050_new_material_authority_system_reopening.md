@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-E**. Until 2026-11-21 its text was in Subcore 9-F (then Chapter Thirteen) as §§4.2.1–4.2.3 (*New material authority*) and §4.6 (*Reopening the Institution's Systems*); here they are §§3.1–3.4 and §4. Subcore 9-F keeps every heading and anchor, the wait that **Article XIII-C** (*Recertification for New Material Authority*) states, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-E**. Until 2026-11-21 its text was in Subcore 9-F (then Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*)) as §§4.2.1–4.2.3 (*New material authority*) and §4.6 (*Reopening the Institution's Systems*); here they are §§3.1–3.4 and §4. Subcore 9-F keeps every heading and anchor, the wait that **Article XIII-C** (*Recertification for New Material Authority*) states, and one line for each guarantee.
 >
 > **Upstream:** [Subcore 9-F §4 Recertification and Reopening](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening), which lists the reopening triggers, and [Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running).
 > **Downstream:** [Subcore 8-F §4.1 Recertification Schedule and the New System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#41-recertification-schedule-and-the-new-system-certification-record), under which each reopened System review runs; [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs).
@@ -28,7 +28,7 @@ Subcore 9-E is the constitutional owner of three procedures of institutional rec
 
 <br>
 
-*In plain terms: Chapter Nine says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
+*In plain terms: Chapter Nine (Institutional Alignment Certification) says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
 
 **Purpose:** Subcore 9-E sets out the step-by-step procedures for clearing new material institutional authority, pre-operation readiness, and reopening an Institution's Systems after governance failure.
 
@@ -63,7 +63,7 @@ New authority over others is where an Institution can do the most harm before an
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): Institutions may form, run, and grow without permission, and new ventures are not blocked to protect incumbents;
     - [Continuity](core_00.000_preamble.md#continuity): power over others is not taken on unexamined, and a governance failure is followed into every System it reaches;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden);
 - Chapter Four Articles:

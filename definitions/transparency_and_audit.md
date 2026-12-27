@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **transparency and audit**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **transparency and audit**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -29,7 +29,7 @@ This file is the constitutional owner of definitions on **transparency and audit
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-- Chapter Two basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Accountability](apex_accountability_leg.md#accountability),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability),
@@ -375,7 +375,7 @@ See **Anti-Segmentation Principle**.
     - published totals that identify no sentient, and totals about a named body acted on through that body's ordinary routes —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Chapter Seven §6.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#61-information-handling-and-privacy); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="one-way-statistics-rule-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*

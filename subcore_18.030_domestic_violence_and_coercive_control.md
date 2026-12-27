@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 18-C** under [Chapter Eighteen](core_18.000_enforcement.md#chapter-eighteen-enforcement) — binding constitutional safeguards for domestic violence, intimate-partner abuse, household abuse, and relational coercive control. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 18-C** under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) — binding constitutional safeguards for domestic violence, intimate-partner abuse, household abuse, and relational coercive control. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and [Article VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Family, Care, and Developing Sentients*).
 > **Downstream:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Relational Coercive Control, Intimate Power, and Anti-Domination Routing*).
@@ -90,7 +90,7 @@ Domestic violence and coercive control combine physical threat with structural d
 **Grounded in:**
 
 - Preamble: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Flourishing** and **Continuity**).
-- Chapter Two principles: [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency).
+- Chapter Two (*Values and Principles*) principles: [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§7 Freedom (Bounded Agency)](core_02.000_values_principles.md#7-freedom-bounded-agency).
 - Chapter Four Articles:
   - **Article VIII** (*Family, Care, and Developing Sentients*);
   - **Article X-A** (*Agency and Freedom from Manipulation*); and

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **truth and publication**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **truth and publication**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -112,7 +112,7 @@ This file is the constitutional owner of definitions on **truth and publication*
 - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Downstream: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Cross-leg note: integrative with **Accountability** where contest and correction are implicated.
-- Chapter Two basis: Chapter Two §14.2, §5.1, §6, §19.1, §19.2 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §14.2, §5.1, §6, §19.1, §19.2 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Good Faith](truth_and_publication.md#defa-i4-good-faith),
   - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality),
@@ -504,7 +504,7 @@ See **Anti-Segmentation Principle**.
     - circumvention; or
     - adversarial manipulation,
 
-    under [Risk](safety_resilience_emergency.md#defc-s65-risk), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), consistent with Subcores 3-A to 3-C and Chapter Two.
+    under [Risk](safety_resilience_emergency.md#defc-s65-risk), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), consistent with Subcores 3-A to 3-C and Chapter Two (*Values and Principles*).
   - **Secondary measure:** the routes for good-faith researchers to publish, and the timing of deferred exploit detail, under **Type S** deferred disclosure.
 
     **Secondary assessment:** assess whether:
@@ -512,7 +512,7 @@ See **Anti-Segmentation Principle**.
     - detail that enables an exploit waits until the fix is complete, consistent with **Type S** deferred disclosure under [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*).
 <a id="security-sensitive-disclosure-balance-c"></a>
 - **What must hold**
-  - **Primary failure:** consistent with Subcores 3-A to 3-C, Chapter Two, [Risk](safety_resilience_emergency.md#defc-s65-risk), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions):
+  - **Primary failure:** consistent with Subcores 3-A to 3-C, Chapter Two (*Values and Principles*), [Risk](safety_resilience_emergency.md#defc-s65-risk), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions):
     - publication that materially helps someone get around safeguards or manipulate a system, where those risks outweigh the benefits of disclosure;
     - suppressing low-risk publication by good-faith researchers; or
     - holding back detail that can be disclosed, indefinitely after the fix, without a **Type S** (or equivalent) restriction that is still justified.
@@ -568,7 +568,7 @@ See **Anti-Segmentation Principle**.
     This includes using polite tone or procedural form in place of honest treatment of what is known, unknown, and uncertain.
   - **Secondary failure:** using jargon, stacked complexity, or procedural opacity to defeat [Contestability](accountability_and_redress.md#defa-s17-contestability) or [Auditability](transparency_and_audit.md#defo11-auditability) where they materially matter.
   - **Tertiary failure:**
-    - treating prices, odds, or market resolution sources as enough to decide what is true for rights, safety, or governance, where Chapter Two forbids that; or
+    - treating prices, odds, or market resolution sources as enough to decide what is true for rights, safety, or governance, where Chapter Two (*Values and Principles*) forbids that; or
     - refusing to correct course once [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) can reasonably be seen.
 
 ---

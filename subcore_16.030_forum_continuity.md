@@ -36,7 +36,7 @@ An outage, a capture, or a staffing collapse can stop a forum just when harm is 
 
 **Grounded in:**
 
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§8 Continuity Aim: Introduction](core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction).
 - Chapter Four Articles:
   - [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor).
@@ -79,7 +79,7 @@ Activation records must state:
 - who authorized activation;
 - when independent review will occur.
 
-Shared expiry, reauthorization, restoration, and closure-evidence requirements follow [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), where constitutional-system continuity is implicated. Forum activation records add the **Chapter Fifteen** routing and family-specific adjudication details listed here.
+Shared expiry, reauthorization, restoration, and closure-evidence requirements follow [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), where constitutional-system continuity is implicated. Forum activation records add the **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) routing and family-specific adjudication details listed here.
 
 ### 5. Continuity Minimum Functions
 

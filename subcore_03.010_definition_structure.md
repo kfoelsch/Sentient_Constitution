@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-A**: definition structure and component alignment (O/M/A/C). **Subcore 3-B** — definition integrity, evasion, and non-compliance — is in [`subcore_03.020_definition_integrity.md`](subcore_03.020_definition_integrity.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
-> **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to.
+> **Upstream:** [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions), the chapter this file is attached to.
 > **Downstream:** [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance); [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
 
 </details>
@@ -13,12 +13,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): definition stack and where Subcore 3-A lives</span></strong></summary>
 
-> **Chapter Three, including its subcore,** forms the constitutional definition stack; **[CJS](corpus_joint_structure.md)** carries operational definitions that apply it:
+> **Chapter Three (*Foundational Definitions*), including its subcore,** forms the constitutional definition stack; **[CJS](corpus_joint_structure.md)** carries operational definitions that apply it:
 > - **Subcore 3-A (this file)** — O/M/A/C definition structure and component alignment: every definition links **Ontological (O)** (what it is), the **Measurement (M)** register interwoven with the **Assessment (A)** duty (how it must be measured and assessed), and **Compliance (C)** (what must hold) ([§3 Definition Components and Joint Satisfaction](subcore_03.010_definition_structure.md#3-definition-components-and-joint-satisfaction); [§4 Definition Integrity Requirement](subcore_03.010_definition_structure.md#4-definition-integrity-requirement)).
 > - **Subcore 3-B** — definition integrity, evasion, and non-compliance ([Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)).
 > - **Subcore 3-C** — burden of proof, definition traceability, observability, verification under security limits, and verification accessibility ([Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)).
-- [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) gives an overview of the canonical definitions. Its apex and topic files hold the full definitions in the form set here. The [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map) lists those files.
-> - **CJS** — operational definitions for cross-implementation terms ([CJS-3.105](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) operational cluster library); apply Chapter Three canonical homes—do not redefine them. Domain taxonomies and protocols in **CS**, **CI**, and **CF** follow the same rule.
+- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) gives an overview of the canonical definitions. Its apex and topic files hold the full definitions in the form set here. The [Chapter Three (*Foundational Definitions*) compass](core_03.000_definitions_home.md#6-compass-and-definition-map) lists those files.
+> - **CJS** — operational definitions for cross-implementation terms ([CJS-3.105](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) operational cluster library); apply Chapter Three (*Foundational Definitions*) canonical homes—do not redefine them. Domain taxonomies and protocols in **CS**, **CI**, and **CF** follow the same rule.
 >
 > **Anti-relocation rule:** procedural workflows, enforcement mechanics, and classification schemas beyond definitional scope must not be absorbed into this Subcore.
 
@@ -35,7 +35,7 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
 - Upstream:
   - [Preamble §1 The Model](core_00.000_preamble.md#the-model);
   - [Chapter Two §1 Purpose, Role, and Scope](core_02.000_values_principles.md#1-purpose-role-and-scope) (2.000 §1) (*values and constraints this definition stack serves*);
-  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
+  - [Chapter Two §14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines) (2.030 §14.2) (*Chapter Three (Foundational Definitions) and its subcore govern the meaning, evaluation, and satisfaction conditions of every term*).
 - Tetrad leg(s): **oversight**, **accountability** (definitions must be assessable and enforceable on observable behavior). Primary aim(s): **Flourishing** and **Continuity**. [material stake](core_00.000_preamble.md#material-stake) scaling applies chapter-wide.
 - Downstream:
   - within this Subcore:
@@ -47,7 +47,7 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
     - [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C);
     - [Chapter Three Compass and Definition Map](core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Read with:
-  - [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000) and
+  - [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000) and
   - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
   - [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) — later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply.
 
@@ -55,16 +55,16 @@ Subcore 3-A is the constitutional owner of **definition structure and component 
 
 <strong><span style="color: #2563eb;">Implementation:</span></strong> [Library: Constitutional Compass and Cluster Map](corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-1-library-constitutional-compass-and-cluster-map).
 
-*In plain terms: Chapter Three and its subcore are the constitutional definition stack — built (Subcore 3-A), kept honest (Subcore 3-B), checked (Subcore 3-C), and named (Chapter Three). Subcore 3-A builds each definition from linked parts — what a term is (O), how it must be measured and assessed (the measurement register interwoven with assessment, M/A), and what must hold in practice (C). Cross-implementation operational definitions apply Chapter Three terms and do not redefine them.*
+*In plain terms: Chapter Three (Foundational Definitions) and its subcore are the constitutional definition stack — built (Subcore 3-A), kept honest (Subcore 3-B), checked (Subcore 3-C), and named (Chapter Three (Foundational Definitions)). Subcore 3-A builds each definition from linked parts — what a term is (O), how it must be measured and assessed (the measurement register interwoven with assessment, M/A), and what must hold in practice (C). Cross-implementation operational definitions apply Chapter Three (Foundational Definitions) terms and do not redefine them.*
 
 **Purpose:** Subcore 3-A sets how every constitutional definition is built. A definition is more than a name. It must say what the term is (Ontological, O), how it is measured (Measurement, M) and assessed (Assessment, A), and what must be true in practice (Compliance, C). The four parts must agree, and all four must be met for the whole system as it actually runs.
 
 **Role:** Subcore 3-A is the first layer of the definition stack. Later enforcement, governance, implementation, measurement, audit, and classification mechanics must comply with the [Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint) set here. The layers are:
 
-- [Chapter Two](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) states the values and constraints that the definitions serve.
+- [Chapter Two Values and Principles](core_02.000_values_principles.md#chapter-02-part-a-purpose-and-the-flourishing-aim) states the values and constraints that the definitions serve.
 - [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition in practice.
 - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
-- [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) gives an overview of the definitions. The [compass](core_03.000_definitions_home.md#6-compass-and-definition-map) lists the apex and topic files that hold them in full.
+- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) gives an overview of the definitions. The [compass](core_03.000_definitions_home.md#6-compass-and-definition-map) lists the apex and topic files that hold them in full.
 
 **Subcore scope:** This Subcore covers:
 
@@ -76,7 +76,7 @@ It leaves:
 
 - what counts as failing an applicable definition to Subcore 3-B;
 - burden of proof, traceability, and verification to Subcore 3-C; and
-- the canonical definitions themselves to Chapter Three.
+- the canonical definitions themselves to Chapter Three (*Foundational Definitions*).
 
 ### 2. Why Definitions Need a Fixed Structure
 
@@ -93,7 +93,7 @@ A rule is only as strong as the words it uses. If a term like *safety* or *fair 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): terms that cannot mean whatever is convenient protect sentients;
     - [Continuity](core_00.000_preamble.md#continuity): a fixed structure keeps definitions sound as the text grows;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
   - [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
@@ -170,7 +170,7 @@ Each definition entry in the apex and topic files must carry those M requirement
     - [Subcore 3-A opening](#subcore-3-a-definition-structure-and-component-requirements)
     - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction) — A component role within O/M/A/C decomposition.
 - Downstream: [Subcore 3-B, section 3 — Definition Integrity and Anti-Evasion Constraints](subcore_03.020_definition_integrity.md#3-definition-integrity-and-anti-evasion-constraints) (S3-B); [Subcore 3-C, section 3 — Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) (S3-C) — exclusive enforcement pathway for evaluation requirements defined in Subcores 3-A and 3-B; [Subcore 3-C, section 7 — Compliance Evidence Standard](subcore_03.030_burden_traceability_verification.md#7-compliance-evidence-standard) (S3-C) — evidence sufficiency for that enforcement.
-- Read with: [Chapter Three §3 Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions) (3.000 §3) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three definition within its admission scope.
+- Read with: [Chapter Three §3 Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions) (3.000 §3) — applicable definitions that govern assessment scope and conditions; assessment requirements apply consistently with every applicable Chapter Three (*Foundational Definitions*) definition within its admission scope.
 
 </details>
 
@@ -305,7 +305,7 @@ If one reasonable reading would weaken safeguards, narrow what must be checked, 
   - Principles:
     - [§4 Definition Integrity Requirement](#4-definition-integrity-requirement)
     - [§3 Definition Components and Joint Satisfaction](#3-definition-components-and-joint-satisfaction).
-- Downstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three pointer.
+- Downstream: [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) (S3-B); [Subcore 3-C, section 4 — Definition Traceability Requirement](subcore_03.030_burden_traceability_verification.md#4-definition-traceability-requirement) (S3-C); Subcore 3-C sections **4**, **3**, **5**, and **6** where “reasonably foreseeable” appears without an inline Chapter Three (*Foundational Definitions*) pointer.
 - Read with: [Foreseeability and Reasonably Foreseeable](definitions/truth_and_publication.md#foreseeability-and-reasonably-foreseeable) — the rule for every “reasonably foreseeable” in Subcores 3-A to 3-C. The term itself is defined at [Reasonably Foreseeable](definitions/truth_and_publication.md#defo26-reasonably-foreseeable).
 
 </details>

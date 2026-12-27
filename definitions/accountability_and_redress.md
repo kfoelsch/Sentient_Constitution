@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **accountability and redress**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **accountability and redress**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -337,7 +337,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Depends on:**
     - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution)
     - [Materiality Tier](materiality_and_scrutiny.md#defc-i27-materiality-tier)
-  - The rule is stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#class-repair-window); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="class-repair-window-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — checks whether a matter moves toward resolution and is decided within the time its importance and urgency require.
@@ -572,7 +572,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - the floors for each step, which [Subcore 18-A Special Enforcement](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) states —
     those sit under their own homes, not under this entry.
   - A challenge goes to the Standing Record it rests on, under [Chapter Fifteen §5.5 Contests of Standing Records](../core_15.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step.
-  - The rule is stated in [Subcore 18-A §3.1 Whether to Act](../subcore_18.010_special_enforcement.md#enforcement-record); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Subcore 18-A §3.1 Whether to Act](../subcore_18.010_special_enforcement.md#enforcement-record); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="enforcement-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
@@ -899,7 +899,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - preserves the current position; or
     - coordinates review.
 
-    A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
+    A [Freeze](accountability_and_redress.md#defa-s112-freeze) only pauses or limits action; it never settles the merits. Settling the main issue requires a separate [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) from a sentient or body with lawful authority to make it. Monitoring findings are also procedural unless a governing document expressly gives the monitor limited authority to decide the merits. [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) explains how to route primary stakes and questions reserved for a merits decision; owner layers identify the questions reserved for each forum family.
 <a id="merits-determination-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -1228,7 +1228,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - delayed without an end.
 <a id="redress-and-remediation-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** It is non-compliant to withhold functional redress when Chapter Four or binding norms require it. Symbolic responses, punishment-only outcomes, inaccessible remedy channels, or a redress, remediation, or resolution label that leaves the problem unsolved cannot replace effective remediation, especially when they defeat:
+  - **Primary failure:** It is non-compliant to withhold functional redress when Chapter Four (*Foundational Rights*) or binding norms require it. Symbolic responses, punishment-only outcomes, inaccessible remedy channels, or a redress, remediation, or resolution label that leaves the problem unsolved cannot replace effective remediation, especially when they defeat:
     - [Accountability](apex_accountability_leg.md#accountability);
     - [Contestability](accountability_and_redress.md#defa-s17-contestability); or
     - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
@@ -1327,7 +1327,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - dependence on one fragile point; and
     - remedy costs shifted to affected parties or public systems when responsible actors can lawfully bear them.
 
-    Capacity, measurement, and milestone methods may be published under [Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). The primary-stakes forum family remains accountable under [Chapter Fifteen](../core_15.000_forum.md#4-default-venue-and-primary-stakes) for staffing, funding, backlog, succession, and performance.
+    Capacity, measurement, and milestone methods may be published under [Technical Forum Domains](../core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). The primary-stakes forum family remains accountable under [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#4-default-venue-and-primary-stakes) for staffing, funding, backlog, succession, and performance.
 <a id="remedy-system-constitutional-c"></a>
 <a id="remedy-system-c"></a>
 - **What must hold**
@@ -1499,7 +1499,7 @@ This file is the constitutional owner of definitions on **accountability and red
     - [Contestability](accountability_and_redress.md#defa-s17-contestability)
     - [Contest Seat](governance_architecture.md#defa-s31-contest-seat)
     - [Record Integrity](accountability_and_redress.md#defa-s118-record-integrity)
-  - How a challenge is logged, marked, and routed is stated in [Subcore 10-B §8.3 Challenge Received on the Standing Record](../subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record); this entry is the Chapter Three meaning only.
+  - How a challenge is logged, marked, and routed is stated in [Subcore 10-B §8.3 Challenge Received on the Standing Record](../subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="under-challenge-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess whether a challenged record stays reviewable and is relied on only as ordered.

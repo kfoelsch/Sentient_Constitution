@@ -2,10 +2,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eleven** — contribution consequences (§3): recency and currentness, then competency bars and clearances for gated pathways that are not locked. The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4); and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Thirteen §§3–5). Each chapter numbers its own sections.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eleven** (*Contribution Consequences*) — contribution consequences (§3): recency and currentness, then competency bars and clearances for gated pathways that are not locked. The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4); and [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Thirteen §§3–5). Each chapter numbers its own sections.
 >
-> - **Constitutional owner (joint with Chapters Ten, Twelve, and Thirteen):** the effect, if any, of verified contribution at Question 3. Chapter Eleven decides it from the contribution Standing Record; it never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.
-> - **Anti-relocation rule:** Chapter Eleven does not restate the decision order in Chapter Ten, the remedy, correction, and lock rules in Chapter Twelve, or the final standing effect in Chapter Thirteen. It points to them.
+> - **Constitutional owner (joint with Chapters Ten, Twelve, and Thirteen):** the effect, if any, of verified contribution at Question 3. Chapter Eleven (*Contribution Consequences*) decides it from the contribution Standing Record; it never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.
+> - **Anti-relocation rule:** Chapter Eleven (*Contribution Consequences*) does not restate the decision order in Chapter Ten (*Standing Assessment*), the remedy, correction, and lock rules in Chapter Twelve (*Violation Consequences*), or the final standing effect in Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*). It points to them.
 
 </details>
 
@@ -20,12 +20,12 @@
 
 <br>
 
-Chapter Eleven is the constitutional owner of **contribution consequences**: the effect, if any, of verified contribution at Question 3. Its rules start from verified contribution Standing Records and end at the gated pathway outcomes that Chapter Thirteen states.
+Chapter Eleven (*Contribution Consequences*) is the constitutional owner of **contribution consequences**: the effect, if any, of verified contribution at Question 3. Its rules start from verified contribution Standing Records and end at the gated pathway outcomes that Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) states.
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.*
 
-**Purpose:** Chapter Eleven decides the effect, if any, of verified contribution at Question 3. It does so in two steps: recency and currentness, then competency bars and clearances for gated pathways that are not locked (**section 3**).
+**Purpose:** Chapter Eleven (*Contribution Consequences*) decides the effect, if any, of verified contribution at Question 3. It does so in two steps: recency and currentness, then competency bars and clearances for gated pathways that are not locked (**section 3**).
 
 **Role:** The chapter is one of four that together own Question 3. The other three are:
 
@@ -37,7 +37,7 @@ Within that group, this chapter works as follows:
 
 - It decides from the contribution Standing Record only.
 - It takes the decision order from **Chapter Ten section 4.4** (*Processing Order*). The contribution track and the violation track do not wait for each other.
-- Its result meets the violation track only at the final standing effect in Chapter Thirteen, where a lock controls.
+- Its result meets the violation track only at the final standing effect in Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*), where a lock controls.
 
 **Chapter scope:** The chapter covers:
 
@@ -46,9 +46,9 @@ Within that group, this chapter works as follows:
 
 The chapter leaves:
 
-- the decision order to Chapter Ten;
-- remedy, correction, and lock rules to Chapter Twelve; and
-- the final standing effect to Chapter Thirteen.
+- the decision order to Chapter Ten (*Standing Assessment*);
+- remedy, correction, and lock rules to Chapter Twelve (*Violation Consequences*); and
+- the final standing effect to Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*).
 
 It points to them and does not restate them.
 
@@ -69,7 +69,7 @@ A system that never recognizes contribution teaches that effort does not matter.
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): good work is encouraged without letting it buy past harm;
     - [Continuity](core_00.000_preamble.md#continuity): rewarding verified contribution builds the shared systems everyone depends on;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
   - [§3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct);
@@ -81,7 +81,7 @@ A system that never recognizes contribution teaches that effort does not matter.
 
 *In plain terms: this section asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.*
 
-This section starts from verified Chapter Ten contribution records that apply to the decision. From those Standing Records it asks two things:
+This section starts from verified Chapter Ten (*Standing Assessment*) contribution records that apply to the decision. From those Standing Records it asks two things:
 
 - how current the contribution still is; and
 - whether any competency clearance for an open gated pathway is met against its published bar.
@@ -102,9 +102,9 @@ Decide contribution consequences in this order:
 <a id="31-recency-and-currentness"></a>
 #### 3.1 Recency and Currentness
 
-*In plain terms: how much does an older verified contribution still say about present competence and reliability? The system answers that automatically for Question 3 readiness. No one has to re-weigh ordinary contributions by hand. Manual review starts only when a contribution is contested. Recency does not rewrite Chapter Ten measurement, and time alone does not settle an unresolved violation.*
+*In plain terms: how much does an older verified contribution still say about present competence and reliability? The system answers that automatically for Question 3 readiness. No one has to re-weigh ordinary contributions by hand. Manual review starts only when a contribution is contested. Recency does not rewrite Chapter Ten (Standing Assessment) measurement, and time alone does not settle an unresolved violation.*
 
-Recency is strictly a **Question 3 clearance and readiness input**. It changes no slot, measurement, or descriptor ([Subcore 10-F §3.3 Facts and Measurements Stay Fixed](subcore_10.060_standing_integration.md#33-facts-and-measurements-stay-fixed)), and it does not change a Chapter Ten contribution Standing Record or historical recognition.
+Recency is strictly a **Question 3 clearance and readiness input**. It changes no slot, measurement, or descriptor ([Subcore 10-F §3.3 Facts and Measurements Stay Fixed](subcore_10.060_standing_integration.md#33-facts-and-measurements-stay-fixed)), and it does not change a Chapter Ten (*Standing Assessment*) contribution Standing Record or historical recognition.
 
 For a current trust-, role-, authority-, oversight-, or recognition-sensitive decision, the standing system must **automatically** calculate currentness weight for each applicable verified contribution. No additional manual approval is required for an uncontested contribution when verified inputs and the published formula (or a stricter published role-specific rule) produce a determinate result. The process must run seamlessly unless the contribution—or the inputs used to weight it—is contested, uncertain, or otherwise requires review under [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity).
 

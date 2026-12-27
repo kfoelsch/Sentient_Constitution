@@ -10,7 +10,7 @@
 
 <br>
 
-Chapter Eight is the constitutional owner of **system alignment certification**: classification, evaluation, forum review, outcomes, go-live conditions, records, challenge, monitoring, recertification, and reopening.
+Chapter Eight (*System Alignment Certification*) is the constitutional owner of **system alignment certification**: classification, evaluation, forum review, outcomes, go-live conditions, records, challenge, monitoring, recertification, and reopening.
 
 ### 1. Purpose, Role, and Scope
 
@@ -76,7 +76,7 @@ At certification and recertification, the reviewing forum must check the Systemâ
 
 ### 5. Relationship to Standing
 
-Certification findings and system operation may supply facts to Standing Records only through the verified-input rules. Certification does not replace the separate standing questions in Chapter Ten.
+Certification findings and system operation may supply facts to Standing Records only through the verified-input rules. Certification does not replace the separate standing questions in Chapter Ten (*Standing Assessment*).
 
 ---
 

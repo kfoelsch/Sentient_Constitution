@@ -91,7 +91,7 @@ When each spending body runs its own procurement rules, specifications are easil
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): public money must reward honest delivery and never pay for overruns or defects;
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because every bid score, change order, and quality outcome stays public;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
 - Chapter Four Articles:
@@ -112,7 +112,7 @@ When each spending body runs its own procurement rules, specifications are easil
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven independence rule, no vendor or spending agency can lean on its evaluators, and its funding never comes from contractor fees.*
+*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no vendor or spending agency can lean on its evaluators, and its funding never comes from contractor fees.*
 
 The Public Contracting Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 

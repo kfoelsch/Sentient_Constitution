@@ -42,13 +42,13 @@
 
 <br>
 
-Chapter Eighteen is the constitutional owner of **how [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
+Chapter Eighteen (*Enforcement*) is the constitutional owner of **how [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: earlier chapters decide what happened and what follows, and the forum chapter says who rules on disputes. This chapter is about what comes next: making sure every binding order is carried out, on time, by someone, and that it cannot be dodged.*
 
-**Purpose:** Chapter Eighteen states how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
+**Purpose:** Chapter Eighteen (*Enforcement*) states how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
 
 **Role:** Where this chapter sits:
 

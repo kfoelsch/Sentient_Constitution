@@ -100,7 +100,7 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
     - [Accountability](definitions/apex_accountability_leg.md#accountability): a body that misstates its figures answers for it;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): verification keeps pace with the windows it serves;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the system's safeguards switch on when they should, and [Flourishing](core_00.000_preamble.md#flourishing), because no one's matter waits on a false number;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:

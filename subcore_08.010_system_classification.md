@@ -131,7 +131,7 @@ Set the system's boundary as follows:
 - Draw the boundary from what the system **actually does** to sentients and other systems — not from who owns it, which jurisdiction claims it, or what the operator’s org chart says
 - Harm or dependence that spills **outside** the operator’s nominal scope still counts as **inside** the system’s **effective boundary**
 - When more sentients or systems depend on it, and substitutes get harder to find, raise the classification and the governance that goes with it
-- Classification uses the **Chapter Three** meanings (*System Boundaries*, *Dependency*, *Material Impact*); it does **not** replace those definitions elsewhere
+- Classification uses the **Chapter Three** (*Foundational Definitions*) meanings (*System Boundaries*, *Dependency*, *Material Impact*); it does **not** replace those definitions elsewhere
 
 <a id="32-classification-dimensions"></a>
 #### 3.2 Classification Dimensions

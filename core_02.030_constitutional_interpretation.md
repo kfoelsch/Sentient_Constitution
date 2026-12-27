@@ -69,7 +69,7 @@ Chapter Two, Part D is the constitutional owner of **constitutional interpretati
 
 <br>
 
-*In plain terms: read this Constitution as one whole. Chapter Two states values and limits, but those words only count when read with the definition and evidence rules in Chapter Three, including its subcore. If a passage could be read more than one way, choose the reading that best protects sentients and the Constitution as a whole — favoring minimized irreversible harm, truthful understanding, meaningful agency, and stability — not the reading that is merely the most restrictive on paper ([Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness)). Rights in Chapter Four may not be narrowed unless this Constitution clearly allows it.*
+*In plain terms: read this Constitution as one whole. Chapter Two (Values and Principles) states values and limits, but those words only count when read with the definition and evidence rules in Chapter Three (Foundational Definitions), including its subcore. If a passage could be read more than one way, choose the reading that best protects sentients and the Constitution as a whole — favoring minimized irreversible harm, truthful understanding, meaningful agency, and stability — not the reading that is merely the most restrictive on paper ([Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness)). Rights in Chapter Four (Foundational Rights) may not be narrowed unless this Constitution clearly allows it.*
 
 **How these sections connect:**
 
@@ -143,7 +143,7 @@ It must not be used to bypass:
 - practical access;
 - timely resolution;
 - restoration and rollback paths;
-- [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties): functional independence and separation of duties; or
+- [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties): functional independence and separation of duties; or
 - accountability.
 
 Whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork.
@@ -275,7 +275,7 @@ This principle does not:
 
 <br>
 
-**Chapter Three, including its subcore**, governs the meaning, evaluation, and satisfaction conditions of all terms and constraints used in Chapter Two. They state how to read those terms and what counts as evidence. They are not a second rulebook that can compete with Chapter Two.
+**Chapter Three (*Foundational Definitions*), including its subcore**, governs the meaning, evaluation, and satisfaction conditions of all terms and constraints used in Chapter Two (*Values and Principles*). They state how to read those terms and what counts as evidence. They are not a second rulebook that can compete with Chapter Two (*Values and Principles*).
 
 **Diagram: Principles, articles, and definitions**
 
@@ -310,7 +310,7 @@ flowchart TB
 
 *Definitions in the `definitions/` subcore files of [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) give precision to the principles and rights. Subcores 3-A to 3-C govern the structure, integrity, and verification of those definitions. Neither layer competes with this chapter — precision and testability serve the principles, they do not substitute for them. Reproduced from the [Conceptual Overview](guides/CONCEPTUAL_OVERVIEW.md#principles-articles-and-definitions).*
 
-No interpretation of Chapter Two is valid outside the definitions and evaluation constraints established in **Chapter Three, including its subcore**. Every application must also preserve and apply:
+No interpretation of Chapter Two (*Values and Principles*) is valid outside the definitions and evaluation constraints established in **Chapter Three (*Foundational Definitions*), including its subcore**. Every application must also preserve and apply:
 - **proportionality**, **necessity**, and **systemic evaluation**
 - **Subcore 3-C** evidentiary and traceability requirements
 - **Subcore 3-B** definition integrity, evasion, and non-compliance
@@ -339,7 +339,7 @@ No interpretation of Chapter Two is valid outside the definitions and evaluation
 
 <br>
 
-Where Chapter Two is ambiguous, interpreters must choose the reading that best preserves two things at once: the Constitution's [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect), and its constitutional objective of aligning shared systems with sentient wellbeing. They must not resolve ambiguity by [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness). Where **Chapter Four** rights are implicated, interpreters must **not** resolve ambiguity by readings that **contract** those protections, except where **Chapter Two** interaction rules and applicable definitions **expressly** permit.
+Where Chapter Two (*Values and Principles*) is ambiguous, interpreters must choose the reading that best preserves two things at once: the Constitution's [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect), and its constitutional objective of aligning shared systems with sentient wellbeing. They must not resolve ambiguity by [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness). Where **Chapter Four** (*Foundational Rights*) rights are implicated, interpreters must **not** resolve ambiguity by readings that **contract** those protections, except where **Chapter Two** (*Values and Principles*) interaction rules and applicable definitions **expressly** permit.
 
 Where ambiguity remains after integrated reading, interpretation must also favor the following considerations, which are not ranked by their order here:
 - minimization of irreversible harm
@@ -377,13 +377,13 @@ This subsection is the **single canonical procedure** for resolving interpretive
 - It applies:
   - within the binding constitutional source (the core, read as one text); and
   - at the incorporation layer, where incorporated texts are chosen by [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect).
-- Source-layer status is identified under the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) in Chapter Three.
-- [Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) supplies custody, edition pinning, and adoption framing. It does **not** restate this procedure.
+- Source-layer status is identified under the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) in Chapter Three (*Foundational Definitions*).
+- [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) supplies custody, edition pinning, and adoption framing. It does **not** restate this procedure.
 - For **Constitutional Collisions in operation** — not textual layer precedence — apply **[§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)**.
 
 **Operative sequence.** Apply the following **in this order**:
 
-1. **Constitution, non-regression, and adopter hierarchy first:** Apply Sentient Constitution supremacy, **Chapter Twenty** non-regression constraints, and **Chapter Twenty-Two** internal hierarchy rules before resolving lower layers.
+1. **Constitution, non-regression, and adopter hierarchy first:** Apply Sentient Constitution supremacy, **Chapter Twenty** (*Non-Regression*) non-regression constraints, and **Chapter Twenty-Two** (*Expansion and Supremacy*) internal hierarchy rules before resolving lower layers.
 2. **Binding constitutional reading:** Within the binding constitutional source, apply **[§14.4.1 Integrated Reading](#1441-integrated-reading)** and, only if genuine residual incompatibility remains, **[§14.4.2 Last-Resort Internal Hierarchy](#1442-last-resort-internal-hierarchy)**.
 3. **Incorporated obligations:** Then apply incorporated obligations under **[§14.4.3 Incorporation Layer](#1443-incorporation-layer)** and **[§14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations)**.
 
@@ -391,26 +391,26 @@ This subsection is the **single canonical procedure** for resolving interpretive
 ##### 14.4.1 Integrated Reading
 
 Apply **[§14.2 Definitional Layer and Required Disciplines](#142-definitional-layer-and-required-disciplines)** and **[§14.3 Ambiguity Resolution](#143-ambiguity-resolution)** first:
-- **Chapter Three, including its subcore** operate as the interpretive and evidentiary layer.
+- **Chapter Three (*Foundational Definitions*), including its subcore** operate as the interpretive and evidentiary layer.
 - The **ambiguity** rule requires the fullest **protective** effect as an integrated whole and alignment with sentient wellbeing; it does **not** permit [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness).
-- **Chapter Four** rights may not be contracted except where **Chapter Two** interaction rules and applicable definitions **expressly** permit.
+- **Chapter Four** (*Foundational Rights*) rights may not be contracted except where **Chapter Two** (*Values and Principles*) interaction rules and applicable definitions **expressly** permit.
 
 <a id="1442-last-resort-internal-hierarchy"></a>
 ##### 14.4.2 Last-Resort Internal Hierarchy
 
-Within the binding constitutional source, **Chapter Two principles** govern high-level constitutional direction. **Article-level obligations and Rights Floors** govern specific operative requirements. The canonical statement of this rule — including its boundary with source-layer authority and its application to adopters under **Chapter Twenty-Two** (*Internal Hierarchy for Adopters*) — lives in the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) cluster in Chapter Three.
+Within the binding constitutional source, **Chapter Two (*Values and Principles*) principles** govern high-level constitutional direction. **Article-level obligations and Rights Floors** govern specific operative requirements. The canonical statement of this rule — including its boundary with source-layer authority and its application to adopters under **Chapter Twenty-Two** (*Internal Hierarchy for Adopters*) — lives in the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) cluster in Chapter Three (*Foundational Definitions*).
 
 If a genuine incompatibility remains after integrated reading under **§14.4.1** (*Integrated Reading*):
 - principles control over articles
 - articles control over definitions read as independent substantive glosses
 - canonical definitions continue to govern the meaning of the terms used at each step in this order
 
-This hierarchy is an interpretive rule of last resort. It applies only to a genuine incompatibility that survives integrated reading under **§14.4.1** (*Integrated Reading*), and it does not let one layer stand in for another under ordinary operation. The limits in **[§14.3 Ambiguity Resolution](#143-ambiguity-resolution)** and **§14.4.1** (*Integrated Reading*) continue to apply. They bar [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness), and they bar contraction of **Chapter Four** rights outside expressly permitted **Chapter Two** interaction rules.
+This hierarchy is an interpretive rule of last resort. It applies only to a genuine incompatibility that survives integrated reading under **§14.4.1** (*Integrated Reading*), and it does not let one layer stand in for another under ordinary operation. The limits in **[§14.3 Ambiguity Resolution](#143-ambiguity-resolution)** and **§14.4.1** (*Integrated Reading*) continue to apply. They bar [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness), and they bar contraction of **Chapter Four** (*Foundational Rights*) rights outside expressly permitted **Chapter Two** (*Values and Principles*) interaction rules.
 
 <a id="1443-incorporation-layer"></a>
 ##### 14.4.3 Incorporation Layer
 
-After the constitutional reading under **§14.4.1** (*Integrated Reading*) and **§14.4.2** (*Last-Resort Internal Hierarchy*), apply the **designated obligations** in adopted implementation text — the named how-to duties the adoption actually brought into force. Apply them only inside **valid adoption and incorporation scope** under **[Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge)** (who holds the official records, which edition is pinned, and how adoption is framed).
+After the constitutional reading under **§14.4.1** (*Integrated Reading*) and **§14.4.2** (*Last-Resort Internal Hierarchy*), apply the **designated obligations** in adopted implementation text — the named how-to duties the adoption actually brought into force. Apply them only inside **valid adoption and incorporation scope** under **[Chapter Twenty-Three Incorporation](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge)** (who holds the official records, which edition is pinned, and how adoption is framed).
 
 The rules below choose among incorporated texts by [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect), the same standard the **ambiguity** rule in **[§14.3 Ambiguity Resolution](#143-ambiguity-resolution)** uses. They never choose by [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness).
 
@@ -420,11 +420,11 @@ The rules below choose among incorporated texts by [Fullest Protective Effect](d
   - It is **not** [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness).
 - **Clearly adopted baseline:** Where **edition identifiers or custody records** for incorporated artifacts are missing, contradictory, or materially unreliable:
   - the **clearly adopted baseline** with the [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs until validity is restored under **Chapters Twenty and Twenty-One**;
-  - **Clearly adopted baseline** means the **adoption-traceable** incorporated edition or **baseline** the adoption chain **clearly supports** when records are unreliable (custody discipline and **anti-drift** under [Chapter Twenty-Three](core_23.000_incorporation.md));
+  - **Clearly adopted baseline** means the **adoption-traceable** incorporated edition or **baseline** the adoption chain **clearly supports** when records are unreliable (custody discipline and **anti-drift** under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md));
   - this is **not** substantive constitutional ambiguity resolution by [Abstract Strictness](definitions/interpretation_and_compliance.md#defi-i1-abstract-strictness).
 - **Cross-file Fullest Protective Effect:** Where two or more adopted implementation files set different standards for the same meaningfully scoped risk, the clearly adopted rule with the [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) controls, consistent with the two rules above.
   - Source-layer status remains under the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy).
-  - Custody, editions, and adoption framing remain under **[Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge)**.
+  - Custody, editions, and adoption framing remain under **[Chapter Twenty-Three Incorporation](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge)**.
   - The same rule applies when a cited profile and a cited implementation label seem to conflict for that risk.
 
 <a id="1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations"></a>
@@ -444,7 +444,7 @@ This subsection explains what happens when **more than one incorporated implemen
 - **Parts of one cluster:** You cannot comply with a single operational cluster in incorporated joint-structure text by meeting only part of it.
 - **Dependent cluster definitions:** Definitions in a Dependent cluster must be met together. See **[Chapter Three §4.1 Joint Invocation and Satisfaction](core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction)**.
 
-**When this subsection applies.** Within the valid scope of adoption and incorporation under **[Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge)**, these rules apply in either case:
+**When this subsection applies.** Within the valid scope of adoption and incorporation under **[Chapter Twenty-Three Incorporation](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge)**, these rules apply in either case:
 
 1. **The same facts call for more than one file:** The applicable files may concern systems, institutions, forums, or joint structure. The adoption scope and the files' topic routing determine which files apply to the facts. You cannot simply choose the file that is easiest to satisfy.
 2. **The adoption document brings the joint-structure set into force:** It applies designated joint-structure implementation text to the adopter: the **CJS** folder and any other joint-structure files listed in the adoption chain.
@@ -456,7 +456,7 @@ This subsection explains what happens when **more than one incorporated implemen
   - **CJS** first (including that layer's domain-specific joint rules and topic ownership via its routing);
   - then **CS** (system classification and stewardship scale);
   - then **CI** (institutional governance and assurance);
-  - then **CF** (Chapter Fifteen forum-family doctrine);
+  - then **CF** (Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum-family doctrine);
 - within that order, read only what the topic routing for the facts requires;
 - editors and auditors use **[CJS-0.105 §1](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*)** for the authoritative row table;
 - combined satisfaction and the cross-file Fullest Protective Effect rule still apply as stated in this subsection and **§14.4.3** (*Incorporation Layer*).

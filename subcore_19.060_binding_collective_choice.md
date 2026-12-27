@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-F**. Until 2026-11-22 its text was part of Chapter Twenty-Seven §6.2 (*Records, Gates, and Method Neutrality*) and §6.3 (*Decision-Resolution Requirements for Binding Stakeholder Choice*).
 >
 > **Upstream:** [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-> **Downstream:** the Chapter Three definitions under [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice); [CI-4.205 §1 Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-1-stakeholder-oversight-notification-and-binding-governance-pathway-integrity) for institutional publication, and [CI-6.205 §6 System and Institutional Charter Contents, Review, and Formation Template](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) for the Charter Pointer field.
+> **Downstream:** the Chapter Three (*Foundational Definitions*) definitions under [Def.P2 Binding Stakeholder Choice](definitions/collective_choice_and_association.md#defp2-binding-stakeholder-choice); [CI-4.205 §1 Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-1-stakeholder-oversight-notification-and-binding-governance-pathway-integrity) for institutional publication, and [CI-6.205 §6 System and Institutional Charter Contents, Review, and Formation Template](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) for the Charter Pointer field.
 
 </details>
 
@@ -32,7 +32,7 @@ Subcore 19-F is the constitutional owner of the **full rules for binding collect
 
 <br>
 
-*In plain terms: Chapter Nineteen says a binding vote must have clear rules, checkable results, and a fair process. This file gives the exact lists and steps.*
+*In plain terms: Chapter Nineteen (Governance and Legitimacy) says a binding vote must have clear rules, checkable results, and a fair process. This file gives the exact lists and steps.*
 
 **Purpose:** Subcore 19-F provides the detailed records, binding-effect gates, method-neutrality rules, and decision-resolution standards for binding collective choice.
 
@@ -94,7 +94,7 @@ This section sets out the official record, gate, and method-neutrality requireme
     They should identify the method for recording assent before the decision event where feasible.
   - **Voting areas:** Where a vote is counted by area, the area lines are set by a published rule before the vote is called. The Electoral Office draws them under [Subcore 7-A §5 Running and Counting Votes](subcore_07.010_electoral_office.md#5-running-and-counting-votes); no candidate, party, assembly, or executive that competes in the vote draws them.
 - **Checks and gates:**
-  - **Integrity and verifiability requirement:** Outcome records must support independent verification proportionate to impact. Material integrity defects must trigger review under Chapter Four and owner-layer procedures. Those defects include:
+  - **Integrity and verifiability requirement:** Outcome records must support independent verification proportionate to impact. Material integrity defects must trigger review under Chapter Four (*Foundational Rights*) and owner-layer procedures. Those defects include:
     - eligibility;
     - custody;
     - tally; and
@@ -130,7 +130,7 @@ This section sets out the official record, gate, and method-neutrality requireme
 
 *In plain terms: serious collective decisions need a real process: hear affected parties first, publish how weighting works, handle rights conflicts openly, treat emergencies as narrow and temporary, and leave the door open when reality diverges from the plan.*
 
-Where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain, the process must comply with the following Chapter Three definitions (operative specification and O/M/A/C decomposition reside there):
+Where material disagreement requires a **binding stakeholder choice** within an already-authorized system, institution, or bounded decision domain, the process must comply with the following Chapter Three (*Foundational Definitions*) definitions (operative specification and O/M/A/C decomposition reside there):
 
 - **Structured sequence, local deliberation first, plural evaluation, reopening:** [Binding Stakeholder Choice — Decision-Resolution Requirements](definitions/collective_choice_and_association.md#binding-collective-choice-decision-resolution-process).
 - **Stakeholder representation and weight limits:** [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice) (also cross-referenced from [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility)).
@@ -168,7 +168,7 @@ A governing System Charter or Institutional Charter points to the rules of [§4 
 
 - **What it states:** a governing [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) states operated scope.
 - **What it points to** ([Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state), item 8): where Def.P2 admission scope applies, it must **point to** the published process rules that satisfy [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice).
-- **What stays here:** the System Charter or Institutional Charter does not carry the decision sequence, weighting model, or rights-collision record; they stay in this file and in the Chapter Three definitions it names.
+- **What stays here:** the System Charter or Institutional Charter does not carry the decision sequence, weighting model, or rights-collision record; they stay in this file and in the Chapter Three (*Foundational Definitions*) definitions it names.
 - **The pointer field:** the [Charter Pointer](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) is required by [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*) field 9.
 
 <a id="6-related-rules-elsewhere"></a>

@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **capture and resistance**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **capture and resistance**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -111,7 +111,7 @@ This file is the constitutional owner of definitions on **capture and resistance
     - disagreement with this Constitution or with authority acting under it;
     - peaceful, lawful advocacy to amend this Constitution or to change who holds authority;
     - dissent, peaceful protest, and civil disobedience protected by **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*); and
-    - [Necessity](harm_and_proportionality.md#defa-i6-necessity)-bounded emergency measures justified under **Chapter Two** and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*).
+    - [Necessity](harm_and_proportionality.md#defa-i6-necessity)-bounded emergency measures justified under **Chapter Two** (*Values and Principles*) and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*).
 <a id="subversion-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — checks whether constitutional process and remedies stay usable and answerable.

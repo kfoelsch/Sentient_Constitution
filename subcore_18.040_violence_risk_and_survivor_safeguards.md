@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 18-D** under [Chapter Eighteen](core_18.000_enforcement.md#chapter-eighteen-enforcement) — binding constitutional safeguards for any sentient seeking protection from violence, at credible risk of violence, or surviving violence, including domestic abuse, stalking, targeted threats, violent crime, trafficking, and retaliation. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 18-D** under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) — binding constitutional safeguards for any sentient seeking protection from violence, at credible risk of violence, or surviving violence, including domestic abuse, stalking, targeted threats, violent crime, trafficking, and retaliation. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Upstream:** [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
 > **Downstream:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversity, disability justice, and trauma-informed participation*).
@@ -77,7 +77,7 @@ Standard enforcement and Standing Record rules assume two parties who can safely
 **Grounded in:**
 
 - Preamble: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) (**Flourishing** and **Continuity**).
-- Chapter Two principles: [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy).
+- Chapter Two (*Values and Principles*) principles: [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy).
 - Chapter Four Articles:
   - **Article III-A** (*Survival*);
   - **Article VII-A** (*Self-Ownership of Body*); and

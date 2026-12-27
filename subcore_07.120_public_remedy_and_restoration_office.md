@@ -35,7 +35,7 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 **Role:** Where it sits:
 
 - **Administers and verifies delivery, never adjudicates:**
-  - **What forums decide:** independent Chapter Sixteen forums decide every verified violation finding, impose every standing lock, order every remedy, and decide whether a lock is narrowed or lifted.
+  - **What forums decide:** independent Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums decide every verified violation finding, impose every standing lock, order every remedy, and decide whether a lock is narrowed or lifted.
   - **What this office does:** it carries out the administrative follow-through after an order and prepares verified completion files for the deciding forum.
 - **Kept apart from coercive enforcement:** it has no police, detention, seizure, or coercive-compliance powers. When a liable party refuses or evades an ordered remedy, this office refers the documented default to the supervising forum and [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) authorities.
 - **Baseline and fallback, never a single-office monopoly:** [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) bars dependence on one fragile office. This office coordinates with and backs up domain-specific remedy systems (dependent care, environmental, benefits, survivor support, and sector systems) rather than replacing them.
@@ -104,7 +104,7 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
     - [Participation](definitions/apex_participation_leg.md#participation): both harmed sentients seeking delivery and locked sentients seeking reassessment have an accessible, non-hostile administrative route;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): remedy disbursement and reassessment intake run on published clocks so delay cannot nullify redress;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because real repair heals harm and real restoration keeps accountability revisable across time;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
@@ -263,7 +263,7 @@ To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.0
 
 The office works with these bodies as follows:
 
-- **Chapter Sixteen forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
+- **Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums:** forums issue remedy and lock orders and decide every restoration petition. This office administers post-order delivery and supplies neutral completion-verification files without directing forum outcomes.
 - **Enforcement and safety data:**
   - **Enforcement bodies:** the enforcement body named in the binding order under [Chapter Eighteen §4.2 Naming Who Acts](core_18.000_enforcement.md#42-naming-who-acts) handles protective and coercive compliance. This office refers verified defaults to it and shares no budget or decision-makers with it.
   - **The Public Safety Office:** this office may use the published safety statistics of [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), such as whether a kind of harm recurs. That office carries out no binding orders, and the default in [Subcore 4-B §5.5 Sharing between Public Institutions](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) applies between them.

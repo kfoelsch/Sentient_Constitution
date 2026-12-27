@@ -166,7 +166,7 @@ The office produces and publishes its statistics under these rules:
 The office maintains and publishes a constitutional measurement program. It measures actual conditions and outcomes, not merely whether a policy or institution claims to comply. It:
 
 - **What it measures:**
-  - **Maps the Constitution to evidence:** for each measure, identifies the relevant [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) category and subcategory, its Chapter Three measurement-family home, and the Chapter Two principle or principles it informs.
+  - **Maps the Constitution to evidence:** for each measure, identifies the relevant [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) category and subcategory, its Chapter Three (*Foundational Definitions*) measurement-family home, and the Chapter Two (*Values and Principles*) principle or principles it informs.
       - **The connection:** it explains the connection between the evidence and the outcome the principle seeks.
   - **Covers the full framework:** addresses Flourishing, Continuity, Participation, Oversight, Accountability, Timeliness, and Constitutional Performance. It states which outcomes are not yet measured or cannot reliably be measured, and why. Material stake guides the depth and priority of measurement.
   - **Traces the results:** publishes the indicator or other evidence, source, population and period covered, method, uncertainty, and limitations alongside each mapping.

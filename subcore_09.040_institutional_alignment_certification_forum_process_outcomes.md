@@ -86,7 +86,7 @@ Subcore 9-B sets what an institution is evaluated on. The institution has every 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients can trust a certified institution;
     - [Continuity](core_00.000_preamble.md#continuity): independent review keeps captured institutions from holding shared power;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
@@ -139,7 +139,7 @@ This section is **Phase III, Review** for an Institution.
 
 An institutional certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), and this subsection is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. The seat placements in full are in [Subcore 9-C §3 Four Seats in an Institutional Certification](subcore_09.030_institutional_certification_seats_sequence_readiness.md#3-four-seats-in-an-institutional-certification). Its guarantees are:
 
-- **Four seats, no relaxation:** each certification pass carries all four seats that [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) requires, and this file neither adds a seat nor loosens any Chapter Six rule.
+- **Four seats, no relaxation:** each certification pass carries all four seats that [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) requires, and this file neither adds a seat nor loosens any Chapter Six (*Functional Independence and Separation of Duties*) rule.
 - **Independent verifying authority:** the Institution may not choose, appoint, fund through a channel it controls, or remove its own verifying authority, and no one who works for it, is owned by it, or answers to it may hold that seat.
 - **Record and contest seats outside its control:** the record seat and the contest seat sit outside the Institution's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line). A seat placement inside it is invalid whatever the map says, the work routes to the independent route the Charter Role Map names, and the defective placement is itself a finding.
 - **Merged hosting unchanged:** [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) applies unchanged.
@@ -153,7 +153,7 @@ An institutional certification is a [Materially Binding Act](definitions/governa
 The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) apply, with the changes set out in full in [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence). Its guarantees are:
 
 - **Who leads and who is a party:**
-  - **Integrity leads:** an Integrity Forum leads each certification pass, unless Chapter Fifteen assigns a different lawful lead for the primary stake, and the lead forum never holds the record seat on the same act.
+  - **Integrity leads:** an Integrity Forum leads each certification pass, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lawful lead for the primary stake, and the lead forum never holds the record seat on the same act.
   - **The Institution is always a party:** it is a necessary party to its own certification, and Institutional Forums hold component authority over its mandate, scope, class, duties, and its Rights Floor conduct.
 - **Systems and voices:**
   - **Systems are referred, not decided:** a component question that belongs to one System is decided in that System's own certification pass, never in the Institution's.

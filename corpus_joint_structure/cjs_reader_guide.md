@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This entire file is **reader guidance only**. It is not binding incorporated implementation text. It does not add, remove, or narrow duties under [Chapter Twenty-Three](../core_23.000_incorporation.md). Binding homes remain **CJS-0.110 §0** (*Purpose, Role, and Scope*), **CJS-0.110 §1**, **CJS-0.110 §3**, **CJS-3.140 §13**–**CJS-3.140 §14**, **CJS-23.110**, and [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
+> This entire file is **reader guidance only**. It is not binding incorporated implementation text. It does not add, remove, or narrow duties under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). Binding homes remain **CJS-0.110 §0** (*Purpose, Role, and Scope*), **CJS-0.110 §1**, **CJS-0.110 §3**, **CJS-3.140 §13**–**CJS-3.140 §14**, **CJS-23.110**, and [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23).
 >
 > The [Joint structure landing page](../corpus_joint_structure.md) remains the layer landing. This file is the human how-to-read annex — not a second front door.
 
@@ -55,8 +55,8 @@ Labels tell you which book and which shelf. Constitutional dictionary entries (*
 | **Preamble** | **Preamble §2 Measurements Overview** | Foundational requirements that open the Constitution |
 | **Constitutional Tetrad** | **Participation**, **Oversight**, **Accountability**, **Timeliness** | The four scaling principles in the Preamble |
 | **Two Constitutional Aims** | **Flourishing**, **Continuity** | The two aims in the Preamble |
-| **Article** (Chapter Four) | **Article XX** (*Comprehensibility and Complexity Stewardship*), **Article XXV-C** (*Non-Statelessness*) | Rights articles in Chapter Four |
-| **Def** (Chapter Three definitions) | **Trust**, **Oversight**, **Def.O1**, **Def.C4** | Dictionary terms and clusters in Chapter Three |
+| **Article** (Chapter Four (*Foundational Rights*)) | **Article XX** (*Comprehensibility and Complexity Stewardship*), **Article XXV-C** (*Non-Statelessness*) | Rights articles in Chapter Four (*Foundational Rights*) |
+| **Def** (Chapter Three (*Foundational Definitions*) definitions) | **Trust**, **Oversight**, **Def.O1**, **Def.C4** | Dictionary terms and clusters in Chapter Three (*Foundational Definitions*) |
 
 **Corpus references**
 

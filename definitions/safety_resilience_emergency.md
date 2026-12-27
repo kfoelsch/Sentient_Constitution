@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **safety resilience emergency**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **safety resilience emergency**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -54,7 +54,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Depends on:**
     - [Freeze](accountability_and_redress.md#defa-s112-freeze)
     - [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold)
-  - The grounds for interim protection, the review, and the coordination of simultaneous orders are stated in [Chapter Sixteen Interim Protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection); its use in a certification pass is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
+  - The grounds for interim protection, the review, and the coordination of simultaneous orders are stated in [Chapter Sixteen Interim Protection](../core_16.000_forum_families_escalation_timeliness_support.md#interim-protection); its use in a certification pass is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="interim-protection-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -102,7 +102,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Depends on:**
     - [Freeze](accountability_and_redress.md#defa-s112-freeze)
     - [Reliance Limits](reopening_and_review.md#defc-i37-reliance-limits)
-  - The rule is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Subcore 8-D §3.2.3 Urgent Protection](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="urgent-protection-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -194,7 +194,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
       - continuity, preservation, restoration, or temporary protection of the lawful conditions under which governing authority is authorized, reauthorized, challenged, or kept from capture; and
       - preservation of the possibility of lawful [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice).
     - **Rule:** This emergency path preserves lawful authorization and keeps constitutional choice possible. It does not create, substitute for, amend, or durably restructure governing authority.
-    - **Not a defense:** an emergency label does not excuse bypassing Foundational Constitutional Choice, evading Chapter Twenty-Two validity procedures, or normalizing emergency authority after the predicate fails.
+    - **Not a defense:** an emergency label does not excuse bypassing Foundational Constitutional Choice, evading Chapter Twenty-Two (*Expansion and Supremacy*) validity procedures, or normalizing emergency authority after the predicate fails.
   - **Out of scope:**
     - ordinary stakeholder-process expedience; or
     - [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) —
@@ -212,7 +212,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
     - **Creating or entrenching authority:** creating, substituting for, amending, or durably restructuring constitutional authority under an emergency label, or using emergency continuity, temporary stewardship, compromised-channel exclusion, crisis delegation, or subversion response to entrench new governing authority;
-    - **Bypassing authorization:** bypassing [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) or evading Chapter Twenty-Two validity procedures; or
+    - **Bypassing authorization:** bypassing [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice) or evading Chapter Twenty-Two (*Expansion and Supremacy*) validity procedures; or
     - **Normalizing emergency power:** continuing emergency constitutional power after the emergency predicate fails.
 
 ---
@@ -273,7 +273,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - preserve [Contestability](accountability_and_redress.md#defa-s17-contestability) and retrospective [Auditability](transparency_and_audit.md#defo11-auditability);
     - treat force-majeure claims under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure);
     - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
-    - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Nineteen owner requirements; and
+    - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Nineteen (*Governance and Legitimacy*) owner requirements; and
     - owner-layer governance implementation appears in designated implementation text and must not narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="emergency-and-contingency-constitutional-c"></a>
 - **What must hold**
@@ -745,7 +745,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 <a id="reversibility-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** proceeding without feasible reversibility or containment where required by:
-    - Chapter Two;
+    - Chapter Two (*Values and Principles*);
     - applicable rights; or
     - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) —
     especially where [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm) or [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure) is reasonably in play —

@@ -29,7 +29,7 @@ Subcore 17-A is the constitutional owner of the **standard detail of taxation**:
 
 <br>
 
-*In plain terms: Chapter Seventeen says that only an assembly may set a tax. This file says what a fair, simple tax must look like, which tax designs are good and which are barred, how taxes are collected and enforced, and what anyone who owes tax may rely on.*
+*In plain terms: Chapter Seventeen (Assemblies) says that only an assembly may set a tax. This file says what a fair, simple tax must look like, which tax designs are good and which are barred, how taxes are collected and enforced, and what anyone who owes tax may rely on.*
 
 **Purpose:** Subcore 17-A says how the power to tax is used, so that every tax is fair, readable, and contestable.
 
@@ -130,7 +130,7 @@ Every tax, and every change to a tax, must pass these tests. The assembly states
 
 *In plain terms: tax harm first, then unearned gains from what everyone shares, then income by ability to pay, and only last the work and trade that keep the economy running.*
 
-An assembly raises revenue from the sources below in the order given. Before it relies on a lower group, it states in its Act Record how far it has used each higher group, and why a higher source is left untaxed or priced below its cost. The order follows the principles of Chapter Two:
+An assembly raises revenue from the sources below in the order given. Before it relies on a lower group, it states in its Act Record how far it has used each higher group, and why a higher source is left untaxed or priced below its cost. The order follows the principles of Chapter Two (*Values and Principles*):
 
 - **Harm and costs on others:**
   - **First: harm to the living world** ([Chapter Two §4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), the [Continuity](core_00.000_preamble.md#continuity) aim, and [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*)):
@@ -446,7 +446,7 @@ The revenue office answers non-compliance with the lightest step that will work,
 - **Inform and assist:** reminders, clear notices, and help to correct.
 - **Correct:** an amended assessment with interest and no penalty, for an honest mistake corrected when found.
 - **Penalize:** a civil penalty, from a published schedule, for carelessness or for deliberate non-compliance.
-- **Prosecute:** referral for prosecution only for deliberate fraud or concealment, under [Chapter Eighteen](core_18.000_enforcement.md#chapter-eighteen-enforcement) and the forums.
+- **Prosecute:** referral for prosecution only for deliberate fraud or concealment, under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and the forums.
 
 <a id="72-penalties-and-interest"></a>
 
@@ -493,12 +493,12 @@ Collection is limited by these rules:
 
 #### 7.5 Separate Seats
 
-The work of taxation is split under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):
+The work of taxation is split under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):
 
 - the assembly sets the rules;
 - the revenue office, which is the [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), assesses and collects;
 - a **taxpayer advocate**, independent of the revenue office, helps taxpayers with problems the office has not resolved and reports each year to the assembly on the most serious ones; and
-- appeals go to a forum under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), never to the official who made the assessment.
+- appeals go to a forum under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), never to the official who made the assessment.
 
 <a id="8-making-and-changing-tax-rules"></a>
 

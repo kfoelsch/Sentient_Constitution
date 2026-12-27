@@ -133,7 +133,7 @@ The office's duties rest on these provisions.
     - [Oversight](definitions/apex_oversight_leg.md#oversight): harm is counted outside the bodies that cause it;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient can report a danger and see what the numbers show;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because harm is seen while it can still be prevented, and [Flourishing](core_00.000_preamble.md#flourishing), because a claimed danger is tested against what actually happens before it is used to restrict anyone;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:

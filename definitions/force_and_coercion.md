@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **force and coercion**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **force and coercion**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -31,7 +31,7 @@ This file is the constitutional owner of definitions on **force and coercion** u
 - Constitutional frame: **Accountability** leg; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Cross-leg note: integrative with **Continuity** where irreversible harm is implicated.
 - Continuity disambiguation: Distinguish constitutional **Continuity** aim from operational force protocols.
-- Chapter Two basis: Chapter Two §14.1, §17.1, §19.1, §15 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §17.1, §19.1, §15 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
   - [Necessity](harm_and_proportionality.md#defa-i6-necessity),
@@ -382,7 +382,7 @@ See **Anti-Segmentation Principle**.
 - **What must hold**
   - **Primary failure:** A state, operator, or comparable actor imposes irreversible deprivation of life as a justice measure — non-compliant without exception under revised **Article XXIX-B** (*Restriction Floors*).
   - **Secondary failure:**
-    - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Fourteen designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
+    - routing the prohibited measure through Subcore 10-D impact assignment, Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation, emergency framing, Adoption Transition or re-baselining governance, or adopter-document custody to reintroduce it;
     - using lasting but reversible containment under **Article XXIX-B** (*Restriction Floors*) as a stepping-stone or justification for the prohibited measure; or
     - re-labeling an involuntarily-imposed outcome as "voluntary discontinuation" to route into **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*).
   - **Tertiary failure:** Substrate-class narrowings on taxonomy grounds alone ([Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)).

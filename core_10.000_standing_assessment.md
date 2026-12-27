@@ -10,7 +10,7 @@
 
 <br>
 
-Chapter Ten is the constitutional owner of **standing assessment**: verified event records, contribution and violation measurement, and integration of those violation findings for the next decision.
+Chapter Ten (*Standing Assessment*) is the constitutional owner of **standing assessment**: verified event records, contribution and violation measurement, and integration of those violation findings for the next decision.
 
 ### 1. Purpose, Role, and Scope
 

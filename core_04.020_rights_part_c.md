@@ -7,7 +7,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part C position in Chapter Four</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part C position in Chapter Four (*Foundational Rights*)</span></strong></summary>
 
 > **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part C** presents **Articles XI–XVI** in that order.
 
@@ -47,7 +47,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** systems and institutions must answer for discrimination, coercion, and extraction that harms sentients.
 - **Timeliness:** in remedy when those floors are contested.
 
-**Role:** Part C is the third of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part C is the third of the seven parts of Chapter Four (*Foundational Rights*). It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part C covers Articles XI through XVI:
 
@@ -117,7 +117,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
@@ -184,15 +184,15 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
 - **Freedom of conscience, religion, and comparable worldview:** All sentients have the right to:
   - hold, change, or abstain from religious or non-religious beliefs and worldviews;
   - manifest religion or belief in worship, observance, practice, and teaching, alone or in community;
-  - form and join communities organized for those purposes, consistent with **Chapter Two** and the rights of others.
+  - form and join communities organized for those purposes, consistent with **Chapter Two** (*Values and Principles*) and the rights of others.
   
   The right is protected against discrimination based on protected characteristics and their proxies governed by **Chapter Three** (**Protected Characteristics**), including religion, comparable worldview, and materially equivalent proxies for them.
-  - Limitations must satisfy **Necessity**, **Proportionality**, and other **Chapter Two** constraints.
+  - Limitations must satisfy **Necessity**, **Proportionality**, and other **Chapter Two** (*Values and Principles*) constraints.
   - Limitations must not treat any religion or comparable worldview as inferior in standing.
-  - Where cooperative norms apply, exercise of this right must align with **Chapter Three** Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XII-B** (*Non-Imposition and Consent in Association*).
+  - Where cooperative norms apply, exercise of this right must align with **Chapter Three** (*Foundational Definitions*) Independent Definitions (**Non-Imposition (Cooperative Interaction)**) and **Article XII-B** (*Non-Imposition and Consent in Association*).
   
   Reasonable accommodation of conscientious commitments may be required where neutral rules materially burden the exercise of this right.
-  - Apply accommodation only where specified by applicable documents and where doing so remains consistent with **Chapter Three** Independent Definitions (**Substantive Fairness**) and **Article VI-C** (*Nondiscrimination*).
+  - Apply accommodation only where specified by applicable documents and where doing so remains consistent with **Chapter Three** (*Foundational Definitions*) Independent Definitions (**Substantive Fairness**) and **Article VI-C** (*Nondiscrimination*).
   - Accommodation does not exempt compliance with the rights of others, or with non-negotiable safety or ecological constraints.
 
 #### Article XI-B: Ordinary Expression
@@ -200,7 +200,7 @@ This Article sets out the freedom of conscience, religion, and comparable worldv
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
@@ -232,7 +232,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 
 - **Expression floor:** All sentients hold the right to form, hold, and communicate views — political, philosophical, artistic, scientific, religious, and worldview — substrate-agnostically. Sexual, violent, and disturbing expression is covered too, as [hard content](definitions/agency_consent_expression.md#defp43-hard-content), under **Article XI-C** (*Hard Content*).
   - The floor covers speech, writing, publication, creative works, symbolic and embodied expression, and participation in the information environment consistent with **Article XXII** (*Info-Sphere Integrity*) info-sphere / epistemic-integrity protections and **Article XVIII-A** (*Auditability and Observable Evidence*) auditability where observable evidence is implicated.
-  - Substrate-class exclusion from this floor is non-compliant under the Chapter Three definition of [*Sentience Non-Exclusion*](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - Substrate-class exclusion from this floor is non-compliant under the Chapter Three (*Foundational Definitions*) definition of [*Sentience Non-Exclusion*](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
 **Limits on expression:**
 
@@ -279,7 +279,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
   - **Article XI-E** (*Press and Journalistic Activity*); and
   - **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*).
 
-  Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Three](core_23.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
+  Licensing, accreditation, broadcast and platform rules, moderation procedures, and rules for gathering in shared digital spaces are worked out under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md). Those implementation details cannot cut back the floors stated there.
 - **Conflicts with other Articles:** This floor may conflict with:
   - cooperation and consent — **Article XII-B** (*Non-Imposition and Consent in Association*);
   - stakeholder participation — **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*);
@@ -294,7 +294,7 @@ This Article sets out the expression floor and the limitation, anti-chilling, an
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) and
   - [§7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line).
 - Read with: [**Article XI-B** (*Ordinary Expression*)](#article-xi-b-ordinary-expression), whose floor and disciplines this Article applies; Chapter Three *Hard Content* and *Consent, Sexual*; **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*); [Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
@@ -319,8 +319,8 @@ This Article sets out when sexual, violent, and disturbing expression is protect
 
 - **Hard content is still expression:** Three kinds of content — together, [hard content](definitions/agency_consent_expression.md#defp43-hard-content) — stay inside the expression floor when communicated as expression among sentients with capacity, within the consent and harm limits in *Consent and harm limits on hard content* below. For each, depicting or discussing something is not the same as doing it: the expression is protected, and the rules on the underlying conduct still apply.
   - **Sexual or intimate expression:** protected as expression. Sexual contact, sexual services, recording or exposure of sentients, and exploitation remain governed by [Consent, Sexual](definitions/agency_consent_expression.md#defp-s13-consent-sexual), **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*), and **Article VII-A** (*Self-Ownership of Body*).
-  - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), and [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying).
-  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), and developing sentients are protected under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
+  - **Violent expression:** depiction, discussion, reportage, or art about violence is protected as expression. Violent or harassing *conduct* remains governed by **Chapter Three** (*Foundational Definitions*) [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), and [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying).
+  - **Expression that risks severe psychological harm:** content that foreseeably risks severe psychological harm to those who receive it is protected as expression. The risk is assessed under **Chapter Three** (*Foundational Definitions*) [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), and developing sentients are protected under **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*).
 - **Consent and harm limits on hard content:** Hard content keeps the protection above only within these limits.
   - **Consent of those depicted:** Hard content that depicts or identifies a real sentient is protected only when it is made and shared with that sentient's consent. Shared beyond what that sentient agreed to, it loses hard-content protection.
     - **Sexual or intimate depictions:** there is no exception. Consent is read under [Consent, Sexual](definitions/agency_consent_expression.md#defp-s13-consent-sexual) and **Article IX-A** (*Self-Ownership of Likeness and Reputation*).
@@ -354,7 +354,7 @@ This Article sets out when sexual, violent, and disturbing expression is protect
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
@@ -425,7 +425,7 @@ This Article is the mirror of **Article XI-B** (*Ordinary Expression*). It sets 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity).
 - Downstream:
   - **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) publication and reporting;
   - **Article XXII** (*Info-Sphere Integrity*) info-sphere / epistemic integrity; and
@@ -468,14 +468,14 @@ This Article sets out heightened protection for journalistic activity and the cr
 - **Institutional formation:** The right to form and run institutions and enterprises, and the authority gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
 - **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
-- **Chapter Three definitions:** [Constitutional Community](definitions/community_and_fairness.md#defp-i2-constitutional-community), [Non-Imposition (Cooperative Interaction)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction), and [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice) are defined in Chapter Three; restorative responses to harm align with that cluster where applicable documents require them.
+- **Chapter Three (*Foundational Definitions*) definitions:** [Constitutional Community](definitions/community_and_fairness.md#defp-i2-constitutional-community), [Non-Imposition (Cooperative Interaction)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction), and [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice) are defined in Chapter Three (*Foundational Definitions*); restorative responses to harm align with that cluster where applicable documents require them.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
@@ -561,7 +561,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 - <a id="xi-d-what-dissent-includes"></a>**What dissent includes:** Dissent includes disagreeing with, criticizing, objecting to, organizing against, and campaigning to change any of these:
   - an institution, authority, operator, or steward;
   - a policy, decision, system, or forum ruling; or
-  - this Constitution itself — including by advocating amendment under **Chapter Twenty-One**.
+  - this Constitution itself — including by advocating amendment under **Chapter Twenty-One** (*Amendment and Ratification*).
 - <a id="xi-d-what-peaceful-protest-includes"></a>**What peaceful protest includes:** Peaceful protest includes:
   - demonstrations, marches, vigils, and sit-ins;
   - petitions and open letters;
@@ -606,7 +606,7 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
     - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Subcore 10-F** or **Article XXVIII** (*Standing and Participation Status*);
     - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
   - **Governance, certification, surveillance, and survival floors:**
-    - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Nineteen**;
+    - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Nineteen** (*Governance and Legitimacy*);
     - count against a system's alignment certification under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
     - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
     - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
@@ -655,10 +655,10 @@ This Article sets out the floors for non-imposition and consent in association:
   - equal standing or participation (**Article VI-C** (*Nondiscrimination*) where applicable);
   - meaningful agency.
   
-  This remains true even where the conduct does not take a classic coercive form — if persistence, power asymmetry, or lack of feasible avoidance or exit supplies assessment weight under **Chapter Three** (*Non-Imposition (Cooperative Interaction)*). Analysis aligns with **Harm** and **Materiality** in **Chapter Three** and **Chapter Two**.
+  This remains true even where the conduct does not take a classic coercive form — if persistence, power asymmetry, or lack of feasible avoidance or exit supplies assessment weight under **Chapter Three** (*Non-Imposition (Cooperative Interaction)*). Analysis aligns with **Harm** and **Materiality** in **Chapter Three** (*Foundational Definitions*) and **Chapter Two** (*Values and Principles*).
 - **Freedom of focus (cooperative contexts):** Sentients have reasonable protection against unreasonable capture of attention or sustained interruption directed at them in associational, institutional, or dependency relationships.
   - The protection covers contact channels and signaling systems those relationships control or materially shape.
-  - It applies where such capture or interruption materially impairs wellbeing, rest, education, or meaningful agency without **Necessity** and **Proportionality** under **Chapter Two** and **Chapter Three**.
+  - It applies where such capture or interruption materially impairs wellbeing, rest, education, or meaningful agency without **Necessity** and **Proportionality** under **Chapter Two** (*Values and Principles*) and **Chapter Three** (*Foundational Definitions*).
   - It does not excuse avoiding lawful notice, safety response, proportionate operational contact, or caregiving duties.
   - It scales to **Materiality**, dependency, and role.
 - **Informed consent in association:** All cooperative ventures — economic, social, or creative — must be entered into through informed and voluntary consent for the specific association.
@@ -675,7 +675,7 @@ This Article sets out the floors for non-imposition and consent in association:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
@@ -703,8 +703,8 @@ This Article sets out the floors for non-imposition and consent in association:
 This Article sets out where collective harm begins and how strictly that boundary applies:
 
 - **The boundary of collective harm:** Freedom of action is respected until it crosses verifiable material-harm thresholds.
-  - [Collective Harm Boundary](definitions/harm_and_proportionality.md#defa12-collective-harm-boundary) in **Chapter Three** supplies the definition.
-  - Offense, disagreement, or preference alone do not cross that boundary without a **Material Impact** pathway under **Chapter Three**.
+  - [Collective Harm Boundary](definitions/harm_and_proportionality.md#defa12-collective-harm-boundary) in **Chapter Three** (*Foundational Definitions*) supplies the definition.
+  - Offense, disagreement, or preference alone do not cross that boundary without a **Material Impact** pathway under **Chapter Three** (*Foundational Definitions*).
   - Thresholds include:
     - **Article I-A** (*Environmental Preconditions and Ecological Integrity*): pollution or ecological degradation of the environment;
     - **Article III-A** (*Survival*): destruction of another sentient's resources required for wellbeing;
@@ -718,8 +718,8 @@ This Article sets out where collective harm begins and how strictly that boundar
     - **Article VI-A** (*Dignity and Equal Moral Standing*), for dignity;
     - **Article VI-C** (*Nondiscrimination*), for non-discrimination and *Protected Characteristic Proxying and Unequal Impact*; and
     - **Article XII-B** (*Harassment and bullying*, *Non-imposition*, *Freedom of focus*).
-  - Degradation is evaluated against any of: dignity, safety, equal standing or participation, and meaningful agency, applying **Harm** and **Materiality** under **Chapter Three**.
-  - Formal-rule compliance, neutral-form policy, or absence of a single identifiable originating act does not defeat the threshold where cumulative effect, pattern, or designed conditions supply the material-impact pathway under **Chapter Three**.
+  - Degradation is evaluated against any of: dignity, safety, equal standing or participation, and meaningful agency, applying **Harm** and **Materiality** under **Chapter Three** (*Foundational Definitions*).
+  - Formal-rule compliance, neutral-form policy, or absence of a single identifiable originating act does not defeat the threshold where cumulative effect, pattern, or designed conditions supply the material-impact pathway under **Chapter Three** (*Foundational Definitions*).
 - **Strictness levels (dependency, exit cost, power asymmetry):** The hostile-environment threshold tightens as any of the following escalate:
   - dependency on the environment for survival, education, participation, or access to the floors of:
     - **Article III-A** (*Survival*);
@@ -743,7 +743,7 @@ This Article sets out where collective harm begins and how strictly that boundar
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation),
@@ -784,7 +784,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation).
@@ -794,7 +794,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Institutional Authority Standing Lock*; *Dissolution Reformation Lock*);
   - [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution); and
   - [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) (16.000 §4).
-- Downstream: [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation), and Chapter Five [§4 The Right to Form, and Five Narrow Limits](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits).
+- Downstream: [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation), and Chapter Five (*System and Institutional Charters*) [§4 The Right to Form, and Five Narrow Limits](core_05.000_charters.md#4-the-right-to-form-and-five-narrow-limits).
 </details>
 
 <details>
@@ -863,13 +863,13 @@ Every sentient has the right to form and run institutions and enterprises, which
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation),
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development), and
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
-- Read with: Chapter Three
+- Read with: Chapter Three (*Foundational Definitions*)
   - [*Assembly, collective organization, and institutional formation*](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation), including its
   - [creation-rights limits](definitions/collective_choice_and_association.md#creation-rights-limits);
   - [**Article III-C** (*Labor and Economic Floor*)](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) for worker organizing;
@@ -930,7 +930,7 @@ This Article sets out the right to form institutions and enterprises, the authen
     - A verified statement, call, or plan that others deserve harm, or discriminatory treatment forbidden under [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*), counts against the sentient as evidence of intent to harm. Whether it does is decided under [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line): the statement is judged on what it states, calls for, or does, whatever religious, political, or ideological label it carries.
     - Holding a belief, or belonging to a faith, party, or group, does not count against a sentient by itself, and a bare profession of good intent does not count in their favor.
     - The safeguards for statements are in [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity).
-  - The right does not extend to institutions or enterprises designed to do any of these, under the Chapter Three [creation-rights limits](definitions/collective_choice_and_association.md#creation-rights-limits):
+  - The right does not extend to institutions or enterprises designed to do any of these, under the Chapter Three (*Foundational Definitions*) [creation-rights limits](definitions/collective_choice_and_association.md#creation-rights-limits):
     - violate [Constitutional Constraints](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
     - undermine **Safety** or **Truth**, including by being formed to harm others, or to mislead them about purpose, control, or interests; or
     - concentrate power contrary to [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure).
@@ -981,7 +981,7 @@ This Article sets out the right to form institutions and enterprises, the authen
   - once what a created institution or enterprise does is material to others under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), these stakeholder rights apply to it:
     - **Article X-C** (*Stakeholder Role and Participation Rights*); and
     - **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*).
-- **Implementation:** Registration, [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) adoption, fiscal treatment, liability, securities regulation, and the dissolution route are left to implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation discipline.
+- **Implementation:** Registration, [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) adoption, fiscal treatment, liability, securities regulation, and the dissolution route are left to implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation discipline.
 
   No implementation text may be read to narrow this right beyond:
   - the three narrow gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*);
@@ -993,7 +993,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation), and
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
@@ -1049,7 +1049,7 @@ This Article sets out the right to form institutions and enterprises, the authen
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation), and
   - [§15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development).
@@ -1100,7 +1100,7 @@ Each may be required only where all of the following hold:
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Two governance layers:** [Governance](definitions/governance_architecture.md#defa-s43-governance) in **Chapter Three** covers:
+- **Two governance layers:** [Governance](definitions/governance_architecture.md#defa-s43-governance) in **Chapter Three** (*Foundational Definitions*) covers:
   - (1) the **Constitutional Contract Layer** — who may govern, by what legitimacy mechanism, and on what durable terms ([Foundational Constitutional Choice](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)); and
   - (2) **Stakeholder System Participation** — materially rights-affecting decisions within structures, rules, and processes already authorized for a specified system, institution, or bounded decision domain.
 - **This Article's scope:** the second layer — **[Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder)** identification and proportionate stakeholder-participation pathways for those affected by a domain's operation — is addressed by this Article, read with:
@@ -1113,7 +1113,7 @@ Each may be required only where all of the following hold:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 </details>
 
 <details>
@@ -1154,7 +1154,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [Chapter Two §20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) (2.050 §20), and
@@ -1253,7 +1253,7 @@ This Article sets out the scope of participation weighting, the constraints on i
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 </details>
 
 <details>
@@ -1286,7 +1286,7 @@ This Article sets out the floors for internal roles and due process:
     - real accountability;
     - skills that match the stakes;
     - a real say in important decisions.
-  - This rule applies together with *No token participation* in **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*) and *Meaningful Agency* (**Chapter Three**).
+  - This rule applies together with *No token participation* in **Article XIV-B** (*Weighted Participation and Anti-Token Constraints*) and *Meaningful Agency* (**Chapter Three** (*Foundational Definitions*)).
 - **Due-process requirements:** For materially impactful outcomes, the following protections must be preserved under [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness):
   - timely notice;
   - meaningful opportunity to be heard;
@@ -1307,7 +1307,7 @@ This Article sets out the floors for internal roles and due process:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
@@ -1336,7 +1336,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 - **Scope:**
   - **Who is covered:** The safeguards below apply to every [**covered body**](definitions/governance_architecture.md#defa-s41-covered-body), that is, every body that exercises decision, adjudicative, or interpretive authority over others, together with the bodies that seat and remove their members:
-    - every **forum** family under **Chapter Fifteen**;
+    - every **forum** family under **Chapter Fifteen** (*Standards, Routing, and Forum Cases*);
     - **Stakeholder System Participation** bodies under [Article XIV](#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*); and
     - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove their members.
   - **Outside influence:** [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*) protects the same bodies from outside pressure.
@@ -1356,7 +1356,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), including [§17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal).
 - Read with:
@@ -1420,7 +1420,7 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
   - [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4)(*Default Venue and Primary Stakes*) and [Chapter Fifteen §6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) (15.000 §6)(*Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture*);
   - [Article XXXI-C](core_04.060_rights_part_g.md#article-xxxi-c-constitutional-forum-independence-and-external-review) (*Constitutional Forum Independence and External Review*), its heightened application to **Constitutional** forums;
@@ -1453,7 +1453,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Read with:
   - [Article XXXI-D](core_04.060_rights_part_g.md#article-xxxi-d-removal-for-cause-and-non-entrenchment) (*Removal for Cause and Non-Entrenchment*), its heightened application to **Constitutional** forums;
   - [Article XXXII-A](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*Non-Entrenchment and Revisability*);
@@ -1487,7 +1487,7 @@ This sub-Article applies to the covered bodies named in [Article XV](#article-xv
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XV](#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*).
 - Downstream:
   - [Chapter Eighteen §4 Who Carries Out Binding Orders](core_18.000_enforcement.md#4-who-carries-out-binding-orders) (18.000 §4);
   - [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests) (2.040 §16.7);
@@ -1527,7 +1527,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 - **Conduct, not belief:** it is a promise about conduct in office, not a statement of belief, opinion, or identity.
 - **Wording:** the sentient may choose an affirmation free of any religious or belief content, and their own words for any added ceremony.
 - **To whom:** it pledges loyalty to this Constitution and the duties of the office or role only, never to a sentient, owner, party, faction, or government.
-- **No belief required:** it asks for no belief that this Constitution, or any policy, is right, and never bars criticizing this Constitution, dissenting, or proposing an amendment under [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).
+- **No belief required:** it asks for no belief that this Constitution, or any policy, is right, and never bars criticizing this Constitution, dissenting, or proposing an amendment under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).
 - **Declining:** a sentient who declines the oath declines the office or role, with no other penalty.
 - **Breaking it:** whether an officeholder or steward kept it is judged by their conduct, under the rules for that office or role, never by inquiry into their beliefs.
 
@@ -1555,7 +1555,7 @@ This sub-Article sets the oaths that tie every public office, and every steward 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§17.7 Disclosure and Recusal](core_02.050_governance_incentive_application.md#177-disclosure-and-recusal), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
@@ -1614,7 +1614,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with:
   - [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
@@ -1676,7 +1676,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 
 **Published rules for influence contact:** Covered bodies must publish rules for **influence contact**. The rules scale with material stake and must at least cover:
 
-- **Recording:** Each material influence contact is recorded: who made it, when, by what channel, about which matter, and a summary of what was asked or offered. The influence-contact record is kept by the [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), the seat independent of the member, panelist, or staff member contacted ([Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)). The body files each influence-contact record there and keeps its own copy.
+- **Recording:** Each material influence contact is recorded: who made it, when, by what channel, about which matter, and a summary of what was asked or offered. The influence-contact record is kept by the [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), the seat independent of the member, panelist, or staff member contacted ([Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)). The body files each influence-contact record there and keeps its own copy.
 - **Declarations:** An interested party that pays or is paid to make influence contact, that acts for another, that is an institution above a declaration threshold, or that is a major influencer declares its contacts to the Public Disclosure Office, which checks them against the bodies' records ([Subcore 7-I §4 What It Collects](subcore_07.090_public_disclosure_office.md#4-what-it-collects)). A sentient who speaks only for their own stake never declares.
 - **Disclosure and the open Forum Case Record:** Material contacts are **disclosed** in the matter record in time for other participants to respond. Evidence and argument stay on the open Forum Case Record: private contact may not supply evidence or argument that a decision relies on.
 - **Closing window:** no interested party may make influence contact on a matter in the seven-day **closing window** before it is decided, so that every contact can be published before the decision. A contact made in the closing window is recorded, a decision may not rely on it, and the Public Disclosure Office refers it as an integrity trigger ([Subcore 7-I §6 Reconciliation and Pattern Flags](subcore_07.090_public_disclosure_office.md#6-reconciliation-and-pattern-flags)).
@@ -1695,7 +1695,7 @@ This sub-Article sets out how **interested parties** may approach the sentients 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 - Read with:
   - [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity), for the gift register, threshold, and exceptions;
   - [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways), for post-service rules and clearance steps;
@@ -1737,7 +1737,7 @@ The rules below apply that floor where impartiality is most often doubted:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 - Read with: [Subcore 4-F §6 Gifts, Apparent Conflicts, and Funding Integrity](subcore_04.060_integrity_triggers_enforcement.md#6-gifts-apparent-conflicts-and-funding-integrity); [Chapter Thirteen §5.2](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) (13.000 §5.2)(*Remedy-System Durability*); [Chapter Fifteen §3.2.2](core_15.000_forum.md#322-incentives-and-non-substitution) (15.000 §3.2.2)(*Incentives and Non-Substitution*).
 </details>
 
@@ -1760,7 +1760,7 @@ This sub-Article applies to whoever funds, budgets for, or pays a covered body n
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture); parent [Article XVI](#article-xvi-influence-and-anti-corruption-safeguards) (*Influence and Anti-Corruption Safeguards*).
 - Read with:
   - [Article X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*);
   - [Article XIV-B](#article-xiv-b-weighted-participation-and-anti-token-constraints) (*Weighted Participation and Anti-Token Constraints*);

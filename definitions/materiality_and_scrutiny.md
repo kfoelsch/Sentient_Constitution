@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **materiality and scrutiny**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **materiality and scrutiny**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -57,7 +57,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - the figures for each tier, which [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) states —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-  - The tiers are stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three meaning only.
+  - The tiers are stated in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="materiality-tier-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -525,7 +525,7 @@ Implication can exist without misalignment. Misalignment always implies material
 | **Core Question** | Does it make decisions others must follow or treat as final that change what they can get or do? |
 | **Material When** | Takes an official act affecting survival essentials, education, safety, livelihood, rights, or standing (making it a [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act)), or excludes, disciplines, or removes a member in a way that materially affects any of those. |
 | **Not Material** | Voluntary aid, goods, or services that block no one's access; private-unit choices; non-binding drafts or invitations. |
-| **Owners** | **Article VI** (*Equal Basic Rights*); **Article X** (*Self-Determination, Agency, and Participation*); **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); Chapter Six |
+| **Owners** | **Article VI** (*Equal Basic Rights*); **Article X** (*Self-Determination, Agency, and Participation*); **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); Chapter Six (*Functional Independence and Separation of Duties*) |
 
 <a id="domain-specific-materiality-livelihood"></a>
 
@@ -876,7 +876,7 @@ Implication can exist without misalignment. Misalignment always implies material
 
 - Downstream:
   - **principles:** [material stake](../core_00.000_preamble.md#material-stake), which this definition scales;
-  - **where Chapter Two uses it** in its O/M/A/C widgets:
+  - **where Chapter Two (*Values and Principles*) uses it** in its O/M/A/C widgets:
     - [Chapter Two §4 Safety (Harm Constraint)](../core_02.000_values_principles.md#4-safety-harm-constraint);
     - [Chapter Two §5 Truth (Epistemic Integrity Constraint)](../core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
     - [Chapter Two §6 Trust and Trustworthiness (Coordination Integrity)](../core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity); and

@@ -36,7 +36,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 
 - **What it does:**
   - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Body stops claimants from gaming the boundary between creative works and functional works.
-  - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen forums.
+  - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums.
 - **What it requires:**
   - **Voluntary for expressive works, disclosure-first for functional works:**
     - **Expressive works:** creators hold copyright-like rights and attribution under **Article XXIII-E** (*Creative and Expressive Works*) without having to register. Voluntary registration gives them an open provenance and timestamp record.
@@ -106,7 +106,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
     - [Accountability](definitions/apex_accountability_leg.md#accountability): disclosures, expiry calendars, fee schedules, and reclassifications stay on the public record, and the office tracks its own reversal rate on challenge;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient or community may submit prior art, inspect disclosures, or challenge a classification or fee schedule;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because fair reward sustains creation while anti-enclosure keeps shared knowledge, repair, and interoperability alive across generations;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
@@ -266,7 +266,7 @@ The office works with these bodies, and with the Independent Bodies among them o
 - **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
   - **Recorded here:** this office records any resulting public-access conversion in the registry.
 - **The Public Research Evaluation Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims.
-- **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
+- **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine Institutional Alignment Certification](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, examination backlogs, and fee-schedule compliance figures where consequences turn on them. It does not direct technical examination decisions.
 
 <a id="8-records-audit-and-challenge"></a>

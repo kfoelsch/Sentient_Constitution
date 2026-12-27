@@ -2,10 +2,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Thirteen** — the final standing effect for each gated pathway (§3), restoration and reassessment (§4), and enforcement realism and remedy systems (§5). The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Eleven §3); and [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4). Each chapter numbers its own sections.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Thirteen** (*Final Standing Effect, Restoration, and Enforcement*) — the final standing effect for each gated pathway (§3), restoration and reassessment (§4), and enforcement realism and remedy systems (§5). The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Eleven §3); and [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4). Each chapter numbers its own sections.
 >
-> - **Constitutional owner (joint with Chapters Ten – Twelve):** the single statement of effect at the end of Question 3, and the conditions for restoring it and for making it enforceable. Chapter Thirteen takes the contribution outcomes of Chapter Eleven and the violation outcomes of Chapter Twelve as given; a lock controls.
-> - **Anti-relocation rule:** Chapter Thirteen does not restate Chapter Eleven contribution rules or Chapter Twelve remedy, correction, and lock rules. Anti-constitutional-misconduct designation stays in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+> - **Constitutional owner (joint with Chapters Ten – Twelve):** the single statement of effect at the end of Question 3, and the conditions for restoring it and for making it enforceable. Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) takes the contribution outcomes of Chapter Eleven (*Contribution Consequences*) and the violation outcomes of Chapter Twelve (*Violation Consequences*) as given; a lock controls.
+> - **Anti-relocation rule:** Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) does not restate Chapter Eleven (*Contribution Consequences*) contribution rules or Chapter Twelve (*Violation Consequences*) remedy, correction, and lock rules. Anti-constitutional-misconduct designation stays in [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 
 </details>
 
@@ -20,16 +20,16 @@
 
 <br>
 
-Chapter Thirteen is the constitutional owner of the **final standing effect** for each applicable gated pathway, of how that effect is restored or reassessed, and of the check that it can be enforced.
+Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) is the constitutional owner of the **final standing effect** for each applicable gated pathway, of how that effect is restored or reassessed, and of the check that it can be enforced.
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: when the earlier steps are done, the system must state, one gated pathway at a time, what is open, limited, or blocked. That statement is not a dignity rank or a merged score. A lock that is not permanent must have a real way back.*
 
-**Purpose:** Chapter Thirteen states one final standing effect for each applicable gated pathway (**section 3**). It then sets restoration and reassessment (**section 4**) and confirms that standing consequences and redress can be delivered by real institutions (**section 5**), applying the **Chapter Two section 6.1** (*Correction and Remedy*) principle.
+**Purpose:** Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) states one final standing effect for each applicable gated pathway (**section 3**). It then sets restoration and reassessment (**section 4**) and confirms that standing consequences and redress can be delivered by real institutions (**section 5**), applying the **Chapter Two section 6.1** (*Correction and Remedy*) principle.
 
 **Role:** The chapter is where the two tracks of Question 3 meet:
 
-- It takes the contribution result from Chapter Eleven and the violation result from Chapter Twelve as fixed, in the order **Chapter Ten section 4.4** sets.
+- It takes the contribution result from Chapter Eleven (*Contribution Consequences*) and the violation result from Chapter Twelve (*Violation Consequences*) as fixed, in the order **Chapter Ten section 4.4** sets.
 - Gated-pathway effects are never aggregated (**section 3.1**). A gated pathway a lock blocks stays closed, whatever the contribution track found.
 - Restoration is not automatic forgiveness, record erasure, or letting past help cancel verified harm.
 
@@ -62,7 +62,7 @@ After the earlier steps, the results have to land somewhere concrete. If they be
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a sentient can always see what is open and closed to them;
     - [Continuity](core_00.000_preamble.md#continuity): restoring standing returns sentients to full part in shared life;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
   - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
@@ -153,7 +153,7 @@ This subsection sets out who may see gated-pathway effects, what a gatekeeper ma
 - **Bounded exceptions:** Only the following proceedings may view cross-pathway records, under recusal rules and [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) clocks, strictly for that proceeding:
   - **Oversight and misconduct:**
     - [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
-    - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review; and
+    - [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review; and
     - [§5.4 Anti-Evasion and Look-through Authority](#54-anti-evasion-and-look-through-authority) look-through.
   - **Protection from abuse:**
     - protective-order, separation-lock, or coercive-control proceedings under [Subcore 18-C Domestic Violence and Coercive Control](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control); and
@@ -277,7 +277,7 @@ Restoration is not automatic forgiveness, record erasure, or contribution offset
 
 A lock is permanent only where the forum that sets it records, in the lock record and on the verified violation findings, one of two permanent-lock grounds:
 
-- **Pervasive anti-constitutional conduct:** a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, with a finding that the conduct runs through the subject's control, operation, or purpose, so that no part of the subject can be separated from it and trusted; or
+- **Pervasive anti-constitutional conduct:** a final [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), with a forum finding that the conduct runs through the subject's control, operation, or purpose, so that no part of the subject can be separated from it and trusted; or
 - **Unremedied Irreversible Harm:** verified [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
 
 - **Which locks can be permanent:**
@@ -297,7 +297,7 @@ Contribution has a currentness half-life under [§3.1 Recency and Currentness](c
 
 - slot **1**, **2**, or **3** findings are archived on completed restoration;
 - slot **4**, **5**, or **6** findings are archived after a published period that may not exceed the [§3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness) contribution half-life;
-- slot **7**, **8**, or **9** findings remain active indefinitely, subject to [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) restoration rules and Chapter Fourteen.
+- slot **7**, **8**, or **9** findings remain active indefinitely, subject to [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) restoration rules and Chapter Fourteen (*Anti-Constitutional Misconduct Designation*).
 
 A public notice under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings) comes down when its violation Standing Record is archived.
 
@@ -320,7 +320,7 @@ Consequences under this chapter only count if real institutions can carry them o
   - monitor follow-through;
   - enforce safeguards; and
   - review locks.
-- **Read with:** **Article XVII-B** (*Right to Redress and Remedy*), and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) for forum supervision.
+- **Read with:** **Article XVII-B** (*Right to Redress and Remedy*), and [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) for forum supervision.
 
 Standing integration fails if consequences exist only on paper. Adopters must keep the practical capacity, and keep it timely, to:
 

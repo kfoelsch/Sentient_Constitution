@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **stewardship and trust**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **stewardship and trust**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -33,7 +33,7 @@ This file is the constitutional owner of definitions on **stewardship and trust*
 - Constitutional frame: **Continuity** band; **Continuity** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Cross-leg note: integrative with **Accountability** where review and correction duties apply.
 - Continuity disambiguation: Constitutional **Continuity** aim — durable governance discipline.
-- Chapter Two basis: Chapter Two §14.1, §17.1, §19.1, §14 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §17.1, §19.1, §14 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with:
   - [Governance](governance_architecture.md#defa-s43-governance),
   - [Shared-System Capacity](efficiency_capacity_dependency.md#defc-s25-shared-system-capacity),
@@ -203,7 +203,7 @@ See **Anti-Segmentation Principle**.
     - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
     - applicable security limits —
     including expert-only or internal operator knowledge, or [Transparency](transparency_and_audit.md#defo17-transparency) disclosures, that do not create usable learning at the materiality scale that applies.
-  - **Secondary failure:** complexity or opacity used to defeat [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) or [Contestability](accountability_and_redress.md#defa-s17-contestability) where this chapter or **Chapter Four** assigns disclosure, education, or comprehensibility duties.
+  - **Secondary failure:** complexity or opacity used to defeat [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) or [Contestability](accountability_and_redress.md#defa-s17-contestability) where this chapter or **Chapter Four** (*Foundational Rights*) assigns disclosure, education, or comprehensibility duties.
 
 ---
 
@@ -262,7 +262,7 @@ See **Anti-Segmentation Principle**.
         - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
         - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden) —
 
-        and is presented in **sentient-understandable** form where this chapter and **Chapter Four** assign comprehension or transparency duties, read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+        and is presented in **sentient-understandable** form where this chapter and **Chapter Four** (*Foundational Rights*) assign comprehension or transparency duties, read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
     - **Not a defense:** Monitoring at a lower depth than the process's class requires under **Subcore 2-A**, or monitoring that flags indicators without investigation and correction.
   - **Out of scope:**
     - community understanding of how shared systems operate — that sits under [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding);
@@ -347,7 +347,7 @@ See **Anti-Segmentation Principle**.
         - **open** operational and governance processes; and
         - interoperable **systems** that support inspection, independent verification, repair, and [Contestability](accountability_and_redress.md#defa-s17-contestability).
       - **Grounding:** The aspiration serves the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs and the **Continuity** aim under the [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims), as the alternative to opaque lock-in by default.
-      - **Presentation:** Where this chapter and **Chapter Four** assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability), read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+      - **Presentation:** Where this chapter and **Chapter Four** (*Foundational Rights*) assign duties, materially relevant behavior should be presented in **sentient-understandable** forms that enable [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and [Contestability](accountability_and_redress.md#defa-s17-contestability), read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
     - **Not a defense:** Openness does not override those limits or replace disclosure and interoperability duties.
   - **Out of scope:**
     - ranking openness above [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), justified confidentiality, or security constraints — those limits control, as [Security-Sensitive Disclosure Balance](truth_and_publication.md#defo27-security-sensitive-disclosure-balance) states;
@@ -484,7 +484,7 @@ See **Anti-Segmentation Principle**.
     - incentive structures rewarding throughput over outcomes; and
     - governance that treats short-horizon value as sufficient without [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty) revalidation.
 
-    Distinguish bounded, time-limited emergency measures that satisfy **Necessity**, **Proportionality**, and applicable Chapter Four safeguards from defects that persist without correction paths.
+    Distinguish bounded, time-limited emergency measures that satisfy **Necessity**, **Proportionality**, and applicable Chapter Four (*Foundational Rights*) safeguards from defects that persist without correction paths.
 <a id="short-horizon-governance-defect-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** maintaining such a pattern after risks or misalignment are reasonably foreseeable and correction was practicable.
@@ -652,7 +652,7 @@ See **Anti-Segmentation Principle**.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Principles: [Chapter Two §19.1.3 Stewardship and Operator Application](../core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3), [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and Chapter Four strategy / stewardship requirements.
+- Downstream: Principles: [Chapter Two §19.1.3 Stewardship and Operator Application](../core_02.050_governance_incentive_application.md#1913-stewardship-and-operator-application) (2.050 §19.1.3), [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and Chapter Four (*Foundational Rights*) strategy / stewardship requirements.
 - Cluster component: [Stewardship, Governance Discipline, and Shared-System Capacity](stewardship_and_trust.md#defc3-stewardship-governance-discipline-and-shared-system-capacity).
 - Read with:
   - [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure),
@@ -724,7 +724,7 @@ See **Anti-Segmentation Principle**.
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-- Chapter Two basis: §7, §19.1, §14 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: §7, §19.1, §14 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with:
   - [Transparency](transparency_and_audit.md#defo17-transparency),
   - [Auditability](transparency_and_audit.md#defo11-auditability),

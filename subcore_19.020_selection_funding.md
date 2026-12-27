@@ -27,7 +27,7 @@ Subcore 19-B is the constitutional owner of the **standard detail of the selecti
 
 <br>
 
-*In plain terms: Chapter Nineteen says who may pay for a campaign and that the money must be limited and public. This file gives the exact numbers and steps.*
+*In plain terms: Chapter Nineteen (Governance and Legitimacy) says who may pay for a campaign and that the money must be limited and public. This file gives the exact numbers and steps.*
 
 **Purpose:** Subcore 19-B sets out the standardized rules for selection-funding disclosure, contribution caps, anti-circumvention, and public support.
 

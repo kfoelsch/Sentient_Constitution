@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former Chapter Seventeen (*Contribution Consequences*), now Chapter Eleven: §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 11-A**. Until 2026-11-20 its text was in the former Chapter Seventeen (*Contribution Consequences*), now Chapter Eleven (*Contribution Consequences*): §3 was the second half of §3.1 (*Recency and Currentness*), and §§4.1–4.4 were §§3.2.1 to 3.2.4. Chapter Eleven (*Contribution Consequences*) keeps one line for each guarantee and links the full text here.
 >
 > **Upstream:** [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences), which keeps the decision order, independence from remedy, lock precedence, the definitions of competency bar and competency clearance, and one line for each guarantee in this file.
 > **Downstream:** [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-1-shared-staffing-and-competency-requirement) (*appointment, competency, rotation, and removal*); [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (*retesting standards*).
@@ -28,7 +28,7 @@ Subcore 11-A is the constitutional owner of the **detail of contribution consequ
 
 <br>
 
-*In plain terms: Chapter Eleven says what good work can and cannot do for a sentient. This file has the arithmetic and the step-by-step rules, so every adopter weighs contribution and sets bars the same way.*
+*In plain terms: Chapter Eleven (Contribution Consequences) says what good work can and cannot do for a sentient. This file has the arithmetic and the step-by-step rules, so every adopter weighs contribution and sets bars the same way.*
 
 **Purpose:** Subcore 11-A states the shared recency formula and competency-bar rules so verified contributions are weighed consistently everywhere.
 
@@ -62,7 +62,7 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients reach roles they are ready for without needless barriers;
     - [Continuity](core_00.000_preamble.md#continuity): roles that others rely on are held by sentients who are ready for them;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
 - Chapter Four Articles:

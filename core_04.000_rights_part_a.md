@@ -27,7 +27,7 @@
 
 <br>
 
-Chapter Four is the constitutional owner of **Rights Floors** and rights-level interpretation.
+Chapter Four (*Foundational Rights*) is the constitutional owner of **Rights Floors** and rights-level interpretation.
 
 ### 1. Purpose, Role, and Scope
 
@@ -37,10 +37,10 @@ Chapter Four is the constitutional owner of **Rights Floors** and rights-level i
 - Upstream: [material stake](core_00.000_preamble.md#material-stake).
 - Upstream: [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12); [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19).
-- Upstream: Subcores 3-A to 3-C; Chapter Three definitions.
+- Upstream: Subcores 3-A to 3-C; Chapter Three (*Foundational Definitions*) definitions.
 - Downstream: **Parts A through D** of this chapter; [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification); [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B).
 - Downstream: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [§2.2 Owner Non-Relocation](#22-owner-non-relocation).
-- Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000); [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
+- Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation) and the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000); [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 - Read with: [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*); [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4).
 - Read with: [Article XXVIII-B](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) (*Contestability and Proportional Restriction Limits*); [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*).
@@ -48,15 +48,15 @@ Chapter Four is the constitutional owner of **Rights Floors** and rights-level i
 
 <br>
 
-*In plain terms: Chapter Four states the basic Rights Floors no sentient may be pushed below. Those Rights Floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake). Other chapters help implement, measure, certify, and enforce those Rights Floors, but they do not get to shrink them.*
+*In plain terms: Chapter Four (Foundational Rights) states the basic Rights Floors no sentient may be pushed below. Those Rights Floors protect **Flourishing** and **Continuity** under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and must remain available, reviewable, and enforceable through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness** — scaled to [material stake](core_00.000_preamble.md#material-stake). Other chapters help implement, measure, certify, and enforce those Rights Floors, but they do not get to shrink them.*
 
-**Purpose:** Chapter Four states the Rights Floors: the basic guarantees below which no sentient may be pushed. A Rights Floor is a minimum that must stay available, open to inspection, and enforceable before any new rule, certification, category, or plan can be approved. The floors serve both aims: sentients can actually use them (Flourishing), and they last and can be repaired if they break (Continuity).
+**Purpose:** Chapter Four (*Foundational Rights*) states the Rights Floors: the basic guarantees below which no sentient may be pushed. A Rights Floor is a minimum that must stay available, open to inspection, and enforceable before any new rule, certification, category, or plan can be approved. The floors serve both aims: sentients can actually use them (Flourishing), and they last and can be repaired if they break (Continuity).
 
 **Role:** Where it sits:
 
 - It is read together with Chapters Two and Three: the principles, the definition rules, and the definitions, as set out below.
-- Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters. Chapter Four may point to them but must not restate or move their duties (**section 2.2**).
-- A verified violation can lead to a lock under Chapter Twelve, and verified danger can lead to detention, imprisonment, or another liberty restriction. Chapter Four sets what each may reach: a lock may close a gated pathway tied to the verified risk, a liberty restriction must meet the restriction floors, and neither may push a sentient below the Rights Floor (**section 2.3**).
+- Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters. Chapter Four (*Foundational Rights*) may point to them but must not restate or move their duties (**section 2.2**).
+- A verified violation can lead to a lock under Chapter Twelve (*Violation Consequences*), and verified danger can lead to detention, imprisonment, or another liberty restriction. Chapter Four (*Foundational Rights*) sets what each may reach: a lock may close a gated pathway tied to the verified risk, a liberty restriction must meet the restriction floors, and neither may push a sentient below the Rights Floor (**section 2.3**).
 
 **Chapter scope:** The chapter covers Articles I through XXXIII, in seven parts:
 
@@ -89,15 +89,15 @@ To legitimately pursue these Rights Floors, four duties must be followed, with t
 
 <a id="interpretive-boundaries"></a>
 
-**Interpretive Boundaries:** The rest of the Constitution sets the chapter-wide rules for reading Rights Floors together with Chapters Two and Three and locating their lawful boundaries — how this floor is understood, where its limits are, how it is checked, and how it is enforced. Unless a specific provision in this chapter says differently, every Rights Floor in Chapter Four must be read together with:
-- **Chapter Two**, including:
+**Interpretive Boundaries:** The rest of the Constitution sets the chapter-wide rules for reading Rights Floors together with Chapters Two and Three and locating their lawful boundaries — how this floor is understood, where its limits are, how it is checked, and how it is enforced. Unless a specific provision in this chapter says differently, every Rights Floor in Chapter Four (*Foundational Rights*) must be read together with:
+- **Chapter Two** (*Values and Principles*), including:
   - **value constraints** — Safety, Truth, Necessity, Proportionality, and weighing effects locally, in total, over time, and across systems;
   - **interaction discipline** — [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process);
   - **constitutional interpretation** — [Chapter Two §14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation), including no-bypass, integrated reading, and [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) without contracting Rights Floors outside expressly permitted interaction rules;
   - **constitutional scaling** — the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims), and matching the effort to [material stake](core_00.000_preamble.md#material-stake);
   - **incentive alignment and system capture** — [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) and related stewardship rules, but only where incentives, trust, fidelity, capture, market structure, or a defended limit actually matter to the situation.
 - **Subcores 3-A to 3-C** — keeping definitions honest, tracking who bears what burden, being able to see what is happening, verifying claims in ways sentients can use, and limiting observation where security requires it.
-- **Chapter Three** — definitions that actually matter to the right, behavior, system, or limit being judged.
+- **Chapter Three** (*Foundational Definitions*) — definitions that actually matter to the right, behavior, system, or limit being judged.
 - **Classification and scale rules** — **Materiality**, [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency), and any class, stewardship level, or timing rule added by the adopting body.
 
 These **Interpretive Boundaries** apply to every article in this chapter unless a specific article says otherwise.
@@ -164,7 +164,7 @@ Every part is read with the chapter-wide [Interpretive Boundaries](#interpretive
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): the Rights Floor is the minimum every sentient needs to live well;
     - [Continuity](core_00.000_preamble.md#continuity): rights also protect the living world and the systems later generations depend on;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3 Foundational Objective: Wellbeing (Flourishing Aim)](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim);
   - [§4 Safety (Harm Constraint)](core_02.000_values_principles.md#4-safety-harm-constraint);
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
@@ -199,7 +199,7 @@ Enforcement depends on real checks, not just rules on paper:
   - **Bureaucracy cannot block survival access:** **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*) prevents standing limits from becoming a back door that cuts sentients off from survival-critical protections.
 - **How the later chapters relate to this one**
   - **Chapters Eight through Twenty form the practical pipeline:** Together they supply the key processes for contestability, verified classification, forum supervision, and timely remedy.
-  - **These tools enforce Chapter Four — they do not replace it:** They help make Rights Floors real, but they may not shrink, bypass, or relocate the protections stated in this chapter.
+  - **These tools enforce Chapter Four (*Foundational Rights*) — they do not replace it:** They help make Rights Floors real, but they may not shrink, bypass, or relocate the protections stated in this chapter.
 
 ##### 2.1.3 Interpretive Hubs
 
@@ -234,13 +234,13 @@ Shorter cross-references to those themes elsewhere in this chapter incorporate t
 
 #### 2.2 Owner Non-Relocation
 
-*In plain terms: Chapter Four states what sentients are entitled to at the Rights-Floor level. Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters — this chapter may point there but must not restate them. Which chapter owns what: see the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights). Rules that keep duties from being moved to the wrong place: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation).*
+*In plain terms: Chapter Four (Foundational Rights) states what sentients are entitled to at the Rights-Floor level. Standing, forums, governance, amendment, and day-to-day implementation live in their own owner chapters — this chapter may point there but must not restate them. Which chapter owns what: see the [Chapter One (Constitutional Map) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights). Rules that keep duties from being moved to the wrong place: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation).*
 
 This rule covers all of Chapter Four — Articles **I** through **XXXIII**:
 
-- **Chapter Four cannot steal duties from other chapters:** Under [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation), this chapter must not copy, restate, or move obligations that belong somewhere else. Cross-references are fine — pointing readers to another chapter is expected. But copying another chapter's actual rules into Chapter Four is **not allowed**.
-- **No sneaking rules in through the back door:** You cannot import obligations from other chapters into Chapter Four by copying text, treating reader notes as real rules, or reading too much into a cross-reference. And other chapters or implementation files cannot shrink, redefine, or move a Chapter Four Rights Floor either — that violates **Chapter Twenty** non-regression.
-- **If new language sounds like process or governance, point to the real owner:** Any future addition to Chapter Four that touches process, governance, or implementation must include a note pointing to where the actual rule lives — the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and, where relevant, the matching [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) definition.
+- **Chapter Four (*Foundational Rights*) cannot steal duties from other chapters:** Under [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation), this chapter must not copy, restate, or move obligations that belong somewhere else. Cross-references are fine — pointing readers to another chapter is expected. But copying another chapter's actual rules into Chapter Four (*Foundational Rights*) is **not allowed**.
+- **No sneaking rules in through the back door:** You cannot import obligations from other chapters into Chapter Four (*Foundational Rights*) by copying text, treating reader notes as real rules, or reading too much into a cross-reference. And other chapters or implementation files cannot shrink, redefine, or move a Chapter Four Rights Floor either — that violates **Chapter Twenty** (*Non-Regression*) non-regression.
+- **If new language sounds like process or governance, point to the real owner:** Any future addition to Chapter Four (*Foundational Rights*) that touches process, governance, or implementation must include a note pointing to where the actual rule lives — the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and, where relevant, the matching [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) definition.
 
 <a id="23-locks-and-liberty-restrictions"></a>
 
@@ -253,7 +253,7 @@ The Rights Floor is the same for every sentient, including one with a verified v
 - **What no restriction reduces:** inherent dignity, equal moral standing, survival-critical access, and the required challenge, review, appeal, and remedy pathways. Standing does not change these ([Subcore 10-F §3.6 The Rights Floor Is Not Reduced](subcore_10.060_standing_integration.md#36-the-rights-floor-is-not-reduced)).
 - **What a lock may close:** a gated pathway, meaning a role, an authority, or a form of participation that a sentient may be kept from because of a verified risk. A gated pathway is not itself a Rights-Floor minimum.
   - A lock may close a gated pathway only when that gated pathway is tied to the verified risk.
-  - Where Chapter Four sets conditions on a gated pathway, such as the governance vote under [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
+  - Where Chapter Four (*Foundational Rights*) sets conditions on a gated pathway, such as the governance vote under [Article X-B](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
   - Expression is not a gated pathway. Where a sentient's own expression was the means of a verified violation, such as bullying, harassment, abuse, or gaslighting, a lock may bar only that conduct, on the terms in [Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*).
 - **What a liberty restriction requires:** detention, imprisonment, suspension, and comparable restrictions are not locks. They limit freedom and movement themselves, which this chapter protects, so they are allowed only on the floors in [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*):
   - a verified danger that makes the restriction necessary for containment or safety, and the full process protections owed before liberty is restricted;
@@ -274,7 +274,7 @@ Under [§2.2 Owner Non-Relocation](#22-owner-non-relocation), the operating rule
   - [Subcore 12-A Special Locks in Detail](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 - **Expression locks:** [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks).
 - **Emergency measures:** emergency measures and their continuation burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
-- **Standing:** Chapter Ten.
+- **Standing:** Chapter Ten (*Standing Assessment*).
 
 [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) lists further protections a lock leaves open.
 
@@ -326,7 +326,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
@@ -350,13 +350,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accountability:** those responsible for environmental harm must answer for material damage and efforts to evade remedy.
 - **Timeliness:** in detection and remedy.
 
-Chapter Three defines those conditions under [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). When that definition is relevant to the situation, **Subcores 3-A to 3-C** also apply — for traceable records, independent verification, stable definitions, and blocking evasion.
+Chapter Three (*Foundational Definitions*) defines those conditions under [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions). When that definition is relevant to the situation, **Subcores 3-A to 3-C** also apply — for traceable records, independent verification, stable definitions, and blocking evasion.
 
 #### Article I-A: Environmental Preconditions and Ecological Integrity
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -380,13 +380,13 @@ Chapter Three defines those conditions under [Environmental Preconditions](defin
 
 <br>
 
-*In plain terms: the planet's life-support systems must be protected as a matter of their own survival, not only because sentients need them. Animals get a basic cruelty and welfare floor. Creatures that show strong communication or cognition get stronger habitat and health protections. And when it is unclear whether something counts as sentient, it gets the benefit of the doubt — full Chapter Four protection while the question is fairly resolved.*
+*In plain terms: the planet's life-support systems must be protected as a matter of their own survival, not only because sentients need them. Animals get a basic cruelty and welfare floor. Creatures that show strong communication or cognition get stronger habitat and health protections. And when it is unclear whether something counts as sentient, it gets the benefit of the doubt — full Chapter Four (Foundational Rights) protection while the question is fairly resolved.*
 
 This Article sets out the environmental and animal-life floors, from ecosystem integrity through contested-sentient life, and how they fit together:
 
 **Natural systems:**
 
-- **Environmental preconditions, integrity, and sustainability:** These Chapter Three definitions are operative here.
+- **Environmental preconditions, integrity, and sustainability:** These Chapter Three (*Foundational Definitions*) definitions are operative here.
   - Natural systems that keep life going — air, water, soil, climate, biodiversity — hold continuity and integrity interests of their own. Those interests count alongside sentient interests when interpreting this Article.
   - Material harm that violates **Environmental Preconditions**, **Ecological Integrity**, or **Sustainability** rules is non-compliant.
   - Harm that also violates environmental rules in the adopter's [adoption document](core_21.000_amendment_ratification.md#122-adoption-document) or in incorporated implementation text within adoption scope is non-compliant too.
@@ -399,7 +399,7 @@ This Article sets out the environmental and animal-life floors, from ecosystem i
   - If there are real signs of communication or cognition that point to possible sentience, the operator or steward must open a sentience-status review on a clear timeline — not leave the creature parked in animal-welfare status forever, and not hide behind a species list.
     - That review routes to **Article VI-B** (*Sentience-Status Adjudication Floor*) under contested-sentient default inclusion.
     - The review does not itself prove sentience; it opens the assessment process.
-- **Elevated communicative life:** [Elevated Communicative Life](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) sits between Animal Life and full Chapter Four protection.
+- **Elevated communicative life:** [Elevated Communicative Life](definitions/sentience_and_personhood.md#defp13-elevated-communicative-life) sits between Animal Life and full Chapter Four (*Foundational Rights*) protection.
   - It keeps the Animal Life cruelty and welfare floor and adds stronger protections for habitat or operating-environment health under **Sentience Non-Exclusion** when strong communicative or cognitive signs are in play.
   - It is not a substitute for sentience-status adjudication when the facts suggest possible sentience.
   - If real signs of communication or cognition point to possible sentience, the operator or steward must open a sentience-status review on a clear timeline — not leave the creature parked in habitat-priority status forever, and not hide behind a species list.
@@ -419,14 +419,14 @@ This Article sets out the environmental and animal-life floors, from ecosystem i
   - the full Chapter Four Rights Floor for sentients
 
   Use every protection that fits the facts.
-  - Where protections overlap, the stronger one wins under [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) and the compliance rules in those Chapter Three entries.
+  - Where protections overlap, the stronger one wins under [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) and the compliance rules in those Chapter Three (*Foundational Definitions*) entries.
   - If there are real signs of communication or cognition pointing to possible sentience, open a sentience-status review rather than leaving the being stuck in animal-welfare or habitat-priority status indefinitely.
 
 #### Article I-B: Ecological Footprint and Transparency
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -447,15 +447,15 @@ This Article sets out the environmental and animal-life floors, from ecosystem i
 
 *In plain terms: when a rule calls for it, the environmental cost of an activity, system, product, or service should be counted honestly and reported openly. That includes costs that come before it (such as mining and manufacturing) and after it (such as use and disposal). The goal is numbers that others can compare and check. This subsection gives the shared words and honesty standards for that work. It does not, by itself, make anyone cut their footprint. Required cuts or limits come from other rules.*
 
-Chapter Three defines [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) as the environmental burdens that can be traced to a sentient, system, product, or service. It counts energy, materials, emissions, land use, and similar burdens across the thing's whole life and the other systems it depends on. The measure is used to disclose, compare, and reduce those burdens. Local measures that cannot be traced to a lifecycle or dependency burden are not part of it.
+Chapter Three (*Foundational Definitions*) defines [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) as the environmental burdens that can be traced to a sentient, system, product, or service. It counts energy, materials, emissions, land use, and similar burdens across the thing's whole life and the other systems it depends on. The measure is used to disclose, compare, and reduce those burdens. Local measures that cannot be traced to a lifecycle or dependency burden are not part of it.
 
 - **When this Article applies:**
   - when an activity, system, product, or service puts environmental burdens at stake under **Article I** (*Environmental Survival*), whether through its ongoing operation or through a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act) that authorizes, deploys, continues, or withdraws it; or
   - when another rights rule — such as **Article XVIII-C** (*Verification Accessibility*) or a related implementation rule — requires footprint transparency.
 - **Who chooses the method:** This Article does not choose how to count the footprint, how to check the count, or what number to aim for. The rule that creates the duty makes those choices.
 - **How to count and report:**
-  - Count the full impact of the whole system honestly, under [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) in Chapter Three.
-  - Report it openly and accurately, under [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) in Chapter Three.
+  - Count the full impact of the whole system honestly, under [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) in Chapter Three (*Foundational Definitions*).
+  - Report it openly and accurately, under [Transparency](definitions/transparency_and_audit.md#defo17-transparency) and [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) in Chapter Three (*Foundational Definitions*).
 - **What this Article does not do:**
   - **Article I-B** (*Ecological Footprint and Transparency*) does not, by itself, require anyone to shrink their footprint.
   - A duty to cut, cap, or clean up applies only when another constitutional rule, implementation file, or adoption document explicitly requires it.
@@ -464,8 +464,8 @@ Chapter Three defines [Ecological Footprint](definitions/ecology_and_sustainabil
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
-- Chapter Three: canonical **Intergenerational Responsibility** O/M/A/C sits in [**Def.I1** *Ecological Integrity, Footprint, and Sustainability*](definitions/ecology_and_sustainability.md#ecological-footprint-semi-independent), read jointly with **Ecological Integrity**, **Sustainability**, **Environmental Preconditions**, and **Ecological Footprint** (joint invocation where footprint burden, disclosure, comparison, reduction, or traceability is materially at issue). Joint invocation for **Indigenous Continuity**, **Language, Culture, and Heritage**, **Natural Systems Standing**, and **Intergenerational Responsibility** also routes through [Chapter Three *Indigenous Continuity, Language, Culture, and Heritage*](definitions/living_conditions_and_belonging.md#defc-s1-community-anchored-continuity-indigenous-language-culture-and-heritage) where community-anchored continuity, heritage, natural-systems standing, and futures-discipline analysis apply together.
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
+- Chapter Three (*Foundational Definitions*): canonical **Intergenerational Responsibility** O/M/A/C sits in [**Def.I1** *Ecological Integrity, Footprint, and Sustainability*](definitions/ecology_and_sustainability.md#ecological-footprint-semi-independent), read jointly with **Ecological Integrity**, **Sustainability**, **Environmental Preconditions**, and **Ecological Footprint** (joint invocation where footprint burden, disclosure, comparison, reduction, or traceability is materially at issue). Joint invocation for **Indigenous Continuity**, **Language, Culture, and Heritage**, **Natural Systems Standing**, and **Intergenerational Responsibility** also routes through [Chapter Three *Indigenous Continuity, Language, Culture, and Heritage*](definitions/living_conditions_and_belonging.md#defc-s1-community-anchored-continuity-indigenous-language-culture-and-heritage) where community-anchored continuity, heritage, natural-systems standing, and futures-discipline analysis apply together.
 </details>
 
 <details>
@@ -487,7 +487,7 @@ This Article sets out the floor that protects future generations:
   - future sentients;
   - continuity of environmental preconditions.
   
-  The same rule applies when we leave future generations facing threats to their survival or their environment because we didn't do enough today, as Chapter Three requires, to reduce the harm, be open about it, or make sure their interests were represented.
+  The same rule applies when we leave future generations facing threats to their survival or their environment because we didn't do enough today, as Chapter Three (*Foundational Definitions*) requires, to reduce the harm, be open about it, or make sure their interests were represented.
 
 <a id="article-i-d-existential-risk-and-recovery-capacity"></a>
 
@@ -495,7 +495,7 @@ This Article sets out the floor that protects future generations:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
 - Read with:
   - [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint),
   - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint),
@@ -570,14 +570,14 @@ This Article sets out when highest scrutiny applies to existential and ecologica
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Environmental survival:** Read with **Article I** (*Environmental Survival*).
-- **Chapter Three scaling:** Read with Chapter Three where ecological footprint, intergenerational responsibility, and materiality apply.
+- **Chapter Three (*Foundational Definitions*) scaling:** Read with Chapter Three (*Foundational Definitions*) where ecological footprint, intergenerational responsibility, and materiality apply.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
@@ -606,13 +606,13 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 **Certification:** Where a system's or an institution's conduct triggers this Article, alignment certification evaluates it under [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation). Certification applies this floor; it does not narrow it.
 
-**Left to implementation text:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
+**Left to implementation text:** Which products **Article II** (*Material Stewardship and Durable-Use Integrity*) covers, who qualifies to repair and maintain them, the thresholds that trigger these duties, and the escrow and shutdown arrangements for discontinued products are left to adopted implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md).
 
 #### Article II-A: Material Stewardship and Lifecycle Honesty
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -653,7 +653,7 @@ This floor must be read consistently with:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles).
 </details>
 
 <details>
@@ -688,7 +688,7 @@ Contract terms or technical restrictions can also trigger **Article XVII-D** (*I
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 </details>
 
 <details>
@@ -719,7 +719,7 @@ A producer or operator violates this Article when the design or everyday operati
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 </details>
 
 <details>
@@ -751,7 +751,7 @@ Operators must not use software or firmware updates, authentication or account-a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -835,7 +835,7 @@ When a duty in **Article II** (*Material Stewardship and Durable-Use Integrity*)
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -875,7 +875,7 @@ This Article sets out the operator's continuity duties before, during, and after
   - proportionate migration or minimum-operation windows;
   - usable export or handoff of continuity-critical data under the export paths disclosed under **Article II-E** (*Data Handling and Network Dependency*), preserved through shutdown and migration windows — not merely a discretionary promise to try.
   
-  Operators can still be held to constitutional standards when their conduct qualifies as **Negligence** under Chapter Three. This includes harm that builds up over time because maintenance, support, or continuity duties were neglected.
+  Operators can still be held to constitutional standards when their conduct qualifies as **Negligence** under Chapter Three (*Foundational Definitions*). This includes harm that builds up over time because maintenance, support, or continuity duties were neglected.
 - **Successor and formal-structure duties:** Restructuring, sale, receivership, or insolvency does not by itself extinguish the duties in this Article or in **Article II-E** (*Data Handling and Network Dependency*).
 
 ### Article III: Survival and Essential Access
@@ -883,9 +883,9 @@ This Article sets out the operator's continuity duties before, during, and after
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Read with: **Article I** (*Environmental Survival*), **Article II** (*Material Stewardship and Durable-Use Integrity*), and Chapter Three where survival, bodily maintenance, or labor conditions are materially at issue.
+- Read with: **Article I** (*Environmental Survival*), **Article II** (*Material Stewardship and Durable-Use Integrity*), and Chapter Three (*Foundational Definitions*) where survival, bodily maintenance, or labor conditions are materially at issue.
 - Read with: **Article IV** (*Right to Sentient-Centered Education*), which applies the same fair-access, accessibility, and limits principles to education.
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and
@@ -939,12 +939,12 @@ Those rules may decide how support is delivered. They must not be used to take a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
 - Read with: Flourishing measurement family (*Survival-floor access as constitutional measurement*); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation** in allocation and contest pathways, **oversight** and audit, **accountability** and remedy, **timeliness** under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (survival-essential access) and **Continuity** (durable supply and non-regressive delivery).
 - Read with: [**Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*)](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) for how essential environments are kept running and cared for during the Adoption Transition. The detailed rules are in [**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through [**CI-4.275 §3**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-3-article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives--operative-adoption-transition-scoped-remediation-requirements) (*operative Adoption Transition-scoped remediation requirements*).
 - Read with: [**Article III-F** (*Safe Products and Health Information*)](#article-iii-f-safe-products-and-health-information) for the safety of food, water, and other essentials as supplied.
 - Read with: [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) for the office that helps every sentient get and keep a home.
-- Read with: Chapter Three [*Occupancy Continuity*](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) and [*Essential-Environment Non-Commodification*](definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); where applicable, the joint-invocation cluster at [**§3.7** *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment).
+- Read with: Chapter Three (*Foundational Definitions*) [*Occupancy Continuity*](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) and [*Essential-Environment Non-Commodification*](definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); where applicable, the joint-invocation cluster at [**§3.7** *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment).
 - Downstream: [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems gate or sustain delivery; **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
 </details>
 
@@ -989,7 +989,7 @@ This Article sets out the survival floor — ongoing resource access, stable she
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream: **Article VI-A** (*Dignity and Equal Moral Standing*) dignity floor, **Article VII-A** (*Self-Ownership of Body*) self-ownership non-intrusion floor, **Article VI-C** (*Nondiscrimination*) non-discrimination.
 - Read with: Chapter Three *Bodily-Maintenance Access*, *Substantive Fairness*, *Protected Characteristics*; [Chapter Three §3.7 *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (where care access, survival-floor continuity, safe participation conditions, rest or recuperation, occupancy continuity, essential operating environments, environmental preconditions, or place-linked continuity are materially implicated together).
 </details>
@@ -1047,7 +1047,7 @@ This Article sets out the right to care, the rules that keep it from being denie
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
@@ -1130,11 +1130,11 @@ This Article sets out the labor and economic floor — fair compensation, collec
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Downstream: **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability as it bears on working conditions; [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office); [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*) safety profiles.
 - Read with:
   - [**Article III-C** (*Labor and Economic Floor*)](#article-iii-c-labor-and-economic-floor) and
-  - [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation); Chapter Three
+  - [**Article III-E** (*Rest and Recuperation*)](#article-iii-e-rest-and-recuperation); Chapter Three (*Foundational Definitions*)
   - [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) for safety outside productive activity;
     - [Chapter Three §3.7 *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (where safe labor conditions, rest, bodily-maintenance access, occupancy continuity, anti-displacement, or environmental preconditions are materially implicated together).
 </details>
@@ -1178,7 +1178,7 @@ This Article sets out the safe-working-conditions floor, its equal application a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Read with: [**Article III-C** (*Labor and Economic Floor*)](#article-iii-c-labor-and-economic-floor) and [**Article III-D** (*Safe Working Conditions*)](#article-iii-d-safe-working-conditions); [Chapter Three §3.7 *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) (where rest, safe labor conditions, bodily-maintenance access, or occupancy continuity are materially implicated together).
 </details>
 
@@ -1209,7 +1209,7 @@ This Article sets out the right to rest, the rules that keep it from being defea
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
@@ -1399,12 +1399,12 @@ These rules apply to temporary and permanent displacement alike:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty),
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and
   - [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
-- Upstream: Principles applied throughout **Articles IV-A** through **IV-C**: Chapter Two
+- Upstream: Principles applied throughout **Articles IV-A** through **IV-C**: Chapter Two (*Values and Principles*)
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness) (especially
   - [§3.1.1 Access and Opportunity](core_02.000_values_principles.md#311-access-and-opportunity)),
   - [§5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty), and
@@ -1440,7 +1440,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 
 [Educational Agency](definitions/agency_consent_expression.md#defp41-educational-agency) is defined in the Chapter Three *Self-Determination, Meaningful Agency, Expression, Educational Agency, Reproductive Autonomy, and Volitional Integrity* cluster.
 
-**Principles that apply to every subarticle.** **Articles IV-A** through **IV-C** each apply three Chapter Two principles to education:
+**Principles that apply to every subarticle.** **Articles IV-A** through **IV-C** each apply three Chapter Two (*Values and Principles*) principles to education:
 
 - **Fair access** ([Chapter Two §3.1 Fairness](core_02.000_values_principles.md#31-fairness)): paths to education must not be blocked, priced out, or tilted because of a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics), a [proxy](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) for one, or an arbitrary grouping.
 - **Accessibility** ([Chapter Two §5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)): sentients must be able to understand and actually use those paths, with the [Accessibility](definitions/community_and_fairness.md#defp-i1-accessibility) they need — not access that exists only on paper.
@@ -1457,8 +1457,8 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
-- Upstream: Chapter Two [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding) for the governance aim in *Purpose of education*; the fairness, accessibility, and limitation principles applied throughout **Article IV** (*Right to Sentient-Centered Education*).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim), [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7).
+- Upstream: Chapter Two (*Values and Principles*) [§15.1 Distributed Understanding](core_02.040_stewardship_capacity_principles.md#151-distributed-understanding) for the governance aim in *Purpose of education*; the fairness, accessibility, and limitation principles applied throughout **Article IV** (*Right to Sentient-Centered Education*).
 - Read with: **Articles IV-B** (*Capability-Building Education Right*) and **IV-C** (*Lifelong and Adaptive Learning and Contestability*) for what education should build, lifelong and adaptive learning, and transparency rules for educational systems with significant impact.
 </details>
 
@@ -1490,13 +1490,13 @@ This Article sets out what education is for, the equal-access floor, and its lim
 - **Limits:** Beyond the limits in [**Article IV** (*Right to Sentient-Centered Education*)](#article-iv-right-to-sentient-centered-education), any restriction or difference in treatment must also be consistent with the following, where they apply:
   - **Article VI-A** (*Dignity and Equal Moral Standing*);
   - **Article VI-C** (*Nondiscrimination*); and
-  - Chapter Three [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - Chapter Three (*Foundational Definitions*) [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 #### Article IV-B: Capability-Building Education Right
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1537,7 +1537,7 @@ This Article sets out the right to capability-building education:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 </details>
 
 <details>
@@ -1573,7 +1573,7 @@ This Article sets out the floors for lifelong learning and for transparent, cont
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation),
@@ -1621,7 +1621,7 @@ These requirements keep shared infrastructure, and everyone who depends on it, f
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -1671,13 +1671,13 @@ This Article sets the floor for dependency mapping and resource-flow transparenc
   - **No reliance on bad maps:** maps or records that are incomplete, out of date, or unavailable for audit cannot support a finding that the system pays its fair share back under **Article V-B** (*Cross-System Fairness and Sustainability*);
   - **Hiding is a defect:** obscuring, misstating, splitting up, or offloading dependency or resource-flow information is a certification defect, with consequences set by [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation) and [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
 - **Between certifications:** These duties do not pause between reviews, and they also bind systems below the certification trigger. Keeping maps current is what lets the next certification, audit, or challenge rely on them.
-- **What certification checks:** Chapter Eight states what certification must verify and record.
+- **What certification checks:** Chapter Eight (*System Alignment Certification*) states what certification must verify and record.
 
 #### Article V-B: Cross-System Fairness and Sustainability
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1710,7 +1710,7 @@ This Article sets the floor for dependency mapping and resource-flow transparenc
 
 <br>
 
-*In plain terms: systems that lean heavily on shared foundations must put enough back to keep them running, in real and traceable resources, not gestures. Shared money and capacity should be split with attention to who is truly dependent, who has real alternatives, environmental burden, and whether use can last, not mainly to whoever wins in the short run. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) is where this is checked: certification compares what a system takes from shared infrastructure with what it gives back, using the maps and flow records that **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) requires. Where arrangements concentrate wealth, power, control, or opportunity in ways that harm others, Chapter Two non-concentration rules add further scrutiny on top.*
+*In plain terms: systems that lean heavily on shared foundations must put enough back to keep them running, in real and traceable resources, not gestures. Shared money and capacity should be split with attention to who is truly dependent, who has real alternatives, environmental burden, and whether use can last, not mainly to whoever wins in the short run. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) is where this is checked: certification compares what a system takes from shared infrastructure with what it gives back, using the maps and flow records that **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) requires. Where arrangements concentrate wealth, power, control, or opportunity in ways that harm others, Chapter Two (Values and Principles) non-concentration rules add further scrutiny on top.*
 
 This Article sets the minimum rules for sharing the load fairly between systems. It also covers [Cross-System Extraction](definitions/efficiency_capacity_dependency.md#defc-s31-cross-system-extraction): when a system uses shared infrastructure that others depend on but does not put enough back to keep it running. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is where that floor is verified.
 

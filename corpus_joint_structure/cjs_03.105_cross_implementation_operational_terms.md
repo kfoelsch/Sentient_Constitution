@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*) and **CJS-3.105 §1** (*Library: Constitutional Compass and Cluster Map*), the hub for the operational cluster library.
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*) and **CJS-3.105 §1** (*Library: Constitutional Compass and Cluster Map*), the hub for the operational cluster library.
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 
@@ -47,7 +47,7 @@ Use these clusters as shared operational terms within standalone implementation 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Chapter Two basis: §3.1, §5.2, §7.2, §13, §16 (see [cluster map](#cjs-31-constitutional-compass-and-cluster-map)).
+- Chapter Two (*Values and Principles*) basis: §3.1, §5.2, §7.2, §13, §16 (see [cluster map](#cjs-31-constitutional-compass-and-cluster-map)).
 - Topic routing (mandatory read-with): **CJS-R23** (*Seat types, local role maps, and wrong-seat routing*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-19.205** (*Appointment, Competency, Rotation, and Removal*).
 
 </details>
@@ -77,7 +77,7 @@ Two preface terms are pinned at the top of this section in functional reading or
 <a id="competency-bar-clearance-and-standing-interface"></a>
 Competency bar, clearance, and standing interface
 
-*In plain terms: before taking a trust-sensitive role, delegated authority, oversight eligibility, enhanced recognition, or consequential stewardship, a sentient must meet the applicable Chapter Eleven competency clearance and Chapter Twelve standing-lock requirements.*
+*In plain terms: before taking a trust-sensitive role, delegated authority, oversight eligibility, enhanced recognition, or consequential stewardship, a sentient must meet the applicable Chapter Eleven (Contribution Consequences) competency clearance and Chapter Twelve (Violation Consequences) standing-lock requirements.*
 
 - **What it is**
   - **In scope:** Access to trust-sensitive roles, delegated authority, oversight eligibility, enhanced recognition, or more consequential stewardship must hold any applicable [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency clearance against the published competency bar, subject first to any controlling [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) or [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) standing lock.

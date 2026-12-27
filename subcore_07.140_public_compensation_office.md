@@ -90,7 +90,7 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): a system fails when doing right goes unrewarded or is penalized, and when doing wrong pays;
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability), because rewards follow results that are measured in public;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Chapter Four Articles:

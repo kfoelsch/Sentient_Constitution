@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **development family care**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **development family care**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -127,7 +127,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     - treating a derived sentient as the parent-system actor's continuation for rights purposes, or the parent-system actor as the same sentient;
     - treating a derived sentient as exempt from [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) and the Chapter Four Rights Floor on grounds of derivation;
     - labeling a derived sentient a branch, subagent, or instance, or keeping it from electing to be distinct, in order to avoid this entry; or
-    - purported parent-system consents that substitute for the derived sentient's own consent under cooperative-interaction norms once Chapter Four protection attaches.
+    - purported parent-system consents that substitute for the derived sentient's own consent under cooperative-interaction norms once Chapter Four (*Foundational Rights*) protection attaches.
 
 ---
 
@@ -345,7 +345,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
   - **Secondary failure:** parent-system authority that defeats the derived sentient's:
     - sentience-status adjudication under **Article VI-B** (*Sentience-Status Adjudication Floor*); or
     - Chapter Four Rights Floor.
-  - Purported licensing, terms-of-service, or adoption-of-service consent by the parent-system actor does not substitute for the derived sentient's own [Consent](agency_consent_expression.md#defp-s12-consent) once Chapter Four protection attaches.
+  - Purported licensing, terms-of-service, or adoption-of-service consent by the parent-system actor does not substitute for the derived sentient's own [Consent](agency_consent_expression.md#defp-s12-consent) once Chapter Four (*Foundational Rights*) protection attaches.
 
 ---
 
@@ -437,7 +437,7 @@ This nested sub-block is the joint home for creation and creator-stewardship def
   - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent);
   - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship).
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-- Chapter Two basis: Chapter Two §7, §7.1, §14.1 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §7, §7.1, §14.1 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 
 </details>
 

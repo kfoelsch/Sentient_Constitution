@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **adoption and transition**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **adoption and transition**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -80,7 +80,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); and
     - the meaning of each entry it states, which the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions own.
   - **Depends on:** [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), the minimum that must be published openly so sentients can understand, oversee, and challenge what affects them. The Adoption Charter is published under that standard, so anyone, including other adopters, can read it without asking. Its content is [Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) data, open to the public by default, as set out in Subcore 4-C §5 (*Type O: Open Public Oversight Baseline Disclosure Data*).
-  - This entry gives the Chapter Three meaning only. A duty to publish an Adoption Charter, its minimum contents, and the levels of trust an adopter may extend must be stated in an operative chapter. This entry does not create one.
+  - This entry gives the Chapter Three (*Foundational Definitions*) meaning only. A duty to publish an Adoption Charter, its minimum contents, and the levels of trust an adopter may extend must be stated in an operative chapter. This entry does not create one.
 <a id="adoption-charter-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -151,7 +151,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - labor displacement and individual career change —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
-  - The operative rules are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry is the Chapter Three meaning only. Where the corpus uses the bare word "transition" it has an ordinary meaning, and the defined term is always written **Adoption Transition**.
+  - The operative rules are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry is the Chapter Three (*Foundational Definitions*) meaning only. Where the corpus uses the bare word "transition" it has an ordinary meaning, and the defined term is always written **Adoption Transition**.
 <a id="adoption-transition-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -226,7 +226,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - a [Go-Live](system_certification.md#defc-i18-go-live) record for a new system or a material expansion; or
     - a stewardship self-application declaration, which is not phase entry, gate evidence, or valid adoption.
   - **Depends on:** [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition).
-  - The operative rules for the plan, gates, ledger, and interim authority are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry gives the Chapter Three meaning only and creates no new duty.
+  - The operative rules for the plan, gates, ledger, and interim authority are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry gives the Chapter Three (*Foundational Definitions*) meaning only and creates no new duty.
 <a id="adoption-transition-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -290,12 +290,12 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - approval steps decided by discretion alone, with no published criteria to meet; or
     - other constitutional gates owned by their own chapters:
       - **Systems and staffing:**
-        - **go-live and certification gates** ([Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification)) and
+        - **go-live and certification gates** ([Chapter Eight System Alignment Certification](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine Institutional Alignment Certification](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification)) and
         - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
       - **Decisions and standing:**
         - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
         - **legitimacy and binding-effect gates** ([Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](../core_19.000_governance.md#62-records-gates-and-method-neutrality)); and
-        - **standing and outstanding-lock gates** ([Chapter Twelve](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
+        - **standing and outstanding-lock gates** ([Chapter Twelve Violation Consequences](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
 <a id="adoption-transition-gate-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*

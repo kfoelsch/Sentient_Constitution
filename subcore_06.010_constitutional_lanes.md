@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 6-A**. Until 2026-11-20 its text was the term *Constitutional lane and functional separation* in CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*). On 2026-12-22 the separate "constitutional lane" and "lane map" layer was retired in favor of direct seat placement on the Charter Role Map.
 >
-> **Upstream:** [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), the chapter this file is attached to.
+> **Upstream:** [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), the chapter this file is attached to.
 > **Downstream:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), each institution's published seat placement and Charter Role Map.
 
 </details>
@@ -88,12 +88,12 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): failures are caught before they harm sentients;
     - [Continuity](core_00.000_preamble.md#continuity): separated seats with real staffing make capture of a whole institution harder;
-- Chapter Two principles: [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
+- Chapter Two (*Values and Principles*) principles: [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*);
-- Chapter Five and Chapter Six:
-  - Chapter Five [§6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody);
-  - Chapter Six [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); and
-  - Chapter Six [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting).
+- Chapter Five (*System and Institutional Charters*) and Chapter Six (*Functional Independence and Separation of Duties*):
+  - Chapter Five (*System and Institutional Charters*) [§6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody);
+  - Chapter Six (*Functional Independence and Separation of Duties*) [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); and
+  - Chapter Six (*Functional Independence and Separation of Duties*) [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting).
 
 ### 3. Seat Placement and Functional Separation
 
@@ -389,7 +389,7 @@ The response ends on a set date unless its continuation is proved, and ordinary 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Chapter Three definitions of
+- Upstream: Chapter Three (*Foundational Definitions*) definitions of
   - [Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat),
   - [Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
   - [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat),

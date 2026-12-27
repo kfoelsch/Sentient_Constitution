@@ -3,11 +3,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seventeen**, *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), the limits on every assembly (§9), members' pay (§10), and foreign affairs, treaties, and diplomatic service (§11). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seventeen** (*Assemblies*), *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), the limits on every assembly (§9), members' pay (§10), and foreign affairs, treaties, and diplomatic service (§11). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
 >
 > - **Attached subcore file:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review.
 >
-> **Upstream:** [core_16.000_forum_families_escalation_timeliness_support.md](core_16.000_forum_families_escalation_timeliness_support.md) (Chapter Sixteen)
+> **Upstream:** [core_16.000_forum_families_escalation_timeliness_support.md](core_16.000_forum_families_escalation_timeliness_support.md) (Chapter Sixteen (*Forum Families, Escalation, and Timeliness*))
 > **Next:** [core_18.000_enforcement.md](core_18.000_enforcement.md)
 
 </details>
@@ -34,14 +34,14 @@
 
 <br>
 
-Chapter Seventeen is the constitutional owner of **what an assembly of a polity decides, how it decides, and what limits it**, including the executive it chooses, community referendums, and typed emergencies.
+Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assembly of a polity decides, how it decides, and what limits it**, including the executive it chooses, community referendums, and typed emergencies.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: this chapter says what a polity's assemblies are for: making general rules, setting tax policy and budgets, choosing and checking the executive, and handling emergencies, and what they may never do.*
 
-**Purpose:** Chapter Seventeen sets the role, powers, procedure, and limits of the assemblies through which a polity adopter exercises governing authority.
+**Purpose:** Chapter Seventeen (*Assemblies*) sets the role, powers, procedure, and limits of the assemblies through which a polity adopter exercises governing authority.
 
 **Role:** [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
@@ -74,7 +74,7 @@ General rules and budgets bind everyone, so they must be made in the open by a b
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): general rules and budgets are made close to the communities that live under them;
     - [Continuity](core_00.000_preamble.md#continuity): typed emergencies end on time and elections resume, so self-government survives a crisis;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
@@ -97,7 +97,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 
 An assembly does **not**:
 
-- decide individual disputes, which belong to the forums under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+- decide individual disputes, which belong to the forums under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
 - appoint, confirm, veto, or remove the decision-makers of an Independent Body, or set its funding outside its published formula, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); or
 - change how its own members are selected or drawn while they sit.
 
@@ -145,7 +145,7 @@ Each tier has an executive, under these rules:
 - **Answerable to it:** the executive answers the assembly's questions, appears before its inquiries, and carries out its rules and budget.
 - **Removable by it:** the assembly may remove the executive by a vote of no confidence. The vote need not name a replacement. The assembly chooses the replacement within one week, and until then the outgoing executive acts only as caretaker for routine business.
 - **Term:** an executive serves for up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
-- **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
 <a id="7-community-referendums"></a>
 ### 7. Community Referendums
@@ -304,7 +304,7 @@ Every emergency can be ended, challenged, and answered for:
 
 Every assembly is bound by these limits:
 
-- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four and by [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity).
+- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four (*Foundational Rights*) and by [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity).
 - **No self-extension:** an assembly may not extend its own term or the terms of its members.
 - **No pay rise for itself:** members' pay follows section 10. A change to it takes effect only for the next term of the seats it covers.
 - **Reviewable:** any assembly act may be challenged in a forum for inconsistency with this Constitution.
@@ -355,7 +355,7 @@ The outcome part is paid when the member leaves office, according to real median
 
 A member who holds the polity's debt could favor creditors over everyone else: high interest, low spending, or resisting borrowing in a real emergency. These rules hold that stake in balance:
 
-- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.6 (*What the Brake Never Does*).
+- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four (*Foundational Rights*), or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.6 (*What the Brake Never Does*).
 - **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Subcore 7-H §8 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
 - **Ordinary lives:** the outcome part rewards members only when median income holds up.
 
@@ -396,7 +396,7 @@ No treaty or binding international agreement binds the polity unless it meets al
 
 - **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) for independent review.
 - **Pre-ratification evaluation:** before the national assembly votes, the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
-- **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
+- **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four (*Foundational Rights*) rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
 - **Public registration** ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)): every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the Public Consular and Treaty Office.
 - **Rights Floor preserved:** no treaty or executive agreement may narrow the Chapter Four Rights Floor or bypass [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity). Where an external obligation conflicts with this Constitution, [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) governs.
 

@@ -10,7 +10,7 @@
 
 <br>
 
-Chapter Nine is the constitutional owner of **institutional alignment certification**: institutional classification, evaluation, forum review, outcomes, records, continuing review, and new material authority.
+Chapter Nine (*Institutional Alignment Certification*) is the constitutional owner of **institutional alignment certification**: institutional classification, evaluation, forum review, outcomes, records, continuing review, and new material authority.
 
 ### 1. Purpose, Role, and Scope
 

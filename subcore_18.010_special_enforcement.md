@@ -2,10 +2,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore, read as one text. It contains **Subcore 18-A** — the added rules for carrying out a binding order when the step involves money or assets, or force, and for finding and removing the root causes of enforcement failure. It follows [Chapter Eighteen](core_18.000_enforcement.md#chapter-eighteen-enforcement), which routes those steps here under [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement), and it is read before [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the core and the rest of the subcore, read as one text. It contains **Subcore 18-A** — the added rules for carrying out a binding order when the step involves money or assets, or force, and for finding and removing the root causes of enforcement failure. It follows [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement), which routes those steps here under [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement), and it is read before [Chapter Nineteen Governance and Legitimacy](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship). Chapter numbering and cross-references match the registry in `tools/architecture/chapter_numbers.json`.
 >
 > - **Constitutional owner:** the added safeguards for money and seizure, for any use or threat of force, and for root-cause evaluation of enforcement failure.
-> - **Anti-relocation rule:** this file adds to [Chapter Eighteen](core_18.000_enforcement.md#chapter-eighteen-enforcement) and never lowers it. It does not restate how binding orders are issued, who rules on disputes, or the Rights Floor limits on restriction, which stay where they are.
+> - **Anti-relocation rule:** this file adds to [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and never lowers it. It does not restate how binding orders are issued, who rules on disputes, or the Rights Floor limits on restriction, which stay where they are.
 >
 > **Upstream:** [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 > **Downstream:** [Subcore 18-B Special Enforcement Procedure](subcore_18.020_special_enforcement_procedure.md#subcore-18-b-special-enforcement-procedure).
@@ -50,7 +50,7 @@ Subcore 18-A is the constitutional owner of **special enforcement**: the added s
 **Role:** Where this file sits:
 
 - It receives the steps that [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement) sends here. The rest of the binding order stays under [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement).
-- It adds to [Chapter Eighteen](core_18.000_enforcement.md#chapter-eighteen-enforcement) sections 3 to 7 and never lowers them. It adds no new kind of consequence and does not reopen any binding order.
+- It adds to [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) sections 3 to 7 and never lowers them. It adds no new kind of consequence and does not reopen any binding order.
 - Its rules are read with **Article XXIX** (*Justice After Verified Violation*), so that no step under this file becomes revenge, cruelty, or a second punishment.
 
 Every step under this file applies these principles:
@@ -98,7 +98,7 @@ The same logic applies to failure. When the same kind of binding order repeatedl
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are kept safe from someone still dangerous;
     - [Continuity](core_00.000_preamble.md#continuity): recovering what is owed lets harm be repaired;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process);
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity);
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);

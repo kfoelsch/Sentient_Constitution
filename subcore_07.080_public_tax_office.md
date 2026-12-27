@@ -101,7 +101,7 @@ An assembly decides taxes and spending, and that does not change. Without an ind
     - [Oversight](definitions/apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the polity keeps room to borrow in a crisis, and [Flourishing](core_00.000_preamble.md#flourishing), because protected commitments are paid and no one below the survival floor pays more;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness);
 - Chapter Four Articles:
@@ -306,7 +306,7 @@ The office applies the schedule as written, without discretion:
 
 To meet the ceiling or the surplus, no assembly, executive, or office may:
 
-- reduce the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor of [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
+- reduce the Rights Floor of Chapter Four (*Foundational Rights*), or any payment that keeps a sentient at the survival floor of [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
 - reduce the protected funding floors or reserves of Independent Bodies or forums, or the emergency capacity reserves; or
 - default on public debt without a general rule of the assembly.
 

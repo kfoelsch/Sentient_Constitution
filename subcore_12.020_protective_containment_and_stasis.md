@@ -63,7 +63,7 @@ This file exists to close the structural gap between pre-merits emergency suspen
 
 - Preamble:
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because reversible containment protects society from severe harm without crossing into irreversible termination or involuntary mind alteration;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:

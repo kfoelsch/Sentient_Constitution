@@ -7,7 +7,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E position in Chapter Four</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part E position in Chapter Four (*Foundational Rights*)</span></strong></summary>
 
 > **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part E** presents **Articles XXV–XXVII** in that order.
 
@@ -27,7 +27,7 @@ Chapter Four, Part E, is the constitutional owner of **Rights Floors for physica
 
 **Purpose:** Part E governs physical and state boundaries — protecting freedom of movement, refuge, and non-statelessness while holding coercive, military, intelligence, covert, and counter-espionage powers to strict Rights Floors, independent authorization, mandatory essential records, and enforceable remedies so borders and exceptional powers cannot harden into unchecked control.
 
-**Role:** Part E is the fifth of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part E is the fifth of the seven parts of Chapter Four (*Foundational Rights*). It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part E covers Articles XXV through XXVII:
 
@@ -70,14 +70,14 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Systems-exit floor:** **Article XXIV** (*Interoperability, Portability, and Exit Integrity*).
-- **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
+- **Implementation layer:** Cross-regime recognition and its operational procedure are left to adopted implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
@@ -166,7 +166,7 @@ This Article sets out the floors for movement, refuge, and non-statelessness, an
   The floor applies under **Sentience Non-Exclusion**.
   - Movement includes:
     - physical movement for biological sentients;
-    - operationally equivalent forms for synthetic and hybrid sentients (relocation of instance, hosting-substrate change, or equivalent), subject to **Chapter Two** safety and continuity constraints.
+    - operationally equivalent forms for synthetic and hybrid sentients (relocation of instance, hosting-substrate change, or equivalent), subject to **Chapter Two** (*Values and Principles*) safety and continuity constraints.
 
 #### Article XXV-B: Refuge from Non-Compliance
 
@@ -200,7 +200,7 @@ A sentient facing a jurisdiction, federation, or adopter regime whose practice i
 - **Duties of receiving regimes:**
   - **Consider every claim:** The receiving regime must consider the claim and, where consistent with its own Rights-Floor, grant refuge.
   - **No substrate-class denial:** Refuge may not be denied on the ground that the claimant's substrate class differs from substrate classes the receiving regime ordinarily hosts, consistent with [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-  - **Exclusion only for documented hostility:** Movement and refuge admission may be excluded or conditioned for entrants who carry unremediated anti-constitutional conduct, show constitutional hostility, or show documented contempt or repudiation of the constitutional community, under the Chapter Three admission qualifier — subject to **Necessity**, **Proportionality**, **Procedural Fairness**, and [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - **Exclusion only for documented hostility:** Movement and refuge admission may be excluded or conditioned for entrants who carry unremediated anti-constitutional conduct, show constitutional hostility, or show documented contempt or repudiation of the constitutional community, under the Chapter Three (*Foundational Definitions*) admission qualifier — subject to **Necessity**, **Proportionality**, **Procedural Fairness**, and [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
   - **Coerced inflows:** Deliberate coercive expulsion or dumping designed to overwhelm receiving adopters is a regime-level violation by the origin or expelling regime. It does not auto-assign hosting to any particular receiving adopter when origin-primary or shared / federation backup recognition remains real. A particular adopter may refuse such instrumentally coerced inflows under **Necessity**, **Proportionality**, and **Feasibility** without extinguishing baseline recognition elsewhere.
   - **Climate-unlivability decisions:** An adopter that addresses climate-unlivability refuge must do so in published, contestable terms. That decision:
     - is not a Rights-Floor grant of climate refuge, and does not treat climate, by itself, as material non-compliance of a regime;
@@ -208,7 +208,7 @@ A sentient facing a jurisdiction, federation, or adopter regime whose practice i
     - must not narrow the protected grounds above where origin-regime practice is materially non-compliant;
     - must not narrow **Article I-A** (*Environmental Preconditions and Ecological Integrity*);
     - must not extinguish **Movement and Relocation** under **Article XXV-A** (*Movement and Relocation*) where continued presence materially impairs survival, dignity, Rights-Floor access, or freedom from manipulation.
-  - Operational procedures for cross-regime recognition are left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
+  - Operational procedures for cross-regime recognition are left to adopted implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md).
 
 #### Article XXV-C: Non-Statelessness
 
@@ -246,7 +246,7 @@ Rights only work if there is a government or community obligated to uphold them.
   - provide [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) pathways.
 
   Each function must be real, not merely formal: reachable by the sentient, through a forum that will hear them. This is a **no-zero-regime recognition floor**, and it applies under [Sentience Non-Exclusion](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion).
-- **Recognition is not hosting or citizenship:** Recognition means a regime answers for the three functions above. It does not by itself entitle the sentient to reside in, be hosted by, or hold full local territorial franchise in that regime, consistent with Chapter Three [recognition vs hosting](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). What recognition guarantees for geography-independent participation and contribution is set out in **Article XXV-E** (*Recognized Sentients and Non-Territorial Participation*).
+- **Recognition is not hosting or citizenship:** Recognition means a regime answers for the three functions above. It does not by itself entitle the sentient to reside in, be hosted by, or hold full local territorial franchise in that regime, consistent with Chapter Three (*Foundational Definitions*) [recognition vs hosting](definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting). What recognition guarantees for geography-independent participation and contribution is set out in **Article XXV-E** (*Recognized Sentients and Non-Territorial Participation*).
 
 **What is left out:**
 
@@ -286,7 +286,7 @@ When a sentient's recognition is at stake or a regime changes, the origin regime
   - **First in line:** Where an origin, expelling, collapsing, withdrawing, or exiting regime still exists and can recognize the sentient, that regime keeps **primary** recognition responsibility.
   - **Backup:** Where that regime is gone, refuses, or otherwise leaves a gap, shared or federation interim recognition must be arranged consistent with **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), with the roles named under [**CI-4.275 §6**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-6-article-xxv-c-non-statelessness--interim-recognition-arrangements) (*Interim recognition arrangements*), so the sentient never hits zero recognition.
   - **Protection in the gap:** Until durable recognition is in place, interim recognition arrangements must provide real standing, adjudication, and remedy access. A sentient awaiting backup recognition is not treated as having none.
-- **Survives structural breaks:** Parent-system collapse, adopter withdrawal, federation exit, or comparable structural discontinuity does not extinguish a sentient's Chapter Four protection.
+- **Survives structural breaks:** Parent-system collapse, adopter withdrawal, federation exit, or comparable structural discontinuity does not extinguish a sentient's Chapter Four (*Foundational Rights*) protection.
 - **Restricted-status recognition:** Where documented anti-constitutional conduct, constitutional hostility, or contempt or repudiation of the constitutional community is present, regimes may impose conditions, monitoring, or restricted status on recognition.
   - These must not extinguish core Rights-Floor, **Redress and Remediation**, and **Procedural Fairness** protections.
   - Restricted status must not be fabricated or applied under a mislabeled basis.
@@ -403,7 +403,7 @@ Limitations on movement, migration, or refuge must satisfy **Chapter Two §7.1**
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
@@ -445,7 +445,7 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
 
 **What is outside this Article:**
 
-- **What this Article does not cover — killing as punishment:** This Article does not cover a state, or a similar power, taking someone's life as a punishment or as some other deliberate outcome outside of combat. That is banned outright by **Article XXIX-B** (*Restriction Floors*) and by the **Chapter Three** definition of *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)*. That ban stands on its own, separate from this Article.
+- **What this Article does not cover — killing as punishment:** This Article does not cover a state, or a similar power, taking someone's life as a punishment or as some other deliberate outcome outside of combat. That is banned outright by **Article XXIX-B** (*Restriction Floors*) and by the **Chapter Three** (*Foundational Definitions*) definition of *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)*. That ban stands on its own, separate from this Article.
   - Nothing in this Article allows, justifies, widens, or gives a legal basis for such a killing — whether a human, a machine, or a human and machine working together makes the decision.
   - Calling it combat, an emergency, a use of force, or a decision handed to an automated system does not turn a punishment killing into something this Article governs.
   - If a situation that began as a use of force or the use of an automated or coercive system turns into a question of punishing someone in this way, it is decided only under **Article XXIX-B** (*Restriction Floors*) and *Irreversible Deprivation Measure*. Nothing in this Article may be used to interpret it.
@@ -455,13 +455,13 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test),
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXX** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXIX-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)* — **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
+- Downstream: **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions, **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article VI-A** (*Dignity and Equal Moral Standing*) dignity, **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits (overt-power counterpart), **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) emergency-measure limits, **Article XXX** (*Timely Retrospective Review and Restorative Alignment*) conflict resolution, **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) Adoption Transition governance. Cross-reference: **Article XXIX-B** (*Restriction Floors*) and Chapter Three (*Foundational Definitions*) *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)* — **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
 - Read with: [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](definitions/force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated); Chapter Three *Use of Force*, *Weapons of Mass Harm*, *Combatant / Non-Combatant Distinction*, *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)*, *Existential Risk*, *Reversibility*, *Redress and Remediation*.
 </details>
 
@@ -498,7 +498,7 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
   - Generalized taxonomy-of-convenience reclassifications that sweep protected populations into combatant status are non-compliant.
   - Denial-of-quarter, collective retaliation, and targeting of sentients because of **Protected Characteristics** or their material proxies are non-compliant.
 - **Weapons of mass harm and existential-risk scrutiny:** Weapons whose use foreseeably causes casualty, ecological, informational, or infrastructural harm at a scale that materially implicates **Article I-A** (*Environmental Preconditions and Ecological Integrity*) environmental preconditions or **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny are subject to high scrutiny under those provisions.
-  - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three**.
+  - Possession, transfer, deployment, and use decisions must be reasoned against **Existential Risk** under **Chapter Three** (*Foundational Definitions*).
   - Framings that treat such weapons as ordinary force-escalation tools rather than as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) objects are non-compliant.
 
 #### Article XXVI-B: Autonomous Lethal Systems and Autonomous Coercion Tools
@@ -506,14 +506,14 @@ This Article states the Rights-Floor for overt use of force, armed conflict, and
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality),
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity),
   - [§19.1 Alignment Requirement](core_02.050_governance_incentive_application.md#191-alignment-requirement),
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
-- Downstream: **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits, **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) overt-force floor, **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness baseline (systems-layer counterpart), **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship and autonomy-scaling, **Article XVII-F** (*Resilience and Self-Healing Baseline*) resilience and self-healing baseline. Cross-reference: **Article XXIX-B** (*Restriction Floors*) and Chapter Three *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)* — **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
+- Downstream: **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) existential-risk scrutiny, **Article X-A** (*Agency and Freedom from Manipulation*) freedom from manipulation, **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) covert-power limits, **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*) overt-force floor, **Article XVII-A** (*Reliability and Trustworthiness Baseline*) reliability and trustworthiness baseline (systems-layer counterpart), **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) autonomy-stewardship and autonomy-scaling, **Article XVII-F** (*Resilience and Self-Healing Baseline*) resilience and self-healing baseline. Cross-reference: **Article XXIX-B** (*Restriction Floors*) and Chapter Three (*Foundational Definitions*) *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)* — **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*) *Non-conflation* discipline applies.
 - Read with:
   - [**Def.A4** *Use of Force, Autonomous Coercion, Autonomous Lethal Systems, and Weapons of Mass Harm*](definitions/force_and_coercion.md#defa4-use-of-force-autonomous-coercion-autonomous-lethal-systems-and-weapons-of-mass-harm) (joint invocation where materially implicated);
   - Chapter Three *Autonomous Lethal System*, *Autonomous Coercion Tool*, *[Irreversible Deprivation Measure](definitions/force_and_coercion.md#defa44-irreversible-deprivation-measure)*, *Coercion and Manipulation*, *Reversibility*; [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) for class-scaled governance.
@@ -568,7 +568,7 @@ This Article sets out the high-scrutiny floor for autonomous lethal and coercive
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity).
 - Read with: **Article XXVI-A** (*Use of Force, Armed Conflict, and Military-Power Limits*), **Article XXVI-D** (*Act Records for Exceptional Powers*), and **Article XXVII-F** (*Covert-Power Accountability and Remedy*).
 </details>
 
@@ -599,7 +599,7 @@ Conscription, emergency deployments of force, and accountability for overt force
   - scope-creep into non-emergency conduct.
 
   A restriction or deployment of force may keep going after review only if someone independent has shown that it is still truly needed (**Necessity**) and that it does no more harm than the situation calls for (**Proportionality**), and that finding is written into its Act Record, as **Article XXVI-D** (*Act Records for Exceptional Powers*) requires.
-- **Accountability and remedy:** Wrongful use of force gives rise to **Redress and Remediation** under **Chapter Three**.
+- **Accountability and remedy:** Wrongful use of force gives rise to **Redress and Remediation** under **Chapter Three** (*Foundational Definitions*).
   - **Article XVIII** (*Audit, Transparency, and Independent Verification*) independent-verification and **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*) continuous-audit **practice** apply.
   - Information used to authorize or conduct force is subject to **Article XXVII-F** (*Covert-Power Accountability and Remedy*) taint and remedy discipline where relevant.
   - Sole control by operational-force bodies over authorization, review, and legality assessment for their own conduct is prohibited on the same terms as **Article XXVII-F** (*Covert-Power Accountability and Remedy*).
@@ -608,7 +608,7 @@ Conscription, emergency deployments of force, and accountability for overt force
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Read with: [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (6.000 §9); [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action) (6.000 §8); [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
 </details>
 
@@ -653,7 +653,7 @@ An existing official record can serve as the Act Record if it contains all of th
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
@@ -703,7 +703,7 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Read with: **Article XXVI-D** (*Act Records for Exceptional Powers*), **Article XXVII-B** (*Counter-Espionage Scope and Pre-Crisis Protocols*), **Article XXVII-D** (*Counter-Espionage Suspects, Operations, and Investigation Review*), **Article XXVII-E** (*Safeguards on Covert Measures*), and **Article XXVII-F** (*Covert-Power Accountability and Remedy*).
 </details>
 
@@ -743,8 +743,8 @@ This Article sets out the core limits on security, intelligence, and covert powe
 - **No generalized population surveillance:** Persistent or population-scale surveillance, tracking, pattern extraction, or cross-context identity linkage is prohibited absent a demonstrated and extraordinary justification.
   - Any such justification must satisfy:
     - this chapter;
-    - **Chapter Two**;
-    - **Chapter Three**;
+    - **Chapter Two** (*Values and Principles*);
+    - **Chapter Three** (*Foundational Definitions*);
     - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**; and
     - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, where applicable.
 
@@ -753,7 +753,7 @@ This Article sets out the core limits on security, intelligence, and covert powe
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
@@ -800,7 +800,7 @@ Any use of force goes through **Article XXVI-A** (*Use of Force, Armed Conflict,
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
@@ -850,7 +850,7 @@ Counter-espionage investigations and security vetting under **Article XXVII-B** 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
@@ -913,7 +913,7 @@ Being suspected of espionage never reduces anyone's rights — every counter-esp
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Read with: **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXVI-D** (*Act Records for Exceptional Powers*), and **Article XXVII-F** (*Covert-Power Accountability and Remedy*).
 - Read with: [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*), which bounds every search and seizure, including a covert one.
 </details>
@@ -964,7 +964,7 @@ Every covert or secrecy-constrained measure under **Article XXVII-A** (*Security
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Read with: **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*), **Article XXVI-D** (*Act Records for Exceptional Powers*), and **Article XXVII-E** (*Safeguards on Covert Measures*).
 </details>
 

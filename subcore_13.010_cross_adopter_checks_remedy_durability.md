@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in the former Chapter Nineteen (*Final Standing Effect, Restoration, and Enforcement*), now Chapter Thirteen: §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Thirteen keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 13-A**. Until 2026-11-21 its text was in the former Chapter Nineteen (*Final Standing Effect, Restoration, and Enforcement*), now Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*): §3 was the body of §3.4 (*Gatekeeper Checks Across Adopters and Levels of Trust*), and §4 was the body of §5.2 (*Remedy-System Durability*), including the remedy-parity funding minimum. Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) keeps one line for each guarantee and links the full text here.
 >
-> **Upstream:** [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), which keeps the final standing effect, anti-aggregation, the plain statement of effect, public notice, restoration, and the other enforcement-realism rules whole, and one line for each guarantee in this file.
+> **Upstream:** [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), which keeps the final standing effect, anti-aggregation, the plain statement of effect, public notice, restoration, and the other enforcement-realism rules whole, and one line for each guarantee in this file.
 > **Downstream:** [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*); [CS-4.320 §9](corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md#cs-4320-9-cross-jurisdiction-execution-and-anti-evasion-controls) (*Cross-jurisdiction execution and anti-evasion controls*).
 
 </details>
@@ -28,7 +28,7 @@ Subcore 13-A is the constitutional owner of two sets of detail that [Chapter Thi
 
 <br>
 
-*In plain terms: Chapter Thirteen says that a lock follows a sentient across a border without their whole Standing Record, and that remedies must be funded as well as punishments. This file sets out how both work, the same way for every adopter.*
+*In plain terms: Chapter Thirteen (Final Standing Effect, Restoration, and Enforcement) says that a lock follows a sentient across a border without their whole Standing Record, and that remedies must be funded as well as punishments. This file sets out how both work, the same way for every adopter.*
 
 **Purpose:** Subcore 13-A specifies how cross-adopter lock checks operate without exposing full Standing Records and how remedy systems stay funded and durable.
 
@@ -62,7 +62,7 @@ Two adopters that trust each other are tempted to share more than they should, a
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): harm is repaired, not only punished, and private data stays private;
     - [Continuity](core_00.000_preamble.md#continuity): remedy capacity lasts, and adopters can cooperate and later merge;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).

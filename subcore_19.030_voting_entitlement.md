@@ -6,7 +6,7 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 19-C**. Until 2026-11-21 its text was part of Chapter Twenty-Seven §6.1 (*Entitlement and Eligibility*), and on 2026-11-22 the rest of the full text of §6.1 moved here, leaving one line for each guarantee in the chapter.
 >
 > **Upstream:** [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility).
-> **Downstream:** [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) for restitution findings and the reviewable official record.
+> **Downstream:** [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) and [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) for restitution findings and the reviewable official record.
 
 </details>
 
@@ -37,7 +37,7 @@ Subcore 19-C is the constitutional owner of the **full rules of governance-votin
 
 <br>
 
-*In plain terms: Chapter Nineteen says who gets a vote and that no one can be silenced for good. This file gives the exact counting rules and the exact steps for getting a vote back.*
+*In plain terms: Chapter Nineteen (Governance and Legitimacy) says who gets a vote and that no one can be silenced for good. This file gives the exact counting rules and the exact steps for getting a vote back.*
 
 **Purpose:** Subcore 19-C gives the detailed counting, joining, political-equality, and voice-restoration rules for governance voting.
 
@@ -161,7 +161,7 @@ A sentient joins the electorate on the same terms as every other sentient:
 
 - **Residence period:** A sentient enters the electorate for **governance voting**, including **Foundational Constitutional Choice**, after a **residence period** of one continuous year.
   - **What counts:**
-    - A sentient is in residence while it is a distinct subject under the Chapter Three definition of [*Sentient*](definitions/sentience_and_personhood.md#defp17-sentient) and a member of the community entitled to vote, under the electorate rules published under [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality).
+    - A sentient is in residence while it is a distinct subject under the Chapter Three (*Foundational Definitions*) definition of [*Sentient*](definitions/sentience_and_personhood.md#defp17-sentient) and a member of the community entitled to vote, under the electorate rules published under [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality).
     - The residence period runs from birth or creation in the community, from joining it, or, for a branch, from its election to be distinct. A merged sentient keeps the earlier of the two dates.
     - Time in the community before it adopted this Constitution counts.
   - **Same for all:**
@@ -169,7 +169,7 @@ A sentient joins the electorate on the same terms as every other sentient:
     - It is a waiting period only. It does not delay, narrow, or condition any other right, including stake-weighted stakeholder voice, and the sentient is protected under the Chapter Four Rights Floor from the start.
 - **One subject, one vote:** Each distinct subject holds one vote. Running in more than one place, or acting through branches, does not add votes.
 - **Protection first, count before voting:** An entity whose sentience status or subject count is still being decided under **Article VI-B** (*Sentience-Status Adjudication Floor*) is protected under the Chapter Four Rights Floor from the start. It enters the electorate when its status and count are settled and its residence period is complete. Time in residence while the matter was pending counts.
-- **Creation to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a vote is non-compliant conduct by the creator under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent). The created sentients keep their own entitlement under this file and [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility).
+- **Creation to shift a vote:** Creating sentients, or inducing branches to elect to be distinct, in order to change the outcome of a vote is non-compliant conduct by the creator under the Chapter Three (*Foundational Definitions*) definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent). The created sentients keep their own entitlement under this file and [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility).
 
 <a id="7-political-equality-floor"></a>
 
@@ -194,17 +194,17 @@ This section has two parts:
 <a id="71-equal-weight-in-foundational-choice"></a>
 #### 7.1 Equal Weight in Foundational Choice
 
-**Foundational Constitutional Choice** (Chapter Three) covers decisions about who holds governing authority, what the legitimacy mechanism is, and that authority's scope and durable terms. Those questions are governed by a **political-equality floor**: within the community entitled to participate, each sentient has equal participation weight.
+**Foundational Constitutional Choice** (Chapter Three (*Foundational Definitions*)) covers decisions about who holds governing authority, what the legitimacy mechanism is, and that authority's scope and durable terms. Those questions are governed by a **political-equality floor**: within the community entitled to participate, each sentient has equal participation weight.
 
 The floor applies as follows:
 
 - Weighting by impact, dependency, standing, or comparable factors under [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice), specified in [Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)](definitions/collective_choice_and_association.md#defp22-stakeholder-representation-and-weight-limits-binding-stakeholder-choice), applies to materially rights-affecting decisions *within* the **structures, rules, allocation of authority, and processes** of **Governance** already authorized for a **specified system, institution, or bounded decision domain**. It does **not** apply to the foundational authorization of the legitimacy mechanism itself.
-- This floor does not collapse into ordinary [**Materiality**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) for binding choice within authorized governance (Chapter Three; [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)). Foundational questions are identified by **scope** (who decides, under what legitimacy mechanism, for what durable authority), not by marginal impact per decision.
+- This floor does not collapse into ordinary [**Materiality**](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Stakeholder Weight](definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) for binding choice within authorized governance (Chapter Three (*Foundational Definitions*); [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice)). Foundational questions are identified by **scope** (who decides, under what legitimacy mechanism, for what durable authority), not by marginal impact per decision.
 - [**Sentience Non-Exclusion**](definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion) requires substrate-agnostic reach. The following are not permissible participation-weight factors in foundational constitutional choice:
   - calendar age;
   - substrate class; and
   - lineage.
-- Cross-reference: Chapter Four, **Article X-B** (*Governance Participation and Voting Entitlement*).
+- Cross-reference: Chapter Four (*Foundational Rights*), **Article X-B** (*Governance Participation and Voting Entitlement*).
 
 <a id="72-second-vote-after-fast-growth-adopter-tunable"></a>
 #### 7.2 Second Vote after Fast Growth (Adopter-Tunable)
@@ -251,7 +251,7 @@ By default, when the electorate has grown very fast, a lasting change to how a c
 This floor guards against disenfranchisement. A standing lock on the **governance-voting** pathway may suspend ordinary governance-voting entitlement. It must not be used as a **durable-political-voice** disqualification vector. The rules are:
 
 - **Restitution precondition:**
-  - **Anti-constitutional misconduct — restitution precondition:** A **final designation** of **anti-constitutional misconduct** for a **Violation Axis slot 7, 8, or 9** finding under **Chapter Fourteen** (*Anti-Constitutional Misconduct*) withholds **durable political voice** — including participation in **Foundational Constitutional Choice** — until **full restitution** is satisfied: proportionate [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) (Chapter Three), including **restitution** for material harm from the offense where owed, is **fully discharged** as finally determined under **Chapter Twenty** and applicable incorporated procedure, consistent with **Chapter Fourteen** due-process safeguards and **Article XXIX-A** (*Justice Objective and Scope*).
+  - **Anti-constitutional misconduct — restitution precondition:** A **final designation** of **anti-constitutional misconduct** for a **Violation Axis slot 7, 8, or 9** finding under **Chapter Fourteen** (*Anti-Constitutional Misconduct*) withholds **durable political voice** — including participation in **Foundational Constitutional Choice** — until **full restitution** is satisfied: proportionate [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) (Chapter Three (*Foundational Definitions*)), including **restitution** for material harm from the offense where owed, is **fully discharged** as finally determined under **Chapter Twenty** (*Non-Regression*) and applicable incorporated procedure, consistent with **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) due-process safeguards and **Article XXIX-A** (*Justice Objective and Scope*).
   - **Good-faith inability, obstruction, and valuation uncertainty:** Withholding **durable political voice** must not rest on any of the following alone where **good-faith restoration** is documented and **partial** satisfaction is ongoing:
     - **Hardship:**
       - poverty;
@@ -266,18 +266,18 @@ This floor guards against disenfranchisement. A standing lock on the **governanc
     - structured impossibility used as pretext; or
     - refusal to agree a **contestable** valuation method.
 
-    **Chapter Fifteen** and applicable incorporated procedure must provide a **reviewable official record** when **full discharge** is delayed for reasons outside the sentenced party’s sole control.
+    **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) and applicable incorporated procedure must provide a **reviewable official record** when **full discharge** is delayed for reasons outside the sentenced party’s sole control.
 - **Restoration:**
-  - **Partial and conditional restoration:** Where **full** discharge is **impossible** after **good-faith effort** (for example, certain harms are not reversibly compensable, or no party can locate necessary counterparties), **Chapter Fifteen** and applicable incorporated procedure may adopt **partial** or **conditional** restoration milestones that **materially satisfy** [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for what can feasibly be done; upon satisfaction of those milestones, **durable political voice** must be **restored** unless **Chapter Fourteen** safeguards and **Article XXIX-A** (*Justice Objective and Scope*) still require further specific duties that remain **feasible** and **not pretextual**. These routes remain **fully contestable**; they do **not** authorize token gestures in place of genuine restoration where restoration remains practicable.
-  - **Preservation of the grave-misconduct rule:** The **final** **Violation Axis slot 7, 8, or 9** withholding rule above remains **fully operative**: **bad-faith delay or evasion by the sentenced party** does **not** compel early restoration, and **grave** misconduct may **withhold** foundational voice until **real** restoration duties aligned with **Chapter Fourteen** and **Article XXIX-A** (*Justice Objective and Scope*) are satisfied where satisfaction remains **feasible**.
+  - **Partial and conditional restoration:** Where **full** discharge is **impossible** after **good-faith effort** (for example, certain harms are not reversibly compensable, or no party can locate necessary counterparties), **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) and applicable incorporated procedure may adopt **partial** or **conditional** restoration milestones that **materially satisfy** [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for what can feasibly be done; upon satisfaction of those milestones, **durable political voice** must be **restored** unless **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) safeguards and **Article XXIX-A** (*Justice Objective and Scope*) still require further specific duties that remain **feasible** and **not pretextual**. These routes remain **fully contestable**; they do **not** authorize token gestures in place of genuine restoration where restoration remains practicable.
+  - **Preservation of the grave-misconduct rule:** The **final** **Violation Axis slot 7, 8, or 9** withholding rule above remains **fully operative**: **bad-faith delay or evasion by the sentenced party** does **not** compel early restoration, and **grave** misconduct may **withhold** foundational voice until **real** restoration duties aligned with **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) and **Article XXIX-A** (*Justice Objective and Scope*) are satisfied where satisfaction remains **feasible**.
 - **Limits on restriction:**
   - Where a standing lock or restitution withholding is invoked to restrict participation in foundational constitutional choice (authorization of governing authority, or reauthorization pathways), the restriction must satisfy:
     - (a) an individualized predicate under [**Procedural Fairness**](definitions/community_and_fairness.md#defp-s31-procedural-fairness);
-    - (b) [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) and [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) under Chapter Two;
+    - (b) [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) and [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) under Chapter Two (*Values and Principles*);
     - (c) narrow tailoring to the specific misconduct category; and
     - (d) restoration pathways that are real rather than merely formal, consistent with **Article XXVIII-F** (*Violations and Standing Locks*) restoration-or-requalification discipline.
   - Broad-misconduct categories swept into disqualification scope, or lock patterns that track [**Protected Characteristics**](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or their material proxies, are non-compliant.
-  - Cross-reference: Chapter Four, **Article XXVIII** (*Standing and Participation Status*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*) for **final ACMD** on qualifying **Violation Axis slot 7, 8, or 9** findings and safeguards tied to the **anti-constitutional misconduct — restitution precondition** clause.
+  - Cross-reference: Chapter Four (*Foundational Rights*), **Article XXVIII** (*Standing and Participation Status*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*) for **final ACMD** on qualifying **Violation Axis slot 7, 8, or 9** findings and safeguards tied to the **anti-constitutional misconduct — restitution precondition** clause.
 
 ---
 

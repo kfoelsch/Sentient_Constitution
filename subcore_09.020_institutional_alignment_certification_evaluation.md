@@ -21,11 +21,11 @@
 > | Subcore 9-F | 5 | Subcore 8-F §5 Challenging a Certification | the challenge path |
 > | Subcore 9-F | 6 | Subcore 8-F §6 Relationship to Standing | the standing bridge |
 >
-> - **Constitutional owner (joint with Chapters Eight and Nine):** forum-supervised alignment certification and related System Certification Records and Institutional Certification Records. Chapter Nine adds the institutional subject. It adds no new forum family, no new seat, and no new outcome word.
-> - **Anti-relocation rule:** Subcore 9-B does not restate Subcore 8-B evaluation mechanics for a System, the Chapter Five System Charter and Institutional Charter fields, the Chapter Six Four-Seat Requirement, the institutional duties in [corpus_institutions](corpus_institutions.md), Chapter Ten standing measurement, or Chapter Ten standing effects.
+> - **Constitutional owner (joint with Chapters Eight and Nine):** forum-supervised alignment certification and related System Certification Records and Institutional Certification Records. Chapter Nine (*Institutional Alignment Certification*) adds the institutional subject. It adds no new forum family, no new seat, and no new outcome word.
+> - **Anti-relocation rule:** Subcore 9-B does not restate Subcore 8-B evaluation mechanics for a System, the Chapter Five System Charter and Institutional Charter fields, the Chapter Six Four-Seat Requirement, the institutional duties in [corpus_institutions](corpus_institutions.md), Chapter Ten (*Standing Assessment*) standing measurement, or Chapter Ten (*Standing Assessment*) standing effects.
 >
-> **Upstream:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Charters; [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence; [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) and [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) continue it); Chapter Fifteen forum supervision.
-> **Downstream:** Chapter Ten Standing Records and verified inputs; Chapter Ten standing effects.
+> **Upstream:** [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) Charters; [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence; [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) ([Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) and [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) continue it); Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum supervision.
+> **Downstream:** Chapter Ten Standing Records and verified inputs; Chapter Ten (*Standing Assessment*) standing effects.
 
 </details>
 
@@ -48,7 +48,7 @@
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - Read with:
   - [Institutional Alignment Certification](definitions/institutional_certification.md#defc-i21-institutional-alignment-certification) and
-  - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*Chapter Three meanings*);
+  - [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) (*Chapter Three (Foundational Definitions) meanings*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*);
   - **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 - Worked examples (they add no rule): [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs) (*three invented Institutions walked through this file*).
@@ -92,7 +92,7 @@ Subcore 9-B is the constitutional owner of **the evaluation of institutional ali
 
 <br>
 
-*In plain terms: Chapter Eight asks whether a system is aligned. Chapter Nine asks the same of the institution that runs systems, or that holds authority without running one. An institution can be aligned while one of its systems is not, and the reverse, so a system's certification belongs to the system. An institution's certification cites those certifications and adds what only the institution can answer for. One system can appear under several institutions, or under none. Nothing here lets a certification stand in the way of starting an institution.*
+*In plain terms: Chapter Eight (System Alignment Certification) asks whether a system is aligned. Chapter Nine (Institutional Alignment Certification) asks the same of the institution that runs systems, or that holds authority without running one. An institution can be aligned while one of its systems is not, and the reverse, so a system's certification belongs to the system. An institution's certification cites those certifications and adds what only the institution can answer for. One system can appear under several institutions, or under none. Nothing here lets a certification stand in the way of starting an institution.*
 
 **Purpose:** Subcore 9-B sets the evaluation that decides whether an Institution can be certified as aligned. The Institution may run systems or may hold authority without running one. It is asked what only the Institution can answer for: whether it does what its Institutional Charter says, who answers for its authority, what it rewards in its own members, and whether the independent checks on it can actually be used.
 
@@ -180,7 +180,7 @@ On the System's side:
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): certification goes only to institutions whose decisions serve the sentients they affect;
     - [Continuity](core_00.000_preamble.md#continuity): evaluation finds weaknesses before they threaten shared systems;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation);
   - [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure);
   - [§19.1.4 Role-Depth and Material-Responsibility Pathways](core_02.050_governance_incentive_application.md#1914-role-depth-and-material-responsibility-pathways);

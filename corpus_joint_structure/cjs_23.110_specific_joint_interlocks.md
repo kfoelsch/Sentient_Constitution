@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-23.110** (*Specific joint interlocks and shared abstractions*), including **CJS-23.110 §1**, **CJS-23.110 §3**, **CJS-23.110 §4**, and **CJS-23.110 §5**.
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-23.110** (*Specific joint interlocks and shared abstractions*), including **CJS-23.110 §1**, **CJS-23.110 §3**, **CJS-23.110 §4**, and **CJS-23.110 §5**.
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) or the [joint-structure reader guide](cjs_reader_guide.md). Most readers reach a section in this file from a citation rather than reading the family front to back.
 
@@ -29,7 +29,7 @@
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*);
   - [CJS-0.110 §3](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) (*Shared Implementation-Corpus Preamble Contract*);
   - [Chapter Two §14.4.4](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
-  - [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+  - [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 <details>
@@ -63,7 +63,7 @@ Core home: 23
 
 This file is the joint-structure implementation home for **CJS-23.110** (*Specific joint interlocks and shared abstractions*), including **CJS-23.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*), **CJS-23.110 §3** (*Cross-Implementation Trust Integrity (Joint Operation Model)*), **CJS-23.110 §4** (*Class-Scaled Seat Staffing and Competency Redundancy*), and **CJS-23.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*).
 
-*In plain terms: this is the joint-structure adopted implementation text in [Corpus](../definitions/corpus_and_authority.md#defi13-corpus) — the shared glue when systems, institutions, and forums have to be read together. It is not [Chapter Nineteen](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (who may govern). Open the section you were sent to — not this file front to back.*
+*In plain terms: this is the joint-structure adopted implementation text in [Corpus](../definitions/corpus_and_authority.md#defi13-corpus) — the shared glue when systems, institutions, and forums have to be read together. It is not [Chapter Nineteen Governance and Legitimacy](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (who may govern). Open the section you were sent to — not this file front to back.*
 
 ## Purpose, Role, and Scope
 
@@ -71,7 +71,7 @@ This file is the joint-structure implementation home for **CJS-23.110** (*Specif
 
 **Role:** This file states joint interlocks for delegated authority, trust integrity, class-scaled staffing, and shared procedural terms. The domain layers retain their local operative rules.
 
-**Layer:** This file is **CJS**, the joint-structure adopted implementation text named in [Chapter One §11 Adopted Implementation Corpus](../core_01.000_constitutional_map.md#11-adopted-implementation-corpus). Constitutional term meaning stays in [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions). Which chapter or adopted corpus owns a domain stays in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). [Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) is unchanged. Adopted under [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge), this text implements the Constitution; it does not narrow it.
+**Layer:** This file is **CJS**, the joint-structure adopted implementation text named in [Chapter One §11 Adopted Implementation Corpus](../core_01.000_constitutional_map.md#11-adopted-implementation-corpus). Constitutional term meaning stays in [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions). Which chapter or adopted corpus owns a domain stays in the [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights). [Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) is unchanged. Adopted under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge), this text implements the Constitution; it does not narrow it.
 
 When more than one adopted corpus applies to the same facts, use the default reading stack in [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations): **CJS → CS → CI → CF**. The [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule among jointly applicable incorporated obligations: [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer).
 
@@ -79,7 +79,7 @@ When more than one adopted corpus applies to the same facts, use the default rea
 
 - [**CS**](../corpus_systems.md) — [System](../definitions/systems_institutions_charters.md#defc-s98-system) classification and stewardship
 - [**CI**](../corpus_institutions.md) — institutional formation, [Governance](../definitions/governance_architecture.md#defa-s43-governance), oversight, and dissolution
-- [**CF**](../corpus_forum.md) — forum operations under [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)
+- [**CF**](../corpus_forum.md) — forum operations under [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)
 
 The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) (*operational cluster library (oDef)*) and continues through **CJS-3.135** (*Integrative cross-leg operations (oDef.22–oDef.23)*). Label homes: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) (*Section Identifiers and Article References*).
 
@@ -104,7 +104,7 @@ The shared operational cluster library starts at [CJS-3.105](cjs_03.105_cross_im
   - **CJS-23.110 §1.2** (*Attachment publication*);
   - [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-01-topic-router-stable-ids) (*Cross-File Routing*).
 - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-- Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*).
+- Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen (*Sta…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*).
 
 </details>
 
@@ -234,7 +234,7 @@ The constitutional requirements for authorized roles, competency, and succession
     - **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interface*).
   - **Topic router:**
     - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*).
+    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen (*Sta…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*).
     - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-15.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
     - Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-15.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
@@ -262,7 +262,7 @@ Before applying these procedural role terms, apply the role-definition preface i
 
 For **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*), a **delegated subunit** is the institutional application of **Delegated binding body**: a standing or recurring internal body — a division, chamber, committee, designated panel, or regional or functional office with decision rights — that exercises materially binding delegated authority for the parent institution and is not the institution's sole governing plenary.
 
-Forum-specific detail, including forum families, routing, appeals, and specialist chamber doctrine, remains in [**CF-15.405**](../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*) and related **CF** sections. Where **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*) states forum-specific delegated-authority duties or illustrations, **CF** text governs for **Chapter Fifteen** forums. Where **CI** and **CF** obligations overlap, the clearly adopted rule with the [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs under [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
+Forum-specific detail, including forum families, routing, appeals, and specialist chamber doctrine, remains in [**CF-15.405**](../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*) and related **CF** sections. Where **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*) states forum-specific delegated-authority duties or illustrations, **CF** text governs for **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) forums. Where **CI** and **CF** obligations overlap, the clearly adopted rule with the [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs under [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
 
 It is non-compliant to treat a body or route as valid if the official records do not make lawful authority, independence safeguards, backup routes, and contest routes auditable where they materially apply.
 

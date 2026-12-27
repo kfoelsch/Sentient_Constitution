@@ -2,19 +2,19 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty**: substantive non-regression and substantive amendment validity (Substantive Test 1). **Chapter Twenty-One** is in [`core_21.000_amendment_ratification.md`](core_21.000_amendment_ratification.md). **Chapter Twenty-Two** is in [`core_22.000_expansion_supremacy.md`](core_22.000_expansion_supremacy.md). Amendment validity must preserve both [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity** — and must not hollow the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) below [material stake](core_00.000_preamble.md#material-stake) requirements. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty** (*Non-Regression*): substantive non-regression and substantive amendment validity (Substantive Test 1). **Chapter Twenty-One** (*Amendment and Ratification*) is in [`core_21.000_amendment_ratification.md`](core_21.000_amendment_ratification.md). **Chapter Twenty-Two** (*Expansion and Supremacy*) is in [`core_22.000_expansion_supremacy.md`](core_22.000_expansion_supremacy.md). Amendment validity must preserve both [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** and **Continuity** — and must not hollow the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) below [material stake](core_00.000_preamble.md#material-stake) requirements. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
 > **Attached subcore file:** [Subcore 20-A Non-Regression Determinations](subcore_20.010_non_regression_determinations.md#subcore-20-a-non-regression-determinations) holds the trade-off rule, who decides, replacements, corrections, protective steps, and owner routing.
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty lives and what stays here</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty (*Non-Regression*) lives and what stays here</span></strong></summary>
 
 > Where this lives (navigation):
-> - **Constitutional owner:** substantive non-regression floor; Substantive Test 1 (substantive non-regression invalidity); anti-evasion. Procedural validity, ratification, amendment procedure requirements, and the referral of serious bad-faith conduct are in **Chapter Twenty-One**. Supremacy relative to other norms and external legal orders are in **Chapter Twenty-Two**.
+> - **Constitutional owner:** substantive non-regression floor; Substantive Test 1 (substantive non-regression invalidity); anti-evasion. Procedural validity, ratification, amendment procedure requirements, and the referral of serious bad-faith conduct are in **Chapter Twenty-One** (*Amendment and Ratification*). Supremacy relative to other norms and external legal orders are in **Chapter Twenty-Two** (*Expansion and Supremacy*).
 > - **Implementation owner:** designated implementation text governs execution mechanics for review operations, publication workflows, designated institutional procedure, forum operations where designated, and cross-implementation joint structure where designated.
-> - **Anti-relocation rule:** this chapter does not assign final offense labels, numeric slots, or sanction taxonomy. Numeric Contribution and Violation slots remain measured on the [Subcore 10-D §8 unified proportional LEQU scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes), with separate axis records and Violation slots controlled only by verified impact. **Chapter Fourteen** of [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) may add the corresponding anti-constitutional-misconduct designation to a Subcore 10-D Violation Axis slot 7, 8, or 9 record but does not assign the numeric slot.
+> - **Anti-relocation rule:** this chapter does not assign final offense labels, numeric slots, or sanction taxonomy. Numeric Contribution and Violation slots remain measured on the [Subcore 10-D §8 unified proportional LEQU scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes), with separate axis records and Violation slots controlled only by verified impact. **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) of [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) may add the corresponding anti-constitutional-misconduct designation to a Subcore 10-D Violation Axis slot 7, 8, or 9 record but does not assign the numeric slot.
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section or subsection. Reader-facing gloss only.
 
@@ -43,13 +43,13 @@
 
 <br>
 
-Chapter Twenty is the constitutional owner of **substantive non-regression and substantive amendment validity** (Substantive Test 1), anti-evasion controls, and validity-protection measures.
+Chapter Twenty (*Non-Regression*) is the constitutional owner of **substantive non-regression and substantive amendment validity** (Substantive Test 1), anti-evasion controls, and validity-protection measures.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: a change that weakens the protections this Constitution depends on is invalid, even if the words say otherwise and even if it is done through procedure, definitions, guidance, a temporary measure, or an emergency label. This chapter is Substantive Test 1.*
 
-**Purpose:** The purpose of Chapter Twenty is to prevent regressive changes to the Constitution. It is a guardrail against alterations that degrade the core constraints, Rights Floors, integrity and verification requirements, and legitimacy and stewardship obligations the rest of the Constitution depends on. No constitutional change is valid if it violates these non-regression requirements.
+**Purpose:** The purpose of Chapter Twenty (*Non-Regression*) is to prevent regressive changes to the Constitution. It is a guardrail against alterations that degrade the core constraints, Rights Floors, integrity and verification requirements, and legitimacy and stewardship obligations the rest of the Constitution depends on. No constitutional change is valid if it violates these non-regression requirements.
 
 **Role:** The chapter is the substantive half of change validity. Four tests judge a change: Substantive Test 1 and Procedural Tests 2 to 4. This chapter owns Substantive Test 1:
 
@@ -65,12 +65,12 @@ Chapter Twenty is the constitutional owner of **substantive non-regression and s
 The chapter leaves:
 
 - numeric standing measurement to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it);
-- anti-constitutional-misconduct designation to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
-- Procedural Tests 2 to 4, ratification, and the referral of serious bad-faith conduct to [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity):
+- anti-constitutional-misconduct designation to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
+- Procedural Tests 2 to 4, ratification, and the referral of serious bad-faith conduct to [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity):
   - **Procedural Test 2:** procedural validity and proposal publication integrity;
   - **Procedural Test 3:** authority-chain and custody validity; and
   - **Procedural Test 4:** contestability and independent review validity; and
-- additive expansion of protection and supremacy relative to other norms to [Chapter Twenty-Two](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
+- additive expansion of protection and supremacy relative to other norms to [Chapter Twenty-Two Expansion and Supremacy](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
 
 
 <a id="2-why-non-regression-exists"></a>
@@ -78,7 +78,7 @@ The chapter leaves:
 
 *In plain terms: a protection that can be quietly removed is not a protection. This chapter exists so that no change can weaken what this Constitution guarantees.*
 
-Protections are most often lost not by repeal but by small steps: a narrower definition, a new procedure, a temporary measure, or an emergency label that never ends. This chapter makes any change that weakens the protections the Constitution depends on invalid, however it is made. It is the substantive test every amendment must pass before the procedural tests in Chapter Twenty-One are even reached.
+Protections are most often lost not by repeal but by small steps: a narrower definition, a new procedure, a temporary measure, or an emergency label that never ends. This chapter makes any change that weakens the protections the Constitution depends on invalid, however it is made. It is the substantive test every amendment must pass before the procedural tests in Chapter Twenty-One (*Amendment and Ratification*) are even reached.
 
 **Grounded in:**
 
@@ -89,7 +89,7 @@ Protections are most often lost not by repeal but by small steps: a narrower def
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): protections sentients rely on cannot be quietly removed;
     - [Continuity](core_00.000_preamble.md#continuity): guarantees hold across time and changes of power;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
@@ -110,21 +110,21 @@ Protections are most often lost not by repeal but by small steps: a narrower def
   - [Truth and Epistemic Integrity](definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)),
   - [Dignity and Equal Moral Standing](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
   - [Meaningful Agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency), and related floors named in operative text (
-  - [Chapter Three definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
+  - [Chapter Three (*Foundational Definitions*) definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000)).
 - Downstream: [§4](#4-substantive-test-1--substantive-non-regression-validity) Substantive Test 1 inventory; [§5](#5-anti-evasion-clause) anti-evasion.
 - Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) for Rights-Floor specifics; [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) for verification, standing gates, and observability as potential indirect narrowing vectors.
 </details>
 
 <br>
 
-*In plain terms: weakening **Safety (Constitutional Constraint)**, **Truth (Constitutional Constraint)**, **Epistemic Integrity**, **Dignity and Equal Moral Standing**, **Meaningful Agency**, or other Chapter Four protections — including by tightening definitions, raising impossible proof bars, or carving emergencies so they eat the rule — counts as invalid even if the words "amendment" or "interpretation" are on the label. Where a change helps one group and costs another, the minority is favored by default, and no group may be pushed below the minimum.*
+*In plain terms: weakening **Safety (Constitutional Constraint)**, **Truth (Constitutional Constraint)**, **Epistemic Integrity**, **Dignity and Equal Moral Standing**, **Meaningful Agency**, or other Chapter Four (Foundational Rights) protections — including by tightening definitions, raising impossible proof bars, or carving emergencies so they eat the rule — counts as invalid even if the words "amendment" or "interpretation" are on the label. Where a change helps one group and costs another, the minority is favored by default, and no group may be pushed below the minimum.*
 
 No constitutional change is valid if it materially weakens core protections for any covered sentient class. Core protections include:
 - Safety (Constitutional Constraint);
 - Truth (Constitutional Constraint);
 - Epistemic Integrity;
 - Dignity and Equal Moral Standing; and
-- Meaningful Agency and other Rights Floor protections stated in Chapter Four.
+- Meaningful Agency and other Rights Floor protections stated in Chapter Four (*Foundational Rights*).
 
 Material weakening includes indirect narrowing through:
 - definitions;
@@ -151,13 +151,13 @@ Material weakening includes indirect narrowing through:
 
 <br>
 
-*In plain terms: Substantive Test 1 is the checklist — if a proposal would gut Chapter Two constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or body is not a weakening if the protection it served stays at least as strong.*
+*In plain terms: Substantive Test 1 is the checklist — if a proposal would gut Chapter Two (Values and Principles) constraints, Subcores 3-A to 3-C integrity, Chapter Four Rights Floors, or Chapter Nineteen (Governance and Legitimacy) legitimacy, it fails, including when the damage is done through procedure, evidence rules, or re-tagging rather than a single blunt deletion. The Constitutional Forum decides whether a proposal fails it, in public, with reasons, after everyone has had time to respond. A change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening. Replacing an office or body is not a weakening if the protection it served stays at least as strong.*
 
 A proposed amendment is invalid if it materially weakens any of the following:
-- Chapter Two non-negotiable principle constraints
+- Chapter Two (*Values and Principles*) non-negotiable principle constraints
 - **Subcores 3-A to 3-C** integrity requirements
 - Chapter Four Rights Floors
-- Chapter Nineteen legitimacy obligations
+- Chapter Nineteen (*Governance and Legitimacy*) legitimacy obligations
 
 Invalidity includes indirect narrowing through:
 - definitions;
@@ -170,7 +170,7 @@ Invalidity includes indirect narrowing through:
 
 **Replacing a mechanism.** Replacing a mechanism, office, or body is not a weakening where the protection it served stays at least as strong, under [Subcore 20-A — §5](subcore_20.010_non_regression_determinations.md#5-replacing-a-mechanism) (*Replacing a Mechanism*).
 
-**Corrections.** A change that narrows a Chapter Four protection is not a weakening only where the **Constitutional Forum** finds it to be a correction on the findings in [Subcore 20-A — §6](subcore_20.010_non_regression_determinations.md#6-corrections) (*Corrections*). A proposer's label of a change as a correction is never enough.
+**Corrections.** A change that narrows a Chapter Four (*Foundational Rights*) protection is not a weakening only where the **Constitutional Forum** finds it to be a correction on the findings in [Subcore 20-A — §6](subcore_20.010_non_regression_determinations.md#6-corrections) (*Corrections*). A proposer's label of a change as a correction is never enough.
 
 ### 5. Anti-Evasion Clause
 <details>
@@ -226,7 +226,7 @@ While it is in doubt whether a change is valid, this chapter may impose immediat
 - Downstream: implementation text for review execution mechanics.
 - Read with:
   - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation);
-  - the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
+  - the [Chapter One (*Constitutional Map*) — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000);
   - [archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md](archive/ARCHITECTURE_PRIMER_ARCHIVED_2026-05-08.md) on change-path and incorporation;
   - [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000)for procedural tests that do not duplicate slot-classification taxonomy.
 </details>

@@ -99,7 +99,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
     - [Participation](definitions/apex_participation_leg.md#participation): sentients can see the risks they are exposed to and report risks they see;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): risks are seen and brought before those who can act early enough to matter;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because irreversible and catastrophic harm is seen early, and [Flourishing](core_00.000_preamble.md#flourishing), because a claim of risk is tested in public before it is used to restrict anyone;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);

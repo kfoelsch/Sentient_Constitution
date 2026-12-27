@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **harm and proportionality**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **harm and proportionality**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -171,7 +171,7 @@ This file is the constitutional owner of definitions on **harm and proportionali
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A limitation on constitutional values must match the size and likelihood of the [Harm](harm_and_proportionality.md#defa15-harm) or system-wide impact it legitimately addresses. Governance must meet at least the level required by the system's highest materially applicable classification. Greater authorized power, a more consequential role, or greater institutional influence increases — and must never reduce — the required strength of [Accountability](apex_accountability_leg.md#accountability) and [Oversight](apex_oversight_leg.md#oversight-constitutional) under [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and Chapter Two [§17.1 Governance as Authorized Structure](../core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure).
+    - **Covers:** A limitation on constitutional values must match the size and likelihood of the [Harm](harm_and_proportionality.md#defa15-harm) or system-wide impact it legitimately addresses. Governance must meet at least the level required by the system's highest materially applicable classification. Greater authorized power, a more consequential role, or greater institutional influence increases — and must never reduce — the required strength of [Accountability](apex_accountability_leg.md#accountability) and [Oversight](apex_oversight_leg.md#oversight-constitutional) under [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and Chapter Two (*Values and Principles*) [§17.1 Governance as Authorized Structure](../core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure).
     - **Rule:** Match limitations to the size and likelihood of the legitimate harm or system impact, and meet the required governance level.
     - **Not a defense:** A stated aim does not justify a disproportionate limitation.
   - **Out of scope:** ordinary sizing judgments outside rights-affecting limitations or classification-scaled governance.
@@ -207,7 +207,7 @@ This file is the constitutional owner of definitions on **harm and proportionali
   - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection), where materially implicated. Those definitions support this cluster but are not themselves cluster members unless another cluster or owner provision independently requires their joint invocation.
 
 - Constitutional frame: **Accountability** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-- Chapter Two basis: Chapter Two §14.1, §17.1, §19.1, §15 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §17.1, §19.1, §15 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 </details>
 
 <br>
@@ -308,7 +308,7 @@ The following limits also apply:
       "Suffering" here means physical pain, fear, distress, or serious deprivation of basic needs.
     - **Rule:** Apply Cruelty to those covered by Animal Life.
       - **Who:** Coverage follows the [Animal Life](sentience_and_personhood.md#defp11-animal-life) floor on [substrate-agnostic](sentience_and_personhood.md#substrate-class) terms under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). It is not a species, taxonomy, or ownership test. The word "animal" labels the floor; it does not limit it.
-      - **Higher protection levels:** Where [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), or [Sentient](sentience_and_personhood.md#defp17-sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](harm_and_proportionality.md#defa13-cruelty) and Chapter Four directly, and the more protective rule governs.
+      - **Higher protection levels:** Where [Elevated Communicative Life](sentience_and_personhood.md#defp13-elevated-communicative-life), [Contested-Sentient Life](sentience_and_personhood.md#defp12-contested-sentient-life), or [Sentient](sentience_and_personhood.md#defp17-sentient) treatment applies, Animal Cruelty is the minimum, not the ceiling. The same facts may also engage [Cruelty](harm_and_proportionality.md#defa13-cruelty) and Chapter Four (*Foundational Rights*) directly, and the more protective rule governs.
     - **Not a defense:** A substrate distinction alone does not remove the welfare floor.
   - **Boundary — not a lower bar:** Animal Cruelty does not add elements that make [Cruelty](harm_and_proportionality.md#defa13-cruelty) harder to find for animals. Where the facts meet the base Cruelty test, they are Animal Cruelty whether or not the custody or neglect limb applies.
   - **Boundary — justifications:** Veterinary treatment, euthanasia to end suffering, defense against imminent harm, and food, research, population, or pest-control practices are tested under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality). None is excluded by category, and none is excused by label. Cost, convenience, tradition, legality, or property status alone does not establish necessity.

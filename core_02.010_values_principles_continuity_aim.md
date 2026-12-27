@@ -60,7 +60,7 @@ Chapter Two, Part B is the constitutional owner of the **Continuity Aim** (share
 
 *In plain terms: Continuity is the second of the two aims: making sure the good outcome lasts — across failures, across generations, and without a few powerful actors locking it up. It opens with Shared-System Capacity, which serves Flourishing and is also the substance of Continuity.*
 
-[**Continuity**](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) is **long-horizon stability, sustainability, resilience, and ecological wellbeing** ([Preamble §1 The Model](core_00.000_preamble.md#continuity)). Chapter Two develops it through four principles, and the first is the bridge from [Flourishing](core_02.000_values_principles.md#2-flourishing-aim-introduction).
+[**Continuity**](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) is **long-horizon stability, sustainability, resilience, and ecological wellbeing** ([Preamble §1 The Model](core_00.000_preamble.md#continuity)). Chapter Two (*Values and Principles*) develops it through four principles, and the first is the bridge from [Flourishing](core_02.000_values_principles.md#2-flourishing-aim-introduction).
 
 | Principle | The question it answers |
 |---|---|
@@ -289,7 +289,7 @@ Systems must preserve productive capacity and, where feasible, expand it when do
     - [Ecological Integrity](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity);
     - [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
     - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
-- **How it is judged:** traced outcomes under **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions)**.
+- **How it is judged:** traced outcomes under **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) and [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions)**.
 - **How it is shown:** evidence, not slogans.
 
 Productive capacity does not count — and must not be used to justify:
@@ -430,11 +430,11 @@ Systems that sentients depend on should be built to:
 - fail along paths that were planned and disclosed, not hidden ones;
 - recover in ways consistent with [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) and the Chapter Four Rights Floor.
 
-This is what Chapter Three calls [**Self-Healing**](definitions/safety_resilience_emergency.md#defc-s68-self-healing) — and it is only legitimate when it makes a system more honest about its own condition, not less. Automatic recovery that masks the root cause, suppresses evidence, or substitutes for governance is not self-healing. It is a [Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) violation and an [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) defect.
+This is what Chapter Three (*Foundational Definitions*) calls [**Self-Healing**](definitions/safety_resilience_emergency.md#defc-s68-self-healing) — and it is only legitimate when it makes a system more honest about its own condition, not less. Automatic recovery that masks the root cause, suppresses evidence, or substitutes for governance is not self-healing. It is a [Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) violation and an [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) defect.
 
 The more sentients depend on a system and the greater its impact, the less that system should rely on emergency intervention. It should instead invest in tested, audited, bounded self-recovery — reducing [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and supporting long-term [**Continuity**](core_02.000_values_principles.md#continuity).
 
-Operative detail — recovery detection, containment, safe-failure preference, root-cause closure, and Rights-Floor continuity — lives in [Article XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) in Chapter Four, with recovery-architecture requirements in incorporated implementation text.
+Operative detail — recovery detection, containment, safe-failure preference, root-cause closure, and Rights-Floor continuity — lives in [Article XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) in Chapter Four (*Foundational Rights*), with recovery-architecture requirements in incorporated implementation text.
 
 <a id="11-market-structure"></a>
 ### 11. Market Structure
@@ -554,7 +554,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 
 <br>
 
-*In plain terms: this section sets the requirements against harmful pile-ups of wealth, power, or control. It does not itself decide how bad the harm was, and it does not itself brand someone as a misconduct case. When concentration is used to undermine this Constitution, Chapter Fourteen judges that — and only after Subcore 10-D has already scored the verified harm as one of the three most serious. Adopters may tune the exact numerical triggers to their context, but they may not set them so high they never bite, pair them with unusable enforcement, or paper over concentration through federated or shell structures. How those triggers are set is [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).*
+*In plain terms: this section sets the requirements against harmful pile-ups of wealth, power, or control. It does not itself decide how bad the harm was, and it does not itself brand someone as a misconduct case. When concentration is used to undermine this Constitution, Chapter Fourteen (Anti-Constitutional Misconduct Designation) judges that — and only after Subcore 10-D has already scored the verified harm as one of the three most serious. Adopters may tune the exact numerical triggers to their context, but they may not set them so high they never bite, pair them with unusable enforcement, or paper over concentration through federated or shell structures. How those triggers are set is [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).*
 
 **Constitutional requirements:**
 
@@ -580,7 +580,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 
 - **Does:** state principle-layer threshold direction for the [§11 Market Structure](#11-market-structure) requirements.
 - **Does not:** decide how serious the verified harm was, or issue a misconduct designation.
-- **Concentration and misconduct review:** Creating, maintaining, or exploiting concentration that violates the requirements can be reviewed for misconduct designation under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation). [Subcore 14-A §7.1 Concentration-based subversion](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) explains how the criteria apply to concentration.
+- **Concentration and misconduct review:** Creating, maintaining, or exploiting concentration that violates the requirements can be reviewed for misconduct designation under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation). [Subcore 14-A §7.1 Concentration-based subversion](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) explains how the criteria apply to concentration.
 
 <a id="1111-concentration-threshold-triggers-adopter-tunable"></a>
 ##### 11.1.1 Concentration Threshold Triggers (Adopter-Tunable)
@@ -606,7 +606,7 @@ Adopters may set different thresholds by:
 
 This provision does not impose one global number. Different constitutional federations may set different thresholds without that alone constituting non-compliance, provided the requirements hold. See [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) for the definitional anchor.
 
-Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and high-scrutiny triggers — lives in the Chapter Three definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), with working terms in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
+Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and high-scrutiny triggers — lives in the Chapter Three (*Foundational Definitions*) definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), with working terms in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
 
 <a id="112-pro-competition-and-anti-domination"></a>
 #### 11.2 Pro-Competition and Anti-Domination
@@ -678,7 +678,7 @@ Where sentients depend on markets, platforms, infrastructure, labor arrangements
 - fair entry and re-entry, meaning newcomers can get in, and those who left can come back, on fair terms;
 - interoperability and portability where material to exit or competition, meaning systems can connect to alternatives and sentients can take their data and identity with them;
 - non-coercive bargaining for workers, suppliers, users, dependent participants, and affected stakeholders;
-- reviewable access to essential or high-dependency infrastructure where denial would defeat Chapter Four protections, audit, redress, or meaningful agency.
+- reviewable access to essential or high-dependency infrastructure where denial would defeat Chapter Four (*Foundational Rights*) protections, audit, redress, or meaningful agency.
 
 The following is not prohibited by itself:
 - scale;
@@ -853,7 +853,7 @@ It advances the following under the [Two Constitutional Aims](core_00.000_preamb
 
 Operative ceiling-setting rules live in:
 - [§11.3.2 Ceiling Discipline (Adopter Requirements)](#1132-consolidation-ceiling-mechanism-adopter-tunable);
-- the Chapter Three definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling); and
+- the Chapter Three (*Foundational Definitions*) definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling); and
 - **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** for the trigger lists.
 
 <a id="1131-consolidation-risk-pre-lock-in-impairment"></a>
@@ -938,7 +938,7 @@ where consolidation can materially affect:
 - ecological integrity;
 - constitutional accountability.
 
-Operative ceiling-setting discipline — crossing presumption, rebuttal, anti-nullification, and remedy routing — lives in the Chapter Three definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling), with the horizontal and vertical trigger lists in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
+Operative ceiling-setting discipline — crossing presumption, rebuttal, anti-nullification, and remedy routing — lives in the Chapter Three (*Foundational Definitions*) definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling), with the horizontal and vertical trigger lists in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
 
 <a id="114-resource-and-dependency-concentration-adopter-tunable"></a>
 #### 11.4 Resource and Dependency Concentration (Adopter-Tunable)
@@ -1003,7 +1003,7 @@ Operative ceiling-setting discipline — crossing presumption, rebuttal, anti-nu
 Concentration is easy to miss in shared infrastructure. A few systems can come to control how resources are allocated, how many others rely on them with no real alternative, and who pays to keep the infrastructure going. [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*) sets the Rights Floor for sharing resources.
 
 - This subsection applies the [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable) concentration thresholds to that Rights Floor.
-- Operative threshold-setting rules live in the Chapter Three definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
+- Operative threshold-setting rules live in the Chapter Three (*Foundational Definitions*) definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 - The detail on resource maps, flows, allocation, and ecosystem funding is in the implementation text listed for this subsection.
 
 **What adopters must set:**

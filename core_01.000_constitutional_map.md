@@ -5,7 +5,7 @@
 
 > Widgets marked **non-operative** (corpus placement, reader guidance, reader maps) are orientation only. They add, remove, or narrow no binding obligation, in their own file or in any other.
 >
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter One**, the *Constitutional Map*: its purpose (§1), why it exists (§2), how its files fit together (§3), foundations for later chapters (§4), the key governance processes (§5), and the constitutional owner register (§6 to §11).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter One** (*Constitutional Map*), the *Constitutional Map*: its purpose (§1), why it exists (§2), how its files fit together (§3), foundations for later chapters (§4), the key governance processes (§5), and the constitutional owner register (§6 to §11).
 >
 > **Upstream:** [core_00.000_preamble.md](core_00.000_preamble.md) (Preamble)
 > **Next:** [core_02.000_values_principles.md](core_02.000_values_principles.md)
@@ -33,14 +33,14 @@
 
 <br>
 
-Chapter One is the constitutional owner of **the constitutional owner register** and of the overview of how the Constitution's chapters, subcore, and adopted corpora fit together.
+Chapter One (*Constitutional Map*) is the constitutional owner of **the constitutional owner register** and of the overview of how the Constitution's chapters, subcore, and adopted corpora fit together.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: this chapter is the guide to the rest of the Constitution. It shows how the parts fit, which chapter owns each topic, and how the main processes run, so a reader can find the rule that answers their question.*
 
-**Purpose:** Chapter One gives the overview and the ownership guide. It names the processes that test authorized governance, says which chapter owns which substantive domain, and describes the three tiers of constitutional text.
+**Purpose:** Chapter One (*Constitutional Map*) gives the overview and the ownership guide. It names the processes that test authorized governance, says which chapter owns which substantive domain, and describes the three tiers of constitutional text.
 
 **Role:** The chapter is orientation and ownership. It adds no duty of its own beyond the owner register, which other chapters and the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) apply.
 
@@ -70,7 +70,7 @@ The Constitution spreads its work across many chapters, a subcore, and four adop
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): the Constitution serves sentients only if they can find their way through it;
     - [Continuity](core_00.000_preamble.md#continuity): a clear map keeps the text whole as it grows and changes;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
   - [§5.2.4 Complexity-as-Defeat Discipline](core_02.000_values_principles.md#524-complexity-as-defeat-discipline);
   - [§14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
@@ -122,7 +122,7 @@ The following points introduce the paths:
 - **Correction and remedy** ([Chapter Twelve §3.1 (*Remedy and Correction*)](core_12.000_violation_consequences.md#31-remedy-and-correction)):
   - After a verified violation, assess both what must be done to address its cause and stop it from continuing (**correction**) and what is owed to those harmed (**remedy**).
   - Remedy includes acknowledgment, repair, or restoration, and also compensation, substitute safeguards where literal repair is impossible, or comparable redress, as applicable. Fixing the cause does not replace remedy; remedy does not replace fixing the cause.
-- **Forum review** ([Chapter Fifteen](core_15.000_forum.md#1-purpose-role-and-scope))
+- **Forum review** ([Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#1-purpose-role-and-scope))
   - Ordinary disputes within already-authorized systems use the published [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) challenge path first.
   - If that path remains contested, is missing or captured, or cannot grant relief, route the dispute by primary stake through supervised forums.
   - Those forums support evidence, lawful transfer, and timely windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*).
@@ -135,7 +135,7 @@ Each summary below states what the chapter owns and what it produces.
 
 #### 6.1 [Chapter Two — Values, Principles, and Stewardship](core_02.000_values_principles.md)
 
-Chapter Two owns and produces the following:
+Chapter Two (*Values and Principles*) owns and produces the following:
 
 - **What it owns:** States the Constitution's guiding values and constraints, including:
   - wellbeing, fairness, Safety, Truth, Trust, and bounded freedom;
@@ -147,14 +147,14 @@ Chapter Two owns and produces the following:
 
 #### 6.2 [Chapter Three — Foundational Definitions](core_03.000_definitions_home.md)
 
-Chapter Three owns and produces the following:
+Chapter Three (*Foundational Definitions*) owns and produces the following:
 
 - **What it owns:**
   - the canonical definition stack: Oversight, Participation, Accountability, Continuity, and Integrative bands;
   - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy);
   - [Corpus](definitions/corpus_and_authority.md#defi13-corpus); and
   - related boundary rules.
-- **What it produces:** Precise constitutional vocabulary for interpretation, audit, and adjudication. It is the **definition stack**, not the Rights Floor — binding Rights Floors live in Chapter Four. Chapter Three's subcore holds the rules behind the dictionary: Subcore 3-A, 3-B, and 3-C below.
+- **What it produces:** Precise constitutional vocabulary for interpretation, audit, and adjudication. It is the **definition stack**, not the Rights Floor — binding Rights Floors live in Chapter Four (*Foundational Rights*). Chapter Three's subcore holds the rules behind the dictionary: Subcore 3-A, 3-B, and 3-C below.
 
 ##### 6.2.1 [Definition Structure](subcore_03.010_definition_structure.md)
 
@@ -187,7 +187,7 @@ Subcore 3-C owns and produces the following:
 
 #### 6.3 [Chapter Four — Foundational Rights](core_04.000_rights_part_a.md)
 
-Chapter Four owns and produces the following:
+Chapter Four (*Foundational Rights*) owns and produces the following:
 
 - **What it owns:** States the Rights Floor in Articles **I–XXXIII**, covering:
   - survival essentials;
@@ -213,7 +213,7 @@ This section summarizes the requirements for System Charters, Institutional Char
   - the minimum a System Charter or Institutional Charter must state, including the [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) and [Charter Pointers](definitions/systems_institutions_charters.md#defc-s91-charter-pointer) to the published binding stakeholder-choice rules;
   - how a System Charter or Institutional Charter is amended and reviewed so that its chartered scope does not change silently; and
   - what a System Charter or Institutional Charter cannot do: set class, define the boundary, replace certification, carry decision rules, or grant authority.
-- **What it produces:** A published, versioned statement of scope and seat placement that [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), certification, Standing Records, and forums can test behavior against.
+- **What it produces:** A published, versioned statement of scope and seat placement that [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), certification, Standing Records, and forums can test behavior against.
 
 **[Chapter Six — Functional independence and separation of duties](core_06.000_functional_independence_separation_of_duties.md)**
 
@@ -235,7 +235,7 @@ This section summarizes the requirements for System Charters, Institutional Char
 **[Chapter Seven — Independent Bodies](core_07.000_independent_bodies.md)**
 
 - **What it owns:** What makes a body independent, the rule for naming a body as an Independent Body, and the list of Independent Bodies every adopter must have, each with its guarantees to sentients in one line.
-- **What it produces:** One standard that every Independent Body meets, so a body's independence is checked the same way wherever it sits. Each listed body's full operating rules sit in its own subcore file attached to [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
+- **What it produces:** One standard that every Independent Body meets, so a body's independence is checked the same way wherever it sits. Each listed body's full operating rules sit in its own subcore file attached to [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies).
 
 #### 7.1 Four-Seat Separation Map
 
@@ -277,22 +277,22 @@ flowchart TB
 
 Two chapters establish the basis for the process pipeline:
 
-- [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters) publishes the chartered scope and the seat map of each system and institution of Class L or higher.
-- [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) supplies the separation-of-duties requirement that makes every act in this chain validly checkable. It requires the functions of initiation, verification or authorization, official record custody, and challenge review to be assigned and kept distinct under the applicable scaling and independence rules.
+- [Chapter Five System and Institutional Charters](core_05.000_charters.md#chapter-five-system-and-institutional-charters) publishes the chartered scope and the seat map of each system and institution of Class L or higher.
+- [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) supplies the separation-of-duties requirement that makes every act in this chain validly checkable. It requires the functions of initiation, verification or authorization, official record custody, and challenge review to be assigned and kept distinct under the applicable scaling and independence rules.
 
 The processes below apply that architecture. Each produces a distinct, reviewable result; their roles do not collapse into one another:
 
 - **Certification** checks whether a system or institution is aligned within its stated scope and record span.
-  - For systems, Chapter Eight governs evaluation, forum process and outcomes, the System Certification Record, and recertification. Certification produces verified evidence about alignment.
-  - For institutions, Chapter Nine governs the institution's own class and evaluation, the forum process and outcome (including remediation readiness), the Institutional Certification Record, and recertification. Independent verification supports these decisions.
+  - For systems, Chapter Eight (*System Alignment Certification*) governs evaluation, forum process and outcomes, the System Certification Record, and recertification. Certification produces verified evidence about alignment.
+  - For institutions, Chapter Nine (*Institutional Alignment Certification*) governs the institution's own class and evaluation, the forum process and outcome (including remediation readiness), the Institutional Certification Record, and recertification. Independent verification supports these decisions.
 - **Standing Records and measurement** record verified facts and assess contribution and violation separately.
-  - Chapter Ten records verified facts in separate Contribution and Violation Standing Records and measures each Standing Record on its own axis.
+  - Chapter Ten (*Standing Assessment*) records verified facts in separate Contribution and Violation Standing Records and measures each Standing Record on its own axis.
   - Verified contribution toward flourishing does not offset, cancel, or reduce a separately verified harm or accountability failure. Each remains recorded and subject to its own consequences.
-- **Standing integration** turns those classifications into proportionate effects under Chapter Ten.
+- **Standing integration** turns those classifications into proportionate effects under Chapter Ten (*Standing Assessment*).
   - The contribution track includes competency clearances and recognition.
   - The violation track includes standing locks, correction, and remedy.
-- **Misconduct review** asks a separate question under Chapter Fourteen.
-  - After Chapter Ten has measured a high-level violation, it decides whether the conduct independently meets the criteria for a final anti-constitutional-misconduct designation (ACMD), after due-process safeguards.
+- **Misconduct review** asks a separate question under Chapter Fourteen (*Anti-Constitutional Misconduct Designation*).
+  - After Chapter Ten (*Standing Assessment*) has measured a high-level violation, it decides whether the conduct independently meets the criteria for a final anti-constitutional-misconduct designation (ACMD), after due-process safeguards.
 - **Forum supervision** supports review and correction under Chapters Fifteen and Sixteen.
   - Forums supervise routing, evidence, transfer, forum independence, and timely resolution. Records and effects can be challenged, corrected, and enforced without allowing a captured forum to be the sole final judge of its own conduct.
 
@@ -372,11 +372,11 @@ The full chain runs in the following order:
 
 1. **Separate the seats for every materially binding act** ([Chapter Six](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement)) — identify who initiates, who verifies or authorizes, who holds the official record, and who hears a challenge. Apply the prohibited combinations, independence rules, and published substitute route before treating the act as validly checked. Where a System Charter or Institutional Charter is required ([Chapter Five](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), its Charter Role Map publishes who holds each seat.
 2. **Certify systems and institutions when impact is serious enough** — before a high-impact System is trusted at scale, obtain a contestable System Certification Record ([Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)); evaluate an Institution on its own class, conduct, governance, and portfolio under [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and record the result in an Institutional Certification Record.
-3. **Record and measure standing on separate tracks** ([Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)) — when help or harm is constitutionally material, Chapter Ten opens formal case files, admits only **verified inputs** (including material Chapter Eight certification evidence), and measures what was verified. Rumors and dispute stories never suffice.
+3. **Record and measure standing on separate tracks** ([Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it)) — when help or harm is constitutionally material, Chapter Ten (*Standing Assessment*) opens formal case files, admits only **verified inputs** (including material Chapter Eight (*System Alignment Certification*) certification evidence), and measures what was verified. Rumors and dispute stories never suffice.
    - **Contribution nature:** Open a **contribution Standing Record** — a bounded, challengeable case file for verified help toward flourishing — and classify **contribution nature** on the Contribution Axis.
    - **Violation nature:** Open a **violation Standing Record** — a bounded, challengeable case file for verified harm and accountability failures — and classify **violation nature** on the Violation Axis. Help and harm never fold into one net score; linked Standing Records cross-reference but stay separate.
 4. **Apply standing effects on each track** ([Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows)) — verified contribution may grant competency clearance and must support proportionate recognition and material rewards; verified violation may trigger standing locks, correction, and [remedy for those harmed](core_12.000_violation_consequences.md#31-remedy-and-correction).
-5. **Conduct anti-constitutional designation review** ([Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)) — if a highest-impact violation finding may also satisfy anti-constitutional criteria, Chapter Fourteen must decide whether the corresponding ACMD attaches. That ACMD does not change how serious Chapter Ten already found the harm to be. Ordinary Chapter Ten effects continue in parallel until a final ACMD triggers the Anti-Constitutional Trust Lock.
+5. **Conduct anti-constitutional designation review** ([Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)) — if a highest-impact violation finding may also satisfy anti-constitutional criteria, Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) must decide whether the corresponding ACMD attaches. That ACMD does not change how serious Chapter Ten (*Standing Assessment*) already found the harm to be. Ordinary Chapter Ten (*Standing Assessment*) effects continue in parallel until a final ACMD triggers the Anti-Constitutional Trust Lock.
 6. **Route disputes and keep remedy timely** ([Chapter Fifteen](core_15.000_forum.md#1-purpose-role-and-scope) and [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)) — forums must supervise how cases move, which track handles them, and whether windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*) are met so remedy does not die in delay. Ordinary disputes follow [Dispute sequencing](core_15.000_forum.md#dispute-sequencing). Forums must also classify disputes into five [materiality tiers](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (A/B/C/L/P) mirroring the system classification alphabet — from survival-critical urgency through private/contained matters. Integrity-family default routing applies when final Chapter Fourteen designation is the primary stake.
 7. **Carry out binding orders** ([Chapter Eighteen — Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) and [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement)) — a final effect, lock, remedy, or forum order is carried out by a named party within its window, and is not dodged, delayed, or quietly dropped. Where the bound actor resists, special enforcement applies within its shared floors: seizure of money and assets with a protected minimum, a standard surrender-pressure ladder, a non-lethal-first force ladder, and root-cause evaluation so the same failure is not repeated.
 
@@ -404,13 +404,13 @@ Each step below states what the chapter owns and what it produces, filling in th
 
 **[Subcore 9-B — Institutional alignment certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)**
 
-- **What it owns:** Ensures institutions with material impact stay constitutionally aligned, through the same six phases as Chapter Eight and under the same section numbers.
+- **What it owns:** Ensures institutions with material impact stay constitutionally aligned, through the same six phases as Chapter Eight (*System Alignment Certification*) and under the same section numbers.
   - Chapter Nine owns the evaluation (Phases I and II).
   - [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) owns forum process and outcomes (Phases III and IV).
   - [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) owns the Institutional Certification Record and operation (Phases V and VI).
   - An institution is checked on what only it controls: whether it keeps to its Institutional Charter, who answers for its authority, what it rewards, and whether the independent checks on it can be used.
   - It relies on each system's certification and does not redo it.
-- **What it produces:** An **Institutional Certification Record** for each institution pass — a bounded, contestable finding on the institution's alignment within its stated scope and record span. Chapter Nine reuses the forum process without re-running system evaluation, and institutional certification is not a license or a gate on forming or operating an institution.
+- **What it produces:** An **Institutional Certification Record** for each institution pass — a bounded, contestable finding on the institution's alignment within its stated scope and record span. Chapter Nine (*Institutional Alignment Certification*) reuses the forum process without re-running system evaluation, and institutional certification is not a license or a gate on forming or operating an institution.
 
 **[Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened)**
 
@@ -427,7 +427,7 @@ Each step below states what the chapter owns and what it produces, filling in th
 - **What it owns:** Integrates verified classifications into real-world **standing effects** on separate tracks, scaled to [**material stake**](core_00.000_preamble.md#material-stake). It never folds contribution and violation into one net score, and never hollows out participation, oversight, accountability, or timeliness.
   - **Contribution track:** A verified positive classification must produce practical upside, including:
     - [**Competency clearances**](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) that may open trust-sensitive roles, delegated authority, oversight eligibility, and progressively consequential stewardship when competence is demonstrated against the published competency bar and no applicable [standing lock](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) blocks the gated pathway
-    - proportionate recognition and **material rewards** for lawful stewardship and cooperation as [Chapter Two](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) requires; and
+    - proportionate recognition and **material rewards** for lawful stewardship and cooperation as [Chapter Two Values and Principles](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) requires; and
     - benefits that are real, evidence-backed, and open to challenge — not empty praise.
   - **Violation track:** A verified violation finding must produce practical consequences, including:
     - **Standing locks**, role limits, remediation orders, [remedy for those harmed](core_12.000_violation_consequences.md#31-remedy-and-correction), supplemental descriptors, and enforcement hooks
@@ -439,8 +439,8 @@ Each step below states what the chapter owns and what it produces, filling in th
 
 **[Chapter Fourteen — Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)**
 
-- **What it owns:** Handles only the most serious verified violations — conduct that may have captured or hollowed out constitutional duties at scale. When Chapter Ten has already measured a highest-impact violation finding, and anti-constitutional misconduct is materially alleged, this chapter runs designation review as a gateway track in parallel with ordinary Chapter Ten standing effects.
-- **What it produces:** A final ACMD — or rejection — for that existing highest-impact finding, but only after the required criteria and due-process safeguards are met. Chapter Ten still measures how serious the harm was. Only a final ACMD triggers the Chapter Ten **Anti-Constitutional Trust Lock**.
+- **What it owns:** Handles only the most serious verified violations — conduct that may have captured or hollowed out constitutional duties at scale. When Chapter Ten (*Standing Assessment*) has already measured a highest-impact violation finding, and anti-constitutional misconduct is materially alleged, this chapter runs designation review as a gateway track in parallel with ordinary Chapter Ten (*Standing Assessment*) standing effects.
+- **What it produces:** A final ACMD — or rejection — for that existing highest-impact finding, but only after the required criteria and due-process safeguards are met. Chapter Ten (*Standing Assessment*) still measures how serious the harm was. Only a final ACMD triggers the Chapter Ten **Anti-Constitutional Trust Lock**.
 
 **[Chapter Fifteen — Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)**
 
@@ -450,7 +450,7 @@ Each step below states what the chapter owns and what it produces, filling in th
   - how forum cases are opened and kept;
   - how matters transfer or consolidate; and
   - how anti-self-judging rules prevent captured forums from being the sole final home.
-- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten standing measurement.
+- **What it produces:** **Standing findings** that may open or update Standing Records, plus lawful routing toward remedy and [timely resolution](definitions/accountability_and_redress.md#defa-s123-timely-resolution). Forums supervise the pipeline; they do not replace Chapter Ten (*Standing Assessment*) standing measurement.
 
 **[Chapter Sixteen — Forum families, escalation, timely resolution, and support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)**
 
@@ -523,9 +523,9 @@ Beyond the core chapters, four adopted corpora complete the [constitutional owne
 - **[corpus_institutions](corpus_institutions.md)** — institutional formation, governance, oversight, proportionality, and dissolution discipline.
 - **[corpus_forum](corpus_forum.md)** — forum operations: panel formation, recusal, review lanes, routing detail, and forensic support.
 
-When an adopter validly incorporates them under [Chapter Twenty-Three](core_23.000_incorporation.md), these files bind as implementation text within the adoption scope. Sentient Constitution meaning still controls — they **implement, not narrow**, the chapters above. Edition pinning, custody chains, and the no-silent-drift rule keep adopted text traceable to what was actually ratified. The canonical list and boundary rules live in [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
+When an adopter validly incorporates them under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these files bind as implementation text within the adoption scope. Sentient Constitution meaning still controls — they **implement, not narrow**, the chapters above. Edition pinning, custody chains, and the no-silent-drift rule keep adopted text traceable to what was actually ratified. The canonical list and boundary rules live in [Corpus](definitions/corpus_and_authority.md#defi13-corpus).
 
-Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the files that hold the full detail of guarantees and procedure that must be the same for every adopter. Each belongs to one chapter, binds as that chapter does, and changes only by amendment under [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity). The chapter states each guarantee in plain words; its subcore file gives the full rule. Cites show which layer they point to: a cite that begins "Chapter Ten" points to fixed guarantee text, one that begins "Subcore 8-E" points to standardized detail, and the two have the same force. Chapter Three's definitions are cited by the defined term.
+Between the chapters and the adopted corpora sits the [**subcore**](definitions/corpus_and_authority.md#subcore): the files that hold the full detail of guarantees and procedure that must be the same for every adopter. Each belongs to one chapter, binds as that chapter does, and changes only by amendment under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity). The chapter states each guarantee in plain words; its subcore file gives the full rule. Cites show which layer they point to: a cite that begins "Chapter Ten (*Standing Assessment*)" points to fixed guarantee text, one that begins "Subcore 8-E" points to standardized detail, and the two have the same force. Chapter Three's definitions are cited by the defined term.
 
 Principles, definitions, rights, process pipelines, governance, amendment rules, the subcore, and incorporated implementation must be read together to preserve the Constitution's protective purpose.
 

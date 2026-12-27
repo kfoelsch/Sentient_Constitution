@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2651:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2651_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2651_ARCHIVED_2026-12-27.md) (base commit `8a6caa16b`). Entries retain their original wording.
-
-**Two thousand six hundred and fifty-second move (Name the definition files in the Authority Stack, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.1 Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), the first source layer (*binding constitutional sources*) now names the definition files and is split into a short list. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
+**Historical moves 2626–2652:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2652_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2652_ARCHIVED_2026-12-27.md) (base commit `42e474ff23`). Entries retain their original wording.
 
 **Two thousand six hundred and fifty-third move (Correct Chapter Twenty-One Hindi drafts, custodian, asked in session, 2026-12-26).** Corrected the Hindi drafts across all eight headings after a language check identified Marathi wording. Refreshed draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1873,5 +1871,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundredth move (Subcore 4-G sections 4 to 8 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Sections 4 to 8 now hold 17 numbered subsections: 4.1 to 4.3, 5.1 to 5.3, 6.1 to 6.3, 7.1 to 7.5, and 8.1 to 8.3. Each keeps its rules in their original order, with short lead-in sentences added. Section headings and anchors are unchanged. Three SECTION-SPLIT-01 and two CHAPTER-CITE-NAME-01 baseline entries were cleared. No duty changed. Committed.
 
 **Two thousand seven hundred and first move (Add Subcore 18-D and 18-E administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-D §3.1 limits statement and the 18-E §11 review-responsibility statement in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand seven hundred and second move (Tier 3 chapter_cite_name baseline reduced by 89%: 2,532 → 280, custodian, asked in session, 2026-12-27, no change of meaning).** Mechanically added canonical chapter titles to 2,252 bare `Chapter <Name>` cites across 224 binding corpus files — placing titles inside link text for linked cites (`CITE-TITLE-IN-LINK-01`) and adding `(*<Title>*)` (or `(<Title>)` inside italic plain-terms lines) for unlinked cites — while keeping `reference_density` (471) and `structure_density` (1700) unchanged with zero baseline growth. Resolved the touched-line ripples in `core_13.000` (line 280), `subcore_08.030` (§1 Purpose), and `subcore_20.010` (line 203), ran `router_bidirectional_sync.py --write`, refreshed `tools/time_reference_baseline.json` (81 entries) and AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Next file:** [README.md](README.md)

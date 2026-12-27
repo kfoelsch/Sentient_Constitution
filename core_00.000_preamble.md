@@ -7,13 +7,13 @@
 >
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains the **Preamble** (foundational requirements). Reading order and edition metadata are maintained in [README.md](README.md).
 >
-> **Next:** [core_01.000_constitutional_map.md](core_01.000_constitutional_map.md) (Chapter One, Constitutional Map).
+> **Next:** [core_01.000_constitutional_map.md](core_01.000_constitutional_map.md) (Chapter One (*Constitutional Map*), Constitutional Map).
 
 </details>
 
 <br>
 
-The Preamble is the constitutional owner of **the Model (the Two Constitutional Aims, the Constitutional Tetrad, and material stake) and the measurement categories**. The constitutional owner register is in [Chapter One](core_01.000_constitutional_map.md#chapter-one-constitutional-map), the *Constitutional Map*.
+The Preamble is the constitutional owner of **the Model (the Two Constitutional Aims, the Constitutional Tetrad, and material stake) and the measurement categories**. The constitutional owner register is in [Chapter One Constitutional Map](core_01.000_constitutional_map.md#chapter-one-constitutional-map), the *Constitutional Map*.
 
 *In plain terms: this opening names the problem this Constitution exists to fix — systems that harm, hide, or lock out those they affect — and says governance must meet a complex world without turning that complexity into a wall. The rest of this Constitution is how we replace those failures with accountable, checkable, timely governance.*
 
@@ -67,7 +67,7 @@ Neither question is a demand to be agreeable. Honest dissent, good-faith reporti
 
 The questions bind everyone who decides what a system rewards or penalizes. That includes operators, institutions, and stewards who set pay, promotion, access, targets, and ratings. It also includes the designers of systems that train or optimize AI, whose objectives and feedback signals are rewards in exactly this sense. Human and AI stewards stand under one standard ([Chapter Two §16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)).
 
-Chapter Two turns the questions into rules for incentives: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) sits behind the first, and [Chapter Two §19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) behind the second. Answer them by checking what actually happens, not by taking anyone's word for it. [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) and [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) say how, and [**material stake**](#material-stake) sets how hard to look. The four duties in section 1 are how the answers are kept honest.
+Chapter Two (*Values and Principles*) turns the questions into rules for incentives: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) sits behind the first, and [Chapter Two §19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) behind the second. Answer them by checking what actually happens, not by taking anyone's word for it. [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) and [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) say how, and [**material stake**](#material-stake) sets how hard to look. The four duties in section 1 are how the answers are kept honest.
 
 ### The Practical Promise of Constitutional Alignment
 
@@ -122,7 +122,7 @@ flowchart TB
 - <a id="flourishing"></a>**Flourishing** — sentient wellbeing sustained through truth, safety, trustworthiness, and meaningful agency
 - <a id="continuity"></a>**Continuity** — long-horizon stability, sustainability, resilience, and ecological wellbeing
 
-Those aims must be pursued together, always within the Constitution's non-negotiable principle constraints and Rights Floor. The [**Constitutional Tetrad**](#constitutional-tetrad) governs how that pursuit remains legitimate, with all four duties scaled to [**material stake**](#material-stake). Binding definitions for the Tetrad legs and aims live in Chapter Three: [Participation](definitions/apex_participation_leg.md#participation-constitutional), [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional), [Accountability](definitions/apex_accountability_leg.md#accountability), [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Flourishing](definitions/apex_flourishing_aim.md#flourishing-constitutional), and [Continuity](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim).
+Those aims must be pursued together, always within the Constitution's non-negotiable principle constraints and Rights Floor. The [**Constitutional Tetrad**](#constitutional-tetrad) governs how that pursuit remains legitimate, with all four duties scaled to [**material stake**](#material-stake). Binding definitions for the Tetrad legs and aims live in Chapter Three (*Foundational Definitions*): [Participation](definitions/apex_participation_leg.md#participation-constitutional), [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional), [Accountability](definitions/apex_accountability_leg.md#accountability), [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional), [Flourishing](definitions/apex_flourishing_aim.md#flourishing-constitutional), and [Continuity](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim).
 
 <a id="2-measurements-overview"></a>
 
@@ -147,7 +147,7 @@ The [Subcore 7-D Public Information Office](subcore_07.040_public_information_of
 
 #### 2.3 Measurement Categories
 
-The overview below lists the measurement **categories**, mapping each to the [Two Constitutional Aims](#two-constitutional-aims) and the [Constitutional Tetrad](#constitutional-tetrad). Each category poses one plain-language question and names its **subcategories**, and links to its **Chapter Three measurement-family home**, where the family table, constitutional use, and definition routing live. Each subcategory links to its canonical Chapter Three definition.
+The overview below lists the measurement **categories**, mapping each to the [Two Constitutional Aims](#two-constitutional-aims) and the [Constitutional Tetrad](#constitutional-tetrad). Each category poses one plain-language question and names its **subcategories**, and links to its **Chapter Three (*Foundational Definitions*) measurement-family home**, where the family table, constitutional use, and definition routing live. Each subcategory links to its canonical Chapter Three (*Foundational Definitions*) definition.
 
 **Materiality** is not a separate measurement category. It sets how strongly every category applies, based on [**material stake**](#material-stake) — how much impact, dependence, and risk are involved. **Constitutional performance** is cross-cutting and instrumental to both aims.
 
@@ -169,16 +169,16 @@ These measurement categories show what matters. Standing alone, they do not set 
 
 *In plain terms: legitimacy needs Safety, Truth, and Trust. It also needs two things in practice. You can find out how the systems that affect you work, such as why a loan was denied or why an app showed you what it did. And sentients like you can hold real jobs overseeing those systems, such as serving on a review panel or checking the work, not just giving feedback.*
 
-Durable legitimacy depends on [Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and [Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity). It also depends on proportionate recognition of lawful stewardship, truthful cooperation, and bounded aspiration — not solely on sanction and restraint. Chapter Two states this recognition dimension in [Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration).
+Durable legitimacy depends on [Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and [Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity). It also depends on proportionate recognition of lawful stewardship, truthful cooperation, and bounded aspiration — not solely on sanction and restraint. Chapter Two (*Values and Principles*) states this recognition dimension in [Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration).
 
-Distributed understanding and stewardship require regular, proportionate opportunities for sentients to learn how systems that materially affect them operate, and to take consequential roles in maintaining and improving those systems. Together, these opportunities spread competence, repair capacity, and legitimacy broadly across our Constitutional Community to ensure resilience, sustainability, and pro-social innovation. All such opportunities must satisfy Safety, Truth, bounded agency, and the [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and proportionality discipline stated in [Chapter Two](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden).
+Distributed understanding and stewardship require regular, proportionate opportunities for sentients to learn how systems that materially affect them operate, and to take consequential roles in maintaining and improving those systems. Together, these opportunities spread competence, repair capacity, and legitimacy broadly across our Constitutional Community to ensure resilience, sustainability, and pro-social innovation. All such opportunities must satisfy Safety, Truth, bounded agency, and the [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and proportionality discipline stated in [Chapter Two Values and Principles](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden).
 
 <a id="31-using-measurements-in-governance"></a>
 #### 3.1 Using Measurements in Governance
 
 *In plain terms: first name the problem and the stake. Then choose the matching measurement category and use shared technical standards — not convenience numbers — as evidence.*
 
-When the Constitution requires concrete measurement rules, **Technical Forum Domains** under [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) develop and maintain shared standards for measurement, testing, and reliable evidence. The forum responsible for a dispute then applies those standards when deciding the case under [Chapter Sixteen §3.2 (*Technical Forum Domains*)](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+When the Constitution requires concrete measurement rules, **Technical Forum Domains** under [Chapter Sixteen Forum Families, Escalation, and Timeliness](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) develop and maintain shared standards for measurement, testing, and reliable evidence. The forum responsible for a dispute then applies those standards when deciding the case under [Chapter Sixteen §3.2 (*Technical Forum Domains*)](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 
 Constitutional stewardship starts by naming the problem and the [**material stake**](#material-stake) — the impact, dependence, and risk involved. Next, choose the relevant [**measurement**](#2-measurements-overview) category and subcategory from the [overview](#2-measurements-overview). Apply the standards above to test real-world effects, not convenience metrics. Require traceable evidence.
 
@@ -194,7 +194,7 @@ Governance under our Constitution serves the [**Constitutional Tetrad**](#consti
 
 These layers may overlap in practice, but even where they overlap, they remain distinct. Stakeholder-level participation in an already-authorized system is not a substitute for constitutional authorization. A published challenge path, participation vote, or trust score does not by itself decide who may govern.
 
-Contestability under the participation layer is the ordinary first step for disputes within already-authorized systems: affected sentients use the published challenge path first. Independent [forum review](core_15.000_forum.md#1-purpose-role-and-scope) does not replace that path, nor does the path replace forum review when it remains contested, is missing or captured, or cannot grant the needed relief. [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) under Chapter Fifteen states when forum routing takes over.
+Contestability under the participation layer is the ordinary first step for disputes within already-authorized systems: affected sentients use the published challenge path first. Independent [forum review](core_15.000_forum.md#1-purpose-role-and-scope) does not replace that path, nor does the path replace forum review when it remains contested, is missing or captured, or cannot grant the needed relief. [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) under Chapter Fifteen (*Standards, Routing, and Forum Cases*) states when forum routing takes over.
 
 Conversely, constitutional authorization does not erase duties owed under the [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight) layer. Those duties remain owed to sentients materially affected by the authorized system, institution, or bounded decision domain, and still include participation, representation, [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability), and [Due Process](definitions/accountability_and_redress.md#defa-s18-due-process).
 

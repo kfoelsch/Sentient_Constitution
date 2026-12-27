@@ -36,7 +36,7 @@ Review, appeal, and later reconstruction all depend on records that survive. If 
 
 **Grounded in:**
 
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action).
 - Chapter Four Articles:
   - [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence).

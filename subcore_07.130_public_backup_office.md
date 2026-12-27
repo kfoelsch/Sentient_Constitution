@@ -87,7 +87,7 @@ Every institution could keep its own spare staff, but most would keep too few, a
     - [Oversight](definitions/apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
 - Chapter Four Articles:

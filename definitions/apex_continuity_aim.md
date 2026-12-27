@@ -5,9 +5,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-E**; until 2026-11-20 it was the apex file of the Continuity aim in the core. It is the **Chapter Three** canonical home and hierarchy map for the **Continuity** constitutional aim. Read the definition below first (**What it is** / **How to measure and assess** / **What must hold**). Detailed definitions for Continuity topics and measurement families live in the **topic files** linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-E**; until 2026-11-20 it was the apex file of the Continuity aim in the core. It is the **Chapter Three** (*Foundational Definitions*) canonical home and hierarchy map for the **Continuity** constitutional aim. Read the definition below first (**What it is** / **How to measure and assess** / **What must hold**). Detailed definitions for Continuity topics and measurement families live in the **topic files** linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Upstream:** [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 </details>
@@ -15,14 +15,14 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
+- Upstream: [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Downstream:
   - Chapter Two Continuity Aim principles:
     - [Chapter Two §8 Continuity Aim: Introduction](../core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction) (2.010 §8);
     - [Chapter Two §9 Shared-System Capacity](../core_02.010_values_principles_continuity_aim.md#9-shared-system-capacity) (2.010 §9);
     - [Chapter Two §10 Resilience and Self-Healing Design](../core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) (2.010 §10);
     - [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11);
-  - Chapter Two governance application:
+  - Chapter Two (*Values and Principles*) governance application:
     - [Chapter Two §18 Systemic Evaluation Requirement](../core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (2.050 §18);
     - [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](../core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5);
   - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
@@ -33,7 +33,7 @@
     - systemic risk: [Existential Risk](safety_resilience_emergency.md#defc-s63-existential-risk) and [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure);
   - [Flourishing](apex_flourishing_aim.md#flourishing-constitutional), the paired aim: neither may be pursued at the other's expense;
   - the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) scaled to [material stake](../core_00.000_preamble.md#material-stake), which keeps the pursuit of Continuity legitimate and is not a fifth building block; and
-  - the [Chapter Three alphabetical directory](../core_03.000_definitions_home.md#definitions-a-z) (3.000).
+  - the [Chapter Three (*Foundational Definitions*) alphabetical directory](../core_03.000_definitions_home.md#definitions-a-z) (3.000).
 
 </details>
 
@@ -72,7 +72,7 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
     - [Oversight](apex_oversight_leg.md#oversight): lasting harm is caught before it is too late to reverse;
     - [Timeliness](apex_timeliness_leg.md#timeliness): stewardship happens before failure, not after;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): the [Continuity](../core_00.000_preamble.md#continuity) aim, which this file defines;
-- Chapter Two principles: [§8 Continuity Aim: Introduction](../core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction);
+- Chapter Two (*Values and Principles*) principles: [§8 Continuity Aim: Introduction](../core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction);
 - Chapter Four Articles: [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*).
 
 <a id="continuity-head-definition"></a>
@@ -122,7 +122,7 @@ Flourishing depends on things that can be worn down quietly: ecosystems, shared 
 
 *In plain terms: this map lists Continuity's building blocks — stability, sustainability, ecological wellbeing, dependency, and cross-system support — and where each definition lives.*
 
-Definitions under this aim inherit this aim's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+Definitions under this aim inherit this aim's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Main building blocks** (named in [Preamble §1 The Model](../core_00.000_preamble.md#continuity) — long-horizon stability, sustainability, resilience, and ecological wellbeing) — where each term lives, and which cluster to read when several apply together:
 

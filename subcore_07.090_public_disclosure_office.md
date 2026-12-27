@@ -106,7 +106,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
     - [Participation](definitions/apex_participation_leg.md#participation): affected sentients can see the pressure on a matter and answer it on the open Forum Case Record;
     - [Accountability](definitions/apex_accountability_leg.md#accountability): what a party declares is checked against what bodies recorded;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because capture through quiet influence is seen early, and [Flourishing](core_00.000_preamble.md#flourishing), because a voice without money or staff is not drowned out unseen;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
 - Chapter Four Articles:

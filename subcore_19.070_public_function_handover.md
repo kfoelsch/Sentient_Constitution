@@ -84,7 +84,7 @@ This Constitution gives many institutions windows to act and says that a missed 
     - [Accountability](definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
     - [Oversight](definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
 - Chapter Four Articles:

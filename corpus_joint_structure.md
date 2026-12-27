@@ -24,15 +24,15 @@ The main interface and drafting homes are **CJS-0.110** (*Scope, purpose, and bo
 **Does not:**
 
 - Replace day-to-day domain rules in [Systems and Data](corpus_systems.md), [Institutions](corpus_institutions.md), or [Forums](corpus_forum.md)
-- Redefine Rights Floors or Chapter Three terms
+- Redefine Rights Floors or Chapter Three (*Foundational Definitions*) terms
 - Require most readers to read this folder front to back
 
 **Implements from the core files:**
 
-- [Chapter Two](core_02.000_values_principles.md) / [Preamble](core_00.000_preamble.md) — [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) provide the compass for **oDef** and the shared operational clusters.
-- [Chapter Three](core_03.000_definitions_home.md) definition stack and [Corpus](definitions/corpus_and_authority.md#defi13-corpus) designation — joint interfaces and **oDef** clusters that must track constitutional **Def.*** meaning without redefining it
-- Cross-layer support for [Chapter Four](core_04.000_rights_part_a.md) through [Chapter Nineteen](core_19.000_governance.md) where systems, institutions, and forums must satisfy shared integrity terms together
-- [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation discipline for how implementation text binds when adopted
+- [Chapter Two Values and Principles](core_02.000_values_principles.md) / [Preamble](core_00.000_preamble.md) — [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) provide the compass for **oDef** and the shared operational clusters.
+- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md) definition stack and [Corpus](definitions/corpus_and_authority.md#defi13-corpus) designation — joint interfaces and **oDef** clusters that must track constitutional **Def.*** meaning without redefining it
+- Cross-layer support for [Chapter Four Foundational Rights](core_04.000_rights_part_a.md) through [Chapter Nineteen Governance and Legitimacy](core_19.000_governance.md) where systems, institutions, and forums must satisfy shared integrity terms together
+- [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation discipline for how implementation text binds when adopted
 
 **Siblings:**
 
@@ -45,7 +45,7 @@ The main interface and drafting homes are **CJS-0.110** (*Scope, purpose, and bo
 - **Topic entry:**
   - [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) and [CJS-0.105 §1 Cross-File Routing](corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) — topic-driven entry when you already know the subject; this router table is integrator/maintainer detail.
 
-**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
+**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
 **New to the non-core corpus?** Start at the [joint-structure reader guide](corpus_joint_structure/cjs_reader_guide.md) — how to enter this layer, how labels work, and which file to open. The binding gateway is [CJS-0.110 §0 Purpose, Role, and Scope](corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-0-purpose-role-and-scope).
 
@@ -58,7 +58,7 @@ The main interface and drafting homes are **CJS-0.110** (*Scope, purpose, and bo
 >
 > **Compatibility entrypoint:** this root file is the stable navigation wrapper for the joint-structure implementation file. Substantive CJS text lives in the `corpus_joint_structure/` subfiles. Broad references to `corpus_joint_structure.md` continue to mean the joint-structure implementation file as a whole.
 >
-> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_joint_structure.md` is incorporated under Sentient Constitution Chapter Twenty-Three. This wrapper is an index.
+> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_joint_structure.md` is incorporated under Sentient Constitution Chapter Twenty-Three (*Incorporation*). This wrapper is an index.
 
 </details>
 

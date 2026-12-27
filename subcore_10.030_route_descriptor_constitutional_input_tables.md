@@ -61,7 +61,7 @@ Standing Records move between adopters, and effects on standing are drawn from t
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): care, repair, teaching, and agency are named as routes of benefit;
     - [Continuity](core_00.000_preamble.md#continuity): ecology and diligence are a domain of their own on both axes;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
 - Chapter Four Articles:
   - [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*).
@@ -186,10 +186,10 @@ These tables are used under [Subcore 10-D §5.2 Violation Route Descriptor Catal
 | **Harm-route descriptor** | **What it measures in Question 2** |
 | --- | --- |
 | **System Misconduct** | Diffusion (responsibility spread across actors) and structural enablement are recorded separately. |
-| **Accountability Obstruction Misconduct** | Covers obstructing accountability: getting in the way of a harm being answered for. It is recorded as a way the harm happened. How the obstruction was carried out (for example, concealment or negligence) is recorded as a separate fact. When the slot is among the highest (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)), the case may also be recorded as **Anti-Constitutional Misconduct** so it can be sent to [Anti-Constitutional Misconduct Review](definitions/standing.md#defa31-anti-constitutional-misconduct-review) in Chapter Fourteen. Being sent there is not the same as being designated for anti-constitutional misconduct: Chapter Fourteen decides that separately. |
+| **Accountability Obstruction Misconduct** | Covers obstructing accountability: getting in the way of a harm being answered for. It is recorded as a way the harm happened. How the obstruction was carried out (for example, concealment or negligence) is recorded as a separate fact. When the slot is among the highest (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)), the case may also be recorded as **Anti-Constitutional Misconduct** so it can be sent to [Anti-Constitutional Misconduct Review](definitions/standing.md#defa31-anti-constitutional-misconduct-review) in Chapter Fourteen (*Anti-Constitutional Misconduct Designation*). Being sent there is not the same as being designated for anti-constitutional misconduct: Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) decides that separately. |
 | **Exit and Lock-In Misconduct** | Carries the features of System Misconduct, plus diffusion or capture when these are structural (built into how the system works). |
 | **Lifecycle and Irreversibility Misconduct** | Irreversibility affects the size of the LEQU loss. Concealment or negligence stays separately recorded as character. |
-| **Anti-Constitutional Misconduct** (descriptor) | Sends a violation in the highest slots (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) to Chapter Fourteen designation review without changing its impact slot. |
+| **Anti-Constitutional Misconduct** (descriptor) | Sends a violation in the highest slots (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) to Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation review without changing its impact slot. |
 
 <a id="45-ecology-and-diligence"></a>
 

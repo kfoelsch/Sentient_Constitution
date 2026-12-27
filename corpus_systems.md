@@ -25,7 +25,7 @@ This page is the non-operative navigation home for the Systems and Data layer. T
 
 **Implements from the core files:**
 
-- [Chapter Two](core_02.000_values_principles.md) principles and [Chapter Three](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
+- [Chapter Two Values and Principles](core_02.000_values_principles.md) principles and [Chapter Three Foundational Definitions](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
 - [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) where auditability, traceability, and verification must hold in systems
 - [Chapter Four](core_04.000_rights_part_a.md) Rights Floor themes in operation — especially [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*), [Article XXII](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*), [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) / [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*), [Article XX-A](core_04.030_rights_part_d.md#article-xx-a-proportional-comprehensibility-right) (*Proportional Comprehensibility Right*) and [Article XX-B](core_04.030_rights_part_d.md#article-xx-b-complexity-audit-and-modularity-requirements) (*Complexity Audit and Modularity Requirements*), and related system-facing articles
 - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) system-alignment certification where material classification and stewardship apply — one especially large audit process under **Article XVIII** (*Audit, Transparency, and Independent Verification*) oversight requirements, not the sole auditing home
@@ -37,7 +37,7 @@ This page is the non-operative navigation home for the Systems and Data layer. T
 - [Forums](corpus_forum.md) — panels, routing, appeals, and hearing independence
 - [Joint Structure](corpus_joint_structure.md) — when this layer and another both apply to the same facts, or when you need shared operational terms
 
-**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
+**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
 **Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Systems index** below. Identifier rules remain in the [systems registry](corpus_systems/cs_00.305_registry_and_reading_rules.md).
 
@@ -48,7 +48,7 @@ This page is the non-operative navigation home for the Systems and Data layer. T
 >
 > **Compatibility entrypoint:** this root file is the stable navigation wrapper for the systems implementation file. Substantive CS text lives in the `corpus_systems/` subfiles. Broad references to `corpus_systems.md` continue to mean the systems implementation file as a whole.
 >
-> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_systems.md` is incorporated under Sentient Constitution Chapter Twenty-Three. This wrapper is an index.
+> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_systems.md` is incorporated under Sentient Constitution Chapter Twenty-Three (*Incorporation*). This wrapper is an index.
 
 </details>
 

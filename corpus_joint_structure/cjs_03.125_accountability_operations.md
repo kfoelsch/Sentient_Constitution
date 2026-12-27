@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) through **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.125 §11** (*Accountability: Distributed and Proportional Authority Terms*) through **CJS-3.125 §15** (*Accountability: Structural Review, Correction Urgency, and Disclosure Terms*).
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 
@@ -138,7 +138,7 @@ The sub-rules below apply that cluster minimum to specific anti-concentration, d
 
 *In plain terms: adopters may choose their own numbers and triggers, but not so high that concentration never matters, not so narrow that shell companies dodge the rule, and not so weak that review never happens.*
 
-The binding threshold rules (the duty to set and act, requirement preservation, substance over form, anti-nullification, and high scrutiny) are in the Chapter Three definition [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold). This section states how review applies them.
+The binding threshold rules (the duty to set and act, requirement preservation, substance over form, anti-nullification, and high scrutiny) are in the Chapter Three (*Foundational Definitions*) definition [Market Concentration Threshold](../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold). This section states how review applies them.
 
 <a id="market-concentration-threshold-activation"></a>
 Market-concentration threshold activation
@@ -247,7 +247,7 @@ Ceiling design must follow evidence about how the domain actually works. Adopter
 
 Read the cross-domain and federated-structure risk patterns in [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment) when designing either ceiling type. Either ceiling type must account for dependency density, switching costs, lock-in, availability of practical substitutes, and ecological burden concentration or control over environmental preconditions where materially relevant.
 
-The presumption of non-compliance on crossing a ceiling, the standard for rebutting it, proportionate remedies, and the anti-nullification rule are in the Chapter Three definition [Consolidation Ceiling](../definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling). Remedies are drawn from **CJS-3.125 §11.2** (*Anti-domination conduct and remediation catalog*).
+The presumption of non-compliance on crossing a ceiling, the standard for rebutting it, proportionate remedies, and the anti-nullification rule are in the Chapter Three (*Foundational Definitions*) definition [Consolidation Ceiling](../definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling). Remedies are drawn from **CJS-3.125 §11.2** (*Anti-domination conduct and remediation catalog*).
 
 <a id="consolidation-ceiling-setting-discipline-adopter-tunable"></a>
 consolidation ceiling-setting discipline (adopter-tunable)
@@ -679,7 +679,7 @@ Temporal discipline and revalidation
     - [CF-15.410](../corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel formation, disclosure, recusal, and lawful bench constitution*), [CF-15.415](../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing operations, transfer, questions for ruling, and representative treatment*), and [CF-15.420](../corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, secondary review, and exhaustion pathways*)
   - **Topic router, part 1:**
     - Topic routing (mandatory read-with): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*).
-    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*).
+    - Topic routing (mandatory read-with): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen (*Sta…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owners **CF-15.405 §7** (*Chamber Creation, Identification, and Family Boundary*), **CF-15.405 §10** (*Specialist and Technical Chamber Discipline*).
     - Topic routing (mandatory read-with): **CJS-R03** (*Lawful panel formation, disclosure, recusal, substitution, inability-to…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-15.410** (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*).
     - Topic routing (mandatory read-with): **CJS-R04** (*Routing, intake, transfer, questions for ruling, representative treatme…*) in **CJS-0.105 §1** (*Cross-File Routing*); primary owner **CF-15.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
   - **Topic router, part 2:**
@@ -1176,7 +1176,7 @@ Correction Urgency (CU) discipline
 *In plain terms: every structural issue gets a [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency) category, and the category has to change how fast the issue is contained and fixed.*
 
 - **What it is**
-  - **In scope:** Structural issues must receive an auditable [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency) category (**CU-1** to **CU-4**) based on impact, propagation risk, and irreversibility, and containment and correction must meet that category's windows. The categories, their containment and correction windows, and the Emergency setting for **CU-1** are defined in Chapter Three; this entry states how structural review applies them.
+  - **In scope:** Structural issues must receive an auditable [Correction Urgency](../definitions/timing_and_urgency.md#defc-i13-correction-urgency) category (**CU-1** to **CU-4**) based on impact, propagation risk, and irreversibility, and containment and correction must meet that category's windows. The categories, their containment and correction windows, and the Emergency setting for **CU-1** are defined in Chapter Three (*Foundational Definitions*); this entry states how structural review applies them.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in correction urgency (CU) discipline.
 <a id="correction-urgency-cu-discipline-a"></a>
 - **How to measure and assess**

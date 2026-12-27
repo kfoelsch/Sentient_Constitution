@@ -2,16 +2,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-Two**: additive expansion of protection, supremacy, and external legal orders. **Chapter Twenty** (non-regression) is in [`core_20.000_non_regression.md`](core_20.000_non_regression.md). **Chapter Twenty-One** (ratification and procedural validity) is in [`core_21.000_amendment_ratification.md`](core_21.000_amendment_ratification.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-Two** (*Expansion and Supremacy*): additive expansion of protection, supremacy, and external legal orders. **Chapter Twenty** (non-regression) is in [`core_20.000_non_regression.md`](core_20.000_non_regression.md). **Chapter Twenty-One** (ratification and procedural validity) is in [`core_21.000_amendment_ratification.md`](core_21.000_amendment_ratification.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-Two lives and what stays here</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-Two (*Expansion and Supremacy*) lives and what stays here</span></strong></summary>
 
 > Where this lives (navigation):
-> - **Constitutional owner:** how this Constitution fits with other rules and outside law: additive expansion of protection, supremacy relative to other binding norms, and the relation to applicable external law and external tribunals. The tests for valid change are in **Chapter Twenty** and **Chapter Twenty-One**; the incorporation bridge is in **Chapter Twenty-Three**.
-> - **Non-regression:** substantive floors remain in **Chapter Twenty**. Ratification, custody documents, and procedural amendment validity remain in **Chapter Twenty-One**.
+> - **Constitutional owner:** how this Constitution fits with other rules and outside law: additive expansion of protection, supremacy relative to other binding norms, and the relation to applicable external law and external tribunals. The tests for valid change are in **Chapter Twenty** (*Non-Regression*) and **Chapter Twenty-One** (*Amendment and Ratification*); the incorporation bridge is in **Chapter Twenty-Three** (*Incorporation*).
+> - **Non-regression:** substantive floors remain in **Chapter Twenty** (*Non-Regression*). Ratification, custody documents, and procedural amendment validity remain in **Chapter Twenty-One** (*Amendment and Ratification*).
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section or subsection. Reader-facing gloss only.
 
@@ -41,13 +41,13 @@
 
 <br>
 
-Chapter Twenty-Two is the constitutional owner of **how this Constitution fits with other rules and outside law**: it lets protections grow, works alongside outside law and external tribunals without displacing that law or giving up its own review routes.
+Chapter Twenty-Two (*Expansion and Supremacy*) is the constitutional owner of **how this Constitution fits with other rules and outside law**: it lets protections grow, works alongside outside law and external tribunals without displacing that law or giving up its own review routes.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: forward is fine, and new rights, stronger safeguards, and broader inclusion are welcome when they increase protection. This chapter also says how this Constitution relates to other binding norms and to outside law: it is not a secret override, and it cannot be turned off during amendment, so audits and challenges stay available throughout. Stricter outside law is respected when it fits, and outside forums cannot be used as an excuse to destroy records or dodge rights.*
 
-**Purpose:** Chapter Twenty-Two states what is permitted and what holds when this Constitution meets other rules:
+**Purpose:** Chapter Twenty-Two (*Expansion and Supremacy*) states what is permitted and what holds when this Constitution meets other rules:
 
 - additive expansion, which is permitted (**section 3**);
 - continuity of supremacy and challenge rights during amendment (now in [Chapter Twenty-One §10.1 *Continuity of Supremacy and Challenge Rights during Amendment*](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment));
@@ -57,8 +57,8 @@ Chapter Twenty-Two is the constitutional owner of **how this Constitution fits w
 
 **Role:** The chapter works with its two neighbors on change and adoption:
 
-- The guardrail on expansion is Chapter Twenty.
-- A body can bind itself only by adopting through Chapter Twenty-One, and only as far as it already has lawful authority to bind itself.
+- The guardrail on expansion is Chapter Twenty (*Non-Regression*).
+- A body can bind itself only by adopting through Chapter Twenty-One (*Amendment and Ratification*), and only as far as it already has lawful authority to bind itself.
 - **Chapter Twenty-Three section 5** applies where partial adoption could shrink duties an entity already bears.
 
 **Chapter scope:** The chapter covers:
@@ -72,7 +72,7 @@ Chapter Twenty-Two is the constitutional owner of **how this Constitution fits w
 The chapter leaves:
 
 - the tests for whether a change is valid (Substantive Test 1 and Procedural Tests 2 to 4) to [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) and [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity); and
-- the incorporation bridge, custody, and operative effect of adopted text to [Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge).
+- the incorporation bridge, custody, and operative effect of adopted text to [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge).
 
 
 <a id="2-why-expansion-and-supremacy-rules-exist"></a>
@@ -91,7 +91,7 @@ New rights and stronger safeguards need an easy way in, so the text can improve 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients keep their protections wherever the Constitution applies;
     - [Continuity](core_00.000_preamble.md#continuity): the Constitution can grow while staying whole;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
@@ -103,16 +103,16 @@ New rights and stronger safeguards need an easy way in, so the text can improve 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-Two](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) chapter frame; [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000)non-regression (expansion must not violate Substantive Test 1).
+- Upstream: [Chapter Twenty-Two Expansion and Supremacy](#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) chapter frame; [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (20.000)non-regression (expansion must not violate Substantive Test 1).
 - Downstream: [Chapter Twenty-One §10.1 Continuity of Supremacy and Challenge Rights during Amendment](core_21.000_amendment_ratification.md#101-continuity-of-supremacy-and-challenge-rights-during-amendment) (21.000 §10.1) continuity during change; [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) (*including Chapters Two and Three consistency checks in operative text*).
 - Read with: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) when additions implicate new rights or classes.
 </details>
 
 <br>
 
-*In plain terms: forward is fine — new rights, stronger safeguards, and broader inclusion are welcome when they genuinely increase protection and stay consistent with the rest of this **Constitution**; the guardrail is Chapter Twenty, not a ban on improvement.*
+*In plain terms: forward is fine — new rights, stronger safeguards, and broader inclusion are welcome when they genuinely increase protection and stay consistent with the rest of this **Constitution**; the guardrail is Chapter Twenty (Non-Regression), not a ban on improvement.*
 
-Constitutional change may add new rights, safeguards, accountability mechanisms, representational guarantees, or protected classes and protected characteristics. Additions are permitted where they increase substantive protection, inclusion, or binding effect consistent with **Chapters Two and Three** and **Chapter Twenty**.
+Constitutional change may add new rights, safeguards, accountability mechanisms, representational guarantees, or protected classes and protected characteristics. Additions are permitted where they increase substantive protection, inclusion, or binding effect consistent with **Chapters Two and Three** and **Chapter Twenty** (*Non-Regression*).
 
 ### 4. Continuity of Supremacy and Challenge Rights during Amendment
 
@@ -144,9 +144,9 @@ Constitutional change may add new rights, safeguards, accountability mechanisms,
 
 <br>
 
-*In plain terms: the binding corpus and its definitions control how compliance is read for adopters, alongside adopted implementation in its lane — but nothing in that stack can be used to walk back Chapter Twenty floors or Chapter Three supremacy rules.*
+*In plain terms: the binding corpus and its definitions control how compliance is read for adopters, alongside adopted implementation in its lane — but nothing in that stack can be used to walk back Chapter Twenty (Non-Regression) floors or Chapter Three (Foundational Definitions) supremacy rules.*
 
-For adopting entities, [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) in Chapter Three governs the relationship between this Constitution, its integrated definitions, and adopted implementation text, subject to **Chapter Twenty** non-regression requirements. Adopted implementation text governs for systems, stewardship, designated institutional relationships, forum operations, and cross-implementation joint structure within the stated scope of adoption.
+For adopting entities, [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) in Chapter Three (*Foundational Definitions*) governs the relationship between this Constitution, its integrated definitions, and adopted implementation text, subject to **Chapter Twenty** (*Non-Regression*) non-regression requirements. Adopted implementation text governs for systems, stewardship, designated institutional relationships, forum operations, and cross-implementation joint structure within the stated scope of adoption.
 
 <a id="52-stricter-external-protections"></a>
 #### 5.2 Stricter External Protections
@@ -162,7 +162,7 @@ For adopting entities, [Authority Stack and Internal Hierarchy](definitions/corp
 
 *In plain terms: if the law of the land (or a treaty) is tougher than this **Constitution** on protecting sentients, safety, or accountability, follow the tougher rule — unless it would force a violation of Safety or Truth, in which case interpret to maximize protection within those two hard limits.*
 
-Where valid external law, regulation, or treaty obligation applicable to the adopter imposes stricter protections, the stricter requirement governs. Stricter protections may address sentients, safety, epistemic integrity, transparency, or accountability. That rule applies where the stricter requirement can be honored without forcing violation of Chapter Two non-negotiable principle constraints (Safety and Truth). Where multiple interpretations are reasonably available, interpretation must favor the maximal protection consistent with those constraints.
+Where valid external law, regulation, or treaty obligation applicable to the adopter imposes stricter protections, the stricter requirement governs. Stricter protections may address sentients, safety, epistemic integrity, transparency, or accountability. That rule applies where the stricter requirement can be honored without forcing violation of Chapter Two (*Values and Principles*) non-negotiable principle constraints (Safety and Truth). Where multiple interpretations are reasonably available, interpretation must favor the maximal protection consistent with those constraints.
 
 #### 5.3 Conflict Disclosure and Mitigation
 <details>
@@ -252,7 +252,7 @@ Constitutional interpretation, appeal, and review pathways under **Article XXIX-
 
 <br>
 
-*In plain terms: this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A body can bind itself only by adopting through Chapter Twenty-One, and only as far as that body already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.*
+*In plain terms: this Constitution is not a secret override of city, national, or international law. Publishing it, reading it, or using it as a guide does not make it supreme. A body can bind itself only by adopting through Chapter Twenty-One (Amendment and Ratification), and only as far as that body already has lawful authority to bind itself. If you use it inside someone else’s legal order, the processes here have to be runnable without violating that order — and you may not use “the other law is weaker” or “the other law forbids this” as a way to hollow out floors this Constitution still requires.*
 
 #### 7.1 Non-Displacement and Limited Binding Effect
 <details>
@@ -302,7 +302,7 @@ Where this Constitution is used, invoked, or applied inside an external legal fr
 Alignment with an external legal framework:
 
 - does not convert operations-guide use, citation, or “we follow it” practice into adoption;
-- does not authorize shrinking **Chapter Twenty** non-regression floors, **Chapter Four** Rights Floors, or **Chapter Two** Safety and Truth constraints by pointing at weaker external norms, as already forbidden by [§5.2 Stricter External Protections](#52-stricter-external-protections) and [§5.3 Conflict Disclosure and Mitigation](#53-conflict-disclosure-and-mitigation);
+- does not authorize shrinking **Chapter Twenty** (*Non-Regression*) non-regression floors, **Chapter Four** (*Foundational Rights*) Rights Floors, or **Chapter Two** (*Values and Principles*) Safety and Truth constraints by pointing at weaker external norms, as already forbidden by [§5.2 Stricter External Protections](#52-stricter-external-protections) and [§5.3 Conflict Disclosure and Mitigation](#53-conflict-disclosure-and-mitigation);
 - does not excuse [§6.1 Good-Faith Cooperation](#61-good-faith-cooperation) duties where competent external jurisdiction is lawfully asserted; and
 - does not permit using an asserted conflict as a pretext for selective compliance, forum shopping, or evasion of Rights-Floor obligations.
 

@@ -27,7 +27,7 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
 
 <br>
 
-*In plain terms: Chapter Nineteen says when sortition may be used and that it must be fair and open. This file lists exactly what a fair, open lottery must publish and protect.*
+*In plain terms: Chapter Nineteen (Governance and Legitimacy) says when sortition may be used and that it must be fair and open. This file lists exactly what a fair, open lottery must publish and protect.*
 
 **Purpose:** Subcore 19-D states the published integrity rules and operational safeguards required whenever sortition fills public seats.
 

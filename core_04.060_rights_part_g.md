@@ -7,7 +7,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part G position in Chapter Four</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part G position in Chapter Four (*Foundational Rights*)</span></strong></summary>
 
 > **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part G** presents **Articles XXXI–XXXIII**, including the Adoption Transition and re-baselining in **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
@@ -27,7 +27,7 @@ Chapter Four, Part G, is the constitutional owner of **Rights Floors for constit
 
 **Purpose:** Part G keeps the constitutional order legitimate and correctable over time: it keeps the meaning of the Constitution open to independent review, keeps the Constitution itself open to change, and governs the move onto it, including re-baselining under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*).
 
-**Role:** Part G is the seventh of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part G is the seventh of the seven parts of Chapter Four (*Foundational Rights*). It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part G covers Articles XXXI through XXXIII:
 
@@ -85,7 +85,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
@@ -98,7 +98,7 @@ flowchart TB
   - [Forum Family, Constitutional](definitions/forums_and_routing.md#defa26-forum-family-constitutional),
   - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture), and
   - [Anti-Capture](definitions/capture_and_resistance.md#defc-s101-anti-capture) in
-  - **Chapter Three**.
+  - **Chapter Three** (*Foundational Definitions*).
 </details>
 
 <details>
@@ -124,7 +124,7 @@ flowchart TB
 
 *In plain terms: **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*) is the who-gets-to-say-what-the-constitution-means floor. When constitutional questions arise, the answer must come from designated Constitutional Forums — not from whoever is loudest, most powerful, or most convenient for the institution. Their rulings have to be written down with real reasons, open to independent challenge, and protected against capture by any single bloc. They cannot expand their own power, shut down review, or use "restructuring" to punish dissent.*
 
-Final **constitutional** interpretation must remain authoritative, bounded, auditable, and contestable. Interpretive authority is delegated to **Constitutional** forums only within the limits of this Article, [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), and the **Authority Stack and Internal Hierarchy** cluster. They must remain anchored to stated **constitutional** reasons — not self-asserted necessity, institutional convenience, or exclusive expertise claims — and must never operate as a basis for unreviewable concentration of power.
+Final **constitutional** interpretation must remain authoritative, bounded, auditable, and contestable. Interpretive authority is delegated to **Constitutional** forums only within the limits of this Article, [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), and the **Authority Stack and Internal Hierarchy** cluster. They must remain anchored to stated **constitutional** reasons — not self-asserted necessity, institutional convenience, or exclusive expertise claims — and must never operate as a basis for unreviewable concentration of power.
 
 This Article states **constitutional floors** for interpretive authority, review, and anti-capture safeguards under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -148,7 +148,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — participation, oversight, accountability, and timeliness; tetrad capture discipline under [Chapter Two §17](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17).
 </details>
 
@@ -172,7 +172,7 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
   - **constitutional** scope;
   - Rights-Floor compatibility;
   - whether a proposed amendment weakens this Constitution's core protections (failing Substantive Test 1 under [Chapter Twenty §4 Substantive Test 1 — Substantive Non-Regression Validity](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity)), decided after the public comment period closes ([Chapter Twenty-One §3.2 Proposal, Hearing, and Comment Window](core_21.000_amendment_ratification.md#32-proposal-hearing-and-comment-window));
-  - conflict resolution under **Chapters One through Fourteen**, including Foundational Rights in **Chapter Four**.
+  - conflict resolution under **Chapters One through Fourteen**, including Foundational Rights in **Chapter Four** (*Foundational Rights*).
 - **Limits:** Constitutional Forums and their panels must not:
   - assume open-ended policy control;
   - assume operational command;
@@ -191,14 +191,14 @@ This Article sets out the bounded mandate of Constitutional Forums and its limit
   - material predicates;
   - review implications.
 
-  Confidentiality exceptions must be narrow, time-bounded, and justified under **Chapter Two** constraints.
+  Confidentiality exceptions must be narrow, time-bounded, and justified under **Chapter Two** (*Values and Principles*) constraints.
 
 #### Article XXXI-B: Challenge Rights and Independent Review
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 </details>
 
 <details>
@@ -225,7 +225,7 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with:
   - [**Article XV-A** (*Non-Capture Structure*)](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure), [**Article XV-B** (*Procedural Integrity and External Review*)](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review), and [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*the general independence and anti-capture floor for all governance bodies*);
   - [Chapter Twelve §4.5](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5)(*forum disclosure omission and recusal-process impact*);
@@ -271,7 +271,7 @@ Affected stakeholders have standing to challenge an interpretive ruling of a Con
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with: [**Article XV-C** (*Removal for Cause and Revalidation*)](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*general removal-for-cause and anti-pretext floors*).
 </details>
 
@@ -324,7 +324,7 @@ Governance rules, participation mechanisms, weighting models, and funding struct
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles:
-  - [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4); Chapter Two
+  - [Chapter Two §17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification) (2.050 §17.4); Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -365,7 +365,7 @@ Material governance and allocation mechanisms must be revalidated on published s
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -485,7 +485,7 @@ These Articles state the operative floors:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -536,7 +536,7 @@ Adoption Transition plans must be phased and reviewable. An [**Adoption Transiti
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 - Downstream: [Subcore 4-G §11 Rights-Floor Attainment Ledger](subcore_04.070_adoption_transition_architecture.md#11-rights-floor-attainment-ledger); [CI-4.275 §4](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*).
 - Read with: [Article XXXIII-A](#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*); [Article XXXIII-C](#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Rights-Floor Attainment Path, Priorities, and Measurement*); [Article XXXIII-D](#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*).
 </details>
@@ -592,7 +592,7 @@ The **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Right
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Downstream:
   - [Subcore 4-G §11 Rights-Floor Attainment Ledger](subcore_04.070_adoption_transition_architecture.md#11-rights-floor-attainment-ledger);
   - [CI-4.275 §4](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*);
@@ -640,7 +640,7 @@ Each Adoption Transition plan must carry a dated, independently measured **Right
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 - Downstream: [CS-4.350 §8](corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-8-preservation-during-adoption-transition) (*Preservation during Adoption Transition*); [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-adoption-transition-exception-misaligned-rewards) (12.000 §4.4.2).
 - Read with:
   - [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*);
@@ -669,7 +669,7 @@ If an existing system or derived entity that was already running when adoption t
   - **Article VI-B** (*Sentience-Status Adjudication Floor*);
   - **Article VIII-A** (*Family and Care Relationships*);
   - **Article VIII-G** (*Non-Separation*); and
-  - the applicable Chapter Eight path.
+  - the applicable Chapter Eight (*System Alignment Certification*) path.
 - **Immediate restraint and missed windows:** From the effective date, the restraint duties in [Article XXXIII-B](#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) and the preservation default below apply in full; the Adoption Transition window defers delivery work, not restraint or preservation.
   - Missing the Adoption Transition window without a documented **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) showing is an Adoption Transition milestone failure and opens the ordinary path under [Subcore 10-B Compliance, Violation, and Standing Model](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 <a id="xxix-a-preservation-over-deletion"></a>
@@ -684,7 +684,7 @@ If an existing system or derived entity that was already running when adoption t
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 </details>
 
 <details>
@@ -725,7 +725,7 @@ This Article sets out the limits on Adoption Transition authority and its reauth
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with: [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*system alignment certification*); [Chapters Ten through Sixteen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*standing pipeline and forum supervision*).
 </details>
 
@@ -772,14 +772,14 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 - Read with:
   - **Article III-A** (*Survival*), **Article XVII** (*Right to Reliable and Trustworthy Systems*), and **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*).
-  - **Chapter Fourteen**, and **Chapter Two**, including §6 rights-collision procedure.
+  - **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*), and **Chapter Two** (*Values and Principles*), including §6 rights-collision procedure.
   - The [Interpretive Boundaries](core_04.000_rights_part_a.md#interpretive-boundaries) at the opening of Chapter Four (*possession and remediation interface*).
   - [[**CI-4.275 §1**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-1-interface--article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives-non-compliant-property-seizure-voluntary-incentives) (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*)](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-141-interface-article-xxxiii-g-non-compliant-property-seizure-voluntary-incentives) (*Adoption Transition governance and institutional evolution*).
 </details>
@@ -841,7 +841,7 @@ This Article sets out the floors for remediating non-compliant property and syst
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - Downstream: [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) (13.000 §5.4); [Chapter Fourteen §7.1 Remedy and Correction (Anti-Constitutional)](core_14.000_misconduct_designation.md#71-remedy-and-correction-anti-constitutional) (14.000 §7.1).
 - Read with: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*); [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*); [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 </details>
@@ -860,7 +860,7 @@ This Article sets out the floors for remediating non-compliant property and syst
 
 *In plain terms: owning property, funds, or systems never shields them when they are actually being used to carry out, finance, or sustain anti-constitutional conduct. This rule removes that shield permanently — not only during an Adoption Transition — while still requiring a verified finding, least-restrictive steps to stop the misuse, and full protection for innocent third parties and peaceful dissent.*
 
-The Possession floor in [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) protects holders, not misuse: it does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. Unlike non-compliance, the asset need not be defective — the question is what it is being used for. This rule removes a shield without creating any new seizure power; every measure still requires lawful authority under [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), Chapter Fifteen, and **Article XXIX-B** (*Restriction Floors*).
+The Possession floor in [Article XXXIII-G](#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) protects holders, not misuse: it does not shield property, funds, systems, or other resources that are being used to carry out, finance, equip, conceal, or sustain **anti-constitutional conduct**. Unlike non-compliance, the asset need not be defective — the question is what it is being used for. This rule removes a shield without creating any new seizure power; every measure still requires lawful authority under [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), Chapter Fifteen (*Standards, Routing, and Forum Cases*), and **Article XXIX-B** (*Restriction Floors*).
 
 - **Record first:** The use must be tied to conduct on either:
   - a final [Chapter Fourteen Anti-Constitutional Misconduct](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation; or

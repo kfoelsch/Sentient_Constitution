@@ -10,19 +10,19 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): reading order and plain-language note</span></strong></summary>
 
-> Plain-language reading note: Read **Chapter Two** for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** *Misconduct* and **Chapter Ten** *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four or for definition mechanics in Subcores 3-A to 3-C.)
+> Plain-language reading note: Read **Chapter Two** (*Values and Principles*) for high-level values and direction; **Subcores 3-A to 3-C** for definition structure, integrity, and verification mechanics; and **Chapter Four** (*Foundational Rights*) for the foundational **rights** floor, then return to this chapter for term precision in interpretation, audit, and adjudication. (Other chapters, including **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) *Misconduct* and **Chapter Ten** (*Standing Assessment*) *Standing*, apply on their own reading paths; they are not a substitute for the Rights Floor in Chapter Four (*Foundational Rights*) or for definition mechanics in Subcores 3-A to 3-C.)
 
 </details>
 
 <br>
 
-Chapter Three is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
+Chapter Three (*Foundational Definitions*) is the constitutional owner of **foundational definitions**, including the **Authority Stack and Internal Hierarchy** and the **Corpus**.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: this chapter is the dictionary. Every defined term has one official home; later chapters apply those terms, they do not quietly redefine them.*
 
-**Purpose:** Chapter Three answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
+**Purpose:** Chapter Three (*Foundational Definitions*) answers what each foundational term means, including the Authority Stack and Internal Hierarchy and the Corpus, and where its one official home is (**section 2**).
 
 **Role:** The chapter is the naming layer of the definition stack, and it holds the terms the other layers work on:
 
@@ -31,10 +31,10 @@ Chapter Three is the constitutional owner of **foundational definitions**, inclu
   - [Subcore 3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) says what it means to fail an applicable definition; and
   - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) says who must prove compliance, and how.
 - The [compass](#6-compass-and-definition-map) lists the apex files for the aims, legs and Constitutional Performance, and the topic files that hold the other definitions in full.
-- Later chapters and implementation text apply Chapter Three terms under the rule in **section 2**.
-- [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
+- Later chapters and implementation text apply Chapter Three (*Foundational Definitions*) terms under the rule in **section 2**.
+- [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) holds the Rights Floor. Read it for the rights themselves, then return here for term precision in interpretation, audit, and adjudication.
 
-Two rules govern how another chapter meets a Chapter Three definition once it invokes it:
+Two rules govern how another chapter meets a Chapter Three (*Foundational Definitions*) definition once it invokes it:
 
 - an independent definition, once invoked, is met in full across its Ontological, Measurement, Assessment, and Compliance parts (**section 3**); and
 - the members of a dependent cluster are met together, and no member is a shortcut around the rest (**section 4**).
@@ -76,7 +76,7 @@ Three rules keep every defined term in one place:
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): terms that cannot be stretched protect what sentients need to live well;
     - [Continuity](core_00.000_preamble.md#continuity): meanings that stay fixed keep the whole text stable over time;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§14.2 Definitional Layer and Required Disciplines](core_02.030_constitutional_interpretation.md#142-definitional-layer-and-required-disciplines);
   - [§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle);
@@ -199,7 +199,7 @@ Each subcore file gives the full rule. None of them may narrow a line in this se
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - [material stake](core_00.000_preamble.md#material-stake);
   - [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview).
-- Downstream: constitutional orientation for all Chapter Three band definitions and **Def.** dependent clusters.
+- Downstream: constitutional orientation for all Chapter Three (*Foundational Definitions*) band definitions and **Def.** dependent clusters.
 - Read with:
   - [Independent Definitions](core_03.000_definitions_home.md#3-independent-definitions),
   - [§3.1 Invocation, Satisfaction, and Compliance](core_03.000_definitions_home.md#31-invocation-satisfaction-and-compliance),
@@ -209,9 +209,9 @@ Each subcore file gives the full rule. None of them may narrow a line in this se
 
 <br>
 
-*In plain terms: Chapter Three is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the topic files, where the definitions themselves live; and the alphabetical directory lists every definition by name.*
+*In plain terms: Chapter Three (Foundational Definitions) is sorted by the two aims and the four Tetrad legs. The first table lists the apex files, one for each aim and leg; the second lists the topic files, where the definitions themselves live; and the alphabetical directory lists every definition by name.*
 
-Chapter Three definitions are sorted by the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad).
+Chapter Three (*Foundational Definitions*) definitions are sorted by the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) and the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad).
 
 **Apex files.** Each apex file holds the head definition of one aim or leg, the map of how it breaks down into topic-file definitions, and its measurement family.
 
@@ -307,7 +307,7 @@ The alphabetical directory below is a searchable list of every definition and cl
 
 > This directory is **reader guidance only**. It does not add, remove, reorder, or narrow binding obligations in this chapter. Operative meaning remains in the definition entries below.
 
-This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each visible Chapter Three definition label appears once, and each numbered cluster heading appears once. Links use stable anchors only for navigation; they do not create routing rules, pointer entries, alternate homes, or stub definitions. Joint-satisfaction rules for dependent clusters are stated under [section 4 — Dependent-Cluster Rules](#4-dependent-cluster-rules) above.
+This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each visible Chapter Three (*Foundational Definitions*) definition label appears once, and each numbered cluster heading appears once. Links use stable anchors only for navigation; they do not create routing rules, pointer entries, alternate homes, or stub definitions. Joint-satisfaction rules for dependent clusters are stated under [section 4 — Dependent-Cluster Rules](#4-dependent-cluster-rules) above.
 
 <a id="independent-definitions-a-z"></a>
 <a id="semi-independent-definitions-a-z"></a>
@@ -1042,7 +1042,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](core_02.03
       - review or reversal triggers → review triggers.
   - **Out of scope:** this entry does not govern:
     - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - the Chapter Two (*Values and Principles*) rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
 

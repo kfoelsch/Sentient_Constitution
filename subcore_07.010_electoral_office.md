@@ -38,7 +38,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 **Role:** Where it sits:
 
 - [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) and [Subcore 19-C Voting Entitlement](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
-- [Chapter Seventeen](core_17.000_assemblies.md#chapter-seventeen-assemblies) and [Chapter Nineteen §3 Authorization and Legitimacy of Governing Authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
+- [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies) and [Chapter Nineteen §3 Authorization and Legitimacy of Governing Authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
 - Forums decide disputes about entitlement, results, and draws. The office decides first, and its decisions can be challenged.
 
 **Subcore scope:** The office:
@@ -103,7 +103,7 @@ Those rules must apply equally to every kind of sentient and stay open to public
     - [Participation](definitions/apex_participation_leg.md#participation): every entitled sentient is on the roll and can vote;
     - [Oversight](definitions/apex_oversight_leg.md#oversight): the roll, the count, and the draws are run outside those who compete;
     - [Accountability](definitions/apex_accountability_leg.md#accountability): every result and every correction is published and can be checked;
-- Chapter Nineteen:
+- Chapter Nineteen (*Governance and Legitimacy*):
   - [§6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), whose entitlement, residence, and one-subject rules the roll applies;
   - [§6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality), which requires rules in advance and verifiable outcomes;
 - Chapter Four Articles:

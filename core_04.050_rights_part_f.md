@@ -7,7 +7,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part F position in Chapter Four</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part F position in Chapter Four (*Foundational Rights*)</span></strong></summary>
 
 > **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part F** presents **Articles XXVIII–XXX** in that order.
 
@@ -27,7 +27,7 @@ Chapter Four, Part F, is the constitutional owner of **Rights Floors for standin
 
 **Purpose:** Part F keeps a sentient's status, remedies, and review from depending on the goodwill or delay of those who hold power over them.
 
-**Role:** Part F is the sixth of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part F is the sixth of the seven parts of Chapter Four (*Foundational Rights*). It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part F covers Articles XXVIII through XXX:
 
@@ -76,7 +76,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
 - Read with:
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
   - [Article VI-A](core_04.010_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing) (*Dignity and Equal Moral Standing*);
@@ -110,7 +110,7 @@ This Article states **constitutional floors** for standing and participation sta
 - **Continuity:** standing discipline stays revisable across time. [Standing locks](definitions/standing.md#defa311-standing-lock) and other standing restrictions:
   - remain proportionate;
   - remain restorable where corrected; and
-  - must not harden into permanent exclusion from foundational constitutional voice, except where **Chapter Fourteen** **anti-constitutional misconduct** classification and [**Chapter nineteen §6.1**](core_19.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*) expressly withhold durable political voice pending **full restitution**.
+  - must not harden into permanent exclusion from foundational constitutional voice, except where **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) **anti-constitutional misconduct** classification and [**Chapter nineteen §6.1**](core_19.000_governance.md#61-entitlement-and-eligibility) (*Entitlement and Eligibility*) expressly withhold durable political voice pending **full restitution**.
 
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
@@ -168,7 +168,7 @@ Participant standing alone must not foreclose survival-critical access under **A
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with: **Article VI-A** (*Dignity and Equal Moral Standing*); **Article VI-B** (*Sentience-Status Adjudication Floor*); **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); [Subcore 10-B §4.2](subcore_10.020_standing_assessment.md#42-silence-is-the-default) (S10-B §4.2) (*Silence Is the Default*); [Chapter Thirteen §3.1](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1)(*Anti-Aggregation of Gated-Pathway Effects*).
 </details>
 
@@ -247,7 +247,7 @@ Any decision that affects standing, trust, role, recognition, or eligibility for
 - **Rights-Floor minimums and non-foreclosure:** Participant standing, competency bars, competency clearances, and standing locks govern role eligibility and gated pathways only. They must not:
   - suspend, waive, extinguish, or reduce the **Rights-Floor minimums** applied through **Article VI** (*Equal Basic Rights*) under the [Rights-Floor Minimums Principle](core_02.020_interaction_interpretation.md#rights-floor-minimums-principle);
   - foreclose survival-critical access or **Article III-A** (*Survival*) resource-allocation and dependency floors where materially implicated; or
-  - foreclose constitutionally required audit, challenge, or remedy pathways absent adequate justification under **Chapter Two**, **Chapter Three**, and applicable incorporated procedure, including those under:
+  - foreclose constitutionally required audit, challenge, or remedy pathways absent adequate justification under **Chapter Two** (*Values and Principles*), **Chapter Three** (*Foundational Definitions*), and applicable incorporated procedure, including those under:
     - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*);
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*); and
     - **Article XXII-B** (*Transparency, Auditability, and Contestability*).
@@ -274,9 +274,9 @@ Any decision that affects standing, trust, role, recognition, or eligibility for
 
 *In plain terms: independent forums supervise challenges to Standing Records — they can fix, freeze, or set aside a bad record, issue temporary holds, direct investigations, delegate technical questions, and refer issues to other forum families. Filing a case is never a standing verdict by itself.*
 
-[Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forum families supervise accessible challenge to Standing Records and standing restrictions, while keeping open disputes strictly separate from verified standing outcomes.
+[Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forum families supervise accessible challenge to Standing Records and standing restrictions, while keeping open disputes strictly separate from verified standing outcomes.
 
-- **Forum supervision and record challenge:** Supervising [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums may (rule owned by [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)):
+- **Forum supervision and record challenge:** Supervising [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums may (rule owned by [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)):
   - **open, update, or correct** Standing Records under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) when facts are verified under Subcores 3-A to 3-C;
   - **set a bad record aside** on challenge;
   - **freeze (pause reliance on) a disputed Standing Record** where substantial evidence indicates it is materially inaccurate, pending review results under [Chapter Fifteen §5.5 Contests of Standing Records](core_15.000_forum.md#55-contests-of-standing-records) and [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze);
@@ -334,7 +334,7 @@ While a challenge is pending, any temporary limits must stay only as broad — a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -456,7 +456,7 @@ Some roles carry real trust or risk and require proven skill. Under [Chapter Ele
 
 <br>
 
-*In plain terms: some locks carry extra rules on top of [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks exist for constitutional integrity and high-trust roles over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat harm. Only the closed list of ten special locks in **Chapter Twelve** carries those mandatory rules.*
+*In plain terms: some locks carry extra rules on top of [Article XXVIII-F](#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*). A lock on the foundational governance vote doesn't touch your weighted stakeholder voice inside a particular system, and the reverse. Taking away someone's governance vote needs a violation finding about them specifically, a narrow fit to what they did, and a real way back; only a **final** **Chapter Fourteen** (Anti-Constitutional Misconduct Designation) finding of anti-constitutional misconduct withholds that vote, and only until **full restitution**. Special locks exist for constitutional integrity and high-trust roles over others — where leaving a lock discretionary or letting apology, repayment, or indispensability lift it would invite capture or repeat harm. Only the closed list of ten special locks in **Chapter Twelve** (Violation Consequences) carries those mandatory rules.*
 
 This Article sets out the limits on voting locks and special locks:
 
@@ -467,11 +467,11 @@ This Article sets out the limits on voting locks and special locks:
   A **governance-voting** lock does not by itself strip stake-weighted stakeholder voice. A **stakeholder-participation** lock does not by itself strip **governance-voting**, and it never erases [Stakeholder](definitions/collective_choice_and_association.md#defp-s61-stakeholder) status.
 - **Political-voice discipline:** Where a standing lock is invoked to restrict participation in authorization of governing authority, the restriction must satisfy:
   - a verified finding about that sentient's own conduct, reached through a fair process under [**Procedural Fairness**](definitions/community_and_fairness.md#defp-s31-procedural-fairness), not membership in a group or category;
-  - **Necessity** and **Proportionality** under **Chapter Two**;
+  - **Necessity** and **Proportionality** under **Chapter Two** (*Values and Principles*);
   - narrow tailoring to the specific misconduct category;
   - real rather than merely formal restoration pathways.
 
-  Standing locks must not operate as a durable-political-voice disqualification vector in **Foundational Constitutional Choice** (**Chapter Three**). The following are non-compliant:
+  Standing locks must not operate as a durable-political-voice disqualification vector in **Foundational Constitutional Choice** (**Chapter Three** (*Foundational Definitions*)). The following are non-compliant:
   - broad-misconduct categories swept into disqualification scope;
   - lock patterns that track **Protected Characteristics** or their material proxies.
 
@@ -479,7 +479,7 @@ This Article sets out the limits on voting locks and special locks:
 - **Special locks — why they exist and what rules they obey:** Special locks protect constitutional and institutional integrity and positions of asymmetric trust or high-leverage authority over others — seats where leaving a lock discretionary, or letting apology, repayment, reputation, or indispensability lift it, would invite capture or repeat abuse. Every special lock must obey these floors:
   - **Closed list and verified trigger only:** Only the closed catalog of ten special locks in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) carries mandatory attachment. Each attaches only on its specific verified violation finding or final order — never on an accusation, honest error, or Interim Hold.
   - **Pre-defined scope and hard carve-outs:** Each special lock fixes what trust-sensitive authority or gated pathway it closes (including look-through to shells, nominees, or successors where stated) and what it must leave open. No special lock may strip survival-critical access, ordinary testimony or defense, personal wages or assets, or constitutionally required challenge and remedy access.
-  - **Strict independent restoration:** A special lock cannot lift on time alone, apology, repayment alone, prior contribution, reputation, or staffing need. It lifts only on an independent restoration finding — and in stages where Chapter Twelve requires it.
+  - **Strict independent restoration:** A special lock cannot lift on time alone, apology, repayment alone, prior contribution, reputation, or staffing need. It lifts only on an independent restoration finding — and in stages where Chapter Twelve (*Violation Consequences*) requires it.
   - **One permanent exception, never on a sentient:** Only the Dissolution Reformation Lock ([Chapter Twelve §4.5.6 Dissolution Reformation Lock](core_12.000_violation_consequences.md#456-dissolution-reformation-lock)) may be permanent, and only where a final dissolution order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm. It binds only the dissolved Chartered Party and its successors — never a sentient.
 
 #### Article XXVIII-H: Integration Records, Disclosure Boundaries, and Anti-Aggregation
@@ -546,7 +546,7 @@ When verified Chapter Ten Standing Records are opened, updated, corrected, or su
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency), and
@@ -584,13 +584,13 @@ This Article states the justice floors that apply once a violation has been veri
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5),
   - [Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) (2.000 §3.3), and
   - [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Downstream: [Chapter Twelve §3](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (12.000 §3)(*Violation, Correction, and Prevention*); [Article XXIX-B](#article-xxix-b-restriction-floors) (*Restriction Floors*).
-- Read with: [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty) (*Chapter Three home for the anti-cruelty floor's suffering-as-end standard*).
+- Read with: [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty) (*Chapter Three (Foundational Definitions) home for the anti-cruelty floor's suffering-as-end standard*).
 </details>
 
 <details>
@@ -614,13 +614,13 @@ This Article sets out the objective and scope of justice and the anti-cruelty fl
   - secure correction through restitution, remediation, and change to conduct or systems;
   - prevent recurrence through rehabilitation, safeguards, and other durable controls where feasible;
   - keep credit and consequences on the right actors — supported by evidence on the official record — under **Subcores 10-B and 10-D** (*Standing Records and Standing Measurement*).
-- **Anti-cruelty floor:** Justice must not be administered to inflict suffering as an end in itself. The Chapter Three home is [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty).
+- **Anti-cruelty floor:** Justice must not be administered to inflict suffering as an end in itself. The Chapter Three (*Foundational Definitions*) home is [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty).
 <a id="article-xxix-b-restriction-floors"></a>
 #### Article XXIX-B: Restriction Floors
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles),
   - [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and
@@ -685,14 +685,14 @@ This Article sets the general floors every serious restriction must meet. The op
     - stated reasons;
     - practical access to the official record sufficient to use those escalation and review pathways.
 
-  Narrow, justified restrictions under **Chapter Two** are the only permissible limit on the above. Forum routing and certification are governed by [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
+  Narrow, justified restrictions under **Chapter Two** (*Values and Principles*) are the only permissible limit on the above. Forum routing and certification are governed by [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling).
 
 <a id="article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment"></a>
 #### Article XXIX-C: Restraint of Movement, House Arrest, and Imprisonment
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - Downstream: [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) (12.000 §4.1); [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (12.000 §4.4.5) (*Restraint to protect others*); [Chapter Fourteen §7.2 Prevention — Anti-Constitutional Locks](core_14.000_misconduct_designation.md#72-prevention--anti-constitutional-locks) (14.000 §7.2) (*imprisonment specialization*).
 - Read with: [Article XXIX-B](#article-xxix-b-restriction-floors) (*Restriction Floors*); [Article XXIX-D](#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*); [Article XXIX-F](#article-xxix-f-prohibition-of-deprivation-of-life-as-a-justice-measure) (*Prohibition of Deprivation of Life as a Justice Measure*).
 </details>
@@ -732,7 +732,7 @@ Restraint of movement, for verified violence, a continuing threat of violence, o
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) and [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process) and [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint).
 - Downstream: [Subcore 12-B Protective Containment, Adjudication Sandboxes, and Long-Term Stasis](subcore_12.020_protective_containment_and_stasis.md#subcore-12-b-protective-containment-adjudication-sandboxes-and-long-term-stasis).
 - Read with:
   - [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*);
@@ -780,7 +780,7 @@ Stopping a restricted sentient's experience and decision-making is a suspension 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint) and [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle).
 - Downstream: [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5); [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6).
 - Read with: [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*); [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*); [Article XXIX-D](#article-xxix-d-conditions-of-custody-and-restriction) (*Conditions of Custody and Restriction*).
 </details>
@@ -828,7 +828,7 @@ A **suspension** is any measure that stops a sentient's experience and decision-
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) and [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override).
 - Read with:
   - [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
   - [Article VII-D](core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Existence*);
@@ -868,7 +868,7 @@ State, operator, or comparable justice systems must not impose irreversible depr
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and [§14 Constitutional Interpretation](core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
 - Read with: Timeliness measurement family (*Timely Resolution as constitutional measurement*).
 </details>
 
@@ -895,7 +895,7 @@ This Article applies the [Constitutional Tetrad](core_00.000_preamble.md#constit
 - **participation** through usable rights-collision and restorative-alignment pathways (**Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*));
 - **accountability** through reasoned records, proportionate remediation, and non-substitution of symbolic repair (**Article XXX-B** (*Rights-Collision Procedure and Restorative Alignment*)).
 
-[Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional) cross-cuts and enforces the legs above: material problems must move within materiality-scaled windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Formal participation, oversight, or accountability structures do not satisfy this Article if review, collision resolution, or remedy stalls without lawful justification ([Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional-a), Chapter Three).
+[Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional) cross-cuts and enforces the legs above: material problems must move within materiality-scaled windows under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). Formal participation, oversight, or accountability structures do not satisfy this Article if review, collision resolution, or remedy stalls without lawful justification ([Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional-a), Chapter Three (*Foundational Definitions*)).
 
 Disputes among sentients, systems, and institutions that affect constitutional Rights Floors must be resolvable through processes that are:
 - transparent;
@@ -904,7 +904,7 @@ Disputes among sentients, systems, and institutions that affect constitutional R
 - contestable;
 - practically usable.
 
-Adjudication and dispute resolution in the constitutional sense are defined in **Chapter Three** by two definitions:
+Adjudication and dispute resolution in the constitutional sense are defined in **Chapter Three** (*Foundational Definitions*) by two definitions:
 
 - [*Adjudication and Dispute Resolution*](definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution); and
 - [*Timely Resolution*](definitions/accountability_and_redress.md#defa-s123-timely-resolution).
@@ -922,7 +922,7 @@ Adopted governance implementation provides:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 </details>
 
 <details>
@@ -958,7 +958,7 @@ This Article sets out the floors for post-emergency review, records, and disclos
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test), [§13 Prohibition on Absolute Override](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with: [Chapter Twelve §3.3](core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (12.000 §3.3)(*Voluntary Public Accountability Expression*); [Chapter Fourteen §7.3](core_14.000_misconduct_designation.md#73-voluntary-public-accountability-expression-anti-constitutional) (14.000 §7.3)(*Voluntary Public Accountability Expression (Anti-Constitutional)*).
 </details>
 
@@ -984,7 +984,7 @@ This Article sets out the rights-collision procedure and the place of restorativ
     - uncertainty treatment;
     - least-restrictive rationale;
     - review/reversal triggers.
-- **Restorative alignment:** Where applicable, resolution must align with restorative and cooperative norms (**Article XII-B** (*Non-Imposition and Consent in Association*); *Restorative Justice*, **Chapter Three**).
+- **Restorative alignment:** Where applicable, resolution must align with restorative and cooperative norms (**Article XII-B** (*Non-Imposition and Consent in Association*); *Restorative Justice*, **Chapter Three** (*Foundational Definitions*)).
   - Restorative pathways must not displace necessary protection, accountable attribution, or proportionate remediation where any of the following makes such restorative pathways inappropriate:
     - ongoing risk;
     - material power asymmetry;
@@ -996,7 +996,7 @@ This Article sets out the rights-collision procedure and the place of restorativ
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Timeliness measurement family (*Timely Resolution and anti-delay discipline as constitutional measurement*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2) (*standing, integration, and forum coordination pipeline*).
-- Principles: Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
+- Principles: Chapter Two (*Values and Principles*) [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency), [Chapter Two §12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3), and [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Downstream: [Chapter Sixteen §5](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5)(*materiality tiers, pipeline milestones, and anti-delay discipline*); [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6)(*same outer bounds as default restore-challenge windows after emergency containment*).
 - Steward door (non-operative): Next-step card: [Delay](implementation/STEWARD_ENTRY_DOORS.md#delay).
 </details>
@@ -1022,7 +1022,7 @@ This Article sets out the anti-delay floor for constitutional problem resolution
 - **Coordination purpose:** Constitutional justice under **Article XXIX-A** (*Justice Objective and Scope*) operates through a **constitutional coordination and resolution system** — verify facts, measure standing, integrate consequences, and restore where feasible — not through indefinite adversarial delay, reputation scoring, or punishment for its own sake.
 - **Three joint requirements:** Material resolution pathways must be **timely**, **efficient**, and **just** together:
   - **Timely** — bounded clocks scaled to [material stake](core_00.000_preamble.md#material-stake) and harm urgency;
-  - **Efficient** — [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) in the sense of Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) — real constitutional outcome per sentient time and shared effort consumed, not raw throughput or docket-clearing;
+  - **Efficient** — [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) in the sense of Chapter Two (*Values and Principles*) [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) — real constitutional outcome per sentient time and shared effort consumed, not raw throughput or docket-clearing;
   - **Just** — **Article XXIX-A** (*Justice Objective and Scope*) and **Article XXIX-B** (*Restriction Floors*) remain fully applicable. Moving quickly is not an excuse to:
     - [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate): skip checked facts;
     - punish the wrong party;

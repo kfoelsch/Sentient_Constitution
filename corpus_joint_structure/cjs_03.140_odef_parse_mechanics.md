@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) and **CJS-3.140 §14** (*Operational Clusters*).
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) and **CJS-3.140 §14** (*Operational Clusters*).
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) or the [joint-structure reader guide](cjs_reader_guide.md). General readers may defer this file until cross-domain **oDef** clusters are in scope.
 
@@ -62,7 +62,7 @@ This file is the joint-structure implementation home for **CJS-3.140 §13** (*Op
 
 *In plain terms: How to read each **oDef** entry: **What it is** says what the rule covers, **How to measure and assess** says what evidence to check and how reviewers verify it, and **What must hold** states the binding failure modes.*
 
-**oDef** entries use a local joint operational rule format. Reader-facing headers match the Chapter Three guidepost presentation so the same O/M/A/C scan path works across layers; the entries remain joint-operational rules, not constitutional dictionary entries.
+**oDef** entries use a local joint operational rule format. Reader-facing headers match the Chapter Three (*Foundational Definitions*) guidepost presentation so the same O/M/A/C scan path works across layers; the entries remain joint-operational rules, not constitutional dictionary entries.
 
 That format uses a titled entry (optionally preceded by an HTML anchor whose `id` is the entry slug), an optional italic `*In plain terms: …*` gloss, then:
 
@@ -70,9 +70,9 @@ That format uses a titled entry (optionally preceded by an HTML anchor whose `id
 - `- **How to measure and assess**` — Measurement (M) interwoven with Assessment (A), introduced by an HTML anchor whose `id` is the entry slug plus `-a`, with layered `**Primary measure:**` / `**Primary assessment:**` pairing (and secondary/tertiary layers only when the entry states them),
 - `- **What must hold**` — Compliance (C), introduced by an HTML anchor whose `id` is the entry slug plus `-c`, with `**Primary failure:**` (and secondary/tertiary failure labels when layers apply).
 
-**Primary measure** on an **oDef** names the auditable control, record, evidence object, or operational check the term turns on. It does not invent Preamble or Chapter Three measurement-family leads unless the entry already points there.
+**Primary measure** on an **oDef** names the auditable control, record, evidence object, or operational check the term turns on. It does not invent Preamble or Chapter Three (*Foundational Definitions*) measurement-family leads unless the entry already points there.
 
-These labels are modeled on **Subcore 3-A** (*Ontological (O)*, *Measurement (M)*, *Assessment (A)*, *Compliance (C)*) and the Chapter Three guidepost headers. They remain local to this joint-structure implementation layer.
+These labels are modeled on **Subcore 3-A** (*Ontological (O)*, *Measurement (M)*, *Assessment (A)*, *Compliance (C)*) and the Chapter Three (*Foundational Definitions*) guidepost headers. They remain local to this joint-structure implementation layer.
 
 The consequences of that structure are:
 
@@ -80,7 +80,7 @@ The consequences of that structure are:
 - they do not add constitutional terms,
 - they do not satisfy **Subcore 3-A** or **Subcore 3-B** definition-integrity rules for defined concepts.
 
-Constitutional terms used under **What it is**, **How to measure and assess**, or **What must hold** take their meanings from **Chapter Three** and the applicable Sentient Constitution `core_*.md` files (see [README.md](../README.md)).
+Constitutional terms used under **What it is**, **How to measure and assess**, or **What must hold** take their meanings from **Chapter Three** (*Foundational Definitions*) and the applicable Sentient Constitution `core_*.md` files (see [README.md](../README.md)).
 
 **oDef** text does not redefine those terms.
 
@@ -128,7 +128,7 @@ By structural analogy, this follows the **joint invocation and satisfaction** ru
 
 **oDef** clusters remain local to this implementation layer:
 
-- they are not **Chapter Three** **Def.*** Clustered Definitions,
+- they are not **Chapter Three** (*Foundational Definitions*) **Def.*** Clustered Definitions,
 - they do not add Independent Definitions.
 
 Any read-with cross-reference stated in the head **In scope** (or head Trace) applies to the whole cluster.

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T06:58:43+00:00",
+  "generated_at": "2026-12-27T07:01:14+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -5053,19 +5053,19 @@
       ]
     },
     "corpus_forum/cf_15.405_forum_formation_chamber_structure.md": {
-      "total_lines": 309,
+      "total_lines": 307,
       "sections": [
-        {"header":"CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":309,"anchor":null},
+        {"header":"CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":307,"anchor":null},
         {"header":"CF-15.405 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":87,"anchor":null},
         {"header":"CF-15.405 §2 Why Forum Structure Exists","level":2,"line_start":88,"line_end":101,"anchor":null},
         {"header":"CF-15.405 §3 Core Structural Rule","level":2,"line_start":102,"line_end":130,"anchor":null},
         {"header":"CF-15.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":131,"line_end":154,"anchor":null},
         {"header":"CF-15.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":155,"line_end":172,"anchor":null},
         {"header":"CF-15.405 §6 Minimum Structural Availability by Family","level":2,"line_start":173,"line_end":192,"anchor":null},
-        {"header":"CF-15.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":193,"line_end":224,"anchor":null},
-        {"header":"CF-15.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":225,"line_end":251,"anchor":null},
-        {"header":"CF-15.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":252,"line_end":275,"anchor":null},
-        {"header":"CF-15.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":276,"line_end":309,"anchor":null}
+        {"header":"CF-15.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":193,"line_end":223,"anchor":null},
+        {"header":"CF-15.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":224,"line_end":250,"anchor":null},
+        {"header":"CF-15.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":251,"line_end":274,"anchor":null},
+        {"header":"CF-15.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":275,"line_end":307,"anchor":null}
       ]
     },
     "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md": {

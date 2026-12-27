@@ -2,27 +2,27 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Sixteen**: its purpose, role, and scope (§1), forum family definitions (§3), escalation and questions for ruling (§4), timely resolution, anti-delay discipline, and time limits for opening a case (§5), emergency measures (§6), the escalation chain, capacity, and emergency succession (§7), and forum support before, during, and after review, including forensic support (§8). [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) carries forum supervision and standards; default venue, primary-stakes routing, and intake triage; forum cases; and transfer, consolidation, and anti-self-judging. Forums **supervise** dispute handling under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation**, **oversight**, and **timeliness** legs, scaled to [material stake](core_00.000_preamble.md#material-stake). Use [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) for pipeline navigation. Operational forum mechanics remain in designated implementation files. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Sixteen** (*Forum Families, Escalation, and Timeliness*): its purpose, role, and scope (§1), forum family definitions (§3), escalation and questions for ruling (§4), timely resolution, anti-delay discipline, and time limits for opening a case (§5), emergency measures (§6), the escalation chain, capacity, and emergency succession (§7), and forum support before, during, and after review, including forensic support (§8). [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) carries forum supervision and standards; default venue, primary-stakes routing, and intake triage; forum cases; and transfer, consolidation, and anti-self-judging. Forums **supervise** dispute handling under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation**, **oversight**, and **timeliness** legs, scaled to [material stake](core_00.000_preamble.md#material-stake). Use [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) for pipeline navigation. Operational forum mechanics remain in designated implementation files. Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 >
-> **Upstream:** [core_15.000_forum.md](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (Chapter Fifteen)
+> **Upstream:** [core_15.000_forum.md](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (Chapter Fifteen (*Standards, Routing, and Forum Cases*))
 > **Next:** [core_17.000_assemblies.md](core_17.000_assemblies.md)<br>
 > **Reading arc:** §1 purpose, role, and scope → §3 forum family definitions → §4 escalation and questions for ruling → §5 timely resolution → §6 emergency measures → §7 escalation chain and emergency succession → **§8 forum support** (chapter close).
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Sixteen lives and what stays here</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) lives and what stays here</span></strong></summary>
 
 > Where this lives (navigation):
-> - **Companion chapter:** [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) holds forum supervision and standards, default venue, forum cases, and transfer. Until 2026-11-18 this chapter was the second part of Chapter Twenty-One (*Forum*), as sections 7 to 10; those sections are now sections 3 to 6 here.
-> - **Constitutional owner:** **forum family definitions**, **internal chambers**, **shared standards**, and **provisional operational law** (sentient, technical, institutional, environment, integrity, constitutional — **section 3**, mirroring **Chapter Fifteen section 4**’s **default venue table**); **escalation**, **certification**, and **interim protection** (**section 4**); **timely resolution** and **anti-delay** discipline (**section 5**); and **forum support** before, during, and after review (**section 6**), implemented so triage and support roles **do not** substitute for **lawfully constituted merits panels**; **anti-self-judging** backup routing; and escalation hooks tied to **Chapter Ten**, **Chapter Fourteen**, and **Chapter Four** justice and challenge rights.
+> - **Companion chapter:** [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) holds forum supervision and standards, default venue, forum cases, and transfer. Until 2026-11-18 this chapter was the second part of Chapter Twenty-One (*Forum*), as sections 7 to 10; those sections are now sections 3 to 6 here.
+> - **Constitutional owner:** **forum family definitions**, **internal chambers**, **shared standards**, and **provisional operational law** (sentient, technical, institutional, environment, integrity, constitutional — **section 3**, mirroring **Chapter Fifteen section 4**’s **default venue table**); **escalation**, **certification**, and **interim protection** (**section 4**); **timely resolution** and **anti-delay** discipline (**section 5**); and **forum support** before, during, and after review (**section 6**), implemented so triage and support roles **do not** substitute for **lawfully constituted merits panels**; **anti-self-judging** backup routing; and escalation hooks tied to **Chapter Ten** (*Standing Assessment*), **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*), and **Chapter Four** (*Foundational Rights*) justice and challenge rights.
 > - **Pipeline navigation:** [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) — [§§1–6](#1-purpose-role-and-scope) in this file; [Chapter Fifteen §§1–6](core_15.000_forum.md#1-purpose-role-and-scope).
 > - **Implementation owner:** published intake **classes**, day-to-day docket rules, staffing, budgets, granular procedure, operational escalation mechanics, and forum-support operational requirements live in adopted implementation text and in **[corpus_forum.md](corpus_forum.md)** (**CF-15.415** (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*), **CF-15.430** (*Forum Forensic and Analytical Support*), **CF-15.435** (*Independent Investigative Service and Prosecution Interface*), and related sections).
 > - **Shared technical standards:** how shared standards are made, their binding force and the Forum Case Record a departure needs, recognition across adopters, and the limits on research funding are in [Subcore 16-A Shared Technical Standards](subcore_16.010_shared_technical_standards.md#subcore-16-a-shared-technical-standards).
 > - **Stage targets and outer bounds:** the tier-default stage targets, outer bounds, Emergency setting, and prompt-review window, and the rule that restricted evidence never slows the clock, are in [Subcore 16-B Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#subcore-16-b-stage-targets-and-outer-bounds).
 > - **Forum continuity:** the rights a degraded or emergency forum must preserve, the documented finding that must come before any continuity mode, the functions that must survive, the limits on reduced panels and on fallback from a captured chain or family, emergency triage, review, and restoration, and reserve and surge capacity are in [Subcore 16-C Forum Continuity](subcore_16.030_forum_continuity.md#subcore-16-c-forum-continuity).
 > - **Forum record retention and custody:** the access classes of forum records, retention classes and physical backup, Essential Records, and the Constitutional Library and Constitutional Archive with their independent custodians are in [Subcore 16-D Forum Record Retention and Custody](subcore_16.040_forum_record_retention_custody.md#subcore-16-d-forum-record-retention-and-custody).
-> - **Anti-relocation rule:** stated once in the [Chapter Fifteen reader guidance](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases); it applies to this chapter too.
+> - **Anti-relocation rule:** stated once in the [Chapter Fifteen (*Standards, Routing, and Forum Cases*) reader guidance](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases); it applies to this chapter too.
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the `<br>` that follows it when present), and **before** the operative paragraphs and lists for that section. Reader-facing gloss only.
 
@@ -61,17 +61,17 @@
 
 <br>
 
-Chapter Sixteen is the constitutional owner of **forum family definitions, escalation and questions for ruling, timely resolution, and forum support** for disputes under the standing pipeline and Rights Floor. Chapter Fifteen owns forum supervision and standards, default venue and jurisdiction, forum cases, and transfer and anti-self-judging.
+Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) is the constitutional owner of **forum family definitions, escalation and questions for ruling, timely resolution, and forum support** for disputes under the standing pipeline and Rights Floor. Chapter Fifteen (*Standards, Routing, and Forum Cases*) owns forum supervision and standards, default venue and jurisdiction, forum cases, and transfer and anti-self-judging.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: Chapter Fifteen says how a dispute is supervised, placed, opened, and moved. This chapter says who the forums are, how a matter climbs from one forum to another, how fast it must be resolved, and what support the forums get.*
+*In plain terms: Chapter Fifteen (Standards, Routing, and Forum Cases) says how a dispute is supervised, placed, opened, and moved. This chapter says who the forums are, how a matter climbs from one forum to another, how fast it must be resolved, and what support the forums get.*
 
-**Purpose:** Chapter Sixteen defines the six forum families, the paths by which a matter escalates and a question goes for ruling, the clocks that keep disputes moving, and the support forums need before, during, and after review.
+**Purpose:** Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) defines the six forum families, the paths by which a matter escalates and a question goes for ruling, the clocks that keep disputes moving, and the support forums need before, during, and after review.
 
 **Role:** Where this chapter sits:
-- It works with [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), which supervises forums, sets the default venue, opens forum cases, and moves matters between forums. The two chapters are read together.
+- It works with [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), which supervises forums, sets the default venue, opens forum cases, and moves matters between forums. The two chapters are read together.
 - Its clocks in [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) are the single clock table that other chapters point to.
 - How [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out is in [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement).
 
@@ -104,7 +104,7 @@ Different disputes need different expertise, and some questions are too large fo
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get decisions they can rely on;
     - [Continuity](core_00.000_preamble.md#continuity): forums stay capable as caseloads and questions change;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§14.1 Constitutional No-Bypass Principle](core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle);
@@ -160,7 +160,7 @@ Each family is an **Independent Body** under [Chapter Seven §3 What Makes a Bod
 
 Each family may use **internal chambers**, divisions, or designated panels; **family** boundaries still govern **appeal**, **questions for ruling**, and **primary-stakes** routing under **Chapter Fifteen section 4** and **section 4** of this chapter.
 
-The **subsections** **below** **follow** **section** **4**’s **default** **venue** **table** **order**. Local **titles** **may** **differ** under **CF-15.405** (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*); **function** must not. When the **primary** stake leaves a family's allocation, **Chapter Fifteen sections 4 and 6** and **section 4** of this chapter govern routing, transfer, consolidation, certification, and backup — family definitions do not restate that matrix, except that **section 3.5** carries the Integrity family's own sequencing and lead-coordination role.
+The **subsections** **below** **follow** **section** **4**’s **default** **venue** **table** **order**. Local **titles** **may** **differ** under **CF-15.405** (*Forum Formation, Forum-Structure Mapping, and Chamber Structure*); **function** must not. When the **primary** stake leaves a family's allocation, **Chapter Fifteen (*Standards, Routing, and Forum Cases*) sections 4 and 6** and **section 4** of this chapter govern routing, transfer, consolidation, certification, and backup — family definitions do not restate that matrix, except that **section 3.5** carries the Integrity family's own sequencing and lead-coordination role.
 
 <a id="31-sentient-forums"></a>
 
@@ -207,7 +207,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 - bounded uncertainty-reduction relevant to adjudication or regulation;
 - **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status determinations whose primary stake is indicator evaluation, expert evidence, or bounded uncertainty about whether an entity is a **sentient** under **Chapter Three** (*Sentience Status Adjudication*).
 
-**Standards custody.** **Technical Forum Domains** maintain reviewable standards used to operationalize [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) measurement categories and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) definition homes — including standards used to assess system alignment — within lawful scope:
+**Standards custody.** **Technical Forum Domains** maintain reviewable standards used to operationalize [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) measurement categories and [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) definition homes — including standards used to assess system alignment — within lawful scope:
 - measurement methods;
 - test protocols;
 - expert-evidence standards;
@@ -255,7 +255,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 - **Integrity** forums remain the default official lead for whole-system and institutional constitutional alignment certification and validation.
 - Component detail for those proceedings lives in [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) and must **implement, not narrow**, this allocation.
 
-When a certification review finds misalignment or a defect, the **Integrity** lead routes the remediation-readiness finding through [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) and, for an Institution, [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution). The lead forum decides readiness; Technical Forums supply capacity evidence and Institutional Forums supply governance and incentive evidence where the cause lies there. The operator or steward supplies evidence but does not decide its own readiness. The readiness finding, proof step, and any denial or revocation remain on the System or Institutional Certification Record and follow the Chapter Nine process for a System or the Chapter Eleven process for an Institution; this creates no separate standing or merits track.
+When a certification review finds misalignment or a defect, the **Integrity** lead routes the remediation-readiness finding through [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) and, for an Institution, [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution). The lead forum decides readiness; Technical Forums supply capacity evidence and Institutional Forums supply governance and incentive evidence where the cause lies there. The operator or steward supplies evidence but does not decide its own readiness. The readiness finding, proof step, and any denial or revocation remain on the System or Institutional Certification Record and follow the Chapter Nine (*Institutional Alignment Certification*) process for a System or the Chapter Eleven (*Contribution Consequences*) process for an Institution; this creates no separate standing or merits track.
 
 **Provisional operational law.** The **provisional implementation operational law** framework in **section 3.7** applies to **Institutional Forums** within their lawful scope.
 
@@ -276,7 +276,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - **restoration** or **remediation** of **shared** ecological **systems**;
 - **accountability** for **attributable** environmental **burdens**;
 - comparable **ecological** **merits**.
-- This includes **pattern** or **systemic** ecological failure where **Chapter Ten** measurement, **Chapter Four** Rights-Floor enforcement, or **Chapter Three** (*Ecological Integrity*, *Environmental Preconditions*) depends on that determination.
+- This includes **pattern** or **systemic** ecological failure where **Chapter Ten** (*Standing Assessment*) measurement, **Chapter Four** (*Foundational Rights*) Rights-Floor enforcement, or **Chapter Three** (*Ecological Integrity*, *Environmental Preconditions*) depends on that determination.
 
 **Who can be a party.** Anyone can be a party to an ecological case, not only systems, and an Environment Forum must also take part in reviewing any system whose alignment materially affects the environment, as [§3.5 Integrity Forums](#35-integrity-forums) requires.
 
@@ -315,8 +315,8 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - conflict rules;
 - anti-capture duties;
 - related procedure and governance integrity.
-- This includes **pattern** or **systemic** integrity failure across institutions where **Chapter Ten** impact-slot measurement, a corresponding **Chapter Fourteen** ACMD for a slot 7–9 record, or **Rights-Floor** enforcement depends on that determination.
-- It also includes official **constitutional alignment certification** or **ongoing alignment validation** for systems and institutions, and a **Chapter Fourteen** designation as the **primary** stake, as assigned in **Chapter Fifteen section 3**.
+- This includes **pattern** or **systemic** integrity failure across institutions where **Chapter Ten** (*Standing Assessment*) impact-slot measurement, a corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) ACMD for a slot 7–9 record, or **Rights-Floor** enforcement depends on that determination.
+- It also includes official **constitutional alignment certification** or **ongoing alignment validation** for systems and institutions, and a **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation as the **primary** stake, as assigned in **Chapter Fifteen section 3**.
 - It also includes the **capacity** of public institutions: capacity-failure claims under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body), and chronic handovers of public functions under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
 
 **Illustrative matters.** This family includes contests over:
@@ -331,7 +331,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 **Family sequencing.** Related matters may start in the nearest track with jurisdiction, use a lawful institutional internal integrity process first where safeguards hold, and keep one **Integrity** lead record for **alignment** coordination — without displacing other families' **primary-stakes** merits.
 - **Sentient** first may apply when peer disputes can be fully resolved without final institutional or constitutional determination; institutional or constitutional aspects may be frozen or split with explicit preclusion rules.
 - **Institutional** internal integrity process may precede **Integrity** forums where independence and contest safeguards meet the expectations of:
-  - **Chapter Ten**;
+  - **Chapter Ten** (*Standing Assessment*);
   - **Chapter Four** (Foundational Rights);
   - **[CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption)** (*Conflict integrity, anti-capture, and anti-corruption*); and
   - **[CI-15.205](corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md#ci-15205-procedure-integrity-contestability-and-secondary-review)** (*Procedure integrity, contestability, and secondary review*).
@@ -348,7 +348,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - They apply technical-forum specifications, methods, and expert evidence where material, but their judgment also includes constitutional, institutional, ecological, rights, anti-capture, and remediation considerations.
 - The **Integrity** forum remains the official lead forum for the System or Institutional Certification Record unless primary-stakes routing, anti-self-judging protection, or certification assigns a component question elsewhere.
 - Where the system has material ecological exposure, environmental-precondition dependency, lifecycle burden, restoration duty, or reasonably foreseeable ecological risk, the **Environment** forum family's environmental-alignment component determination (sign-off or objection) is required before final certification, validation, recertification, or material release from environmental conditions. Lead **Integrity** coordination must not finalize certification, validation, recertification, or material release from environmental conditions while a timely Environment Forum objection, remediation condition, or environmental question for ruling remains unresolved.
-- Certification and validation must be evidence-based, contestable, and traceable under **Subcores 3-A to 3-C**, **Chapter Ten**, **Chapter Four**, and **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*).
+- Certification and validation must be evidence-based, contestable, and traceable under **Subcores 3-A to 3-C**, **Chapter Ten** (*Standing Assessment*), **Chapter Four** (*Foundational Rights*), and **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*).
 - Outcomes and [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) may include:
   - certification;
   - conditional certification;
@@ -437,7 +437,7 @@ Where **necessary** to resolve a matter within jurisdiction, the forum may issue
   - [Article VI-B: Sentience-Status Adjudication Floor](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [Chapter Three — Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*questions for ruling — alignment rulings and general doctrine*); and
-  - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen designations*).
+  - [Article XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*Justice Objective and Scope*) through [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*review safeguards referenced with Chapter Fourteen (Anti-Constitutional Misconduct Designation) designations*).
 </details>
 
 <details>
@@ -586,7 +586,7 @@ This subsection sets out the [Interim Hold](definitions/accountability_and_redre
 
 **What a hold does not do:**
 
-- **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](definitions/standing.md#defa312-standing-record), a Chapter Ten input, or a Chapter Fourteen designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
+- **No violation finding, no standing effect:** A hold is not evidence that the allegation is true and supports no adverse inference. It is not a [Standing Record](definitions/standing.md#defa312-standing-record), a Chapter Ten (*Standing Assessment*) input, or a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation, and only the merits process verifies the facts ([Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **No re-issue:** After a hold lapses or ends, no new hold issues on the same or substantially the same facts without new verified facts.
 - **Lock and time:** A hold is never converted into a standing lock. If the merits process verifies a violation finding, the lock rules apply from the finding, and time spent under a hold on the same gated pathway counts toward the lock's time bound as [Chapter Twelve §4.6 Interim Holds and Locks](core_12.000_violation_consequences.md#46-interim-holds-and-locks) provides.
 
@@ -701,7 +701,7 @@ This subsection sets out how sentience-status claims are routed:
   - **reopening evidence standard** — new verified evidence, not calendar-only reopening;
   - **independent representative** — the appointment path, conflict screen, and access terms for the entity's representative under this hook; and
   - **intake-decline log** — where declined filings are recorded, on what cadence **Integrity** samples them, and the published floor set of indicators.
-- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Three](core_23.000_incorporation.md) as [`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
+- Detailed institutional design, appointment mechanics, filing forms, and sequencing route to adopted implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation discipline and **must not** narrow the **Article VI-B** (*Sentience-Status Adjudication Floor*) floor. As of this edition, the dedicated [Sentience-Status Adjudication Record](definitions/sentience_and_personhood.md#defp16-sentience-status-adjudication-record) format is enumerated under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) as [`corpus_forum/cf_15.475_sentience_status_record.md`](corpus_forum/cf_15.475_sentience_status_record.md) and [`implementation/schemas/sentience_status_adjudication_record.schema.json`](implementation/schemas/sentience_status_adjudication_record.schema.json); those files implement, and do **not** narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*) or this hook. The minimum fields above still apply. This hook is **not** a full appointments or filing statute.
 
 #### Referral Distinguished from Expansion
 
@@ -713,10 +713,10 @@ This subsection distinguishes referral from scope expansion:
 
 #### Chapter Ten Designation and Independent Review
 
-This subsection sets out how Chapter Ten designation relates to independent review:
+This subsection sets out how Chapter Ten (*Standing Assessment*) designation relates to independent review:
 
-- The numeric **Violation Axis** slot still comes only from verified impact on the **Subcore 10-D §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale. **Chapter Ten** may attach the matching anti-constitutional-misconduct label to a final slot **7**, **8**, or **9** record — it does **not** pick or change that number. Forum families must give independent review and due process under **Chapter Ten**, **Chapter Fifteen section 6**, and **Article XXIX** (*Justice After Verified Violation*).
-- When a **Chapter Ten** designation is the main fight, **Chapter Fifteen section 3** names the default lead family. **Chapter Fifteen sections 4 and 6** and **section 4** of this chapter still control transfer, consolidation, certification, backup routing, and anti-self-judging activation. None of that lets Chapter Ten or a forum assign or move the numeric slot.
+- The numeric **Violation Axis** slot still comes only from verified impact on the **Subcore 10-D §8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*) unified scale. **Chapter Ten** (*Standing Assessment*) may attach the matching anti-constitutional-misconduct label to a final slot **7**, **8**, or **9** record — it does **not** pick or change that number. Forum families must give independent review and due process under **Chapter Ten** (*Standing Assessment*), **Chapter Fifteen section 6**, and **Article XXIX** (*Justice After Verified Violation*).
+- When a **Chapter Ten** (*Standing Assessment*) designation is the main fight, **Chapter Fifteen section 3** names the default lead family. **Chapter Fifteen (*Standards, Routing, and Forum Cases*) sections 4 and 6** and **section 4** of this chapter still control transfer, consolidation, certification, backup routing, and anti-self-judging activation. None of that lets Chapter Ten (*Standing Assessment*) or a forum assign or move the numeric slot.
 
 <a id="5-timely-resolution-materiality-tiers-and-anti-delay-discipline"></a>
 
@@ -779,7 +779,7 @@ Each dispute gets an urgency tier and a time scale before its clocks start:
       - ongoing violence;
       - participation-barrier injury in dependency-asymmetric settings;
       - a final Chapter Ten **Violation Axis slot 7, 8, or 9** impact-slot review; or
-      - the corresponding **Chapter Fourteen** designation where applicable.
+      - the corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation where applicable.
     - Expectation: lawful **interim protection** must be available without waiting for full merits; intake, acknowledgment, and evidence preservation must begin **within days**, not weeks, unless [Force Majeure](definitions/accountability_and_redress.md#defa-s110-force-majeure) or a documented safety constraint prevents it.
   - **Tier B — material rights impact, non-imminent**
     - Scope of harm: material rights, standing, or institutional injury that matters now, but is not yet acute ongoing harm of Tier A urgency.
@@ -813,9 +813,9 @@ Each dispute gets an urgency tier and a time scale before its clocks start:
     - Expectation: simplest procedural path; formal forum process may be minimal or waived where no external rights are at stake; anti-gaming and anti-delay rules apply only where external constitutional interests are implicated.
 <a id="urgency-classification-and-time-scale"></a>
 - **Urgency classification and time-scale:** The A/B/C/L/P label is the dispute’s urgency and materiality finding.
-  - [§4 Escalation and Questions for Ruling](#4-escalation-and-questions-for-ruling) forum-family escalation, added parties, cross-border coordination, or a Chapter Fourteen docket does **not** by itself move the matter into a different urgency tier. Those facts may lengthen later-stage windows (**Question 1** through integrated resolution) on a longer published time scale, so long as intake, evidence preservation, and any required **interim protection** remain at the classified tier’s floor.
+  - [§4 Escalation and Questions for Ruling](#4-escalation-and-questions-for-ruling) forum-family escalation, added parties, cross-border coordination, or a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) docket does **not** by itself move the matter into a different urgency tier. Those facts may lengthen later-stage windows (**Question 1** through integrated resolution) on a longer published time scale, so long as intake, evidence preservation, and any required **interim protection** remain at the classified tier’s floor.
   - Using a slower tier’s clocks as a substitute for that urgency and materiality finding is non-compliant.
-  - A new [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** designation is the stake.
+  - A new [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) determination is required before the urgency label itself changes — typically **up** to **Tier A** when harm becomes imminent or when a final Chapter Ten **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation is the stake.
 <a id="time-scale-settings"></a>
 - **Time-scale settings:** A matter's time scale is set once, at routing, by the routing body and not by the panel that will hear the matter, and published with its windows. A party may ask for review of it at routing. It is the tier's own column unless one of the settings below applies. The setting never changes the urgency label, the tier's certification class, or any time given to a party to respond. A challenge to a tier, a setting, or a class never pauses a clock, and the more urgent reading governs until it is decided.
   - **Slower for complexity (Tier A and Tier B only):** a matter that needs multi-party, cross-border, or consolidated fact development may take the next slower column for its later stages. A matter that needs two or more of those, or specialist forensics, may take the column two steps slower. Each step needs the **Continuation discipline** showing in [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden), and the second step needs it renewed. Complexity made by the party seeking more time, or by the forum's own delay, earns no extension. The setting goes back down when the need ends.
@@ -834,9 +834,9 @@ Every stage has a published target, and every matter has a hard limit:
 - **Stage targets:** For disputes routed through **Chapters Fourteen through Twenty**, adopters must publish sentient-accessible default windows for each stage, scaled to tier. The numeric target tables in the implementation text listed for this section must add up to this section’s outer bounds. A stage that runs past its target is not itself non-compliant; the outer bound is the compliance line:
   1. forum access and intake;
   2. evidence preservation;
-  3. **Question 1** standing finding and **Standing Record** opening under **Chapter Ten sections 4–5**;
+  3. **Question 1** standing finding and **Standing Record** opening under **Chapter Ten (*Standing Assessment*) sections 4–5**;
   4. **Question 2** measurement under **Subcore 10-D §3** (*Question 2 — How Good or Bad Was It?*);
-  5. **Question 3** integration under **Chapter Ten**;
+  5. **Question 3** integration under **Chapter Ten** (*Standing Assessment*);
   6. remedy commencement under **Article XXIX-B** (*Restriction Floors*) and applicable redress rules.
 - **Overrun review:** If a matter blows past its tier window without a written, tier-appropriate extension, escalation, or interim relief, that overrun must be reviewed. It is non-compliant when the delay foreseeably lets ongoing harm continue or makes redress useless. Where the overrun has no independent extension, interim protection continues without a new order, and the claimant may move the matter to the backup forum under [Backup Routing under the Anti-Self-Judging Rule](#backup-routing-under-the-anti-self-judging-rule).
 - **Tier outer bound:** Adopted documents must publish a hard outer bound for finishing integrated resolution in each tier. Those bounds must stay close to ordinary sentient time — not bureaucratic time. Unless a narrower Rights-Floor window applies, or a documented extension is authorized under [§6 Emergency Measures and Continuation Burden](#6-emergency-measures-and-continuation-burden), the outer bounds are:
@@ -903,7 +903,7 @@ These rules set how often review recurs and what counts as delay:
   - treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation (restricted evidence does not slow the clock);
   - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
   - treating a met throughput, closure, or docket target as timely resolution while the harm the matter concerns continues;
-  - efficiency claims contrary to Chapter Two [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) that:
+  - efficiency claims contrary to Chapter Two (*Values and Principles*) [§9.2 Constitutional Efficiency](core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency) that:
     - skip fact-checking;
     - punish the wrong party;
     - offer a fix that does not fit the harm; or
@@ -1036,9 +1036,9 @@ A measure is reviewed quickly, ends by default, and continues only on proof:
 - **Review and notice:** Contain now; restore notice and challenge later; never skip participation permanently. “As soon as feasible” is not the clock. The restore-challenge windows are the tier outer bounds in **Restore-challenge after emergency containment** in §5 (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) (3 days at the Emergency setting). Operators may restore earlier. They may not stretch past the tier default except through **Continuation discipline**. Full independent review of the measure must begin inside the **prompt-review window** of [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](#prompt-review) (*Prompt review*), which is never longer than the restore-challenge window. Stage tables in [Subcore 16-B §3 Stage Targets and Outer Bounds](subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) must not slow these defaults.
 - **Danger stops:** a stop on a dangerous machine, area, activity, or product expires when the danger is removed, not on a date, as [Subcore 7-AA §7.2 Review and Ending](subcore_07.270_public_inspection_office.md#72-review-and-ending) provides. It holds a thing and never a sentient, and a forum reviews it at the start and while it lasts.
 - **No normalization:** Emergency measures must not normalize into permanent governance without:
-  - **Chapter Two**-consistent justification (**Necessity** and **Proportionality**);
+  - **Chapter Two** (*Values and Principles*)-consistent justification (**Necessity** and **Proportionality**);
   - **documented independent reauthorization**;
-  - [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) amendment procedure where permanence would amend this Constitution, and [Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) incorporation where it would newly bind implementation text in the adopted corpus.
+  - [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) amendment procedure where permanence would amend this Constitution, and [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) incorporation where it would newly bind implementation text in the adopted corpus.
 
 <a id="7-escalation-chain-capacity-and-emergency-succession"></a>
 ### 7. Escalation Chain, Capacity, and Emergency Succession
@@ -1214,7 +1214,7 @@ Support helps a forum decide a case that turns on hard evidence:
 Support helps a forum check that its ruling was carried out:
 
 - **Capacity:** where material, forum families must be able to obtain support for remedy verification, pattern follow-through, and reopening inputs.
-- **Boundary:** that support must **not** substitute for Chapter Ten standing measurement or Chapter Ten integration.
+- **Boundary:** that support must **not** substitute for Chapter Ten (*Standing Assessment*) standing measurement or Chapter Ten (*Standing Assessment*) integration.
 
 ---
 

@@ -93,7 +93,7 @@ Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because public asset condition, project costs, and reserve draws are published and audited;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity) and [Flourishing](core_00.000_preamble.md#flourishing), because shared infrastructure stays maintained and downturns build durable productive capacity;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§9.1 Productive Capacity](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
@@ -115,7 +115,7 @@ Elected assemblies face strong pressure to spend pro-cyclically: flush boom-time
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven independence rule, no official can raid its reserve in a boom or delay a countercyclical start for politics, and no one with a stake in construction contractors sits on its board.*
+*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no official can raid its reserve in a boom or delay a countercyclical start for politics, and no one with a stake in construction contractors sits on its board.*
 
 The Public Infrastructure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 

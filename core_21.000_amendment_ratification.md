@@ -2,16 +2,16 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-One**: amendment, ratification, and procedural validity (Procedural Tests 2–4). **Chapter Twenty** is in [`core_20.000_non_regression.md`](core_20.000_non_regression.md). **Chapter Twenty-Two** is in [`core_22.000_expansion_supremacy.md`](core_22.000_expansion_supremacy.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-One** (*Amendment and Ratification*): amendment, ratification, and procedural validity (Procedural Tests 2–4). **Chapter Twenty** (*Non-Regression*) is in [`core_20.000_non_regression.md`](core_20.000_non_regression.md). **Chapter Twenty-Two** (*Expansion and Supremacy*) is in [`core_22.000_expansion_supremacy.md`](core_22.000_expansion_supremacy.md). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-One lives and what stays here</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-One (*Amendment and Ratification*) lives and what stays here</span></strong></summary>
 
 > Where this lives (navigation):
 > - **Constitutional owner:** amendment and adoption procedure; Procedural Tests 2–4; review triggers; provisional effect; invalid-change handling; referral of serious bad-faith conduct; ratification documents; amendment procedure requirements.
-> - **Substantive non-regression:** **Chapter Twenty**. **Supremacy** and **external legal orders:** **Chapter Twenty-Two**.
+> - **Substantive non-regression:** **Chapter Twenty** (*Non-Regression*). **Supremacy** and **external legal orders:** **Chapter Twenty-Two** (*Expansion and Supremacy*).
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section or subsection. Reader-facing gloss only.
 
@@ -26,7 +26,7 @@
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) legitimacy context for collective change.
 - Subsections: [§§ 3–12](#3-amendment-procedure-requirements) amendment procedure, procedural and custody validity suite (Procedural Tests 2–4), and ratification.
 - Downstream:
-  - Adoption documents and edition custody tie to the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
+  - Adoption documents and edition custody tie to the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
   - The [Corpus and Authority Stack](definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack) defines the related authority cluster (Def.I1).
   - Invalidity remediation interfaces with owner implementation layers.
 - Read with: [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md) publication, burden, and traceability requirements invoked in Procedural Test 2 and §3.
@@ -34,7 +34,7 @@
 
 <br>
 
-Chapter Twenty-One is the constitutional owner of **procedural and custody validity** for amendment and adoption (Procedural Tests 2 through 4), review triggers, provisional effect, invalid-change handling, referral of serious bad-faith conduct, ratification documents, and amendment procedure requirements.
+Chapter Twenty-One (*Amendment and Ratification*) is the constitutional owner of **procedural and custody validity** for amendment and adoption (Procedural Tests 2 through 4), review triggers, provisional effect, invalid-change handling, referral of serious bad-faith conduct, ratification documents, and amendment procedure requirements.
 
 ### 1. Purpose, Role, and Scope
 
@@ -45,7 +45,7 @@ Chapter Twenty-One is the constitutional owner of **procedural and custody valid
 **Role:** The chapter is the procedural half of change validity. It covers whether a change was made the right way, and what happens when it was not:
 
 - **How a change is made:** the one procedure by which a change is proposed, heard, answered, decided, and recorded (**section 3**).
-- **How closely a change is examined:** changes that affect rights get a harder review (**section 4**), whoever proposes a change must justify it in public (**section 5**), and a change that fails **Chapter Twenty** or any procedural test is invalid even if every step was followed (*Validity floor* below).
+- **How closely a change is examined:** changes that affect rights get a harder review (**section 4**), whoever proposes a change must justify it in public (**section 5**), and a change that fails **Chapter Twenty** (*Non-Regression*) or any procedural test is invalid even if every step was followed (*Validity floor* below).
 - **The three procedural tests:** each asks a different question about how the change was made.
   - **Procedural Test 2:** was the proposal properly published, with enough detail and time for **affected** **parties** to respond? (**section 6**)
   - **Procedural Test 3:** can anyone tell which text is authoritative, who approved it, and when it took effect? (**section 7**)
@@ -54,7 +54,7 @@ Chapter Twenty-One is the constitutional owner of **procedural and custody valid
 - **How a body adopts:** how a body adopts this Constitution (**section 12**).
 
 <a id="validity-floor"></a>
-**Validity floor:** This chapter states minimum constitutional **procedural and custody** validity conditions for amendment and adoption actions, together with **Chapter Twenty** substantive conditions. Any amendment that fails **Chapter Twenty** or any procedural test in **sections 6 through 8** of this chapter is invalid regardless of procedural completion, and is handled under **section 11**.
+**Validity floor:** This chapter states minimum constitutional **procedural and custody** validity conditions for amendment and adoption actions, together with **Chapter Twenty** (*Non-Regression*) substantive conditions. Any amendment that fails **Chapter Twenty** (*Non-Regression*) or any procedural test in **sections 6 through 8** of this chapter is invalid regardless of procedural completion, and is handled under **section 11**.
 
 **Chapter scope:** The chapter covers:
 
@@ -94,7 +94,7 @@ A constitution that cannot change will fail, and one that can be changed quietly
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): the Constitution can improve for sentients without losing their trust;
     - [Continuity](core_00.000_preamble.md#continuity): a fair way to change keeps the text alive without breaking it;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
@@ -233,7 +233,7 @@ Amendments take effect only on a stated effective date or event recorded in the 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Twenty-One](#chapter-twenty-one-amendment-ratification-and-procedural-validity) validity stack; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor.
+- Upstream: [Chapter Twenty-One Amendment and Ratification](#chapter-twenty-one-amendment-ratification-and-procedural-validity) validity stack; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor.
 - Downstream: [§5](#5-burden-of-justification-and-public-traceability) public justification; [§9](#9-review-triggers) automatic triggers list.
 - Read with: [Article XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*) family for materially rights-affecting process design.
 </details>
@@ -257,13 +257,13 @@ Any proposed amendment that materially affects Chapter Four Rights Floors, adjud
 
 *In plain terms: proposals have to show their work — who is affected, what might go wrong, and why the change still clears the non-regression bar — vague hand-waving about "necessity" is not enough. For any significant amendment, the independent Public Policy Office checks that work in public before the decision.*
 
-Proposed amendments must provide publicly auditable justification, including expected effects, affected populations, foreseeable risks, and compatibility with **Chapter Twenty** non-regression constraints. Unsupported claims of necessity or feasibility are insufficient.
+Proposed amendments must provide publicly auditable justification, including expected effects, affected populations, foreseeable risks, and compatibility with **Chapter Twenty** (*Non-Regression*) non-regression constraints. Unsupported claims of necessity or feasibility are insufficient.
 
 The proposer's claims are tested independently, not taken on trust:
 
 - **Independent evaluation:** a proposed amendment that meets the materiality threshold of [Subcore 7-B §4.1 The Materiality Threshold](subcore_07.020_public_policy_office.md#41-the-materiality-threshold), or whose evaluation is asked for under Subcore 7-B §4.2 (*Evaluation on Request*), is evaluated by the **Public Policy Office** under [Subcore 7-B §4.6 Proposed Amendments](subcore_07.020_public_policy_office.md#46-proposed-amendments) before the adoption decision. The proposer's justification serves as the sponsor's impact statement under Subcore 7-B §6.2 (*The Sponsor's Impact Statement*).
 - **Part of the publication record:** the evaluation, the office's rating of the proposer's justification, and the adopting body's reasoned response to each material finding are published with the justification and form part of the publication record under [§6 Procedural Test 2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity).
-- **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty** or this chapter.
+- **Evidence, not a ruling:** the evaluation informs the justification and any review of it. It does not decide whether the amendment is valid under **Chapter Twenty** (*Non-Regression*) or this chapter.
 
 
 <a id="6-procedural-test-2--procedural-validity-and-proposal-publication-integrity"></a>
@@ -292,7 +292,7 @@ A proposed amendment is invalid unless its publication meets [Proposal Publicati
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§6](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity) Procedural Test 2 proposal publication integrity.
-- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
+- Downstream: [§12](#12-ratification-and-adoption) documents and custody expectations; consistency requirements under the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus).
 - Read with:
   - [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity) and [Attribution Integrity](definitions/accountability_and_redress.md#defa-s13-attribution-integrity), the general tests this section applies.
   - the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) and [README.md](README.md) for edition identifiers.
@@ -465,7 +465,7 @@ Where amendment or adoption conduct indicates serious misconduct, a mandatory re
 - material rollback effect; and
 - causally significant obstruction or degradation.
 
-**Forcible** or **nullification** misconduct routes through **criteria 5** and **6** (*Insurrection or material forcible subversion* and *Operative nullification*) of the same **Chapter Fourteen** section where material. Those traits remain character descriptors and anti-constitutional-misconduct designation (ACMD) predicates; they do not move the numeric Violation Axis slot.
+**Forcible** or **nullification** misconduct routes through **criteria 5** and **6** (*Insurrection or material forcible subversion* and *Operative nullification*) of the same **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) section where material. Those traits remain character descriptors and anti-constitutional-misconduct designation (ACMD) predicates; they do not move the numeric Violation Axis slot.
 
 The referral record goes to the chapters that measure, integrate, and designate the conduct, as listed in **section 1**. This chapter does not classify it.
 
@@ -526,7 +526,7 @@ This Constitution binds a steward, organization, federation of bodies, or jurisd
 Adopters must maintain an identifiable adoption document. Examples include **joining** by additional parties (with recorded assent), treaty or compact ratification, corporate or intergovernmental resolution, federated registry entry, or equivalent. The adoption document must state the adopting entity, scope of adoption, and effective date. It must:
 
 - identify the custodian of the authoritative edition of this Constitution and its integrated implementation files.
-- be consistent with document-control expectations in [README.md](README.md) and the Chapter Three definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (authoritative corpus, edition identifier, custody chain).
+- be consistent with document-control expectations in [README.md](README.md) and the Chapter Three (*Foundational Definitions*) definition of [*Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (authoritative corpus, edition identifier, custody chain).
 - be consistent with **Corpus** in Chapter Three ([core_03.000_definitions_home.md](definitions/corpus_and_authority.md#defi13-corpus)).
 - where [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) is in adoption scope, name the reduction, cap, or interruption measures required by that Article in the adoption document or in incorporated implementation it pins — not a core-chosen numeric target.
 - point to the adopter's published [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and, once it is published, its [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter), so a reader can find them ([§12.4 Adoption Transition Record and Adoption Charter](#124-adoption-transition-record-and-adoption-charter)).

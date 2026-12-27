@@ -11,20 +11,20 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how Chapter Two connects the aims, the Tetrad, Articles, and definitions</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how Chapter Two (*Values and Principles*) connects the aims, the Tetrad, Articles, and definitions</span></strong></summary>
 
-> Per-section **Trace** and **Definitions (O · M · A · C)** widgets carry the binding routing; this block is a part-level map for readers entering Chapter Two.
+> Per-section **Trace** and **Definitions (O · M · A · C)** widgets carry the binding routing; this block is a part-level map for readers entering Chapter Two (*Values and Principles*).
 
-**How the layers connect.** Each layer answers a different question, and every Chapter Two principle points to the other three:
+**How the layers connect.** Each layer answers a different question, and every Chapter Two (*Values and Principles*) principle points to the other three:
 
 - **Aims and Tetrad** ([Preamble §1](core_00.000_preamble.md#the-model)): what shared systems are for ([Flourishing](definitions/apex_flourishing_aim.md#flourishing-constitutional) and [Continuity](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim)), and the four duties that keep that pursuit legitimate ([participation](definitions/apex_participation_leg.md#participation-constitutional), [oversight](definitions/apex_oversight_leg.md#oversight-constitutional), [accountability](definitions/apex_accountability_leg.md#accountability), and [timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional)).
 - **Principles** (this chapter): how those aims and duties become values, constraints, and rules for weighing them against each other.
-- **Articles** ([Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights)): the Rights Floor protections that stay usable while the aims are pursued. A section's **Trace** lists them under *Especially*.
-- **Definitions** ([Chapter Three, including its subcore](core_03.000_definitions_home.md#chapter-three-foundational-definitions)): the shared meanings used to test whether a claim is true. A section's **Definitions (O · M · A · C)** widget lists them.
+- **Articles** ([Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights)): the Rights Floor protections that stay usable while the aims are pursued. A section's **Trace** lists them under *Especially*.
+- **Definitions** ([Chapter Three (*Foundational Definitions*), including its subcore](core_03.000_definitions_home.md#chapter-three-foundational-definitions)): the shared meanings used to test whether a claim is true. A section's **Definitions (O · M · A · C)** widget lists them.
 
-**Where Chapter Two develops each aim.** Flourishing is wellbeing sustained through truth, safety, trustworthiness, and meaningful agency ([Preamble §1](core_00.000_preamble.md#flourishing)). Chapter Two states the outcome first, then one principle for each of the four conditions.
+**Where Chapter Two (*Values and Principles*) develops each aim.** Flourishing is wellbeing sustained through truth, safety, trustworthiness, and meaningful agency ([Preamble §1](core_00.000_preamble.md#flourishing)). Chapter Two (*Values and Principles*) states the outcome first, then one principle for each of the four conditions.
 
-| Aim and part | Chapter Two principle | Definition home | Articles named in its Trace |
+| Aim and part | Chapter Two (*Values and Principles*) principle | Definition home | Articles named in its Trace |
 |---|---|---|---|
 | **Flourishing**: the outcome | [§3 Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) | [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) | [VI](core_04.010_rights_part_b.md#article-vi-equal-basic-rights), [X](core_04.010_rights_part_b.md#article-x-self-determination-agency-and-participation), [XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy), [XXVIII-B](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits) |
 | **Flourishing**: safety | [§4 Safety](#4-safety-harm-constraint) | [Safety](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) | [XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems), [XIX](core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility), [XXI](core_04.030_rights_part_d.md#article-xxi-root-cause-analysis-and-adaptive-response) |
@@ -43,9 +43,9 @@
 8. **[Market Structure](definitions/markets_incentives_innovation.md#defa-s53-market-structure)** at [§11](core_02.010_values_principles_continuity_aim.md#11-market-structure) supplies the anti-concentration discipline that keeps that capacity contestable in practice.
 9. **[Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement)** verifies whole-system scope, dependency, and incentive alignment before compliance or governance claims stand — under the **oversight** Tetrad leg as principle-layer orientation for auditing, including [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) as one especially large audit process among others.
 
-**Where Chapter Two carries the Tetrad.** Every section names the legs it engages in its Trace. These sections carry them most directly:
+**Where Chapter Two (*Values and Principles*) carries the Tetrad.** Every section names the legs it engages in its Trace. These sections carry them most directly:
 
-| Tetrad leg | Principal Chapter Two homes |
+| Tetrad leg | Principal Chapter Two (*Values and Principles*) homes |
 |---|---|
 | **Participation** | [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) and [§16 Consequential Stewardship](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (consequential roles and voice); [§7 Freedom](#7-freedom-bounded-agency) (meaningful agency) |
 | **Oversight** | [§15](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) and [§16](core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (distributed understanding, records), with [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action) (records made by the act, so inspection has something to inspect); [§17 Governance](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (how authority is allocated); [§18](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) (auditing) |
@@ -122,7 +122,7 @@ Chapter Two, Part A, is the constitutional owner of **the Flourishing and Contin
 
 <br>
 
-*In plain terms: Chapter Two sets the values and constraints that govern every other chapter. Shared systems must pursue **Flourishing** and **Continuity** together — not one at the expense of the other — and no single value may be maximized at the expense of the others.*
+*In plain terms: Chapter Two (Values and Principles) sets the values and constraints that govern every other chapter. Shared systems must pursue **Flourishing** and **Continuity** together — not one at the expense of the other — and no single value may be maximized at the expense of the others.*
 
 <a id="two-constitutional-aims"></a><a id="flourishing"></a><a id="continuity"></a>**Purpose:** This chapter establishes the principles and constraints that govern interpretation, application, and evolution of this Constitution. It develops the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [**Flourishing**](core_00.000_preamble.md#flourishing) and [**Continuity**](core_00.000_preamble.md#continuity) — established in [Preamble §1 The Model](core_00.000_preamble.md#the-model) into operative principles and constraints.
 
@@ -189,7 +189,7 @@ No single principle may be applied in isolation where doing so would materially 
   - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) through [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) carry participation, oversight, accountability, and timeliness into stewardship, governance, and incentives.
   - [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application) applies the whole chapter to every later chapter.
 
-Each principle's **Trace** lists the Chapter Four Articles that protect it, and its **Definitions (O · M · A · C)** widget lists the Chapter Three definitions that measure it.
+Each principle's **Trace** lists the Chapter Four Articles that protect it, and its **Definitions (O · M · A · C)** widget lists the Chapter Three (*Foundational Definitions*) definitions that measure it.
 
 <a id="2-flourishing-aim-introduction"></a>
 ### 2. Flourishing Aim: Introduction
@@ -421,7 +421,7 @@ Wellbeing includes not only immediate effects but also indirect, delayed, cumula
     - [Article XVII-B: Right to Redress and Remedy](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy), and
     - [Article XXVIII-B: Contestability and Proportional Restriction Limits](core_04.050_rights_part_f.md#article-xxviii-b-contestability-and-proportional-restriction-limits).
   - Where an anti-constitutional designation carries sanctions or durable effect, read with [Chapter Fourteen, section 7 — Due-Process Safeguards, Remedy, and Prevention](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (14.000)
-  - Non-discrimination commitments are elaborated through Chapter Three [§2 — Protected Characteristics, Proxying, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status](definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination), including [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) where §2.1.3 fair-treatment rules implicate intimate-signal gating or **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
+  - Non-discrimination commitments are elaborated through Chapter Three (*Foundational Definitions*) [§2 — Protected Characteristics, Proxying, Intimate-Signal Gating, and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) Status](definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination), including [Protected Intimate-Signal Gating and **Article VII-E** (*Adult Consensual Commercial Sexual Services and Sexual Exploitation*) Status Circumvention](definitions/community_and_fairness.md#defp-s34-protected-intimate-signal-gating-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-status-circumvention) where §2.1.3 fair-treatment rules implicate intimate-signal gating or **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*).
 - Read with: [Substantive Fairness](definitions/community_and_fairness.md#defp-s35-substantive-fairness) and related Chapter Four Rights-Floor obligations where benefits, burdens, rewards, costs, duties, risks, contribution, need, or exposure are material; [Accessibility](definitions/community_and_fairness.md#defp-i1-accessibility) where §2.1.1 access paths are material; [Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) where aggregate metrics or scoreboard effects are material.
 </details>
 
@@ -463,7 +463,7 @@ Fairness helps make [Participation](definitions/apex_participation_leg.md#partic
 
 It is not enough for a system to show a good average result. One headline metric, average, ranking, or efficiency claim does not prove fairness by itself. A system can look successful in the aggregate while still being unfair to sentients who are excluded, misclassified, underpaid, overburdened, or denied a meaningful chance to object.
 
-This section has **five working parts**. They guide this section but do not replace Chapter Three definitions or the Chapter Four Rights Floor.
+This section has **five working parts**. They guide this section but do not replace Chapter Three (*Foundational Definitions*) definitions or the Chapter Four Rights Floor.
 
 <a id="311-access-and-opportunity"></a>
 ##### 3.1.1 Access and Opportunity
@@ -490,8 +490,8 @@ This subsection sets out what fair treatment requires:
 - Sentients in similar situations should be treated by the same basic rules.
 - What sentients receive, owe, or risk should fit what they contributed, what they need, or what burdens they actually face.
 - Different treatment must have a real reason, be proportionate to that reason, respect dignity, and avoid discrimination.
-- The detailed rules are carried through Chapter Three, including [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact).
-- When a decision materially affects someone, or when they challenge it, the review path must satisfy [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) wherever Chapter Four or the governing document requires notice, hearing, explanation, or review.
+- The detailed rules are carried through Chapter Three (*Foundational Definitions*), including [Protected Characteristics](definitions/community_and_fairness.md#defp-s33-protected-characteristics) and [Protected Characteristic Proxying and Unequal Impact](definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact).
+- When a decision materially affects someone, or when they challenge it, the review path must satisfy [Procedural Fairness](definitions/community_and_fairness.md#defp-s31-procedural-fairness) wherever Chapter Four (*Foundational Rights*) or the governing document requires notice, hearing, explanation, or review.
 
 Claimed wellbeing is not aligned with [§3 Foundational Objective: Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) if it depends on arbitrary exclusion, unexplained or unstable rules, hidden extraction, or formal [Participation](definitions/apex_participation_leg.md#participation-constitutional) while the fairness conditions that make participation meaningful have failed.
 
@@ -590,7 +590,7 @@ These requirements also support [6. Trust](#6-trust-and-trustworthiness-coordina
 
 Granular ceremonies, curricula, budgets, programs, and metrics belong in adopting implementation layers.
 
-When recognition or praise can meaningfully affect a sentient being's voice, standing, or access, it must respect [Participation](definitions/apex_participation_leg.md#participation-constitutional), as required by [Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) and [Fairness](#31-fairness). Read this section alongside [§3.1 Fairness](#31-fairness). It must not override Safety, Truth, or the minimum rights guaranteed by Chapter Four.
+When recognition or praise can meaningfully affect a sentient being's voice, standing, or access, it must respect [Participation](definitions/apex_participation_leg.md#participation-constitutional), as required by [Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) and [Fairness](#31-fairness). Read this section alongside [§3.1 Fairness](#31-fairness). It must not override Safety, Truth, or the minimum rights guaranteed by Chapter Four (*Foundational Rights*).
 
 This section is where the Preamble's [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions) meet the principles:
 
@@ -621,7 +621,7 @@ Celebration must not:
 
 Within those bounds, systems should **recognize and support** what sentients lawfully want to pursue.
 
-Wanting something is not a free pass. Where consent, dignity, Safety, Truth, substantive fairness, or **Chapter Four** protections are materially at stake, those pursuits remain subject to Constitutional Collision analysis like any other constitutional claim.
+Wanting something is not a free pass. Where consent, dignity, Safety, Truth, substantive fairness, or **Chapter Four** (*Foundational Rights*) protections are materially at stake, those pursuits remain subject to Constitutional Collision analysis like any other constitutional claim.
 
 <a id="324-preference-aligned-recognition"></a>
 ##### 3.2.4 Preference-Aligned Recognition
@@ -636,7 +636,7 @@ Where practicable, systems should align recognition with sentients' preferences:
 <a id="325-aligned-recognition-pathways"></a>
 ##### 3.2.5 Aligned Recognition Pathways
 
-Recognition pathways, acclaim, prizes, certification, standing, reputation effects, or comparable incentives that **allocate status**, **resources**, or **material access** must remain consistent with Truth, Safety, contestable procedure where **Chapter Four** assigns it, [Participation](definitions/apex_participation_leg.md#participation-constitutional), and [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment).
+Recognition pathways, acclaim, prizes, certification, standing, reputation effects, or comparable incentives that **allocate status**, **resources**, or **material access** must remain consistent with Truth, Safety, contestable procedure where **Chapter Four** (*Foundational Rights*) assigns it, [Participation](definitions/apex_participation_leg.md#participation-constitutional), and [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment).
 
 They **must not** systematically reward harm, deception, avoidance of scrutiny, extraction, or erosion of meaningful agency.
 
@@ -675,7 +675,7 @@ This rule covers direct rewards and indirect reward pathways, including patronag
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3 Foundational Objective: Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim) (*parent — dignity and equal moral standing made operational as an anti-degrading-process floor*); [§3.1 Fairness](#31-fairness) (*fair treatment requires that the process itself not become the punishment*); [Dignity and Equal Moral Standing](definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing).
-- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **accountability** leg (process design answers to affected sentients, not to institutional convenience); **oversight** leg (degradation is detectable and challengeable); [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty) (*Chapter Three home for suffering-as-end and gratuitous / degrading infliction*).
+- Read with: [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **accountability** leg (process design answers to affected sentients, not to institutional convenience); **oversight** leg (degradation is detectable and challengeable); [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty) (*Chapter Three (Foundational Definitions) home for suffering-as-end and gratuitous / degrading infliction*).
 - Downstream:
   - [§12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](core_02.020_interaction_interpretation.md#1214-constitutional-floors-safety-and-anti-degrading-process) (invokes this principle as an absolute floor in the tradeoff stack);
   - [§15 Stewardship in Depth](core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) and
@@ -733,7 +733,7 @@ This rule covers direct rewards and indirect reward pathways, including patronag
 - discriminatory burdening; or
 - procedural convenience overriding rights.
 
-Where the prohibited character is suffering as an end in itself, or gratuitous or degrading infliction beyond necessity and proportionality — including humiliation for its own sake — the Chapter Three home is [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty) (humiliation subtype under that entry).
+Where the prohibited character is suffering as an end in itself, or gratuitous or degrading infliction beyond necessity and proportionality — including humiliation for its own sake — the Chapter Three (*Foundational Definitions*) home is [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty) (humiliation subtype under that entry).
 
 **Not prohibited merely for being hard.** Ordinary public accountability, reasoned publication, verified restriction, or proportionate remedy remains lawful even when it is unpleasant or reputationally adverse.
 
@@ -966,7 +966,7 @@ This principle states how every actor under this Constitution engages risk. It a
 
 *In plain terms: systems may not deceive, distort, suppress, or structure their output to mislead — and high-impact decisions must rest on honest evidence, stated methods, acknowledged uncertainty, and genuine openness to contrary findings.*
 
-Truth is non-negotiable: be honest in how you work and in what you tell others. It is a core part of [**Flourishing**](#flourishing). It is also needed for [**Continuity**](#continuity), because anything built to last depends on honest evidence and an accurate picture of what is really going on. The detailed definitions, evaluation criteria, and compliance tests live in [**Chapter Three, including its subcore**](subcore_03.010_definition_structure.md), especially:
+Truth is non-negotiable: be honest in how you work and in what you tell others. It is a core part of [**Flourishing**](#flourishing). It is also needed for [**Continuity**](#continuity), because anything built to last depends on honest evidence and an accurate picture of what is really going on. The detailed definitions, evaluation criteria, and compliance tests live in [**Chapter Three (*Foundational Definitions*), including its subcore**](subcore_03.010_definition_structure.md), especially:
 
 - [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)
 - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)
@@ -1046,7 +1046,7 @@ If a dispute is about what counts as good expert evidence, which methods are sou
 Sometimes safety is a good reason to limit what gets published or shared: data access, how a method works, or the materials someone would need to repeat a study. Such limits are allowed only under:
 
 - [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints)
-- the Chapter Three definitions listed above
+- the Chapter Three (*Foundational Definitions*) definitions listed above
 - the Chapter Four Rights Floors that apply
 
 Even then, keep as much honesty and checkability as you safely can. Use protected records, independent review, delayed release, redaction, secure access, or something similar. Never use a limit to bury unwelcome evidence, hide a safety defect, or make agreement look stronger than it is.
@@ -1150,7 +1150,7 @@ Complexity that makes things harder without serving a constitutional purpose is 
 
 Plain-language work is **not** a license to soften definitional rigor. These remain controlling at the definition layer:
 
-- Chapter Three definitions and their O/M/A/C components;
+- Chapter Three (*Foundational Definitions*) definitions and their O/M/A/C components;
 - Subcore 3-A to 3-C definition mechanics.
 
 Writing something in simpler language does not change what it means. If a plain-language summary and the formal definition it summarizes appear to say different things, the formal definition controls — and the summary must be corrected to match.
@@ -1158,7 +1158,7 @@ Writing something in simpler language does not change what it means. If a plain-
 <a id="524-complexity-as-defeat-discipline"></a>
 ##### 5.2.4 Complexity-as-Defeat Discipline
 
-Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](definitions/accountability_and_redress.md#defa-s17-contestability) decisions, using their [meaningful agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency), getting to [audits](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), or exercising their [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) rights.
+Systems may not use complicated language, confusing procedures, or deliberate obscurity to stop sentients from [contesting](definitions/accountability_and_redress.md#defa-s17-contestability) decisions, using their [meaningful agency](definitions/agency_consent_expression.md#defp-s14-meaningful-agency), getting to [audits](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification), or exercising their [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights) rights.
 
 The same holds for structure, not only language. Complexity may not be used — through technical, organizational, contractual, or procedural layering — to defeat audit, contest, or correction. Components, handoffs between organizations, agreements, or procedural steps may not be stacked so that no one can see through them, or so that responsibility, observability, or the path to a remedy is lost between the layers.
 
@@ -1198,7 +1198,7 @@ This section states the principle-layer duty that supports those floors.
     - [Article XXII: Info-Sphere Integrity](core_04.030_rights_part_d.md#article-xxii-info-sphere-integrity),
     - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), and
     - [Article XXXI: Constitutional Interpretation, Review, and Anti-Capture Safeguards](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards).
-  - This also covers any Chapter Four context where reliance, legitimacy, or contestability is at stake.
+  - This also covers any Chapter Four (*Foundational Rights*) context where reliance, legitimacy, or contestability is at stake.
 </details>
 
 <details>
@@ -1396,7 +1396,7 @@ The right to this correction is stated in [Article XVII-B](core_04.030_rights_pa
 
 *In plain terms: freedom means having real choices, within the Constitution's limits. Real choice supports Flourishing, and keeping systems open to challenge supports Continuity. It does not mean you can do whatever you want. A claim that a restriction was unavoidable puts this principle to the test. "We had no choice" is not an excuse. Whoever says it has to show that no less restrictive option would have worked, and convenience, cost, or habit don't count as proof. Sentients keep a real voice, and someone still has to answer for what happens. The higher the impact, the dependence, and the risk, the more that matters.*
 
-**Freedom (Bounded Agency)** is how Chapter Two expresses the real-choice part of the [**Flourishing**](core_00.000_preamble.md#flourishing) aim, one of the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). It is bounded agency, not unlimited discretion or total autonomy.
+**Freedom (Bounded Agency)** is how Chapter Two (*Values and Principles*) expresses the real-choice part of the [**Flourishing**](core_00.000_preamble.md#flourishing) aim, one of the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). It is bounded agency, not unlimited discretion or total autonomy.
 
 - It must be used in line with Safety, Truth, and the rights of others.
 - When a decision materially affects someone, or someone materially depends on the system, their choices must stay real. They need genuine options and the practical ability to use them. Dependence must not turn a choice into "take it or leave it".
@@ -1460,7 +1460,7 @@ Freedom does not let anyone undermine constitutional systems, get around constit
 
 *In plain terms: freedom is bounded, not disposable. Do not restrict someone's freedom unless you have to — and then only enough to stop material harm or serious systemic risk, with oversight and reversal where possible.*
 
-A claim that limiting freedom was unavoidable — including "we had no choice" — is not established by assertion. The party making that claim must demonstrate, under [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) burden and traceability requirements and the Chapter Three definitions of [Feasibility](definitions/harm_and_proportionality.md#defa-i3-feasibility) and [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity), that no less-restrictive alternative existed that would still have prevented the material harm or systemic risk in the working system. Convenience, cost alone, operator-created barriers, or institutional habit do not prove that showing. The claim does not waive Tetrad duties scaled to [material stake](core_00.000_preamble.md#material-stake):
+A claim that limiting freedom was unavoidable — including "we had no choice" — is not established by assertion. The party making that claim must demonstrate, under [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) burden and traceability requirements and the Chapter Three (*Foundational Definitions*) definitions of [Feasibility](definitions/harm_and_proportionality.md#defa-i3-feasibility) and [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity), that no less-restrictive alternative existed that would still have prevented the material harm or systemic risk in the working system. Convenience, cost alone, operator-created barriers, or institutional habit do not prove that showing. The claim does not waive Tetrad duties scaled to [material stake](core_00.000_preamble.md#material-stake):
 
 - **participation** — affected sentients still need meaningful agency and contestable roles
 - **accountability** — someone remains answerable for the limitation
@@ -1471,7 +1471,7 @@ Freedom may be limited only where:
 
 [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) that bypass or warp informed voluntary choice violate [Freedom (Bounded Agency)](definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency).
 
-The limits above depend on what counts as harm. Chapter Three treats these six ideas together, as the [Harm cluster](definitions/harm_and_proportionality.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying):
+The limits above depend on what counts as harm. Chapter Three (*Foundational Definitions*) treats these six ideas together, as the [Harm cluster](definitions/harm_and_proportionality.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying):
 
 - [**Harm**](definitions/harm_and_proportionality.md#defa15-harm): a material worsening of someone's life, agency, functioning, or psychological health. Offense, discomfort, or disagreement alone is not harm.
 - [**Psychological Harm**](definitions/harm_and_proportionality.md#defa17-psychological-harm): serious injury to how someone thinks, feels, relates to others, or exercises agency. Ordinary discomfort is not enough.
@@ -1484,9 +1484,9 @@ These must be read together. When a matter falls within this cluster, it may not
 
 You may limit someone's freedom only as a last resort. If a less restrictive option would still prevent the material harm or systemic risk, you must use it. Every limit must meet all of these conditions:
 
-- **Necessary:** No less restrictive option would still prevent the harm or risk. This is the [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) test in Chapter Three.
+- **Necessary:** No less restrictive option would still prevent the harm or risk. This is the [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity) test in Chapter Three (*Foundational Definitions*).
 - **Proven:** Anyone who says a limit is unavoidable must be able to show it, under the burden and traceability rules in Subcore 3-C. Convenience, cost alone, operator-created barriers, and habit do not count as proof.
-- **Consistent with the definitions:** The claim must fit the Chapter Three definitions of Feasibility, Necessity, Proportionality, and Harm Minimization (Tradeoff Selection).
+- **Consistent with the definitions:** The claim must fit the Chapter Three (*Foundational Definitions*) definitions of Feasibility, Necessity, Proportionality, and Harm Minimization (Tradeoff Selection).
 - **Overseen:** Every limit stays under [Oversight](definitions/apex_oversight_leg.md#oversight-constitutional), and the more is at stake, the closer that oversight must be ([material stake](core_00.000_preamble.md#material-stake)).
 
 If limiting freedom clashes with other constitutional values or rights, first make sure **Safety** and **Truth** are satisfied. Then work through [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) to [§12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test).
@@ -1531,7 +1531,7 @@ If limiting freedom clashes with other constitutional values or rights, first ma
 
 *In plain terms: you cannot chop assembly, union-style organizing, platform access, or permission-to-operate questions into separate boxes in a way that keeps the paperwork friendly but defeats real collective action. This section does not replace the Rights Floor: **Article XII-A** (*Assembly, Dissent, and Peaceful Protest*) still owns assembly, and **Article III-C** (*Labor and Economic Floor*) still owns labor organizing.*
 
-**Where the full rules live.** Chapter Three groups related definitions that must be read together when the questions they cover travel together. That grouping is a **definition cluster**. It is not a separate right, and it is not a substitute for the Chapter Four articles below. The definitions for this topic live in [Assembly, Collective Organization, and Institutional Formation](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation):
+**Where the full rules live.** Chapter Three (*Foundational Definitions*) groups related definitions that must be read together when the questions they cover travel together. That grouping is a **definition cluster**. It is not a separate right, and it is not a substitute for the Chapter Four (*Foundational Rights*) articles below. The definitions for this topic live in [Assembly, Collective Organization, and Institutional Formation](definitions/collective_choice_and_association.md#defp-s2-assembly-collective-organization-and-institutional-formation):
 - [Assembly](definitions/collective_choice_and_association.md#defp-s21-assembly)
 - [Collective Organization](definitions/collective_choice_and_association.md#defp-s23-collective-organization)
 - [System Creation](definitions/collective_choice_and_association.md#defp-s25-system-creation)
@@ -1553,7 +1553,7 @@ If limiting freedom clashes with other constitutional values or rights, first ma
 
 **Scope and limits of this section:**
 
-- **What it does not change:** Chapter Three supplies the cluster's joint-reading mechanics. Section 7.2 applies the [Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) when the full definition cluster applies. The freedom to assemble or form a system includes a real way to start legitimate work without a sponsor; that rule, and its limit that starting work confers no power over others, is [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization).
+- **What it does not change:** Chapter Three (*Foundational Definitions*) supplies the cluster's joint-reading mechanics. Section 7.2 applies the [Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle) when the full definition cluster applies. The freedom to assemble or form a system includes a real way to start legitimate work without a sponsor; that rule, and its limit that starting work confers no power over others, is [§16.4 Aligned Self-Organization](core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization).
 - **Compartments:** Civic-association, labor-organization, platform-access, and authorization framings. Separating them is non-compliant where it preserves formal access while defeating assembly or collective-organization protection.
 - **Whole-system evaluations:** When the full definition cluster applies, the evaluation must check that the related questions have not been split apart in a way that defeats protection for assembly or collective organization. The evaluation must follow [Subcore 8-B §5.3 Assembly, Collective Organization, and Institutional Formation](subcore_08.020_system_alignment_certification_evaluation.md#53-assembly-collective-organization-and-institutional-formation) before claims about classification, governance, or compliance can stand.
 
@@ -1666,7 +1666,7 @@ A high-stakes life-direction matter may not be treated as voluntary through form
 - dependency-rich decisions materially affecting continued existence or essential agency
 - comparable decisions where voluntariness depends on jointly testing consent, self-determination, coercion/manipulation, information, dependency pressure, and reversibility
 
-**No ordinary-consent import.** Outside that admission scope, these Chapter Three definitions remain reusable:
+**No ordinary-consent import.** Outside that admission scope, these Chapter Three (*Foundational Definitions*) definitions remain reusable:
 - *Consent* (§3 (*Foundational Objective: Wellbeing*))
 - *Self-Determination*
 - *Coercion and Manipulation* (§3 (*Foundational Objective: Wellbeing*))
@@ -1728,7 +1728,7 @@ The following principles explain expression and the harm line:
 
 - **Expression is protected:** [Expression](definitions/agency_consent_expression.md#defp42-expression) covers views of every kind, including disturbing ones, and criticism of any sentient or institution. Offense, disagreement, discomfort, and peaceful protest are not harm ([§7.3 Dissent and Peaceful Protest](#73-dissent-and-peaceful-protest)).
 
-- **Expression is not a shield for conduct:** Speech, publication, design, policy, and other expression remain subject to the rules on [Harm](definitions/harm_and_proportionality.md#defa15-harm), [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), and nondiscrimination when they are the means by which that conduct is carried out. The test is what the expression states, calls for, or does, read in context under the Chapter Three definitions. Those definitions keep their meaning: harassment and bullying need a material pattern, not a single sharp remark, and harm needs a real material-impact pathway, not offense alone ([Collective Harm Boundary](definitions/harm_and_proportionality.md#defa12-collective-harm-boundary)).
+- **Expression is not a shield for conduct:** Speech, publication, design, policy, and other expression remain subject to the rules on [Harm](definitions/harm_and_proportionality.md#defa15-harm), [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), and nondiscrimination when they are the means by which that conduct is carried out. The test is what the expression states, calls for, or does, read in context under the Chapter Three (*Foundational Definitions*) definitions. Those definitions keep their meaning: harassment and bullying need a material pattern, not a single sharp remark, and harm needs a real material-impact pathway, not offense alone ([Collective Harm Boundary](definitions/harm_and_proportionality.md#defa12-collective-harm-boundary)).
 
 **The same test applies to a sentient and to an institution.** A single sentient, a group, or an institution may be the speaker, and any of them may be the target.
 - An institution speaks through its policies, notices, platform design, official statements, and the way it treats reports and critics. Conduct carried out that way is judged like any other.
@@ -1738,7 +1738,7 @@ The following principles explain expression and the harm line:
 
 **Limiting expression is different from using it as evidence.** A limit on expression must meet [§7.1 Limitation Discipline](#71-limitation-discipline) and **[Article XI-B](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*Ordinary Expression*)**, and a limit aimed at what is said faces the strictest review there. Using what a sentient has said as evidence of intent, purpose, or authority is not a limit. It follows the evidence rules of the chapter that asks the question, such as [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity), and it may not become a penalty for the speech itself.
 
-**Scope.** This subsection explains how the rules for limiting freedom and the definitions in Chapter Three apply to expression. It does not add new kinds of harm or new reasons to limit freedom beyond those already allowed by [§7.1 Limitation Discipline](#71-limitation-discipline).
+**Scope.** This subsection explains how the rules for limiting freedom and the definitions in Chapter Three (*Foundational Definitions*) apply to expression. It does not add new kinds of harm or new reasons to limit freedom beyond those already allowed by [§7.1 Limitation Discipline](#71-limitation-discipline).
 
 ---
 

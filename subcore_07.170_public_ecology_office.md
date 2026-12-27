@@ -93,7 +93,7 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because ecological baselines and restoration outcomes are measured and audited in public;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity) and [Flourishing](core_00.000_preamble.md#flourishing), because living systems recover and sentients gain dignified work during slowdowns;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Chapter Four Articles:
@@ -115,7 +115,7 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven independence rule, no official can raid its reserve in a boom or pressure it to soften ecological measurements, and no one with a financial stake in extractive industries or restoration contractors sits on its board.*
+*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no official can raid its reserve in a boom or pressure it to soften ecological measurements, and no one with a financial stake in extractive industries or restoration contractors sits on its board.*
 
 The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 

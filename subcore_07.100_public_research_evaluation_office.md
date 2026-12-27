@@ -105,7 +105,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
     - [Accountability](definitions/apex_accountability_leg.md#accountability): evaluations, replications, and corrections stay on the public record, and the office scores its own past ratings against later evidence;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient may submit replications, null results, or critiques and challenge an evaluation;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because durable decisions on health, ecology, technology, and safety depend on reliable, self-correcting knowledge;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);

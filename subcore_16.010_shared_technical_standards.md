@@ -36,7 +36,7 @@ Shared standards let many forums decide alike without one forum deciding everyth
 
 **Grounded in:**
 
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
 - Chapter Four Articles:
   - [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence);
@@ -85,7 +85,7 @@ A repeated, unexplained refusal to recognize materially applicable shared standa
 
 - escalation under [**CI-15.210**](corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*);
 - external assurance;
-- potential **Chapter Fourteen** anti-constitutional misconduct routing;
+- potential **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) anti-constitutional misconduct routing;
 - cross-jurisdiction enforcement continuity rules.
 
 ### 6. Research and Uncertainty-Reduction Authority
