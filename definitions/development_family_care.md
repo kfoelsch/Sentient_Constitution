@@ -42,28 +42,20 @@ This file is the constitutional owner of definitions on **development, family, a
   - [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*); and
   - [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
 
+<a id="derivation-instantiation-and-parent-system-subgroup"></a>
+<a id="derivation-instantiation-and-the-parent-system-relationship"></a>
+
 **Topic group members.** This group comprises:
 - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) — relationships of support and intimacy that sentients choose.
 - [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) — decision-making over reproductive and lineage-creation choices.
 - [Non-Separation](development_family_care.md#defp-s44-non-separation) — limits on forced separation from protected care relationships.
-- [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) — nested subgroup for creation and creator stewardship:
-  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation;
-  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient; and
-  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do.
+- *Derivation, Instantiation, and the Parent-System Relationship* — nested subgroup for creation and creator stewardship:
+  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*);
+  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient, under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*) and [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) (*Large-Scale Creation*); and
+  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*).
 - [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) — who is developing, how decisions about them must be made, and how participation scales (**Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
-
-
-<a id="derivation-instantiation-and-parent-system-subgroup"></a>
-
-#### Derivation, Instantiation, and the Parent-System Relationship
-
-This nested sub-block is the joint home for creation and creator-stewardship definitions within the Family topic group — not a separate Def.P cluster. It serves:
-
-- **Article VIII-C** (*Creating New Sentients*);
-- **Article VIII-D** (*Large-Scale Creation*); and
-- **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*).
 
 ---
 

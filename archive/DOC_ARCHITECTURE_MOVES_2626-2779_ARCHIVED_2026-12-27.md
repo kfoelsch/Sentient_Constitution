@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2778
+# Archived doc_architecture move history: moves 2626–2779
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -316,3 +316,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and seventy-seventh move (Draft Subcore 7-E public risk office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 3.3, 4.4, 5, 5.1, 5.3, 6, 6.1, 6.2, 6.3, 7.3, 8 in all 19 languages. Compared these sections with the signed baseline at move 2178; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and seventy-eighth move (Draft Subcore 7-G public audit office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 6, 7 in all 19 languages. Compared these sections with the signed baseline at move 1574; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and seventy-ninth move (Draft Subcore 7-H public tax office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7.2 in all 19 languages. Compared these sections with the signed baseline at move 1575; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.

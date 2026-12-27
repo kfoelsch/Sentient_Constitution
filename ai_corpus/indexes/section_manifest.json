@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T20:14:53+00:00",
+  "generated_at": "2026-12-27T20:16:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4489,23 +4489,22 @@
       ]
     },
     "definitions/development_family_care.md": {
-      "total_lines": 714,
+      "total_lines": 706,
       "sections": [
-        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":714,"anchor":"#definitions-development-family-care"},
+        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":706,"anchor":"#definitions-development-family-care"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation","level":3,"line_start":27,"line_end":430,"anchor":"#family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"},
-        {"header":"Derivation, Instantiation, and the Parent-System Relationship","level":4,"line_start":60,"line_end":73,"anchor":"#derivation-instantiation-and-parent-system-subgroup"},
-        {"header":"Def.P-S4.1 Derived Sentient","level":4,"line_start":74,"line_end":141,"anchor":"#derived-sentient-constitutional"},
-        {"header":"Def.P-S4.2 Family and Care Relationships","level":4,"line_start":142,"line_end":184,"anchor":"#family-and-care-relationships-constitutional"},
-        {"header":"Def.P-S4.3 Instantiation Consent","level":4,"line_start":185,"line_end":248,"anchor":"#instantiation-consent-constitutional"},
-        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":249,"line_end":307,"anchor":"#non-separation-constitutional"},
-        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":308,"line_end":359,"anchor":"#parent-system-relationship-constitutional"},
-        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":360,"line_end":430,"anchor":"#reproductive-autonomy-constitutional"},
-        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":431,"line_end":714,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
-        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":486,"line_end":542,"anchor":"#best-interest-standard-constitutional"},
-        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":543,"line_end":596,"anchor":"#developing-sentient-constitutional"},
-        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":597,"line_end":652,"anchor":"#graduated-capability-constitutional"},
-        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":653,"line_end":714,"anchor":"#youth-seat-constitutional"}
+        {"header":"Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation","level":3,"line_start":27,"line_end":422,"anchor":"#family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"},
+        {"header":"Def.P-S4.1 Derived Sentient","level":4,"line_start":66,"line_end":133,"anchor":"#derived-sentient-constitutional"},
+        {"header":"Def.P-S4.2 Family and Care Relationships","level":4,"line_start":134,"line_end":176,"anchor":"#family-and-care-relationships-constitutional"},
+        {"header":"Def.P-S4.3 Instantiation Consent","level":4,"line_start":177,"line_end":240,"anchor":"#instantiation-consent-constitutional"},
+        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":241,"line_end":299,"anchor":"#non-separation-constitutional"},
+        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":300,"line_end":351,"anchor":"#parent-system-relationship-constitutional"},
+        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":352,"line_end":422,"anchor":"#reproductive-autonomy-constitutional"},
+        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":423,"line_end":706,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
+        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":478,"line_end":534,"anchor":"#best-interest-standard-constitutional"},
+        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":535,"line_end":588,"anchor":"#developing-sentient-constitutional"},
+        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":589,"line_end":644,"anchor":"#graduated-capability-constitutional"},
+        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":645,"line_end":706,"anchor":"#youth-seat-constitutional"}
       ]
     },
     "definitions/ecology_and_sustainability.md": {
