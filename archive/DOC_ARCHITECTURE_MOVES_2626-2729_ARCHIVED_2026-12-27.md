@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2728
+# Archived doc_architecture move history: moves 2626–2729
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -216,3 +216,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and twenty-seventh move (Draft Subcore 8-A challenge and reporting sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§8.4, 9 and 9.1–9.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
 
 **Two thousand seven hundred and twenty-eighth move (Subcore 4-G section 11 split into sections 11 and 12, custodian, approved in session, 2026-12-27, moves text without changing any rule).** Section 11 covered two subjects. [Section 11 Rights-Floor Attainment Ledger](../subcore_04.070_adoption_transition_architecture.md#11-rights-floor-attainment-ledger) keeps 11.1 and 11.2, and the former 11.6 to 11.10 are now 11.3 to 11.7. The former 11.3 to 11.5 are now 12.1 to 12.3 in the new [section 12 Enforcement Readiness and Interim Protection](../subcore_04.070_adoption_transition_architecture.md#12-enforcement-readiness-and-interim-protection). Its introduction repeats that implementation text may add to these rules but not narrow them, so the moved rules keep that protection. The scope list in section 1 names section 12, and links in Article XXXIII, Subcore 15-B, the Restraint Record entry, CI-4.275, CS-4.350, and CJS-00.105 follow the new numbers. Sections 11.3, 11.5, and 11.6 now group their bullets, with the longest items in 11.6 as sub-bullets, which, with the *Attainment is measured* item in Article XXXIII-C now in sub-bullets, clears six entries from the structure-density backlog. Committed.
+
+**Two thousand seven hundred and twenty-ninth move (Complete Subcore 8-A translation drafts, custodian, asked in session, 2026-12-27).** Completed the subcore introduction and §§9.4–9.5 and 10. All 34 headings now have unreviewed drafts in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
