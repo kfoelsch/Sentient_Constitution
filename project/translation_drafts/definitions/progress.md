@@ -40,7 +40,7 @@ See [status meanings and refresh instructions](README.md).
 | [adoption_and_transition](../../../definitions/adoption_and_transition.md#L384) | Def.O-I2 | Δ | – | – | – | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | Δ |
 | [agency_consent_expression](../../../definitions/agency_consent_expression.md#L28) | Def.P-I4 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [agency_consent_expression](../../../definitions/agency_consent_expression.md#L102) | Def.P-I9 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
-| [agency_consent_expression](../../../definitions/agency_consent_expression.md#L138) | Def.P-S1 | – | – | R | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
+| [agency_consent_expression](../../../definitions/agency_consent_expression.md#L138) | Def.P-S1 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [agency_consent_expression](../../../definitions/agency_consent_expression.md#L159) | Def.P-S1.1 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [agency_consent_expression](../../../definitions/agency_consent_expression.md#L228) | Def.P-S1.2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [agency_consent_expression](../../../definitions/agency_consent_expression.md#L292) | Def.P-S1.3 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
@@ -72,7 +72,7 @@ See [status meanings and refresh instructions](README.md).
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L347) | Def.P-S2.4 | – | – | ? | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L430) | Def.P-S2.6 | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L502) | Def.P-S2.5 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
-| [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L596) | Def.P-S6 | – | – | R | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
+| [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L596) | Def.P-S6 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L615) | Def.P-S6.1 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L686) | Def.P-S6.2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L777) | Def.P2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |

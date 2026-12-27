@@ -739,7 +739,7 @@ Subcore 7-R public contracting office is partially drafted in [Subcore 7-R publi
 
 Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assemblies](2026-12-26/ch17_assemblies/README.md). 18 headings match current text. Earlier changed headings need review.
 
-Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](definitions/agency_consent_and_anti_coercion/es.md) and [Stakeholder Status and Weight](definitions/stakeholder_status_and_weight/es.md). Compared the English entries with the signed baseline and corrected citation targets and numbering. Both drafts await independent review. Other languages remain pending.
+Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](definitions/agency_consent_and_anti_coercion/es.md) and [Stakeholder Status and Weight](definitions/stakeholder_status_and_weight/es.md). Compared the English entries with the signed baseline and corrected citation targets and numbering. The remaining 18 locales were added from the same signed baseline. All drafts await independent review.
 
 Subcore 17-B public spending and the economic cycle is partially drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). Headings 1, 2, 3, 3.1, 3.2, 4, 4.2, 5, 5.4, 5.5, 6, 6.2, 6.3, 7, 8 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
