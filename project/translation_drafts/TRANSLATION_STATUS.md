@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 1 · Partial 60 · Recheck 0 · No tracked draft 72
-- Current complete draft units: 15523/52839 (29.4%; heading × language); partial 133, stale 4503, invalid 0, missing 32680, other/duplicate 0
+- Source files: 133 · Complete 1 · Partial 61 · Recheck 0 · No tracked draft 71
+- Current complete draft units: 15542/52839 (29.4%; heading × language); partial 152, stale 4503, invalid 0, missing 32642, other/duplicate 0
 - Files with source or draft reconciliation flags: 59
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -38,7 +38,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 817/1007 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 1159/1539 | 5 |
 | 17 · Chapter Seventeen: Assemblies | 2 | 0 | 2 | 0 | 0 | 950/1007 | 2 |
-| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 5 | 0 | 3 | 399/2717 | 4 |
+| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 418/2717 | 4 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 1368/1786 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 228/323 | 2 |
 | 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 589/684 | 1 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 817 | 7 | 237 | 1720 | 0 |
-| Bengali (bn) | 817 | 7 | 237 | 1720 | 0 |
-| Spanish (es) | 817 | 7 | 237 | 1720 | 0 |
-| Persian (fa) | 817 | 7 | 237 | 1720 | 0 |
-| French (fr) | 817 | 7 | 237 | 1720 | 0 |
-| Hindi (hi) | 817 | 7 | 237 | 1720 | 0 |
-| Indonesian (id) | 817 | 7 | 237 | 1720 | 0 |
-| Japanese (ja) | 817 | 7 | 237 | 1720 | 0 |
-| Korean (ko) | 817 | 7 | 237 | 1720 | 0 |
-| Marathi (mr) | 817 | 7 | 237 | 1720 | 0 |
-| Portuguese (pt) | 817 | 7 | 237 | 1720 | 0 |
-| Russian (ru) | 817 | 7 | 237 | 1720 | 0 |
-| Tamil (ta) | 817 | 7 | 237 | 1720 | 0 |
-| Telugu (te) | 817 | 7 | 237 | 1720 | 0 |
-| Thai (th) | 817 | 7 | 237 | 1720 | 0 |
-| Turkish (tr) | 817 | 7 | 237 | 1720 | 0 |
-| Urdu (ur) | 817 | 7 | 237 | 1720 | 0 |
-| Vietnamese (vi) | 817 | 7 | 237 | 1720 | 0 |
-| Chinese (zh) | 817 | 7 | 237 | 1720 | 0 |
+| Arabic (ar) | 818 | 8 | 237 | 1718 | 0 |
+| Bengali (bn) | 818 | 8 | 237 | 1718 | 0 |
+| Spanish (es) | 818 | 8 | 237 | 1718 | 0 |
+| Persian (fa) | 818 | 8 | 237 | 1718 | 0 |
+| French (fr) | 818 | 8 | 237 | 1718 | 0 |
+| Hindi (hi) | 818 | 8 | 237 | 1718 | 0 |
+| Indonesian (id) | 818 | 8 | 237 | 1718 | 0 |
+| Japanese (ja) | 818 | 8 | 237 | 1718 | 0 |
+| Korean (ko) | 818 | 8 | 237 | 1718 | 0 |
+| Marathi (mr) | 818 | 8 | 237 | 1718 | 0 |
+| Portuguese (pt) | 818 | 8 | 237 | 1718 | 0 |
+| Russian (ru) | 818 | 8 | 237 | 1718 | 0 |
+| Tamil (ta) | 818 | 8 | 237 | 1718 | 0 |
+| Telugu (te) | 818 | 8 | 237 | 1718 | 0 |
+| Thai (th) | 818 | 8 | 237 | 1718 | 0 |
+| Turkish (tr) | 818 | 8 | 237 | 1718 | 0 |
+| Urdu (ur) | 818 | 8 | 237 | 1718 | 0 |
+| Vietnamese (vi) | 818 | 8 | 237 | 1718 | 0 |
+| Chinese (zh) | 818 | 8 | 237 | 1718 | 0 |
 
 ## Published translations and review
 
@@ -328,7 +328,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 18-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_18.020_special_enforcement_procedure.md) | partial · pin changed | 38/399 | [coverage](2026-12-26/ch18b_special_enforcement_procedure/coverage.json) |
 | [SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_18.030_domestic_violence_and_coercive_control.md) | partial · pin changed | 19/342 | [coverage](2026-12-27/ch18c_domestic_violence_coercive_control/coverage.json) |
 | [SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS](../../subcore_18.040_violence_risk_and_survivor_safeguards.md) | partial | 19/285 | [coverage](2026-12-27/ch18d_violence_risk_survivor_safeguards/coverage.json) |
-| [SUBCORE 18-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION](../../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md) | untracked | 0/247 | — |
+| [SUBCORE 18-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION](../../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md) | partial | 19/247 | [coverage](2026-12-27/ch18e_trauma_informed_participation_safe_contact_data_protection/coverage.json) |
 | [SUBCORE 18-F: EXCEPTIONAL POWERS OVERSIGHT](../../subcore_18.060_exceptional_powers_oversight.md) | untracked | 0/513 | — |
 | [SUBCORE 18-G: DEFENSE](../../subcore_18.070_defense.md) | untracked | 0/247 | — |
 

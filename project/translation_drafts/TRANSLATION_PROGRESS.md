@@ -36,6 +36,8 @@ Subcore 18-C domestic violence and coercive control is partially drafted in [Sub
 
 Subcore 18-D violence risk and survivor safeguards is partially drafted in [Subcore 18-D violence risk and survivor safeguards](2026-12-27/ch18d_violence_risk_survivor_safeguards/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
 
+Subcore 18-E trauma-informed participation, safe contact, and data protection is partially drafted in [Subcore 18-E trauma-informed participation, safe contact, and data protection](2026-12-27/ch18e_trauma_informed_participation_safe_contact_data_protection/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
+
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 
 Chapter Twenty-Three incorporation is fully drafted in [Chapter Twenty-Three incorporation](2026-12-26/ch23_incorporation/README.md). Drafts remain unreviewed and unpublished.
@@ -338,6 +340,22 @@ Choose fresh drafting of the opening and selected §1 passages. Reuse would
 require locating a pinned translation, checking alignment and repairing links
 in each locale. Full fresh drafting would involve about
 2237 English words per locale, or 42503 across
+19 locales, plus link and fidelity review. These are source-word estimates.
+The remaining passages are pending and drafts are unreviewed and unpublished.
+
+### Subcore 18-E trauma-informed participation, safe contact, and data protection current-source pass (2026-12-27)
+
+Current `subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md` has SHA-256 `3bc4829a2285943dd9fe7df6ac07bfb165c140beb7290b60fab3429d9ea056a7`.
+The pre-renumbering `subcore_19.050_trauma_informed_participation_safe_contact_and_data_protection.md` at `f7581ef16^` has SHA-256
+`c11498f767d4a7f126a66c3fa22f55778f14e35b90d796fe0d06965a1620e266`. The line comparison matches 276/295 current
+lines, or 276 after normalizing link destinations. Remaining
+differences include changed wording and references. No coverage record or
+published translation under these filenames was found for either revision.
+
+Choose fresh drafting of the opening and selected §1 passages. Reuse would
+require locating a pinned translation, checking alignment and repairing links
+in each locale. Full fresh drafting would involve about
+2722 English words per locale, or 51718 across
 19 locales, plus link and fidelity review. These are source-word estimates.
 The remaining passages are pending and drafts are unreviewed and unpublished.
 

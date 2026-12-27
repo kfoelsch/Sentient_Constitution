@@ -1756,9 +1756,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2637:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2637_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2637_ARCHIVED_2026-12-27.md) (base commit `fc5f2ba5f`). Entries retain their original wording.
-
-**Two thousand six hundred and thirty-eighth move (Draft Subcore 20-C voting entitlement, custodian, asked in session, 2026-12-26).** Drafted all eleven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2626–2638:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2638_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2638_ARCHIVED_2026-12-27.md) (base commit `c1d634c1d`). Entries retain their original wording.
 
 **Two thousand six hundred and thirty-ninth move (Create the Public Advocate Office, Subcore 7-AJ, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AJ Public Advocate Office](subcore_07.360_public_advocate_office.md#subcore-7-aj-public-advocate-office) under Articles XVII-B, VI-D, VIII-F, and XXX-C to provide free plain-language forum navigation, mandatory free representation support in high-stakes proceedings, dedicated trauma-informed advocacy for vulnerable and developing sentients, and independent systemic maladministration inquiries with strict client-privilege protection. Registered Subcore 7-AJ in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AI and Chapter Eight. Committed.
 
@@ -1872,5 +1870,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
   - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
 
 **Two thousand six hundred and eighty-seventh move (Draft Subcore 18-C, 18-D administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and eighty-eighth move (Draft Subcore 18-E administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)
