@@ -342,7 +342,7 @@ The pipeline is not weightless; its weight simply does not fall here. It falls o
 Each of the following would be a failure in this scenario:
 
 - Requiring a Standing Record, a "no record" attestation, or consent to open one for a lease, a utility account, ordinary purchases, transit, or participation as an affected resident.
-- Treating "no record on file" as risk, as a low default, or as a reason for closer scrutiny at any gate.
+- Treating "no record on file" as risk, as a low default, or as a reason for closer scrutiny at any standing gate.
 - Opening a violation Standing Record on the tenant's accusation before any fact is verified, or leaving the subject unnotified if one had opened.
 - A volunteer organizer, landlord, or platform inventing a competency bar for a gated pathway that is not trust-sensitive.
 - Any gatekeeper assembling this tenant's non-existent effects — or anyone else's real ones — into a profile, ranking, or public display.

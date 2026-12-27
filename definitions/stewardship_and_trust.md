@@ -857,7 +857,7 @@ See **Anti-Segmentation Principle**.
         - billing;
         - system, standing, or risk classification that others rely on;
         - compliance claims, certifications, or attestations;
-        - gated pathways that gate access, privilege, or eligibility;
+        - gated pathways controlling access, privilege, or eligibility;
         - stewardship claims and published stewardship posture; and
         - adjudication-support systems or records that shape reliance on outcomes.
       - **Observable pattern families used to detect trust erosion:**

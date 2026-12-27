@@ -199,13 +199,13 @@ The vote or decision is recorded on the Forum Case Record, with dissent recorded
 
 Any sentient may respond to a proposal on the Forum Case Record. The window for responses is no shorter than **30 days**, the Tier C outer bound in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), counted from the last recorded change to the proposal's wording.
 - Any later change to the wording, including one made in response to comments, is a recorded change and restarts the count from its date.
-- Sign-off may be gathered while the window runs. The forum may not decide until the gate is met and the window has run.
+- Sign-off may be gathered while the window runs. The forum may not decide until the sign-off gate is met and the window has run.
 - The forum may extend the window. It may not shorten it.
 - Every response, objection, and dissent stays on the Forum Case Record. For a materially high-impact change, participation and objections are also recorded as **Article XIV-A** (*Stakeholder System Participation and Representation*) requires.
 
 ##### 3.2.6 Determination
 
-When the gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty §4 Substantive Test 1 — Substantive Non-Regression Validity](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) and publishes its determination with reasons under **Article XXXI-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXXI-B** (*Challenge Rights and Independent Review*).
+When the sign-off gate is met and the window has run, the **Constitutional Forum** decides whether the proposal fails Substantive Test 1 under [Chapter Twenty §4 Substantive Test 1 — Substantive Non-Regression Validity](core_20.000_non_regression.md#4-substantive-test-1--substantive-non-regression-validity) and publishes its determination with reasons under **Article XXXI-A** (*Bounded Interpretive Mandate and Public Reasons*). The reasons must say how the responses filed were treated. Review of the determination follows **Article XXXI-B** (*Challenge Rights and Independent Review*).
 
 ##### 3.2.7 Corrections
 
@@ -551,7 +551,7 @@ Additional parties may **join** as adopters under rules published by existing ad
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§12.2](#122-adoption-document) adoption document.
-- Downstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) (the Adoption Transition Record's contents and the final gate); [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
+- Downstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) (the Adoption Transition Record's contents and the final phase gate); [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) (13.000 §3.4).
 - Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
 </details>
 
@@ -573,9 +573,9 @@ The Adoption Transition Record is kept during the transition:
 <a id="1242-adoption-charter"></a>
 ##### 12.4.2 Adoption Charter
 
-The Adoption Charter is published at the final gate:
+The Adoption Charter is published at the final phase gate:
 
-- **The final gate:** When the adopter passes the final gate into the steady-state phase, it publishes an [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) that confirms or replaces the provisional entries, and the Adoption Transition Record is closed and archived. The steady-state phase does not begin until the Adoption Charter is published.
+- **The final phase gate:** When the adopter passes the final phase gate into the steady-state phase, it publishes an [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) that confirms or replaces the provisional entries, and the Adoption Transition Record is closed and archived. The steady-state phase does not begin until the Adoption Charter is published.
 - **Contents:** the Adoption Charter states:
   - **Who the adopter is and what it runs:**
     - a pointer to the adopter's adoption document under [§12.2 Adoption Document](#122-adoption-document), so a reader can see who adopted and what the adoption covers;

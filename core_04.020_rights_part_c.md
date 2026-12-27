@@ -465,7 +465,7 @@ This Article sets out heightened protection for journalistic activity and the cr
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Belief and speech:** **Article XI** (*Conscience, Expression, Silence, and Press*) states the freedoms to believe, speak, stay silent, and report.
-- **Institutional formation:** The right to form and run institutions and enterprises, and the gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
+- **Institutional formation:** The right to form and run institutions and enterprises, and the authority gates, waits, and licenses that may limit it, are in **Article XIII** (*Institutional Formation, Authority, and Practice*).
 - **Upstream boundaries:** Cooperative protocols respect the boundaries established in **Articles VI through X**.
 - **Commercial sexual services:** Adult consensual commercial sexual services and sexual exploitation are addressed in **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) as a matter of self-ownership.
 - **Chapter Three definitions:** [Constitutional Community](definitions/community_and_fairness.md#defp-i2-constitutional-community), [Non-Imposition (Cooperative Interaction)](definitions/agency_consent_expression.md#defp-i9-non-imposition-cooperative-interaction), and [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice) are defined in Chapter Three; restorative responses to harm align with that cluster where applicable documents require them.
@@ -764,8 +764,8 @@ This Article states **constitutional floors** for forming and running institutio
 Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](core_00.000_preamble.md#material-stake):
 
 - **Participation:** in forming, joining, and running institutions and enterprises.
-- **Oversight:** through published gates, recertification findings, and license requirements that can be read and challenged.
-- **Accountability:** those who impose a gate, wait, or license must justify it and answer for any reach beyond it.
+- **Oversight:** through published authority gates, recertification findings, and license requirements that can be read and challenged.
+- **Accountability:** those who impose an authority gate, wait, or license must justify it and answer for any reach beyond it.
 - **Timeliness:** in remedy when formation, authority, or practice rights are contested.
 
 **Consent and harm boundaries:** These Articles apply to the freedoms in this Article as they apply to those in **Article XI** (*Conscience, Expression, Silence, and Press*) and **Article XII** (*Assembly, Association, and Cooperative Interaction*):
@@ -789,7 +789,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline), and
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation).
 - Read with:
-  - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right these gates limit;
+  - [**Article XIII-B** (*Institutional Formation and Business Creation*)](#article-xiii-b-institutional-formation-and-business-creation) for the right these authority gates limit;
   - [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) (5.000 §7);
   - [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Institutional Authority Standing Lock*; *Dissolution Reformation Lock*);
   - [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution); and
@@ -816,7 +816,7 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 - **Who:** a sentient under an unresolved [Institutional Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks), [Risk Authority Standing Lock](core_12.000_violation_consequences.md#45-special-locks), or other standing lock whose gated pathway is authority over the same kind of institution or enterprise.
 - **What is barred:** taking or exercising authority within the lock's gated pathway. Forming a successor, alone or through others, counts as taking that authority, whoever would hold it. Forming includes funding, designing, or directing the formation.
-- **When it ends:** when the lock is lifted or narrowed. The gate reaches only as far as the lock does.
+- **When it ends:** when the lock is lifted or narrowed. The lock gate reaches only as far as the lock does.
 
 **Interim Hold on a sentient:**
 
@@ -840,24 +840,24 @@ Every sentient has the right to form and run institutions and enterprises, which
 
 - <a id="what-counts-as-a-successor"></a>**What counts as a successor:** as [Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors) states, including what is not enough and who evades a lock by forming one.
 
-**Protections on all three gates:**
+**Protections on all three authority gates:**
 
 - **What stays open:**
-  - others' freedom to form, run, join, work in, and be served by an Operating Party, and the sentient's own right to form one that is not a successor, as **Article XIII-B** (*Institutional Formation and Business Creation*) states under [*What a gate leaves open*](#what-a-gate-leaves-open); and
+  - others' freedom to form, run, join, work in, and be served by an Operating Party, and the sentient's own right to form one that is not a successor, as **Article XIII-B** (*Institutional Formation and Business Creation*) states under [*What an authority gate leaves open*](#what-a-gate-leaves-open); and
   - the services an Operating Party gives, as [Chapter Twelve §4.1.8 Continuity of Services](core_12.000_violation_consequences.md#418-continuity-of-services) states.
-- **What a gate may not do:**
+- **What an authority gate may not do:**
   - **Reach too far:** apart from forming a successor, and apart from a Risk Authority Standing Lock, which reaches the positions and activity it names in any Operating Party, a gate on a sentient reaches only authority held through:
     - the institution or enterprise concerned, or another one that the lock names;
     - its successor;
     - an entity it controls; or
     - a form of it held by a nominee.
-  - **Touch protected things:** a gate may not bar:
+  - **Touch protected things:** an authority gate may not bar:
     - wages for other work;
     - the Rights Floor or survival-critical access;
     - speech, although a separate lock that restricts expression, such as an Expression Lock ([Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks)), still applies on its own terms;
     - defense; or
     - protected reporting.
-- **Who must prove it:** the party that imposes a gate, or says that an Operating Party is a successor, must show it.
+- **Who must prove it:** the party that imposes an authority gate, or says that an Operating Party is a successor, must show it.
 
 #### Article XIII-B: Institutional Formation and Business Creation
 <details>
@@ -958,20 +958,20 @@ This Article sets out the right to form institutions and enterprises, the authen
   - the practice license and practice clearance in **Article XIII-D** (*Practice Licenses and Practice Clearances*).
 
 <a id="what-a-gate-leaves-open"></a>
-**What a gate leaves open:**
+**What an authority gate leaves open:**
 
-- **Others are free:** a gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*) never stops others from any of these, with an Operating Party that no lock on an Operating Party reaches:
+- **Others are free:** an authority gate in **Article XIII-A** (*Locks and Holds on Institutional Authority*) never stops others from any of these, with an Operating Party that no lock on an Operating Party reaches:
   - forming or running it;
   - joining or working in it; or
   - being served by it.
 
   This does not protect helping a locked sentient form a successor ([Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)).
-- **Forming stays open:** subject to the authentic-formation condition above, a gate never bars forming an Operating Party that:
+- **Forming stays open:** subject to the authentic-formation condition above, an authority gate never bars forming an Operating Party that:
   - is not a successor;
   - no lock on an Operating Party reaches; and
   - a Risk Authority Standing Lock does not bar the sentient from forming.
 
-  Forming one does not lift a gate.
+  Forming one does not lift an authority gate.
 
 **Related rights and implementation:**
 

@@ -307,7 +307,7 @@ This section applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_princi
   - **What stays open:** forming, publishing its Institutional Charter, raising funds, hiring and training staff, and acquiring, installing, and testing equipment, so long as testing puts no one at material risk who has not agreed to it. The wait never bars a sentient from forming, joining, or working in an Operating Party, and it is not a license.
 - **Other classes and Systems:**
   - **Other classes:** An Institution of Class L does not wait for a finding, but it must have its plan in place before it begins to exercise material authority over others, as set out under *A plan for every class* below. A Class P Institution exercises no material authority over others, so this section does not reach it.
-  - **Systems:** A System goes live only through its own certification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate). This section adds nothing to that gate. Where an Institution's first operations run through a System, both apply.
+  - **Systems:** A System goes live only through its own certification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate). This section adds nothing to that go-live gate. Where an Institution's first operations run through a System, both apply.
 
 **How readiness is decided:**
 

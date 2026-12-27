@@ -110,7 +110,7 @@ Every institution could keep its own spare staff, but most would keep too few, a
 
 The Public Backup Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers public-institution continuity and handover planning, cross-training and workforce readiness, operational risk assessment, and conflict-free emergency deployment.
+- **Competency gate:** this competency gate covers public-institution continuity and handover planning, cross-training and workforce readiness, operational risk assessment, and conflict-free emergency deployment.
 - **No stake:** no member is lent to an institution in which they hold a [material stake](core_00.000_preamble.md#material-stake), or to a matter in which they have a conflict under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **No direction of lent members:** a member lent to an institution works under the rules that govern that institution's function and its independence. Neither the office, nor the institution that pays, nor the governing authority directs their findings or decisions.
 - **No reward from failure:** the office's funding floor does not grow with the number of handovers, and no decision-maker or staff member is paid or ranked by them, so the office never gains when others fail.

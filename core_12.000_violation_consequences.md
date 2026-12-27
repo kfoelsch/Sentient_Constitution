@@ -538,7 +538,7 @@ Special violation rules and special locks later in this section do not replace t
 
 *In plain terms: a lock cannot be escaped by setting up a look-alike. An Operating Party that carries on the locked authority, or is held open for the locked sentient, is a successor and the lock reaches it. Being in the same trade or hiring former colleagues is not enough.*
 
-This test applies wherever a lock, or a gate or limit on a lock, speaks of a successor, including the gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*) and the special locks in [§4.5 Special Locks](#45-special-locks). The party that says an Operating Party is a successor must show it.
+This test applies wherever a lock, or an authority gate or limit on a lock, speaks of a successor, including the authority gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*) and the special locks in [§4.5 Special Locks](#45-special-locks). The party that says an Operating Party is a successor must show it.
 
 <a id="what-counts-as-a-successor"></a>
 - **What counts as a successor:** an Operating Party shown on verified facts to meet at least one of these. For a lock on the Operating Party itself, only the first applies.

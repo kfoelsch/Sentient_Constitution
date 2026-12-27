@@ -1873,4 +1873,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Two thousand six hundred and eighty-eighth move (Draft Subcore 18-E administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
+**Two thousand six hundred and eighty-ninth move (Tier 2 gate_qualified baseline cleared: 100 → 0, custodian, asked in session, 2026-12-27, no change of meaning).** Qualified all 100 bare "gate" references across 40 core, subcore, definition, and implementation files (naming authority gates, phase gates, go-live gates, certification gates, competency gates, verified-input gates, filing-integrity gates, sign-off gates, binding-effect gates, formation/operational gates, and replacing verb-form `that gate(s)` with `gating`/`controlling`). Resolved the two touched-line ripples (`core_05.000` §4.1 and `subcore_12.010` §3.9), shrinking `reference_density` (472 → 471) and `structure_density` (1723 → 1722), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
 **Next file:** [README.md](README.md)

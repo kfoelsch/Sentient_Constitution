@@ -134,7 +134,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 
 These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
+- **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
 - **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.

@@ -54,7 +54,7 @@ Subcore 8-D is the constitutional owner of these parts of system alignment certi
 
 <br>
 
-*In plain terms: once a system has been evaluated, independent forums review the result in a set order and publish an outcome. This file says how the forums work and what outcomes they can reach, including the gate before go-live.*
+*In plain terms: once a system has been evaluated, independent forums review the result in a set order and publish an outcome. This file says how the forums work and what outcomes they can reach, including the go-live gate before go-live.*
 
 **Purpose:** Subcore 8-D states two things:
 
@@ -97,7 +97,7 @@ The standing bridge is **Subcore 8-F section 6**.
 
 *In plain terms: an evaluation is only trustworthy if someone independent reviews it and the result is published. This file exists so that no system certifies itself.*
 
-Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the system's own operator would invite the outcome the operator wants. This file sends the result to independent forums, in a fixed order, with a published outcome and a gate before a high-impact system goes live. Affected sentients can see the decision and challenge it. That is what turns an evaluation into something others can rely on.
+Subcore 8-B sets how a system is evaluated. An evaluation run or chosen by the system's own operator would invite the outcome the operator wants. This file sends the result to independent forums, in a fixed order, with a published outcome and a go-live gate before a high-impact system goes live. Affected sentients can see the decision and challenge it. That is what turns an evaluation into something others can rely on.
 
 **Grounded in:**
 
@@ -193,7 +193,7 @@ Expiration ends a certification by the clock. It needs no forum act, but it is s
 Under the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
 
 - the supervisory sequence puts **oversight** and **accountability** into practice across forum families; and
-- the contestability chain puts **participation** and **timeliness** into practice, so affected sentients can challenge a certification before their reliance becomes irreversible on systems that gate survival essentials, education, or safety.
+- the contestability chain puts **participation** and **timeliness** into practice, so affected sentients can challenge a certification before their reliance becomes irreversible on systems gating survival essentials, education, or safety.
 
 Detailed forum process stays with the **Forums and jurisdiction** owner layer ([Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)). Operational detail is in the implementation text listed for this section, as the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) and the [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation) route it.
 

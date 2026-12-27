@@ -403,9 +403,9 @@ This file is the constitutional owner of definitions on **system certification**
 <a id="go-live-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - going live, as a pilot or in full deployment, before the gate in [Subcore 8-D §4.1 Go-Live Gate](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) is satisfied;
+    - going live, as a pilot or in full deployment, before the go-live gate in [Subcore 8-D §4.1 Go-Live Gate](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) is satisfied;
     - relabeling live operation as a beta, trial, preview, or test so that it appears not to be a go-live;
-    - releasing a system in increments, each below the point of material effect or reliance, so that the whole escapes the gate; or
+    - releasing a system in increments, each below the point of material effect or reliance, so that the whole escapes the go-live gate; or
     - treating a material expansion as a continuation of an earlier go-live, or setting the go-live date after the fact.
 
 ---
@@ -704,7 +704,7 @@ This file is the constitutional owner of definitions on **system certification**
   - wherever certification, conditional certification, validation, recertification, continued reliance, deployment, or material fulfillment of or release from certification conditions is at issue;
   - wherever a material-impact [System Classification Record](system_certification.md#defc-s83-system-classification-record) is required under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*); and
   - wherever a material-impact [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) is required under Subcore 4-A (*Data Types*).
-- **Scope:** where joint invocation is met, this is the Continuity home for the Chapter Eight gate that checks whether a [System](systems_institutions_charters.md#defc-s98-system) is constitutionally aligned before sentients rely on it at scale. The gate incorporates:
+- **Scope:** where joint invocation is met, this is the Continuity home for the Chapter Eight gate that checks whether a [System](systems_institutions_charters.md#defc-s98-system) is constitutionally aligned before sentients rely on it at scale. The certification gate incorporates:
   - the CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) [System Classification Record](system_certification.md#defc-s83-system-classification-record); and
   - the Subcore 4-A (*Data Types*) [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) when SAC runs.
   Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](transparency_and_audit.md#defo11-auditability) remain).

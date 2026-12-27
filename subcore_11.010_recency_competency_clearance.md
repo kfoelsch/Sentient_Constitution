@@ -46,7 +46,7 @@ Subcore 11-A is the constitutional owner of the **detail of contribution consequ
 
 *In plain terms: if each adopter set its own decay rate or its own bar rules, good work would count for more in one place than another, and gatekeepers would pick the rules that suit them.*
 
-How fast contribution fades and how a bar is set decide who can reach a role. An adopter free to choose a faster decay, to demand formal credentials that informal workers cannot get, or to bundle clearances together could shut sentients out while keeping Chapter Eleven's words. One formula and one set of bar rules, shared by every adopter, mean a sentient's verified work counts the same everywhere, and anyone can see when a bar has become a gate.
+How fast contribution fades and how a bar is set decide who can reach a role. An adopter free to choose a faster decay, to demand formal credentials that informal workers cannot get, or to bundle clearances together could shut sentients out while keeping Chapter Eleven's words. One formula and one set of bar rules, shared by every adopter, mean a sentient's verified work counts the same everywhere, and anyone can see when a bar has become an exclusionary gate.
 
 **Grounded in:**
 

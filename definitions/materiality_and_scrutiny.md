@@ -368,7 +368,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
 - Distinguish:
   - **who it is:** an Operating Party is whoever the Domain-Specific Materiality tests are applied to, before it is known whether it is a System, an Institution, or a smaller group;
   - **wider than a Chartered Party:** it is wider than a System or an Institution, and wider than a [Chartered Party](systems_institutions_charters.md#defc-s93-chartered-party). Every Chartered Party is an Operating Party, but a Class P Operating Party that has not published a System Charter or Institutional Charter is not a Chartered Party;
-  - **where the rules live:** the test, the rule for counting related parties together, and the challenge route live in [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry. Naming an Operating Party adds no duty, no class, and no gate.
+  - **where the rules live:** the test, the rule for counting related parties together, and the challenge route live in [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry. Naming an Operating Party adds no duty, no class, and no formation gate.
 
 </details>
 

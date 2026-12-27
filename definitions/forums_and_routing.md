@@ -283,7 +283,7 @@ See **Anti-Segmentation Principle**.
     - **Rule:** Maintain the case file and its required contents for a forum dispute.
     - **Not a defense:** An informal summary alone does not establish the Forum Case Record.
   - It records forum supervision during the dispute; it is **not** a [Standing Record](standing.md#defa312-standing-record).
-  - What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one gate through which a forum decision may enter a Standing Record are stated once, in [Chapter Fifteen §5.3 Kinds of Records](../core_15.000_forum.md#53-kinds-of-records). Chapter Three pointer; canonical mechanics: [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
+  - What does not change standing (filing, routing, intake notes, temporary orders, allegations, settlement talk) and the one verified-input gate through which a forum decision may enter a Standing Record are stated once, in [Chapter Fifteen §5.3 Kinds of Records](../core_15.000_forum.md#53-kinds-of-records). Chapter Three pointer; canonical mechanics: [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](../core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests).
   - **Out of scope:**
     - [Standing Record](standing.md#defa312-standing-record);
     - [Standing Effect](standing.md#defa310-standing-effect);

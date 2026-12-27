@@ -85,7 +85,7 @@ A case reaches a forum in one of four ways. The intake triage body records the i
 | **Direct case** (a [Direct Case](definitions/forums_and_routing.md#defa23-direct-case)) | A dispute that does not contest a Certification Record, a Standing Record, or an Adoption Transition Record: sentient-to-sentient, community, institutional, integrity, ecological, or constitutional claims. | Filing with the forum, after the ordinary participation path under [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) where one applies. | Primary stakes, under the default venue table in [Subcore 15-A — §5 Default Venue Table](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table). |
 | **Certification contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to a System or Institutional Certification Record or one of its certification findings. | The Certification Record's published challenge path, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The four challenge paths, under **section 5**. |
 | **Standing-Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to a contribution Standing Record or violation Standing Record. | Logged on the Standing Record and set *under challenge* by its custodian, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The real issue in the challenge, under **section 6**. |
-| **Adoption Transition Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to an adopter's [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record): a gate decision, an enforcement-readiness declaration, a ledger entry, interim authority, or a provisional entry. | The challenge route the adopter publishes with the Adoption Transition Record, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The real issue in the challenge, under **section 7**. |
+| **Adoption Transition Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to an adopter's [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record): a phase-gate decision, an enforcement-readiness declaration, a ledger entry, interim authority, or a provisional entry. | The challenge route the adopter publishes with the Adoption Transition Record, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The real issue in the challenge, under **section 7**. |
 
 <a id="4-seats-in-a-forum-case"></a>
 ### 4. Seats in a Forum Case
@@ -115,7 +115,7 @@ Who holds each seat depends on the intake:
 
 A review case has two layers of seats:
 
-- For the earlier act (the certification, the opening of the Standing Record, or the gate decision or declaration on the Adoption Transition Record), the forum with jurisdiction fills the Contest Seat.
+- For the earlier act (the certification, the opening of the Standing Record, or the phase-gate decision or declaration on the Adoption Transition Record), the forum with jurisdiction fills the Contest Seat.
 - For the review itself, the forum case is a new act with its own four seats.
 - Whoever held the verify-or-authorize seat or the Record Seat on the earlier act is a respondent or witness in the review. That office holds no seat on the review.
 - The forum, panel, or office that made the contested finding, decision, or declaration never hears the contest of it. A challenge to a component finding goes to a forum that did not make it, and [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*) says when the review must leave the family.
@@ -245,7 +245,7 @@ A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#d
 A contest of an [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The adopter keeps and publishes the Adoption Transition Record under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), and this section does not change that duty. An affected sentient, institution, community, or oversight body may contest:
 
 - **Gates and readiness:**
-  - a gate decision, its criteria, or the evidence it rested on;
+  - a phase-gate decision, its criteria, or the evidence it rested on;
   - an enforcement-readiness declaration, as premature or as withheld;
 - **Ledger and interim authority:**
   - a ledger entry that cannot be independently verified, or a gap presented as closed without verified ledger data;
@@ -271,13 +271,13 @@ The forum's job is to review the contested decision or entry and the way it is b
 - **Settle the entry:**
   - confirm it;
   - require correction or a new entry;
-  - order a gate reopened or a declaration issued;
+  - order a phase gate reopened or a declaration issued;
 - **Limit or send on:**
   - limit reliance on it;
   - send an underlying issue to the right forum; or
   - send a constitutional question for ruling.
 
-The forum must **not** set the plan, its gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
+The forum must **not** set the plan, its phase-gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
 
 **Adoption Charter entries:** A contest of an entry in an adopter's [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter), such as its record custodian, its gatekeeper-check contact, or its forum authority assignment, follows this section in the same way, including who hears it and what the forum may and may not do. A contest of a level of trust the adopter extends is not heard under this section; [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) governs it.
 

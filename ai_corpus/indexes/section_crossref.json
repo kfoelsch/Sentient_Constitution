@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-27T06:02:36+00:00",
+  "generated_at": "2026-12-27T06:07:36+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -2245,7 +2245,7 @@
     [167,"#1110-use-in-gates-reauthorization-and-re-baselining","11.10 Use in Gates, Reauthorization, and Re-Baselining"],
     [167,"#118-status-and-consequences","11.8 Status and Consequences"],
     [167,"#2-why-an-adoption-transition-runs-as-five-parallel-pushes","2. Why an Adoption Transition Runs as Five Parallel Pushes"],
-    [167,"#3-overview-the-five-pushes-and-the-gate-loop","3. Overview: The Five Pushes and the Gate Loop"],
+    [167,"#3-overview-the-five-pushes-and-the-phase-gate-loop","3. Overview: The Five Pushes and the Phase-Gate Loop"],
     [167,"#4-push-1-map-the-legacy-landscape","4. Push 1: Map the Legacy Landscape"],
     [167,"#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles","5. Push 2: Map and Bridge Qualifications onto Constitutional Roles"],
     [167,"#6-push-3-build-constitutional-public-institutions","6. Push 3: Build Constitutional Public Institutions"],

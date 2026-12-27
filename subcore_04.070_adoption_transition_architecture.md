@@ -58,7 +58,7 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
 
 **Subcore scope:** This Subcore covers:
 
-- **How the pushes fit together and scale:** [§3 Overview](#3-overview-the-five-pushes-and-the-gate-loop): how the five pushes connect, and how they scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor;
+- **How the pushes fit together and scale:** [§3 Overview](#3-overview-the-five-pushes-and-the-phase-gate-loop): how the five pushes connect, and how they scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor;
 - **Groundwork:**
   - [§4 Push 1: Map the Legacy Landscape](#4-push-1-map-the-legacy-landscape): the shared map of what already exists;
   - [§5 Push 2: Map and Bridge Qualifications onto Constitutional Roles](#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles): the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture;
@@ -108,8 +108,8 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
   - [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*);
   - [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its subarticles.
 
-<a id="3-overview-the-five-pushes-and-the-gate-loop"></a>
-### 3. Overview: The Five Pushes and the Gate Loop
+<a id="3-overview-the-five-pushes-and-the-phase-gate-loop"></a>
+### 3. Overview: The Five Pushes and the Phase-Gate Loop
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -121,7 +121,7 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 
 <br>
 
-*In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopter actually has, checks progress through verified gates, uses lawful off-ramps if a gate stalls, and ends when the Adoption Charter takes over.*
+*In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopter actually has, checks progress through verified phase gates, uses lawful off-ramps if a phase gate stalls, and ends when the Adoption Charter takes over.*
 
 The arrows show what each push depends on. They do not mean that one push finishes before the next begins: all five run in parallel. Circle A marks where the off-ramp returns to Push 1.
 
@@ -361,7 +361,7 @@ Running alongside all five pushes, the adopter must build and verify practical u
 
 <br>
 
-*In plain terms: the five pushes do not run forever. Every phase is checked at a public gate backed by verified ledger data; if something stalls, the plan uses a lawful off-ramp instead of pretending all is well; and when the final gate passes, the Adoption Charter takes over and the transition ends.*
+*In plain terms: the five pushes do not run forever. Every phase is checked at a public gate backed by verified ledger data; if something stalls, the plan uses a lawful off-ramp instead of pretending all is well; and when the final phase gate passes, the Adoption Charter takes over and the transition ends.*
 
 The five pushes converge at verified phase gates and close only when steady-state constitutional operation takes over:
 

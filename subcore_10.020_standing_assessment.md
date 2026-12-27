@@ -83,7 +83,7 @@ Subcore 10-B is the constitutional owner of **the verified factual record (Quest
   - Subcore 10-F decides what follows (Question 3).
   - Review is limited to the anti-constitutional-misconduct designation in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) for qualifying Violation Axis slot 7 to 9 findings.
 - **Inputs and seats:**
-  - Certification outcomes reach it only as verified inputs, through the gate in [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its institutional counterpart, [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
+  - Certification outcomes reach it only as verified inputs, through the verified-input gate in [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its institutional counterpart, [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)'s four-seat rule is applied to Standing Records in **section 7**.
 
 **Scope:** This file runs from [§3 The Three Questions](#3-the-three-questions) through [§8 Handling a Standing Record](#8-handling-a-standing-record). It covers:
@@ -377,7 +377,7 @@ Dissent or peaceful protest — including [protected nonviolent civil disobedien
 
 #### 4.5 Verified-Input Gate
 
-The gate works as follows:
+The verified-input gate works as follows:
 
 - Any decision that affects standing, trust, role, recognition, or eligibility for recognition may use only verified inputs from the relevant **contribution Standing Records** or **violation Standing Records**.
 - Allegations, unadjudicated claims, provisional routing tags, intake-only narratives, and other dispute-phase material do not supply contribution nature or violation nature for standing by themselves.
@@ -458,7 +458,7 @@ This boundary does **not** reduce challenge, remedy, interim relief, or procedur
   - [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*); or
   - related justice articles.
 
-It requires that verified forum findings enter standing through the same gate as other verified inputs — not around it.
+It requires that verified forum findings enter standing through the same verified-input gate as other verified inputs — not around it.
 
 <a id="5-question-1-event-type-guide--what-kind-of-help-or-harm-occurred"></a>
 
@@ -1144,7 +1144,7 @@ A filing lodged at the wrong registrar is forwarded and keeps its lodging date. 
 
 **Safeguards:**
 - **A receipt is not an endorsement:** The registrar's check is administrative. A forum hearing a dispute about a filing is not bound by it.
-- **No gate:** A registrar's delay, error, or refusal never stops a Chartered Party from forming, publishing, or operating, and it never extends the wait for new material authority under **Article XIII-C** (*Recertification for New Material Authority*). It is a defect to log and correct, and the Chartered Party may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
+- **No operational gate:** A registrar's delay, error, or refusal never stops a Chartered Party from forming, publishing, or operating, and it never extends the wait for new material authority under **Article XIII-C** (*Recertification for New Material Authority*). It is a defect to log and correct, and the Chartered Party may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
 - **No steering:** A registrar may not use funding, fees, or sorting to push Chartered Parties toward a favored forum or away from lodging.
 - **No self-judging:** Staff of the registrar who received a filing do not sit on a merits panel hearing a dispute about it (**CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*)).
 
@@ -1183,7 +1183,7 @@ This subsection implements, and must not narrow, [Chapter Sixteen §3.5 Integrit
 **Safeguards:**
 - **A receipt is not an endorsement:** The registrar's check is administrative. A forum is not bound by it.
 - **No shelving:** The registrar enters a received result in the register within seven days of receipt. It may not hold back, delay, or bury a result. An auditor's report that access was refused or the audit was obstructed is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing).
-- **No gate:** A registrar's delay, error, or refusal never stops the audited party from operating, and a missing or late audit is a defect to log and correct. The audited party or the auditor may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
+- **No operational gate:** A registrar's delay, error, or refusal never stops the audited party from operating, and a missing or late audit is a defect to log and correct. The audited party or the auditor may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
 - **No steering:** The registrar may not use funding, fees, or sorting to push audited parties toward a favored auditor or forum.
 - **No self-judging:** Staff of the registrar who received a result do not sit on a merits panel hearing a dispute about the audited party's finances or resources (**CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*)).
 
@@ -1230,7 +1230,7 @@ This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custod
 **Safeguards:**
 - **Outside the line:** The Chartered Party cannot choose, appoint, or fund it through a channel the Chartered Party controls, and it cannot change its authority.
 - **Not an endorsement:** Verifying a Standing Record says nothing about whether the System Charter or Institutional Charter is sound.
-- **No gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Article XIII-C** (*Recertification for New Material Authority*). It is a defect to log and correct, and the Chartered Party, the subject, or a claimant may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
+- **No operational gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Article XIII-C** (*Recertification for New Material Authority*). It is a defect to log and correct, and the Chartered Party, the subject, or a claimant may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
 - **No steering:** It may not use funding, fees, or sorting to push records toward a favored forum.
 - **No self-judging:** Staff who verified a Standing Record do not sit on a merits panel hearing a dispute about it (**CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*)).
 - **Oversight:** Integrity or independent assurance bodies under [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) monitor it for capture and delay.
@@ -1286,7 +1286,7 @@ This subsection implements, and must not narrow, [Subcore 10-B §7 Record Custod
 **Safeguards:**
 - **Outside the line:** The Chartered Party cannot choose, appoint, or fund it through a channel the Chartered Party controls, and it cannot change its authority. <!-- structure-density: keep -->
 - **Not an endorsement:** Holding a Standing Record says nothing about whether the System Charter or Institutional Charter is sound.
-- **No gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Article XIII-C** (*Recertification for New Material Authority*). It is a defect to log and correct, and the Chartered Party, the subject, or a claimant may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
+- **No operational gate:** Its delay, error, or refusal never stops a Chartered Party from operating, and it never extends the wait for new material authority under **Article XIII-C** (*Recertification for New Material Authority*). It is a defect to log and correct, and the Chartered Party, the subject, or a claimant may contest it on the route in **CF-15.415 §4** (*Intake Triage Body*).
 - **No steering:** It may not use funding, fees, or sorting to push records toward a favored forum.
 - **No self-judging:** Staff who held a Standing Record do not sit on a merits panel hearing a dispute about it (**CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*)).
 - **Oversight:** Integrity or independent assurance bodies under [Subcore 6-A §8 Investigation Roles and Required Separations](subcore_06.010_constitutional_lanes.md#8-investigation-roles-and-required-separations) monitor it for capture and delay.

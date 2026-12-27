@@ -157,7 +157,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. the Adoption Transition runs on a published, phased plan whose gates open on published gate criteria met on verified evidence, and not on elapsed time, convenience, or pressure;
+    1. the Adoption Transition runs on a published, phased plan whose phase gates open on published phase-gate criteria met on verified evidence, and not on elapsed time, convenience, or pressure;
     2. restraint duties were honored from the day the adopting document took effect, and each delivery duty not yet enforceable was treated as an attainment gap measured against a published starting measure and closed on a dated path, and not as a waiver; and
     3. interim authority shrank over time, and was extended only by reauthorization or re-baselining on published reasons.
 <a id="adoption-transition-c"></a>
@@ -240,12 +240,12 @@ This file is the constitutional owner of definitions on **adoption and transitio
 <a id="adoption-transition-record-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - presenting provisional entries as settled, or letting them run on after the final gate without a published Adoption Charter;
+    - presenting provisional entries as settled, or letting them run on after the final phase gate without a published Adoption Charter;
     - using the Adoption Transition Record to postpone a duty that already binds, or to treat an open attainment gap as a defense to violation of a restraint duty; or
     - closing the Adoption Transition Record without the hand-over, so that no published document names the custodian and contact.
   - **Secondary failure:**
     - The Adoption Transition Record is out of date.
-    - A gate passes with no evidence recorded.
+    - A phase gate passes with no evidence recorded.
     - A ledger entry has no starting measure or dated path.
     - Provisional entries outlast their stated period.
   - **Tertiary failure:** archiving the Adoption Transition Record in a way that erases or hides the history of the transition.

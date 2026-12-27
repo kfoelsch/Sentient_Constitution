@@ -124,7 +124,7 @@ An assembly decides taxes and spending, and that does not change. Without an ind
 
 The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
+- **Competency gate:** this competency gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
 - **Named parties:** every firm that advises taxpayers on tax.
 - **No tax advice:** no decision-maker or senior staff member may advise taxpayers on tax, while serving or during the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **No pay by results:** Subcore 17-A §5.1 *Never Allowed* (*Pay collectors by results*) applies to every decision-maker, staff member, contractor, and system of the office.

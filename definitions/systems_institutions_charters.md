@@ -320,7 +320,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
   - [Governance](governance_architecture.md#defa-s43-governance), and
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
-- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both. It adds no duty, no class, and no gate. Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry.
+- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both. It adds no duty, no class, and no formation gate. Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry.
 
 </details>
 

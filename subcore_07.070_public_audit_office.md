@@ -123,7 +123,7 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
 
 The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
+- **Competency gate:** this competency gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
 - **No trading in what it audits:** the office sees results before the public does, so all of [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies to it. That section bars holdings only for decision-makers and senior staff. Here the bar is wider:
   - **The bar:**
     - **Who:** every decision-maker, staff member, and contractor of the office, whatever their role.

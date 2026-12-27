@@ -372,7 +372,7 @@ flowchart TB
   - **An outstanding lock** ([§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient)) attaches to a named sentient in one office that controls the Chartered Party, and to that sentient forming its successor.
   - **An Interim Hold** ([§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts)) attaches only to one named sentient in one office that controls the Chartered Party.
   - **A lock on the Operating Party itself** ([§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself)) attaches to a Chartered Party that is itself under a lock, including one that a forum has dissolved.
-- **The fourth is not a gate:** It is a practice license or clearance ([§4.5 Fourth Limit: A Practice License or Clearance](#45-fourth-limit-a-practice-license-or-clearance)).
+- **The fourth is not an authority gate:** It is a practice license or clearance ([§4.5 Fourth Limit: A Practice License or Clearance](#45-fourth-limit-a-practice-license-or-clearance)).
 - **The fifth is not a gate on forming:** It is a wait for new material authority ([§4.6 Fifth Limit: A Wait for New Material Authority](#46-fifth-limit-a-wait-for-new-material-authority)).
 
 <a id="41-the-right-to-form"></a>
@@ -380,12 +380,18 @@ flowchart TB
 
 Anyone may form a new system, institution, or business. That right is set out in [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). This chapter adds the duty that comes next. Once what an Operating Party does is material to others in any one of the nine areas of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), it must say in public, ahead of time, what it claims authority to do ([§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required)). Adopting a System Charter or Institutional Charter must not be read to narrow that right, or any Rights Floor protection.
 
-**Who the right to form does not cover.** Apart from the three gates in [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient), [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts), and [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself), **Article XIII-B** (*Institutional Formation and Business Creation*) does not protect:
+**Who the right to form does not cover.** Apart from these three authority gates:
+
+- [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient);
+- [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts); and
+- [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself),
+
+**Article XIII-B** (*Institutional Formation and Business Creation*) does not protect:
 
 - an Operating Party designed to break a Constitutional Constraint, to undermine Safety or Truth, or to concentrate power in ways [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) rules out; or
 - an Operating Party formed or run by a founder who is not authentically aligned with its stated purpose, as shown by verified conduct, control, and rewards, or who means to mislead others about its purpose, control, or interests, or to harm others.
 
-Forums decide these cases under that Article, and the only consequences are the three gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*): the outstanding-lock gate, the Interim Hold, and a lock on the Operating Party itself. A failed formation check is one piece of evidence the forum weighs, which means the formation check alone does not decide the case.
+Forums decide these cases under that Article, and the only consequences are the three authority gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*): the outstanding-lock gate, the Interim Hold, and a lock on the Operating Party itself. A failed formation check is one piece of evidence the forum weighs, which means the formation check alone does not decide the case.
 
 <a id="42-first-limit-an-outstanding-lock-on-a-sentient"></a>
 #### 4.2 First Limit: An Outstanding Lock on a Sentient
@@ -404,12 +410,12 @@ This limit applies when a forum with jurisdiction has ordered an [Interim Hold](
 <a id="44-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 4.4 Third Limit: A Lock on the Operating Party Itself
 
-A lock can sit on an Operating Party and not only on a sentient. The gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. A [Risk Authority Standing Lock](core_12.000_violation_consequences.md#459-risk-authority-standing-lock) also does this, for an Operating Party that mishandled a material risk to others: it reduces the risky activity and bars its expansion, and it does not dissolve the Operating Party. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.020_rights_part_c.md#what-counts-as-a-successor).
+A lock can sit on an Operating Party and not only on a sentient. The lock gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. A [Risk Authority Standing Lock](core_12.000_violation_consequences.md#459-risk-authority-standing-lock) also does this, for an Operating Party that mishandled a material risk to others: it reduces the risky activity and bars its expansion, and it does not dissolve the Operating Party. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.020_rights_part_c.md#what-counts-as-a-successor).
 
-- A lock set by a final anti-constitutional-misconduct designation (ACMD): the [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does this where the final ACMD names an institution, successor entity, or controlled entity. The gate then bars what the lock's gated pathway names, in the Chartered Party and in its successors, controlled entities, and nominee- or shell-held entities.
+- A lock set by a final anti-constitutional-misconduct designation (ACMD): the [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does this where the final ACMD names an institution, successor entity, or controlled entity. The lock gate then bars what the lock's gated pathway names, in the Chartered Party and in its successors, controlled entities, and nominee- or shell-held entities.
 - A dissolved Chartered Party: a final dissolution order under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) sets a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks). The dissolved Chartered Party, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them may not be re-formed, revived, or run under any name or form while it stands. Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)), the lock is permanent: time, a resolved cause, or a change of holders does not lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that its violation finding was wrong. Otherwise it ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion. It bars no sentient from forming a different Operating Party.
 
-None of the three gates stops a new Operating Party from publishing its System Charter or Institutional Charter or getting to work, and none stops one from forming, except that a sentient under an outstanding lock may not form a successor. The only party they stop is one that is itself under a lock, such as a dissolved Chartered Party trying to come back. The three gates are applied at the formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)).
+None of the three authority gates stops a new Operating Party from publishing its System Charter or Institutional Charter or getting to work, and none stops one from forming, except that a sentient under an outstanding lock may not form a successor. The only party they stop is one that is itself under a lock, such as a dissolved Chartered Party trying to come back. The three authority gates are applied at the formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)).
 
 <a id="45-fourth-limit-a-practice-license-or-clearance"></a>
 #### 4.5 Fourth Limit: A Practice License or Clearance
@@ -958,7 +964,7 @@ A failed or late formation check is a defect to log and correct. On its own it i
 
 - **No block from the failure itself:** An Operating Party that is not under a lock can still form, publish its System Charter or Institutional Charter, and keep operating. An Operating Party that is under a lock, such as a dissolved Chartered Party that comes back, is stopped by the lock and not by the failed formation check ([§8.5 When a Dissolved Chartered Party Returns](#85-when-a-dissolved-chartered-party-returns)).
 - **Certification:** It enters the Chartered Party's next certification as a finding.
-- **No gate comes from the failure itself:** The formation check applies the three gates, and a failure does not create one. The gates come only from:
+- **No authority gate comes from the failure itself:** The formation check applies the three authority gates, and a failure does not create one. Those authority gates come only from:
   - [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient);
   - [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts), which only a forum can order as an Interim Hold; or
   - [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself).

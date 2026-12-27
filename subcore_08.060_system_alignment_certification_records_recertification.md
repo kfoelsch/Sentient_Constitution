@@ -650,7 +650,7 @@ Direct access to a forum path remains available when delay would materially enda
   - **What passes and when:**
     - [§6.1](#61-what-a-system-certification-record-can-pass-on-to-standing) (*what a System Certification Record can pass on to standing*);
     - [§6.2](#62-every-certification-outcome) (*every certification outcome*);
-  - **The gate:**
+  - **The verified-input gate:**
     - [§6.3](#63-verified-input-gate) (*verified-input gate*);
   - **Standing Records:**
     - [§6.4](#64-contribution-standing-record) (*contribution Standing Record*); and

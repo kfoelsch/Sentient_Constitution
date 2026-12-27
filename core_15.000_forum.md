@@ -526,7 +526,7 @@ A forum works with four kinds of record, and none of them by itself changes anyo
   - final findings in that case.
 - A **System or Institutional Certification Record** states a certification outcome and its limits on reliance. It is kept under [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) and [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
 - A **Standing Record** is a Chapter Ten **contribution Standing Record** or **violation Standing Record**, as required by [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#4-question-1--what-happened) (see [Standing Record](definitions/standing.md#defa312-standing-record)).
-- An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
+- An **Adoption Transition Record** is an adopter's published, running record of its Adoption Transition: its phase gates, Rights-Floor ledger, and interim authority. The adopter keeps it under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*). A forum reviews it only on a contest under **section 5.6**; the forum does not keep it.
 
 These two rules keep the kinds of record apart:
 
@@ -586,9 +586,9 @@ A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#d
 
 A contest of an [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The full rules are in [Subcore 15-B §7 Adoption Transition Record Contests](subcore_15.020_forum_case_seats_contest_routing.md#7-adoption-transition-record-contests). Their guarantees are:
 
-- **What may be contested:** an affected sentient, institution, community, or oversight body may contest a gate decision, an enforcement-readiness declaration, an unverifiable ledger entry, interim authority beyond its limits, or a provisional entry presented as settled.
+- **What may be contested:** an affected sentient, institution, community, or oversight body may contest a phase-gate decision, an enforcement-readiness declaration, an unverifiable ledger entry, interim authority beyond its limits, or a provisional entry presented as settled.
 - **Independent hearing:** no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision holds a seat on the review.
-- **What the forum may and may not do:** it may confirm, correct, reopen a gate, order a declaration, limit reliance, refer, or send a question for ruling. It may not set the plan, its gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition.
+- **What the forum may and may not do:** it may confirm, correct, reopen a phase gate, order a declaration, limit reliance, refer, or send a question for ruling. It may not set the plan, its phase-gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition.
 - **Restraint continues:** a pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows run from receipt.
 - **Adoption Charter entries:** a contest of an entry in an adopter's Adoption Charter follows the same rules; a contest of a level of trust is governed by [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust).
 
