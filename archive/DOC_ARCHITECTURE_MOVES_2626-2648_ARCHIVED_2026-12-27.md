@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2647
+# Archived doc_architecture move history: moves 2626–2648
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -41,3 +41,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and forty-sixth move (Subcore 7 Named parties, symmetric Works-with links, and consistency tracker update, custodian, asked in session, 2026-12-26, changes meaning).** Added standardized **Named parties** entries under Chapter Seven §3.1 to the ten Subcore 7 offices that omitted them (`7-B`, `7-D`, `7-E`, `7-F`, `7-G`, `7-I`, `7-M`, `7-N`, `7-W`, and `7-AA`), symmetrized all `Works with:` links across all thirty-eight offices in [Chapter Seven §7.3 The Offices](../core_07.000_independent_bodies.md#73-the-offices), added Subcores `7-O` through `7-AL` to `project/reviews/subcore_consistency_tracker.md`, and removed the five previously signed-off modified files (`subcore_07.020`, `subcore_07.040`, `subcore_07.050`, `subcore_07.060`, and `subcore_07.140`) from `tools/architecture/custodian_signoff.json`. Committed.
 
 **Two thousand six hundred and forty-seventh move (Draft Subcore 20-F binding collective choice, custodian, asked in session, 2026-12-26).** Drafted all seven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and forty-eighth move (Draft Subcore 20-G public function handover, custodian, asked in session, 2026-12-26).** Drafted all fifteen headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.

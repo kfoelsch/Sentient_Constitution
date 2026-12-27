@@ -60,11 +60,13 @@ Subcore 7-W is the constitutional owner of the **independent review of how every
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every use or threat of force by an exceptional-powers body is reviewed, and every death or serious injury it causes or that happens in its custody is investigated by an office it does not control;
-- any sentient may complain about abuse of force, detention, or covert power, free and safely, and gets a reasoned answer;
-- the family of a sentient who died is told, supported, and kept informed;
-- findings are published with privacy protections, and recurring failures go to root-cause analysis; and
-- the office decides no case, imposes no sanction, and directs no operation.
+- **Independent review and complaints:**
+  - every use or threat of force by an exceptional-powers body is reviewed, and every death or serious injury it causes or that happens in its custody is investigated by an office it does not control;
+  - any sentient may complain about abuse of force, detention, or covert power, free and safely, and gets a reasoned answer; and
+  - the family of a sentient who died is told, supported, and kept informed;
+- **Public findings and limits:**
+  - findings are published with privacy protections, and recurring failures go to root-cause analysis; and
+  - the office decides no case, imposes no sanction, and directs no operation.
 
 <a id="2-why-the-exceptional-powers-review-office-exists"></a>
 ### 2. Why the Exceptional Powers Review Office Exists
@@ -229,10 +231,21 @@ The office reports its findings on these terms:
 
 *In plain terms: the office works beside the oversight panel, the auditors, the remedy office, and the root-cause office, and small adopters may share one.*
 
-The office works with other bodies as follows:
+The office works with other bodies under the two subsections below.
+
+<a id="71-oversight-and-audit"></a>
+#### 7.1 Oversight and Audit
+
+For panel oversight and financial verification, the office works with these bodies:
 
 - **The oversight panel:** it shares its findings with the Exceptional Powers Oversight Panel of [Subcore 18-F §5 The Oversight Panel](subcore_18.060_exceptional_powers_oversight.md#5-the-oversight-panel), which also oversees the office.
 - **Audit:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits the covered bodies' figures and the office's own.
+
+<a id="72-remedy-lessons-and-shared-offices"></a>
+#### 7.2 Remedy, Lessons, and Shared Offices
+
+For remedies, recurring failures, and shared arrangements, the office works with these bodies:
+
 - **Remedy:** [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office) tracks remedies ordered on the office's findings.
 - **Lessons:** [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) leads the analysis of recurring failures the office refers.
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and it meets the same safeguards for each of them.
@@ -260,7 +273,11 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** the number of reviews, investigations, and complaints by covered body and kind; time to finish each; findings and referrals; and what the forums did with them.
+- **Public trail:**
+  - the number of reviews, investigations, and complaints by covered body and kind;
+  - time to finish each;
+  - findings and referrals; and
+  - what the forums did with them.
 - **Challenge:** a complainant, a family, a covered body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="9-statistical-process-control"></a>
@@ -277,23 +294,37 @@ For this office:
 
 *In plain terms: the office tracks how fast it finishes its work and how its findings fare, and reads the covered bodies' own charts for warning signs.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Time to finish:** time from an event or complaint to a finding, by kind;
 - **Outcomes of findings:** the share of findings a forum upheld, and the share of complaints closed without finding;
 - **Covered bodies' charts:** signals on the charts of Subcore 18-F §13 (*Statistical Process Control*), each of which it reviews; and
 - **Families and complainants:** time to first contact with a family or complainant, and their complaints about the office.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some units or kinds of operation use more force than others, and which training or rules lower it.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Evidence:** evidence lost, altered, or handled outside its chain of custody; and
 - **Access:** access to case files outside an assigned task.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some units or kinds of operation use more force than others, and which training or rules lower it.
 
 ---
 

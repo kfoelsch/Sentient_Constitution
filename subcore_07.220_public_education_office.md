@@ -64,11 +64,13 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- its learning guidance, frameworks, practice materials, and test specifications are free and open for anyone to use, adapt, and share;
-- a sentient learning on its own can sit the same test, to the same standard, and get the same record of competencies as one taught in a class, and no record of competencies says how the sentient learned;
-- testing is free to the learner, open on demand or at short published intervals, and adjusted for disability and for differences in how learners sense, think, or function without lowering what is tested;
-- a learner's results belong to the learner, who decides who sees them, and results are never used against a learner beyond the purpose the learner chose; and
-- the office runs no schools, compels no one, sets no competency bar, and decides no case.
+- **Open guidance and equal testing:**
+  - its learning guidance, frameworks, practice materials, and test specifications are free and open for anyone to use, adapt, and share;
+  - a sentient learning on its own can sit the same test, to the same standard, and get the same record of competencies as one taught in a class, and no record of competencies says how the sentient learned; and
+  - testing is free to the learner, open on demand or at short published intervals, and adjusted for disability and for differences in how learners sense, think, or function without lowering what is tested;
+- **Learner ownership and limits:**
+  - a learner's results belong to the learner, who decides who sees them, and results are never used against a learner beyond the purpose the learner chose; and
+  - the office runs no schools, compels no one, sets no competency bar, and decides no case.
 
 <a id="2-why-the-public-education-office-exists"></a>
 ### 2. Why the Public Education Office Exists
@@ -85,7 +87,9 @@ Subcore 7-V is the constitutional owner of **public learning guidance**, **publi
 
 *In plain terms: what a sentient knows too often counts for less than where it learned it. Free guidance and a fair test that anyone can sit, by any path, let ability show for itself.*
 
-A right to education means little if the guidance is locked behind fees, and if what a sentient learns on its own counts for nothing because no one will test it. Credentials tied to a place of study reward access and prestige as much as ability, and shut out those who learn at work, at home, or at their own pace. Where the bodies that teach also certify, they have reason to lower the bar or to protect their own route. Experience with open curricula, public examinations open to private candidates, and recognition of prior learning shows that one fair test, open to every path and kept apart from those who teach, widens access and keeps standards honest.
+A right to education means little if the guidance is locked behind fees, and if what a sentient learns on its own counts for nothing because no one will test it. Credentials tied to a place of study reward access and prestige as much as ability, and shut out those who learn at work, at home, or at their own pace.
+
+Where the bodies that teach also certify, they have reason to lower the bar or to protect their own route. Experience with open curricula, public examinations open to private candidates, and recognition of prior learning shows that one fair test, open to every path and kept apart from those who teach, widens access and keeps standards honest.
 
 **Grounded in:**
 
@@ -257,11 +261,22 @@ The office keeps each learner's record on these terms:
 
 *In plain terms: the office draws on other offices for evidence and standards, and lends its tests and guidance to those who train and measure.*
 
-The office works with other bodies as follows:
+The office works with other bodies under the two subsections below.
+
+<a id="71-evidence-health-and-standards"></a>
+#### 7.1 Evidence, Health, and Standards
+
+For methods, health frameworks, and accessibility, the office works with these bodies:
 
 - **Evidence on methods:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence for the teaching and testing methods the office relies on.
 - **Mental health:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) supplies the health evidence for the mental-health framework and funds its teaching.
 - **Accessibility:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the accessibility standards its materials and tests meet.
+
+<a id="72-statistics-stewardship-training-and-other-adopters"></a>
+#### 7.2 Statistics, Stewardship, Training, and Other Adopters
+
+For outcome data, long-term skills, public training, and shared testing, the office works with these bodies:
+
 - **Statistics:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes learning-outcome statistics from the office's combined results.
 - **The long term:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may publish its education on the long term through the office's open library, and the office takes account of the skills the Long-Term Outlook says will be needed.
 - **Training for public roles:** [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) may use the office's frameworks and tests in its cross-training where they measure its entry bar.
@@ -290,7 +305,11 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** each framework and its changes; each test specification; each test's review for soundness and bias; pass rates by test, by path, and by accommodation; and the office's costs.
+- **Public trail:**
+  - each framework and its changes;
+  - each test specification, and each test's review for soundness and bias;
+  - pass rates by test, by path, and by accommodation; and
+  - the office's costs.
 - **Review of a result:** a learner may ask for its result to be reviewed, free, and gets a reasoned answer within a published time.
 - **Challenge:** a learner, provider, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), or before a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) where the challenge is to whether a test measures what it claims.
 
@@ -308,23 +327,37 @@ For this office:
 
 *In plain terms: the office tracks how long learners wait for a test, whether its tests treat every path and every group alike, and how fast it reviews contested results.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Waiting time:** time from a request to sit a test to the test, by test and by setting;
 - **Fairness by path:** pass rates of group and self-paced learners of like ability, and of learners with and without accommodations;
 - **Test soundness:** how each test's results track later performance, where that can be measured; and
 - **Result reviews:** time to answer a request to review a result, and the share of results changed on review.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why learners of like ability get different results, and which ways of teaching and testing serve them best.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Test items:** test items seen before a test, or results altered; and
 - **Access:** access to learner records outside an assigned task or the learner's consent.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why learners of like ability get different results, and which ways of teaching and testing serve them best.
 
 ---
 

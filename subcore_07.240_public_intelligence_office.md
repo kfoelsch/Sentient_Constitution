@@ -38,7 +38,7 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
 
 - **The limits:** [Article XXVII](core_04.040_rights_part_e.md#article-xxvii-security-intelligence-covert-power-and-counter-espionage) (*Security, Intelligence, Covert Power, and Counter-Espionage*) sets the limits on intelligence and security work. The office works well inside them: it uses no covert measures.
 - **Oversight:** its protective-security work makes it an exceptional-powers body for that work, and [Subcore 18-F Exceptional Powers Oversight](subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight) applies to it. For its assessments, the oversight panel takes the place of a commanding authority.
-- **Investigations:** suspected espionage is investigated by a body with a counter-espionage function under **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*), never by this office.
+- **Investigations:** suspected espionage is investigated by a body with a counter-espionage function under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*), never by this office.
 
 **Subcore scope:** The office:
 
@@ -62,11 +62,13 @@ Subcore 7-X is the constitutional owner of **open-source intelligence assessment
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- the office collects only from open sources, and uses no covert measure of any kind;
-- it never compiles a profile of one of the adopter's own sentients, or assesses lawful belief, dissent, journalism, or association;
-- its assessments state their sources' kinds, their confidence, and their dissents, and are published except for details whose release would put a sentient or a lawful operation at risk, each with a release date;
-- no one who would like a particular answer can direct or edit what it finds; and
-- vetting standards are public, rest on conduct and real ties rather than birth, heritage, or belief, and can be challenged.
+- **Open sources and no domestic targeting:**
+  - the office collects only from open sources, and uses no covert measure of any kind; and
+  - it never compiles a profile of one of the adopter's own sentients, or assesses lawful belief, dissent, journalism, or association;
+- **Independent assessments and fair vetting:**
+  - its assessments state their sources' kinds, their confidence, and their dissents, and are published except for details whose release would put a sentient or a lawful operation at risk, each with a release date;
+  - no one who would like a particular answer can direct or edit what it finds; and
+  - vetting standards are public, rest on conduct and real ties rather than birth, heritage, or belief, and can be challenged.
 
 <a id="2-why-the-public-intelligence-office-exists"></a>
 ### 2. Why the Public Intelligence Office Exists
@@ -187,10 +189,21 @@ The office publishes on these terms:
 
 *In plain terms: the office helps public bodies keep spies out by setting fair vetting rules and giving security advice. When it suspects spying, it passes the matter on rather than investigating.*
 
-The office's protective-security division works on these terms:
+The office's protective-security division works under the two subsections below.
 
-- **Vetting standards:** it publishes the vetting standards that public bodies apply to roles with access to protected material, resting on conduct, documented ties, and exposure to pressure, as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-C (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*) requires;
-- **Vetting decisions:** where it vets a sentient itself, the sentient is told the outcome and the reasons, as far as safety allows, and may challenge it;
+<a id="51-vetting"></a>
+#### 5.1 Vetting
+
+Vetting standards and decisions follow these rules:
+
+- **Vetting standards:** it publishes the vetting standards that public bodies apply to roles with access to protected material, resting on conduct, documented ties, and exposure to pressure, as [Article XXVII-C](core_04.040_rights_part_e.md#article-xxvii-c-counter-espionage-investigation-thresholds-risk-profiles-and-vetting) (*Counter-Espionage Investigation Thresholds, Risk Profiles, and Vetting*) requires; and
+- **Vetting decisions:** where it vets a sentient itself, the sentient is told the outcome and the reasons, as far as safety allows, and may challenge it.
+
+<a id="52-advice-insider-risk-and-referral"></a>
+#### 5.2 Advice, Insider Risk, and Referral
+
+Protective advice and referrals follow these rules:
+
 - **Security advice:** it advises public bodies on protecting their staff, systems, and premises against espionage, and publishes general advice for anyone to use;
 - **Insider-risk programs:** it sets standards for programs that help bodies notice and reduce insider risk without watching lawful private life; and
 - **Suspicion passed on:** where it learns of facts that may show espionage, it records them and passes them to the body with the counter-espionage function and to the oversight panel, and takes no further step itself.
@@ -215,7 +228,7 @@ The office keeps its work away from the adopter's own sentients:
 - **No profiles:** gathering open information about one of the adopter's own sentients and linking it into a profile is a covert measure. The office may not do it, and no other body may do it through the office;
 - **Protected activity:** the office never assesses lawful belief, dissent, journalism, association, or political activity, wherever it takes place;
 - **Incidental information:** information about one of the adopter's own sentients that the office meets by chance is not kept, searched, or shared, unless it shows an imminent threat to life, in which case it goes at once to the body that can act and is recorded; and
-- **No population analysis:** the office does not run pattern analysis over the adopter's population, under the ban on generalized surveillance in **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-A (*Security, Intelligence, and Covert-Power Limits*).
+- **No population analysis:** the office does not run pattern analysis over the adopter's population, under the ban on generalized surveillance in [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 
 <a id="7-working-with-other-bodies"></a>
 ### 7. Working with Other Bodies
@@ -232,11 +245,22 @@ The office keeps its work away from the adopter's own sentients:
 
 *In plain terms: the office supplies assessments to those who plan defense, foreign policy, and risk, and helps protect public bodies.*
 
-The office works with other bodies as follows:
+The office works with other bodies under the two subsections below.
+
+<a id="71-defense-risk-and-foreign-affairs"></a>
+#### 7.1 Defense, Risk, and Foreign Affairs
+
+For defense readiness, risk tracking, and sentients abroad, the office works with these bodies:
 
 - **Defense:** the defense forces plan their size and readiness against its assessments under [Subcore 18-G §6 Readiness and Procurement](subcore_18.070_defense.md#6-readiness-and-procurement).
 - **Risk:** [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) takes its assessments into the Public Risk Register.
 - **Foreign affairs:** [Subcore 7-O Public Consular and Treaty Office](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) receives its assessments of threats to sentients abroad.
+
+<a id="72-disclosure-review-and-other-adopters"></a>
+#### 7.2 Disclosure, Review, and Other Adopters
+
+For foreign influence, oversight of protective security, and shared offices, the office works with these bodies:
+
 - **Influence:** [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office) receives its assessments of foreign influence campaigns, and shares its register with the office.
 - **Review:** [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews its protective-security work.
 - **Other adopters:** adopters may share one office under [Chapter Seven §3.8 Scaling and Shared Bodies](core_07.000_independent_bodies.md#38-scaling-and-shared-bodies), and may exchange assessments openly.
@@ -264,7 +288,11 @@ These apply in full:
 
 For this office:
 
-- **Public trail:** assessments and their scores; withheld details and their release dates; vetting standards and outcomes by kind; and every recorded request to reach a particular finding.
+- **Public trail:**
+  - assessments and their scores;
+  - withheld details and their release dates;
+  - vetting standards and outcomes by kind; and
+  - every recorded request to reach a particular finding.
 - **Challenge:** a sentient refused clearance, a body, or any sentient affected by the office's acts may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="9-statistical-process-control"></a>
@@ -281,23 +309,37 @@ For this office:
 
 *In plain terms: the office tracks how accurate its assessments prove, how long its secrets last, and whether its vetting treats like cases alike.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Accuracy:** scores of past assessments against what happened;
 - **Secrecy:** withheld details, extensions past their first release date, and time to release;
 - **Vetting:** time to decide, refusal rates by kind of role and by group of applicants, and refusals reversed on challenge; and
 - **Pressure:** recorded requests to reach a particular finding.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why assessments err in the same direction, and which open signs best foretell a conflict.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Leaks:** withheld details released before their date, or by anyone not allowed to release them; and
 - **Access:** access to vetting files or assessment systems outside an assigned task.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why assessments err in the same direction, and which open signs best foretell a conflict.
 
 ---
 
