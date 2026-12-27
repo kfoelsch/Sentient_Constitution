@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 17-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the safeguards for environmental permit markets, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
+
 ---
 
 <a id="1-purpose-role-and-scope"></a>
@@ -29,7 +31,7 @@
 
 *In plain terms: Chapter Seventeen says that only an assembly may set a tax. This file says what a fair, simple tax must look like, which tax designs are good and which are barred, how taxes are collected and enforced, and what anyone who owes tax may rely on.*
 
-**Purpose:** Subcore 17-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the safeguards for environmental permit markets, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
+**Purpose:** Subcore 17-A says how the power to tax is used, so that every tax is fair, readable, and contestable.
 
 **Role:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) states the guarantees: no tax is levied except by an assembly's general rule, and each tier taxes only within its matters under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers). This file says how that power is used. It does not set any adopter's tax bases or rates. Each assembly chooses those, within the rules below.
 

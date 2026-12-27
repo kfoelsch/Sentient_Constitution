@@ -222,7 +222,7 @@ An Institution can receive the same outcomes a System can. [Subcore 8-D §4 Cert
   - fulfillment of certification conditions (the certification conditions have been met); and
   - release from certification conditions (the certification conditions no longer apply, so they are lifted without having been met).
 
-An Institution that holds neither provisional nor full certification is **Not Certified**. The rules for statuses and certification conditions are those of Subcore 8-D §4 Certification Outcomes and [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification). Under them, a certification condition ends, by fulfillment or by release, only after independent verification.
+Without provisional or full certification, an Institution's status is **Not Certified**. The rules for statuses and certification conditions are those of Subcore 8-D §4 Certification Outcomes and [Subcore 8-F §4.3 Provisional and Full Certification](subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification). Under them, a certification condition ends, by fulfillment or by release, only after independent verification.
 
 <a id="41-go-live-for-an-institution"></a>
 
@@ -348,7 +348,7 @@ Two points are specific to an Institution:
      - a failed formation check was not resolved inside the resolution window in [Chapter Five §8 When a Holder Fails the Formation Check](core_05.000_charters.md#8-when-a-holder-fails-the-formation-check) (*Resolution window*).
 
      That forum alone decides any suspension, receivership, structural separation, or dissolution. This file creates none of them.
-   - **To the forum over a named sentient:** Where the certification finding rests on a holder who is not authentic, or on a sentient's use of the Institution to carry out a violation, the lead forum also refers the facts to the forum with jurisdiction over that sentient.
+   - **To the forum over a named sentient:** If the certification finding turns on an unauthentic holder or a sentient using the Institution to commit a violation, the lead forum also refers those facts to the sentient's forum.
    - **To a lock or an Interim Hold:** For a verified finding of violation, the matter goes to the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). If an institutional case meets only the [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) grounds, use the procedure in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). The hold rests on that sentient's authority, never on the Institution.
 6. **Standing:** Only through [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing). This holds for a denial of a first certification too: the findings behind it may supply input under [Subcore 9-F §6.2 Every Certification Outcome](subcore_09.060_institutional_alignment_certification_records_recertification.md#62-every-certification-outcome), on the same terms as any other.
 

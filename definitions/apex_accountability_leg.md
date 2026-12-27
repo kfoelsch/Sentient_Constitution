@@ -45,6 +45,8 @@
 
 <br>
 
+Subcore 3-D is the constitutional owner of the **Accountability head definition** (O/M/A/C), its map of clusters and terms, and the **Accountability measurement family**.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -53,7 +55,7 @@
 
 **Purpose:** Subcore 3-D defines **Accountability**, the Tetrad leg that holds actors answerable, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Accountability head definition (O/M/A/C), its map of clusters and terms, and the Accountability measurement family. The definitions under the leg are in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** The definitions under the leg are in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

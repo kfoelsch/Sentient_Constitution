@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 19-G is the constitutional owner of the **handover line**, the **standing handover agreement**, the **handover package**, and the rules on cost, independence, and return when a public function is handed over.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 <details>
@@ -29,7 +31,7 @@
 
 **Purpose:** Subcore 19-G makes sure that no public function lapses because the institution that holds it cannot carry it out, as [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover) requires.
 
-**Role:** Subcore 19-G is the constitutional owner of the **handover line**, the **standing handover agreement**, the **handover package**, and the rules on cost, independence, and return when a public function is handed over. Where it sits:
+**Role:** Where it sits:
 
 - [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another body at the late body's cost. This file says how that work moves, automatically and without an order.
 - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.

@@ -1279,16 +1279,12 @@
       "snippet": "- **CS-4.345** — owns regression scope, results, known failures, remediations, and accepted residual risk for each recertification cycle (**[CS-4.345 — System l"
     },
     {
+      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::32053619d003",
+      "snippet": "- **Defects** — skipping required regression, relying on outdated results, or leaving known breaks unfixed are certification defects under CS-4.345 (*System lif"
+    },
+    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::4ec6f3e3cc24",
       "snippet": "- class-scaled assurance matches CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) and **[CS-4.345 §7](cs_04.345_design_tes"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::602be54cbc46",
-      "snippet": "Certification under **[Subcore 8-B §3 System Class Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation)** check"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::7d3105088ce3",
-      "snippet": "- **When:** No later than the audit midpoint of the class's certification interval, with early timing governed by the audit advance allowance ([Chapter Sixteen "
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::840cda5acc2f",
@@ -1299,16 +1295,8 @@
       "snippet": "- **Why:** so class findings that feed System Alignment Certification stay challengeable under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) a"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::a9d5cb93cbf6",
-      "snippet": "Those roles surround the System Classification Record; they are **not** extra fields inside it, and they do **not** replace forum-supervised SAC or the SCR fiel"
-    },
-    {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::b1b61e5e2737",
       "snippet": "Dual-axis contents, functional determination, transparency baseline, and ambiguity defaults are owned in [§1 Purpose and Scope](#cs-8305-1-purpose-role-and-scop"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::b88a8b450069",
-      "snippet": "**CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) is how systems get a class from what they actually do and what ca"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c5cfb194f053",
@@ -1317,14 +1305,6 @@
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c7fc9865564f",
       "snippet": "Joint reading with Subcore 4-A (*Data Types*), CS-19.305 (*Critical system stewardship*), CS-4.345 (*System lifecycle*), CJS clusters, and Chapter Three meaning"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::c88331afb8b7",
-      "snippet": "- **Defects** — skipping required regression, relying on outdated results, or leaving known breaks unfixed are certification defects under CS-4.345 (*System lif"
-    },
-    {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::dac34b43aedb",
-      "snippet": "When [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) runs for a materially impactful system, **"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::ec1471ab35be",
@@ -1619,16 +1599,16 @@
       "snippet": "Where full public release is inappropriate, **structured or qualified audit access** to **Type G** or other non-public source must remain available in parallel "
     },
     {
+      "key": "subcore_04.020_data_governance_and_control.md::878b0b70f9e1",
+      "snippet": "This subsection owns the Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*Overs"
+    },
+    {
       "key": "subcore_04.020_data_governance_and_control.md::d1e4dd13b6dd",
       "snippet": "Survival-, environment-, and substrate-critical data handling remains grounded in **Articles I–III** and **VI** (*Equal Basic Rights*); participation, oversight"
     },
     {
       "key": "subcore_04.020_data_governance_and_control.md::ecfa598e2bae",
       "snippet": "It must also balance protection of internal states and sensitive data (**Sentient Constitution Chapter Four, **Article VII-B** (*Self-Ownership of Mind*)**; Typ"
-    },
-    {
-      "key": "subcore_04.020_data_governance_and_control.md::f641607a24a0",
-      "snippet": "This subsection owns the this Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*"
     },
     {
       "key": "subcore_04.020_data_governance_and_control.md::fe4efe2e0d0e",
@@ -1677,10 +1657,6 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::66dfed1cd230",
       "snippet": "- that safety and health information can be used by sentients with different sensory, cognitive, and language needs, and reaches them when they are deciding, no"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::751662c4c735",
-      "snippet": "System class sets how deeply every evaluation in this chapter is carried out — the whole-system factors in [§4 Whole-System Certification Evaluation](#4-whole-s"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::7cc40eb15ffc",
@@ -1847,12 +1823,8 @@
       "snippet": "- **Dissolution only by a forum, after a hearing:** The matter runs with the pre-order findings, notice, response, and resolution window of [Subcore 12-C §4 Fin"
     },
     {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::9a43492d64e3",
-      "snippet": "[Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance) applies, reading Institutio"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::c990333772b2",
-      "snippet": "[Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification), with its ["
+      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::7cd6e93fa2f9",
+      "snippet": "Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::ce282e5e46d7",
@@ -1955,10 +1927,6 @@
       "snippet": "In this file, and in **CI-12.210** (*Institutional failure and dissolution*) and **CI-18.205** (*Institutional accountability and sanctions*), \"Chartered Party\""
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::3d21ea588029",
-      "snippet": "**Reclassification:** A System brought down by a contraction order is reclassified under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::4389f7cb6b07",
       "snippet": "- any shortfall that remains, from a published budget line held outside the forum family that issued the order, or from the funding minimum in **CI-18.210** (*R"
     },
@@ -1997,10 +1965,6 @@
     {
       "key": "subcore_19.040_sortition_integrity.md::3b12d141553e",
       "snippet": "A mechanism that fills the seats of a wider body by lot from the elected members of smaller bodies meets [§3 Anti-Capture Uses](#3-anti-capture-uses), [§4 Publi"
-    },
-    {
-      "key": "subcore_19.050_role_holders_interpretive_bodies.md::5d08fe9c6a67",
-      "snippet": "Subcore 19-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders "
     },
     {
       "key": "subcore_19.050_role_holders_interpretive_bodies.md::cdbd88e5b596",

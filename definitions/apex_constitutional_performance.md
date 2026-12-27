@@ -25,6 +25,8 @@
 
 <br>
 
+Subcore 3-J is the constitutional owner of the **Constitutional Performance measurement family**.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -33,7 +35,7 @@
 
 **Purpose:** Subcore 3-J sets the **Constitutional Performance** measurement family: the questions that ask whether systems actually deliver constitutional results without pointless waste.
 
-**Role:** It is the constitutional owner of that measurement family. It holds no definitions of its own. The definitions it measures live in the Continuity band, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty), because they are about lasting capacity, waste, and real results for the resources spent. The family still serves both constitutional aims, [Flourishing](../core_00.000_preamble.md#flourishing) and [Continuity](../core_00.000_preamble.md#continuity).
+**Role:** It holds no definitions of its own. The definitions it measures live in the Continuity band, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty), because they are about lasting capacity, waste, and real results for the resources spent. The family still serves both constitutional aims, [Flourishing](../core_00.000_preamble.md#flourishing) and [Continuity](../core_00.000_preamble.md#continuity).
 
 **Subcore scope:** This Subcore covers the measurement family ([Measuring Constitutional Performance](#measuring-constitutional-performance)) and the rules for using it.
 

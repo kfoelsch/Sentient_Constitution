@@ -67,7 +67,7 @@ Subcore 8-F is the constitutional owner of these parts of system alignment certi
 
 - It takes these as fixed:
   - the outcome from [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes); and
-  - the evaluation and class framing from [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+  - the evaluation and system class framing from [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - The process chart:
   - [Subcore 8-B §2.2 Certification at a Glance](subcore_08.020_system_alignment_certification_evaluation.md#22-certification-at-a-glance) charts the whole process; and
   - the chart of Phases III to VI is in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).

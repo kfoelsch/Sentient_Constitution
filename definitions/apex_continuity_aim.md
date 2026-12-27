@@ -39,6 +39,8 @@
 
 <br>
 
+Subcore 3-E is the constitutional owner of the **Continuity head definition** (O/M/A/C), its map of building blocks and clusters, and the **Continuity measurement family**.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -47,7 +49,7 @@
 
 **Purpose:** Subcore 3-E defines **Continuity**, the constitutional aim of keeping sentients and the systems they depend on going for the long run, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Continuity head definition (O/M/A/C), its map of building blocks and clusters, and the Continuity measurement family. The definitions under the aim are in [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** The definitions under the aim are in [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

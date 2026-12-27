@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -26,9 +28,9 @@
 
 <br>
 
-Subcore 12-A is the constitutional owner of the **full terms of the ten special locks**: for each, its trigger, the gated pathway it closes, what it does not restrict, the risk and protected interests, the corrective conditions, and the review route and reassessment point. [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
-
 *In plain terms: Chapter Twelve says which serious violations always close a particular door, and what each lock may never take away. This file sets out each lock in full: exactly when it applies, exactly what it closes and leaves open, and exactly what it takes to lift it.*
+
+[Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Locks Are the Same for Every Adopter
 

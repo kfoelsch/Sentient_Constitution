@@ -12,6 +12,20 @@
 
 <br>
 
+Subcore 4-F is the constitutional owner of:
+
+- **Triggers and what follows:**
+  - the **integrity trigger categories** every institution uses, each with the floor it carries;
+  - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
+  - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
+- **Standing controls and outside checks:**
+  - the **integrity control map** and **integrity training** that institutions of Class L or higher and covered bodies keep, each in one standard form;
+  - the **integrity trigger log** those institutions and covered bodies keep, and the **outside checks** on their maps and logs;
+- **Gifts, funding, recusal, and audits:**
+  - the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
+  - the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
+  - the **disclosure audits** that verify [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -29,20 +43,6 @@
 *In plain terms: this file names the kinds of corruption and capture every institution must watch for, sets the control map, training, and trigger log each one keeps and who checks them from outside, says what happens when one is reported (who investigates, what fair process it gets, what may be done before anything is proven, and what can follow), and says when it becomes a misconduct case. It also keeps the gift register and funding-change log that make the gift and funding rules checkable, and says where recusal failures, outside reviews, and disclosure audits go. These are the same for every adopter.*
 
 **Purpose:** **Subcore 4-F** makes corruption, capture, and hidden influence recognized, investigated, and answered for in the same way everywhere.
-
-Subcore 4-F is the constitutional owner of:
-
-- **Triggers and what follows:**
-  - the **integrity trigger categories** every institution uses, each with the floor it carries;
-  - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
-  - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
-- **Standing controls and outside checks:**
-  - the **integrity control map** and **integrity training** that institutions of Class L or higher and covered bodies keep, each in one standard form;
-  - the **integrity trigger log** those institutions and covered bodies keep, and the **outside checks** on their maps and logs;
-- **Gifts, funding, recusal, and audits:**
-  - the **gift register, gift threshold, apparent-conflict clearance, and funding-change log** that carry [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) and [Article XVI-C](core_04.020_rights_part_c.md#article-xvi-c-funding-integrity) (*Funding Integrity*);
-  - the **routing of recusal failures and of external review** that carries [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) and [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*); and
-  - the **disclosure audits** that verify [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*) disclosures.
 
 **Role:** **Subcore 4-F** carries out the integrity floors of [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). Each institution's named role holders, local records, and escalation routes stay in the institutions corpus. Standing Records, measurement, Question 3 consequences, and the separate misconduct designation keep their own owners; this file only routes to them.
 

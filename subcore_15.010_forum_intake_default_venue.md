@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 15-A is the constitutional owner of **forum intake and default venue**: what each forum family's intake triage body (first-touch desk) does at filing, the sequence it follows, the default venue table that names the lead forum family for each primary stake, the limits on those default leads, the special routing rules, and the limits on how institutions that share a matter coordinate it.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -27,7 +29,7 @@
 
 *In plain terms: when a case is filed, the first-touch desk works out what the fight is really about and uses the table here to pick which forum family leads. The table is in the Constitution so the starting forum is the same for every adopter and cannot be chosen by whoever has the most power.*
 
-Subcore 15-A is the constitutional owner of **forum intake and default venue**: what each forum family's intake triage body (first-touch desk) does at filing, the sequence it follows, the default venue table that names the lead forum family for each primary stake, the limits on those default leads, the special routing rules, and the limits on how institutions that share a matter coordinate it. [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) states the duty to keep an intake triage body, the primary-stakes test, and the rules that keep routing honest and timely; this file states how a matter is routed.
+[Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) states the duty to keep an intake triage body, the primary-stakes test, and the rules that keep routing honest and timely; this file states how a matter is routed.
 
 ### 2. Why Default Venue Is Fixed in the Constitution
 <details>

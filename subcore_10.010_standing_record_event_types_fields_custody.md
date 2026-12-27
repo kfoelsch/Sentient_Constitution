@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 10-A is the constitutional owner of four pieces of Standing Record detail: the **event-type tables** that help name what kind of help or harm a verified Standing Record describes, the **fields** each Standing Record must carry, where a Standing Record goes when a **System Charter or Institutional Charter leaves a seat unnamed**, and how **informal and small-scope work** is verified and held.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -26,9 +28,9 @@
 
 <br>
 
-Subcore 10-A is the constitutional owner of four pieces of Standing Record detail: the **event-type tables** that help name what kind of help or harm a verified Standing Record describes, the **fields** each Standing Record must carry, where a Standing Record goes when a **System Charter or Institutional Charter leaves a seat unnamed**, and how **informal and small-scope work** is verified and held. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
-
 *In plain terms: Subcore 10-B says what happened must be verified and written down by sentients who did not do it. This file holds the tables, the field lists, and the step-by-step rules that make that work the same everywhere, from a large operator with a gap in its System Charter to a neighbor who fixes pipes for free.*
+
+[Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 

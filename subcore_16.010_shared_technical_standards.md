@@ -14,6 +14,8 @@
 
 <br>
 
+Subcore 16-A is the constitutional owner of **shared technical standards**.
+
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: technical forums keep shared standards that many other forums apply. This file says how those standards must be made, how far they bind, when a forum may depart from one, when a standard from elsewhere is recognized, and when a technical forum may pay for research.*

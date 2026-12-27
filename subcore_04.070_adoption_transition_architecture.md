@@ -26,6 +26,8 @@
 
 <br>
 
+Subcore 4-G is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition): how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
+
 ---
 
 <a id="1-purpose-role-and-scope"></a>
@@ -50,17 +52,24 @@
 
 *In plain terms: moving a real community — virtual or territorial — onto this Constitution is a multi-track build, not a single switch flip. This file lays out the five parallel pushes that turn the guardrails in **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) into a working handoff: mapping what already exists, mapping and bridging qualifications so roles can be staffed without guild capture, building constitutional public institutions, migrating legacy institutions and systems in priority order, and keeping every new institution and system aligned from day one.*
 
-Subcore 4-G is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition):
+**Purpose:** Subcore 4-G lets an adopter carry out [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) without interrupting essential services, without adding new harm along the way, and with progress that is verified before each next step.
 
-- **The pushes and how they scale:**
-  - **The five parallel pushes:** how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
-  - **Scaling across adopter types:** how those five pushes scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor.
-- **What keeps them honest:**
-  - **Qualification bridging floors:** the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture.
-  - **Cross-cutting civic and capability readiness:** the training, literacy, and practical-usability floor required before delivery duties are declared enforceable.
-  - **Gate convergence and steady-state handoff:** how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
-  - **Rights-Floor attainment ledger:** the rules every attainment ledger follows — what it measures, how it is verified, when a domain fails, and how it is published.
+**Role:** **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) sets the floors and limits that every Adoption Transition keeps. This file says how the five pushes run within them. Local owners, the ledger's row format, and an institution's own procedures stay in **CI-4.275** (*Adoption Transition governance and institutional evolution*), and system migration stays in **CS-4.350** (*Adoption Transition constitution and migration governance*).
 
+**Subcore scope:** This Subcore covers:
+
+- **How the pushes fit together and scale:** [§3 Overview](#3-overview-the-five-pushes-and-the-gate-loop): how the five pushes connect, and how they scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor;
+- **Groundwork:**
+  - [§4 Push 1: Map the Legacy Landscape](#4-push-1-map-the-legacy-landscape): the shared map of what already exists;
+  - [§5 Push 2: Map and Bridge Qualifications onto Constitutional Roles](#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles): the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture;
+  - [§6 Push 3: Build Constitutional Public Institutions](#6-push-3-build-constitutional-public-institutions): the public institutions the other pushes depend on;
+- **Existing and new institutions and systems:**
+  - [§7 Push 4: Transition Legacy Institutions and Systems](#7-push-4-transition-legacy-institutions-and-systems): moving existing institutions and systems across in priority order; and
+  - [§8 Push 5: Align New Institutions and Systems from Day One](#8-push-5-align-new-institutions-and-systems-from-day-one): keeping new institutions and systems aligned from the start;
+- **What keeps the pushes honest:**
+  - [§9 Cross-Cutting Capability, Workforce, and Civic Readiness](#9-cross-cutting-capability-workforce-and-civic-readiness): the training, literacy, and practical-usability floor required before delivery duties are declared enforceable;
+  - [§10 Verified Gates, Off-Ramps, and Steady-State Handoff](#10-verified-gates-off-ramps-and-steady-state-handoff): how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter); and
+  - [§11 Rights-Floor Attainment Ledger](#11-rights-floor-attainment-ledger): the rules every attainment ledger follows, including what it measures, how it is verified, when a domain fails, and how it is published.
 
 <a id="2-why-an-adoption-transition-runs-as-five-parallel-pushes"></a>
 ### 2. Why an Adoption Transition Runs as Five Parallel Pushes
@@ -79,7 +88,10 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
 
 Treating an Adoption Transition as one linear checklist fails in practice. Legacy systems keep running, new institutions keep forming, and sentients still need healthcare, dispute resolution, safety oversight, and livelihood every day. Splitting the work into five parallel, gate-verified pushes keeps the handoff honest:
 
-- **Structures, systems, and sentients move together:** institutions (Pushes 1, 3, 4, and 5), technical systems and assets (Pushes 1, 4, and 5), and qualified sentients (Push 2) each have their own bottlenecks and must advance in lockstep.
+- **Structures, systems, and sentients move together:** each has its own bottlenecks, and all three must advance in lockstep:
+  - **institutions:** Pushes 1, 3, 4, and 5;
+  - **technical systems and assets:** Pushes 1, 4, and 5; and
+  - **qualified sentients:** Push 2.
 - **New harm stops on day one:** Push 5 runs from the effective date so new institutions and systems never add to the legacy backlog.
 - **Enablers come first:** Push 2 and Push 3 build the staffing, forums, oversight, and verification machinery that Push 4 depends on.
 
@@ -111,39 +123,62 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 
 *In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopter actually has, checks progress through verified gates, uses lawful off-ramps if a gate stalls, and ends when the Adoption Charter takes over.*
 
+The arrows show what each push depends on. They do not mean that one push finishes before the next begins: all five run in parallel. Circle A marks where the off-ramp returns to Push 1.
+
 ```mermaid
 flowchart TB
-    Start["Day 1 · Adopting Document Takes Effect<br/>Restraint duties bind · Adoption Transition Record opens · Starting measures taken"]
+    A2((A))
+    Start(["Day 1: the adopting document takes effect<br/><br/>Restraint duties bind, the Adoption Transition Record opens, and starting measures are taken"])
 
-    subgraph Parallel["Five Core Transition Pushes (gate-driven, ledger-verified)"]
-        direction LR
-        P1["1 · Map Legacy Landscape<br/>Inventory existing institutions, systems,<br/>power centers, gaps & external interfaces"]
-        P2["2 · Map & Bridge Qualifications<br/>Map legacy credentials to constitutional roles,<br/>provisional clearances, bridging & non-legacy routes"]
-        P3["3 · Build Public Institutions<br/>Stand up enabling Chapter Seven offices,<br/>forums, oversight, audit & remedy"]
-        P4["4 · Transition Legacy Entities<br/>Re-charter & migrate existing institutions<br/>and systems in priority order (no gap year)<br/>+ Asset Remediation for unfixable assets"]
-        P5["5 · Born-Compliant New Entities<br/>Align all new institutions, systems,<br/>and material expansions from Day 1"]
-    end
+    P1["§4 Push 1: Map the Legacy Landscape<br/><br/>Inventory existing institutions, systems, power centers, gaps, and external interfaces"]
+    P2["§5 Push 2: Map and Bridge Qualifications<br/><br/>Map legacy credentials to constitutional roles, with provisional clearances, bridging, and non-legacy routes"]
+    P3["§6 Push 3: Build Public Institutions<br/><br/>Stand up enabling Chapter Seven offices, forums, oversight, audit, and remedy"]
+    P5["§8 Push 5: Align New Institutions and Systems<br/><br/>Align all new institutions, systems, and material expansions from Day 1"]
+    P4["§7 Push 4: Transition Legacy Institutions and Systems<br/><br/>Re-charter and migrate them in priority order (no gap year), with Asset Remediation for unfixable assets"]
 
-    Culture["Cross-Cutting · Capability, Training & Civic Readiness<br/>Steward training · public literacy · working challenge & reporting habits"]
-    Gate{"Verified Gate &<br/>Enforcement-Readiness Check"}
-    Offramp["Off-Ramp / Re-Baseline (Art. XXXIII-F)<br/>Fix broken verification · adjust dates/owners<br/>(never lower floor or starting measure)"]
-    End["Steady State · Publish Adoption Charter<br/>Interim powers sunset · Adoption Transition Record archived"]
+    Culture["§9 Capability, Workforce, and Civic Readiness<br/><br/>Steward training, public literacy, and working challenge and reporting habits"]
+    Gate{"§10 Verified gate and enforcement-readiness check"}
+    Offramp["Article XXXIII-F: Off-Ramp or Re-Baseline<br/><br/>Fix broken verification; adjust dates or owners (never lower the floor or change the starting measure)"]
+    End(["Steady state: publish the Adoption Charter<br/><br/>Interim powers sunset, and the Adoption Transition Record is archived"])
+    A1((A))
 
+    M["&nbsp;"]
+    L1["&nbsp;"]
+    L2["&nbsp;"]
+    A2 ~~~ L1 ~~~ L2 ~~~ P4
+    A2 --> P1
+    Start ~~~ L1
     Start --> P1
+    Start ~~~ M
     Start --> P2
-    Start --> P3
     Start --> P5
     P1 --> P3
-    P1 --> P4
+    M ~~~ P3
     P2 --> P3
-    P2 --> P4
-    P2 --> P5
     P3 --> P4
-    P3 & P4 & P5 --> Culture
+    P3 --> P5
+    P4 --> Culture
+    P5 --> Culture
     Culture --> Gate
+    Gate -- "Stalled or failed" --> Offramp
     Gate -- "Criteria met" --> End
-    Gate -- "Stalled / failed" --> Offramp
-    Offramp --> P1
+    Offramp --> A1
+
+    style Start fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P2 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style P3 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P4 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P5 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style Culture fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style Gate fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Offramp fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style End fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style A2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style L1 fill:none,stroke:none,color:#111111
+    style L2 fill:none,stroke:none,color:#111111
+    style M fill:none,stroke:none,color:#111111
 ```
 
 **Scaling across adopter types:** The five pushes are not a one-size-fits-all sequence; their weight scales to the adopter's starting reality:

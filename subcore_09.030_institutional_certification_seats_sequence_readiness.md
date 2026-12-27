@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 9-C is the constitutional owner of the **detailed adaptations of Subcore 8-D to an Institution's certification**: who holds each of the four seats, which forum family leads and which holds each component, how participation, urgent protection, and contest apply, which added factors decide an Institution's remediation readiness, and how denial and revocation grounds are applied, including the one-System rule.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -26,9 +28,9 @@
 
 <br>
 
-Subcore 9-C is the constitutional owner of the **detailed adaptations of Subcore 8-D to an Institution's certification**: who holds each of the four seats, which forum family leads and which holds each component, how participation, urgent protection, and contest apply, which added factors decide an Institution's remediation readiness, and how denial and revocation grounds are applied, including the one-System rule. [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
-
 *In plain terms: Chapter Nine says what an Institution's certification review must guarantee. This file sets out who sits where, in what order the forums act, what they weigh, and how a one-System Institution is kept from being treated worse, so that every adopter runs the review the same way.*
+
+[Subcore 9-D Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 

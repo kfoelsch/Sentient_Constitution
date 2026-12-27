@@ -40,6 +40,12 @@ Restated claims (``core_*.md`` and ``subcore_*.md``)
     example a ``**Role:**`` paragraph in section 1) fails; the paragraph keeps
     only its other text (``**Role:** Where it sits:``).
 
+Placement is never grandfathered (``core_*.md`` and ``subcore_*.md``)
+    A claim that sits inside section 1, or after the first gloss, fails in
+    every file. The ``owner_parity`` baseline may hold only two kinds of older
+    finding: a subcore file with no claim yet (``MISSING_CLAIM``), and "this
+    chapter" used for a subcore.
+
 Institution files (``subcore_07.*.md``)
     The Chapter Seven Independent Bodies (Subcores 7-A to 7-AL) are never
     grandfathered by the baseline: every OWNER-OPENING-01 finding in them
@@ -267,6 +273,12 @@ def check_core(rel: str, text: str, subcore_id: str | None = None) -> list[str]:
 # after the Corpus placement widget and before section 1 (OWNER-OPENING-01).
 INSTITUTION_RE = re.compile(r"^subcore_07\.\d{3}_")
 
+# The only check_core finding the owner_parity baseline may hold: a subcore
+# file that has no claim yet. A claim that exists but is misplaced or malformed
+# always fails, so it can never be recorded as accepted.
+MISSING_CLAIM = "OWNER-OPENING-01: needs a visible"
+
+
 PRE_S1_EXEMPT = {"core_00.000_preamble.md"}
 S1_RE = re.compile(r"^###\s+(?:<a [^>]*></a>\s*)?1\.\s")
 FENCE_RE = re.compile(r"^(```|~~~)")
@@ -437,12 +449,19 @@ def check_definition(rel: str, text: str) -> list[str]:
     vis = visible_lines(text)
     name = Path(rel).name
     if name.startswith("apex_"):
-        if any(APEX_OWNER_RE.search(line) for _n, line in vis):
-            return []
-        return [
-            f"{rel}: OWNER-OPENING-03: apex definition file needs a visible "
-            f"'is the constitutional owner of' statement outside collapsed widgets"
-        ]
+        claim = next((n for n, line in vis if APEX_OWNER_RE.search(line)), None)
+        if claim is None:
+            return [
+                f"{rel}: OWNER-OPENING-03: apex definition file needs a visible "
+                f"'is the constitutional owner of' statement outside collapsed widgets"
+            ]
+        stop = first_stop(vis)
+        if claim > stop:
+            return [
+                f"{rel}:{claim}: OWNER-OPENING-03: the ownership statement must come before "
+                f"the first gloss or section heading (line {stop})"
+            ]
+        return []
     stop = len(text.splitlines()) + 1
     for number, raw in vis:
         m = HEADING_RE.match(raw.strip())
@@ -486,7 +505,7 @@ def audit(root: Path, *, shrink: bool = False) -> list[str]:
         subcore = rel.startswith("subcore_")
         institution = bool(INSTITUTION_RE.match(rel))
         for message in check_core(rel, text, ids.get(rel)):
-            if subcore and not institution and "OWNER-OPENING-04" not in message:
+            if subcore and not institution and MISSING_CLAIM in message:
                 signature = re.sub(r"\(line \d+\)", "", message.split("OWNER-OPENING-01: ")[-1])
                 added.append((rel, signature, message))
             else:

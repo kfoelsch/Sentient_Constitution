@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 8-B** — certification purpose, the process overview, and the first two phases of the process — **Frame** (system class) and **Evaluate** (whole-system evaluation in three sub-phases: the always-applicable evaluations, including data types and handling, in **§4**; the evaluations that apply where implicated in **§5**; and the Rights-Floor and domain evaluations that apply where triggered in **§6**) — **§1–§6**. The worked **Class A / B / C illustrations** (the system class profiles and the walkthroughs for §4.4, §6.1, §6.2, §6.3, §6.4, §6.5, and §6.6), including each one's **Reading across system classes** paragraph, are in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*) in the systems family, not in this chapter; each names the Subcore 8-B section it illustrates. The binding system-class-scaling and escalation rules those paragraphs illustrate stay in this file: system class scaling, including participation and proportionality, in §3.2; data-handling scaling in §4.4; and the **System class scaling and escalation** paragraph in each of §6.1–§6.6. The three chapters of system alignment certification are listed in the table below.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 8-B** — certification purpose, the process overview, and the first two phases of the process — **Frame** (system class) and **Evaluate** (whole-system evaluation in three sub-phases: the always-applicable evaluations, including data types and handling, in **§4**; the evaluations that apply where implicated in **§5**; and the Rights-Floor and domain evaluations that apply where triggered in **§6**) — **§1–§6**. The worked **Class A / B / C illustrations** (the system class profiles and the walkthroughs for §4.4, §6.1, §6.2, §6.3, §6.4, §6.5, and §6.6), including each one's **Reading across system classes** paragraph, are in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*) in the systems family, not in this subcore; each names the Subcore 8-B section it illustrates. The binding system-class-scaling and escalation rules those paragraphs illustrate stay in this file: system class scaling, including participation and proportionality, in §3.2; data-handling scaling in §4.4; and the **System class scaling and escalation** paragraph in each of §6.1–§6.6. The three chapters of system alignment certification are listed in the table below.
 >
 > **System alignment certification across three chapters.** System alignment certification is stated in Chapter Eight and its attached subcore files, each with its own §1 Purpose, Role, and Scope. Subcore 8-B, this file, opens the sequence; there is no separate index file. The worked illustrations are not part of these chapters; they are in [CS-8.320](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) (*System alignment certification illustrations*).
 >
@@ -12,12 +12,12 @@
 > | **Subcore 8-D — Forum process and outcomes** | [Subcore 8-D — `subcore_08.040_system_alignment_certification_forum_process_outcomes.md`](subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | §3–§4: **Phase III Review** (forum roles, supervisory sequence, and the contestability chain) and **Phase IV Decide** (certification outcomes, including the go-live gate) |
 > | **Subcore 8-F — Record, recertification, and standing** | [Subcore 8-F — `subcore_08.060_system_alignment_certification_records_recertification.md`](subcore_08.060_system_alignment_certification_records_recertification.md) | §3–§6: **Phase V Record** (the System Certification Record and its integrity, including governing [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) fields) and **Phase VI Operate** (recertification and reopening; the challenge path; the standing bridge) |
 >
-> **How the two certifications relate.** System Alignment Certification (this chapter) is the certification of a System. Institutional alignment certification ([Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)) is the certification of an Institution, which may run Systems or none. Chapter Eleven cites each System's System Certification Record by link and does not redo it; [Subcore 9-B §1](subcore_09.020_institutional_alignment_certification_evaluation.md#1-purpose-role-and-scope) states the relation and [Subcore 9-B §2.2](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running) states that it is not a license. Its sections carry the same numbers as this chapter's, under parallel titles.
+> **How the two certifications relate.** System Alignment Certification ([Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and this subcore) is the certification of a System. Institutional alignment certification ([Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation)) is the certification of an Institution, which may run Systems or none. [Chapter Nine Institutional Alignment Certification](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification) cites each System's System Certification Record by link and does not redo it; [Subcore 9-B §1](subcore_09.020_institutional_alignment_certification_evaluation.md#1-purpose-role-and-scope) states the relation and [Subcore 9-B §2.2](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running) states that it is not a license. Its sections carry the same numbers as this subcore's, under parallel titles.
 >
 > - **Constitutional owner (joint with Chapters Nine and Ten):** forum-supervised **system alignment certification and related System Certification Records** — evaluation domains (Subcore 8-B); forum process, supervisory sequence, and certification outcomes with the go-live gate (Subcore 8-D); System Certification Record duties, the challenge path, recertification and reopening, and the verified-input bridge to Chapter Ten standing (all in Subcore 8-F). Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others; auditing floors remain at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and Chapter Three [Auditability](definitions/transparency_and_audit.md#defo11-auditability).
 > - **Verification substrate owner:** [Burden of Proof, Traceability, and Verification](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) (within Subcores 3-A to 3-C) owns burden allocation, compliance evidence, definition traceability, observability, and security-constrained verification. Subcore 8-B **applies** that discipline to System Certification Records; it does **not** restate Subcore 3-C sections **1** through **6**.
 > - **Auditing home (not relocated here):** **Article XVIII** (*Audit, Transparency, and Independent Verification*), **Def.O1** (*Transparency, Auditability, and Verification*), and **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5** own auditing floors and operational terms. Subcore 8-B runs one especially large SAC audit process that must satisfy those floors; it does not own all auditing.
-> - **System classification owner:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification), attached to this chapter, owns the classification dimensions and factors, the dependency types, the impact classes with their scaled duties, and the steward levels that §3 applies.
+> - **System classification owner:** [Subcore 8-A](subcore_08.010_system_classification.md#subcore-8-a-system-classification), attached to [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification), owns the classification dimensions and factors, the dependency types, the impact classes with their scaled duties, and the steward levels that §3 applies.
 > - **Implementation owner:** system-class handling, CS-4.345 (*System lifecycle*), and forum-process detail in designated implementation files must remain consistent with Subcore 8-B and may be stricter where the corpus already provides a [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule.
 > - **Anti-relocation rule:** Subcore 8-B does not restate Chapter Three canonical definitions, Subcore 3-B anti-evasion discipline (see [Subcore 8-F §4.4](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion)), Subcore 10-D contribution or standing measurement, or Subcore 10-F standing effects. **[Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing)** states the standing bridge.
 >
@@ -54,7 +54,7 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
     - [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) (Chapter Three meaning).
 - Downstream:
   - **In this file:**
-    - **Class evaluation and the System Certification Record:**
+    - **System class evaluation and the System Certification Record:**
       - [§3](#3-system-class-evaluation) (*system class evaluation*);
       - [Subcore 8-F §5](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) (S8-F §5) (*challenging a certification*); and
     - **Illustrations:**
@@ -111,7 +111,7 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
 **Role:** Subcore 8-B is the evaluation file of system alignment certification. Where it sits:
 
 - **This file's phases:**
-  - This chapter covers Phase I (Frame) and Phase II (Evaluate), and every evaluation that applies is carried out again at each certification pass.
+  - This subcore covers Phase I (Frame) and Phase II (Evaluate), and every evaluation that applies is carried out again at each certification pass.
 - **Sibling files and illustrations:**
   - [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) covers forum supervision and certification outcomes (Phases III and IV).
   - [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) covers the System Certification Record, recertification and reopening, and the standing bridge (Phases V and VI).
@@ -122,7 +122,7 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
 
 - **Why and how deep:**
   - why system alignment certification exists, the one question it answers, and the process at a glance (**section 2**);
-  - classifying the system by class, which sets how deep the evaluation goes and how often it is repeated (**section 3**);
+  - assigning the system's class, which sets how deep the evaluation goes and how often it is repeated (**section 3**);
 - **What is evaluated:**
   - the whole-system evaluation that always applies (**section 4**);
   - the evaluations that apply where implicated (**section 5**); and
@@ -168,11 +168,11 @@ Certification implements the [Two Constitutional Aims](core_00.000_preamble.md#t
 **Grounded in:**
 
 - Preamble:
-  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this chapter carries:
+  - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this subcore carries:
     - [Participation](definitions/apex_participation_leg.md#participation): stakeholder concerns are heard in the evaluation;
     - [Accountability](definitions/apex_accountability_leg.md#accountability): the System Certification Record names who decided what;
     - [Oversight](definitions/apex_oversight_leg.md#oversight): forums review the evidence independently before a system goes live;
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this subcore serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): only systems that serve sentients well are certified;
     - [Continuity](core_00.000_preamble.md#continuity): evaluation catches risks to shared systems before they spread;
 - Chapter Two principles:
@@ -216,7 +216,7 @@ The process applies by impact class, as [Subcore 8-A §8.2 Evaluation Depth for 
 - **Class L:** the same evaluation is mandatory but proportionate, with a longer default certification interval and simpler records where CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*) permits; and
 - **Class P:** the process is encouraged while the system is validly Class P, and a Class P system may use it voluntarily. It becomes mandatory on reclassification to Class L or higher, or where the operator voluntarily asserts constitutional compliance for the system.
 
-The certification interval, and the financial, resource, or special audit that falls at its midpoint, are set by system class in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*). This chapter does not restate the numbers.
+The certification interval, and the financial, resource, or special audit that falls at its midpoint, are set by system class in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*). This subcore does not restate the numbers.
 
 <a id="22-certification-at-a-glance"></a>
 
@@ -245,7 +245,7 @@ flowchart TB
     end
     F["Subcore 8-D §3 Phase III, Review<br/>Independent review of evidence<br/>and stakeholder concerns<br/><br/>Assigned forums issue findings;<br/>challenge paths stay open"]
     Rec["Subcore 8-F §3 Phase V, Record<br/>One System Certification Record<br/><br/>Opened for forum review; completed with the outcome,<br/>supporting findings, certification conditions, and operating plan"]
-    S[["Chapter Ten — Standing<br/>records<br/><br/>Outside this chapter"]]
+    S[["Chapter Ten — Standing<br/>records<br/><br/>Outside this subcore"]]
     O{"Subcore 8-D §4 Phase IV, Decide<br/><br/>What outcome and status<br/>does the evidence support?"}
     Fc["Subcore 8-D §4, Subcore 8-F §4.3 Full Certification<br/><br/>Required consecutive clean provisional recertifications;<br/>no current or indicated impending misalignment<br/>Full certification interval; certification conditions may apply"]
     Pc["Subcore 8-D §4, Subcore 8-F §4.3 Provisional Certification<br/><br/>First grant, recovery after misalignment,<br/>or continued or stepped-down provisional status<br/>Provisional interval, shorter; certification conditions may apply"]
@@ -255,7 +255,7 @@ flowchart TB
     Hold["Subcore 8-D §4.1 Meet go-live prerequisites<br/><br/>Complete notice and independently verify<br/>certification conditions required before go-live"]
     Rm["Subcore 8-D §4.2 Protect and correct<br/><br/>No new go-live in the affected scope;<br/>protect affected sentients, correct design or operation,<br/>and submit evidence for independent verification"]
     Ch["Subcore 8-F §4 and Subcore 8-F §5 Phase VIa, Operate and recertify<br/>Monitor and keep challenges open<br/><br/>Operate within certified scope and certification conditions;<br/>monitor outcomes and respond to incidents and challenges"]
-    S2[["Chapter Ten — Standing<br/>records<br/><br/>Outside this chapter"]]
+    S2[["Chapter Ten — Standing<br/>records<br/><br/>Outside this subcore"]]
     Sp["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SpL["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     SpA["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
@@ -316,13 +316,13 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guide (non-operative): illustrations, run sheet, and Institutions</span></strong></summary>
 
-> Illustrative **Class A**, **Class B**, and **Class C** profiles — and how system class scales certification depth across this chapter — are in [CS-8.320 §2 Illustrative System Class Profiles](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles). Worked walkthroughs of the same three systems for each evaluation area in [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) through [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) follow there, in [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations), which links each profile and walkthrough back to the Subcore 8-B section it illustrates.
+> Illustrative **Class A**, **Class B**, and **Class C** profiles — and how system class scales certification depth across this subcore — are in [CS-8.320 §2 Illustrative System Class Profiles](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-2-illustrative-system-class-profiles). Worked walkthroughs of the same three systems for each evaluation area in [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation) through [§6.6 Trustworthiness and System-Reliance Integrity Evaluation](#66-trustworthiness-and-system-reliance-integrity-evaluation) follow there, in [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations), which links each profile and walkthrough back to the Subcore 8-B section it illustrates.
 >
 > A step-by-step run sheet for the six phases, with a link from each step to the section that holds the rule, is in [CS-8.315 §2 Run Sheet](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-2-run-sheet) (*System alignment certification run sheet*). Where the run sheet and a section differ, the section controls.
 >
 > Three invented Institutions, walked through Chapter Nine's process, are in [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs).
 >
-> For an Institution, the same six phases run through [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), whose sections carry the same numbers as this chapter's: Phases I and II in [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) to [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), Phases III to V in [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) to [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record), and Phase VI in [Subcore 9-F §4 Recertification and Reopening](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening) to [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
+> For an Institution, the same six phases run through [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), whose sections carry the same numbers as this subcore's: Phases I and II in [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) to [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), Phases III to V in [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) to [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record), and Phase VI in [Subcore 9-F §4 Recertification and Reopening](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening) to [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
 
 </details>
 
@@ -412,7 +412,7 @@ Every System Certification Record for a materially impactful system must include
 
 The detailed rules are in the implementation text listed for this section. They cover:
 
-- **Classes:**
+- **System classes:**
   - what the system classes are, how a system class is assigned, and the system class profiles;
   - how classification is governed;
 - **Assurance and robustness:**
@@ -477,7 +477,13 @@ Consequences of these defects are set in [Subcore 8-D §4 Certification Outcomes
 
 #### 3.2 How System Class Scales Every Evaluation
 
-System class sets how deeply every evaluation in this chapter is carried out — the whole-system factors in [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation), data handling in [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation), and each Rights-Floor and domain evaluation in [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations) — and how often it is repeated:
+System class sets how deeply every evaluation in this subcore is carried out and how often it is repeated. This scaling covers:
+
+- [§4 Whole-System Certification Evaluation](#4-whole-system-certification-evaluation): whole-system factors;
+- [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation): data handling; and
+- [§6 Rights-Floor and Domain Evaluations](#6-rights-floor-and-domain-evaluations): Rights-Floor and domain evaluations.
+
+The scaling rules are:
 
 - Higher-class systems require proportionately stronger evidence that each applicable evaluation was actually performed, not asserted. No system class may settle for credentials, labels, or accommodations that exist only on paper, or for assessments and decisions that nobody can see into.
 - Lower system classes still require an honest, proportionate evaluation wherever a trigger applies.
@@ -1544,7 +1550,7 @@ System alignment certification must evaluate **nondiscrimination** under **Artic
 <a id="641-evaluation-requirement"></a>
 ##### 6.4.1 Evaluation Requirement
 
-*In plain terms: this chapter does not set inclusion quotas. It does not pick a fairness formula. Other documents may cover those. So may later additions to the corpus, or the documents an adopter writes. Certification only checks that someone actually looked at who gets the benefits, who bears the burdens, and whether stand-ins for protected traits are at work. That evaluation applies wherever the trigger applies.*
+*In plain terms: this subcore does not set inclusion quotas. It does not pick a fairness formula. Other documents may cover those. So may later additions to the corpus, or the documents an adopter writes. Certification only checks that someone actually looked at who gets the benefits, who bears the burdens, and whether stand-ins for protected traits are at work. That evaluation applies wherever the trigger applies.*
 
 The certification process must determine whether the system's materially relied-on decision pathways impose material burdens, exclusions, or harms on sentients based on any of the following:
 

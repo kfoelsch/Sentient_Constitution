@@ -70,7 +70,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 50 | [ci_04.265_innovation_reward_disclosure_anti_enclosure.md](../../corpus_institutions/ci_04.265_innovation_reward_disclosure_anti_enclosure.md) | Done | Default fee curve kept in CI-4.265 (custodian, 2026-12-14) |
 | 51 | [ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md](../../corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md) | Done |  |
 | 52 | [ci_04.275_adoption_transition_governance_institutional_evolution.md](../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md) | Done | Attainment-ledger rules moved to Subcore 4-G §11 (custodian, 2026-12-14) |
-| 53 | [ci_06.205_institutional_design_separation_of_powers.md](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) | Not checked |  |
+| 53 | [ci_06.205_institutional_design_separation_of_powers.md](../../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md) | Checked | Cleanup applied; migration candidates for custodian review: §1 non-delegable governing duties and §6.5 Tier A Emergency 3-day substitution check bound |
 | 54 | [ci_06.210_conflict_integrity_anti_capture_anti_corruption.md](../../corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md) | Done |  |
 | 55 | [ci_06.215_oversight_assurance_controls_evidence.md](../../corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md) | Done |  |
 | 56 | [ci_08.210_classification_linked_institutional_obligations.md](../../corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md) | Done |  |
@@ -94,7 +94,7 @@ Working file, not corpus text. Started 2026-12-14 for the custodian's pre-announ
 | 74 | [cf_15.445_performance_backlog_publication_accessibility.md](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md) | Done |  |
 | 75 | [cf_15.450_forum_continuity.md](../../corpus_forum/cf_15.450_forum_continuity.md) | Done |  |
 | 76 | [cf_15.455_fallback_operation.md](../../corpus_forum/cf_15.455_fallback_operation.md) | Done |  |
-| 77 | [cf_15.460_emergency_adjudication.md](../../corpus_forum/cf_15.460_emergency_adjudication.md) | Not checked |  |
+| 77 | [cf_15.460_emergency_adjudication.md](../../corpus_forum/cf_15.460_emergency_adjudication.md) | Done | Cleanup applied; §§3–5 and §7 already moved to Subcore 16-C §§9–12, §6 post-incident review stays local |
 | 78 | [cf_15.465_standard_records_forms_evidence_artifacts.md](../../corpus_forum/cf_15.465_standard_records_forms_evidence_artifacts.md) | Done |  |
 | 79 | [cf_15.470_staffing_reserve_capacity_structural_records.md](../../corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md) | Done |  |
 | 80 | [cf_15.475_sentience_status_record.md](../../corpus_forum/cf_15.475_sentience_status_record.md) | Done |  |

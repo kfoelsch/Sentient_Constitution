@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -26,9 +28,9 @@
 
 <br>
 
-Subcore 11-A is the constitutional owner of the **detail of contribution consequences**: the currentness formula and what the integration record shows for each weight, and the full rules for competency bars and clearances: what a bar may require, how gatekeeping is prevented, how clearance continues or is reassessed, what the clearance record must say, and how a practice license or practice clearance under [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) is earned and used. [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
-
 *In plain terms: Chapter Eleven says what good work can and cannot do for a sentient. This file has the arithmetic and the step-by-step rules, so every adopter weighs contribution and sets bars the same way.*
+
+[Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 

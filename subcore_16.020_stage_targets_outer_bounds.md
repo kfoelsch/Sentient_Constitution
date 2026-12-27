@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 16-B is the constitutional owner of **tier-default stage targets and outer bounds**.
+
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: every tier has a clock. This file gives the time each stage of a matter should take, the outer bound the whole matter must finish within, the faster Emergency setting, and the rule that restricted evidence never buys extra time.*

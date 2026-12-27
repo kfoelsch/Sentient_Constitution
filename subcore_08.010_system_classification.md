@@ -84,7 +84,7 @@ If every system carried the full weight of every duty, small and private systems
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
     - [Accountability](definitions/apex_accountability_leg.md#accountability): the heaviest duties fall where failure would do the most harm;
-    - [Oversight](definitions/apex_oversight_leg.md#oversight): the class sets how closely a system is reviewed;
+    - [Oversight](definitions/apex_oversight_leg.md#oversight): the system class sets how closely a system is reviewed;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get the most protection where they depend most;
     - [Continuity](core_00.000_preamble.md#continuity): critical shared systems get the strongest care;
@@ -457,7 +457,7 @@ Class L systems typically provide modest local goods, building work, services, c
 
 #### 5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems
 
-*In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every class. If effects stay inside a private unit with no meaningful outside reliance, the process around the constraints is mainly internal guidance — reclassify at least to Class L when externalization becomes real. A group whose ordinary giving, making, teaching, caring, hosting, and sharing stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) also stays Class P, and it must show that.*
+*In plain terms: every Constitutional Constraint binds a Class P Operating Party, as it binds every system class. If effects stay inside a private unit with no meaningful outside reliance, the process around the constraints is mainly internal guidance — reclassify at least to Class L when externalization becomes real. A group whose ordinary giving, making, teaching, caring, hosting, and sharing stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) also stays Class P, and it must show that.*
 
 Class P systems typically support personal use, experimentation, learning, creativity, or private coordination, with consequences borne mostly within the private unit.
 
@@ -618,7 +618,7 @@ Classification reassessment under this section must be:
   - **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
   - **Reassess** where **new couplings, interactions, or aggregation** introduce emergent or cross-domain effects
 
-[CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-reclassification-and-continuous-update) sets the timing for acting on these triggers, including:
+[CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-update-the-system-classification-record) sets the timing for acting on these triggers, including:
 
 - **Deadline:** reclassification inside the intake target of the matching tier
 - **Before deployment:** reassessment before the system is deployed, where feasible
@@ -678,7 +678,7 @@ Anyone inside an Operating Party that is below every line of [Domain-Specific Ma
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality); [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) (5.000 §3).
-- Read with: [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability); [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
+- Read with: [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record); [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
 
 </details>
 
@@ -693,7 +693,7 @@ The challenger names a specific crossing, and the Operating Party answers with i
 
 A classification finding resting on [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is challenged on the route that already exists for it, adding no office, forum, or fee:
 
-- **For a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-and-contestability);
+- **For a System:** [CS-8.305 §7.4 Challenge the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
 - **For an Institution:**
   - [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers); and
   - [Subcore 9-F §5 Challenging a Certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
@@ -717,7 +717,7 @@ These rules keep each challenge clear, and keep the same question from being dec
 
 - **A challenge that names no crossing is returned, not decided:** the Operating Party asks the challenger to name one:
   - **not a ruling:** this is a completeness step, not a ruling on the merits. It uses none of the challenger's clocks, and the challenge can be filed again; and
-  - **at a forum:** such a filing goes to the family's routine class under [CF-15.415 §3 Published Intake Classes](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-3-published-intake-classes), and is not refused at intake.
+  - **at a forum:** such a filing goes to the family's routine intake class under [CF-15.415 §3 Published Intake Classes](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-3-published-intake-classes), and is not refused at intake.
 - **Related challenges are heard once:** challenges naming the same crossing against the same Operating Party, or against Operating Parties counted as one operation under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), are heard as one matter under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture).
 - **A finding stands until something changes:** a finding on a named crossing holds until the Operating Party's activity changes materially or new evidence about the crossing is shown, as [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) describes. A repeat challenge with neither is answered by pointing to the finding.
 
@@ -730,7 +730,7 @@ A challenge does not stop the Operating Party, because classification blocks no 
   - a pending challenge leaves the Operating Party running, and the result is a System Charter or Institutional Charter to publish or correct; and
   - a forum may still grant interim protection under [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) where harm to others is shown.
 - **When a request for a System Charter or Institutional Charter is also open:**
-  - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine class and not as a refusal;
+  - where the challenge answers a request for a System Charter or Institutional Charter, the resolution window keeps running while it is pending unless the forum with jurisdiction judges the challenge review-worthy at intake, which it does as a quick look in the routine intake class and not as a refusal;
   - a challenge is review-worthy when it names a specific crossing in a named domain, and the Operating Party's written showing leaves a real question about it. The Operating Party does not judge that for itself; and
   - a review-worthy challenge extends the due date: a new resolution window starts when it is decided.
 - **If Class A, B, C, or L is found:** the date of the finding counts as the date of a request under [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing): the response window and the resolution window run from it, at the Tier with that letter.

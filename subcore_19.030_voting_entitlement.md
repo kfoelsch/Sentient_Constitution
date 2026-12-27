@@ -12,6 +12,18 @@
 
 <br>
 
+Subcore 19-C is the constitutional owner of the **full rules of governance-voting entitlement**:
+
+- **Entitlement and stakeholder voice:**
+  - [§3 Governance-Voting Entitlement](#3-governance-voting-entitlement): who is entitled to vote, and how that entitlement is suspended;
+  - [§4 Stakeholder Voice Is Separate](#4-stakeholder-voice-is-separate): how it differs from stakeholder voice;
+- **Age and joining:**
+  - [§5 No Age Disqualification](#5-no-age-disqualification): the bar on age rules;
+  - [§6 Joining the Electorate](#6-joining-the-electorate): how a sentient joins the electorate, including how the residence period is counted;
+- **Equality and restoration:**
+  - [§7 Political-Equality Floor](#7-political-equality-floor): equal weight in foundational choice, and the second vote after fast growth; and
+  - [§8 Durable Political-Voice Floor and Restoration](#8-durable-political-voice-floor-and-restoration): withholding and restoring durable political voice after a final designation of anti-constitutional misconduct.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -24,18 +36,6 @@
 </details>
 
 <br>
-
-Subcore 19-C is the constitutional owner of the **full rules of governance-voting entitlement**:
-
-- **Entitlement and stakeholder voice:**
-  - [§3 Governance-Voting Entitlement](#3-governance-voting-entitlement): who is entitled to vote, and how that entitlement is suspended;
-  - [§4 Stakeholder Voice Is Separate](#4-stakeholder-voice-is-separate): how it differs from stakeholder voice;
-- **Age and joining:**
-  - [§5 No Age Disqualification](#5-no-age-disqualification): the bar on age rules;
-  - [§6 Joining the Electorate](#6-joining-the-electorate): how a sentient joins the electorate, including how the residence period is counted;
-- **Equality and restoration:**
-  - [§7 Political-Equality Floor](#7-political-equality-floor): equal weight in foundational choice, and the second vote after fast growth; and
-  - [§8 Durable Political-Voice Floor and Restoration](#8-durable-political-voice-floor-and-restoration): withholding and restoring durable political voice after a final designation of anti-constitutional misconduct.
 
 *In plain terms: Chapter Nineteen says who gets a vote and that no one can be silenced for good. This file gives the exact counting rules and the exact steps for getting a vote back.*
 

@@ -265,7 +265,31 @@ class InstitutionTests(unittest.TestCase):
             }), mock.patch.object(ola.audit_baseline, "check_messages", return_value=[]):
                 findings = ola.audit(root)
         self.assertTrue(any(f.startswith("subcore_07.030") and "before the first gloss" in f for f in findings))
-        self.assertFalse(any(f.startswith("subcore_20.070") for f in findings))
+        # No file may be grandfathered with a misplaced claim, institution or not.
+        self.assertTrue(any(f.startswith("subcore_20.070") and "before the first gloss" in f for f in findings))
+
+    def test_misplaced_claim_fails_even_when_baselined(self):
+        name = "subcore_04.070_demo.md"
+        late = core("### 1. Purpose\n\n*In plain terms: x*\n\nSubcore 4-G is the constitutional owner of **X**.\n")
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / name).write_text(late, encoding="utf-8")
+            signature = "the owner line must come before the first gloss or section heading "
+            key = ola.audit_baseline.make_key(name, signature, ola.audit_baseline.Counter())
+            ola.audit_baseline.write(root, "owner_parity", "OWNER-OPENING-01", [(key, signature)])
+            with mock.patch.object(ola, "subcore_ids", return_value={name: "4-G"}):
+                for shrink in (False, True):
+                    findings = ola.audit(root, shrink=shrink)
+                    self.assertTrue(any("before the first gloss" in f for f in findings))
+
+    def test_only_a_missing_claim_may_be_baselined(self):
+        name = "subcore_04.070_demo.md"
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / name).write_text(core("### 1. Purpose\n\nText.\n"), encoding="utf-8")
+            with mock.patch.object(ola.audit_baseline, "check_messages", return_value=[]) as gate:
+                self.assertEqual(ola.audit(root), [])
+            self.assertEqual(len(gate.call_args.args[2]), 1)
 
 
 class CorpusTests(unittest.TestCase):
@@ -327,9 +351,13 @@ class DefinitionOwnerTests(unittest.TestCase):
         )
 
     def test_apex_definition_owner_line(self):
-        ok = "# SUBCORE 3-D\n\n" + WIDGET + "### 1. Purpose, Role, and Scope\n\n**Role:** It is the constitutional owner of Accountability.\n"
+        ok = "# SUBCORE 3-D\n\n" + WIDGET + "Subcore 3-D is the constitutional owner of **Accountability**.\n\n### 1. Purpose, Role, and Scope\n"
+        late = "# SUBCORE 3-D\n\n" + WIDGET + "### 1. Purpose, Role, and Scope\n\n**Role:** It is the constitutional owner of Accountability.\n"
         bad = "# SUBCORE 3-D\n\n" + WIDGET + "### 1. Purpose, Role, and Scope\n\nNo ownership line.\n"
         self.assertEqual(ola.check_definition("definitions/apex_accountability_leg.md", ok), [])
+        self.assertTrue(
+            any("before the first gloss" in f for f in ola.check_definition("definitions/apex_accountability_leg.md", late))
+        )
         self.assertTrue(
             any("OWNER-OPENING-03" in f for f in ola.check_definition("definitions/apex_accountability_leg.md", bad))
         )

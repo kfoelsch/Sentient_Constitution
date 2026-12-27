@@ -158,7 +158,7 @@ On the Institution's side:
 
 - **An Institutional Certification Record cites a System's and does not redo it:** It cites the System Certification Record by link and names its version. This file never re-runs a System evaluation, never re-decides a System's class, and never changes a System's outcome, status, or certification conditions.
 - **The Institution's certification cannot lift a System's:** A System that is Not Certified stays Not Certified whatever the Institution's status. A System that holds certification gains no protection from an Institution's finding.
-- **Institutional facts are found once:** Where [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) asks about the operator's governance and incentives, a current Institutional Certification Record for the operator may supply those facts by link. The System's forums still decide whether those facts are enough for that System. They may not find the same institutional fact differently without saying why on the System Certification Record.
+- **Institutional facts are found once:** Where [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) asks about the operator's governance and incentives, a current Institutional Certification Record for the operator may supply those facts by link. The System's forums still decide whether those facts are enough for that System. Any departure from those recorded institutional facts must be explained on the System Certification Record.
 
 On the System's side:
 
