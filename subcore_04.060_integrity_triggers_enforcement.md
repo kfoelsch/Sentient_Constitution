@@ -17,7 +17,7 @@ Subcore 4-F is the constitutional owner of:
 - **Triggers and what follows:**
   - the **integrity trigger categories** every institution uses, each with the floor it carries;
   - **what a trigger sets off**: the investigating seat, the process floors (including the one statement of the no-self-judging floor for integrity matters), the limit on measures before a verified finding, and the outcomes;
-  - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
+  - the **bridge to misconduct designation**: when a verified trigger finding is referred under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and which [Subcore 14-A Anti-Constitutional Misconduct — Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) pattern each trigger category maps to;
 - **Standing controls and outside checks:**
   - the **integrity control map** and **integrity training** that institutions of Class L or higher and covered bodies keep, each in one standard form;
   - the **integrity trigger log** those institutions and covered bodies keep, and the **outside checks** on their maps and logs;
@@ -390,7 +390,7 @@ A verified finding has one or more of these outcomes:
 
 - **Correction:** the affected decision, Act Record, or register entry is corrected or reopened;
 - **Consequences:** remedy, correction, and prevention under [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention);
-- **Standing Record:** a violation Standing Record under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened); and
+- **Standing Record:** a violation Standing Record under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened); and
 - **Referral:** referral to the forum family whose primary stake it is, or for misconduct designation under [§5 When a Trigger Becomes Misconduct](#5-when-a-trigger-becomes-misconduct).
 
 <a id="5-when-a-trigger-becomes-misconduct"></a>
@@ -444,7 +444,7 @@ These may be alleged as **anti-constitutional misconduct**:
 
 Each trigger category has a starting pattern:
 
-| Trigger category | Starting pattern in [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) |
+| Trigger category | Starting pattern in [Subcore 14-A Anti-Constitutional Misconduct — Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) |
 |---|---|
 | Corruption; self-dealing; offers or acceptance of benefit; threats | [Subcore 14-A §5.1 Bribery and Improper Benefit Exchange](subcore_14.010_misconduct_pattern_applications.md#51-bribery-and-improper-benefit-exchange) |
 | Fabricated or inauthentic voices | [Subcore 14-A §4.2 Flooding the Zone and Contest-Pathway Denial](subcore_14.010_misconduct_pattern_applications.md#42-flooding-the-zone-and-contest-pathway-denial); [Subcore 14-A §4.3 Info-Sphere Zone Flooding](subcore_14.010_misconduct_pattern_applications.md#43-info-sphere-zone-flooding) |

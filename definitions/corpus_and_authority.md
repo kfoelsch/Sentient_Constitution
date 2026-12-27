@@ -62,7 +62,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - [documented legitimacy mechanisms](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) under [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism);
       - [adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) and [reauthorization](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism) rules ([Chapter Nineteen §3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails](../core_19.000_governance.md#33-recall-class-pathways-and-mid-cycle-transfer-guardrails); [Chapter Twenty-Three §5 Adoption Framing and Scope of Authority](../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); and
       - the [political-equality floor](../core_19.000_governance.md#61-entitlement-and-eligibility) for constituting or durably restructuring governing authority.
-    - **Rule:** entitled sentients have equal voice at that layer ([Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)).
+    - **Rule** ([Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)): entitled sentients have equal voice at that layer.
   - **Out of scope:**
     - **ordinary participation**, which does not authorize anyone to govern:
       - stakeholder consultation;
@@ -86,7 +86,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
     - Check that the authority being claimed is legitimate under this Constitution. It must:
       - come from a [documented legitimacy mechanism](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism);
       - give every entitled sentient an equal voice where a founding choice is being made (the [political-equality floor](../core_19.000_governance.md#61-entitlement-and-eligibility)); and
-      - keep governing power answerable through the stewardship and Rights-Floor duties ([Chapter Two §19.1 Alignment Requirement](../core_02.050_governance_incentive_application.md#191-alignment-requirement)).
+      - [Chapter Two §19.1 Alignment Requirement](../core_02.050_governance_incentive_application.md#191-alignment-requirement): keep governing power answerable through the stewardship and Rights-Floor duties.
     - Apply [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers): keep founding authorization separate from ordinary stakeholder participation inside already-authorized systems.
     - Do not treat silence, merely using a system, market presence, or branding as the Constitutional Contract or as consent to be governed.
 <a id="constitutional-contract-layer-c"></a>
@@ -437,7 +437,7 @@ See **Anti-Segmentation Principle**.
     - **narrow rights or misuse the hierarchy:**
       - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty](../core_20.000_non_regression.md) non-regression and the Chapter Four opening contract;
       - use Internal Hierarchy as a shortcut to pick a harsher reading, to shrink [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights-Floor protections outside what [Chapter Two](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) expressly allows, or to swap one source layer for another in ordinary reading;
-      - treat Chapter Three definitions as a rival body of law that overrides principles or articles ([Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)); or
+      - [Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation): treat Chapter Three (*Foundational Definitions*) definitions as a rival body of law that overrides principles or articles; or
       - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty](../core_20.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Two**).
 
 ---

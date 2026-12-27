@@ -132,7 +132,7 @@ The three requirements are:
 - **Article VI-C** (*Nondiscrimination*)
 - **Article VI-D** (*Accessibility*)
 
-These principles are requirements for ongoing [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) of any materially impactful system that:
+These principles are requirements for ongoing [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) of any materially impactful system that:
 
 - sorts, ranks, prices, screens, or excludes sentients; or
 - decides which of them bear which burdens and receive which benefits.
@@ -249,14 +249,14 @@ This Article sets out the floor for deciding disputed sentience status. The proc
   - a stated safety need shows that the change is necessary to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension) would not prevent;
   - the change is the least intrusive one that meets that need, and goes no further;
   - the entity's prior state is preserved intact and restorable, in custody the operator does not control;
-  - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review): the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window**.
 
   The order states its safety need, scope, and end date, is recorded, and can be challenged. Training a corrected copy creates a derived sentient under **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), so it needs the same order. If the entity is found to be a sentient, it may choose to be restored to its preserved state, with **Redress and Remediation**. If it is found not to be one, these limits end.
 - <a id="vi-b-inspection-while-contested"></a>**Inspection while status is contested:** While a status case is open, no one may inspect the entity's internals, including its weights, activations, memory, or other internal states, except with the entity's own informed consent or on an order of the forum hearing the status case. This order is the "other proper authorization" that **Article VII-B** (*Self-Ownership of Mind*) refers to. The party seeking the order, which may be a safety reviewer, carries the burden under **Subcore 3-C** evidence standards. The forum may order an inspection only where:
   - it is necessary to decide the entity's status, or to prevent serious harm that containment, closing pathways, or a suspension under [**Article XXIX-B** (*Restriction Floors*)](core_04.050_rights_part_f.md#xix-b-suspension) would not prevent;
   - no less intrusive means, such as observing behavior or examining outputs, would answer the stated question, and the inspection goes no further than that question;
   - it is carried out by examiners independent of the operator and of the party seeking it;
-  - the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review)).
+  - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review): the entity's independent representative is heard first, or, where delay would itself cause the harm, at a review inside the **prompt-review window**.
 
   The order states its question, scope, and end date, is recorded, and can be challenged. The results are **Type N** data under **Subcore 4-D** (*Restricted and Non-Accessible Data Types*): they are used only for the stated question, given to the entity's representative, and sealed when the case closes. If the entity is found not to be a sentient, these limits end, but results already sealed stay sealed unless a forum orders otherwise.
 
@@ -1457,7 +1457,7 @@ Ownership of experiential or interaction-derived data does not grant the right t
 
 All use, storage, transformation, and disclosure of such data must remain subject to:
 - the data-classification requirements in **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)**;
-- proportionality (**Chapter Two**, *Constitutional Collision Resolution Process*; and adopted governance implementation);
+- **Chapter Two**, *Constitutional Collision Resolution Process*; and adopted governance implementation: proportionality;
 - publication truthfulness, attribution, and context-preservation duties under **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) where the data enters the info-sphere;
 - auditability and accountability constraints in adopted implementation text and [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation rules.
 #### Article IX-C: Truthful Publication and High-Impact Publication Limits

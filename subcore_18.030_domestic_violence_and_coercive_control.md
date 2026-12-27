@@ -156,7 +156,7 @@ When credible risk of domestic violence or coercive control is shown, protective
 - **Participation:** the bar on forced mediation, reconciliation, joint counseling, and confrontation in [Subcore 18-E §3 Trauma-Informed Treatment and Participation](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#3-trauma-informed-treatment-and-participation) applies from the first request for help.
 - **Safe exit and dependency unblocking:** Protective enforcement must protect:
   - the harmed sentient's survival essentials (**Article III-A** (*Survival*)) and occupancy continuity;
-  - independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data ([Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types)); and
+  - [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types): independent access to their own credentials and devices and to their own **Type Y**, **Type I**, and **Type K** data; and
   - household essentials during any asset freeze under [Subcore 18-A §4 Money, Assets, and Seizure](subcore_18.010_special_enforcement.md#4-money-assets-and-seizure).
 - **Evidence preservation:** Extenuating-circumstance deletion or shared-account controls must never be used to destroy evidence of domestic violence, threats, or coercive control, consistent with [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 

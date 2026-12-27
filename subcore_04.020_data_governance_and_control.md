@@ -338,7 +338,7 @@ It is permitted **only if** all of the following are true:
 - **Identity and external effects:**
   - **identity abstraction** is context-bound and does **not** produce **persistent or cross-system** attribution without **consent** or **justified override** under **CJS-3.125 §12** (*burden-of-justification and constraint terms*)
   - the system does **not** materially affect **sentient reputation external to the system**
-  - the system does **not** materially affect **sentient survival or foundational resources** (**Articles I–III and VI**)
+  - **Articles I–III** and **VI** (*Equal Basic Rights*): the system does **not** materially affect **sentient survival or foundational resources**
   - the system does **not** materially affect **shared infrastructure stability**, **resource systems or external economic structures**, or **the integrity of the info-sphere**
 - **Accountability and participant protection:**
   - **system-level accountability** is preserved and all actions within the system remain attributable at an audit level consistent with:
@@ -491,7 +491,7 @@ It applies to **every** system that collects, infers, or transmits data about se
 Before collection begins, operators must tell affected sentients, in a form reachable without expert tools:
 - **Data and purpose:**
   - the **data types** collected or inferred, using the types in **[Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)** and consistent with the [System Data Types Record](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance) where one is required
-  - the **purpose** of each type, and that the data will not be used beyond it ([§4.1 Reclassification and lifecycle governance](#41-reclassification-and-lifecycle-governance))
+  - [§4.1 Reclassification and lifecycle governance](#41-reclassification-and-lifecycle-governance): the **purpose** of each type, and that the data will not be used beyond it
 - **Recipients, retention, and access:**
   - **recipients**, including processors and other systems the data is linked to
   - the **retention period** or the rule that sets it

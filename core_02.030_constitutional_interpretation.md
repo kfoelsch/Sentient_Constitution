@@ -143,7 +143,7 @@ It must not be used to bypass:
 - practical access;
 - timely resolution;
 - restoration and rollback paths;
-- functional independence and separation of duties ([Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)); or
+- [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties): functional independence and separation of duties; or
 - accountability.
 
 Whether a requirement was met is judged on what the act substantively is and does, shown by evidence that can be checked, not on the actor's own label, self-report, or paperwork.

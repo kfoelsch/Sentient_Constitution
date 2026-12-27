@@ -273,9 +273,9 @@ This file is the constitutional owner of definitions on **accountability and red
   - **In scope:**
     - **Covers:** Any formal, binding directive issued under lawful constitutional authority that requires a named sentient, system, or institution to act or stop acting:
       - **Standing and violation directives:**
-        - a final standing effect ([Chapter Thirteen §3 Final Standing Effect](../core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
-        - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction)); or
-        - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement)); and
+        - [Chapter Thirteen §3 Final Standing Effect](../core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect): a final standing effect;
+        - [Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction): a remedy or correction order; or
+        - [Chapter Twelve §4 Lock Design and Enforcement](../core_12.000_violation_consequences.md#4-lock-design-and-enforcement): a standing lock or special lock; and
       - **Forum and certification directives:** a forum order — including an interim or emergency measure ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)) — or a certification outcome that requires a system or institution to act.
     - **Rule:** Every binding order must name the specific sentient, system, or institution bound by it, the enforcement body responsible for carrying it out or verifying compliance, and its time limit under [Chapter Eighteen Enforcement](../core_18.000_enforcement.md#chapter-eighteen-enforcement), and takes effect from its stated or final date unless paused by a [Freeze](accountability_and_redress.md#defa-s112-freeze).
     - **Not a defense:** Filing a challenge, appeal, or secondary review does not suspend a binding order without a forum-ordered [Freeze](accountability_and_redress.md#defa-s112-freeze), and a missing enforcement-body assignment does not excuse compliance in the meantime.
@@ -287,7 +287,7 @@ This file is the constitutional owner of definitions on **accountability and red
     **Primary assessment:**
     - **Lawful issuance and clarity:** check that the issuing body held lawful authority and that the binding order names the bound party, the required action or restraint, the responsible enforcement body, and the time limit;
     - **Timely delivery:** verify that the binding order was carried out within its window under [Chapter Eighteen §5 Time Limits and Missed Deadlines](../core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) and was not stalled or evaded; and
-    - **Bounded execution:** verify that enforcement stopped at the terms of the binding order and ended when the order completed or lifted ([Chapter Eighteen §7 Delivered as Found, and No Further](../core_18.000_enforcement.md#7-delivered-as-found-and-no-further)).
+    - **Bounded execution** ([Chapter Eighteen §7 Delivered as Found, and No Further](../core_18.000_enforcement.md#7-delivered-as-found-and-no-further)): verify that enforcement stopped at the terms of the binding order and ended when the order completed or lifted.
 <a id="binding-order-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
@@ -562,14 +562,14 @@ This file is the constitutional owner of definitions on **accountability and red
 
       While those facts hold, the enforcement body acts on it, and negotiates within normal limits, without going back to the forum. A step is paused or abandoned only when a named material fact changes materially, in a way that would have led the forum to issue a different Enforcement Record or none.
     - **Rule:** Enter the forum’s written authorization for a special-enforcement step on the Forum Case Record, and classify its contents under [Subcore 4-A §7 Data Classifications](../subcore_04.010_data_types.md#7-data-classifications):
-      - **Type O by default once open or completed:** the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O** ([Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data));
+      - **Type O by default once open or completed** ([Subcore 4-C §5 Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)): the Enforcement Record's existence, issuing authority, authorized scope, and outcome are **Type O**;
       - **Type S while operational secrecy is needed:** parts whose advance or immediate disclosure would defeat the step or put a sentient, witness, or responder in danger are held as **Type S** ([Subcore 4-D §8 Type S](../subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data)) on a reviewable clock, moving to **Type O** (or a **Type O** summary) as soon as that risk ends; and
       - **Type I / Type N preserved:** victim, witness, contact, location, and private Standing Record details (slots 1–4) keep their **Type I** or **Type N** protections and are never exposed by **Type O** release or **Type S** expiry.
     - **Not a defense:** An unwritten authorization does not establish an Enforcement Record.
   - **Out of scope:**
     - the binding order and findings it carries out, which the merits decision sets;
     - an [Interim Hold](accountability_and_redress.md#defa-s113-interim-hold), which limits an authority while facts are still being verified; and
-    - the floors for each step, which [Subcore 18-A](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) states —
+    - the floors for each step, which [Subcore 18-A Special Enforcement](../subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) states —
     those sit under their own homes, not under this entry.
   - A challenge goes to the Standing Record it rests on, under [Chapter Fifteen §5.5 Contests of Standing Records](../core_15.000_forum.md#55-contests-of-standing-records), not to the Enforcement Record or to a single step.
   - The rule is stated in [Subcore 18-A §3.1 Whether to Act](../subcore_18.010_special_enforcement.md#enforcement-record); this entry is the Chapter Three meaning only.
@@ -752,7 +752,7 @@ This file is the constitutional owner of definitions on **accountability and red
 - **What must hold**
   - **Primary failure:** It is non-compliant to:
     - use informal delay or silence instead of a documented Freeze when one is required;
-    - keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+    - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): keep a Freeze indefinite without a documented review trigger or review begun inside the **prompt-review window**;
     - block [Contestability](accountability_and_redress.md#defa-s17-contestability) or required component review;
     - treat a Freeze as final approval or a merits decision;
     - label a [Merits Determination](accountability_and_redress.md#defa-s114-merits-determination) as a Freeze;
@@ -1162,7 +1162,7 @@ This file is the constitutional owner of definitions on **accountability and red
   - **Custody, view limits, and challenges:**
     - **Who may make a version:** only the office that holds the official record, acting under published authority ([Record Seat](governance_architecture.md#defa-s37-record-seat); [Record Custodian](governance_architecture.md#defa-s36-record-custodian)). The sentient or system whose act is recorded, and anyone in its control line, may ask for a change but cannot make it. The request is logged whether or not it is acted on.
     - **Limits on what is shown apply to the view, not the official record:** privacy, safety, or security limits change what a reader sees. The full version is kept for authorized reviewers, and the shown version says that something is withheld and why. Where a higher rule requires material to be removed, the removal is itself recorded: what kind of material, under what authority, and when.
-    - **A challenge does not freeze or erase the official record:** it stays inspectable, its prior versions stay, and its status shows that it is under challenge ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)).
+    - **A challenge does not freeze or erase the official record** ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)): it stays inspectable, its prior versions stay, and its status shows that it is under challenge.
 <a id="record-integrity-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — used together to test whether an official record can still be relied on by someone who is not its keeper.

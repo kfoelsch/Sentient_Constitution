@@ -194,7 +194,7 @@ The detailed how-to-measure rules live on each definition:
   - [Educational Agency](agency_consent_expression.md#defp41-educational-agency)
 - **Privacy:** the [Privacy (Informational) cluster](privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) in the Continuity band.
 
-Binding nondiscrimination, accommodation, education, or privacy requirements arise when Chapter Four, [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
+Binding nondiscrimination, accommodation, education, or privacy requirements arise when Chapter Four (*Foundational Rights*), [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
 
 ---
 

@@ -33,7 +33,7 @@
 
 - Upstream:
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*§§1–6: purpose, role, and scope; supervision and standards; default venue and primary stakes; forum cases; transfer, consolidation, and anti-self-judging*);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1 records and Question 2 measurement that supply disputes this chapter routes*);
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1 records and Question 2 measurement that supply disputes this chapter routes*);
   - [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §8) (*standing-slot grammar*);
   - [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) (S10-D §8) (*shared five-times LEQU bands and separate axis records*);
   - [Subcore 10-D §§5.1–5.2](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles) (S10-D §6) (*cross-axis normalized descriptor catalog, including Contribution Axis and Violation Axis descriptors that do not move slots*);
@@ -199,7 +199,7 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 - technical standards;
 - expert administrative procedure;
 - evidence stewardship;
-- advice to an Institutional Forum on the privacy and security of record custody, key handling, and audit when an adopter sets a level of trust ([Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));
+- [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust): advice to an Institutional Forum on the privacy and security of record custody, key handling, and audit when an adopter sets a level of trust;
 - textbook or curriculum integrity;
 - standards governance;
 - review of a danger stop, under [Subcore 7-AA §7.3 Which Forum Reviews It](subcore_07.270_public_inspection_office.md#73-which-forum-reviews-it);
@@ -246,14 +246,14 @@ The **subsections** **below** **follow** **section** **4**’s **default** **ven
 - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) scope, Institutional Charter amendment authority, Institutional Charter–behavior mismatch, or operation outside chartered scope;
 - institutional-duty compliance and performance under **[CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody)** (*Institutional design, separation of powers, and authority custody*), **[CI-8.210](corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md#ci-8210-classification-linked-institutional-obligations)** (*Classification-linked institutional obligations*), and cognate layers;
 - local enforcement of shared cross-jurisdiction or cross-institution standards;
-- the level of trust an adopter extends to another adopter, as challenged by a sentient under that adopter's authority and not by the other adopter ([Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust));
+- [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust): the level of trust an adopter extends to another adopter, as challenged by a sentient under that adopter's authority and not by the other adopter;
 - institutional-mandate and Rights-Floor component questions in system-alignment proceedings where an institution is a necessary party or institutional mandate is primary.
 
 **Local enforcement.** Where shared cross-jurisdiction or cross-institution standards apply, **Institutional Forums** are the default **local enforcement** forum unless primary-stakes routing places the matter elsewhere.
 
 **Alignment components.** **Institutional Forums** hold reviewable institutional-mandate and Rights-Floor component authority in system-alignment certification and related proceedings where an institution is a necessary party, the operator or steward is institutional, or institutional mandate or supervised compliance is the primary stake.
 - **Integrity** forums remain the default official lead for whole-system and institutional constitutional alignment certification and validation.
-- Component detail for those proceedings lives in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) and must **implement, not narrow**, this allocation.
+- Component detail for those proceedings lives in [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) and must **implement, not narrow**, this allocation.
 
 When a certification review finds misalignment or a defect, the **Integrity** lead routes the remediation-readiness finding through [Subcore 8-D §4.3 Remediation Readiness: Willingness and Capacity to Correct](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#43-remediation-readiness-willingness-and-capacity-to-correct) and, for an Institution, [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution). The lead forum decides readiness; Technical Forums supply capacity evidence and Institutional Forums supply governance and incentive evidence where the cause lies there. The operator or steward supplies evidence but does not decide its own readiness. The readiness finding, proof step, and any denial or revocation remain on the System or Institutional Certification Record and follow the Chapter Nine process for a System or the Chapter Eleven process for an Institution; this creates no separate standing or merits track.
 
@@ -299,7 +299,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
   - release-from-condition findings.
 - **Integrity** forums remain the default official lead for whole-system and institutional constitutional alignment certification and validation.
 - Where material ecological exposure exists, timely Environment Forum environmental-alignment findings are required component determinations; sequencing with Integrity lead coordination is governed by **section 3.5**.
-- Component detail for those proceedings lives in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) and must **implement, not narrow**, this allocation.
+- Component detail for those proceedings lives in [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) and must **implement, not narrow**, this allocation.
 
 **Provisional operational law.** The **provisional implementation operational law** framework in **section 3.7** applies to **Environment Forums** within their lawful scope.
 
@@ -344,7 +344,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
 - diagnose interlocking **misalignment** among processes, systems, institutions, or contest pathways — including dependencies, choke-points, concealment or capture risk, and remedial sequencing;
 - state binding integrity findings on those points on the Forum Case Record before that forum.
 
-**Constitutional alignment certification and validation.** **Integrity Forums** are the default official forum for certifying whether a new materially impactful system is constitutionally aligned enough to operate within its claimed scope, and for periodically validating whether existing systems remain aligned as their behavior, scale, dependency, incentives, or risk profile changes. They hold the same role for an Institution under [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), where the forum body itself is an Institution and the anti-self-judging rules of **Chapter Fifteen section 6** apply to it ([Subcore 9-D §3.3 Forums, Certifiers, and Record Offices as Institutions](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#33-forums-certifiers-and-record-offices-as-institutions)).
+**Constitutional alignment certification and validation.** **Integrity Forums** are the default official forum for certifying whether a new materially impactful system is constitutionally aligned enough to operate within its claimed scope, and for periodically validating whether existing systems remain aligned as their behavior, scale, dependency, incentives, or risk profile changes. They hold the same role for an Institution under [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), where the forum body itself is an Institution and the anti-self-judging rules of **Chapter Fifteen section 6** apply to it ([Subcore 9-D §3.3 Forums, Certifiers, and Record Offices as Institutions](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#33-forums-certifiers-and-record-offices-as-institutions)).
 - They apply technical-forum specifications, methods, and expert evidence where material, but their judgment also includes constitutional, institutional, ecological, rights, anti-capture, and remediation considerations.
 - The **Integrity** forum remains the official lead forum for the System or Institutional Certification Record unless primary-stakes routing, anti-self-judging protection, or certification assigns a component question elsewhere.
 - Where the system has material ecological exposure, environmental-precondition dependency, lifecycle burden, restoration duty, or reasonably foreseeable ecological risk, the **Environment** forum family's environmental-alignment component determination (sign-off or objection) is required before final certification, validation, recertification, or material release from environmental conditions. Lead **Integrity** coordination must not finalize certification, validation, recertification, or material release from environmental conditions while a timely Environment Forum objection, remediation condition, or environmental question for ruling remains unresolved.
@@ -356,7 +356,7 @@ When a certification review finds misalignment or a defect, the **Integrity** le
   - suspension or constraint recommendations within lawful scope;
   - referral to another forum family; or
   - certification to **Constitutional** forums where constitutional meaning, validity, or class-wide structural remedy is materially at issue.
-- Component detail for those proceedings lives in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) and must **implement, not narrow**, this allocation.
+- Component detail for those proceedings lives in [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) and must **implement, not narrow**, this allocation.
 
 **Supervisory coordination.** An **Integrity** forum that issues an **alignment** ruling retains lead responsibility for one coordinated record for that proceeding, as **Chapter Fifteen section 5** provides, and must manage neutral coordination — including freezes, sequencing, status review, and implementation milestones — until alignment remediation is achieved or the forum lawfully closes supervision.
 - Coordination must not convert the forum into party advocacy.
@@ -899,7 +899,7 @@ These rules set how often review recurs and what counts as delay:
   - designed backlog, chronic underfunding, or inaccessible intake that defeats **Article XVII-B** (*Right to Redress and Remedy*) practical access;
   - delay regimes designed to exhaust claimants;
   - self-created delay, procedural layering, forum shopping, or record fragmentation used to prolong resolution without milestone justification;
-  - treating allegations as verified standing inputs to buy time ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate));
+  - [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate): treating allegations as verified standing inputs to buy time;
   - treating restricted-evidence status, or a dispute about access to restricted information, as a reason for a slower column, a longer window, or a continuation (restricted evidence does not slow the clock);
   - [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways) through delay, opacity, or resolver bias;
   - treating a met throughput, closure, or docket target as timely resolution while the harm the matter concerns continues;

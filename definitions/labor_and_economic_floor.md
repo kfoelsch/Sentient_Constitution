@@ -637,7 +637,7 @@ This file is the constitutional owner of definitions on **labor and economic flo
     - claiming identifiable sentient-produced work may be used just because it is labeled "not personal data";
     - sentient-produced work carved out of scope solely because it has been pooled or aggregated, labeled de-identified, or called non-personal data; and
     - withdrawal of consent treated as unavailable once the work has been ingested, where **Article IX-B** (*Experiential and Derived Data Rights*) duties apply.
-  - **Tertiary failure:** treating sentient-produced work as usable without consent or attribution just because its producer is synthetic ([Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)).
+  - **Tertiary failure** ([Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)): treating sentient-produced work as usable without consent or attribution just because its producer is synthetic.
 
 ---
 

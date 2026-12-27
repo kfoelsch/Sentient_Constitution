@@ -157,7 +157,7 @@ Where capacity is insufficient for normal operations, forums must prioritize:
 
 - matters involving imminent loss of life or irreversible harm;
 - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) needs likely to become impossible if delayed;
-- detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+- [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window**;
 - inability-to-form and anti-self-judging cases that block lawful merits adjudication;
 - matters where delay would predictably extinguish practical remedy.
 

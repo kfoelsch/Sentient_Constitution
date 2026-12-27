@@ -610,8 +610,8 @@ That is a constitutional duty, not optional culture. Shared systems should make 
 **Celebration** honors **traceable**, **non-misleading** accomplishment and prosocial coordination. That includes uplift and stewardship narratives tied to verified [contribution](definitions/standing.md#defa34-contribution-nature).
 
 Celebration must not:
-- substitute for real progress toward underlying constitutional objectives where proxy optimization has diverged from them ([§3 Foundational Objective: Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim))
-- become **capture** of acclaim or prestige ([§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture))
+- [§3 Foundational Objective: Wellbeing](#3-foundational-objective-wellbeing-flourishing-aim): substitute for real progress toward underlying constitutional objectives where proxy optimization has diverged from them
+- [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture): become **capture** of acclaim or prestige
 - excuse avoidance of accountability where Safety, Truth, or rights protections are implicated
 
 <a id="323-aspiration"></a>
@@ -1053,7 +1053,7 @@ Even then, keep as much honesty and checkability as you safely can. Use protecte
 
 **Security weaknesses:** a weakness in a system or process that someone could use to alter a vote, a record of official acts or entitlements, or a safety control is a safety-sensitive limit of this kind. Disclosure runs in this order:
 
-- **Told once confident:** that the weakness exists, what it could affect, and what is being done about it are disclosed to those who rely on the system or process as soon as there is confidence in the information needed to communicate the issue accurately ([Communication Confidence](definitions/truth_and_publication.md#defo29-communication-confidence));
+- **Told once confident** ([Communication Confidence](definitions/truth_and_publication.md#defo29-communication-confidence)): that the weakness exists, what it could affect, and what is being done about it are disclosed to those who rely on the system or process as soon as there is confidence in the information needed to communicate the issue accurately;
 - **May wait:** only the details that would help someone use the weakness, and only until it is fixed or the danger has otherwise passed, under [12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) and [Security-Sensitive Disclosure Balance](definitions/truth_and_publication.md#defo27-security-sensitive-disclosure-balance); and
 - **Published in full:** once it is fixed, the full account is published, including how long the weakness was open and whether anyone used it. The wait never hides that it was used.
 
@@ -1247,7 +1247,7 @@ Trust fails when:
 - reliance is built or kept through suppression, deception, hidden risk-shifting, or similar tactics — including anything that materially undermines sentients' ability to detect and challenge systemic risk; or
 - reliance is endorsed or continued while documented problems materially threaten a system's alignment with this Constitution or cause misalignment with it.
 
-The [Subcore 8-B — **System Alignment Certification**](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) process under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is where systems demonstrate that their trust claims hold up: certification must verify that a system's actual behavior matches its representations, on a contestable System Certification Record — not merely on operator assertion.
+The [Subcore 8-B — **System Alignment Certification**](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) process under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is where systems demonstrate that their trust claims hold up: certification must verify that a system's actual behavior matches its representations, on a contestable System Certification Record — not merely on operator assertion.
 
 Trust also rests on what happens when a system fails. A trustworthy system fixes what it gets wrong: [§6.1 Correction and Remedy](#61-correction-and-remedy) makes correction part of Trust, not an afterthought.
 

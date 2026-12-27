@@ -38,7 +38,7 @@ Chapter Four is the constitutional owner of **Rights Floors** and rights-level i
 - Upstream: [Chapter Two §12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12); [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5).
 - Upstream: [Chapter Two §19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19).
 - Upstream: Subcores 3-A to 3-C; Chapter Three definitions.
-- Downstream: **Parts A through D** of this chapter; [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification); [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B).
+- Downstream: **Parts A through D** of this chapter; [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification); [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B).
 - Downstream: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [§2.2 Owner Non-Relocation](#22-owner-non-relocation).
 - Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation) and the [Chapter One — constitutional owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000); [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
 - Read with: [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
@@ -175,9 +175,9 @@ Every part is read with the chapter-wide [Interpretive Boundaries](#interpretive
 
 The Rights Floor must work in real life, not just on paper. This section covers:
 
-- what that means for essentials ([§2.1.1 Essentials in Practice](#211-essentials-in-practice));
-- the checks that enforce it ([§2.1.2 Enforcement Checks](#212-enforcement-checks)); and
-- where recurring issues are routed ([§2.1.3 Interpretive Hubs](#213-interpretive-hubs)).
+- [§2.1.1 Essentials in Practice](#211-essentials-in-practice): what that means for essentials;
+- [§2.1.2 Enforcement Checks](#212-enforcement-checks): the checks that enforce it; and
+- [§2.1.3 Interpretive Hubs](#213-interpretive-hubs): where recurring issues are routed.
 
 ##### 2.1.1 Essentials in Practice
 
@@ -192,7 +192,7 @@ Three ideas show what this means for essentials:
 Enforcement depends on real checks, not just rules on paper:
 
 - **Checking that systems work**
-  - **Systems get verified before they go live:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) make sure materially impactful systems actually meet the rules before anyone relies on them at scale.
+  - **Systems get verified before they go live:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) make sure materially impactful systems actually meet the rules before anyone relies on them at scale.
   - **You can challenge and audit unreliable systems:** **Article XVII** (*Right to Reliable and Trustworthy Systems*) gives sentients the right to challenge and audit systems that affect them.
 - **Challenging decisions and keeping access open**
   - **Sentients can push back on certification decisions:** Chapters Eight to Ten also provide ways to contest the System Certification Record, demand stakeholder and accessibility review, keep supervisory sequencing in place, and challenge alignment decisions that do not hold up.
@@ -210,7 +210,7 @@ Unless a more specific article supplies a different rule, recurring issues route
   - **Article III-A** (*Survival*) — the floor for food, water, shelter, and what you need to keep going
   - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*) — for challenging a decision or auditing how essentials are being delivered
   - **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*) — so rules about who can file a case do not block access to survival protections
-- **System alignment certification** — [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification); [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+- **System alignment certification** — [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification); [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
 
 **Verification and remedy**
 - **Audit records and independent verification** — **Article XVIII** (*Audit, Transparency, and Independent Verification*) with **Subcores 3-A to 3-C**
@@ -225,7 +225,7 @@ Unless a more specific article supplies a different rule, recurring issues route
   - [Chapter Two §12.1.5 Rights-Collision Decision Test](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test)
 - **Key Practical Process Pipelines**
   - **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*)
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation)
   - [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together)
 
 Shorter cross-references to those themes elsewhere in this chapter incorporate these anchors.
@@ -271,7 +271,7 @@ Under [§2.2 Owner Non-Relocation](#22-owner-non-relocation), the operating rule
 
 - **Locks and liberty restrictions:** lock design, the special locks, and liberty-restricting safeguards are in:
   - [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement), including [§4.4.5 Coercive or Liberty-Restricting Safeguards](core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards); and
-  - [Subcore 12-A](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
+  - [Subcore 12-A Special Locks in Detail](subcore_12.010_special_locks.md#subcore-12-a-special-locks-in-detail).
 - **Expression locks:** [Chapter Twelve §4.4.8 Expression Locks](core_12.000_violation_consequences.md#448-expression-locks).
 - **Emergency measures:** emergency measures and their continuation burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 - **Standing:** Chapter Ten.
@@ -933,7 +933,7 @@ This Article states **constitutional floors** for survival and equal access unde
 Those rules may decide how support is delivered. They must not be used to take away or get around any floor this Article guarantees, or to shut any sentient out on unfair, discriminatory grounds that this Article or **Article VI** (*Equal Basic Rights*) forbids.
 
 - **Fiscal orientation:** Fees and charges must not undermine minimum access to survival-relevant inputs; detailed fiscal orientation is governed by the implementation text listed for this Article.
-- **Dependent systems:** Some systems that sentients significantly depend on control access to what this Article protects — survival essentials, bodily-maintenance and healthcare services, or working conditions. They may supply it, hand it out, set its price, host it, or cut it off. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
+- **Dependent systems:** Some systems that sentients significantly depend on control access to what this Article protects — survival essentials, bodily-maintenance and healthcare services, or working conditions. They may supply it, hand it out, set its price, host it, or cut it off. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
 
 #### Article III-A: Survival
 <details>
@@ -945,7 +945,7 @@ Those rules may decide how support is delivered. They must not be used to take a
 - Read with: [**Article III-F** (*Safe Products and Health Information*)](#article-iii-f-safe-products-and-health-information) for the safety of food, water, and other essentials as supplied.
 - Read with: [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) for the office that helps every sentient get and keep a home.
 - Read with: Chapter Three [*Occupancy Continuity*](definitions/living_conditions_and_belonging.md#defc-s72-occupancy-continuity) and [*Essential-Environment Non-Commodification*](definitions/living_conditions_and_belonging.md#defc-i14-essential-environment-non-commodification); where applicable, the joint-invocation cluster at [**§3.7** *Bodily-Maintenance Access, Safe Conditions, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, Rest, and Anti-Displacement Floor*](definitions/living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment).
-- Downstream: [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems gate or sustain delivery; **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
+- Downstream: [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems gate or sustain delivery; **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*); **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*); [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2).
 </details>
 
 <details>
@@ -1257,7 +1257,7 @@ This Article sets out the safe-products floor, the information floor, the duty t
   - safety warnings, health claims, nutrition facts, ingredients, and allergen information that are accurate and complete enough to act on, including possible cross-contact;
   - a plain statement of what is unknown or untested, never a gap that reads as safe;
   - health, nutrition, and "free-from" claims backed by evidence, checked against suppliers' claims where health depends on them, and kept current when contents, suppliers, or processes change; and
-  - information that sentients with different sensory, cognitive, and language needs can use, available when they decide (**Article VI-D** (*Accessibility*); [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help)).
+  - **Article VI-D** (*Accessibility*); [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help): information that sentients with different sensory, cognitive, and language needs can use, available when they decide.
 
   Where the party uses a sentient's own health, allergy, or dietary information to tailor what it says, it must apply that information correctly and use it only for that purpose ([Chapter Two §14.1.2 Derived-Information Principle](core_02.030_constitutional_interpretation.md#1412-derived-information-principle)).
 - **Harm reports and corrective notice:** Reports of harm must be taken in without suppression and acted on. When information turns out to be wrong, or a product turns out to be unsafe, everyone who relied on it must be told inside the notice window for the urgency of the harm ([Notification Urgency](definitions/timing_and_urgency.md#defc-i29-notification-urgency) NU-1 to NU-3) and reached where they are, including those who do not respond, and the unsafe product or wrong information must be contained and corrected everywhere it appears inside the containment and correction windows for that urgency ([Correction Urgency](definitions/timing_and_urgency.md#defc-i13-correction-urgency) CU-1 to CU-4). Remedy follows **Article XVII-B** (*Right to Redress and Remedy*).
@@ -1446,7 +1446,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 - **Accessibility** ([Chapter Two §5.2 Plain-Language Accessibility](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty)): sentients must be able to understand and actually use those paths, with the [Accessibility](definitions/community_and_fairness.md#defp-i1-accessibility) they need — not access that exists only on paper.
 - **Limits** ([Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline)): any restriction or difference in treatment must be [necessary](definitions/harm_and_proportionality.md#defa-i6-necessity) and [proportionate](definitions/harm_and_proportionality.md#defa-i7-proportionality), reversible where possible, and subject to oversight.
 
-**Institutional guarantees and dependent systems:** The institutional guarantees in **Article III** (*Survival and Essential Access*) may also be used to secure education. They may not be used to defeat any floor in this Article. Some systems that sentients significantly depend on control access to education. They may supply it, set its price, host it, or cut it off. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
+**Institutional guarantees and dependent systems:** The institutional guarantees in **Article III** (*Survival and Essential Access*) may also be used to secure education. They may not be used to defeat any floor in this Article. Some systems that sentients significantly depend on control access to education. They may supply it, set its price, host it, or cut it off. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies to those systems. The way they work cannot be used to shrink the Rights Floors in this Article.
 
 **Equal standing:** These apply jointly with this Article where enforcement is at issue:
 
@@ -1607,7 +1607,7 @@ These requirements keep shared infrastructure, and everyone who depends on it, f
 
 **Certification of shared-resource systems:**
 
-- **When certification applies:** A system with significant impact that divides up, routes, funds, or draws from shared infrastructure or core dependencies that other systems or sentients rely on must go through [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+- **When certification applies:** A system with significant impact that divides up, routes, funds, or draws from shared infrastructure or core dependencies that other systems or sentients rely on must go through [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
   - **Class sets the depth:** How closely the system is examined depends on its [Subcore 8-B — system class](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation). Class is set by what the system actually does, how much others depend on it, and how much could go wrong — not by what its operator calls it.
   - **Higher class, more proof:** The higher the class, the stronger the proof the system must give that it [Subcore 8-B — pays its fair share back](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation), and the more often it is re-checked.
   - **Growth means reclassification:** If others come to depend on the system more heavily, it must be reclassified and certified again at the higher class.
@@ -1629,7 +1629,7 @@ These requirements keep shared infrastructure, and everyone who depends on it, f
 - Read with: Continuity measurement family (*Dependency and resource flows as constitutional measurement*); [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **oversight** through transparent dependency maps and auditable resource-flow records, **participation** in contestable review under **Article XVIII-A** (*Auditability and Observable Evidence*); [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — **Flourishing** (visible cost-and-benefit allocation) and **Continuity** (durable dependency visibility across changing systems).
 - Downstream:
   - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems allocate, route, fund, or extract from shared infrastructure or foundational dependencies;
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) where systems allocate, route, fund, or extract from shared infrastructure or foundational dependencies;
   - **[CS-4.335](corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md#cs-4335-resource-allocation-and-funding-stewardship)** (*Resource allocation and funding stewardship*), and
   - **[CS-4.325](corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md#cs-4325-adaptive-sustainability-and-ecosystem-resilience)** (*Adaptive sustainability and ecosystem resilience*).
 </details>
@@ -1655,7 +1655,7 @@ These requirements keep shared infrastructure, and everyone who depends on it, f
 
 *In plain terms: systems must keep an honest, up-to-date picture of what they rely on, who relies on them, where resources, goods, services, labor, information, and money flow, and where relationships are one-sided or hidden. System Alignment Certification is where that picture is checked, so funders, auditors, and affected parties can see who bears the costs and who captures the benefits.*
 
-This Article sets the floor for dependency mapping and resource-flow transparency. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is where that floor is verified.
+This Article sets the floor for dependency mapping and resource-flow transparency. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is where that floor is verified.
 
 - **What must be mapped:** Systems must maintain documented, auditable maps and records of:
   - material upstream and downstream dependencies;
@@ -1712,7 +1712,7 @@ This Article sets the floor for dependency mapping and resource-flow transparenc
 
 *In plain terms: systems that lean heavily on shared foundations must put enough back to keep them running, in real and traceable resources, not gestures. Shared money and capacity should be split with attention to who is truly dependent, who has real alternatives, environmental burden, and whether use can last, not mainly to whoever wins in the short run. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) is where this is checked: certification compares what a system takes from shared infrastructure with what it gives back, using the maps and flow records that **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) requires. Where arrangements concentrate wealth, power, control, or opportunity in ways that harm others, Chapter Two non-concentration rules add further scrutiny on top.*
 
-This Article sets the minimum rules for sharing the load fairly between systems. It also covers [Cross-System Extraction](definitions/efficiency_capacity_dependency.md#defc-s31-cross-system-extraction): when a system uses shared infrastructure that others depend on but does not put enough back to keep it running. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is where that floor is verified.
+This Article sets the minimum rules for sharing the load fairly between systems. It also covers [Cross-System Extraction](definitions/efficiency_capacity_dependency.md#defc-s31-cross-system-extraction): when a system uses shared infrastructure that others depend on but does not put enough back to keep it running. [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is where that floor is verified.
 
 - **What the floor requires:**
   - **Fair allocation:** Funding and allocation of shared infrastructure and foundational dependencies must account for:

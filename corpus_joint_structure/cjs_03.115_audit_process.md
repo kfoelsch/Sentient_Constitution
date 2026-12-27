@@ -25,7 +25,7 @@
     - **Article VII-B** (*Self-Ownership of Mind*)
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor; this file owns cross-implementation *how* / *when*
     - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
-    - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
+    - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
   - **Joint Structure:**
     - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
     - **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)** (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
@@ -91,7 +91,7 @@ Auditing **is not**:
   - a rubber stamp, marketing packet, or forever pass
   - the same thing as [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) alone — SAC is one large sibling mode
 - **Not a monopoly or a substitute:**
-  - a single auditor, operator, or gatekeeper monopolizing review (**Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*))
+  - **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*): a single auditor, operator, or gatekeeper monopolizing review
   - a substitute for challenge and remedy under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*)
 - **Not satisfied by assertion:**
   - satisfied by saying "audit happened" when outputs are missing, unreachable, or typed more restrictively than justified

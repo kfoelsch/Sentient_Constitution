@@ -1869,4 +1869,10 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Two thousand six hundred and eighty-fifth move (Subcore 4-G chart: Push 3 leads to Push 5, custodian, asked in session, 2026-12-26, chart only).** In the section 3 chart, the link to Push 5 now comes from Push 3 instead of Push 2, because section 6 says that Push 3 gives every other push its oversight. Push 2 still reaches Push 5 through Push 3, and the direct link from Day 1 stays, because Push 5 runs from the effective date. No operative text changed. Committed.
 
+**Two thousand six hundred and eighty-sixth move (Tier 2 citation baselines cleared: cite_title_in_link and subcore_cite_title, custodian, asked in session, 2026-12-26, no change of meaning).** Cleared two major shrink-only citation baselines across the corpus and resolved all touched-line ripple findings:
+  - **`cite_title_in_link` (299 → 0):** ran `tools/cite_title_in_link_audit.py --fix` across 77 files to move trailing glosses into link text and place cites ahead of descriptions (`CITE-TITLE-IN-LINK-01` / `CITE-FIRST-01`).
+  - **`subcore_cite_title` (347 → 0):** added canonical subcore H1 titles to 360 bare `[Subcore N-X](…)` links across 85 files (`SUBCORE-CITE-02`).
+  - **Touched-line ripple cleanup and bonus shrinkage:** resolved touched-line findings in `article-cite-gloss-audit` (1), `corpus-ref-name-audit` (1), `article-list-order-audit` (2), `ch10-duplication-audit` (2), `chapter-cite-name-audit` (**2563 → 2536**), `reference-density-audit` (**493 → 472**), `structure-density-audit` (**1738 → 1723**), and `section-split-audit` (split `core_21.000` §9 into §§9.1–9.2 and `subcore_07.160` §7 into §§7.1–7.2).
+  - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
 **Next file:** [README.md](README.md)

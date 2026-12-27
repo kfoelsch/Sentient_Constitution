@@ -318,7 +318,10 @@ See **Anti-Segmentation Principle**.
     - **Covers:**
       - **Axis I** measures **positive-only** constitutional outcomes: meeting the **baseline** and making **demonstrable** improvements beyond it under the applicable functional system conditions.
       - Those outcomes may affect **standing effect** only when they rest on auditable, contestable, demonstrable verified contribution records that satisfy Subcores **3-A to 3-C** and Subcore 10-B §6.1 (*Minimum Record Contents*).
-      - Chapter Three pointer; canonical mechanics: [Subcore 10-B](../subcore_10.020_standing_assessment.md) [Subcore 10-D section 8](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes), read with [**sections 3–4**](../subcore_10.020_standing_assessment.md#3-the-three-questions) and **§3.1 Minimum record contents**; [Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for contribution-linked effects.
+      - Chapter Three (*Foundational Definitions*) pointer; canonical mechanics live in:
+        - [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md) (read with [**sections 3–4**](../subcore_10.020_standing_assessment.md#3-the-three-questions));
+        - [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); and
+        - [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for contribution-linked effects.
     - **Rule:** Measure positive-only verified constitutional outcomes on the Contribution Axis under the stated conditions.
     - **Not a defense:** A violation finding does not count as a contribution measurement.
   - **Out of scope:**
@@ -326,7 +329,7 @@ See **Anti-Segmentation Principle**.
     - [Participant Standing](standing.md#defa38-participant-standing) (**Article XXVIII** (*Standing and Participation Status*) participation status and role eligibility).
     - Violation Axis scores, averages, nets, or offsets against Axis I.
     - reputation, popularity, formal-channel pedigree, unverified self-reports, provisional labels, or bare allegation.
-    - standing-effect / integration mechanics, which belong to [Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — Subcore 10-B records carry no standing effects.
+    - standing-effect / integration mechanics, which belong to [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — Subcore 10-B records carry no standing effects.
 <a id="contribution-state-a"></a>
 <a id="contribution-nature-a"></a>
 - **How to measure and assess**
@@ -557,7 +560,7 @@ See **Anti-Segmentation Principle**.
     - reputation or social esteem; or
     - proof of material impact for [Stakeholder](collective_choice_and_association.md#defp-s61-stakeholder) identification.
   - Chapter Three pointer for **Article XXVIII** (*Standing and Participation Status*) participation status.
-  - Axis mechanics: [Contribution Nature](standing.md#defa34-contribution-nature) and [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+  - Axis mechanics: [Contribution Nature](standing.md#defa34-contribution-nature) and [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
   - **Out of scope:**
     - reputation, popularity, prestige, brand, or social esteem;
     - [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
@@ -682,17 +685,19 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
     **Primary assessment:**
-    - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.md) **§2** (*Question 1 — What Happened?*) through **§3** (*Verification and Record Requirements*) and [Subcore 10-F](../subcore_10.060_standing_integration.md) **§1** (*Chapter Ten Records Do Not Change*) through **§11** (*Pattern applications and Question 3 routing*).
-    - Evaluate it under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
-    - Identify the source contribution and violation Standing Records, subject, scope, record span, review status, separate axis inputs, required cross-references, verification basis, and actual consequence for each gated pathway.
-    - Follow Chapter Fifteen **§3** (*Automatic Integration, Review, and Continuity*) decision order:
-      - validate records;
-      - normalize descriptors;
-      - decide violation consequences (remedy, correction, and prevention) from the violation Standing Record alone;
-      - decide contribution consequences from the contribution Standing Record, with a lock controlling any gated pathway it blocks (the two tracks can be decided in either order); then
-      - state one final standing effect per gated pathway.
-    - When standing integration uses **contribution-linked** credit, follow Chapter Sixteen **§2.1** (*Recency and Currentness*) recency and disclosure rules.
-    - While unresolved, **violation-linked** constraints may not be time-discounted, weighted away for age, or softened by contribution upside.
+    - **Traceability and record elements:**
+      - Keep every **standing effect** traceable to [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md) **§2** (*Question 1 — What Happened?*) through **§3** (*Verification and Record Requirements*) and [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md) **§1** (*Chapter Ten Records Do Not Change*) through **§11** (*Pattern applications and Question 3 routing*).
+      - Evaluate it under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
+      - Identify the source contribution and violation Standing Records, subject, scope, record span, review status, separate axis inputs, required cross-references, verification basis, and actual consequence for each gated pathway.
+    - **Decision order and track rules:**
+      - Follow Chapter Fifteen **§3** (*Automatic Integration, Review, and Continuity*) decision order:
+        - validate records;
+        - normalize descriptors;
+        - decide violation consequences (remedy, correction, and prevention) from the violation Standing Record alone;
+        - decide contribution consequences from the contribution Standing Record, with a lock controlling any gated pathway it blocks (the two tracks can be decided in either order); then
+        - state one final standing effect per gated pathway.
+      - When standing integration uses **contribution-linked** credit, follow Chapter Sixteen **§2.1** (*Recency and Currentness*) recency and disclosure rules.
+      - While unresolved, **violation-linked** constraints may not be time-discounted, weighted away for age, or softened by contribution upside.
     - Never treat **alleged** misconduct, intake labels, or forum-phase material as [**violation nature**](standing.md#defa317-violation-nature) / verified violation findings for standing ([Subcore 10-B — **verified inputs for standing**](../subcore_10.020_standing_assessment.md#45-verified-input-gate)).
     - Expose which inputs produced the effect — immutable records, descriptors, remedies, locks, currentness findings, competency bars, and clearances — together with weights, rules, and review routes.
 <a id="standing-effect-chapter-six-c"></a>
@@ -1182,7 +1187,7 @@ See **Anti-Segmentation Principle**.
         - Subcore 10-D **§8** (*Unified Proportional LEQU Scale — Contribution and Violation Axes*);
         - Subcore 10-B **§6.2** (*Related Standing Record Cross-References*);
         - Subcore 10-F **§5** (*Descriptor Integration and Attachment Normalization*); and
-        - [Subcore 10-F](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for adverse standing effects.
+        - [Subcore 10-F Standing Integration — Question 3, What Follows?](../subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) for adverse standing effects.
       - It is distinct from [**contribution nature**](standing.md#defa34-contribution-nature), the positive-only **Axis I**, which uses the same bands in a separate Standing Record.
     - **Rule:** Classify adverse outcomes from verified violation findings on the Violation Axis.
     - **Not a defense:** A contribution record does not substitute for a verified violation finding.

@@ -18,7 +18,7 @@ Chapter Nine is the constitutional owner of **institutional alignment certificat
 
 **Role:** This chapter governs institutional alignment certification, together with its equally binding detail subcores.
 
-**Chapter scope:** **An institution may form and continue operating without certification.** System certification has its own go-live rules; an institutional outcome does not replace them. Institutional classification and evaluation items are in [Subcore 9-A](subcore_09.010_institution_class_evaluation_items.md) and [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md).
+**Chapter scope:** **An institution may form and continue operating without certification.** System certification has its own go-live rules; an institutional outcome does not replace them. Institutional classification and evaluation items are in [Subcore 9-A Institution Class and Evaluation Items](subcore_09.010_institution_class_evaluation_items.md) and [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md).
 
 ### 2. Why Institutional Review Has Its Own Tests and Limits
 
@@ -27,7 +27,7 @@ Chapter Nine is the constitutional owner of **institutional alignment certificat
 - The applicable case depends on whether the institution operates one system, several systems, or no system.
 - Institutional outcomes have defined limits and interact with system findings under the detail rules.
 
-Forum seats, roles, and sequence are in [Subcore 9-C](subcore_09.030_institutional_certification_seats_sequence_readiness.md); forum process and outcomes are in [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md).
+Forum seats, roles, and sequence are in [Subcore 9-C Institutional Certification Seats, Sequence, and Readiness](subcore_09.030_institutional_certification_seats_sequence_readiness.md); forum process and outcomes are in [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md).
 
 ### 3. Certification Sequence
 
@@ -60,7 +60,7 @@ The institution's status, the scope of any certified authority, and the interact
 
 ### 4. Records, Reopening, and New Authority
 
-The Institutional Certification Record and continuing review follow [Subcore 9-E](subcore_09.050_new_material_authority_system_reopening.md) and [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md). New material authority is governed by its defined wait and qualifications, and may require the affected systems to be reopened under the detailed rules.
+The Institutional Certification Record and continuing review follow [Subcore 9-E New Material Authority and Reopening the Institution's Systems](subcore_09.050_new_material_authority_system_reopening.md) and [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md). New material authority is governed by its defined wait and qualifications, and may require the affected systems to be reopened under the detailed rules.
 
 At certification and recertification, the reviewing forum must check the Institution’s compliance with [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) where it applies. The Institutional Certification Record must show which corrections proved effective, the evidence for that conclusion, and what remains open for follow-up.
 

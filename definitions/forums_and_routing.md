@@ -586,8 +586,8 @@ See **Anti-Segmentation Principle**.
     - a forum's skill, capacity, or independence;
     - who may file or contest a matter;
     - intra-family docket assignment and scheduling;
-    - when this Constitution is enforceable against an adopter or a non-adopter ([Chapter Twenty-Three](../core_23.000_incorporation.md)); and
-    - the lawful authority of an external legal system or regulator over a matter or an adopter ([Chapter Twenty-Two](../core_22.000_expansion_supremacy.md)).
+    - [Chapter Twenty-Three](../core_23.000_incorporation.md): when this Constitution is enforceable against an adopter or a non-adopter; and
+    - [Chapter Twenty-Two](../core_22.000_expansion_supremacy.md): the lawful authority of an external legal system or regulator over a matter or an adopter.
 <a id="jurisdiction-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
@@ -627,7 +627,7 @@ See **Anti-Segmentation Principle**.
     - **Covers:** Optional orientation and routing metadata attached to a material [Non-Compliance](interpretation_and_compliance.md#defi-i11-non-compliance) finding. For audits, routing, and cross-implementation work, the profile names the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) leg, [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims) orientation, governance layer, **failure character**, and **severity level** (**T1**–**T4**) that best describe the finding.
     - **Rule:** Use the profile as optional routing metadata attached to a material non-compliance finding.
     - **Not a defense:** The profile does not replace the finding or create a parallel verdict.
-  - **Out of scope:** parallel verdict documents; [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) contribution or violation measurement; optional routing metadata without a material non-compliance finding.
+  - **Out of scope:** parallel verdict documents; [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) contribution or violation measurement; optional routing metadata without a material non-compliance finding.
   - **Depends on:** a material non-compliance finding under [Subcore 3-B](../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance) or an invoked Chapter Three definition.
 <a id="non-compliance-finding-profile-a"></a>
 - **How to measure and assess**
@@ -637,7 +637,7 @@ See **Anti-Segmentation Principle**.
 <a id="non-compliance-finding-profile-c"></a>
 - **What must hold**
   - **Primary failure:** treating the profile as deciding whether the underlying definition is met;
-  - **Secondary failure:** using the profile to bypass [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) verified-input, contribution, or violation classification when standing findings are applied.
+  - **Secondary failure:** using the profile to bypass [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) verified-input, contribution, or violation classification when standing findings are applied.
 
 ---
 

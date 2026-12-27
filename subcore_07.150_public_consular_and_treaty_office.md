@@ -40,9 +40,9 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
   - [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) requires documenting and mitigating conflicts with external legal orders.
 - **What stays elsewhere:**
   - foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, answerable to the national assembly under [Chapter Seventeen §11.1 Conduct of Foreign Policy and Diplomatic Service](core_17.000_assemblies.md#111-conduct-of-foreign-policy-and-diplomatic-service);
-  - pre-ratification impact evaluation belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do));
+  - [Subcore 7-B Public Policy Office — Predicting What a Policy Will Do](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do): pre-ratification impact evaluation belongs to the Public Policy Office;
   - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support); and
-  - foreign-influence contact records belong to the Public Disclosure Office ([Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)).
+  - [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office): foreign-influence contact records belong to the Public Disclosure Office.
 
 **Scope:** The office:
 
@@ -187,7 +187,7 @@ The office maintains the public **Treaty and External-Obligations Register** as 
 The office supports transparency across borders without setting political policy:
 
 - **Compliance reporting:** each reporting year, the office publishes a neutral report comparing the polity's registered treaty obligations against observed domestic compliance, flagging conflicts with the Chapter Four Rights Floor, delayed mitigations under Chapter Twenty-Two, or unreviewed operational annexes.
-- **Cross-adopter liaison:** where multiple polities or institutions adopt this Constitution, the office maintains neutral registry and verification links for published adoption documents, reciprocal consular arrangements, and [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) cross-adopter record verification, without deciding any adopter's level of trust (which remains contestable before an [Institutional Forum](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)).
+- **Cross-adopter liaison:** where multiple polities or institutions adopt this Constitution, the office maintains neutral registry and verification links for published adoption documents, reciprocal consular arrangements, and [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) cross-adopter record verification, without deciding any adopter's level of trust (which remains contestable before an [Institutional Forum](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)).
 
 <a id="7-working-with-other-bodies"></a>
 ### 7. Working with Other Bodies
@@ -207,9 +207,9 @@ The office supports transparency across borders without setting political policy
 The office works with other bodies as follows:
 
 - **National executive and diplomatic service:** coordinates on physical security, host-state diplomatic accreditation, and logistics for consular staff abroad, while keeping credential decisions, case files, and treaty registration independent.
-- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) directly to the treaty's entry in the register.
-- **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
+- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Subcore 7-B Public Policy Office — Predicting What a Policy Will Do](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) directly to the treaty's entry in the register.
+- **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge

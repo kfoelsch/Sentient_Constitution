@@ -520,7 +520,7 @@ A rating below 3 opens the body to forum contest:
 
 - **Who may bring it:** any sentient the body represents or materially affects, or the office itself. For a public body, any sentient may bring it;
 - **What the forum decides:** whether the body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
-- **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+- **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - **What the forum may not order:** the content of the plan, or any step that directs the body's lawful activity beyond planning properly.
 
 <a id="9-stewardship-fund-improvement-incentives-public-education-and-basic-research"></a>

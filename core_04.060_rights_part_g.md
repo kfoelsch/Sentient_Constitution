@@ -726,7 +726,7 @@ This Article sets out the limits on Adoption Transition authority and its reauth
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
-- Read with: [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*system alignment certification*); [Chapters Ten through Sixteen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*standing pipeline and forum supervision*).
+- Read with: [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*system alignment certification*); [Chapters Ten through Sixteen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (*standing pipeline and forum supervision*).
 </details>
 
 <details>
@@ -758,7 +758,7 @@ This Article sets out failure off-ramps, re-baselining, and traceability for sta
   Failed or degraded Adoption Transition states must not become a new baseline by persistence alone. Predefined failure conditions, fallback Adoption Transition pathways, partial rollback criteria, and re-baselining procedures are governed by [**CI-4.275**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*Adoption Transition governance and institutional evolution*) and **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
 - **Material baseline reset:** A material baseline reset updates Adoption Transition milestones, risk assumptions, ownership, and operating plans when gates fail or the Adoption Transition stalls. It requires constitutionally valid authority and documented public reasons. It must preserve **Rights-Floor minimums** and must not substitute for the rules for lawfully changing the Constitution. It may move dates, owners, and resources. It may not lower the target floor, replace the starting measure with a more favorable one, or erase recorded gaps; a starting measure may be corrected only for documented measurement error, with the original retained and the correction published.
 - **Verification-health precondition:** Resetting or continuing on a revised Adoption Transition baseline is non-compliant where either of these is structurally unreliable:
-  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); or
+  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); or
   - the standing pipeline under [Chapters Ten through Sixteen](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together).
 
   The indicators are listed in the implementation text for this subarticle (the Rights-Floor attainment ledger, and failure handling, off-ramps, and re-baselining). Where either is unreliable, repair of verification and measurement machinery takes priority over cosmetic replanning.
@@ -803,7 +803,9 @@ This Article sets out the floors for remediating non-compliant property and syst
 
 **Possession floor:**
 
-- **Possession floor:** If you lawfully own or use something, the Adoption Transition cannot take it from you on a whim. But ownership is not a shield when letting that asset keep running clearly keeps a known, large-scale constitutional violation going — after [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) has documented the violation on the Standing Record. In that case, the Adoption Transition may still act to stop the harm, but only through the safeguards in this Article and **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
+- **Possession floor:** If you lawfully own or use something, the Adoption Transition cannot take it from you on a whim. Ownership is not a shield, however, when letting an asset keep running clearly sustains a known, large-scale constitutional violation:
+  - the violation must first be documented on the Standing Record under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened); and
+  - any action to stop the harm must follow the safeguards in this Article and **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
 
 **Asset Remediation and its safeguards:**
 

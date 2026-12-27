@@ -79,7 +79,7 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
 
 - **Joint expectations and shared contract:**
   - joint structural expectations and integration interfaces that apply when two or more implementation layers materially interact;
-  - the shared implementation-corpus contract other layers cite (**CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*));
+  - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*): the shared implementation-corpus contract other layers cite;
 - **Identifiers, oDef, and routing:**
   - section-identifier, **Def.*** / **oDef** home, and parse-mechanics rules for this corpus (**CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) through **CJS-3.140 §14** (*Operational Clusters*) in [cjs_03.140_odef_parse_mechanics.md](cjs_03.140_odef_parse_mechanics.md));
   - reusable joint operational definitions (**oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23));

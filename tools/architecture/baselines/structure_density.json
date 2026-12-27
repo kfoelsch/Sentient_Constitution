@@ -739,10 +739,6 @@
       "snippet": "ungrouped | Article XV-B: Procedural Integrity and External Review | - **Requirement:** At defined intervals, independent external review of covered bodies is m"
     },
     {
-      "key": "core_04.020_rights_part_c.md::78590c1a8d3b",
-      "snippet": "ungrouped | Article XII-A: Assembly, Dissent, and Peaceful Protest | - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B](subc"
-    },
-    {
       "key": "core_04.020_rights_part_c.md::8ce2a850b20e",
       "snippet": "ungrouped | Article XV-D: Oath of Office and Stewardship | - **Conduct, not belief:** it is a promise about conduct in office, not a statement of belief, opini"
     },
@@ -1117,10 +1113,6 @@
     {
       "key": "core_04.060_rights_part_g.md::1866c3fd0d7a",
       "snippet": "ungrouped | Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives | - **Adoption Transition-scoped Asset Remediation:** A **docume"
-    },
-    {
-      "key": "core_04.060_rights_part_g.md::3d1f8d0c7a46",
-      "snippet": "overlong | Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives | - **Possession floor:** If you lawfully own or use something, t"
     },
     {
       "key": "core_04.060_rights_part_g.md::68cb54037e98",
@@ -1601,10 +1593,6 @@
     {
       "key": "core_12.000_violation_consequences.md::9ea31792a853",
       "snippet": "overlong | 3.4.1 Opened-Remedy Precondition | - <a id=\"341-special-locks-urgency-bridge\"></a>**Special locks:** this precondition applies to the s"
-    },
-    {
-      "key": "core_12.000_violation_consequences.md::9f4f5627e7de",
-      "snippet": "overlong-prose | 3. Violation, Correction, and Prevention | This section is the violation side of Question 3. It starts from a violation Standing Record that [S"
     },
     {
       "key": "core_12.000_violation_consequences.md::a30c918e44ec",
@@ -2167,10 +2155,6 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - amendment procedure requirements (**section 3**);"
     },
     {
-      "key": "core_21.000_amendment_ratification.md::3496e0fe5b30",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - numeric Contribution and Violation slots to [Subcore 10-D](subcore_10.040_standing_measurement.md#"
-    },
-    {
       "key": "core_21.000_amendment_ratification.md::43b0df115954",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **How a change is made:** the one procedure by which a change is proposed, heard, answered, decide"
     },
@@ -2189,10 +2173,6 @@
     {
       "key": "core_21.000_amendment_ratification.md::a9ddbc8e2280",
       "snippet": "ungrouped | 12.1 Deliberate Adoption | - **Auditable to scale:** auditability must meet a standard proportionate to system class, material "
-    },
-    {
-      "key": "core_21.000_amendment_ratification.md::cc1389b603df",
-      "snippet": "ungrouped | 9. Review Triggers | - rights (**Chapter Four**)"
     },
     {
       "key": "core_21.000_amendment_ratification.md::ea957a6b0f30",
@@ -2237,10 +2217,6 @@
     {
       "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::9a2b392ed85a",
       "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - which forum family decides which primary question, and why — that remains in Chapter Fifteen;"
-    },
-    {
-      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::e240e0e4221b",
-      "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - forum formation, chamber structure, panel formation, disclosure, and recusal (**CF-15.405** (*Foru"
     },
     {
       "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::53ad5db8c6b6",
@@ -2339,6 +2315,10 @@
       "snippet": "overlong-prose | CF-15.415 §1 Purpose, Role, and Scope | **Constitutional linkage.** Each forum family must have an intake triage body — its first-touch desk"
     },
     {
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4b7605105df1",
+      "snippet": "ungrouped | CF-15.415 §1 Purpose, Role, and Scope | - **CF-15.415 §3** (*Published Intake Classes*), **CF-15.415 §4** (*Intake Triage Body*): published "
+    },
+    {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4fe7c805ef4a",
       "snippet": "ungrouped | CF-15.415 §6 Capacity-Failure Routing | - The **Integrity** family is the default lead. Where Integrity is itself the body in question, the "
     },
@@ -2349,10 +2329,6 @@
     {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::b2c488b99332",
       "snippet": "ungrouped | CF-15.415 §10 Restricted Information Authority | - It does not decide the merits, admissibility, or weight. Those stay with forums."
-    },
-    {
-      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::b506958c7dd9",
-      "snippet": "ungrouped | CF-15.415 §1 Purpose, Role, and Scope | - published intake classes and intake triage (**CF-15.415 §3** (*Published Intake Classes*), **CF-15"
     },
     {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::c3bf820f6565",
@@ -2805,10 +2781,6 @@
     {
       "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::19251fffab7f",
       "snippet": "overlong | CI-4.255 §3: Institutional Interfaces and Local Duties | - **continuity and succession routing** — who preserves governance records, handoff authorit"
-    },
-    {
-      "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::35bb3ad9c743",
-      "snippet": "overlong | CI-4.255 §3: Institutional Interfaces and Local Duties | - **commons-governance records recognition** — who accepts legible records of stewardship ro"
     },
     {
       "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::6bd681a84b20",
@@ -3531,10 +3503,6 @@
       "snippet": "ungrouped | CS-4.355 §5 Replacement and Reconstitution Procedure | - **define trusted baseline and integrity acceptance criteria before re-entry**"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::81414d9e7112",
-      "snippet": "ungrouped | CS-8.305 §1 Purpose, Role, and Scope | - **Holistic multi-dimension classification** — evaluate impact, dependency, and risk together under"
-    },
-    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::01d5ee2e803e",
       "snippet": "ungrouped | CS-8.320 §7 Illustrative Educational-Capability Application by System Class | - Whether those learning and credential pathways produce practical cap"
     },
@@ -3609,10 +3577,6 @@
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::41358c17094e",
       "snippet": "ungrouped | CS-8.320 §8 Illustrative Cross-System Support Application by System Class | - Shared identity and authentication infrastructure;"
-    },
-    {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::43c6a7f2641c",
-      "snippet": "ungrouped | CS-8.320: System Alignment Certification Illustrations | - **Evaluation requirements:** owned by [Subcore 8-B](../subcore_08.020_system_alignment_ce"
     },
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::48b1b26580ec",
@@ -4161,10 +4125,6 @@
     {
       "key": "definitions/capture_and_resistance.md::15da04239b8a",
       "snippet": "ungrouped | Def.C-S10.2 System Capture | - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment);"
-    },
-    {
-      "key": "definitions/capture_and_resistance.md::1d0ade7027d8",
-      "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Req"
     },
     {
       "key": "definitions/capture_and_resistance.md::26e6bcafc168",
@@ -5151,10 +5111,6 @@
       "snippet": "ungrouped | Def.A3.15 Unified Incident Record | - intent;"
     },
     {
-      "key": "definitions/standing.md::680585b14831",
-      "snippet": "ungrouped | Def.A3.10 Standing Effect | - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.m"
-    },
-    {
       "key": "definitions/standing.md::8405613e6def",
       "snippet": "ungrouped | Def.A3.16 Verified Inputs for Standing | - unverified allegations;"
     },
@@ -5329,10 +5285,6 @@
     {
       "key": "definitions/stewardship_and_trust.md::fe0570b0b94f",
       "snippet": "ungrouped | Def.C4.2 Trust Degradation and Misleading Reliance | - subscription;"
-    },
-    {
-      "key": "definitions/system_certification.md::114ae350b8d9",
-      "snippet": "ungrouped | Def.C-S8.1 System Alignment Certification | 1. materially impactful alignment review ran through forum-supervised process under [Subcore 8-B](.."
     },
     {
       "key": "definitions/system_certification.md::2acb00e847ad",
@@ -5847,10 +5799,6 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - travel and identity credentials and consular assistance abroad are provided on equal published rul"
     },
     {
-      "key": "subcore_07.160_public_infrastructure_office.md::2eaeef230a4f",
-      "snippet": "ungrouped | 7. Working with Other Bodies | - **The Public Information Office:** [Subcore 7-D](subcore_07.040_public_information_office.md#subco"
-    },
-    {
       "key": "subcore_07.160_public_infrastructure_office.md::5e497dd73fd9",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - safety-critical maintenance and project planning run steadily in all phases of the economic cycle "
     },
@@ -5997,10 +5945,6 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::a99aa079baaa",
       "snippet": "overlong | 6.2.2 System Class Scaling and Escalation | - If the system tests or licenses the operators of infrastructure that sentients need to survive, an"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::b8d1a7685c49",
-      "snippet": "inline-list | 6.6.1 Evaluation Requirement | - that safety and health information can be used by sentients with different sensory, cognitive, and"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::c9d03cab504d",
@@ -6201,10 +6145,6 @@
     {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::6520413365a1",
       "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Automated where it can be:** The notice, the comparison of the new authority with the Institutio"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::71fab0528c48",
-      "snippet": "overlong | 3.4.4 Checking That the Plan Works | - **From first use:** from the moment the new authority is claimed or put into use, whether the cert"
     },
     {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::a260ebfbf772",

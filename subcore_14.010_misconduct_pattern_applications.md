@@ -21,7 +21,7 @@ Subcore 14-A is the constitutional owner of **named pattern applications and cri
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation criteria and safeguards*).
-- Read with: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*standing effect after a final ACMD*).
+- Read with: [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*standing effect after a final ACMD*).
 
 </details>
 
@@ -34,7 +34,7 @@ Subcore 14-A is the constitutional owner of **named pattern applications and cri
 **Role:** This file is jointly owned with Chapter Fourteen, which owns the final ACMD for Violation Axis slot 7, 8, or 9 findings:
 
 - It takes the ACMD criteria and safeguards from Chapter Fourteen as fixed.
-- After a final ACMD, [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the standing effect, and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routes the case and certifies the forum.
+- After a final ACMD, [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the standing effect, and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routes the case and certifies the forum.
 
 **Scope:** This file covers the named patterns:
 
@@ -290,14 +290,14 @@ Evaluators assess these patterns as follows:
 The subsections below state:
 
 - **What it is and its effects:**
-  - what it means ([§4.2.1 Flooding-the-Zone Conduct](#421-flooding-the-zone-conduct));
-  - the material effects that bring it into scope ([§4.2.2 Material Effects](#422-material-effects));
+  - [§4.2.1 Flooding-the-Zone Conduct](#421-flooding-the-zone-conduct): what it means;
+  - [§4.2.2 Material Effects](#422-material-effects): the material effects that bring it into scope;
 - **Means and exclusions:**
-  - examples of in-scope means ([§4.2.3 In-Scope Means](#423-in-scope-means));
-  - exclusions ([§4.2.4 Exclusions](#424-exclusions));
+  - [§4.2.3 In-Scope Means](#423-in-scope-means): examples of in-scope means;
+  - [§4.2.4 Exclusions](#424-exclusions): exclusions;
 - **Response and routing:**
-  - where operational response stays ([§4.2.5 Operational Response](#425-operational-response)); and
-  - criteria routing ([§4.2.6 Criteria Routing](#426-criteria-routing)).
+  - [§4.2.5 Operational Response](#425-operational-response): where operational response stays; and
+  - [§4.2.6 Criteria Routing](#426-criteria-routing): criteria routing.
 
 This section also states when flooding-the-zone conduct may implicate final ACMD under this file; it does not relocate operational rules to this file ([§4.2.5 Operational Response](#425-operational-response)).
 
@@ -954,14 +954,14 @@ In plain words, it means giving someone a benefit, a shield, or a status because
 The subsections below state:
 
 - **Acts and actors:**
-  - the acts that count ([§6.1.1 Covered Acts](#611-covered-acts));
-  - who can be responsible ([§6.1.2 Actors in Scope](#612-actors-in-scope));
+  - [§6.1.1 Covered Acts](#611-covered-acts): the acts that count;
+  - [§6.1.2 Actors in Scope](#612-actors-in-scope): who can be responsible;
 - **Rewards and correction:**
-  - the kinds of reward and protection that count ([§6.1.3 Reward and Protection Forms](#613-reward-and-protection-forms));
-  - what happens to a reward or protection that is tied to the conduct ([§6.1.4 Correction and Non-Recognition](#614-correction-and-non-recognition));
+  - [§6.1.3 Reward and Protection Forms](#613-reward-and-protection-forms): the kinds of reward and protection that count;
+  - [§6.1.4 Correction and Non-Recognition](#614-correction-and-non-recognition): what happens to a reward or protection that is tied to the conduct;
 - **Exclusions and routing:**
-  - what is not covered ([§6.1.5 Exclusions](#615-exclusions)); and
-  - how the pattern is assessed ([§6.1.6 Criteria Routing](#616-criteria-routing)).
+  - [§6.1.5 Exclusions](#615-exclusions): what is not covered; and
+  - [§6.1.6 Criteria Routing](#616-criteria-routing): how the pattern is assessed.
 
 <a id="611-covered-acts"></a>
 
@@ -1158,14 +1158,14 @@ Evaluators assess these patterns as follows:
 The subsections below state:
 
 - **Conduct and actors:**
-  - the conduct that counts ([§6.2.1 Covered Conduct](#621-covered-conduct));
-  - who can be responsible ([§6.2.2 Actors in Scope](#622-actors-in-scope));
+  - [§6.2.1 Covered Conduct](#621-covered-conduct): the conduct that counts;
+  - [§6.2.2 Actors in Scope](#622-actors-in-scope): who can be responsible;
 - **Links and discretion:**
-  - the links to accountability obstruction that must be shown ([§6.2.3 Material Links](#623-material-links));
-  - the enforcement discretion that stays protected ([§6.2.4 Discretion Preserved](#624-discretion-preserved));
+  - [§6.2.3 Material Links](#623-material-links): the links to accountability obstruction that must be shown;
+  - [§6.2.4 Discretion Preserved](#624-discretion-preserved): the enforcement discretion that stays protected;
 - **Review and routing:**
-  - how independent investigation, evidence, and review stay available ([§6.2.5 Independent Preservation and Review](#625-independent-preservation-and-review)); and
-  - how the pattern is assessed ([§6.2.6 Criteria Routing](#626-criteria-routing)).
+  - [§6.2.5 Independent Preservation and Review](#625-independent-preservation-and-review): how independent investigation, evidence, and review stay available; and
+  - [§6.2.6 Criteria Routing](#626-criteria-routing): how the pattern is assessed.
 
 <a id="621-covered-conduct"></a>
 
@@ -1385,10 +1385,10 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 The subsections below state:
 
-- the conduct that counts ([§6.3.1 Covered Conduct](#631-covered-conduct));
-- why panels on a Constitutional Forum get closer scrutiny ([§6.3.2 Constitutional Forum Panels](#632-constitutional-forum-panels));
-- where these cases are heard ([§6.3.3 Forum Routing](#633-forum-routing)); and
-- how the pattern is assessed ([§6.3.4 Criteria Routing](#634-criteria-routing)).
+- [§6.3.1 Covered Conduct](#631-covered-conduct): the conduct that counts;
+- [§6.3.2 Constitutional Forum Panels](#632-constitutional-forum-panels): why panels on a Constitutional Forum get closer scrutiny;
+- [§6.3.3 Forum Routing](#633-forum-routing): where these cases are heard; and
+- [§6.3.4 Criteria Routing](#634-criteria-routing): how the pattern is assessed.
 
 <a id="631-covered-conduct"></a>
 

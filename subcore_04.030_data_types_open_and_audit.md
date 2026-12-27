@@ -174,7 +174,7 @@ Openness is a protection too. Sentients need environmental and emergency data in
 - publish access gates, eligibility rules, and qualification routes for audit as **Type O** where they govern who may reach **Type G** source
 - preserve audit sufficiency and publish the strongest feasible **Type O** substitute where [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) applies, when raw **Type G** disclosure is inappropriate under [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions) or more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification)
 - **limit further restriction of audit access** so that:
-  - it does **not** defeat Disclosure posture or the **audit-accessible, not public** band ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands))
+  - [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands): it does **not** defeat Disclosure posture or the **audit-accessible, not public** band
   - further restriction is permitted only where more-restrictive applicable typing under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification) or [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access) requires it
   - further restriction is **not** used for convenience, reputational protection, or power preservation
 

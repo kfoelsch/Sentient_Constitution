@@ -93,7 +93,7 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Survival:** Read with **Article III-A** (*Survival*) where system behavior sustains survival essentials.
-- **Read together:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) — without substituting certification for the floors stated here.
+- **Read together:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) — without substituting certification for the floors stated here.
 
 </details>
 
@@ -138,7 +138,7 @@ Sentients have the right to interact with systems that are reliable and trustwor
 
 Two safeguards work together to secure this right: certification makes a system worthy of that trust, and the rights of sentients keep it honest.
 
-**Certification builds trust from the system's side:** When an important system has a real effect on how sentients rely on it, [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies. It checks that sentients can rely on:
+**Certification builds trust from the system's side:** When an important system has a real effect on how sentients rely on it, [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies. It checks that sentients can rely on:
 
 - what the system says it does
 - its limits and risks
@@ -531,7 +531,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Oversight includes auditing:** Under the **oversight** check of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), this Article is where the right to audit lives.
-  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit — supervised by a forum, covering many areas, and granting formal certification. Other kinds of audit sit beside it (audits of a System Data Types Record or System Classification Record, steward assurance reviews, continuous audit, complexity audits, and claim verification); the operational audit process and sibling-mode owner map are listed in the Implementation widget below.
+  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit — supervised by a forum, covering many areas, and granting formal certification. Other kinds of audit sit beside it (audits of a System Data Types Record or System Classification Record, steward assurance reviews, continuous audit, complexity audits, and claim verification); the operational audit process and sibling-mode owner map are listed in the Implementation widget below.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
 - **Duties to give facts:** [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 - **Inspection:** [**Article XVIII-E**](#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*) states when the workplaces, systems, and records of institutions may be inspected. [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) keeps the homes and belongings of sentients closed to those inspections.
@@ -553,7 +553,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
   - [Article XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
   - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
   - [Article XXII](#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
   - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
 </details>
 

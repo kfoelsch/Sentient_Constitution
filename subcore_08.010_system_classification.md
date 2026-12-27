@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and CS-19.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5, the duties moved to Subcore 8-G, and the steward sections moved to Subcore 9-A. On 2026-12-25 the small-business rule and the published domain map moved there too.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-A**. Until 2026-11-20 most of its text was implementation text in the systems corpus: CS-8.305 (*System classification machinery*), CS-8.310 (*System Impact Classifications*), and CS-19.305 (*Critical System Stewardship*). §2 was added on 2026-11-20 and §1 on 2026-12-23, when §§3–9 were also regrouped. On 2026-12-24 the sections for each impact class were combined into §5, the duties moved to Subcore 8-G, and the steward sections moved to Subcore 9-A. On 2026-12-25 the small-business rule and the published domain map moved there too.
 >
-> **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the chapter this file is attached to.
+> **Upstream:** [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the chapter this file is attached to.
 > **Downstream:** [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class); [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md) (classification governance, disclosure, and challenge); [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md) (steward obligations).
 
 </details>
@@ -117,8 +117,8 @@ If every system carried the full weight of every duty, small and private systems
 Classify a system in this order:
 
 1. **Assess the system:**
-   - **Boundary:** draw it around what the system actually affects ([§3.1 System Boundaries](#31-system-boundaries)).
-   - **Dimensions:** assess risk, impact, and dependency together, under real conditions ([§3.2 Classification Dimensions](#32-classification-dimensions)).
+   - **Boundary** ([§3.1 System Boundaries](#31-system-boundaries)): draw it around what the system actually affects.
+   - **Dimensions** ([§3.2 Classification Dimensions](#32-classification-dimensions)): assess risk, impact, and dependency together, under real conditions.
 2. **Find the system class:** compare what you found with the test for each system class ([§4 Finding the System Class](#4-finding-the-system-class)).
 3. **Record both findings:** the impact class and the dependency type ([§6 Dependency Types (Dep-A–P)](#6-dependency-types-dep-ap)).
 
@@ -660,9 +660,9 @@ Anyone inside an Operating Party that is below every line of [Domain-Specific Ma
 - **Who and what:** a member, a worker, a participant, or an office-holder. The duty is to say what they see, not to investigate or to prove it. The report names a specific crossing in a named domain.
 - **Where it goes:** the route in [§9 Light Classification Challenge Procedure](#9-light-classification-challenge-procedure). Where the report is about the Operating Party's own conduct and going to it first would be unsafe or would leave it in control of the first answer, the insider may go directly to a forum with jurisdiction, through its registrar ([Subcore 10-B §9.1 Institutional and Local Registrars](subcore_10.020_standing_assessment.md#91-institutional-and-local-registrars)).
 - **Protection:** the report is [Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), so reporting in good faith is never a valid basis for adverse action. A report made to harass, or known to be false, is not made in [Good Faith](definitions/truth_and_publication.md#defa-i4-good-faith) and has no protection.
-- **Records kept:** from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them ([Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)).
+- **Records kept** ([Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation)): from the day the Operating Party receives a report, it preserves the official records the report names and may not alter, hide, or delete them.
 - **A crossing is not a wrong:** crossing a line is not itself a violation. It starts the duties that attach to it. Hiding the crossing, or leaving those duties undone once it is known, is the failure.
-- **Suppression:** suppressing, burying, or refusing to receive a report through an institution or enterprise triggers the Institutional Authority Standing Lock ([Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)).
+- **Suppression** ([Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks)): suppressing, burying, or refusing to receive a report through an institution or enterprise triggers the Institutional Authority Standing Lock.
 - **Contribution:** a report made in good faith may be recognized as contribution under the Constitutional Alignment descriptor ([Subcore 10-D §5.1 Contribution Route Descriptor Catalog and Measurement Roles](subcore_10.040_standing_measurement.md#51-contribution-route-descriptor-catalog-and-measurement-roles)). A report that turns out not to show a crossing is not a mark against the reporter.
 - **Limits:**
   - **no risk to oneself:** the duty does not require anyone to act against their own safety or the Rights Floor;

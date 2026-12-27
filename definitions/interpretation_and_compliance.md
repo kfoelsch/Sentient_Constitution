@@ -350,13 +350,13 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     - **Rule:** a definition is met only when its four parts, Ontological (O), Measurement (M), Assessment (A), and Compliance (C), all hold together:
       - for the same working system as a whole;
       - under the same evaluation conditions; and
-      - over time, including through updates, new versions, retraining, and changes in where the system is used ([Subcore 3-B §4.4 Temporal Integrity and Continuity Constraint](../subcore_03.020_definition_integrity.md#44-temporal-integrity-and-continuity-constraint)).
+      - [Subcore 3-B §4.4 Temporal Integrity and Continuity Constraint](../subcore_03.020_definition_integrity.md#44-temporal-integrity-and-continuity-constraint): over time, including through updates, new versions, retraining, and changes in where the system is used.
     - **Not a defense:** behavior that narrows a definition's full meaning, its assessment, or its real-world requirements. Such evasion is itself non-compliance under [Subcore 3-B](../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance).
   - **Out of scope:**
     - **constitutional misalignment** at the stewardship and incentive layer (Chapter Two §19 (*Incentive Alignment and System Capture*));
     - [Residual Risk / Misalignment](materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment) as a bounded risk state after mitigation;
     - system alignment certification status under Chapter Eight; and
-    - how serious a verified violation is, which [Subcore 10-D](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) rates on its Violation Axis. That rating comes after a finding of non-compliance and does not decide it.
+    - how serious a verified violation is, which [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) rates on its Violation Axis. That rating comes after a finding of non-compliance and does not decide it.
 <a id="non-compliance-a"></a>
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality — [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) scales duty intensity under [material stake](../core_00.000_preamble.md#material-stake); not a separate measurement category.

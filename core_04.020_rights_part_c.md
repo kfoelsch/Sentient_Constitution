@@ -601,13 +601,15 @@ This Article sets out the assembly, dissent, and peaceful protest floors and the
 **Protection from consequences and pretext:**
 
 - <a id="xi-d-no-standing-or-governance-consequence"></a>**No standing or governance consequence for dissent or protest:** Exercising the dissent and peaceful protest floor — including [protected nonviolent civil disobedience](#xi-d-nonviolent-civil-disobedience) — must not, by itself or as a weighting factor:
-  - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B](subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger);
-  - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Subcore 10-F** or **Article XXVIII** (*Standing and Participation Status*);
-  - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
-  - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Nineteen**;
-  - count against a system's alignment certification under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
-  - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
-  - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
+  - **Standing and misconduct:**
+    - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#43-protected-dissent-is-not-a-trigger);
+    - support a standing lock, deny or delay a competency clearance, or narrow any gated pathway under **Subcore 10-F** or **Article XXVIII** (*Standing and Participation Status*);
+    - support an anti-constitutional misconduct designation under [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out);
+  - **Governance, certification, surveillance, and survival floors:**
+    - reduce governance-voting, stakeholder-participation, candidacy, office-holding, forum service, or recall rights under **Article X-B** (*Governance Participation and Voting Entitlement*) and **Chapter Nineteen**;
+    - count against a system's alignment certification under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#531-dissent-and-peaceful-protest);
+    - justify monitoring, infiltration, threat scoring, or record accumulation, which **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) already bars; or
+    - condition survival essentials, Rights-Floor minimums, employment, ordinary commerce, or access to challenge and remedy.
 
   No institution may offer recognition, reward, favorable standing, or favorable assignment in exchange for abandoning, renouncing, or refraining from lawful dissent.
 - <a id="xi-d-dissent-burden-and-pretext"></a>**Burden and pretext:** No one may punish protected dissent or protest by presenting the punishment as something else. Where an unfavorable action follows protected dissent or protest and could reasonably be linked to it, whoever took the action must prove that it rests on independent grounds verified under **Subcores 3-A to 3-C**. The sentient does not have to prove retaliation.
@@ -648,7 +650,7 @@ This Article sets out the floors for non-imposition and consent in association:
 
 - **Non-imposition:** No sentient or collective may impose its beliefs or unwanted communications on others in a coercive or manipulative manner.
 - **Harassment and bullying:** Patterned unwanted conduct in associational, dependency, or comparable cooperative settings is inconsistent with non-imposition when it materially degrades:
-  - dignity (**Article VI-A** (*Dignity and Equal Moral Standing*));
+  - **Article VI-A** (*Dignity and Equal Moral Standing*): dignity;
   - safety;
   - equal standing or participation (**Article VI-C** (*Nondiscrimination*) where applicable);
   - meaningful agency.
@@ -704,8 +706,8 @@ This Article sets out where collective harm begins and how strictly that boundar
   - [Collective Harm Boundary](definitions/harm_and_proportionality.md#defa12-collective-harm-boundary) in **Chapter Three** supplies the definition.
   - Offense, disagreement, or preference alone do not cross that boundary without a **Material Impact** pathway under **Chapter Three**.
   - Thresholds include:
-    - destruction of another sentient's resources required for wellbeing (**Article III-A** (*Survival*));
-    - pollution or ecological degradation of the environment (**Article I-A** (*Environmental Preconditions and Ecological Integrity*));
+    - **Article I-A** (*Environmental Preconditions and Ecological Integrity*): pollution or ecological degradation of the environment;
+    - **Article III-A** (*Survival*): destruction of another sentient's resources required for wellbeing;
     - damage to the shared info-sphere (**Article XXII** (*Info-Sphere Integrity*), with **Article XVIII-A** (*Auditability and Observable Evidence*) where auditability or observable evidence is implicated);
     - cumulative hostile-environment degradation of dignity, safety, equal standing or participation, or meaningful agency in associational, dependency, or productive-activity settings, under:
       - **Article III-D** (*Safe Working Conditions*) *Safe conditions*, for productive-activity strictness;
@@ -1395,8 +1397,8 @@ This sub-Article sets out the structural safeguards for the covered bodies named
 
   Concentration of influence — including hidden or indirectly routed control — without auditability or challenge is non-compliant and implicates the Articles that protect conscience, association, security, and the info-sphere (listed in the Trace above).
 - **Separated duties:** [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) sets the floor for keeping duties apart on every materially binding act:
-  - distinct seats to start, approve, record, and challenge the act ([§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
-  - independence from whoever controls the actor ([§4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)).
+  - [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement): distinct seats to start, approve, record, and challenge the act;
+  - [§4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines): independence from whoever controls the actor.
 
   Where one sentient, office, or bloc holds seats that must be separate, or controls those who hold them, that is also a sign of structural capture under this Article.
 - **Composition and conflict-control floor:**

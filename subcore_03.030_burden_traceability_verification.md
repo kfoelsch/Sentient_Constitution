@@ -50,10 +50,10 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 This Subcore leaves:
 
 - the certification processes themselves, and the Certification Records they produce:
-  - for systems, to [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing);
-  - for institutions, to [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing);
+  - for systems, to [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing);
+  - for institutions, to [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing);
 - the meaning of each definition to Chapter Three; and
-- Standing Records and their effects to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+- Standing Records and their effects to [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 
 ### 2. Why the Burden of Proof Exists
@@ -176,10 +176,10 @@ Section 4 requires a trace map; this section requires the system to expose enoug
 
 **Starting from the System Charter or Institutional Charter.** The observability a system must provide starts from what it publicly claims, and is not limited by it:
 
-- **System Charter:** access must reach every in-scope activity and every material dependency the System Charter states, and the System Data Types Record it points to ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), items 3, 5, and 13);
-- **Institutional Charter:** for an institution, access must reach the institution's own stated items and every System Charter its Institutional Charter holds ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds));
-- **Charter Role Map seats:** the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map names are among the authorized parties who must be able to check the trace map ([Chapter Five §6.1 What the Seats Are, and Why They Exist](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)); and
-- **No narrowing by drafting:** a narrower chartered scope does not narrow what must be observable, because observability follows what the system really does and what depends on it ([Chapter Five §9.2 No Quiet Widening of Scope](core_05.000_charters.md#92-no-quiet-widening-of-scope)).
+- **System Charter** ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), items 3, 5, and 13): access must reach every in-scope activity and every material dependency the System Charter states, and the System Data Types Record it points to;
+- **Institutional Charter** ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds)): for an institution, access must reach the institution's own stated items and every System Charter its Institutional Charter holds;
+- **Charter Role Map seats** ([Chapter Five §6.1 What the Seats Are, and Why They Exist](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)): the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map names are among the authorized parties who must be able to check the trace map; and
+- **No narrowing by drafting** ([Chapter Five §9.2 No Quiet Widening of Scope](core_05.000_charters.md#92-no-quiet-widening-of-scope)): a narrower chartered scope does not narrow what must be observable, because observability follows what the system really does and what depends on it.
 
 **Systems must:**
 - **Give enough access to check the trace map:**

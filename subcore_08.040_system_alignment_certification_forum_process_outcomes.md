@@ -8,8 +8,8 @@
 > - **Evaluation inputs:** [Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) supply evaluation outputs that the forums review and that the outcome rests on.
 > - **Anti-relocation rule:** Subcore 8-D does not restate Subcore 8-B evaluation mechanics, Chapter Three canonical definitions, Subcore 10-D standing measurement, or Subcore 10-F standing effects. The standing bridge is in [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing). Subcore 8-D also does not relocate auditing ownership from **Article XVIII** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
 >
-> **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Fifteen forum supervision; Subcores 3-A to 3-C verification discipline.
-> **Downstream:** [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); Chapter Ten Standing Records and verified inputs; Subcore 10-F standing effects.
+> **Upstream:** [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum supervision; Subcores 3-A to 3-C verification discipline.
+> **Downstream:** [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); Chapter Ten Standing Records and verified inputs; Subcore 10-F standing effects.
 
 </details>
 
@@ -29,7 +29,7 @@
     - [Subcore 8-F §3](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) through
     - [Subcore 8-F §6](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (*record, recertification, and standing bridge*);
   - **Standing and forums:**
-    - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+    - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
     - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - Read with: **[CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) and **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 
@@ -39,8 +39,8 @@
 
 Subcore 8-D is the constitutional owner of these parts of system alignment certification:
 
-- **Phase III, Review:** the **forum-supervised process** ([§3 Forum Process](#3-forum-process)); and
-- **Phase IV, Decide:** the **outcomes** ([§4 Certification Outcomes](#4-certification-outcomes)).
+- **Phase III, Review** ([§3 Forum Process](#3-forum-process)): the **forum-supervised process**; and
+- **Phase IV, Decide** ([§4 Certification Outcomes](#4-certification-outcomes)): the **outcomes**.
 
 ### 1. Purpose, Role, and Scope
 
@@ -61,7 +61,7 @@ Subcore 8-D is the constitutional owner of these parts of system alignment certi
 - the forum process for System Alignment Certification (SAC): component roles, the supervisory sequence, the contestability chain, and the anti-bypass rule (**section 3**); and
 - the certification outcomes: the go-live gate, certification defects and correction, remediation readiness, denial and revocation, and their effects (**section 4**).
 
-**Role:** The file is jointly owned with [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), which together own forum-supervised SAC and the related System Certification Records:
+**Role:** The file is jointly owned with [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), which together own forum-supervised SAC and the related System Certification Records:
 
 - It takes the evaluation outputs of **Subcore 8-B section 3** through **section 6** as the inputs the forums review and the outcome rests on.
 - It rests on [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (functional independence), [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (forum supervision), and [Subcores 3-A to 3-C](subcore_03.010_definition_structure.md#subcore-3-a-definition-structure-and-component-requirements) (verification discipline).
@@ -76,7 +76,7 @@ Subcore 8-D is the constitutional owner of these parts of system alignment certi
 The file leaves:
 
 - evaluation mechanics to Subcore 8-B and canonical definitions to Chapter Three;
-- standing measurement to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) and standing effects to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
+- standing measurement to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) and standing effects to [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
 - ownership of auditing to **Article XVIII** (*Audit, Transparency, and Independent Verification*), Def.O1, and CJS-3.110 (*Oversight Leg Operations (oDef.2–oDef.6)*) and CJS-3.115 (*Audit Process Home (oDef.3)*).
 
 The standing bridge is **Subcore 8-F section 6**.
@@ -410,7 +410,7 @@ When a forum-supervised challenge is required, internal operator review, vendor 
     - [Subcore 8-F §6.3](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate) and [Subcore 8-F §6.5](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
   - **Forums and Standing Records:**
     - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*);
-    - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+    - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Read with: **[Subcore 4-B §4.1](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) for scheduled data-type re-evaluation, and **[Subcore 8-A §8 Reclassification](subcore_08.010_system_classification.md#8-reclassification)** for system-class reassess triggers and SAC verification.
 - Subsections:
   - **Gate and defects:**
@@ -592,7 +592,7 @@ If a system was already running when an organization adopted this constitution, 
   - The exception covers the Adoption Transition period only.
 - **New systems and missed deadlines:**
   - A new system, or a material expansion of an operating one, gets no grace period. It must be certified before it goes live, like any other new system (the Go-Live Gate above).
-  - If a system's Adoption Transition window ends and it still has neither provisional nor full certification, it has missed its deadline. Unless it has a documented reauthorization showing under [Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*), that is an Adoption Transition milestone failure, and the ordinary compliance and violation path in [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) opens. The gap does not become the new normal by lasting.
+  - If a system's Adoption Transition window ends without provisional or full certification, it has missed its deadline. Absent a documented reauthorization showing under [Article XXXIII-E](core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization) (*Adoption Transition Authority Limits and Reauthorization*), that is an Adoption Transition milestone failure and opens [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). The gap does not become the new normal by lasting.
 
 <a id="412-pilots"></a>
 
@@ -671,7 +671,7 @@ The forum finds from the System Certification Record:
 
 - **Conduct and fit:**
   - **Conduct since notice:** whether the operator stopped or contained the harm, put interim protection in place, preserved the evidence, and told affected sentients, inside the windows in [Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows), or instead delayed, minimized, or concealed.
-  - **Fit between the fix and the cause:** whether the proposed correction addresses the cause finding, or only a symptom, a metric, or the appearance of a fix ([Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)).
+  - **Fit between the fix and the cause** ([Proxy Divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)): whether the proposed correction addresses the cause finding, or only a symptom, a metric, or the appearance of a fix.
 - **Incentives and history:**
   - **Incentives:** whether the reward structure that produced the misalignment is being changed or still pays for it. A fix that costs the operator something its own structure rewards, and that leaves the structure alone, is not credible ([Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions)).
   - **History:** whether earlier findings on this system, or on others under common control, were corrected and verified or came back.
@@ -688,9 +688,9 @@ The forum finds whether:
 
 - **Control and skill:**
   - **Authority:** the owners named for the correction control the cause, whether that is the design, the data, the funding, the deployment, or the governing decision. An owner who cannot change the cause is not a plan.
-  - **Skill:** qualified sentients hold the work, with backup, so that correction does not rest on one head ([Chapter Two §16.6 Portable Competence](core_02.040_stewardship_capacity_principles.md#166-portable-competence); **CI-19.205 §1** (*Shared Staffing and Competency Requirement*)).
+  - **Skill** ([Chapter Two §16.6 Portable Competence](core_02.040_stewardship_capacity_principles.md#166-portable-competence); **CI-19.205 §1** (*Shared Staffing and Competency Requirement*)): qualified sentients hold the work, with backup, so that correction does not rest on one head.
 - **Money and dependencies:**
-  - **Resources:** the work is funded and scheduled, and its cost is not pushed onto affected sentients ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding); **CI-18.210** (*Remedy systems and institutional redress capacity*)).
+  - **Resources** ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding); **CI-18.210** (*Remedy systems and institutional redress capacity*)): the work is funded and scheduled, and its cost is not pushed onto affected sentients.
   - **Dependencies:** where the cause sits with a third party, such as a vendor, an upstream system, or a parent institution, someone can compel or replace it, and by when.
 - **Verification and time:**
   - **Verifiability:** an independent verifying authority can test the fix with the access and the time given. A correction nobody can verify is not capacity.
@@ -729,7 +729,7 @@ A conditional certification may not rest on a plan that the readiness check did 
 
 The readiness check measures the correction needed. It does not measure the size, age, or wealth of the operator. So:
 
-- **Small, new, or competing operators:** the readiness check may not be used to refuse one that is willing and can be supported ([Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)).
+- **Small, new, or competing operators** ([Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*)): the readiness check may not be used to refuse one that is willing and can be supported.
 - **Incumbents:** the readiness check applies to them on the same terms.
 
 <a id="44-denial-and-revocation"></a>
@@ -770,7 +770,7 @@ The forum may not meet any of these by certifying, or by continuing certificatio
 
 Denial and revocation act on the certification status. They do not by themselves shut a system down.
 
-- **Before either takes effect:** the forum states the interim protection and the reliance limits ([§4.2 Certification Defects and Correction](#42-certification-defects-and-correction), *Protection, correction, and verification*).
+- **Before either takes effect** ([§4.2 Certification Defects and Correction](#42-certification-defects-and-correction), *Protection, correction, and verification*): the forum states the interim protection and the reliance limits.
 - **Class A system whose interruption would cut off survival essentials before substitutes exist:** the status changes at once. Operation continues only as separately authorized interim reliance under [Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance), with a dated plan for substitutes or a capable steward.
 
 <a id="444-process"></a>
@@ -794,7 +794,7 @@ A denied or revoked operator may apply again.
 - **What the new application must show:** what changed.
   - a new readiness showing, with the proof step already done and verified; and
   - where the cause was governance or incentive, the changed structure in operation.
-- **What is not new:** a successor, renamed, split, or transferred entity that carries the same operator, control, or system ([Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion); [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns)).
+- **What is not new** ([Subcore 8-F §4.4 Non-Evasion](subcore_08.060_system_alignment_certification_records_recertification.md#44-non-evasion); [Subcore 3-B §4.1 Common Evasion Patterns](subcore_03.020_definition_integrity.md#41-common-evasion-patterns)): a successor, renamed, split, or transferred entity that carries the same operator, control, or system.
 - **Waiting periods:** a forum may not set a waiting period for its own sake.
 
 <a id="45-effects-of-denial-and-revocation"></a>
@@ -815,7 +815,8 @@ These are the effects of a denial or revocation under [§4.4 Denial and Revocati
   - **Referral:** the lead forum refers the matter to the forum that has jurisdiction over the type of certification problem identified. This file decides none of what that forum decides.
     - **To the forum over a named sentient:** where the certification finding rests on a sentient's use of the system to carry out a violation, the lead forum refers the facts to the forum with jurisdiction over that sentient.
     - **To a lock or an Interim Hold:** for a verified finding of violation, the matter goes to the standing lock that [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) provides for it. Where only the grounds for an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) are met, it goes to an Interim Hold under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-  - **Standing:** a denial or revocation does not itself change anyone's standing. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) alone decide that. The facts behind it can feed a violation Standing Record, but only through [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its [Subcore 8-F §6.3 Verified-Input Gate](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate):
+  - **Standing:** a denial or revocation does not itself change anyone's standing; [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) alone decide that.
+    - Underlying facts can feed a violation Standing Record only through [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its [Subcore 8-F §6.3 Verified-Input Gate](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate).
     - Denial or revocation for concealment or fraudulent evidence may supply that input. So may revocation for a material violation of a certification condition or for operation outside certified scope.
     - A finding of willing and not able supplies none.
     - A denial of a system that never held certification is treated the same way: the facts behind it may supply input under [Subcore 8-F §6.2 Every Certification Outcome](subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome).

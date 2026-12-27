@@ -730,7 +730,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 - Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*when a System Charter is required, what it states, and how it changes*);
-  - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System and Institutional Certification Record scope and reopening*);
+  - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System and Institutional Certification Record scope and reopening*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*the System Charter names or points to the record-opening authority and record custodian for Standing Records concerning its chartered scope*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); institutional publication of binding-governance and weighting rules under
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /

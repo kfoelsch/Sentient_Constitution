@@ -193,11 +193,13 @@ This file is the constitutional owner of definitions on **capture and resistance
       - **When a safeguard is foreseeable:** thinking ahead about how bad actors could game or pressure the system at scale would reveal that way of taking it over ([Foreseeability](truth_and_publication.md#defo22-foreseeability) under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions));
       - **Scaled to the stakes:** the depth of the safeguard matches what is at stake ([material stake](../core_00.000_preamble.md#material-stake)); and
       - **What it includes:** where that duty is met, Anti-Capture includes:
-        - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
-        - keeping plural, structurally independent detection and review paths ([Chapter Two §19.3 Misalignment Detection](../core_02.050_governance_incentive_application.md#193-misalignment-detection));
-        - showing who really controls decisions and who is trying to influence them, in a form outsiders can check ([Auditability](transparency_and_audit.md#defo11-auditability));
-        - keeping [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment) from letting rewards buy the referee; and
-        - keeping real ways to challenge decisions and get an independent review, including the safeguards for bodies that interpret this Constitution in [Article XXXI](../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+        - **Separation and detection:**
+          - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement): separating the one who acted from the one who checks;
+          - [Chapter Two §19.3 Misalignment Detection](../core_02.050_governance_incentive_application.md#193-misalignment-detection): keeping plural, structurally independent detection and review paths;
+        - **Visibility, incentives, and challenge:**
+          - showing who really controls decisions and who is trying to influence them, in a form outsiders can check ([Auditability](transparency_and_audit.md#defo11-auditability));
+          - keeping [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment) from letting rewards buy the referee; and
+          - keeping real ways to challenge decisions and get an independent review, including the safeguards for bodies that interpret this Constitution in [Article XXXI](../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
     - **Rule:** Install and keep in force foreseeable structural safeguards against System Capture.
     - **Not a defense:** A safeguard on paper alone does not establish an effective anti-capture duty.
   - **Out of scope:**

@@ -19,7 +19,7 @@
   - [Chapter Eighteen](core_18.000_enforcement.md#chapter-eighteen-enforcement) (18.000) (*general enforcement, and §8 routing to this file*);
   - [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (13.000 §5) (*remediation capacity, funding, and look-through authority*);
   - [Chapter Twelve §4](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) (12.000 §4) (*lock design and enforcement*).
-- This file: purpose, role, and scope (§1); why special enforcement exists (§2); shared floors (§3); money, assets, and seizure (§4); potential violence and force (§5); root-cause evaluation (§6). The full procedure for §§4–6 is in [Subcore 18-B](subcore_18.020_special_enforcement_procedure.md#subcore-18-b-special-enforcement-procedure).
+- This file: purpose, role, and scope (§1); why special enforcement exists (§2); shared floors (§3); money, assets, and seizure (§4); potential violence and force (§5); root-cause evaluation (§6). The full procedure for §§4–6 is in [Subcore 18-B Special Enforcement Procedure](subcore_18.020_special_enforcement_procedure.md#subcore-18-b-special-enforcement-procedure).
 - Downstream: [Chapter Twenty §5](core_20.000_non_regression.md#5-anti-evasion-clause) (20.000 §5) (*the anti-evasion clause, which this file must not narrow*).
 - Read with:
   - [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation) (*including the restriction floors*);
@@ -206,7 +206,7 @@ A step is shaped around everyone it touches, may be negotiated, and leaves as li
   - **Recording:** the talks and any agreement are entered on the Forum Case Record.
 - **Minimal trauma:**
   - **Least lasting harm:** every step is designed, carried out, and reviewed to minimize lasting harm to each sentient while still fulfilling the binding order. This protection extends to those who enforce the order, those it is enforced against, and everyone else affected.
-  - **No degradation:** no step may be carried out as degradation, humiliation, spectacle, or retaliation ([Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)).
+  - **No degradation** ([Chapter Two §3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)): no step may be carried out as degradation, humiliation, spectacle, or retaliation.
 
 Enforcement bodies must apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) when contacting sentients, handling protection data, and arranging participation.
 
@@ -282,11 +282,11 @@ The SEO must follow [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](s
 Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 18-B §3 Money, Assets, and Seizure](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are:
 
 - **Freezes and limits:**
-  - **Freeze first, and freezes end:** a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier ([Subcore 18-B §3.1 Freezes](subcore_18.020_special_enforcement_procedure.md#31-freezes)).
+  - **Freeze first, and freezes end** ([Subcore 18-B §3.1 Freezes](subcore_18.020_special_enforcement_procedure.md#31-freezes)): a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier.
   - **The protected minimum:** what a sentient needs to meet survival essentials, for themselves and their dependents, and a published floor amount of money are never frozen or seized. The only exception is a standoff with a sentient that is an active safety threat, and even then what dependents and other occupants need stays protected ([Subcore 18-B §3.2 The Protected Minimum](subcore_18.020_special_enforcement_procedure.md#32-the-protected-minimum)).
 - **Assets and claims:**
   - **Assets used for harm:**
-    - **Immediate action:** an asset being used for violence or active harm may be taken at once ([Subcore 18-B §3.3 Seizure, Third Parties, and Return](subcore_18.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return)).
+    - **Immediate action** ([Subcore 18-B §3.3 Seizure, Third Parties, and Return](subcore_18.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return)): an asset being used for violence or active harm may be taken at once.
     - **Claims:** anyone who claims an interest in the asset is heard as soon as the harm stops.
     - **Return to the owner:** if the owner took no part in the harm, the asset is returned to that owner or the owner's loss is made good once the asset is no longer needed to stop the harm.
     - **No return to the user:** the asset is never returned to the sentient who used it to cause harm.
@@ -313,26 +313,26 @@ This section governs any use or threat of physical force, and any carrying out o
 
 **Before force:**
 
-- **Who may use force:** only enforcement bodies authorized and trained for it, all bound by this file's floors ([Subcore 18-B §4.1 Who May Use Force](subcore_18.020_special_enforcement_procedure.md#41-who-may-use-force)).
+- **Who may use force** ([Subcore 18-B §4.1 Who May Use Force](subcore_18.020_special_enforcement_procedure.md#41-who-may-use-force)): only enforcement bodies authorized and trained for it, all bound by this file's floors.
 - **Risk check and talking first:** the risk is assessed and de-escalation is tried first. Force is a last resort, no more than the need requires, and stops when the need ends ([Subcore 18-B §4.2 Before Force](subcore_18.020_special_enforcement_procedure.md#42-before-force)).
-- **Trusted voices:** family, friends, or others the sentient trusts may help persuade them to surrender, by their own free choice, screened and guided by a trained negotiator, and never used as leverage or put in danger ([Subcore 18-B §4.2 Before Force](subcore_18.020_special_enforcement_procedure.md#trusted-voices)).
+- **Trusted voices** ([Subcore 18-B §4.2 Before Force](subcore_18.020_special_enforcement_procedure.md#trusted-voices)): family, friends, or others the sentient trusts may help persuade them to surrender, by their own free choice, screened and guided by a trained negotiator, and never used as leverage or put in danger.
 
 **Limits on force:**
 
-- **Never to collect money:** force is never used only to collect money or assets ([Subcore 18-B §4.3 Limits on Force](subcore_18.020_special_enforcement_procedure.md#43-limits-on-force)).
+- **Never to collect money** ([Subcore 18-B §4.3 Limits on Force](subcore_18.020_special_enforcement_procedure.md#43-limits-on-force)): force is never used only to collect money or assets.
 - **No killing:** no one is killed to carry out a binding order, and killing is never a justice measure. Force that risks death is used only against an imminent threat of death or serious bodily injury that nothing less could stop in time.
 
 **How force is used and how it ends:**
 
 - **One ladder, lowest first:** force follows one ladder, from presence and containment to indirect means, then non-lethal direct means, before anything that risks injury or death. The same ladder, read for their substrate, applies to sentients that are not biological, with their full state preserved first ([Subcore 18-B §4.4 The Force Ladder](subcore_18.020_special_enforcement_procedure.md#44-the-force-ladder)).
-- **Standoffs move slowly:** in a standoff, the ladder moves one step at a time on one Enforcement Record, with notice before each step, a forum review at every prompt-review interval, and the Standing Record open to contest ([Subcore 18-B §4.5 Pace: Active Attack and Standoff](subcore_18.020_special_enforcement_procedure.md#45-pace-active-attack-and-standoff)).
-- **No one else pays, and no cut is left to kill:** no step reaches anyone but the sentient, and the sentient's welfare is watched so that no cut takes a life ([Subcore 18-B §4.6 Protecting Life and Others](subcore_18.020_special_enforcement_procedure.md#46-protecting-life-and-others)).
-- **Surrender ends it:** every step ends on unarmed surrender, the protected minimum is restored at once, and urgent care is given ([Subcore 18-B §4.7 How It Ends](subcore_18.020_special_enforcement_procedure.md#47-how-it-ends)).
+- **Standoffs move slowly** ([Subcore 18-B §4.5 Pace: Active Attack and Standoff](subcore_18.020_special_enforcement_procedure.md#45-pace-active-attack-and-standoff)): in a standoff, the ladder moves one step at a time on one Enforcement Record, with notice before each step, a forum review at every prompt-review interval, and the Standing Record open to contest.
+- **No one else pays, and no cut is left to kill** ([Subcore 18-B §4.6 Protecting Life and Others](subcore_18.020_special_enforcement_procedure.md#46-protecting-life-and-others)): no step reaches anyone but the sentient, and the sentient's welfare is watched so that no cut takes a life.
+- **Surrender ends it** ([Subcore 18-B §4.7 How It Ends](subcore_18.020_special_enforcement_procedure.md#47-how-it-ends)): every step ends on unarmed surrender, the protected minimum is restored at once, and urgent care is given.
 
 **Review:**
 
-- **A death is reviewed independently:** evidence is preserved, the body that used force does not investigate itself, the Exceptional Powers Review Office (ERO) investigates the death, and the family is told and supported ([Subcore 18-B §4.8 When Someone Dies](subcore_18.020_special_enforcement_procedure.md#48-when-someone-dies)).
-- **Every use of force is reviewed:** every use or threat of force is recorded and reviewed by the ERO, and anyone hurt is cared for ([Subcore 18-B §4.9 Record, Review, and Care](subcore_18.020_special_enforcement_procedure.md#49-record-review-and-care)).
+- **A death is reviewed independently** ([Subcore 18-B §4.8 When Someone Dies](subcore_18.020_special_enforcement_procedure.md#48-when-someone-dies)): evidence is preserved, the body that used force does not investigate itself, the Exceptional Powers Review Office (ERO) investigates the death, and the family is told and supported.
+- **Every use of force is reviewed** ([Subcore 18-B §4.9 Record, Review, and Care](subcore_18.020_special_enforcement_procedure.md#49-record-review-and-care)): every use or threat of force is recorded and reviewed by the ERO, and anyone hurt is cared for.
 
 <a id="51-exceptional-powers-review-office"></a>
 #### 5.1 Exceptional Powers Review Office

@@ -40,9 +40,9 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
   - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) prevents durable vendor concentration and lock-in.
 - **What stays elsewhere:**
   - adopting budgets and deciding what projects or services to fund belong to assemblies and authorized spending bodies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide);
-  - setting public employee pay belongs to the Public Compensation Office ([Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office));
+  - [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office): setting public employee pay belongs to the Public Compensation Office;
   - deciding whether bid-rigging, fraud, or misconduct occurred and imposing debarment or standing locks belong to [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
-  - auditing accounts, change orders, and unit-cost figures belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+  - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office): auditing accounts, change orders, and unit-cost figures belongs to the Public Audit Office.
 
 **Scope:** The office:
 
@@ -141,7 +141,7 @@ The office runs one open public bidding platform serving all public institutions
 - **Three materiality tiers:**
   - **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
   - **Material contracts:** above the threshold, contracts run through full open bidding under this section; and
-  - **Declared emergencies:** for emergencies under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+  - **Declared emergencies** ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)): for emergencies under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office.
     Standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
@@ -227,7 +227,7 @@ The office works with other bodies as follows:
 - **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contractor cost-and-quality history, and supplies standard incentive templates for projects funded by [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **The Public Housing Office:** runs the bidding for homes and home-hazard treatment arranged by [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), sets up its standing contracts, and records how well each contractor performed.
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
 - **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 

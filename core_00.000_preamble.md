@@ -44,8 +44,8 @@ A system passes only if the answer to the first is yes and the answer to the sec
 
 - reporting a problem in good faith ([Protected Reporting (Whistleblowing)](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing))
 - contesting a decision in good faith
-- refusing to take part in wrongdoing ([Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist))
-- surfacing or reducing a risk to others ([Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk))
+- [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist): refusing to take part in wrongdoing
+- [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk): surfacing or reducing a risk to others
 
 The penalty can be sidelining, retaliation ([Protected Reporting Retaliation and Access Interference](definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference)), or being worn down. Reward here means proportionate recognition, protection, and institutional credit for genuine stewardship ([Chapter Two §3.2.1 Recognition and Reinforcement](core_02.000_values_principles.md#321-recognition-and-reinforcement)), not a payout for every challenge regardless of merit.
 
@@ -59,7 +59,7 @@ The penalty can be sidelining, retaliation ([Protected Reporting Retaliation and
   - delay
   - waste
   - unfair cost-shifting
-  - exposing others to risks they did not accept, even when no harm follows ([Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk))
+  - [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk): exposing others to risks they did not accept, even when no harm follows
 
 The reward can be recognition, advancement, protection, metric credit, or looking the other way ([Chapter Two §3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct)).
 

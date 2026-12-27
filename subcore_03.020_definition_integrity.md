@@ -35,7 +35,7 @@ Subcore 3-B is the constitutional owner of **definition integrity, evasion, and 
 - Subcore 3-A says how every definition is built. This Subcore starts from that and does not change it.
 - The definitions it tests against are summarized in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and held in full in its apex and topic files: one apex file for each aim and leg ([Subcore 3-D](definitions/apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I) and topic files for every other definition, listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map).
 - [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) picks up from here and says who has to prove compliance, and how.
-- Some verified non-compliance findings also feed standing, the record of a party's verified help and harm kept under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). Only facts that pass the verified-input gate enter. **Section 5.1** to **section 5.3** say how this works for systems that are already certified, for systems at their first certification, and for sentients and institutions.
+- Some verified non-compliance findings also feed standing, the record of a party's verified help and harm kept under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). Only facts that pass the verified-input gate enter. **Section 5.1** to **section 5.3** say how this works for systems that are already certified, for systems at their first certification, and for sentients and institutions.
 
 **Subcore scope:** This Subcore covers:
 
@@ -47,7 +47,7 @@ It leaves:
 
 - burden of proof, traceability, and verification to Subcore 3-C;
 - how a definition is structured to Subcore 3-A; and
-- Standing Records and their effects to the standing pipeline, [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+- Standing Records and their effects to the standing pipeline, [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 
 ### 2. Why Definition Integrity Exists
@@ -316,8 +316,8 @@ A **non-compliance** finding under this Subcore, or under an invoked **Chapter T
     - the harm is still recorded as an event and goes to root-cause analysis
     - where the conditions an institution or system set made the error likely, the violation Standing Record opens on that institution or system (**section 5.3**)
   - a named record-opening authority opens or updates a **violation Standing Record** under [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary) and [§7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
-- **Question 2 — how bad it was:** [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures the violation finding on the Violation Axis and assigns its slot from verified impact.
-- **Question 3 — what follows:** [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the measured violation finding, and remedy, correction, and locks follow under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+- **Question 2 — how bad it was:** [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures the violation finding on the Violation Axis and assigns its slot from verified impact.
+- **Question 3 — what follows:** [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the measured violation finding, and remedy, correction, and locks follow under [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
 
 Who carries a violation Standing Record, and who opens and keeps it, depends on who is being assessed, on whether the system is already certified, and on the [System Charter or Institutional Charter](core_05.000_charters.md#chapter-five-system-and-institutional-charters) that covers it. The subsections cover:
 
@@ -332,10 +332,10 @@ Who carries a violation Standing Record, and who opens and keeps it, depends on 
 
 This section applies when a system is already running under a [Subcore 8-B — system alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), whether that is a certification, a conditional certification, or a recertification that has not expired. For that system:
 
-- material verified non-compliance on its functional scope is a duty failure, and once it passes the [Subcore 10-B verified-input gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) it **must** enter a violation Standing Record for **that system** under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+- material verified non-compliance on its functional scope is a duty failure, and once it passes the [Subcore 10-B verified-input gate](subcore_10.020_standing_assessment.md#45-verified-input-gate) it **must** enter a violation Standing Record for **that system** under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - that violation Standing Record is an operator Standing Record of the Chartered Party whose System Charter covers it ([Subcore 10-B §7.5](subcore_10.020_standing_assessment.md#75-two-kinds-of-standing-record-by-subject)), and its record-opening authority, record custodian, and contest seat are the ones the System Charter's Charter Role Map names, all outside the Chartered Party's Material Control Line ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody));
-- the violation finding is measured under [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its integration and effects are applied under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
-- reopening, withdrawal, or other certification consequences stay under [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) and do not replace that system's Standing Records.
+- the violation finding is measured under [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its integration and effects are applied under [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows); and
+- reopening, withdrawal, or other certification consequences stay under [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) and do not replace that system's Standing Records.
 
 #### 5.2 Standing Effects at First Certification
 
@@ -379,7 +379,7 @@ An institution's violation Standing Records remain separately traceable from ind
 - where that System Charter or Institutional Charter leaves a seat unnamed, [Subcore 10-B §7.7 When a System Charter or Institutional Charter Leaves a Seat Unnamed](subcore_10.020_standing_assessment.md#77-when-a-system-charter-or-institutional-charter-leaves-a-seat-unnamed); and
 - where no System Charter or Institutional Charter reaches the Standing Record, [Subcore 10-B §7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record](subcore_10.020_standing_assessment.md#78-fallback-when-no-system-charter-or-institutional-charter-reaches-the-standing-record).
 
-Apply those cases under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). The finding profile helps route and audit. It does not itself set standing outcomes, slots, locks, gates, or remedies.
+Apply those cases under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). The finding profile helps route and audit. It does not itself set standing outcomes, slots, locks, gates, or remedies.
 
 #### 5.4 Operational Constraints
 

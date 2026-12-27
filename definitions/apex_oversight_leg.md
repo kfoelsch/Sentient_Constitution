@@ -192,7 +192,7 @@ The detailed how-to-measure rules live on each definition:
   - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence)
 - **Reliance:** [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness).
 
-Binding reliability, audit, or review requirements arise when Chapter Four, [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
+Binding reliability, audit, or review requirements arise when Chapter Four (*Foundational Rights*), [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
 
 ---
 

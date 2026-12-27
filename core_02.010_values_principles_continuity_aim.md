@@ -182,9 +182,9 @@ flowchart TB
 Flourishing means sentient lives going well. To sustain that over time, sentients and their shared systems need to keep doing what this Constitution requires while remaining open to challenge. This lasting ability is **[Shared-System Capacity](definitions/efficiency_capacity_dependency.md#defc-s25-shared-system-capacity)**. Good [Stewardship](definitions/stewardship_and_trust.md#defc36-stewardship) and [Governance](definitions/governance_architecture.md#defa-s43-governance) should build it. It supports Flourishing and is at the heart of Continuity, but it never justifies overriding safety, truth, rights, or ecology. Claims about it must be honest and checked against what the whole system actually does over time, as [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) requires.
 
 That capacity has several aspects working together:
-- **[Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)** — can sentients participate, contribute, and get real results? ([§9.1 Productive Capacity (Instrumental Good)](#91-productive-capacity-instrumental-good))
-- **[Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)** — are those results achieved without wasting sentient time, attention, materials, infrastructure, and energy? ([§9.2 Constitutional Efficiency](#92-constitutional-efficiency))
-- **Anti-concentration discipline** — can sentients still challenge, compete, and leave? ([§11 Market Structure](#11-market-structure))
+- **[Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)** ([§9.1 Productive Capacity (Instrumental Good)](#91-productive-capacity-instrumental-good)): can sentients participate, contribute, and get real results?
+- **[Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)** ([§9.2 Constitutional Efficiency](#92-constitutional-efficiency)): are those results achieved without wasting sentient time, attention, materials, infrastructure, and energy?
+- **Anti-concentration discipline** ([§11 Market Structure](#11-market-structure)): can sentients still challenge, compete, and leave?
 - **Fair stakeholder representation, exit, contestability, and ecological preconditions** — are affected stakeholders represented fairly, and do the background conditions keep capacity real instead of hollow?
 
 **How that capacity is judged:**

@@ -51,12 +51,12 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 - **Its work:**
   - watches and assesses material risks to others across every field ([§4 Watching and Assessing Risk](#4-watching-and-assessing-risk)), including the risk finding on which a practice license or practice clearance may be required;
   - [§4.5 Environmental Stress](#45-environmental-stress): monitors environmental stress at all times, as a primary responsibility;
-  - keeps the Public Risk Register and issues warnings ([§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings)); and
-  - refers risks to the forums and other bodies that can act on them ([§6 Referral](#6-referral)).
+  - [§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings): keeps the Public Risk Register and issues warnings; and
+  - [§6 Referral](#6-referral): refers risks to the forums and other bodies that can act on them.
 - **Its bounds:**
-  - works within firm limits on its power and accuracy-based incentives ([§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives));
+  - [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives): works within firm limits on its power and accuracy-based incentives;
   - [§7 Working with the Other Offices](#7-working-with-the-other-offices): works with the other offices; and
-  - keeps a public trail of its work, including its track record of past warnings against what happened, and can be audited and challenged ([§8 Records, Audit, and Challenge](#8-records-audit-and-challenge)).
+  - [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge): keeps a public trail of its work, including its track record of past warnings against what happened, and can be audited and challenged.
 
 **Out of scope:**
 
@@ -67,7 +67,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Openness and honesty:**
-  - every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors ([Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections));
+  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors;
   - each risk assessment maps root causes and interdependent risk factors and compares candidate mitigation strategies — including the risks of restricting, delaying, or not acting; and
   - the office says just as plainly when a feared risk is small.
 - **Protection and limits:**
@@ -222,7 +222,7 @@ The office watches these risks:
 Each assessment follows these rules:
 
 - **Measurement and standards:**
-  - **One measure of risk:** the office assesses each risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units ([Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk)).
+  - **One measure of risk** ([Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk)): the office assesses each risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units.
   - **Figures for environmental stress:** for each pressure on living systems, such as greenhouse gases, water use, habitat loss, or lasting pollutants, it publishes how many Lifespan Equivalent Units each unit added can be expected to cost others:
     - **What the figure covers:** every material kind of harm, how the pressures worsen one another, how stressed the affected ecosystem already is, and the chance of crossing a tipping point, with its uncertainty stated and updated as the evidence changes
     - **Who uses it:** Operating Parties, under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)
@@ -356,7 +356,7 @@ Information held or published by the office follows [Subcore 4-A §7 Data Classi
 - **Public baseline (Type O):** the Public Risk Register, warnings, findings, methods, referrals, and responses are **Type O** public oversight disclosures.
 - **Personal and reporter data (Type I):** identities of sentients who submit protected reports and any personal details not within the sole-operator exception in [§5.2 Warnings and Naming](#52-warnings-and-naming) remain protected as **Type I**.
 - **Temporary security details (Type S):** exploit or vulnerability details whose immediate release would enable harm are held temporarily as **Type S** and published once the restriction window ends under [§9 Statistical Process Control](#9-statistical-process-control).
-- **Non-accessible data (Type N):** the office never collects, holds, or releases **Type N** neurocognitive or internal data ([Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)).
+- **Non-accessible data (Type N)** ([Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)): the office never collects, holds, or releases **Type N** neurocognitive or internal data.
 
 <a id="6-referral"></a>
 ### 6. Referral

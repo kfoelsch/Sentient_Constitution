@@ -115,7 +115,7 @@ This file is the constitutional owner of definitions on **system certification**
     - [Certification Revocation](system_certification.md#defc-i9-certification-revocation), which takes back a certification already held;
     - deferred certification, which postpones the decision for a bounded period and refuses nothing;
     - an order to stop operating, which is decided separately under the survival-essential protection in [Subcore 8-F §4.3.5 Class A Reliance](../subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance); and
-    - a standing effect or violation finding — [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) alone decides standing —
+    - a standing effect or violation finding — [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) alone decides standing —
     those sit under their own homes, not under this entry.
   - **Depends on:** [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification).
   - The conditions and process are stated in [Subcore 8-D §4.4 Denial and Revocation](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation), and the effects in [Subcore 8-D §4.5 Effects of Denial and Revocation](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation); this entry is the Chapter Three meaning only.
@@ -221,7 +221,7 @@ This file is the constitutional owner of definitions on **system certification**
     - [Certification Denial](system_certification.md#defc-i7-certification-denial), which refuses certification to a system that holds none;
     - deferred certification, which postpones the decision for a bounded period and takes nothing back;
     - the cascade to an Institution that cites the certification, which is governed by [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); and
-    - a standing effect or violation finding — [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) alone decides standing —
+    - a standing effect or violation finding — [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) alone decides standing —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification)
@@ -326,7 +326,7 @@ This file is the constitutional owner of definitions on **system certification**
   - **Out of scope:**
     - [Provisional Certification](system_certification.md#defc-i35-provisional-certification);
     - conditional certification, which concerns certification conditions and may attach to either status;
-    - a permanent permission slip, reputation score, or standing effect — [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) alone decides standing —
+    - a permanent permission slip, reputation score, or standing effect — [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) alone decides standing —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [Provisional Certification](system_certification.md#defc-i35-provisional-certification)
@@ -612,7 +612,7 @@ This file is the constitutional owner of definitions on **system certification**
   - **Depends on:**
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The certification interval, outcomes, reopening triggers, and regression-testing duty are stated in [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [CS-4.345 §10](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*Recertification, Regression Testing, and Certification Defects*); this entry is the Chapter Three meaning only.
+  - The certification interval, outcomes, reopening triggers, and regression-testing duty are stated in [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [CS-4.345 §10](../corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-10-recertification-regression-testing-and-certification-defects) (*Recertification, Regression Testing, and Certification Defects*); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="recertification-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -709,7 +709,7 @@ This file is the constitutional owner of definitions on **system certification**
   - the Subcore 4-A (*Data Types*) [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) when SAC runs.
   Under the **oversight** Tetrad leg, SAC is one especially large, high-stakes audit process among others — not the sole auditing home (**Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Auditability](transparency_and_audit.md#defo11-auditability) remain).
 - **Canonical owner:**
-  - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) states the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge;
+  - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) states the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge;
   - **[CS-8.305](../corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](../subcore_08.010_system_classification.md#subcore-8-a-system-classification)** own System Classification Record dual-axis contents, disclosure, challenge, and reclassification; and
   - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** own System Data Types Record contents, disclosure, challenge, and retyping. These entries provide the Chapter Three meanings only.
 - **Cluster boundary:** [Dependency and Cross-System Support](efficiency_capacity_dependency.md#defc-s3-dependency-and-cross-system-support) remains outside this group — certification may check **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) duties when shared-infrastructure reliance is in scope, but it is not a member of that **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
@@ -817,23 +817,25 @@ This file is the constitutional owner of definitions on **system certification**
     - reputation score; or
     - permanent permission slip —
     ordinary operator artifacts, not the forum-supervised Chapter Eight process.
-  - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is canonical for the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge. This entry provides the Chapter Three meaning only.
+  - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is canonical for the process, record contents, supervisory sequence, contestability chain, and Standing-Record bridge. This entry provides the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="system-alignment-certification-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. materially impactful alignment review ran through forum-supervised process under [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and applicable [Chapter Fifteen](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routing;
-    2. the resulting [System Certification Record](system_certification.md#defc-s82-system-certification-record) satisfies that entry's record-contents and integrity assessment;
-    3. the following were actually evaluated rather than asserted:
-       - class-scaled assurance;
-       - regression testing on recertification where required; and
-       - Rights-Floor, accessibility, dependency, and ecological components;
-    4. certification or continued reliance does not foreclose:
-       - survival-essential access;
-       - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors where materially implicated; or
-       - challenge, audit, or remedy pathways protected under **Article III-A** (*Survival*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*), **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*), or applicable incorporated procedure; and
-    5. any feed into [Subcore 10-B](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) Standing Records satisfies [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and does not substitute certification for standing measurement or standing effects.
+    - **Process, record, and substantive checks:**
+      1. materially impactful alignment review ran through forum-supervised process under [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and applicable [Chapter Fifteen Standards, Routing, and Forum Cases](../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routing;
+      2. the resulting [System Certification Record](system_certification.md#defc-s82-system-certification-record) satisfies that entry's record-contents and integrity assessment;
+      3. the following were actually evaluated rather than asserted:
+         - class-scaled assurance;
+         - regression testing on recertification where required; and
+         - Rights-Floor, accessibility, dependency, and ecological components;
+    - **Floor protection and standing boundary:**
+      4. certification or continued reliance does not foreclose:
+         - survival-essential access;
+         - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors where materially implicated; or
+         - challenge, audit, or remedy pathways protected under **Article III-A** (*Survival*), **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*), **Article XXVIII-B** (*Contestability and Proportional Restriction Limits*), or applicable incorporated procedure; and
+      5. any feed into [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) Standing Records satisfies [Verified Inputs for Standing](standing.md#defa316-verified-inputs-for-standing) and does not substitute certification for standing measurement or standing effects.
 <a id="system-alignment-certification-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** any of the following offered as a substitute for forum-supervised System Alignment Certification where Chapter Eight requires it, contrary to [Dispute sequencing](../core_15.000_forum.md#dispute-sequencing):
@@ -855,7 +857,7 @@ This file is the constitutional owner of definitions on **system certification**
       - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) resource-allocation and dependency floors.
     - delay [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication) where materially implicated;
   - **Tertiary failure:**
-    - feeding [Subcore 10-B](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) standing measurement from unverified, uncontested, or dispute-phase material; or
+    - feeding [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#4-question-1--what-happened) standing measurement from unverified, uncontested, or dispute-phase material; or
     - treating a System Certification Record as a Standing Record, standing effect, or merged merit score.
 
 ---
@@ -917,13 +919,13 @@ This file is the constitutional owner of definitions on **system certification**
     - a shortcut around:
       - Rights-Floor review;
       - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication); or
-      - [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
+      - [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
   - **Out of scope:**
     - reputation score, permanent permission slip, vendor attestation, or internal sign-off — ordinary operator artifacts, not the forum-supervised record;
     - a [Standing Record](standing.md#defa312-standing-record), standing effect, or merged merit score; or
     - the [System Classification Record](system_certification.md#defc-s83-system-classification-record) or [System Data Types Record](system_certification.md#defc-s84-system-data-types-record) alone —
     those sit under their own homes or as components, not as this full record.
-  - [Subcore 8-F](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) is canonical for record contents and integrity, supervisory sequence, the Standing-Record bridge, and reopening triggers. This entry provides the Chapter Three meaning only.
+  - [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](../subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record) is canonical for record contents and integrity, supervisory sequence, the Standing-Record bridge, and reopening triggers. This entry provides the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="system-certification-record-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -969,7 +971,7 @@ This file is the constitutional owner of definitions on **system certification**
     - using the System Certification Record as a shortcut around:
       - Rights-Floor review;
       - [Sentience Status Adjudication](sentience_and_personhood.md#defp15-sentience-status-adjudication); or
-      - [Subcore 10-B](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
+      - [Subcore 10-B Standing Records — Question 1, What Happened](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) standing measurement.
     - offering the System Certification Record as a Standing Record, standing effect, or merged merit score.
 
 ---

@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Fourteen** — anti-constitutional-misconduct designation (ACMD) decision framework, criteria set, Violation Axis slot 7–9 designation attachment, due-process safeguards, remedy, prevention locks, and voluntary public accountability expression. **Subcore 14-A** — named pattern applications and criteria routing — is attached to this chapter in [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Fourteen** — anti-constitutional-misconduct designation (ACMD) decision framework, criteria set, Violation Axis slot 7–9 designation attachment, due-process safeguards, remedy, prevention locks, and voluntary public accountability expression. **Subcore 14-A** — named pattern applications and criteria routing — is attached to this chapter in [Subcore 14-A Anti-Constitutional Misconduct — Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
 >
 > - **Constitutional owner (joint with Subcore 14-A):** final ACMD for Violation Axis slot 7, 8, or 9 findings. Chapter Fourteen owns the ACMD decision model; Subcore 14-A routes named patterns into that model without adding criteria.
 > - **Measurement boundary:** Chapter Ten alone assigns the numeric impact slot under its unified proportional LEQU scale. This chapter does **not** replace or alter that measurement.
@@ -11,7 +11,7 @@
 > Anti-constitutional misconduct (ACM) at **slot 7, 8, or 9** is **tetrad capture** at scale — read with the [Continuity aim](core_00.000_preamble.md#continuity) under [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Change-path validity interactions continue in [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity); justice constraints remain in [Chapter Four Part F](core_04.050_rights_part_f.md).
 >
 > **Upstream:** Chapter Ten standing measurement; Chapter Ten designation pointer.
-> **Downstream:** [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*pattern applications*); Chapter Fifteen Trust Lock and standing-effect integration after final ACMD; Chapter Fifteen forum routing; Chapter Nineteen governance legitimacy consequences.
+> **Downstream:** [Subcore 14-A Anti-Constitutional Misconduct — Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing) (*pattern applications*); Chapter Fifteen Trust Lock and standing-effect integration after final ACMD; Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum routing; Chapter Nineteen (*Constitutional Contract, Legitimacy, Authorization, and Stewardship*) governance legitimacy consequences.
 
 </details>
 
@@ -46,11 +46,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*).
-- Upstream: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; standing measurement and the Violation Axis slot*).
+- Upstream: [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*).
+- Upstream: [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; standing measurement and the Violation Axis slot*).
 - Upstream pointer: [Subcore 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) routes qualifying Violation Axis slot 7–9 findings here for ACMD only.
-- This file: purpose and role; final ACMD for Violation Axis slot 7–9; decision sequence; ACMD criteria; due-process safeguards; Chapters Twenty through Twenty-Two boundary. Named-pattern routing continues in [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
-- Downstream: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Trust Lock and standing-effect integration after final anti-constitutional-misconduct designation*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum routing and certification*); [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*governance legitimacy consequences*).
+- This file: purpose and role; final ACMD for Violation Axis slot 7–9; decision sequence; ACMD criteria; due-process safeguards; Chapters Twenty through Twenty-Two boundary. Named-pattern routing continues in [Subcore 14-A Anti-Constitutional Misconduct — Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing).
+- Downstream: [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*Trust Lock and standing-effect integration after final anti-constitutional-misconduct designation*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum routing and certification*); [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) (*governance legitimacy consequences*).
 - Read with: [Chapter One §8.2 How the Full Chain Fits Together](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together) (1.000 §8.2); [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) (*change-path conduct may implicate criteria 1–4* (*Willful deceptive intent*; *Knowing falsification or suppression*; *Material rollback effect*; and *Causally significant conduct*)).
 - Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) and [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
 </details>
@@ -66,8 +66,8 @@ Chapter Fourteen is the constitutional owner of **final anti-constitutional-misc
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*);
-  - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; the Violation Axis slot*);
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*);
+  - [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; the Violation Axis slot*);
   - [Subcore 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) routes qualifying Violation Axis slot 7–9 findings here for ACMD only.
 - Downstream:
   - [§3](#3-how-designation-decisions-work--continuity-and-tetrad-capture-frame) (*How designation decisions work*);
@@ -85,7 +85,13 @@ Chapter Fourteen is the constitutional owner of **final anti-constitutional-misc
 
 **Heightened risk, add-on steps:** Anti-constitutional misconduct (ACM) poses a heightened level of risk to sentients. A final ACMD therefore brings extra steps, stated in **section 7**. These steps are special add-ons to the violation standing process and do not change it. The verified Standing Record, the Chapter Ten slot, and the ordinary remedy, correction, and lock rules for the violation stay as they are (**section 3.1**).
 
-**Purpose:** Chapter Fourteen answers the one question the standing pipeline leaves open for the most serious violations. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) establishes what happened (Question 1), [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures how good or bad it was (Question 2), and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) decides what follows (Question 3). This chapter decides only whether conduct already in slot 7, 8, or 9 is also anti-constitutional misconduct (ACM).
+**Purpose:** Chapter Fourteen answers the one question the standing pipeline leaves open for the most serious violations. Across that pipeline:
+
+- [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened): establishes what happened (Question 1);
+- [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it): measures how good or bad it was (Question 2); and
+- [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows): decides what follows (Question 3).
+
+This chapter decides only whether conduct already in slot 7, 8, or 9 is also anti-constitutional misconduct (ACM).
 
 There are only two possible results (**section 6**):
 
@@ -97,13 +103,16 @@ Only this chapter may decide between them (**section 3.2**).
 **Role:** Where this chapter sits:
 
 - It takes the verified Standing Record and the Chapter Ten slot as fixed (**section 3.1**).
-- After a final ACMD, [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) applies the Trust Lock and the final standing effect, [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) attaches governance legitimacy consequences, and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routes the case and certifies the forum, with Integrity as the default lead where a final ACMD is the primary stake.
+- After a final ACMD, three chapters carry the downstream effects:
+  - [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows): applies the Trust Lock and the final standing effect;
+  - [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship): attaches governance legitimacy consequences; and
+  - [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases): routes the case and certifies the forum, with Integrity as the default lead where a final ACMD is the primary stake.
 - The remedy and prevention rules here are read with the Rights Floor and Justice articles in [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights).
 
 **Chapter scope:** This chapter is used only when a verified violation already occupies Violation Axis slot 7, 8, or 9 and ACM is materially alleged. It covers the decision framework and its sequence (**section 3**, with the full order in **section 4**), the criteria (**section 5**), attachment of the ACMD to the slot (**section 6**), and the due-process safeguards and ACM specializations that follow (**section 7**). It leaves:
 
 - the numeric impact slot and its measurement to Chapter Ten;
-- named patterns to [Subcore 14-A](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing), which routes each one into this same sequence and adds no criteria; and
+- named patterns to [Subcore 14-A Anti-Constitutional Misconduct — Pattern Applications and Criteria Routing](subcore_14.010_misconduct_pattern_applications.md#subcore-14-a-anti-constitutional-misconduct--pattern-applications-and-criteria-routing), which routes each one into this same sequence and adds no criteria; and
 - whether a constitutional change, or the process that made it, is valid to [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) and [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (**section 3.2**).
 
 <a id="2-why-anti-constitutional-misconduct-designation-exists"></a>
@@ -136,8 +145,8 @@ A violation can be serious in its own right and also attack the system of protec
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*).
-- Upstream: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; the Contribution and Violation axes, the unified proportional LEQU scale, and the numeric impact slot*).
+- Upstream: [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*).
+- Upstream: [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; the Contribution and Violation axes, the unified proportional LEQU scale, and the numeric impact slot*).
 - Upstream map: [Subcore 10-D §6](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling) (S10-D §6) (*standing-slot grammar*).
 - Upstream pointer: [Subcore 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity) (S10-F §4) routes qualifying Violation Axis slot 7–9 findings here for ACMD only.
 - Downstream: [§4](#4-decision-sequence) (*Decision Sequence*); [§5](#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Designation criteria set*); [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*).
@@ -162,8 +171,8 @@ A violation can be serious in its own right and also attack the system of protec
 
 This chapter does not re-measure how serious the violation is. Chapter Ten already answered that when it assigned Violation Axis slot 7, 8, or 9.
 
-- The verified facts from [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and the [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) slot stay fixed. A very large verified violation is not, by itself, proof of intent, capture, or ACM. The table in [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*) shows which ACMD matches slot 7, 8, or 9.
-- Ordinary remedies, safeguards, and locks under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) continue while ACMD is under review. ACMD review runs alongside that work, does not wait for Question 3 to finish, and does not reopen Subcore 10-D measurement.
+- The verified facts from [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and the [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) slot stay fixed. A very large verified violation is not, by itself, proof of intent, capture, or ACM. The table in [§6](#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*) shows which ACMD matches slot 7, 8, or 9.
+- Ordinary remedies, safeguards, and locks under [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) continue while ACMD is under review. ACMD review runs alongside that work, does not wait for Question 3 to finish, and does not reopen Subcore 10-D measurement.
 
 #### 3.2 Exclusive Authority to Issue a Final ACMD
 
@@ -345,7 +354,7 @@ Dissent, advocacy for amendment or replacement of authority by lawful means, pea
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*), and
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*).
 - Downstream forums: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) [§4](core_15.000_forum.md#4-default-venue-and-primary-stakes) gives the Integrity default lead where final Chapter Fourteen designation is the primary stake. [Chapter Sixteen §4](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (16.000 §4) covers forum certification and independent review for final ACMD.
-- Read with: [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — its unified proportional LEQU scale supplies the fixed impact slot, while this section supplies designation only; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
+- Read with: [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) — its unified proportional LEQU scale supplies the fixed impact slot, while this section supplies designation only; [§3.2](#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
 </details>
 
 <br>
@@ -462,7 +471,7 @@ Chapter Ten remains the owner of general remedy, lock design and enforcement, an
 - Downstream:
   - [§7.2](#72-prevention--anti-constitutional-locks) (*Prevention — Anti-Constitutional Locks*);
   - [§7.3](#73-voluntary-public-accountability-expression-anti-constitutional) (*Voluntary Public Accountability Expression (Anti-Constitutional)*);
-  - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) standing-effect and standing-lock integration;
+  - [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) standing-effect and standing-lock integration;
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)forum routing and certification.
 - Read with:
   - [Chapter Twelve §3.1](core_12.000_violation_consequences.md#31-remedy-and-correction) (12.000 §3.1)(*Remedy and Correction*);

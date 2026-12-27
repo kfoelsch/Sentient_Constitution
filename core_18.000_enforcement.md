@@ -112,11 +112,11 @@ This section says which [binding orders](definitions/accountability_and_redress.
 
 - **What counts as a binding order:** a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) is any of the following that requires someone to act or to stop acting:
   - **Standing and violation directives:**
-    - a final standing effect ([Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
-    - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction)); and
-    - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement)).
+    - [Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect): a final standing effect;
+    - [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction): a remedy or correction order; and
+    - [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement): a standing lock or special lock.
   - **Forum and certification directives:**
-    - a forum order, including an interim or emergency measure ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)); and
+    - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden): a forum order, including an interim or emergency measure; and
     - a certification outcome that requires a system or institution to act.
 - **From when:** an interim or emergency measure binds when it is issued. Any other binding order binds from the date it states, or, where it states none, from the date it becomes final.
 - **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend a binding order unless the forum hearing it orders a [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze), with stated reasons and a defined lifting condition (bounded by [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) anti-delay limits).
@@ -178,7 +178,7 @@ This section says which clocks apply to carrying a binding order out and what fo
 - **The clocks:** remedy commencement, correction milestones, lock review, and reassessment follow [Chapter Thirteen §5.5 Timely Implementation](core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation), the tier windows of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). This chapter adds no clock table.
 - **A missed time limit is non-performance:** any sentient affected by the binding order, or the body that verifies it, may bring the missed limit to the forum that issued the order. The forum may:
   - order completion by a new date;
-  - order another enforcement body to carry the binding order out, at the cost of the actor bound by it where that actor can lawfully bear it ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)); and
+  - [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding): order another enforcement body to carry the binding order out, at the cost of the actor bound by it where that actor can lawfully bear it; and
   - issue a verified violation finding directly on the non-performance (after notice and a fair chance to respond, where the forum has jurisdiction) or refer the failure to a forum with jurisdiction — and, where an authority refuses or suppresses enforcement, refer it under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
 - **Not carried by the sentient harmed:** delay in carrying a binding order out is never counted against the sentient it protects, and does not shorten any window that sentient has.
 
@@ -193,10 +193,10 @@ This section gathers the rules that stop a binding order from being refused, sta
   - **Non-performance by anyone:** refusing or stalling a binding order is non-performance under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines), whoever does it — including the institution meant to carry the order out.
   - **Official refusal or suppression:** where an enforcement, oversight, or referral authority refuses or stalls knowingly, recklessly, corruptly, selectively, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
 - **Evasion and capacity:**
-  - **Cost and insolvency:** expense, insolvency, restructuring, or asset transfer does not by itself defeat a verified obligation, and successors inherit proportionate duties ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)).
-  - **Borders:** obligations stay actionable across boundaries wherever applicable law permits ([Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)).
+  - **Cost and insolvency** ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)): expense, insolvency, restructuring, or asset transfer does not by itself defeat a verified obligation, and successors inherit proportionate duties.
+  - **Borders** ([Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)): obligations stay actionable across boundaries wherever applicable law permits.
   - **Change of form or identity:** forums look through formal structure to functional control ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)), read with [Chapter Twenty §5 Anti-Evasion Clause](core_20.000_non_regression.md#5-anti-evasion-clause), which this chapter does not narrow.
-  - **No evasion by underfunding:** an adopter may not dodge binding orders by starving enforcement or remedy systems of staffing or funding — it must keep durable delivery capacity, including remedy parity so repair is never starved while locks grow ([Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)).
+  - **No evasion by underfunding** ([Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)): an adopter may not dodge binding orders by starving enforcement or remedy systems of staffing or funding — it must keep durable delivery capacity, including remedy parity so repair is never starved while locks grow.
 
 <a id="7-delivered-as-found-and-no-further"></a>
 ### 7. Delivered as Found, and No Further
@@ -212,7 +212,7 @@ This section sets the limits on carrying a binding order out.
 - <a id="mal-enforcement"></a>**Mal-enforcement can be challenged:**
   - **What counts:** carrying a binding order out further, longer, or more harshly than it requires, or outside the limits this chapter and [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) set on how it is carried out, is mal-enforcement.
   - **Challenge and remedy:** the bound actor, or any sentient affected, may challenge mal-enforcement before the forum that issued the binding order; mal-enforcement found on that challenge is remedied under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on the same terms as any other harm.
-- **The binding order ends when it ends:** when a binding order is complete, or a lock ends or is lifted, carrying it out stops at once, and the Forum Case Record says so ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)).
+- **The binding order ends when it ends** ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)): when a binding order is complete, or a lock ends or is lifted, carrying it out stops at once, and the Forum Case Record says so.
 
 <a id="8-routing-to-special-enforcement"></a>
 ### 8. Routing to Special Enforcement

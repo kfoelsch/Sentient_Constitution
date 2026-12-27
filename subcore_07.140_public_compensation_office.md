@@ -233,7 +233,7 @@ Outcome rewards are deferred and held as follows:
 The office works with other bodies as follows:
 
 - **Outcome data:** the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)) publishes the outcome data that rewards are scored against. Where no such data exists, the office says so.
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
 - **Accuracy rewards:** the accuracy rewards of the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)) and the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) are scored and held under this Subcore.
 - **The reserve corps:** the published scale on which the Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) pays members who answer a call is part of the public pay schedule.
 

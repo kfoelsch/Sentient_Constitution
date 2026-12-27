@@ -7,7 +7,7 @@
 >
 > On 2026-12-15 its §9 was added from §5 of **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 >
-> **Upstream:** [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests), which keeps the intake rules, the kinds of records, and the keeping of Forum Case Records whole, and one line for each guarantee in this file; [Subcore 15-A](subcore_15.010_forum_intake_default_venue.md#subcore-15-a-forum-intake-and-default-venue) (*forum intake and default venue*).
+> **Upstream:** [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests), which keeps the intake rules, the kinds of records, and the keeping of Forum Case Records whole, and one line for each guarantee in this file; [Subcore 15-A Forum Intake and Default Venue](subcore_15.010_forum_intake_default_venue.md#subcore-15-a-forum-intake-and-default-venue) (*forum intake and default venue*).
 > **Downstream:** [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
 </details>

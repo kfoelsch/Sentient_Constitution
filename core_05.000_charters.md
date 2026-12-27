@@ -29,8 +29,8 @@
   - [§9](#9-amendment-review-and-scope-misalignment).
 - Downstream:
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) designated implementation text named above.
 - Read with:
@@ -60,7 +60,7 @@ Chapter Five is the constitutional owner of **System Charters, Institutional Cha
 
 - It applies the terms System Charter, Institutional Charter, Charter Role Map, Chartered Party, and Operating Party, which [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines. It does not redefine them.
 - **Chapter Six section 6** (*Published Placement, Vacancy, and Substitution*) requires the Charter Role Map this chapter describes.
-- [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) reads the System Charter for scope and boundary findings, and [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) tests the formation check statement for an Institution.
+- [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) reads the System Charter for scope and boundary findings, and [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) tests the formation check statement for an Institution.
 - **Subcore 10-B section 7** applies the Charter Role Map to Standing Records, and **Chapter Twenty-One section 3.3** hears disputes about the Institutional Charter.
 - CI-6.205 (*Institutional Design, Separation of Powers, and Authority Custody*) **section 7** holds the full field template, review checklist, and formation procedure. It may be stricter and may not narrow this chapter.
 
@@ -68,7 +68,7 @@ Three chapters work as one chain:
 
 - **Chapter Five (this chapter):** says what a [Chartered Party](definitions/systems_institutions_charters.md#defc-s93-chartered-party) claims to do and who may hold each seat when it acts.
 - **[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):** says how those seats must be kept apart.
-- **[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation):** certifies a system, and separately an institution, each of which is one binding act that uses the seats. It sends what it finds back to the System Charter or Institutional Charter.
+- **[Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation):** certifies a system, and separately an institution, each of which is one binding act that uses the seats. It sends what it finds back to the System Charter or Institutional Charter.
 
 Other chapters own the definitions, the seat rules, the standing locks, and the decision rules this chapter points to. **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) holds the field template, the formation procedure, and the review checklist.
 
@@ -219,10 +219,10 @@ The Four-Seat Requirement in Chapter Six does not apply to a Class P Operating P
 
 A Class P Operating Party is encouraged to publish the [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) (for a single system) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (for more than one system, or none) that fits what it runs. It may use the content list in [§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state) and the seat map in [§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody) as a template. Publishing one creates no duty under this chapter's process:
 
-- no due date ([§3.5 When a System Charter or Institutional Charter Is Due](#35-when-a-system-charter-or-institutional-charter-is-due));
-- no formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity));
+- [§3.5 When a System Charter or Institutional Charter Is Due](#35-when-a-system-charter-or-institutional-charter-is-due): no due date;
+- [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity): no formation check;
 - no required [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)), though it may keep one with its voluntary System Charter or Institutional Charter or publish it on its own; and
-- no required amendment or review cycle ([§9 Amendment, Review, and Scope Misalignment](#9-amendment-review-and-scope-misalignment)).
+- [§9 Amendment, Review, and Scope Misalignment](#9-amendment-review-and-scope-misalignment): no required amendment or review cycle.
 
 If either of these happens, publishing stops being optional.
 
@@ -609,7 +609,7 @@ Chapter Six sets the tests, and the map only records who sits where:
 
 - **Material Control Line:** the real chain of power around one act. The party whose act is at issue is the one that begins the act, or whose act is being verified, challenged, or recorded. That party controls a seat when, for that act, it can direct, overrule, reward, punish, or remove the holder, or delay the holder's work. The sentients, offices, and systems that can do this make up that party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) for the act.
 - **Independence:** a seat that checks an act is not independent if the party whose act is at issue can control it ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)). So the map must put the record seat, the contest seat, and every verify-or-authorize seat outside that party's Material Control Line. The party also can't change who holds those seats by its own decision alone ([§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders)).
-- **Vacancy, substitutes, and delegation:** who steps in when a holder is absent or conflicted ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)).
+- **Vacancy, substitutes, and delegation** ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)): who steps in when a holder is absent or conflicted.
 - **Merged hosting:** the only cases where a small party may put two seats in one office. The map lists each permitted arrangement and the independence safeguard that goes with it ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)).
 
 <a id="63-how-a-system-charter-or-institutional-charter-must-provide-the-map"></a>

@@ -50,7 +50,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - **Money and lots:**
   - [§7 Selection-Funding Register](#7-selection-funding-register): keeps the selection-funding disclosure register and compares each gift with the caps;
   - [§8 Public Draws](#8-public-draws): runs the public draws that fill seats by lot; and
-- **Its own accuracy:** reports each year on turnout, access, errors found, and how each was corrected ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)).
+- **Its own accuracy** ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)): reports each year on turnout, access, errors found, and how each was corrected.
 
 **Out of scope:** The office does not:
 

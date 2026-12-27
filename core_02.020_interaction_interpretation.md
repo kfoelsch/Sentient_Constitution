@@ -388,7 +388,7 @@ The following are non-compliant:
 
 **Relationship to constitutional floors.** Harm minimization operates *above* the constitutional floors stated in [§12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](#1214-constitutional-floors-safety-and-anti-degrading-process). It never authorizes:
 - permanent extinguishment of Rights-Floor minimums;
-- degrading process — a restriction, remedy, or process designed, framed, or carried out as humiliation, spectacle, retaliation, discriminatory burdening, or convenience-driven rights erosion ([§12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](#1214-constitutional-floors-safety-and-anti-degrading-process));
+- [§12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](#1214-constitutional-floors-safety-and-anti-degrading-process): degrading process — a restriction, remedy, or process designed, framed, or carried out as humiliation, spectacle, retaliation, discriminatory burdening, or convenience-driven rights erosion;
 - pushing below the Safety floor.
 
 Harm minimization selects among options that already clear those floors — it does not trade below them.

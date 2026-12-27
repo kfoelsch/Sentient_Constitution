@@ -213,7 +213,7 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
   - **Starting measures and gap mapping:** record each Rights-Floor domain's starting coverage and practical usability on the attainment ledger (**§11** (*Rights-Floor Attainment Ledger*)), marking unmeasured domains as unmeasured rather than passing.
   - **External interface mapping:** document where the adopting community interacts with non-adopting states, legacy markets, or outside platforms — including recognition gaps routed under **CI-4.275 §6** (*Interim recognition arrangements*).
 - **Who checks:**
-  - **No self-grading:** the inventory and exposure rankings are reviewed independently of the mapped institutions (**CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*)).
+  - **No self-grading** (**CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*)): the inventory and exposure rankings are reviewed independently of the mapped institutions.
 
 <a id="5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"></a>
 ### 5. Push 2: Map and Bridge Qualifications onto Constitutional Roles
@@ -238,14 +238,14 @@ Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without 
     - certification assessors and auditors; and
     - operators of survival essentials.
   - **Provisional clearances (anti-gap-year bridge):** where an adopter cannot yet test a role's full Competency Bar, it may issue **provisional Competency Clearances** on verified legacy credentials or demonstrated competence, under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*). These are its four limits, applied here:
-    - **Time-bounded:** every provisional clearance carries a published expiry date tied to the Adoption Transition plan and reauthorization discipline (**Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*)).
+    - **Time-bounded** (**Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*)): every provisional clearance carries a published expiry date tied to the Adoption Transition plan and reauthorization discipline.
     - **Published and labeled:** provisional clearances are clearly marked provisional on the official record and never presented as settled clearances.
     - **Bridging condition:** conversion to a full clearance requires completing a targeted bridging check covering the constitutional duties legacy training did not test — restraint duties, due process, anti-capture and conflict disclosure, record integrity, and **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation.
     - **Revocable for cause:** a provisional clearance remains subject to immediate suspension or revocation for verified misconduct, undisclosed conflict, or demonstrated incompetence.
 - **Guarding against capture and exclusion:**
   - **No blind grandfathering:** holding a legacy title, office, or license never confers an automatic lifetime constitutional clearance or exemption from conflict-of-interest, rotation, or standing rules.
   - **Non-legacy and non-human equivalency routes:** every mapped Competency Bar must publish an evidence-based equivalency route so sentients without legacy human diplomas — including informal practitioners, self-taught experts, newly recognized sentients, and non-human or digital sentients — can qualify on present, observable, contestable evidence.
-  - **No guild capture:** legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, restrict supply for incumbent benefit, or act as sole judges of their own equivalency (**Article XV-A** (*Non-Capture Structure*)).
+  - **No guild capture** (**Article XV-A** (*Non-Capture Structure*)): legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, restrict supply for incumbent benefit, or act as sole judges of their own equivalency.
 
 <a id="6-push-3-build-constitutional-public-institutions"></a>
 ### 6. Push 3: Build Constitutional Public Institutions
@@ -346,7 +346,7 @@ Running alongside all five pushes, the adopter must build and verify practical u
 
 - **Steward and operator training:** ongoing practical training in restraint duties, due process, accessibility, conflict disclosure, and non-retaliation for staff in Push 3, Push 4, and Push 5 entities.
 - **Public constitutional literacy:** plain-language, accessible guidance showing sentients what rights bind immediately, which delivery duties are currently enforceable, and exactly how to file a challenge, request accommodation, or make a protected report.
-- **Lived-experience verification:** enforcement-readiness checks must compare institutional self-reports against independent audits and lived-experience signals from affected sentients (**§11** (*Rights-Floor Attainment Ledger*)).
+- **Lived-experience verification** (**§11** (*Rights-Floor Attainment Ledger*)): enforcement-readiness checks must compare institutional self-reports against independent audits and lived-experience signals from affected sentients.
 
 <a id="10-verified-gates-off-ramps-and-steady-state-handoff"></a>
 ### 10. Verified Gates, Off-Ramps, and Steady-State Handoff

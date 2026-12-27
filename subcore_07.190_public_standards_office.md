@@ -41,7 +41,7 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
 - **What stays elsewhere:**
   - enacting binding general codes, market bans, or product restrictions belongs to assemblies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide);
   - adjudicating technical disputes and maintaining adjudicative evidentiary standards belong to [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains);
-  - issuing cross-domain risk warnings and practice-license risk findings belongs to the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)); and
+  - [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office): issuing cross-domain risk warnings and practice-license risk findings belongs to the Public Risk Office; and
   - collecting incident data and replicating scientific claims belong to the Public Safety Office ([Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)) and the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)).
 
 **Scope:** The office:

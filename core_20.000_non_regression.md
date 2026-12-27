@@ -64,7 +64,7 @@ Chapter Twenty is the constitutional owner of **substantive non-regression and s
 
 The chapter leaves:
 
-- numeric standing measurement to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it);
+- numeric standing measurement to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it);
 - anti-constitutional-misconduct designation to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
 - Procedural Tests 2 to 4, ratification, and the referral of serious bad-faith conduct to [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity):
   - **Procedural Test 2:** procedural validity and proposal publication integrity;
@@ -222,7 +222,7 @@ While it is in doubt whether a change is valid, this chapter may impose immediat
 - Upstream:
   - [§5](#5-anti-evasion-clause) anti-evasion clause;
   - [Chapter Twenty-One §11](core_21.000_amendment_ratification.md#11-invalid-change-handling-and-remediation-continuity) (21.000 §11) referral-only discipline; and
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) and [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)canonical owners.
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) and [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)canonical owners.
 - Downstream: implementation text for review execution mechanics.
 - Read with:
   - [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation);

@@ -40,8 +40,8 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
   - [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) preserves fiscal headroom for downturns.
 - **What stays elsewhere:**
   - deciding strategic infrastructure priorities, approving the ranked project pipeline, and enacting the baseline funding formula belong to assemblies at the lowest capable tier under [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers);
-  - evaluating the material effects of major project proposals belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do));
-  - publishing official labor, output, and median-income statistics belongs to the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)); and
+  - [Subcore 7-B Public Policy Office — Predicting What a Policy Will Do](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do): evaluating the material effects of major project proposals belongs to the Public Policy Office;
+  - [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office): publishing official labor, output, and median-income statistics belongs to the Public Information Office; and
   - verifying economic triggers, debt headroom, and accounts belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) and the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)).
 
 **Scope:** The office:
@@ -60,7 +60,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
 - **Choose political priorities:** invent its own capital priorities, or fund a capital project outside the pipeline enacted by assemblies, except:
   - urgent safety-critical maintenance under §5.1 (*Steady Baseline Floor*); or
   - [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies): emergency restoration under a declared critical-infrastructure emergency;
-- **Tax or borrow unilaterally:** set tax rates, raise revenue, or borrow outside pre-authorized countercyclical headroom verified by the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)); or
+- **Tax or borrow unilaterally** ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)): set tax rates, raise revenue, or borrow outside pre-authorized countercyclical headroom verified by the Public Tax Office; or
 - **Decide cases or enforce regulations:** decide procurement or land-use disputes, exercise eminent domain on its own say-so, or impose sanctions or penalties. It refers suspected bid-rigging or misconduct to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
@@ -175,8 +175,8 @@ Two functions run steadily across every phase of the economic cycle and are neve
 Beyond that steady maintenance and planning baseline, how fast the office starts new construction projects follows a published, **graduated countercyclical formula** — speeding up when the economy slows and slowing down when it runs hot — applied automatically without political interference:
 
 - **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators (unemployment and underemployment, real median-income gap, and output gap):
-  - published by the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office));
-  - verified by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)); and
+  - [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office): published by the Public Information Office;
+  - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office): verified by the Public Audit Office; and
   - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
 - **Boom restraint:** when the economy runs at or above trend with tight labor markets, the office limits outlays to the steady baseline floor and finishes already-started projects; surplus formula inflows accumulate automatically in the reserve under §5.3 (*Countercyclical Infrastructure Reserve and Borrowing*).
 - **Slowdown and recession release:** as verified slack widens, the office automatically releases projects from the shovel-ready shelf in the ranked order assemblies approved, scaling disbursements up smoothly with slack depth and dialing new starts back down smoothly as slack closes.
@@ -230,12 +230,25 @@ The office separates democratic priority-setting from execution integrity:
 
 *In plain terms: the office relies on independent statistics, audits, policy evaluations, and debt ceilings rather than grading its own homework.*
 
-The office works with other bodies as follows:
+The office works with other bodies as follows.
 
-- **The Public Information Office:** [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes the official labor, output, and median-income figures that drive the countercyclical throttle.
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the throttle triggers, reserve balances, unit-cost benchmarks, and post-completion project audits.
-- **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) coordinates reserve accounts, debt-ceiling compliance, and recession-pause borrowing headroom.
-- **The Public Policy Office and Public Stewardship Office:** [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates material shelf projects before approval, and the office's asset-condition register feeds the long-term productive-capacity outlook of [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
+<a id="71-information-audit-tax-and-planning"></a>
+
+#### 7.1 Information, Audit, Tax, and Planning
+
+For economic data, audit verification, fiscal headroom, and project evaluation, the office coordinates with:
+
+- **The Public Information Office:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes the official labor, output, and median-income figures that drive the countercyclical throttle.
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the throttle triggers, reserve balances, unit-cost benchmarks, and post-completion project audits.
+- **The Public Tax Office:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) coordinates reserve accounts, debt-ceiling compliance, and recession-pause borrowing headroom.
+- **The Public Policy Office and Public Stewardship Office:** [Subcore 7-B Public Policy Office — Predicting What a Policy Will Do](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates material shelf projects before approval, and the office's asset-condition register feeds the long-term productive-capacity outlook of [Subcore 7-C Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here).
+
+<a id="72-contracting-housing-and-standards"></a>
+
+#### 7.2 Contracting, Housing, and Standards
+
+For procurement, residential viability, and engineering benchmarks, the office coordinates with:
+
 - **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). Repeated and urgent work may use [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
 - **The Public Housing Office:** the office plans water, power, and transport works with the housing needs that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) publishes in view. It plans no new works for homes where a ruling under [Subcore 7-Z §7.2 Ruling on Long-Term Viability](subcore_07.260_public_housing_office.md#72-ruling-on-long-term-viability) finds the place not viable.
 - **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).

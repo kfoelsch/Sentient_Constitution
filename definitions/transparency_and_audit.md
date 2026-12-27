@@ -168,7 +168,7 @@ See **Anti-Segmentation Principle**.
     - **use them here to ask:** whether auditability failed even though some audit channel exists on paper.
 
     **Secondary assessment:** alongside the primary assessment:
-    - **change over time and SPC:** where stewardship relies on repeated comparable measures — especially for **Class A**, **Class B**, and **Class C** systems and institutions — audit paths must keep enough comparable time-series data to apply **statistical process control (SPC)** against baselines, and show whether follow-up happens when a control limit or claimed threshold is crossed ([Chapter Two §15.2 Institutional Development](../core_02.040_stewardship_capacity_principles.md#152-institutional-development), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)); and
+    - **change over time and SPC** ([Chapter Two §15.2 Institutional Development](../core_02.040_stewardship_capacity_principles.md#152-institutional-development), [Proportionality](harm_and_proportionality.md#defa-i7-proportionality)): where stewardship relies on repeated comparable measures — especially for **Class A**, **Class B**, and **Class C** systems and institutions — audit paths must keep enough comparable time-series data to apply **statistical process control (SPC)** against baselines, and show whether follow-up happens when a control limit or claimed threshold is crossed; and
     - **full reach:** confirm that audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, and effects that matter, and is open to independent [Verifiability](transparency_and_audit.md#defo18-verifiability) and [Oversight](apex_oversight_leg.md#oversight-constitutional).
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence), for cases where sampling, metrics, or ceremonial review stands in for real reconstruction.
 
@@ -324,7 +324,7 @@ See **Anti-Segmentation Principle**.
 
     **Primary assessment:**
     - **how preservation must be done:**
-      - promptly, meaning within the **intake target** of the matching tier once a matter is open ([Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds));
+      - [Subcore 16-B §3 Stage Targets and Outer Bounds](../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds): promptly, meaning within the **intake target** of the matching tier once a matter is open;
       - sized to materiality and risk;
       - traceable through custody, and tamper-evident where feasible; and
       - protecting privacy, safety, security, and protected reporting;

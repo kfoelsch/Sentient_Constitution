@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 18-A](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 18-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Subcore 18-A, which replaced Chapter Twenty-Six, keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 18-B**. Until 2026-11-20 its text was in Chapter Twenty-Six: §3 was §4 (*Money, Assets, and Seizure*), §4 was §5 (*Potential Violence and Force*), and §5 was §6 (*Root-Cause Evaluation*). Subcore 18-A, which replaced Chapter Twenty-Six, keeps one line for each guarantee and links the full text here.
 >
-> **Upstream:** [Subcore 18-A](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
+> **Upstream:** [Subcore 18-A Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement), which keeps the shared floors, the Enforcement Record, and one line for each guarantee in this file.
 > **Downstream:** [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
 
 </details>
@@ -177,7 +177,7 @@ Force comes last; the risk is checked and talking is tried first.
     - **Screened and guided:** a trained negotiator speaks with each helper first, about their relationship with the sentient and any risk the contact could raise, and guides what is said. A helper the negotiator judges likely to inflame the situation is not used.
   - **How contact happens:**
     - **Through the channel, not face to face:** contact goes through the negotiator, by relayed message, phone, or video, and the negotiator stays involved. A helper meets the sentient face to face only where the negotiator judges it safe, and never where the sentient is armed or holding anyone.
-    - **Never leverage:** a helper is never used as a threat, a bargaining chip, or an audience, and is never placed in danger ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)).
+    - **Never leverage** ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)): a helper is never used as a threat, a bargaining chip, or an audience, and is never placed in danger.
   - **Protection and care:**
     - **What is said stays protected:** a helper is not made to give evidence of what the sentient told them during the contact, except to prevent an imminent threat to life.
     - **Care for helpers:** a helper is offered support afterward, whatever the outcome.
@@ -200,7 +200,7 @@ Non-lethal force is preferred to force that risks injury, and indirect force is 
    - **Info-Sphere access:** the sentient's [Info-Sphere](definitions/privacy_and_information.md#defp-i5-info-sphere) access is limited to emergency services and the enforcement contact for the matter, so that they cannot use it to plan or coordinate violence.
    - **Limits on travel:** no restriction may prevent the sentient from reaching the surrender point or receiving emergency care.
      - **Travel access:** to prevent flight, travel documents, transport passes, and bookings are suspended, as is the sentient's access to motor vehicles and other transport they control. Transport and border offices are notified.
-     - **Private transportation:** during a standoff authorized under [§4.5 Pace: Active Attack and Standoff](#standoff), the enforcement body may disable private transportation under the sentient's control at force level 1 only when it can do so safely and without affecting anyone else ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)).
+     - **Private transportation** ([§4.6 Protecting Life and Others](#46-protecting-life-and-others)): during a standoff authorized under [§4.5 Pace: Active Attack and Standoff](#standoff), the enforcement body may disable private transportation under the sentient's control at force level 1 only when it can do so safely and without affecting anyone else.
    - **Trusted voices continue:** contact with trusted helpers under [§4.2 Before Force](#trusted-voices) (*Trusted voices*) goes on through the same enforcement channel, alongside the demand to surrender.
    - **Demand to surrender:** through that enforcement channel, the sentient is told clearly to turn themselves in, that they must come unarmed, how to do so safely, and every step that will follow if they do not. Any talks about surrender go through the same channel.
 2. **Indirect means:** steps that act on the surroundings rather than the body, such as barriers, nets, disabling a car, drone, or other device, light and sound, and remotely stopping the systems the sentient is using. The limited permission for private transportation at force level 1 applies only during an authorized standoff. No system may be stopped that keeps anyone alive, such as medical equipment, without the same care as force that risks injury. In a standoff, this force level also includes, in this order:
@@ -242,7 +242,7 @@ No step may reach anyone but the sentient, and no cut is left to take a life:
 - **No one else pays:** before Info-Sphere access or mobility is limited or power or water is cut, the enforcement body confirms that no one else is affected, or moves dependents, children, and other occupants to safety first. A cut that would reach neighbors, or anyone who is not the threat, is not made.
 - **Cuts go ahead, watched:** a cut is made even where it brings hardship or risk to the sentient. It is never left to kill: the enforcement body watches for risk to life, including through medical equipment, medication storage, or dangerous heat or cold, and never waits it out.
 - **Welfare examinations:** from the power cut onward, the sentient's health and welfare are examined at every review and whenever a risk to life is suspected. Where a real risk to life appears, the enforcement body does not restore what was cut. It moves up the force ladder to take the sentient in, with medical support, before the risk becomes death, and then gives care under [§4.7 How It Ends](#47-how-it-ends) (*Care on surrender*).
-- **Digital sentients:** before power is cut to a sentient that runs on a digital or other non-biological substrate, a complete copy of their state is preserved, so that the cut cannot become deletion ([Article VI-B, change while status is contested](core_04.010_rights_part_b.md#vi-b-change-while-contested)).
+- **Digital sentients** ([Article VI-B, change while status is contested](core_04.010_rights_part_b.md#vi-b-change-while-contested)): before power is cut to a sentient that runs on a digital or other non-biological substrate, a complete copy of their state is preserved, so that the cut cannot become deletion.
 
 <a id="47-how-it-ends"></a>
 #### 4.7 How It Ends

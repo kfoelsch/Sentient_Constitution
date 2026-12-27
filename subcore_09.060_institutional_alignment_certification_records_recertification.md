@@ -41,16 +41,16 @@ Subcore 9-F is the constitutional owner of **Institutional Certification Records
 
 If one of an Institution's Systems loses its certification, the Institution answers for what that says about the Institution, and no more. If the Institution is found to have governed badly, its Systems are looked at again.
 
-**Role:** This file is the Institution's counterpart to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing):
+**Role:** This file is the Institution's counterpart to [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing):
 
 - It takes these as fixed:
-  - the outcome from [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes); and
-  - institutional class and evaluation criteria from [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation).
+  - the certification outcome decided under [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes); and
+  - the institution's class and evaluation criteria established under [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation).
 - The figures:
   - [Subcore 9-B §2 Why Institutional Alignment Certification Exists](subcore_09.020_institutional_alignment_certification_evaluation.md#2-why-institutional-alignment-certification-exists) shows how an Institutional Certification Record links to the System Certification Records it cites; and
   - [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority) has the figure for the wait on new material authority.
 - It cites System Certification Records by link and does not copy or re-decide them.
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) accepts verified facts from this file only at the verified-input gate (**section 6.3**), and what they do to standing is decided there and in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
+- [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) accepts verified facts from this file only at the verified-input gate (**section 6.3**), and what they do to standing is decided there and in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
 
 **Scope:** This file covers:
 
@@ -61,9 +61,9 @@ If one of an Institution's Systems loses its certification, the Institution answ
 
 It leaves:
 
-- evaluation to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and forum process and outcomes to [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes);
-- System Certification Records and recertification to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); and
-- what an institutional fact does to standing: it is measured under [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its effects follow under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- evaluation to [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and forum process and outcomes to [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes);
+- System Certification Records and recertification to [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); and
+- what an institutional fact does to standing: it is measured under [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its effects follow under [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 
 <a id="2-why-institutional-records-and-recertification-exist"></a>
@@ -319,7 +319,7 @@ An Institution that decides to take on new material authority must be recertifie
 The blockers are stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority). Their guarantees are:
 
 - **What can block:**
-  - **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)).
+  - **Six blockers only** ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)): misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks.
   - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record; competition or protection of an incumbent; the forum's cost or workload; or a good-faith dispute made through the published route.
 - **How a blocker is stated:**
   - **Judgment stays with sentients:** a blocker that calls for judgment may be stated only by a sentient reviewer, on evidence stated on the Institutional Certification Record together with what would clear it.
@@ -545,7 +545,7 @@ Two points are specific to an Institution:
   - [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (S8-F §6);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - [Verified Inputs for Standing](definitions/standing.md#defa316-verified-inputs-for-standing).
-- Downstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
+- Downstream: [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
 - Read with:
   - **Article III-A** (*Survival*);
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad).
@@ -584,7 +584,7 @@ This bridge covers only what the Institutional Certification Record can pass on.
 
 #### 6.3 Verified-Input Gate
 
-An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct; the meaning and handling of data it handles under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md); disclosure and auditability; forum review; Subcores 3-A to 3-C; and whichever Chapter Fifteen process applies:
+An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct; the meaning and handling of data it handles under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md); disclosure and auditability; forum review; Subcores 3-A to 3-C; and whichever Chapter Fifteen process applies:
 
 - Apply [Subcore 9-B §§3–4](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) to classify and evaluate the Institution as a whole. Separately, [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) tests the data it handles and how those data are treated;
 - Include each [Subcore 9-B §5 or §6 evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) whose stated trigger applies to the Institution's conduct;

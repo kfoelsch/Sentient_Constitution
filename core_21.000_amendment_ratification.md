@@ -66,11 +66,13 @@ Chapter Twenty-One is the constitutional owner of **procedural and custody valid
 
 The chapter leaves:
 
-- numeric Contribution and Violation slots to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), which measures serious bad-faith conduct and assigns any numeric slot;
-- anti-constitutional-misconduct designations to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), which decides any anti-constitutional-misconduct designation;
-- the consequences of that conduct to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which applies them;
-- substantive non-regression to [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), which states Substantive Test 1 (procedural steps cannot save a change that fails it, *Validity floor* above); and
-- custody, editions, and operative effect to [Chapter Twenty-Three](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge).
+- **Standing and misconduct:**
+  - numeric Contribution and Violation slots to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), which measures serious bad-faith conduct and assigns any numeric slot;
+  - anti-constitutional-misconduct designations to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), which decides any anti-constitutional-misconduct designation;
+  - the consequences of that conduct to [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which applies them;
+- **Validity and custody:**
+  - substantive non-regression to [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity), which states Substantive Test 1 (procedural steps cannot save a change that fails it, *Validity floor* above); and
+  - custody, editions, and operative effect to [Chapter Twenty-Three Incorporation Bridge](core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge).
 
 When amendment or adoption conduct shows serious bad faith, this chapter opens a referral record and sends it on (**section 11**). This chapter does not label, rank, or sanction the conduct itself.
 
@@ -339,12 +341,26 @@ A proposed amendment is invalid unless the process that makes it meets [Contesta
 
 *In plain terms: certain topics automatically deserve the harder review path — rights, foundational review safeguards, standing, emergencies, and cross-border enforcement hooks — because the downside of getting them wrong is structural.*
 
-High scrutiny is automatically triggered for amendments that materially affect any of the following:
-- rights (**Chapter Four**)
-- constitutional interpretation and review safeguards (**Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*))
-- standing effects ([Chapter Thirteen §3 — *Final standing effect*](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect); read with the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) — separate-axis measurement)
-- emergency powers
-- cross-jurisdiction enforcement pathways
+High scrutiny is automatically triggered for amendments that materially affect any of the following.
+
+<a id="91-rights-interpretation-and-standing"></a>
+
+#### 9.1 Rights, Interpretation, and Standing
+
+High scrutiny applies automatically to amendments materially affecting:
+
+- **Chapter Four** (*Foundational Rights*): rights;
+- **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*): constitutional interpretation and review safeguards;
+- standing effects ([Chapter Thirteen §3 — *Final standing effect*](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect); read with the [Subcore 10-D §8 unified scale](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) — separate-axis measurement).
+
+<a id="92-emergency-and-cross-jurisdiction-powers"></a>
+
+#### 9.2 Emergency and Cross-Jurisdiction Powers
+
+High scrutiny also applies automatically to amendments materially affecting:
+
+- emergency powers; and
+- cross-jurisdiction enforcement paths.
 
 ### 10. Provisional Effect Rule
 <details>
@@ -434,7 +450,7 @@ On invalidity determination, adopters must publish a time-bounded remediation pl
 
 - Upstream: [§11.1](#111-effect-of-an-invalidity-finding) the conduct behind an invalid change; [Chapter Fourteen §5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (14.000 §5)criteria for serious misconduct.
 - Downstream:
-  - Mandatory referral records use [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) for separate contribution and violation records.
+  - Mandatory referral records use [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) for separate contribution and violation records.
   - Numeric measurement uses [Subcore 10-D §8](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes); integration routing uses [Subcore 10-F §4](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity).
   - A qualifying Subcore 10-D Violation Axis slot 7–9 record may reach [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) for misconduct designation. This chapter does not classify.
 </details>

@@ -8,7 +8,7 @@
 > - **Inputs:** [Subcore 8-B §3](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) through [Subcore 8-B §6](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) supply evaluation outputs reflected on the System Certification Record, and [Subcore 8-D §4](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) supplies the outcome that completes it.
 > - **Anti-relocation rule:** Subcore 8-F does not restate Subcore 8-B evaluation mechanics, Subcore 8-D forum-process or outcome rules, Chapter Three canonical definitions, Chapter Ten standing measurement, or Chapter Ten standing effects. **§6** states the standing bridge. Subcore 8-F also does not relocate auditing ownership from **Article XVIII** (*Audit, Transparency, and Independent Verification*) / **Def.O1** / **CJS-3.110 §3 and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5**.
 >
-> **Upstream:** [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Fifteen forum supervision; Subcores 3-A to 3-C verification discipline.
+> **Upstream:** [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes); [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) functional independence and separation of duties; Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum supervision; Subcores 3-A to 3-C verification discipline.
 > **Downstream:** Chapter Ten Standing Records and verified inputs; Chapter Ten standing effects.
 
 </details>
@@ -28,7 +28,7 @@
 - Downstream:
   - [§3](#3-system-certification-record) through
   - [§6](#6-relationship-to-standing);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000).
 - Read with: **[CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*Routing operations, transfer, questions for ruling, and representative treatment*) and **[CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*).
 
@@ -40,7 +40,7 @@ Subcore 8-F is the constitutional owner of these parts of system alignment certi
 
 - **Phase V, Record:** the **System Certification Record** ([§3 System Certification Record](#3-system-certification-record)), the single home for what goes on the System Certification Record. The findings from the Subcore 8-B evaluations are recorded there. That section completes the one System Certification Record opened for forum review, so no separate System Certification Record is made for the decision;
 - **Phase VIa, Operate and recertify:** **recertification and reopening** ([§4 Recertification and Reopening](#4-recertification-and-reopening)) and the **challenge path** ([§5 Challenging a Certification](#5-challenging-a-certification)); and
-- **Phase VIb, Standing bridge:** the **standing bridge** ([§6 Relationship to Standing](#6-relationship-to-standing)).
+- **Phase VIb, Standing bridge** ([§6 Relationship to Standing](#6-relationship-to-standing)): the **standing bridge**.
 
 ### 1. Purpose, Role, and Scope
 
@@ -66,13 +66,13 @@ Subcore 8-F is the constitutional owner of these parts of system alignment certi
 **Role:** The file closes the System Alignment Certification sequence:
 
 - It takes these as fixed:
-  - the outcome from [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes); and
+  - the outcome from [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes); and
   - the evaluation and system class framing from [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 - The process chart:
   - [Subcore 8-B §2.2 Certification at a Glance](subcore_08.020_system_alignment_certification_evaluation.md#22-certification-at-a-glance) charts the whole process; and
   - the chart of Phases III to VI is in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes).
 - It hands verified facts to Chapter Ten only through the verified-input gate (**section 6.3**).
-- Standing Records and their effects are decided in [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), not here.
+- Standing Records and their effects are decided in [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), not here.
 
 **Scope:** The file covers:
 
@@ -85,7 +85,7 @@ The file leaves:
 
 - the forum process and outcomes to Subcore 8-D;
 - evaluation to Subcore 8-B; and
-- standing measurement and standing effects to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) and [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- standing measurement and standing effects to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 
 <a id="2-why-certification-records-and-recertification-exist"></a>
@@ -174,7 +174,7 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
 - **The system and decision:**
   - **system, and the decision about it:**
     - **The decision (the "decision context"):** whether, and on what terms, this system, in this System Version and scope, is certified, judged on how it was classified and what the evidence showed when the review was run.
-    - **A new pass is a new decision:** a [later certification pass](definitions/system_certification.md#defc-i8-certification-pass) is a new decision context and opens a new System Certification Record ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
+    - **A new pass is a new decision** ([§4 Recertification and Reopening](#4-recertification-and-reopening)): a [later certification pass](definitions/system_certification.md#defc-i8-certification-pass) is a new decision context and opens a new System Certification Record.
   - **material-impact profile:** how much the system can affect sentients.
   - **System Version:** which version of the system is being certified.
     - **Dependencies go with the System Version:** the System Version covers the parts the system relies on, such as an upstream system or a vendor's component, and the reliance that sentients place on it (its dependency types, recorded under [Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)). A material change in either can reopen review ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
@@ -190,20 +190,20 @@ A **System Certification Record** is bounded, reviewable, scope-bound, time-boun
 It also records:
 
 - **Findings:**
-  - **whole-system findings:** what the whole-system evaluation found, including the risk findings and how risk is disclosed ([Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)).
-  - **Rights-Floor and domain findings:** what the evaluations found for each protection whose trigger applies ([Subcore 8-E §3.4 Rights-Floor and Domain Findings](subcore_08.050_system_certification_record_contents.md#34-rights-floor-and-domain-findings)).
-  - **technical evidence and review findings:** the tests, measurements, and other evidence relied on, and the stakeholder, environmental, and integrity review ([Subcore 8-E §3.5 Technical Evidence and Review Findings](subcore_08.050_system_certification_record_contents.md#35-technical-evidence-and-review-findings)).
+  - **whole-system findings** ([Subcore 8-E §3.2 Classification and Whole-System Findings](subcore_08.050_system_certification_record_contents.md#32-classification-and-whole-system-findings)): what the whole-system evaluation found, including the risk findings and how risk is disclosed.
+  - **Rights-Floor and domain findings** ([Subcore 8-E §3.4 Rights-Floor and Domain Findings](subcore_08.050_system_certification_record_contents.md#34-rights-floor-and-domain-findings)): what the evaluations found for each protection whose trigger applies.
+  - **technical evidence and review findings** ([Subcore 8-E §3.5 Technical Evidence and Review Findings](subcore_08.050_system_certification_record_contents.md#35-technical-evidence-and-review-findings)): the tests, measurements, and other evidence relied on, and the stakeholder, environmental, and integrity review.
 - **Process:**
-  - **supervision, independence, and challenge paths:** which forums supervised each part, who held the four seats, and how the decision can be challenged ([Subcore 8-E §3.6 Supervision, Independence, and Challenge Paths](subcore_08.050_system_certification_record_contents.md#36-supervision-independence-and-challenge-paths)).
-  - **concerns, cause, and remediation readiness:** every objection and dissent raised and how it was resolved, the cause of any defect found, and whether the operator or steward is willing and able to correct it ([Subcore 8-E §3.7 Concerns, Cause, and Remediation Readiness](subcore_08.050_system_certification_record_contents.md#37-concerns-cause-and-remediation-readiness)).
+  - **supervision, independence, and challenge paths** ([Subcore 8-E §3.6 Supervision, Independence, and Challenge Paths](subcore_08.050_system_certification_record_contents.md#36-supervision-independence-and-challenge-paths)): which forums supervised each part, who held the four seats, and how the decision can be challenged.
+  - **concerns, cause, and remediation readiness** ([Subcore 8-E §3.7 Concerns, Cause, and Remediation Readiness](subcore_08.050_system_certification_record_contents.md#37-concerns-cause-and-remediation-readiness)): every objection and dissent raised and how it was resolved, the cause of any defect found, and whether the operator or steward is willing and able to correct it.
 - **Outcome and plan:**
-  - **outcome and reliance limits:** the certification outcome, the reliance limits, and the reopening triggers ([Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits)).
-  - **operating plan:** the concise plan for operating and monitoring the system ([Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan)).
+  - **outcome and reliance limits** ([Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits)): the certification outcome, the reliance limits, and the reopening triggers.
+  - **operating plan** ([Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan)): the concise plan for operating and monitoring the system.
 
 The System Certification Record must also meet [Record Integrity](definitions/accountability_and_redress.md#defa-s118-record-integrity). For this System Certification Record:
 
 - **Custody:**
-  - **Who keeps it:** the [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat) opens, enters, amends, preserves, and publishes it ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)).
+  - **Who keeps it** ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)): the [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat) opens, enters, amends, preserves, and publishes it.
     - **Others may ask, not change:** the operator, steward, or proponent may submit evidence and ask for a change, but may not enter or change the System Certification Record.
     - **Requests are logged:** each request is logged, whether or not it is acted on.
   - **Open and completed:** the System Certification Record is open from step 1 of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) until the Record Seat enters the outcome under [Subcore 8-E §3.8 Outcome and Reliance Limits](subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) and the operating plan under [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan) and publishes it. While it is open, each amendment is a new Record Version that shows what changed.
@@ -211,8 +211,8 @@ The System Certification Record must also meet [Record Integrity](definitions/ac
   - **Changes to a completed System Certification Record:** once the System Certification Record is completed, its existing entries are not changed in place. What follows depends on what happened:
     - **A correction or a later finding:** a new Record Version of the same System Certification Record. It states what changed, who made the change, under what authority, on what verification materials, and at whose request. The Record Version that was relied on stays reachable and is marked as corrected or superseded.
     - **Operating evidence:** is added as linked entries under [Subcore 8-E §3.9 Operating Plan](subcore_08.050_system_certification_record_contents.md#39-operating-plan).
-    - **A new pass:** a later certification pass opens a new System Certification Record that links back to the completed one, not a new Record Version ([§4 Recertification and Reopening](#4-recertification-and-reopening)).
-  - **Challenge:** a challenge does not freeze or erase the System Certification Record ([Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain); [§5 Challenging a Certification](#5-challenging-a-certification)).
+    - **A new pass** ([§4 Recertification and Reopening](#4-recertification-and-reopening)): a later certification pass opens a new System Certification Record that links back to the completed one, not a new Record Version.
+  - **Challenge** ([Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain); [§5 Challenging a Certification](#5-challenging-a-certification)): a challenge does not freeze or erase the System Certification Record.
     - **Inspection:** the System Certification Record stays inspectable.
     - **Prior Record Versions:** they stay.
     - **Status:** it shows that the System Certification Record is under challenge.
@@ -318,7 +318,7 @@ This section applies [Transparency](definitions/transparency_and_audit.md#defo17
 - Downstream:
   - [§6.3](#63-verified-input-gate) and [§6.5](#65-violation-standing-record) (*verified-input gate where facts support adverse findings*);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*reopened forum supervision*);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Read with: **[Subcore 4-B §4.1](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance)** (*Reclassification and lifecycle governance*) and **[Subcore 8-A §8.1 When to Reassess a System's Class](subcore_08.010_system_classification.md#81-when-to-reassess-a-systems-class)**.
 - Subsections:
   - [§4.1 Recertification Schedule and the New System Certification Record](#41-recertification-schedule-and-the-new-system-certification-record);
@@ -366,7 +366,7 @@ A **System Certification Record** must be recertified on the cadence set for its
 
 **New record for each certification pass.** Each later certification pass (a recertification, a reopened review, or a fresh review) opens a new System Certification Record. The new System Certification Record:
 
-- links to the completed System Certification Record it follows and states what has changed since ([Subcore 8-E §3.1 System Identity, Scope, and Prior System Certification Record](subcore_08.050_system_certification_record_contents.md#31-system-identity-scope-and-prior-system-certification-record)); and
+- [Subcore 8-E §3.1 System Identity, Scope, and Prior System Certification Record](subcore_08.050_system_certification_record_contents.md#31-system-identity-scope-and-prior-system-certification-record): links to the completed System Certification Record it follows and states what has changed since; and
 - runs through [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) from step 1, as a first certification does.
 
 The completed System Certification Record stays as it stood ([§3 System Certification Record](#3-system-certification-record)). It remains the record for the period it covers, and it stays open to challenge under [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). Certification status, the count of clean recertifications, and monitoring indicators carry forward through the link. They are verified on the new System Certification Record under [§4.3 Provisional and Full Certification](#43-provisional-and-full-certification).
@@ -386,7 +386,7 @@ Review reopens under Chapter Fifteen and incorporated system implementation duti
     - a significant fall in the system's return flows (what it puts back into those foundations), under [Proportionate Cross-System Support](definitions/efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support).
   - **Something observed or reported:**
     - **Non-compliance and concealment:**
-      - verified non-compliance under Subcores 3-A to 3-C on the certified scope, which reopens review on its own ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation));
+      - [Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation): verified non-compliance under Subcores 3-A to 3-C on the certified scope, which reopens review on its own;
       - concealed behavior;
     - **Risk and history:**
       - new risk;
@@ -644,7 +644,7 @@ Direct access to a forum path remains available when delay would materially enda
     - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - **Verified inputs:**
     - [Verified Inputs for Standing](definitions/standing.md#defa316-verified-inputs-for-standing).
-- Downstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
+- Downstream: [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
 - Read with: **Article III-A** (*survival-essential access where certification gates delivery*).
 - Subsections:
   - **What passes and when:**

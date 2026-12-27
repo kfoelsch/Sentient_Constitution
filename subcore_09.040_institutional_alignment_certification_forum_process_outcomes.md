@@ -41,10 +41,10 @@ An outcome decides what the Institution may say about itself, who is warned, and
 
 **Role:** Institutional certification and System Alignment Certification are two certifications joined by a link, not one inside the other (**Subcore 9-B section 2**):
 
-- It takes the evaluation from [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) as fixed.
-- It runs the same forum process as [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), applied to an Institution.
+- It takes the evaluation from [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) as fixed.
+- It runs the same forum process as [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), applied to an Institution.
 - It cites System Certification Records by link and does not redo them.
-- [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) takes over from here, with the Institutional Certification Record, recertification, challenge, and the standing bridge.
+- [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) takes over from here, with the Institutional Certification Record, recertification, challenge, and the standing bridge.
 
 **Scope:** The file covers:
 
