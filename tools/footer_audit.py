@@ -167,6 +167,7 @@ CORE_CHAIN = (
     "subcore_16.040_forum_record_retention_custody.md",
     "core_17.000_assemblies.md",
     "subcore_17.010_taxation.md",
+    "subcore_17.020_public_spending.md",
     "core_18.000_enforcement.md",
     "subcore_18.010_special_enforcement.md",
     "subcore_18.020_special_enforcement_procedure.md",

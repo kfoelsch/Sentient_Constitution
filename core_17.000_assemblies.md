@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seventeen** (*Assemblies*), *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), the limits on every assembly (§9), members' pay (§10), and foreign affairs, treaties, and diplomatic service (§11). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
 >
-> - **Attached subcore file:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review.
+> - **Attached subcore files:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review. [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle) holds how much the public spends and when.
 >
 > **Upstream:** [core_16.000_forum_families_escalation_timeliness_support.md](core_16.000_forum_families_escalation_timeliness_support.md) (Chapter Sixteen (*Forum Families, Escalation, and Timeliness*))
 > **Next:** [core_18.000_enforcement.md](core_18.000_enforcement.md)
@@ -29,6 +29,7 @@
   - [§10](#10-members-pay);
   - [§11](#11-foreign-affairs-treaties-and-diplomatic-service).
 - Attached subcore: [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation).
+- Attached subcore: [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle).
 - Downstream: [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) (16.000 §6) (*forum review of emergency measures*); adopted implementation text that names an adopter's assemblies, tiers, and published tier matters.
 </details>
 
@@ -91,6 +92,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 - **Makes general rules:** enacts binding general rules that implement, and never narrow, this Constitution. These include the limits that [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) requires on environmental stress.
 - **Sets tax policy:** decides the tier's tax policy by general rule: what is taxed, at what rates, and with what exemptions and credits, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). No tax is levied except by an assembly's general rule, and each tier taxes only within its matters under section 4. Every tax meets [Subcore 17-A — Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation): the tests of a fair and simple tax, the barred tax designs, the enforcement limits, and the rights of those who owe tax.
 - **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
+- **Times its spending:** aims to keep public spending within the spending range in normal years, and moves it with the economic band, under [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle).
 - **Chooses and oversees the executive:** chooses the tier's executive under section 6, questions it, holds inquiries, and may remove it.
 - **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-One §12 Ratification and Adoption](core_21.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
 - **Declares, confirms, and revokes emergencies:** under section 8.

@@ -318,6 +318,6 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 
 ---
 
-**Previous file:** [subcore_17.010_taxation.md](subcore_17.010_taxation.md)
+**Previous file:** [subcore_17.020_public_spending.md](subcore_17.020_public_spending.md)
 
 **Next file:** [subcore_18.010_special_enforcement.md](subcore_18.010_special_enforcement.md)

@@ -594,4 +594,4 @@ At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.
 
 **Previous file:** [core_17.000_assemblies.md](core_17.000_assemblies.md)
 
-**Next file:** [core_18.000_enforcement.md](core_18.000_enforcement.md)
+**Next file:** [subcore_17.020_public_spending.md](subcore_17.020_public_spending.md)

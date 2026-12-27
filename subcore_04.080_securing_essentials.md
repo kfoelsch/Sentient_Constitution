@@ -248,6 +248,7 @@ Each responsible office keeps a public **needed-work list** for its essentials:
 
 - **The work itself:**
   - **The work:** what is needed, where, by when, and which of the five measures it would improve. It can be growing food, building, teaching, nursing, caring, maintaining, repairing, hosting, or anything else that ends or prevents a shortage.
+  - **Ready for a recession:** entries that could start quickly are marked, so that [Subcore 17-B §6 How Spending Moves](subcore_17.020_public_spending.md#6-how-spending-moves) can offer them to sentients who lose work.
   - **Paid and unpaid work alike:** care, mutual aid, and upkeep of shared places are listed on the same terms as work done by firms.
   - **Prevention first:** work that stops a shortage from happening is listed beside work that ends one.
 - **The offer:**

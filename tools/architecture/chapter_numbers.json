@@ -2074,6 +2074,20 @@
       }
     },
     {
+      "old_id": "Subcore 17-B (new)",
+      "original_file": "subcore_17.020_public_spending.md",
+      "machine_id": "SUB-17020",
+      "display_id": "S17-B",
+      "layer": "SUBCORE",
+      "core_home": "17",
+      "title": "S17-B",
+      "destination_file": "subcore_17.020_public_spending.md",
+      "status": "active",
+      "machine_number": "17020",
+      "layer_digit": "0",
+      "ordinal_name": "S17-B"
+    },
+    {
       "old_id": "Chapter 25 (new)",
       "original_file": "core_25.000_enforcement.md",
       "machine_id": "18000",
@@ -4814,6 +4828,6 @@
   ],
   "filename_number_format": "CC.LSS",
   "expected_core_count": 35,
-  "expected_subcore_count": 112,
+  "expected_subcore_count": 113,
   "expected_corpus_count": 77
 }
