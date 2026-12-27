@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
-- Current complete draft units: 14687/66614 (22.0%; heading × language); partial 304, stale 11229, invalid 0, missing 40394, other/duplicate 0
+- Current complete draft units: 14706/66671 (22.1%; heading × language); partial 304, stale 11248, invalid 0, missing 40413, other/duplicate 0
 - Files with source or draft reconciliation flags: 63
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -33,11 +33,11 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 76/779 | 2 |
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 893/2508 | 4 |
-| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 247/684 | 2 |
+| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 285/684 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 760/1672 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 684/1786 | 2 |
+| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 665/1843 | 2 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 988/1919 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 95/323 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 773 | 16 | 591 | 2126 | 0 |
-| Bengali (bn) | 773 | 16 | 591 | 2126 | 0 |
-| Spanish (es) | 773 | 16 | 591 | 2126 | 0 |
-| Persian (fa) | 773 | 16 | 591 | 2126 | 0 |
-| French (fr) | 773 | 16 | 591 | 2126 | 0 |
-| Hindi (hi) | 773 | 16 | 591 | 2126 | 0 |
-| Indonesian (id) | 773 | 16 | 591 | 2126 | 0 |
-| Japanese (ja) | 773 | 16 | 591 | 2126 | 0 |
-| Korean (ko) | 773 | 16 | 591 | 2126 | 0 |
-| Marathi (mr) | 773 | 16 | 591 | 2126 | 0 |
-| Portuguese (pt) | 773 | 16 | 591 | 2126 | 0 |
-| Russian (ru) | 773 | 16 | 591 | 2126 | 0 |
-| Tamil (ta) | 773 | 16 | 591 | 2126 | 0 |
-| Telugu (te) | 773 | 16 | 591 | 2126 | 0 |
-| Thai (th) | 773 | 16 | 591 | 2126 | 0 |
-| Turkish (tr) | 773 | 16 | 591 | 2126 | 0 |
-| Urdu (ur) | 773 | 16 | 591 | 2126 | 0 |
-| Vietnamese (vi) | 773 | 16 | 591 | 2126 | 0 |
-| Chinese (zh) | 773 | 16 | 591 | 2126 | 0 |
+| Arabic (ar) | 774 | 16 | 592 | 2127 | 0 |
+| Bengali (bn) | 774 | 16 | 592 | 2127 | 0 |
+| Spanish (es) | 774 | 16 | 592 | 2127 | 0 |
+| Persian (fa) | 774 | 16 | 592 | 2127 | 0 |
+| French (fr) | 774 | 16 | 592 | 2127 | 0 |
+| Hindi (hi) | 774 | 16 | 592 | 2127 | 0 |
+| Indonesian (id) | 774 | 16 | 592 | 2127 | 0 |
+| Japanese (ja) | 774 | 16 | 592 | 2127 | 0 |
+| Korean (ko) | 774 | 16 | 592 | 2127 | 0 |
+| Marathi (mr) | 774 | 16 | 592 | 2127 | 0 |
+| Portuguese (pt) | 774 | 16 | 592 | 2127 | 0 |
+| Russian (ru) | 774 | 16 | 592 | 2127 | 0 |
+| Tamil (ta) | 774 | 16 | 592 | 2127 | 0 |
+| Telugu (te) | 774 | 16 | 592 | 2127 | 0 |
+| Thai (th) | 774 | 16 | 592 | 2127 | 0 |
+| Turkish (tr) | 774 | 16 | 592 | 2127 | 0 |
+| Urdu (ur) | 774 | 16 | 592 | 2127 | 0 |
+| Vietnamese (vi) | 774 | 16 | 592 | 2127 | 0 |
+| Chinese (zh) | 774 | 16 | 592 | 2127 | 0 |
 
 ## Published translations and review
 
@@ -276,7 +276,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](../../core_13.000_final_effect_restoration_enforcement.md) | partial · pin changed | 228/589 | [coverage](2026-12-25/ch13_final_effect_restoration_enforcement/coverage.json) |
+| [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](../../core_13.000_final_effect_restoration_enforcement.md) | partial · pin changed | 266/589 | [coverage](2026-12-25/ch13_final_effect_restoration_enforcement/coverage.json) |
 | [SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | partial · pin changed | 19/95 | [coverage](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/coverage.json) |
 
 </details>
@@ -317,7 +317,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 323/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
-| [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 361/475 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
+| [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 342/532 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
 | [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | untracked | 0/589 | — |
 
 </details>

@@ -90,7 +90,7 @@ Chapter Fourteen anti-constitutional misconduct designation is fully drafted in 
 
 Subcore 14-A misconduct pattern applications is fully drafted in [Subcore 14-A misconduct pattern applications](2026-12-26/ch14a_misconduct_pattern_applications/README.md).
 
-Chapter Thirteen final effect restoration and enforcement is partially drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md). 12 headings match current text. Earlier drafts for chapter, 1, 2, 3.1, 3.3, 3.4, 4.1, 4.2, 4.3, 5 need review.
+Chapter Thirteen final effect restoration and enforcement is partially drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md). 14 headings match current text. Earlier drafts for chapter, 1, 2, 3.1, 3.3, 3.4, 4.1, 4.2, 4.3, 5 need review.
 
 Subcore 13-A cross-adopter checks and remedy durability is fully drafted in [Subcore 13-A cross-adopter checks and remedy durability](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md).
 
