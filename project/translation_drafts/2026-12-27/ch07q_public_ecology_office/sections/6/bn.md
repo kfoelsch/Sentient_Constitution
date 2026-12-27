@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 2715895460a1043720045bec4c1ea294fd94b364ef0142a8e442c5beebc9c830 -->
+<!-- source-file-sha256: 64bc764d6445509d6ec33c7d1f2f916cf5136f60d6d278b17efa62af3d930409 -->
 <!-- canonical-section-sha256: bdd6fb713128ff141d8d3c0248ad06fbd69c10c3ca3d66ea5586a98d0c78cc77 -->
 <!-- source-title: 6. Ecological Integrity, Local Consultation, and Fair Work -->
 <!-- source-anchor: #6-ecological-integrity-local-consultation-and-fair-work -->

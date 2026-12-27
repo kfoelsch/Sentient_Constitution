@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: f5436da30048ed76fbd02f31f2f0ee8cafc5dde62ad999eb56678b04b068fd3a -->
 <!-- source-title: 6.6.2 Stakeholder Standing Records -->
 <!-- source-anchor: #662-stakeholder-standing-records -->

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: a0e41b532149a0deeeb9af52895ff9e2221a475718e210482d7aae5f4626b19a -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: 9f3fd992bb985ff0a105fd5b28c03e04ce4c16fd6b74b74fd79bde3233f77eba -->
 <!-- source-title: 6. Voting and Binding Collective Choice Protocols -->
 <!-- source-anchor: #6-voting-and-binding-collective-choice-protocols -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">தடமறிதல்</span></strong></summary>
 
 - முன்னோடி: [§3](#3-authorization-and-legitimacy-of-governing-authority) ஆவணப்படுத்தப்பட்ட சட்டப்பூர்வத்தன்மை முறை; [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) கூட்டுத் தீர்மானங்களுக்கான பராமரிப்பு ஒத்திசைவு.
-- பின்தொடர்வு: துணைப்பிரிவுகள் [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); [Chapters Twenty through Twenty-Three](core_19.000_non_regression.md) இல் ஏற்ற ஆவணங்கள், மேலாதிக்கம், பின்னடைவு இன்மை, இறுதியில் உள்ள **குறுக்கு மேற்கோள் (பத்தொன்பதாம் அத்தியாயம்)** குறிப்பின்படி.
+- பின்தொடர்வு: துணைப்பிரிவுகள் [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); [இருபதாம் முதல் இருபத்திரண்டாம் அத்தியாயங்கள்](core_20.000_non_regression.md) இல் ஏற்ற ஆவணங்கள், மேலாதிக்கம், பின்னடைவு இன்மை, இறுதியில் உள்ள **குறுக்கு மேற்கோள் (பத்தொன்பதாம் அத்தியாயம் (ஆட்சி மற்றும் நியாயத்தன்மை))** குறிப்பின்படி.
 - உடன் வாசிக்கவும்: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), குறிப்பாக [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) மற்றும் §6 இல் மேற்கோள் காட்டப்பட்ட தொடர்புடைய உட்பிரிவுகள்.
 </details>
 

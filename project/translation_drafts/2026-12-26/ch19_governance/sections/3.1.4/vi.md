@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: b74c63f0bd0e03a5cbf3c2daa8499b702f3f2cd0b3ae9fb2ffc517ec4c6482db -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: e0fb294c256b4ae322549bb58925560861d599397c908753007e83acebc0f9ba -->
 <!-- source-title: 3.1.4 Contestation, Correction, and Pluralism -->
 <!-- source-anchor: #314-contestation-correction-and-pluralism -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@ Trao quyền có thể thất bại và có thể tồn tại nhiều cách sắ
   - **Điều XXIX-A** (*Mục tiêu và Phạm vi Công lý*); và
   - các bảo đảm toàn vẹn thủ tục áp dụng trong văn bản triển khai đã thông qua.
   Khi khả thi, hệ thống nên có **kế nhiệm hòa bình hoặc trao quyền lại** thay cho việc quyền lực tiếp tục mà không thể xem xét.
-- **Đa nguyên:** Hiến pháp này không bắt buộc một cấu trúc chính thể toàn cầu duy nhất. Nhiều cơ chế có thể cùng tồn tại giữa các liên hiệp nếu giữ ranh giới, **không thống trị** và Mức sàn quyền ở Chương Bốn.
+- **Đa nguyên:** Hiến pháp này không bắt buộc một cấu trúc chính thể toàn cầu duy nhất. Nhiều cơ chế có thể cùng tồn tại giữa các liên hiệp nếu giữ ranh giới, **không thống trị** và Mức sàn quyền ở Chương Bốn (Quyền Cơ bản).

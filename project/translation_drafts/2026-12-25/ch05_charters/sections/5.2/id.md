@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: bbcc1e1af7cd63aa74d03ee791ac15edb97f95e66467953420207796d6e37898 -->
 <!-- source-title: 5.2 Charter Pointers -->
 <!-- source-anchor: #52-charter-pointers -->

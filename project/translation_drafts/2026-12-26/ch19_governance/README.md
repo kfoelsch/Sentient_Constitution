@@ -1,9 +1,7 @@
 # Chapter Nineteen governance translation drafts
 
-Current coverage: **33 of 33 headings drafted** across 19 languages. All headings are drafted.
+22 headings match current text in all 19 languages. Citation or navigation updates were checked for §§2, 3, 3.1.4, 3.2.1, 7.5, 3.2.4, 6. Earlier drafts for chapter, 1, 3.2.2, 3.3, 4, 5, 5.1, 5.3, 6.1, 6.3, 8 retain their original pins for review.
 
-Source: `core_18.000_governance.md`, SHA-256 `0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_19.000_governance.md`, SHA-256 `219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c`. Drafts remain unreviewed and unpublished. The current whole file has not been re-signed.
 
-Drafts follow the current English source and its published structure.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

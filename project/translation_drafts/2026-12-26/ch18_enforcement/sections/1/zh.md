@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *通俗地说，前面的章节决定发生了什么及其后果，论坛章节规定谁裁决争议。本章确保每项命令都有人按时执行，且无法逃避。*
 
-**目的：**第十八章规定如何执行地位认定流程、论坛审查和认证过程产生的[有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)，只有实际履行才算执行。
+**目的：**第十八章（执行）规定如何执行地位认定流程、论坛审查和认证过程产生的[有约束力的命令](definitions/accountability_and_redress.md#defa-s14-binding-order)，只有实际履行才算执行。
 
 **作用：**本章的位置如下
 
@@ -27,7 +27,7 @@
   - 执行时限及逾期后果。
 - **遵守、限制与特别转交：**
   - 拒绝、拖延和不遵守，包括本应执行命令的机构所为；
-  - 通过成本、延误、边界、重组或形式身份变更规避，须结合[第二十章 §5 反规避条款](core_19.000_non_regression.md#5-anti-evasion-clause)阅读；
+  - 通过成本、延误、边界、重组或形式身份变更规避，须结合[第二十章 §5 反规避条款](core_20.000_non_regression.md#5-anti-evasion-clause)阅读；
   - 执行本身的限制，确保依决定交付且不得逾越；以及
   - 将金钱与扣押、潜在暴力和根本原因评估转交特别执行。
 

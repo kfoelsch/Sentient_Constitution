@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *Sederhananya: bab sebelumnya memutuskan apa yang terjadi dan akibatnya, dan bab forum menyatakan siapa yang memutus sengketa. Bab ini memastikan setiap perintah mengikat dilaksanakan tepat waktu oleh seseorang dan tidak dapat dielakkan.*
 
-**Tujuan:** Bab Delapan belas menyatakan cara menjalankan [perintah mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) dari alur penetapan kedudukan, peninjauan forum, dan proses sertifikasi, sehingga perintah hanya dihitung jika benar-benar dipenuhi.
+**Tujuan:** Bab Delapan belas (Pelaksanaan) menyatakan cara menjalankan [perintah mengikat](definitions/accountability_and_redress.md#defa-s14-binding-order) dari alur penetapan kedudukan, peninjauan forum, dan proses sertifikasi, sehingga perintah hanya dihitung jika benar-benar dipenuhi.
 
 **Peran:** Kedudukan bab ini:
 
@@ -27,7 +27,7 @@
   - batas waktu pelaksanaan dan akibat jika terlewat.
 - **Kepatuhan, batas, dan pengarahan khusus:**
   - penolakan, penundaan, dan ketidakpatuhan, termasuk oleh lembaga yang seharusnya menjalankan perintah;
-  - pengelakan melalui biaya, penundaan, batas wilayah, restrukturisasi, atau perubahan identitas formal, dibaca bersama [Bab Dua puluh §5 Klausul Antipengelakan](core_19.000_non_regression.md#5-anti-evasion-clause);
+  - pengelakan melalui biaya, penundaan, batas wilayah, restrukturisasi, atau perubahan identitas formal, dibaca bersama [Bab Dua puluh §5 Klausul Antipengelakan](core_20.000_non_regression.md#5-anti-evasion-clause);
   - batas pelaksanaan agar perintah diberikan sesuai putusan dan tidak melampauinya; dan
   - pengarahan ke penegakan khusus untuk uang dan penyitaan, potensi kekerasan, dan evaluasi akar penyebab.
 

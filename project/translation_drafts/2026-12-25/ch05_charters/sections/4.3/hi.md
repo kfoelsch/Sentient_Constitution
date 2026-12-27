@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 2d1700a2a13041d05d3f3aef2da090c07d7228ba290d3e9e215ceb0524eeaf93 -->
 <!-- source-title: 4.3 Second Limit: A Short Hold on Specific Verified Facts -->
 <!-- source-anchor: #43-second-limit-a-short-hold-on-specific-verified-facts -->

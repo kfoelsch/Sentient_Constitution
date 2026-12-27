@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
 - उपविभाग: [§3.1](#31-mechanism-families-auditability-and-pluralism) (*यंत्रणा प्रकार, लेखापरीक्षणक्षमता व बहुलता*); [§3.2](#32-eligibility-contested-selection-and-democratic-minimums) (*पात्रता, स्पर्धात्मक निवड व लोकशाही किमान अटी*); [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails) (*परतबोलावणे व मध्यावधी हस्तांतरण संरक्षणे*).
 - पुढील संदर्भ: अखंडता, धोरण, मतदान व भूमिका कर्तव्ये
   - [§§ 4–7](#4-ethical-culture-and-integrity-federated-scale); स्वीकार व मान्यता
-  - [Chapter Twenty-One](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) आणि चौथ्या अध्यायातील वैधता, सहभाग व आव्हानक्षमता, विशेषतः
+  - [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) आणि चौथ्या अध्यायातील (मूलभूत अधिकार) वैधता, सहभाग व आव्हानक्षमता, विशेषतः
   - [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation),
   - [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints),
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), आणि खालील बंधनकारक मजकुरातील अभिव्यक्ती, सभा व प्रक्रियात्मक न्यायाचे अनुच्छेद.

@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3 -->
 <!-- source-title: 3.4.1 Opened-Remedy Precondition -->
 <!-- source-anchor: #341-opened-remedy-precondition -->

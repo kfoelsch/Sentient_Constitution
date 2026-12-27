@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: b6e08ffe8a918d00ed3fc0b99d2a1cec009f51f151bb097d1b2699a1fd0271f7 -->
 <!-- source-title: 7. Authorized Roles, Competency Development, and Contribution -->
 <!-- source-anchor: #7-authorized-roles-competency-development-and-contribution -->

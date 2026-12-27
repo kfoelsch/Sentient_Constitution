@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
-<!-- canonical-section-sha256: ca199ee8dabafa7c9ec0f19b004109aee866592ea2f202147fc4026485e3a35c -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
+<!-- canonical-section-sha256: e2334b840932aaa43af226a0f3f4faf8268ffd67d138c8bb678a2e6f8200e52e -->
 <!-- source-title: 4. Lock Design and Enforcement -->
 <!-- source-anchor: #4-lock-design-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. 制限の設計と執行
 
-*平易に言えば、[§3.2 予防 — 一般的な継続的制限](#32-prevention--general-standing-locks)で制限が必要となった後、本節はその設計と執行を定める。制限の特定、調整、可視性と審査、義務的な特別制限、範囲や手続を変える特別違反規則を扱う。第10章の測定を再開せず、貢献による相殺も認めない。*
+*平易に言えば、[§3.2 予防 — 一般的な継続的制限](#32-prevention--general-standing-locks)で制限が必要となった後、本節はその設計と執行を定める。制限の特定、調整、可視性と審査、義務的な特別制限、範囲や手続を変える特別違反規則を扱う。第10章（地位評価）の測定を再開せず、貢献による相殺も認めない。*
 
 制限は次の順序で設計する。
 

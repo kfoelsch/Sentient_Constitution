@@ -1,9 +1,7 @@
 # Chapter Twelve violation consequences translation drafts
 
-Current coverage: **54 of 54 headings drafted** across 19 languages. All headings are drafted.
+40 headings match current text in all 19 languages. Citation or navigation updates were checked for §§4. Earlier drafts for chapter, 1, 2, 3, 3.1.2, 3.3, 4.1.4, 4.1.7, 4.4.2, 4.4.8, 4.5, 4.5.1, 4.5.5, 4.6 retain their original pins for review.
 
-Source: `core_12.000_violation_consequences.md`, SHA-256 `ee46420acf59bb3b3cabdd5f7f8c5c766ad45b2df302cd9464f498b907bdc70a`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_12.000_violation_consequences.md`, SHA-256 `b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1`. Drafts remain unreviewed and unpublished. The current whole file has not been re-signed.
 
-No aligned historical Chapter Twelve translation was located. Drafts use the current source and prior terminology where applicable.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

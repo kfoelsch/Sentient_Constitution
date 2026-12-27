@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: e35f5465c7895be76f5684a39c4d699a9edc3d07ae0a34be9ffbc4e6fff27a66 -->
 <!-- source-title: 7.7 The Formation Check Statement -->
 <!-- source-anchor: #77-the-formation-check-statement -->

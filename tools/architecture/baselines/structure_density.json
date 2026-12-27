@@ -4139,14 +4139,6 @@
       "snippet": "ungrouped | Def.P-S4.1 Derived Sentient | - licensing;"
     },
     {
-      "key": "definitions/development_family_care.md::dc7962f53010",
-      "snippet": "overlong | Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation | - **Scope:** where joint invocation is met, the Participation home for chosen famil"
-    },
-    {
-      "key": "definitions/development_family_care.md::f95df7cd9207",
-      "snippet": "ungrouped | Def.P-S4.4 Non-Separation | - safety;"
-    },
-    {
       "key": "definitions/ecology_and_sustainability.md::5a24ab7fa157",
       "snippet": "ungrouped | Def.C-S4.5 Intergenerational Responsibility | - delayed;"
     },
@@ -6171,16 +6163,8 @@
       "snippet": "overlong | 5. Constitutional Library and Constitutional Archive | - **Library:** It holds every entry tagged public-facing. Entries are published when the actio"
     },
     {
-      "key": "subcore_17.010_taxation.md::50f5072b9419",
-      "snippet": "ungrouped | 4.6 Tax Incentives | - **Strategic purpose only:**"
-    },
-    {
       "key": "subcore_17.010_taxation.md::7da25805a19c",
       "snippet": "overlong-prose | 2. Why the Tax Rules Are the Same for Every Adopter | A tax is the most common way a polity takes something from the sentients it serves withou"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::8deaa07f079a",
-      "snippet": "overlong | 5.1 Never Allowed | - **Tax without a general rule:** levy a tax, or set or change a rate, base, or tax break, other tha"
     },
     {
       "key": "subcore_18.010_special_enforcement.md::ecc1d84b61f4",
@@ -6231,20 +6215,8 @@
       "snippet": "overlong | 6.3 Statistical Process Control and Correction | - **Security incidents:** count, for its own cases, the exposures of protection data, unsafe contact"
     },
     {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::05e15552abe8",
-      "snippet": "ungrouped | 12.1 The List | - **Holding sentients:**"
-    },
-    {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::318507133cc1",
-      "snippet": "ungrouped | 12.1 The List | - detention, arrest, and imprisonment;"
-    },
-    {
       "key": "subcore_18.060_exceptional_powers_oversight.md::5b917dcd0df0",
       "snippet": "ungrouped | 8. Act Records and Expiring Secrecy | - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Ar"
-    },
-    {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::91cdc199a2b2",
-      "snippet": "ungrouped | 12.1 The List | - surveillance of any kind;"
     },
     {
       "key": "subcore_18.060_exceptional_powers_oversight.md::ad357575a945",
@@ -6267,18 +6239,6 @@
       "snippet": "ungrouped | 5. Service | - **Volunteers first:** the forces are staffed by volunteers. Compulsory service is allowed only as "
     },
     {
-      "key": "subcore_19.030_voting_entitlement.md::3c8b1b94a031",
-      "snippet": "ungrouped | 8. Durable Political-Voice Floor and Restoration | - **Hardship:**"
-    },
-    {
-      "key": "subcore_19.030_voting_entitlement.md::7253c93cb515",
-      "snippet": "overlong | 8. Durable Political-Voice Floor and Restoration | - **Partial and conditional restoration:** Where **full** discharge is **impossible** after **good"
-    },
-    {
-      "key": "subcore_19.030_voting_entitlement.md::95b380309f93",
-      "snippet": "overlong | 8. Durable Political-Voice Floor and Restoration | - **Anti-constitutional misconduct — restitution precondition:** A **final designation** of **anti"
-    },
-    {
       "key": "subcore_19.050_role_holders_interpretive_bodies.md::4065cffbd6d0",
       "snippet": "ungrouped | 5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat | - **Seat register:** each Institution of Class C or higher publishes, and kee"
     },
@@ -6289,14 +6249,6 @@
     {
       "key": "subcore_19.050_role_holders_interpretive_bodies.md::b97af7b128a8",
       "snippet": "overlong-prose | 3. Role Criteria, Appointment Standards, and Removal Pathways | **Interim hold in the removal pathway.** The removal pathway must say that, whi"
-    },
-    {
-      "key": "subcore_19.060_binding_collective_choice.md::e045c473a98f",
-      "snippet": "ungrouped | 3. Records, Gates, and Method Neutrality | - single-mark;"
-    },
-    {
-      "key": "subcore_19.070_public_function_handover.md::1fee6065cf68",
-      "snippet": "overlong-prose | 4. Starting a Handover | **Backup Office help first:** before any trigger is met, the Public Backup Office acts on its standi"
     },
     {
       "key": "subcore_19.070_public_function_handover.md::f38302c8b629",

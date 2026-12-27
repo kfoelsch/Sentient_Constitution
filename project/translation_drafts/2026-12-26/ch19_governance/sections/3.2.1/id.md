@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: c072eac44a96622c6f3eec545dd61011c5f46a52868762b9795a0dc6ad4be396 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: a539e3bc9b9c44aa6e37ddcabbc37d2345a28e2202d7b9d2dae172971b58d948 -->
 <!-- source-title: 3.2.1 Reach of the Democratic Minimums -->
 <!-- source-anchor: #321-reach-of-the-democratic-minimums -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 Pemeriksaan minimum lembaga demokratis dalam [§3.2.3 Pemilihan yang Dipertandingkan, Perlindungan Oposisi, dan Suksesi Damai](#323-contested-selection-opposition-protection-and-peaceful-succession) berlaku bagi setiap otorisasi dan desain:
 
-- Pemeriksaan minimum ini berlaku bagi [**Pilihan Konstitusional Mendasar**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Bab Tiga) dan tindakan otorisasi lain dalam cakupan mekanisme.
+- Pemeriksaan minimum ini berlaku bagi [**Pilihan Konstitusional Mendasar**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (Bab Tiga (Definisi Dasar)) dan tindakan otorisasi lain dalam cakupan mekanisme.
 - Pemeriksaan minimum ini **netral terhadap mekanisme**: tidak mewajibkan satu jenis polity, dan berlaku bagi desain perwakilan, sortisi, ratifikasi federatif, **perjanjian, kesepakatan, atau Piagam Konstitusional**, serta desain gabungan.
 - Berbeda pendapat atau memprotes secara damai pemegang kekuasaan, sebagaimana dilindungi **Pasal XII-A** (*Perkumpulan, Perbedaan Pendapat, dan Protes Damai*) ([*Batas Perbedaan Pendapat dan Protes Damai*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), tidak boleh merugikan peran siapa pun dalam tata kelola. Hal itu tidak boleh:
     - mengurangi hak mereka memilih dalam tata kelola, mencalonkan diri, menjabat, bertugas di forum, atau ikut penarikan mandat; atau

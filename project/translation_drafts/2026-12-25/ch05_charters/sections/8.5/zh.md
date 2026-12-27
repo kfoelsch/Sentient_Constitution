@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 - **由谁裁定：**有管辖权的论坛依据核实事实裁定该锁是否适用于相关工具；主张适用的一方承担举证责任。
 - **自行声明：**章程方自行声明其为新主体，不足以裁定此事。
 - **其他运营方：**除非事实上与解散主体构成同一项运营活动，否则该锁不适用于其他运营方。
-- **故意规避：**为绕过锁而以其他名称重组、恢复或运营解散的章程方，或通过继受者、受控实体、名义持有人或空壳工具这样做，均属违宪不当行为。论坛可依据核实事实按[14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)予以指定。
+- **故意规避：**为绕过锁而以其他名称重组、恢复或运营解散的章程方，或通过继受者、受控实体、名义持有人或空壳工具这样做，均属违宪不当行为。论坛可依据核实事实按[第十四章：反宪法不当行为认定](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)予以指定。

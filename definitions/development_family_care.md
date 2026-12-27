@@ -29,37 +29,33 @@ This file is the constitutional owner of definitions on **development, family, a
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
 - **Joint invocation:** where chosen family or care relationships, reproductive or family-forming choices, forced separation, or synthetic, hybrid, or operator-controlled creation of new sentients is material.
-- **Scope:** where joint invocation is met, the Participation home for chosen family and care, reproductive and family-forming choices, limits on forced separation, and synthetic, hybrid, or operator-controlled creation of new sentients. Ordinary pregnancy and childbirth remain under reproductive autonomy and, after a child exists, developing-sentient care — not Instantiation Consent liability. Developing-sentient status, best-interest decisions, and graduated capability live in [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) under [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
-- **Owner floor:** implements [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*), and [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
+- **Scope:** where joint invocation is met, this group is the Participation home for:
+  - chosen family and care;
+  - reproductive and family-forming choices;
+  - limits on forced separation; and
+  - synthetic, hybrid, or operator-controlled creation of new sentients.
+- **Neighboring homes:**
+  - **Ordinary pregnancy and childbirth:** these remain under [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) and, after a child exists, [Developing Sentient](development_family_care.md#defp32-developing-sentient) care — not [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) liability (see [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*)).
+  - **Developing sentients:** developing-sentient status, best-interest decisions, and graduated capability live in [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) under [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
+- **Owner floor:** implements:
+  - [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*);
+  - [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*); and
+  - [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
+
+<a id="derivation-instantiation-and-parent-system-subgroup"></a>
+<a id="derivation-instantiation-and-the-parent-system-relationship"></a>
 
 **Topic group members.** This group comprises:
 - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) — relationships of support and intimacy that sentients choose.
 - [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) — decision-making over reproductive and lineage-creation choices.
 - [Non-Separation](development_family_care.md#defp-s44-non-separation) — limits on forced separation from protected care relationships.
-- [*Derivation, Instantiation, and the Parent-System Relationship*](development_family_care.md#derivation-instantiation-and-the-parent-system-relationship) — nested subgroup for creation and creator stewardship:
-  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation;
-  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient; and
-  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do.
+- *Derivation, Instantiation, and the Parent-System Relationship* — nested subgroup for creation and creator stewardship:
+  - [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*);
+  - [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient, under [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*) and [Article VIII-D](../core_04.010_rights_part_b.md#article-viii-d-large-scale-creation) (*Large-Scale Creation*); and
+  - [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do, under [Article VIII-E](../core_04.010_rights_part_b.md#article-viii-e-derived-sentients-and-the-parent-system-relationship) (*Derived Sentients and the Parent-System Relationship*).
 - [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) — who is developing, how decisions about them must be made, and how participation scales (**Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)).
 
 *Measurements (family routing):* Measured under the Participation measurement family. Find the concrete measures on the member definitions below.
-
-
-<a id="derivation-instantiation-and-parent-system-subgroup"></a>
-
-#### Derivation, Instantiation, and the Parent-System Relationship
-
-This nested sub-block is the joint home for creation and creator-stewardship definitions within the Family topic group — not a separate Def.P cluster. It serves:
-
-- **Article VIII-C** (*Creating New Sentients*);
-- **Article VIII-D** (*Large-Scale Creation*); and
-- **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*).
-
-**Sub-block members.** This sub-block comprises:
-
-- [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation;
-- [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient; and
-- [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do.
 
 ---
 
@@ -231,9 +227,19 @@ This nested sub-block is the joint home for creation and creator-stewardship def
     - demographic steering; or
     - operator convenience,
     without meeting the consent, best-interest, and non-concentration tests above.
-  - **Secondary failure — false Instantiation Consent framing:** treating poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or treating the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
-  - **Secondary failure — creation to shift a vote:** creating sentients, or inducing branches to elect to be distinct, for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice). The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
-  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient to put its creator's interests first or to support one side in a vote, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*). The failure is the creator's and does not reduce the created sentient's vote.
+  - **Secondary failure — false Instantiation Consent framing:** treating:
+    - poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or
+    - the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
+  - **Secondary failure — creation to shift a vote:** doing either of the following for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice):
+    - creating sentients; or
+    - inducing branches to elect to be distinct.
+
+    The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
+  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*), to:
+    - put its creator's interests first; or
+    - support one side in a vote.
+
+    The failure is the creator's and does not reduce the created sentient's vote.
   - **Non-failure:** pregnancy or childbirth by itself — intended or accidental — is not a primary or secondary Instantiation Consent failure.
 
 ---
@@ -276,13 +282,16 @@ This nested sub-block is the joint home for creation and creator-stewardship def
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether separation is justified under those tests with real evidence — not reframed as routine operations that erase the care bond.
 
     **Primary assessment:** Judge separation framings by the same tests.
-    - Treat the following framings under the same tests, with the burden on the party seeking separation and [Auditability](transparency_and_audit.md#defo11-auditability)-compatible evidence required:
-      - safety;
-      - risk-management;
-      - deprecation;
-      - retirement;
-      - rollback; and
-      - operational-reconfiguration.
+    - **Same tests under any label:** giving a separation another name does not avoid these tests. The burden stays on the party seeking separation, and [Auditability](transparency_and_audit.md#defo11-auditability)-compatible evidence is required, when the separation is presented as:
+      - **Protection:** the separation is said to be for:
+        - **safety**, to protect someone from harm; or
+        - **risk management**, to lower a possible future risk; or
+      - **A routine change:** the sentient, or something they depend on, is said to be undergoing:
+        - **deprecation**, being phased out or no longer supported;
+        - **retirement**, being taken out of service;
+        - **rollback**, being returned to an earlier version or state; or
+        - **operational reconfiguration**, being moved or restructured as part of operations.
+    - **Derived sentients:** under [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*), separating a derived sentient from what they materially depend on is still separation when it is disguised as one of these routine changes.
     - Interact with:
       - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility);
       - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation); and

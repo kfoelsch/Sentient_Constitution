@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 75aeb1b77820cd8d64f3afc2643299ab310bd78b9332d920ff8564b1121667f1 -->
 <!-- source-title: 6.7.4 Certification Seats -->
 <!-- source-anchor: #674-certification-seats -->

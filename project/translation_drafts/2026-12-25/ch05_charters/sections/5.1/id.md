@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4 -->
 <!-- source-title: 5.1 What a System Charter States -->
 <!-- source-anchor: #51-what-a-system-charter-states -->

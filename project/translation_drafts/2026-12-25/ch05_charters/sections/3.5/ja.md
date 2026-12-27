@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 466bda6034a513c01a2dde8156b6cb39a833377d5e81da81b95f9510481229ce -->
 <!-- source-title: 3.5 When a System Charter or Institutional Charter Is Due -->
 <!-- source-anchor: #35-when-a-system-charter-or-institutional-charter-is-due -->

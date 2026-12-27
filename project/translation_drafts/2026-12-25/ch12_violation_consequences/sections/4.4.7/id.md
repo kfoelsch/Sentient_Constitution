@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 61514230a38fe78176e1e179e7da4a3dce5e5929b55f7d231f4cb3fcb2bb12d6 -->
 <!-- source-title: 4.4.7 Capacity Locks -->
 <!-- source-anchor: #447-capacity-locks -->

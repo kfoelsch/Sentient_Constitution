@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: a1d6c8f95acf2370a279b133f35e99f462434322b8ec5f1adfd56ee3f5ab1963 -->
 <!-- source-title: 9. Amendment, Review, and Scope Misalignment -->
 <!-- source-anchor: #9-amendment-review-and-scope-misalignment -->

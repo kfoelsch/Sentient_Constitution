@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: d6073083ded444d23325908148326992e364bfd3f221359fdb48cfd128d1f0b8 -->
 <!-- source-title: 4.4.5 Coercive or Liberty-Restricting Safeguards -->
 <!-- source-anchor: #445-coercive-or-liberty-restricting-safeguards -->

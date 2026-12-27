@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: 5c506321f6361223e0e1d31e668301dda847db7333c51eb12e356c153843b5cb -->
 <!-- source-title: 7.4 Portable Competence -->
 <!-- source-anchor: #74-portable-competence -->

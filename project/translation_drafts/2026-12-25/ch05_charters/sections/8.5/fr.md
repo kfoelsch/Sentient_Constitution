@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@ Le retour d’une Partie titulaire d’une charte dissoute est traité comme sui
 - **Autorité décisionnaire :** au vu de faits vérifiés, le forum compétent décide si le verrou vise la structure ; la partie qui affirme qu’il s’applique en supporte la charge de la preuve.
 - **Déclaration de la Partie :** la déclaration de la Partie titulaire d’une charte affirmant qu’elle est nouvelle ne tranche pas la question.
 - **Autres Parties exploitantes :** le verrou ne vise pas une autre Partie exploitante, sauf si elle constitue en réalité une seule opération avec la Partie dissoute.
-- **Contournement délibéré :** reformer, réactiver ou exploiter un Chartered Party dissous sous un autre nom, ou par l’intermédiaire d’un successeur, d’une entité contrôlée ou d’un véhicule détenu par prête-nom ou société écran, pour contourner le verrou constitue une inconduite anticonstitutionnelle. Un forum peut le désigner au titre du [14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) sur la base de faits vérifiés.
+- **Contournement délibéré :** reformer, réactiver ou exploiter un Chartered Party dissous sous un autre nom, ou par l’intermédiaire d’un successeur, d’une entité contrôlée ou d’un véhicule détenu par prête-nom ou société écran, pour contourner le verrou constitue une inconduite anticonstitutionnelle. Un forum peut le désigner au titre du [CHAPITRE QUATORZE : QUALIFICATION DES MANQUEMENTS ANTICONSTITUTIONNELS](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) sur la base de faits vérifiés.

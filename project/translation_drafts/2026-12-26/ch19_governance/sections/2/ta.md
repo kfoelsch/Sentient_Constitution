@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: 53472b2a79a3761ec9cfc7ae5c6d46fd110997586cef450539d89cd6a2ffc17d -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: cf945e4ba99742878d5eef9b6f6a117b2b0e5e5b08633b352f168d30f0072df5 -->
 <!-- source-title: 2. Why the Constitutional Contract Exists -->
 <!-- source-anchor: #2-why-the-constitutional-contract-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயத்தின் இரு நோக்கங்கள்:
     - [Flourishing](core_00.000_preamble.md#flourishing): ஆளும் அதிகாரம் உணர்வுள்ளோருக்காகப் பயன்படும், அவர்களை அடக்குவதற்கல்ல;
     - [Continuity](core_00.000_preamble.md#continuity): நியாயமான ஆட்சி பொதுவான அமைப்புகளை தலைமுறைகளுக்கிடையே நிலையாக வைத்திருக்கும்;
-- இரண்டாம் அத்தியாய நெறிகள்:
+- இரண்டாம் அத்தியாய (மதிப்புகளும் கோட்பாடுகளும்) நெறிகள்:
   - [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard);
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);

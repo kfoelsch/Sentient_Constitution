@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: a52c2b578de81fe6f7a14660fa191e6802e8a5e63e6d127b0a522ee1274c3599 -->
 <!-- source-title: 3.2.4 Purpose of a Lock -->
 <!-- source-anchor: #324-purpose-of-a-lock -->

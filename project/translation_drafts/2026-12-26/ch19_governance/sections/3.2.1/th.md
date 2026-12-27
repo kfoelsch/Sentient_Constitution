@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: c072eac44a96622c6f3eec545dd61011c5f46a52868762b9795a0dc6ad4be396 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: a539e3bc9b9c44aa6e37ddcabbc37d2345a28e2202d7b9d2dae172971b58d948 -->
 <!-- source-title: 3.2.1 Reach of the Democratic Minimums -->
 <!-- source-anchor: #321-reach-of-the-democratic-minimums -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 การตรวจขั้นต่ำของสถาบันประชาธิปไตยใน [§3.2.3 การคัดเลือกที่แข่งขัน การคุ้มครองฝ่ายค้าน และการสืบอำนาจโดยสันติ](#323-contested-selection-opposition-protection-and-peaceful-succession) ครอบคลุมการให้อำนาจและการออกแบบทุกแบบ
 
-- การตรวจขั้นต่ำนี้ใช้กับ [**ทางเลือกรัฐธรรมนูญพื้นฐาน**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (บทที่สาม) และการให้อำนาจอื่นในขอบเขตกลไก
+- การตรวจขั้นต่ำนี้ใช้กับ [**ทางเลือกรัฐธรรมนูญพื้นฐาน**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (บทที่สาม (คำนิยามพื้นฐาน)) และการให้อำนาจอื่นในขอบเขตกลไก
 - การตรวจขั้นต่ำ **เป็นกลางต่อกลไก** ไม่บังคับรัฐแบบเดียว และใช้กับแบบผู้แทน สุ่ม ให้สัตยาบันสหพันธ์ **สนธิสัญญา ข้อตกลง หรือกฎบัตรรัฐธรรมนูญ** และแบบผสม
 - การคัดค้านหรือประท้วงผู้มีอำนาจโดยสันติที่ **มาตรา XII-A** (*การชุมนุม ความเห็นต่าง และการประท้วงโดยสันติ*) คุ้มครอง ([*เกณฑ์ขั้นต่ำความเห็นต่างและประท้วงสันติ*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) ต้องไม่ทำให้ใครเสียส่วนร่วมในการปกครอง และต้องไม่:
     - ลดสิทธิลงคะแนนในการปกครอง ลงสมัคร ดำรงตำแหน่ง ทำหน้าที่ในเวที หรือร่วมถอดถอน หรือ

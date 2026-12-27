@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: f2ab3614729717e33879437c0bd99f5eb0aff4ba9c501a7d1403404895a129b4 -->
 <!-- source-title: 4.4.4 Collective Accountability -->
 <!-- source-anchor: #444-collective-accountability -->

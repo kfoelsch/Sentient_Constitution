@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: a0e41b532149a0deeeb9af52895ff9e2221a475718e210482d7aae5f4626b19a -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: 9f3fd992bb985ff0a105fd5b28c03e04ce4c16fd6b74b74fd79bde3233f77eba -->
 <!-- source-title: 6. Voting and Binding Collective Choice Protocols -->
 <!-- source-anchor: #6-voting-and-binding-collective-choice-protocols -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
 - पूर्ववर्ती: [§3](#3-authorization-and-legitimacy-of-governing-authority) दस्तावेजीकृत वैधता तंत्र; [§5](#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate) सामूहिक निर्णयों के लिए संरक्षकता अनुरूपता।
-- उत्तरवर्ती: उपखंड [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); [Chapters Twenty through Twenty-Three](core_19.000_non_regression.md) में अंगीकरण दस्तावेज, सर्वोच्चता और गैर-प्रतिगमन, जैसा खंड के अंत में **परस्पर संदर्भ (अध्याय उन्नीस)** में सारांशित है।
+- उत्तरवर्ती: उपखंड [6.1](#61-entitlement-and-eligibility)–[6.3](#63-decision-resolution-requirements-for-binding-stakeholder-choice); [अध्याय बीस से बाईस](core_20.000_non_regression.md) में अंगीकरण दस्तावेज, सर्वोच्चता और गैर-प्रतिगमन, जैसा खंड के अंत में **परस्पर संदर्भ (अध्याय उन्नीस (शासन और वैधता))** में सारांशित है।
 - साथ पढ़ें: [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), विशेषकर [Article XIV: Stakeholder System Participation, Representation, and Due Process](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) और §6 में उद्धृत संबंधित उपअनुच्छेद।
 </details>
 

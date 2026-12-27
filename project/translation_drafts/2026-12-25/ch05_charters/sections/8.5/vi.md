@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 - **Ai quyết định:** Diễn đàn có thẩm quyền quyết định liệu khóa có đến được phương tiện hay không, dựa trên các thông tin đã được xác minh và bên nói rằng nó có chịu trách nhiệm hay không.
 - **Tuyên bố riêng:** Tuyên bố riêng của Đảng Hiến chương rằng nó mới không quyết định được điều đó.
 - **Các bên điều hành khác:** Khóa không đến được với Bên điều hành khác, trừ khi trên thực tế đó là một hoạt động với Bên điều hành đã bị giải thể.
-- **Cố tình trốn tránh:** Việc thành lập lại, phục hồi hoặc điều hành một Đảng đặc quyền đã bị giải thể dưới một tên khác hoặc thông qua một người kế nhiệm, thực thể được kiểm soát hoặc phương tiện do người được đề cử hoặc nắm giữ, để vượt qua vòng vây là một hình thức hành vi sai trái vi hiến. Một diễn đàn có thể chỉ định nó theo [14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) trên sự thật đã được xác minh.
+- **Cố tình trốn tránh:** Việc thành lập lại, phục hồi hoặc điều hành một Đảng đặc quyền đã bị giải thể dưới một tên khác hoặc thông qua một người kế nhiệm, thực thể được kiểm soát hoặc phương tiện do người được đề cử hoặc nắm giữ, để vượt qua vòng vây là một hình thức hành vi sai trái vi hiến. Một diễn đàn có thể chỉ định nó theo [CHƯƠNG MƯỜI BỐN: XÁC ĐỊNH HÀNH VI SAI TRÁI PHẢN HIẾN PHÁP](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) trên sự thật đã được xác minh.

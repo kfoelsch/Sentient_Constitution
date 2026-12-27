@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@ Jika Pihak Berpiagam yang dibubarkan kembali, penanganannya sebagai berikut:
 - **Pihak yang memutuskan:** berdasarkan fakta terverifikasi, forum berwenang memutuskan apakah kunci mencakup wahana tersebut; pihak yang menyatakan bahwa kunci berlaku memikul beban pembuktian.
 - **Pernyataan sendiri:** pernyataan Pihak Berpiagam bahwa dirinya baru tidak menentukan hasil.
 - **Pihak Pengoperasi lain:** kunci tidak mencakup Pihak Pengoperasi yang berbeda, kecuali pada kenyataannya pihak itu satu operasi dengan pihak yang dibubarkan.
-- **Penghindaran yang disengaja:** Membentuk kembali, menghidupkan kembali, atau menjalankan Pihak Berpiagam yang dibubarkan dengan nama lain, atau melalui penerus, entitas terkendali, atau wahana nominee atau perusahaan cangkang untuk menghindari kunci merupakan bentuk perbuatan salah anti-konstitusional. Forum dapat menetapkannya berdasarkan [14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) berdasarkan fakta terverifikasi.
+- **Penghindaran yang disengaja:** Membentuk kembali, menghidupkan kembali, atau menjalankan Pihak Berpiagam yang dibubarkan dengan nama lain, atau melalui penerus, entitas terkendali, atau wahana nominee atau perusahaan cangkang untuk menghindari kunci merupakan bentuk perbuatan salah anti-konstitusional. Forum dapat menetapkannya berdasarkan [BAB EMPAT BELAS: PENETAPAN PELANGGARAN ANTIKONSTITUSIONAL](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) berdasarkan fakta terverifikasi.

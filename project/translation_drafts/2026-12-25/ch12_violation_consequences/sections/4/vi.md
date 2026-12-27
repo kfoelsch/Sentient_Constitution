@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
-<!-- canonical-section-sha256: ca199ee8dabafa7c9ec0f19b004109aee866592ea2f202147fc4026485e3a35c -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
+<!-- canonical-section-sha256: e2334b840932aaa43af226a0f3f4faf8268ffd67d138c8bb678a2e6f8200e52e -->
 <!-- source-title: 4. Lock Design and Enforcement -->
 <!-- source-anchor: #4-lock-design-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. Thiết kế và thực thi hạn chế
 
-*Nói đơn giản, khi cần hạn chế theo [§3.2 Phòng ngừa — Khóa trạng thái chung](#32-prevention--general-standing-locks), mục này giải thích cách thiết kế và thực thi, gồm cách xác định, hiệu chỉnh, giữ cho dễ thấy và có thể xem xét, hạn chế đặc biệt nào là bắt buộc và quy tắc vi phạm đặc biệt nào thay đổi phạm vi hoặc quy trình. Mục này không mở lại việc đo lường của Chương Mười và không cho phép đóng góp bù trừ hạn chế.*
+*Nói đơn giản, khi cần hạn chế theo [§3.2 Phòng ngừa — Khóa trạng thái chung](#32-prevention--general-standing-locks), mục này giải thích cách thiết kế và thực thi, gồm cách xác định, hiệu chỉnh, giữ cho dễ thấy và có thể xem xét, hạn chế đặc biệt nào là bắt buộc và quy tắc vi phạm đặc biệt nào thay đổi phạm vi hoặc quy trình. Mục này không mở lại việc đo lường của Chương Mười (Đánh giá địa vị) và không cho phép đóng góp bù trừ hạn chế.*
 
 Thiết kế hạn chế theo thứ tự sau
 

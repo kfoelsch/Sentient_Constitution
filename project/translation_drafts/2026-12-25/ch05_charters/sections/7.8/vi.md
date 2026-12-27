@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: b2d6fd21f1585f632048f68d00805ada4cc8460f040a92f6089c77c053a587f5 -->
 <!-- source-title: 7.8 Timing and Formation Re-Check -->
 <!-- source-anchor: #78-timing-and-formation-re-check -->

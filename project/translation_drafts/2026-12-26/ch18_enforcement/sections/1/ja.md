@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *平易に言えば、先の章は何が起き、何が続くかを決め、フォーラムの章は紛争の裁定者を定める。本章はその後、全ての命令が誰かによって期限内に執行され、回避されないことを確保する。*
 
-**目的：**第十八章は、地位決定手続、フォーラム審査、認証過程の[拘束力ある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)の執行方法を定め、実際に履行されて初めて執行とみなす。
+**目的：**第十八章（執行）は、地位決定手続、フォーラム審査、認証過程の[拘束力ある命令](definitions/accountability_and_redress.md#defa-s14-binding-order)の執行方法を定め、実際に履行されて初めて執行とみなす。
 
 **役割：**本章の位置。
 
@@ -27,7 +27,7 @@
   - 執行期限と期限徒過の結果。
 - **遵守、限界、特別な振分け：**
   - 執行すべき機関によるものも含む拒否、引き延ばし、不遵守。
-  - 費用、遅延、境界、再編、形式上の身元変更による回避。[第二十章 §5 回避防止条項](core_19.000_non_regression.md#5-anti-evasion-clause)と併読する。
+  - 費用、遅延、境界、再編、形式上の身元変更による回避。[第二十章 §5 回避防止条項](core_20.000_non_regression.md#5-anti-evasion-clause)と併読する。
   - 命令を決定どおりに履行し、それ以上に及ばないための執行の限界。
   - 金銭と押収、暴力の可能性、根本原因評価の特別執行への振分け。
 

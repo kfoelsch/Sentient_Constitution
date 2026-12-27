@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 - **সিদ্ধান্ত কে নেয়:** যাচাইকৃত তথ্যের ভিত্তিতে অধিকার-ক্ষেত্রের মঞ্চ নির্ধারণ করে তালা ওই বাহকের ওপর পড়ে কি না; তালা প্রযোজ্য বলে যে পক্ষ দাবি করে, প্রমাণের ভার তার।
 - **নিজেদের বিবৃতি:** চার্টারভুক্ত পক্ষ নিজেকে নতুন বললে তাতে সিদ্ধান্ত হয় না।
 - **অন্য পরিচালনাকারী পক্ষ:** ভিন্ন পরিচালনাকারী পক্ষের ওপর তালা পড়ে না, যদি না বাস্তবে সেটি বিলুপ্ত পক্ষের সঙ্গে একক পরিচালনা হয়।
-- **ইচ্ছাকৃত ফাঁকি:** lock এড়াতে বিলুপ্ত সনদপ্রাপ্ত পক্ষকে অন্য নামে বা উত্তরসূরি, নিয়ন্ত্রিত সত্তা, nominee- বা shell-held vehicle-এর মাধ্যমে পুনর্গঠন, পুনরুজ্জীবিত বা পরিচালনা করা অসাংবিধানিক অসদাচরণের রূপ। যাচাইকৃত তথ্যে মঞ্চ [14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)-এর অধীনে designation দিতে পারে।
+- **ইচ্ছাকৃত ফাঁকি:** lock এড়াতে বিলুপ্ত সনদপ্রাপ্ত পক্ষকে অন্য নামে বা উত্তরসূরি, নিয়ন্ত্রিত সত্তা, nominee- বা shell-held vehicle-এর মাধ্যমে পুনর্গঠন, পুনরুজ্জীবিত বা পরিচালনা করা অসাংবিধানিক অসদাচরণের রূপ। যাচাইকৃত তথ্যে মঞ্চ [চতুর্দশ অধ্যায়: সংবিধানবিরোধী অসদাচরণ নির্ধারণ](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)-এর অধীনে designation দিতে পারে।

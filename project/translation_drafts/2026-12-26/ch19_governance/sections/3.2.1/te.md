@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: c072eac44a96622c6f3eec545dd61011c5f46a52868762b9795a0dc6ad4be396 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: a539e3bc9b9c44aa6e37ddcabbc37d2345a28e2202d7b9d2dae172971b58d948 -->
 <!-- source-title: 3.2.1 Reach of the Democratic Minimums -->
 <!-- source-anchor: #321-reach-of-the-democratic-minimums -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 [§3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](#323-contested-selection-opposition-protection-and-peaceful-succession) లోని ప్రజాస్వామ్య సంస్థ కనీస తనిఖీలు ప్రతి అధికార ప్రదానానికి, ప్రతి రూపకల్పనకు వర్తిస్తాయి
 
-- ఈ కనీస తనిఖీలు [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (మూడవ అధ్యాయం), పద్ధతి పరిధిలోని ఇతర అధికార ప్రదాన చర్యలకూ వర్తిస్తాయి.
+- ఈ కనీస తనిఖీలు [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (మూడవ అధ్యాయం (మౌలిక నిర్వచనాలు)), పద్ధతి పరిధిలోని ఇతర అధికార ప్రదాన చర్యలకూ వర్తిస్తాయి.
 - కనీస తనిఖీలు **పద్ధతుల పట్ల తటస్థమైనవి**. అవి ఒకే పాలనా రకాన్ని నిర్దేశించవు. ప్రతినిధి, చీటీల ఎంపిక, సమాఖ్య ధ్రువీకరణ, **ఒప్పందం, సమాఖ్య ఒడంబడిక లేదా రాజ్యాంగ చార్టర్** నమూనాలకు, మిశ్రమ నమూనాలకు సమానంగా వర్తిస్తాయి.
 - [*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest) ప్రకారం **అధికరణం XII-A** (*సమావేశం, అసమ్మతి, శాంతియుత నిరసన*) రక్షించే అధికారులపై అసమ్మతి లేదా శాంతియుత నిరసన వల్ల ఎవరూ పాలనలో తమ భాగాన్ని కోల్పోరాదు. అది
     - పాలనా ఓటు హక్కు, పదవికి పోటీ చేయడం, పదవి నిర్వహించడం, వేదికలో సేవ చేయడం లేదా రీకాల్‌లో పాల్గొనే హక్కును తగ్గించరాదు; లేదా

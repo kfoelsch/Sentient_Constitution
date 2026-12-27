@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *쉽게 말해 앞선 장은 무슨 일이 있었고 무엇이 뒤따르는지 결정하며 심판기구 장은 분쟁을 누가 판단하는지 정한다. 이 장은 모든 명령을 누군가 제때 집행하고 회피하지 못하게 한다.*
 
-**목적:** 제18장은 지위 결정 절차, 심판기구 검토 및 인증 과정의 [구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)을 어떻게 집행하는지 정하여 실제로 이행되어야만 이행으로 인정되게 한다.
+**목적:** 제18장(집행)은 지위 결정 절차, 심판기구 검토 및 인증 과정의 [구속력 있는 명령](definitions/accountability_and_redress.md#defa-s14-binding-order)을 어떻게 집행하는지 정하여 실제로 이행되어야만 이행으로 인정되게 한다.
 
 **역할:** 이 장의 위치는 다음과 같다.
 
@@ -27,7 +27,7 @@
   - 집행 기한과 이를 놓쳤을 때의 결과.
 - **준수, 한계 및 특별 회부:**
   - 집행할 기관을 포함한 거부, 지연 및 미준수;
-  - 비용, 지연, 경계, 구조조정 또는 형식적 정체성 변경을 통한 회피. [제20장 §5 회피 방지 조항](core_19.000_non_regression.md#5-anti-evasion-clause)과 함께 읽는다;
+  - 비용, 지연, 경계, 구조조정 또는 형식적 정체성 변경을 통한 회피. [제20장 §5 회피 방지 조항](core_20.000_non_regression.md#5-anti-evasion-clause)과 함께 읽는다;
   - 명령을 결정대로만 이행하도록 하는 집행 자체의 한계; 그리고
   - 금전과 압류, 잠재적 폭력 및 근본 원인 평가를 특별 집행에 회부하는 일.
 

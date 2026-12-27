@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: 1cc3b263294efa3ce3a5786a1e0ef7cb87d27a1fedac766bad62b14ad466744b -->
 <!-- source-title: 3.1.2 Sortition Integrity and Anti-Capture Use -->
 <!-- source-anchor: #312-sortition-integrity-and-anti-capture-use -->

@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
 <!-- canonical-section-sha256: 3dcbed627560e7346d742348d64f51e1563f06de9de6d66ac2f71cb4288bf7aa -->
 <!-- source-title: 4.3 Separation, Public Offices, and Service -->
 <!-- source-anchor: #43-separation-public-offices-and-service -->

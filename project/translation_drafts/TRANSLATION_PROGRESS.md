@@ -13,14 +13,14 @@ evidence and remaining work. Drafts retain source hashes and locale labels.
 At most two English source files may be active across all agents. Release a
 slot after recording the completed scope and gaps. AI-assisted drafts remain
 unreviewed until independent fluent review is recorded through the established
-process. Subcore 9-A is fully drafted in [the institution class batch](2026-12-25/ch09a_institution_class/README.md). Subcore 9-B is fully drafted in [the institutional evaluation batch](2026-12-25/ch09b_institutional_evaluation/README.md). Subcore 9-C is fully drafted in [the forum seats batch](2026-12-25/ch09c_seats_sequence_readiness/README.md). Subcore 9-D is fully drafted in [the forum process batch](2026-12-25/ch09d_forum_process_outcomes/README.md). Subcores 9-E and 9-F remain pending. Chapter Ten overview is fully drafted in [the standing assessment batch](2026-12-25/ch10_standing_assessment/README.md). Subcore 10-A is fully drafted in [the standing record fields batch](2026-12-25/ch10a_standing_record_fields/README.md). Subcore 10-C is fully drafted in [the route and constitutional inputs batch](2026-12-25/ch10c_route_and_constitutional_inputs/README.md). Subcore 10-E is fully drafted in [the integration record batch](2026-12-25/ch10e_integration_record_processing_order/README.md). Subcore 10-F is fully drafted in [the standing integration batch](2026-12-25/ch10f_standing_integration/README.md). Subcore 10-B is fully drafted in [the standing records batch](2026-12-25/ch10b_standing_records/README.md). Subcore 10-D is fully drafted in [the standing measurement batch](2026-12-25/ch10d_standing_measurement/README.md). Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian
+process. Subcore 9-A is partially drafted in [the institution class batch](2026-12-25/ch09a_institution_class/README.md). Subcore 9-B is partially drafted in [the institutional evaluation batch](2026-12-25/ch09b_institutional_evaluation/README.md). Subcore 9-C is partially drafted in [the forum seats batch](2026-12-25/ch09c_seats_sequence_readiness/README.md). Subcore 9-D is partially drafted in [the forum process batch](2026-12-25/ch09d_forum_process_outcomes/README.md). Subcores 9-E and 9-F remain pending. Chapter Ten overview is partially drafted in [the standing assessment batch](2026-12-25/ch10_standing_assessment/README.md). Subcore 10-A is partially drafted in [the standing record fields batch](2026-12-25/ch10a_standing_record_fields/README.md). Subcore 10-C is partially drafted in [the route and constitutional inputs batch](2026-12-25/ch10c_route_and_constitutional_inputs/README.md). Subcore 10-E is partially drafted in [the integration record batch](2026-12-25/ch10e_integration_record_processing_order/README.md). Subcore 10-F is partially drafted in [the standing integration batch](2026-12-25/ch10f_standing_integration/README.md). Subcore 10-B is partially drafted in [the standing records batch](2026-12-25/ch10b_standing_records/README.md). Subcore 10-D is partially drafted in [the standing measurement batch](2026-12-25/ch10d_standing_measurement/README.md). Chapter Nine draft passes are tracked in [the current institutional alignment batch](2026-12-25/ch09_institutional_alignment/README.md). Chapter Eight draft passes are tracked in [the current system alignment batch](2026-12-25/ch08_system_alignment/README.md). Chapter Seven draft passes are tracked in [the current independent bodies batch](2026-12-25/ch07_independent_bodies/README.md). Chapter Six draft passes are tracked in [the current independence batch](2026-12-25/ch06_independence/README.md). Chapter Five draft passes are tracked in [the current charter batch](2026-12-25/ch05_charters/README.md). Chapter Three draft passes resumed on 2026-12-15 after the custodian 48 headings match current text. Earlier changed headings need review.
 asked to continue with subagents. Drafts remain unreviewed and unpublished.
 
 Chapter Eleven contribution consequences is fully drafted in [Chapter Eleven contribution consequences](2026-12-25/ch11_contribution_consequences/README.md).
 
 Subcore 11-A recency and competency clearance is fully drafted in [Subcore 11-A recency and competency clearance](2026-12-25/ch11a_recency_competency_clearance/README.md).
 
-Chapter Twelve violation consequences is fully drafted in [Chapter Twelve violation consequences](2026-12-25/ch12_violation_consequences/README.md).
+Chapter Twelve violation consequences is partially drafted in [Chapter Twelve violation consequences](2026-12-25/ch12_violation_consequences/README.md). 40 headings match current text. Earlier changed headings need review.
 
 Subcore 12-A special locks is fully drafted in [Subcore 12-A special locks](2026-12-25/ch12a_special_locks/README.md).
 
@@ -44,9 +44,9 @@ Chapter Twenty-Three incorporation is partially drafted in [Chapter Twenty-Three
 
 Chapter Twenty-Two expansion and supremacy is partially drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished. 10 headings match current text. Earlier changed headings need review.
 
-Chapter Twenty-One amendment and ratification is partially drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). 26 headings match current text. Earlier changed headings need review.
+Chapter Twenty-One amendment and ratification is partially drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). 27 headings match current text. Earlier changed headings need review.
 
-Chapter Twenty non-regression is fully drafted in [Chapter Twenty non-regression](2026-12-26/ch20_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
+Chapter Twenty non-regression is partially drafted in [Chapter Twenty non-regression](2026-12-26/ch20_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source. 3 headings match current text. Earlier changed headings need review.
 
 Subcore 20-G public function handover is fully drafted in [Subcore 20-G public function handover](2026-12-26/ch20g_public_function_handover/README.md). Drafts remain unreviewed and unpublished.
 
@@ -62,9 +62,9 @@ Subcore 20-B selection funding is fully drafted in [Subcore 20-B selection fundi
 
 Subcore 20-A governance disclosure is fully drafted in [Subcore 20-A governance disclosure](2026-12-26/ch20a_governance_disclosure/README.md). Drafts remain unreviewed and unpublished.
 
-Chapter Twenty governance is fully drafted in [Chapter Twenty governance](2026-12-26/ch20_governance/README.md). Drafts remain unreviewed and unpublished.
+Chapter Nineteen governance is partially drafted in [Chapter Nineteen governance](2026-12-26/ch19_governance/README.md). 22 headings match current text. Earlier changed headings need review.
 
-Chapter Nineteen enforcement is fully drafted in [Chapter Nineteen enforcement](2026-12-26/ch19_enforcement/README.md). Drafts remain unreviewed and unpublished.
+Chapter Eighteen enforcement is partially drafted in [Chapter Eighteen enforcement](2026-12-26/ch18_enforcement/README.md). 6 headings match current text. Earlier changed headings need review.
 
 Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](2026-12-26/ch18_assemblies/README.md). Section 12 was refreshed in all 19 languages against the current revision, including signal routing and research requests. Drafts remain unreviewed and unpublished.
 
@@ -707,11 +707,11 @@ Subcore 7-H public tax office is partially drafted in [Subcore 7-H public tax of
 
 Subcore 7-N public compensation office is partially drafted in [Subcore 7-N public compensation office](2026-12-27/ch07n_public_compensation_office/README.md). Sections 5.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P public infrastructure office](2026-12-27/ch07p_public_infrastructure_office/README.md). Sections 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P public infrastructure office](2026-12-27/ch07p_public_infrastructure_office/README.md). Headings 5.1, 2, 4 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 7-Y public health office is partially drafted in [Subcore 7-Y public health office](2026-12-27/ch07y_public_health_office/README.md). Sections 3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Sections 6 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Headings 6, 2, 4, 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 2-A process monitoring and statistical process control is partially drafted in [Subcore 2-A process monitoring and statistical process control](2026-12-27/ch02a_process_monitoring_statistical_process_control/README.md). Sections 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
@@ -739,6 +739,8 @@ Subcore 7-R public contracting office is partially drafted in [Subcore 7-R publi
 
 Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assemblies](2026-12-26/ch17_assemblies/README.md). 18 headings match current text. Earlier changed headings need review.
 
-Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](definitions/agency_consent_and_anti_coercion/es.md) and [Stakeholder Status and Weight](definitions/stakeholder_status_and_weight/es.md). Compared the English entries with the signed baseline and corrected citation targets and numbering. Both drafts await independent review. Other languages remain pending.
+Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](definitions/agency_consent_and_anti_coercion/es.md) and [Stakeholder Status and Weight](definitions/stakeholder_status_and_weight/es.md). Compared the English entries with the signed baseline and corrected citation targets and numbering. The remaining 18 locales were added from the same signed baseline. All drafts await independent review.
 
-Subcore 17-B public spending and the economic cycle is partially drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). Sections 3.1, 3.2 and 4.2 have unreviewed drafts in all 19 languages.
+Subcore 17-B public spending and the economic cycle is fully drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). 31 of 31 headings have unreviewed drafts in all 19 languages.
+
+Def.A-S2 and its separate member definitions Def.A-S2.1 and Def.A-S2.2 have [protected-reporting drafts](definitions/protected_reporting/) in all 19 languages. The drafts match the signed English baseline and await independent review.

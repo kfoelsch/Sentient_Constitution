@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 - **判断者：**検証済み事実に基づき、管轄フォーラムがロックの適用が当該手段に及ぶかを決定する。適用を主張する当事者が立証責任を負う。
 - **主体自身の声明：**新しい主体であるという憲章主体自身の声明だけでは決まらない。
 - **他の運営主体：**解散主体と実際に一体の運営でない限り、別の運営主体にロックは及ばない。
-- **故意の回避：**ロックを回避するために、解散した憲章主体を別名で、または後継、支配下の事業体、ノミニーもしくはシェル保有の事業体を通じて再形成、再始動、運営することは、反憲法的不正行為に当たる。フォーラムは検証済みの事実に基づき[14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)に従って指定できる。
+- **故意の回避：**ロックを回避するために、解散した憲章主体を別名で、または後継、支配下の事業体、ノミニーもしくはシェル保有の事業体を通じて再形成、再始動、運営することは、反憲法的不正行為に当たる。フォーラムは検証済みの事実に基づき[第14章：反憲法的不正行為の指定](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)に従って指定できる。

@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
-<!-- canonical-section-sha256: ca199ee8dabafa7c9ec0f19b004109aee866592ea2f202147fc4026485e3a35c -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
+<!-- canonical-section-sha256: e2334b840932aaa43af226a0f3f4faf8268ffd67d138c8bb678a2e6f8200e52e -->
 <!-- source-title: 4. Lock Design and Enforcement -->
 <!-- source-anchor: #4-lock-design-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. Diseño y aplicación de bloqueos
 
-*En términos sencillos: cuando se necesita un bloqueo según [§3.2 Prevención — Bloqueos Generales de Estado](#32-prevention--general-standing-locks), esta sección indica cómo diseñarlo y aplicarlo: cómo especificarlo, calibrarlo, mantenerlo visible y revisable, qué bloqueos especiales son obligatorios y qué reglas especiales de infracción cambian el alcance o proceso. No reabre la medición del Capítulo Diez ni permite que la contribución compense un bloqueo.*
+*En términos sencillos: cuando se necesita un bloqueo según [§3.2 Prevención — Bloqueos Generales de Estado](#32-prevention--general-standing-locks), esta sección indica cómo diseñarlo y aplicarlo: cómo especificarlo, calibrarlo, mantenerlo visible y revisable, qué bloqueos especiales son obligatorios y qué reglas especiales de infracción cambian el alcance o proceso. No reabre la medición del Capítulo Diez (Evaluación de la posición) ni permite que la contribución compense un bloqueo.*
 
 Diseñe un bloqueo en este orden:
 

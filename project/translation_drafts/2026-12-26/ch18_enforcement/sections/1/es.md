@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 *En términos sencillos: los capítulos anteriores deciden qué ocurrió y qué sigue, y el capítulo sobre foros dice quién resuelve las disputas. Este capítulo trata de lo que viene después: asegurar que alguien ejecute cada orden vinculante a tiempo y que no pueda eludirse.*
 
-**Propósito:** el Capítulo Dieciocho establece cómo se ejecutan las [órdenes vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) del proceso de determinación de situación, la revisión de foros y la certificación, de modo que una orden solo cuente cuando se cumpla de hecho.
+**Propósito:** el Capítulo Dieciocho (Ejecución) establece cómo se ejecutan las [órdenes vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) del proceso de determinación de situación, la revisión de foros y la certificación, de modo que una orden solo cuente cuando se cumpla de hecho.
 
 **Función:** lugar de este capítulo:
 
@@ -28,7 +28,7 @@
   - plazos de ejecución y consecuencias de incumplirlos.
 - **Cumplimiento, límites y remisión especial:**
   - negativa, dilación e incumplimiento, incluso por la institución encargada de ejecutar la orden;
-  - evasión mediante costos, demoras, fronteras, reestructuración o cambios de identidad formal, junto con [Capítulo Veinte §5 Cláusula antievasión](core_19.000_non_regression.md#5-anti-evasion-clause);
+  - evasión mediante costos, demoras, fronteras, reestructuración o cambios de identidad formal, junto con [Capítulo Veinte §5 Cláusula antievasión](core_20.000_non_regression.md#5-anti-evasion-clause);
   - límites a la ejecución misma, para cumplir la orden tal como se decidió y sin excederla; y
   - remisión a ejecución especial por dinero y decomiso, posible violencia y evaluación de causas de fondo.
 

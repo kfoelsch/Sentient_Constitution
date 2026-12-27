@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: 53472b2a79a3761ec9cfc7ae5c6d46fd110997586cef450539d89cd6a2ffc17d -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: cf945e4ba99742878d5eef9b6f6a117b2b0e5e5b08633b352f168d30f0072df5 -->
 <!-- source-title: 2. Why the Constitutional Contract Exists -->
 <!-- source-anchor: #2-why-the-constitutional-contract-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本章が仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：統治権力は有感者のために用い、その上に君臨するために用いない。
     - [継続性](core_00.000_preamble.md#continuity)：正当な統治は世代を越えて共有システムを安定させる。
-- 第二章の原則：
+- 第二章 (価値と原則)の原則：
   - [§2.1 交渉不能な原則上の制約：安全と真実](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth)；
   - [§16.1 共通管理責任基準](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard)；
   - [§17 管理責任の規律に基づく統治](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline)；

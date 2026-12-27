@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
 - 하위 절: [§3.1](#31-mechanism-families-auditability-and-pluralism)(*기제 유형, 감사 가능성 및 다원주의*); [§3.2](#32-eligibility-contested-selection-and-democratic-minimums)(*자격, 경합 선출 및 민주적 최저 기준*); [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails)(*소환 유형 경로와 임기 중 이전 안전장치*).
 - 하위: 무결성, 전략, 투표 및 역할 의무는 다음에 따른다.
   - [§§4–7](#4-ethical-culture-and-integrity-federated-scale); 채택과 비준은 다음에 따른다.
-  - [제21장](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)(21.000). 제4장의 정당성, 참여 및 이의 제기 가능성, 특히 다음을 참조한다.
+  - [제21장](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)(21.000). 제4장 (기본권)의 정당성, 참여 및 이의 제기 가능성, 특히 다음을 참조한다.
   - [제 XIV-A조 이해관계자 시스템 참여와 대표](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation),
   - [제 XIV-B조 가중 참여와 형식적 참여 방지 제약](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints),
   - [제 XXVIII조 지위와 참여 상태](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) 및 아래 운영 본문에 명시된 표현, 집회, 절차적 공정성 조항.

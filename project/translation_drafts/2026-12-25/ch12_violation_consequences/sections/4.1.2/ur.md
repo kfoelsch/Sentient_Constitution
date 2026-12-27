@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 00555f254cedddc771d4eaaaffd68f481868ecb53586991781c6f49862ace6d8 -->
 <!-- source-title: 4.1.2 What a Lock Attaches To -->
 <!-- source-anchor: #412-what-a-lock-attaches-to -->

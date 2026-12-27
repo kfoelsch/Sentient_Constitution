@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 9b30cd33369a682b729d266043cdefa1c628d88a792e5ade6d7a1ca792ecee11 -->
 <!-- source-title: 4.5.3 Institutional Authority Standing Lock -->
 <!-- source-anchor: #453-institutional-authority-standing-lock -->

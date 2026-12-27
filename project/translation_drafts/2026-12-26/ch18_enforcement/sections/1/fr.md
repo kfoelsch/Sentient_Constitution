@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 *En termes simples : les chapitres précédents décident de ce qui s’est passé et de ses suites, et le chapitre sur les forums indique qui tranche les différends. Ce chapitre concerne la suite : faire en sorte que chaque ordre soit exécuté à temps par quelqu’un et ne puisse être éludé.*
 
-**But :** le chapitre Dix-Huit indique comment sont exécutés les [ordres contraignants](definitions/accountability_and_redress.md#defa-s14-binding-order) issus du processus de détermination du statut, du réexamen des forums et de la certification, afin qu’un ordre ne compte que lorsqu’il a été effectivement exécuté.
+**But :** le chapitre Dix-Huit (Exécution) indique comment sont exécutés les [ordres contraignants](definitions/accountability_and_redress.md#defa-s14-binding-order) issus du processus de détermination du statut, du réexamen des forums et de la certification, afin qu’un ordre ne compte que lorsqu’il a été effectivement exécuté.
 
 **Rôle :** place de ce chapitre :
 
@@ -28,7 +28,7 @@
   - les délais d’exécution et les conséquences de leur dépassement.
 - **Conformité, limites et renvoi spécial :**
   - refus, temporisation et non-conformité, y compris de l’institution chargée d’exécuter l’ordre ;
-  - contournement par le coût, le retard, les frontières, la restructuration ou un changement d’identité formelle, à lire avec [Chapitre Vingt §5 Clause anticontournement](core_19.000_non_regression.md#5-anti-evasion-clause) ;
+  - contournement par le coût, le retard, les frontières, la restructuration ou un changement d’identité formelle, à lire avec [Chapitre Vingt §5 Clause anticontournement](core_20.000_non_regression.md#5-anti-evasion-clause) ;
   - les limites de l’exécution elle-même, afin de respecter l’ordre sans le dépasser ; et
   - le renvoi à l’exécution spéciale pour les fonds et saisies, la violence possible et l’évaluation des causes profondes.
 

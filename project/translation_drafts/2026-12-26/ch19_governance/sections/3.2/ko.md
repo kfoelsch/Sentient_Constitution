@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: 51aa3b8b7f966d5d51122631650bfee368889eeb3307295b8b426f1e05980faf -->
 <!-- source-title: 3.2 Eligibility, Contested Selection, and Democratic Minimums -->
 <!-- source-anchor: #32-eligibility-contested-selection-and-democratic-minimums -->

@@ -146,15 +146,26 @@ Replacing a mechanism, office, or body is not a weakening where the protection i
 
 *In plain terms: a change that fixes a real error in a protection, and keeps its core, is a correction and not a weakening.*
 
-A change that narrows a Chapter Four (*Foundational Rights*) protection is not a weakening where the **Constitutional Forum** finds it to be a correction. The forum may make that finding only where its published determination finds all of the following:
+A change that narrows a Chapter Four (*Foundational Rights*) protection is not a weakening where the **Constitutional Forum** finds it to be a correction. The forum may make that finding only where its published determination finds all of the conditions in the subsections below.
 
-- **Error and review:**
-  - **Error shown:** The protection as written defeats its own purpose, either by harming the class it protects or by conflicting with another Rights Floor in the same case. The error is shown by recorded effects and not by argument alone;
-  - **Independent review:** The error was reviewed under [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) by reviewers independent of the proposers;
-- **Limits on the change:**
-  - **Narrowest change:** No narrower change would remove the error;
-  - **Core kept:** The change keeps the core of the protection, takes no class below the minimum, and neither removes the protection nor reverses its direction; and
-  - **Minority not worse off:** The change passes the trade-off rule in §3 (*Trade-Offs Between Classes*), so the [Minority](definitions/community_and_fairness.md#defp-i7-minority) is not made worse off.
+<a id="61-error-and-independent-review"></a>
+
+#### 6.1 Error and Independent Review
+
+The error must be demonstrated from recorded effects and verified independently:
+
+- **Error shown:** The protection as written defeats its own purpose, either by harming the class it protects or by conflicting with another Rights Floor in the same case. The error is shown by recorded effects and not by argument alone; and
+- **Independent review:** The error was reviewed under [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny) by reviewers independent of the proposers.
+
+<a id="62-limits-on-the-change"></a>
+
+#### 6.2 Limits on the Change
+
+Even where an error is shown, the correction must stay narrow, preserve the core protection, and protect the minority:
+
+- **Narrowest change:** No narrower change would remove the error;
+- **Core kept:** The change keeps the core of the protection, takes no class below the minimum, and neither removes the protection nor reverses its direction; and
+- **Minority not worse off:** The change passes the trade-off rule in §3 (*Trade-Offs Between Classes*), so the [Minority](definitions/community_and_fairness.md#defp-i7-minority) is not made worse off.
 
 A change that is not found to be a correction is judged as any other change. A proposer's label of a change as a correction is an input to the determination, not the determination.
 
@@ -195,7 +206,13 @@ While it is in doubt whether a change is valid, [Chapter Twenty Non-Regression](
 
 *In plain terms: Chapter Twenty (Non-Regression) does not sort offenses, score standing, or set sanctions. Numeric standing measurement belongs to the unified scale in Subcore 10-D §8 Unified Proportional LEQU Scale, and Chapter Fourteen (Anti-Constitutional Misconduct Designation) only adds the corresponding anti-constitutional-misconduct designation to qualifying Violation Axis slots 7–9.*
 
-Under [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation), Chapter Twenty (*Non-Regression*) and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, including:
+Under [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation), Chapter Twenty (*Non-Regression*) and this file must not absorb, restate, or relocate obligations owned by another constitutional owner layer, as set out in the subsections below.
+
+<a id="81-obligations-owned-elsewhere"></a>
+
+#### 8.1 Obligations Owned Elsewhere
+
+Classification, sanctions, standing measurement, adjudicative workflow, and procedural amendment validity remain in their canonical owner chapters:
 
 - **Classification and sanctions:**
   - **Final offense classification:**
@@ -206,6 +223,10 @@ Under [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.
   - **Standing measurement:** Chapter Ten (*Standing Assessment*);
   - **Adjudicative workflow:** Chapter Fifteen (*Standards, Routing, and Forum Cases*); and
   - **Procedural amendment validity:** Chapter Twenty-One (*Amendment and Ratification*).
+
+<a id="82-non-canonical-heuristics-and-layer-boundaries"></a>
+
+#### 8.2 Non-Canonical Heuristics and Layer Boundaries
 
 Slot-flavored or classification-flavored language in Chapter Twenty (*Non-Regression*), in this file, or in **Chapter Twenty-One** (*Amendment and Ratification*) operates only as a **trigger or referral heuristic** for routing to canonical owners and is **non-canonical** for final offense classification.
 

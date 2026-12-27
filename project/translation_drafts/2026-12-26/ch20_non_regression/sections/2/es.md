@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 6b07d3c9a67c429a67d90cb433549bb4757c8d042ed6ed603e74333e47640da8 -->
-<!-- canonical-section-sha256: 4a0d679b2d62397a75605efc913bbd8e44f793fc5cf117ae3f795ba9b6ecb81c -->
+<!-- source-file-sha256: 39b1e45177db5b4f9df86e723eb5aece3aea8100c41f092e06eb5956c1a887aa -->
+<!-- canonical-section-sha256: 413b44b84bb0ed51f0910ea4c8ce57811950c84bc6517a2849eabf504a6f065a -->
 <!-- source-title: 2. Why Non-Regression Exists -->
 <!-- source-anchor: #2-why-non-regression-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *En términos sencillos: una protección que puede retirarse en silencio no es una protección. Este capítulo impide que un cambio debilite las garantías de la Constitución.*
 
-Las protecciones suelen perderse por pequeños pasos: una definición más estrecha, un procedimiento nuevo, una medida temporal o una etiqueta de emergencia que nunca termina. Este capítulo invalida todo cambio que debilite las protecciones de las que depende la Constitución, cualquiera que sea su forma. Toda reforma debe superar esta prueba sustantiva antes de llegar a las pruebas procesales del Capítulo Veintiuno.
+Las protecciones suelen perderse por pequeños pasos: una definición más estrecha, un procedimiento nuevo, una medida temporal o una etiqueta de emergencia que nunca termina. Este capítulo invalida todo cambio que debilite las protecciones de las que depende la Constitución, cualquiera que sea su forma. Toda reforma debe superar esta prueba sustantiva antes de llegar a las pruebas procesales del Capítulo Veintiuno (Enmienda y ratificación).
 
 **Fundamento:**
 
@@ -21,7 +21,7 @@ Las protecciones suelen perderse por pequeños pasos: una definición más estre
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): las protecciones necesarias para los seres sintientes no pueden retirarse en silencio;
     - [Continuidad](core_00.000_preamble.md#continuity): las garantías se mantienen a través del tiempo y los cambios de poder;
-- Principios del Capítulo Dos:
+- Principios del Capítulo Dos (Valores y principios):
   - [§2.1 Restricciones de principios no negociables: seguridad y verdad](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§13 Prohibición de anulación absoluta](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§16.5 Deber de resistir](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);

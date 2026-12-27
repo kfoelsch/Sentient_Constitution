@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 6b07d3c9a67c429a67d90cb433549bb4757c8d042ed6ed603e74333e47640da8 -->
+<!-- source-file-sha256: 39b1e45177db5b4f9df86e723eb5aece3aea8100c41f092e06eb5956c1a887aa -->
 <!-- canonical-section-sha256: 1c7ae33835d37e964431b864cd1a9b4cfaf4198df8a6f7e6b3a845c737545589 -->
 <!-- source-title: 6. Protective Steps While a Change Is in Doubt -->
 <!-- source-anchor: #6-protective-steps-while-a-change-is-in-doubt -->

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
-<!-- canonical-section-sha256: ca199ee8dabafa7c9ec0f19b004109aee866592ea2f202147fc4026485e3a35c -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
+<!-- canonical-section-sha256: e2334b840932aaa43af226a0f3f4faf8268ffd67d138c8bb678a2e6f8200e52e -->
 <!-- source-title: 4. Lock Design and Enforcement -->
 <!-- source-anchor: #4-lock-design-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. 제한 설계와 집행
 
-*쉽게 말해 [§3.2 예방 — 일반 상시 제한](#32-prevention--general-standing-locks)에 따라 제한이 필요해지면 이 절은 그 설계와 집행을 정한다. 제한의 명시, 조정, 가시성과 검토, 의무적 특별 제한, 범위나 절차를 바꾸는 특별 위반 규칙을 다룬다. 제10장의 측정을 다시 열거나 기여로 제한을 상계하지 않는다.*
+*쉽게 말해 [§3.2 예방 — 일반 상시 제한](#32-prevention--general-standing-locks)에 따라 제한이 필요해지면 이 절은 그 설계와 집행을 정한다. 제한의 명시, 조정, 가시성과 검토, 의무적 특별 제한, 범위나 절차를 바꾸는 특별 위반 규칙을 다룬다. 제10장(지위 평가)의 측정을 다시 열거나 기여로 제한을 상계하지 않는다.*
 
 다음 순서로 제한을 설계한다.
 

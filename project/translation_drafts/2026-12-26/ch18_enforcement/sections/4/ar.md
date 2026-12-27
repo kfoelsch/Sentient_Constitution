@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
 <!-- canonical-section-sha256: d6afe994d739dffd50906240794317d2ff9e68a666dcf7303789915a15c90b68 -->
 <!-- source-title: 4. Who Carries Out Binding Orders -->
 <!-- source-anchor: #4-who-carries-out-binding-orders -->

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: a771b831f4d71e2e0a3067deaed971159a6f1dc576faebf544d88c9dc367406c -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 60c6f5fbaa33db39c6bbba34eff1d5a555691c216633e8d60aec3ba04d5ebaf8 -->
 <!-- source-title: 12.2 Adoption Document -->
 <!-- source-anchor: #122-adoption-document -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - 上流は[§12.1](#121-deliberate-adoption) 意図的な採択の要件。
 - 下流は[第7節](#7-procedural-test-3--authority-chain-and-custody-validity) 文書内容に対する手続審査3の連鎖確認。
-- 併読は[README.md](README.md)と[第3章 *コーパス*](definitions/corpus_and_authority.md#defi13-corpus)（正式なコーパスと版識別子の要件）。
+- 併読は[README.md](README.md)と[第3章（基本定義） *コーパス*](definitions/corpus_and_authority.md#defi13-corpus)（正式なコーパスと版識別子の要件）。
 </details>
 
 <br>

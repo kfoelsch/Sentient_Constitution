@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: e37e1a83ae20361cdf65a620c4c31cbcb36984159ce93395805b9e722f7a20a7 -->
 <!-- source-title: 6.2 Records, Gates, and Method Neutrality -->
 <!-- source-anchor: #62-records-gates-and-method-neutrality -->
