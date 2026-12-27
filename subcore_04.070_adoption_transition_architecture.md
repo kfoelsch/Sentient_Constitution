@@ -781,4 +781,4 @@ Similar cases get similar safeguards, and each case makes the next one easier to
 
 **Previous file:** [subcore_04.060_integrity_triggers_enforcement.md](subcore_04.060_integrity_triggers_enforcement.md)
 
-**Next file:** [core_05.000_charters.md](core_05.000_charters.md)
+**Next file:** [subcore_04.080_securing_essentials.md](subcore_04.080_securing_essentials.md)

@@ -61,7 +61,7 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no pay by results;
-- payments that keep sentients at the survival floor, the protected funding floors, and the emergency capacity reserves are paid before other spending;
+- payments that keep sentients at the survival floor, essential treatment, basic education, the protected funding floors, and the emergency capacity reserves are paid before other spending;
 - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
 - the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
 - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
@@ -206,7 +206,7 @@ The office publishes these, each with its method and how sure it is:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
+- Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
 - Read with: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 
 </details>
@@ -217,8 +217,8 @@ The office publishes these, each with its method and how sure it is:
 
 The office pays revenue into the governing authority's accounts under the enacted budget. Where revenue falls short of what the budget commits, it pays in this order:
 
-1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
-2. **Protected floors:** the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
+1. **Survival and essential treatment:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and payments for the essential treatment that [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) guarantees. <!-- structure-density: keep -->
+2. **Protected floors and basic education:** payments that keep basic education under [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) open and free to every learner, the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
 3. **Emergency capacity:** these three commitments:
    - the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum;
    - the reserves of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and

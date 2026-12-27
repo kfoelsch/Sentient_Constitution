@@ -229,10 +229,13 @@ The office helps sentients keep the home they have, on these terms:
 
 The office funds homes that others build, buy, repair, or run, on these terms:
 
-- **What it funds:** new homes, repair of empty ones, and purchase of affordable homes that would otherwise be lost, wherever its housing report shows the need is greatest.
-- **Affordable for the long run:** a home built or bought with this money stays affordable, by the published measure, for as long as it is used as a home. The duty passes to each later owner.
-- **Mixed and connected:** it does not concentrate poor households in one place, or fund homes cut off from work, care, learning, and transport.
-- **Open buying:** providers are chosen in the open under §8 (*Working with Other Bodies*), and publicly funded homes meet the published standards for safe, healthy, accessible homes.
+- **The homes:**
+  - **What it funds:** new homes, repair of empty ones, and purchase of affordable homes that would otherwise be lost, wherever its housing report shows the need is greatest.
+  - **Affordable for the long run:** a home built or bought with this money stays affordable, by the published measure, for as long as it is used as a home. The duty passes to each later owner.
+  - **Mixed and connected:** it does not concentrate poor households in one place, or fund homes cut off from work, care, learning, and transport.
+- **How they are supplied:**
+  - **Open buying:** providers are chosen in the open under §8 (*Working with Other Bodies*), and publicly funded homes meet the published standards for safe, healthy, accessible homes.
+  - **By the supply ladder:** it measures supply, chooses how far to step in, and lists the building, repair, and other work it needs under [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials).
 
 <a id="6-the-healthy-homes-program"></a>
 ### 6. The Healthy Homes Program
@@ -488,10 +491,10 @@ These four offices help keep homes safe and healthy:
 <a id="82-building-buying-figures-and-emergencies"></a>
 #### 8.2 Building, Buying, Figures, and Emergencies
 
-These bodies help it build, buy, measure, and respond:
+These bodies help it build, buy, plan, measure, and respond:
 
 - **Contracting:** [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office) runs its bidding, sets up its standing contracts under [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts), and keeps the record of how well each contractor performed;
-- **Infrastructure:** [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) plans public works so that new homes have water, power, and transport, and does not plan new ones for homes where a place is not viable;
+- **Infrastructure and other essentials:** [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) plans public works so that new homes have water, power, and transport, and does not plan new ones for homes where a place is not viable, and [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) joins a shared plan where a place lacks homes along with food, treatment, or school places;
 - **Figures:** [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) publishes housing statistics from the office's data; and
 - **Emergencies:** when many sentients are displaced, the office offers its funded homes and its list of empty ones to those who lead the response under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies).
 

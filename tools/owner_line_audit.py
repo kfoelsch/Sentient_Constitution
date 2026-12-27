@@ -47,7 +47,7 @@ Placement is never grandfathered (``core_*.md`` and ``subcore_*.md``)
     chapter" used for a subcore.
 
 Institution files (``subcore_07.*.md``)
-    The Chapter Seven Independent Bodies (Subcores 7-A to 7-AL) are never
+    The Chapter Seven Independent Bodies (Subcores 7-A to 7-AM) are never
     grandfathered by the baseline: every OWNER-OPENING-01 finding in them
     fails the gate.
 
@@ -269,7 +269,7 @@ def check_core(rel: str, text: str, subcore_id: str | None = None) -> list[str]:
 
 
 # The institution files (the Chapter Seven Independent Bodies, Subcores 7-A
-# to 7-AL) are never grandfathered: their owner line must sit at the opening,
+# to 7-AM) are never grandfathered: their owner line must sit at the opening,
 # after the Corpus placement widget and before section 1 (OWNER-OPENING-01).
 INSTITUTION_RE = re.compile(r"^subcore_07\.\d{3}_")
 

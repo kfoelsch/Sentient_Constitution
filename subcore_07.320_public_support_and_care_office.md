@@ -157,6 +157,8 @@ The office delivers the statutory survival and economic floor on these terms:
 
 The office compares statutory floor levels against actual local costs of food, utilities, and basic necessities published by the [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), and publishes an annual Adequacy Gap Report whenever any category falls behind real costs.
 
+Where sentients have the money but find nothing to buy, the office tells the one that answers for that essential under [Subcore 4-H §3 The Essentials and Who Answers for Them](subcore_04.080_securing_essentials.md#3-the-essentials-and-who-answers-for-them).
+
 <a id="5-care-labor-respite-and-dependent-support"></a>
 ### 5. Care Labor, Respite, and Dependent Support
 

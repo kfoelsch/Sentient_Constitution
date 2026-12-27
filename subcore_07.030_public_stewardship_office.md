@@ -624,6 +624,7 @@ A dedicated prize reserve keeps multi-cycle targets credible and ensures winning
 
 Incentive programs remain method-neutral and time-bounded:
 
+- **Needed work first:** where a priority matches an entry on a needed-work list under [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list), the incentive is offered through that list, so that no work is paid for twice;
 - **Outcomes, not favorites:** each incentive pays for a measured result and is open to any sentient, institution, or system that can deliver it, whatever method it uses;
 - **End dates:** each incentive program states its target, its budget, and an end date no later than the end of its **incentive program term**, which is ten years from when it opens, and is evaluated in public before any renewal.
 

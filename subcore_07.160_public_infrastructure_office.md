@@ -247,10 +247,11 @@ For economic data, audit verification, fiscal headroom, and project evaluation, 
 
 #### 7.2 Contracting, Housing, and Standards
 
-For procurement, residential viability, and engineering benchmarks, the office coordinates with:
+For procurement, residential viability, supply needs, and engineering benchmarks, the office coordinates with:
 
 - **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). Repeated and urgent work may use [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
 - **The Public Housing Office:** the office plans water, power, and transport works with the housing needs that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) publishes in view. It plans no new works for homes where a ruling under [Subcore 7-Z §7.2 Ruling on Long-Term Viability](subcore_07.260_public_housing_office.md#72-ruling-on-long-term-viability) finds the place not viable.
+- **The Public Essentials Supply Office:** [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) shows which places lack water, power, or connection, and the office brings those needs to the assemblies that rank its pipeline.
 - **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
 <a id="8-records-audit-and-challenge"></a>
