@@ -645,6 +645,624 @@
           "draft_sha256": "92c478c815b1d13f38f9f44a506245a7b4cbc451b01d18b8c0c3fd1dd0b72955"
         }
       }
+    },
+    "2": {
+      "source_title": "2. Why the Public Information Office Exists",
+      "source_anchor": "2-why-the-public-information-office-exists",
+      "source_section_sha256": "83bd88356e22c0b15cc0b59e0e743481e0ab3edb20def026ea4b46e25e1ef0ec",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ar.md",
+          "draft_sha256": "040a1ae75d1895c5028f5fb726db7935e9ea16a679e9e2f9a1b9e8fb31b9b2f4"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/bn.md",
+          "draft_sha256": "5a4eeba1bce8e6784e75fba240224cf6670008ccf270559ea75293de770e7492"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/es.md",
+          "draft_sha256": "248f221b6adaa0667d216a641f3b866b5e21391f2230a9060a9400b16076ee70"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/fa.md",
+          "draft_sha256": "c82675c135f40548aad3919c5949ae0e4062b1682a543d0af498def7a0f28f58"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/fr.md",
+          "draft_sha256": "8797423c3838835491773e33a9067a670f087f5a6f502676f20003e43e3285fb"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/hi.md",
+          "draft_sha256": "fb3245c20a9d1d6d928a97033eda3f3574683beb9c972df291bc59c4f107dd92"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/id.md",
+          "draft_sha256": "dffcb6abe2676895eb6f941c4c9ff385a38e1560cceb1a8caf6ccf203354ab7e"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ja.md",
+          "draft_sha256": "4f785bf2c3bad5c7d7ec1930d90c24eb0ef2729bab9c3000da0ae3dcbb83dfe9"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ko.md",
+          "draft_sha256": "c46a7e3aaa4b7014cd2463a7062474f06bc8757275a46b2261921b811f4401c5"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/mr.md",
+          "draft_sha256": "9dc953edd222756295d66ba6f33454629d08e3d5688cd582d8465c666518d898"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/pt.md",
+          "draft_sha256": "6962cf734d556eb772160fbcc7ad90535fb8fe46b05f8013c622282b65f69679"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ru.md",
+          "draft_sha256": "651ec3902fc9949d16afe66e60dc3f56214e2c23fbe3a9b280ce3567763a94de"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ta.md",
+          "draft_sha256": "b3fa18287f0bcbfe957d39d31523bc901c1a312e12e922016a95c185ad81c8c5"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/te.md",
+          "draft_sha256": "76d083df34af419a53be7e58ba5604e0f5adbee250bbf6553fb24a14851013d6"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/th.md",
+          "draft_sha256": "10e981efa76b2bb9a9f92768cd3c4a824e26938cfe98f0cadc08b6285f92fb9e"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/tr.md",
+          "draft_sha256": "784cc8d203997a177677cd3e46303d1e925dd6be261e0d369c58b1d823d17f90"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ur.md",
+          "draft_sha256": "a3e99c4bf25ed4c62927b759379d88272d898d4389c0c405b7874ebeb02b123a"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/vi.md",
+          "draft_sha256": "1dbfcbae4d9c3a76bfddcabcf6d1aadbdd8d1e25e880a4856efa0fce89119e5b"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/zh.md",
+          "draft_sha256": "e1e8f24626128b158b1792f65ee25c085c7ff0c309c6b44fc3b80ad8e9937acf"
+        }
+      }
+    },
+    "4": {
+      "source_title": "4. Public Statistics and Methods",
+      "source_anchor": "4-public-statistics-and-methods",
+      "source_section_sha256": "05f07fc4538d4a86df4337a82713ba639424df63bd883c7cbd0fd16873390bcd",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ar.md",
+          "draft_sha256": "a0b5d2d694278b6d2a707b86e2727d7656731f4bf43ac4869229ee6d34087886"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/bn.md",
+          "draft_sha256": "ab463f5c3cc7469f5a480139faf41dce0bb5eaa8a1915282e2d2fde1c870c984"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/es.md",
+          "draft_sha256": "81e05aecd60afa12071973501fdd864d2c4224d1cf01ed371a6433cfb230e0e8"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/fa.md",
+          "draft_sha256": "3891df7c613468092cd5f1c7489741aa8a3cc0b7680e13f1edaed1b6baa43d6c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/fr.md",
+          "draft_sha256": "797fa08d7a43f88a933756f27e14318e962180501a5cd508bcea40a5f12caa75"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/hi.md",
+          "draft_sha256": "182afe1cc85b986aeb7c4208e8c69f0b52a8719ff13598954df2c2391ffd135c"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/id.md",
+          "draft_sha256": "4a8ea510e61e748c6b53481cfd0ce1f4a0d84d07de8909daa5a5cc45beec9d8d"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ja.md",
+          "draft_sha256": "f2baafa8aac27899871bc0f47eb829166abb6d217fac0ae69a6916c782aaf40f"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ko.md",
+          "draft_sha256": "0c2bd49a5dcd3adf4c4b4afae688645232353719074c13dc90b64db3d53a42a4"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/mr.md",
+          "draft_sha256": "8c5c3aa2874a7e28504b13921b01a8be3e4170ce298841dad06ebfd0370a10e3"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/pt.md",
+          "draft_sha256": "98d1729e50d87a247010ed58cdb24553c3072bdc959c96fedb3ceb0c11556bec"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ru.md",
+          "draft_sha256": "8df04148ab67e7529b5b6a36095f24be3f05fddf2b5914dc4e864bed15aef9f9"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ta.md",
+          "draft_sha256": "429b6206af6bceec35b4ac83cf1189717d3f66ada1b73cc8dca7683acdc3f00b"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/te.md",
+          "draft_sha256": "c152659c398f1f98de476bfd653b7d6b7a0518b890d96cad366580fb49638c8a"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/th.md",
+          "draft_sha256": "714ba42355d7854d5e0cce1b686e425a4525ab1272bb6ee1c380570f1b31497a"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/tr.md",
+          "draft_sha256": "bbc924d3059035ebcd0efa1f145515c7f270015ab60bc9d5dc3176db9ecd69ee"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ur.md",
+          "draft_sha256": "75b81eb17d34be6d451fd1fd665a79b53b7819ec0aede0d825131cc99f7d6bff"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/vi.md",
+          "draft_sha256": "47edee61abeb12579b3d6ca2ba67a7523134ad3badc439b73747ff5ae2ed692a"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/zh.md",
+          "draft_sha256": "264e4c64369eabfbd398a956e8fc394a07e17b2569161933e39ddbca50c1c5f0"
+        }
+      }
+    },
+    "4.1": {
+      "source_title": "4.1 Measuring Constitutional Results",
+      "source_anchor": "41-measuring-constitutional-results",
+      "source_section_sha256": "03946fabc0f0f017bb82ae3051fe72c8d536d3305f556d312be036f673507fce",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ar.md",
+          "draft_sha256": "e92916c2ff2755a261c3af966b8fcafee43754d02f1d116312ca3e93271ccc38"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/bn.md",
+          "draft_sha256": "eb183de8217eb746fa9ba6a29d492dc38d9c7564b9f2a466f1bed0c0b50eea00"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/es.md",
+          "draft_sha256": "e996dcecb376daddeb2abb589d7a79d8100f309990c9fccb8a8e38fcdbb5e424"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/fa.md",
+          "draft_sha256": "c90af3b90ca70a5e1bd487a9870a2a9ec0507757dd0af47bff5ed013d795b805"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/fr.md",
+          "draft_sha256": "8fafe390c095f14eb4053070ca2946592dff37ffc8d9d09e4a3d7128600448cf"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/hi.md",
+          "draft_sha256": "2be7a20c98575523d0dc1b282b4a06ca7860ea12f2c85bec619e9b11d3e74486"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/id.md",
+          "draft_sha256": "6308119ddc8002693d6cb0c5530e6fca66cfced72666ae42bc81db024410557a"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ja.md",
+          "draft_sha256": "12be179c8b10a8a7f0cd2016624007734c3d38b194eca11c1b14b33e7571fad9"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ko.md",
+          "draft_sha256": "69819fc1cbd6757e5d38484cd1d07aaefd2c4449c3ab248d264dffc47ad628f3"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/mr.md",
+          "draft_sha256": "6b81c619e508b9ebb19bc902da8fb4960879f2f24b692719fd5ea1a40fd344c5"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/pt.md",
+          "draft_sha256": "85cd523d45da5de23f34d4b76d123d391094f44201aa89b7d455b4b5ae0c4e08"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ru.md",
+          "draft_sha256": "1fd16a43f36978c936b41976eda945b19d02d64cb6ea9fbaf8c3300558380b68"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ta.md",
+          "draft_sha256": "ee85bb6f6600861e7ab6aab8db51abed4e6bf983a4cf4895f1f2714d1fca72be"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/te.md",
+          "draft_sha256": "a0219f87d140cbc238285557e3103534a515cab6d80a1c17c5d53380fafce5f2"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/th.md",
+          "draft_sha256": "ac915517eced0c474f561ff4fbfb6e8a559b03dd9bd11ef81840cbc7df4e4141"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/tr.md",
+          "draft_sha256": "463aa386e4bd6e37011dc9d0b09db083535e800da8fdd5599bcfbd35a8b5526d"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/ur.md",
+          "draft_sha256": "a4b8fd3dca3ebdf21e0411bbae232f5a9aeb0395033fd5cd94e4272fa27d2cc3"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/vi.md",
+          "draft_sha256": "43a93e4621e32383515645dcab2f72c5e1e36b6b982715eea35d13697b376b54"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4.1/zh.md",
+          "draft_sha256": "851fb012aaf724085ce4d1ce54aae1423bae202fa31e57a59c33e38db52f7618"
+        }
+      }
+    },
+    "6": {
+      "source_title": "6. Information Handling and Privacy",
+      "source_anchor": "6-information-handling-and-privacy",
+      "source_section_sha256": "918630827f34ec78bcf82df26739c9dc5213e01dfcb7d95959a696ed4c06cbfa",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/ar.md",
+          "draft_sha256": "e9691d2285f12f993f4c714b670c0c44e269401151a344c3e4229dcc76f51718"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/bn.md",
+          "draft_sha256": "89cd51f2839b2b71ab7d7cd2eb84be5749ae41824840cd71f5bf99805df6e805"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/es.md",
+          "draft_sha256": "dc0a59e55594cebbac54bc67a0bfbe691cce97649fdfd1dd512d9050905d00b2"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/fa.md",
+          "draft_sha256": "ddbf04111082c5c934acc8408d61333246b63f6336646b993c32a48695c62810"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/fr.md",
+          "draft_sha256": "0195b58940beb70995f65f6f24d7d61dac53eb65775a826441a304ea44f82b46"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/hi.md",
+          "draft_sha256": "33048149cbf0b5539664b873cef6cc843dca05fa364757c2d070c1060ccedf62"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/id.md",
+          "draft_sha256": "73703d47856c00051affe5ad534e60001cd800ec12ef3e9d49cf7684139432de"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/ja.md",
+          "draft_sha256": "34ec3a53ae847e4eeab2fd28aab857695c5006e0dc2946fc77273f032822c69c"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/ko.md",
+          "draft_sha256": "f73f2adced6af34b73705896daf2908ebd80a65e0f542085874d980234103b05"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/mr.md",
+          "draft_sha256": "ac492d4cf6b511f986e1cfc46637e975a557f7b85f8800f483aaee6d213ebba5"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/pt.md",
+          "draft_sha256": "d8827075ebc0607cb8a21d2e5b4b7a121e99766756ea46e4be79cd8b0b92962f"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/ru.md",
+          "draft_sha256": "435947f6b7233a3c06406579108c759586d4ced4d4a046fbcf7429a93ac91da8"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/ta.md",
+          "draft_sha256": "bb5c6d26ba0a25c8e07dbecf03fd413d65d939c5112d8c95f401ac28a03c4649"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/te.md",
+          "draft_sha256": "4bb53d48c3891dd76a3b4892afe735e2875c7088db0953d83b9a34a8b3ef1b8b"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/th.md",
+          "draft_sha256": "b839a8e934674215c1b59537782d07f622bfefa89ac51329fa48a1ea88f0f93e"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/tr.md",
+          "draft_sha256": "649be3b11e0aae45a22d8096ad049909b00572d448d01268a876e0f4a0781a49"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/ur.md",
+          "draft_sha256": "daa698c34b7d9eeb0a1739f9a002d564f00cabd67012fb373696f16e008110a5"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/vi.md",
+          "draft_sha256": "3c3a36f4571637d6a01b30733629cc16fee5f33ee98972959e0499416258b756"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/6/zh.md",
+          "draft_sha256": "0be5a664b184246007dcfa0be05a7e88c095440b5ff8857012f1a83187cf2cc5"
+        }
+      }
+    },
+    "7": {
+      "source_title": "7. Office of the Census",
+      "source_anchor": "7-office-of-the-census",
+      "source_section_sha256": "edad90d6fbe45af15b30c663970997461181f2c05f2e3d907aaaba866f960147",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ar.md",
+          "draft_sha256": "2ad3cdaacb16d812ee9748b96e621f60942dbea1248b6757a54b50a22a2bc53a"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/bn.md",
+          "draft_sha256": "47caf374181fb0077af6f3d8f151c31f72b0b595688df13c865e79042256dfcc"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/es.md",
+          "draft_sha256": "6f652b2c33d0ddc4fc134e8dcf2f8d9c3ac6abac5525935d01f45cf673deb894"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/fa.md",
+          "draft_sha256": "3cf4990eb553f0d9025972376f53b7b312f7818dbb8112ad9965f291d01cd25a"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/fr.md",
+          "draft_sha256": "67105c093ece3d38db804e3e3a81646b2cac561b919d25cad6419cf444ea2a4a"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/hi.md",
+          "draft_sha256": "5dd051ff09c06476c91f7d5f40559f8980f8d8352230d033f7ba51a52825abfc"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/id.md",
+          "draft_sha256": "a9ac9e075b00b6f5abb2c3ef18ad7b722d3a3ed332d39da6b4d39c027b367b02"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ja.md",
+          "draft_sha256": "8003638e0e073a804f7a978b09e7cf00c10107c84fead04a72cf6e37ee56b101"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ko.md",
+          "draft_sha256": "3bffcdcd26d9550b2e82a3499c52f995ab3a12975b5deb8b27de1cb7b6d8ed8f"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/mr.md",
+          "draft_sha256": "a6b66c19551bef5621b91f2e8140efaec6c0c9b937cf48b51a0e28739f2bf39e"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/pt.md",
+          "draft_sha256": "61653b8e2f7f58d658b789819e17dfb5f9598a212e318d5b06dc7001b7eea2a2"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ru.md",
+          "draft_sha256": "101cd38b7fef5d17a1a9c7b74dd9f02bd4f511bcc07613e5c54fbb0879ff474e"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ta.md",
+          "draft_sha256": "8782825641b58543ab8a28155e40aaaca7bd6995c3285951df56991fec37b875"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/te.md",
+          "draft_sha256": "2ff66d7e0a44c59e2e4c01838844a9e22877326d5590b1504ddd7aa0b06e6a6c"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/th.md",
+          "draft_sha256": "44fec3f50a101705bb9afbe132da7d0f855d44b83387c2735dd35acfec847a1e"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/tr.md",
+          "draft_sha256": "c22f2579fc1a7620e0c470d0a31a73176b3b8c16ae8d8a8c157c78d0e22952d9"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/ur.md",
+          "draft_sha256": "b78af80c08adc26813b72ca84eda6fbdf4bc4862bf818696c913f19451908cf3"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/vi.md",
+          "draft_sha256": "fb3967eef8a0b61c962ad182c8e6c8d0329a25de31857f65ec2a78ab6d8a7292"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/7/zh.md",
+          "draft_sha256": "10bb096d763c79d9bfeed353229bd771027b6653d95e3ea4578292ab088b7675"
+        }
+      }
+    },
+    "8": {
+      "source_title": "8. Records, Audit, and Challenge",
+      "source_anchor": "8-records-audit-and-challenge",
+      "source_section_sha256": "253176a1bd8e36e34069375031bc4017dc611c283d1094759b6f980ff0020067",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ar.md",
+          "draft_sha256": "2b7b4613c08b1560af4ac30e5b127bd7cbfcf1d73d5431c137d478092e6d3d5f"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/bn.md",
+          "draft_sha256": "7d3e2c45982e7894768ac4f4ff9259ef578058b9d67aae24adcb85be4dbd5a0a"
+        },
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/es.md",
+          "draft_sha256": "e6e77632211eb0fc6499015a139cca19e6184d65bf6a031ab7ecc37aef1a2b2e"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/fa.md",
+          "draft_sha256": "f6bfd27d0e171bf3914229999373bd315d0ca3db3525b2b0567c70daf67e75c6"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/fr.md",
+          "draft_sha256": "ae02cfc9e1ecfdddb97e753fc84b81cc623d9db3356b9208792e07d66372ff9d"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/hi.md",
+          "draft_sha256": "1cd273356663e82c386507dda0bd14c04e759cbcfbd2e75c17d023de303ba078"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/id.md",
+          "draft_sha256": "246a669ef98a333f1653745b562fa1fe5aa10c3bf6d029ed92edc09545d8da97"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ja.md",
+          "draft_sha256": "9b9e4d4a26c7557fda117a9aa043a1cb2ad4bd7ebeb3be8afff25a17f3e070bc"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ko.md",
+          "draft_sha256": "7f2d7d76933967ad1428594c19a2c574a072987ba73c1d34cd662de0937b653e"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/mr.md",
+          "draft_sha256": "da7820fa940240436f98c702f9e2bd91f345ddca4d74ffd780d8a73ce1a6773f"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/pt.md",
+          "draft_sha256": "d4336fc450ffedfdd29f86bdbb569449f507617809c42a602a4e0c44e13427bd"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ru.md",
+          "draft_sha256": "6bbdf79a4b20866621e94f56194b1791cf3530c26c45c87f3d0635a23480aa11"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ta.md",
+          "draft_sha256": "274b8388899a4fb5f49d6915ea9e72d4d7b8172f4baf707f688491765883e15d"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/te.md",
+          "draft_sha256": "75e1a090c7e1a5f09bcfdef4bed98b6724482b5c964f3e9823d0d0c4c85a4db7"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/th.md",
+          "draft_sha256": "af0f19e5a1f9ec8b29599167f9456fc3e45a5724824fb1c9a16f7c848789173e"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/tr.md",
+          "draft_sha256": "e98cb3d086c82e688fa55471fea8d6cc145e8448468bc324d268a90a1d5b7fff"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/ur.md",
+          "draft_sha256": "598824714d500ed7d514fde429225a62178dd7ae2a8b7494319c89d805ffaa96"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/vi.md",
+          "draft_sha256": "eee387fae8496a7d26ac4576dd9177f93d04d9bea1d8a7897cc0d5a2f02833f7"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/8/zh.md",
+          "draft_sha256": "24e68252abe3d8d6705a892cca2aea3447c0ed4960091596c329375061721c68"
+        }
+      }
     }
   }
 }

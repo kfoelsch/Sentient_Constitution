@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2718:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2718_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2718_ARCHIVED_2026-12-27.md) (base commit `75739e4e82`). Entries retain their original wording.
-
-**Two thousand seven hundred and nineteenth move (Subcore 4-G section 11.3.1 Declaration bound item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Declaration bound** item now has sub-bullets for when the declaration is due, the plan's own bound, and withholding past the bound. No duty or bound changed. Committed.
+**Historical moves 2626–2719:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2719_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2719_ARCHIVED_2026-12-27.md) (base commit `508ca3b2e8`). Entries retain their original wording.
 
 **Two thousand seven hundred and twentieth move (Tier 3 section_split: clear Core 7, Core 13, and Core 19 to 0, 161 → 153, custodian, asked in session, 2026-12-27, layout only).** Split all 8 remaining non-Chapter-Two `core_*` `SECTION-SPLIT-01` entries into numbered subsections with lead-in prose (`core_07.000_independent_bodies.md` §3.3 → §§3.3.1–3.3.3, §4.2 → §§4.2.1–4.2.5, §5.1 → §§5.1.1–5.1.3; `core_13.000_final_effect_restoration_enforcement.md` §3.1 → §§3.1.1–3.1.3, §3.3 → §§3.3.1–3.3.3, §3.4 → §§3.4.1–3.4.3, §4.1 → §§4.1.1–4.1.4; and `core_19.000_governance.md` §8 → §§8.1–8.7), clearing Chapters Seven, Thirteen, and Nineteen to 0 (only 12 `core_02.*` entries remain across all `core_*` files) and resolving all 7 touched `structure_density` items cleanly. Shrank `tools/architecture/baselines/section_split.json` (161 → 153) and `tools/architecture/baselines/structure_density.json` (1690 → 1683), and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, and `make audit-report` pass (193/193). Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and sixty-seventh move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6.3.4 in all 19 languages. Drafted the new §6.3.4 from move 2761 and refreshed source pins for the current file. The previously drafted §9.2.3 includes the bullet added in move 2754. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and sixty-eighth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.2.1, 5.2.2, 5.2.3 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and sixty-ninth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 4, 4.1, 6, 7, 8 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
