@@ -433,12 +433,18 @@ Every adopter keeps a **stabilization reserve**. Money flows into it or out of i
 <a id="82-its-target"></a>
 #### 8.2 Its Target
 
-The reserve grows toward a target, and slows as it gets there:
+The reserve fills until it reaches its target, and then the money has other uses:
 
 - **Target:** by default, one tenth of trend output for all tiers together, which is a rough starting figure. It covers extra spending of one twentieth of trend output in each of two fiscal years.
-- **Near the target:** filling tapers off as the balance nears the target. Revenue left over pays down debt or lowers taxes for a time, as the assembly decides, and does not start new permanent spending.
+- **Until it is full:** it fills at the full reserve flow. Being close to the target never slows it.
+- **Once it is full:** the money that would have filled it is **spare money**, and is used in this order:
+  1. **Debt:** it pays down the tier's public debt until that debt is below four fifths of the tier's part of the debt ceiling, the level at which [Subcore 7-H §7.3 Early Warning](subcore_07.080_public_tax_office.md#73-early-warning) begins.
+  2. **More saving, above the normal mark:** the reserve goes on filling past its target, by default at half the reserve flow. The other half pays down more debt, or is saved too if none is left. Taxes are not lowered then, because that would push a busy economy further.
+  3. **Lower taxes, at or below the normal mark:** the spare money, and any balance above the target, may lower taxes under [Subcore 17-A §4.8 How Taxes Are Lowered](subcore_17.010_taxation.md#48-how-taxes-are-lowered).
 
-An adopter may set other default figures with published reasons, as long as the reserve still fills at the normal mark and the flow has no jumps.
+Spare money never starts new permanent spending.
+
+An adopter may set other default figures with published reasons, as long as the reserve still fills at the normal mark and the flow moves smoothly with the gauge.
 
 <a id="83-rules-for-using-it"></a>
 #### 8.3 Rules for Using It

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2763
+# Archived doc_architecture move history: moves 2626–2764
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -286,3 +286,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and sixty-second move (Three economic bands and the boom test, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §5 and §6 set what recession, recovery, and boom each do to spending, saving, and the debt brake. Recovery is the ordinary band. Added the boom test as Subcore 7-C §6.3.4: output above trend, plentiful work, and median income above its previous peak. A band changes after two quarterly readings in a row, except that a sharp fall starts a recession at once. The Public Tax Office certifies the band and the Public Audit Office verifies it. High inflation in a recession sends money to direct help and to ending shortages. Aligned Subcores 7-P §5 and 7-Q §5, the needed-work list in Subcore 4-H §7.1, and CI-7.210. Committed.
 
 **Two thousand seven hundred and sixty-third move (Stabilization reserve, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §7 creates a reserve filled in good years and opened only by a certified recession, before any borrowing. The default target is one tenth of trend output, a starting figure for the custodian to confirm. The Public Reserve Office holds it (Subcore 7-U §§1, 6.1, and 8), apart from the emergency response reserve. Committed.
+
+**Two thousand seven hundred and sixty-fourth move (Phase in the standby tax steps after a pause, custodian decision, 2026-12-27, changes meaning).** Subcore 7-H §8 now switches on one standby step at each certification after a pause ends, instead of every needed step at the first one, so that a sudden tax rise does not end a recovery. In a certified boom, every step still needed switches on together. The debt ceiling stays at twenty-five percent of trend output. Committed.
