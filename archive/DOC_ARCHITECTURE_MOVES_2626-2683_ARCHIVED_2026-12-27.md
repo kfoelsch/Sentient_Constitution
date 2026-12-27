@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2682
+# Archived doc_architecture move history: moves 2626–2683
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -112,3 +112,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and eighty-first move (Subcore 4-G section 3 chart redrawn to house style, custodian, asked in session, 2026-12-26, layout only).** The five-push chart no longer has crossing links (VIS-CHART-CROSSING-06). The off-ramp now returns through connector circle A, and links already implied by a longer path (Day 1 to Push 3, Push 1 and Push 2 to Push 4, and Push 3 to readiness) are left out. Boxes start with their section numbers, use the shared palette and standard symbols, separate title from content, and share one center axis. The container was removed because links ran through its title; a sentence before the chart says that the pushes run in parallel. No change of meaning. Committed.
 
 **Two thousand six hundred and eighty-second move (Continue Subcore 18-A and 18-B administrative drafts, custodian, asked in session, 2026-12-27).** Added partial financial-administration drafts for Subcore 18-A §4 and Subcore 18-B §§3.2 and 3.3, plus the Subcore 18-B introduction, in all 19 languages. Updated coverage and progress records. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and eighty-third move (Continue Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of Subcore 18-A §3.1.1 and Subcore 18-B §1 in all 19 languages. Updated coverage and progress records. Drafts remain unreviewed and unpublished. Committed.

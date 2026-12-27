@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2682:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2682_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2682_ARCHIVED_2026-12-27.md) (base commit `2f09917b`). Entries retain their original wording.
-
-**Two thousand six hundred and eighty-third move (Continue Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of Subcore 18-A §3.1.1 and Subcore 18-B §1 in all 19 languages. Updated coverage and progress records. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2626–2683:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2683_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2683_ARCHIVED_2026-12-27.md) (base commit `ace51039ee`). Entries retain their original wording.
 
 **Two thousand six hundred and eighty-fourth move (Tier 1 audit-baseline cleanup and CI-6.205 / CF-15.460 consistency checks, custodian, asked in session, 2026-12-26, no change of meaning).** Cleared five shrink-only audit baselines and finished the last two unchecked implementation corpus files in `project/reviews/corpus_consistency_tracker.md`:
   - **`chapter_trace` (7 → 0):** split the seven Trace lines with four or more inline references into sub-bullets across `core_04.050`, `cf_15.405`, `cf_15.470`, `ci_06.215`, `ci_08.210`, and `cjs_03.140`.
@@ -1870,5 +1868,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and thirty-first move (Subcore 4-G section 11.5 Failed item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Failed** item now lists what counts as failed, any one of three, and the three things that follow. No rule changed. Committed.
 
 **Two thousand seven hundred and thirty-second move (Subcore 4-G section 12.3 repeatability and precedent, custodian, asked in session, 2026-12-27, changes meaning).** Section 12.3 is now 12.3.1 *What Is Provided*, with its three rules unchanged, and the new 12.3.2 *Learning from Earlier Cases*. New: the adopter documents each interim safeguard so it can be repeated, publishes the ones that worked, and makes a recurring one a standard procedure. A safeguard that worked is the starting point for similar later cases, and a departure needs a documented reason that can be challenged. An earlier case is never a ceiling, and it does not lower a Rights Floor, extend its time, or bind a forum. The starting-point rule follows the presumptive approach CF-15.420 takes to published forum rules. Committed.
+
+**Two thousand seven hundred and thirty-third move (Draft Subcore 7-F administrative sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2.2, 2.3, 3 and 10 in all 19 languages. Compared the renewed signed revision with the current source and found citation-label changes only. Added coverage and draft hashes and updated the tracker. Other headings remain pending. Committed.
 
 **Next file:** [README.md](README.md)
