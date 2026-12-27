@@ -1,0 +1,14 @@
+<!-- locale: ta -->
+<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- canonical-section-sha256: 298c2ee0fe280ffe699af5efd5b0be2cf15db362feeebaf28c623ff88de74dac -->
+<!-- source-title: 12.2.3 Until the Forum Is Ready -->
+<!-- source-anchor: #1223-until-the-forum-is-ready -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="1223-until-the-forum-is-ready"></a>
+##### 12.2.3 மன்றம் தயாராகும் வரை
+
+மன்றம் இல்லாததால் புகார் காலாவதியாகாது:
+
+- **வைப்பு, முடிப்பு இல்லை:** மன்றம் தயாரில்லை என்பதால் பதிவு மூடப்படாது. தற்போதைய வழிகள் தீர்க்க முடியாத புகார் வைக்கப்படும்.
+- **பின்னர் அனுப்புதல்:** மன்றம் தயாரானதும் புகாரும் பதிவும் [அத்தியாயம் பதினைந்து §5.1 பெறுதல்](core_15.000_forum.md#51-intakes) படி அதற்கு அனுப்பப்படும்.

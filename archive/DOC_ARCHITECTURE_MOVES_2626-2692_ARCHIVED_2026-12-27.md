@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2691
+# Archived doc_architecture move history: moves 2626–2692
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -142,3 +142,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and ninetieth move (Tier 2 desk check of electorate-growth defaults and CI-7.205 / CI-7.210 pending forms, custodian, asked in session, 2026-12-27, working review note only).** Added `project/reviews/electorate_growth_and_pending_forms_desk_check_2026-12-27.md` testing the default electorate-growth figures in Article VIII-D (1% / 10 sentients) and Subcore 19-C §7.2 (10% / 100 sentients) across community sizes from 20 to 100,000,000, and desk-testing all 13 forms tracked under `PENDING-TESTS-01` (`CI-7.205` §§1–6 and `CI-7.210` §§1–7). No binding text changed and no pending-test status was closed without custodian review. Committed.
 
 **Two thousand six hundred and ninety-first move (Subcore 4-G chart: Push 1 also leads to Push 4, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 1 to Push 4, because section 7 says that Push 4 migrates the legacy landscape mapped in Push 1. The link through Push 3 stays. Invisible spacer links were adjusted to keep the chart centered and free of crossings. No operative text changed. Committed.
+
+**Two thousand six hundred and ninety-second move (Subcore 4-G chart: Push 3 also leads to section 9, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 3 to section 9, because section 9 trains the staff of Push 3 institutions as well as those of Push 4 and Push 5. No operative text changed. Committed.
