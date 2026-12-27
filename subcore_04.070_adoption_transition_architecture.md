@@ -605,7 +605,15 @@ Each domain holds one of the statuses below, with the consequences stated.
   - **On track:** at or ahead of the current milestone.
   - **At risk:** behind the milestone but within the stated tolerance. A recovery plan is published.
 - **Behind, declining, or unmeasured:**
-  - **Failed:** a milestone missed without **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization, an avoidable or unrecovered regression, or a domain unmeasured past its window. This is an Adoption Transition milestone failure that opens the ordinary path under [Subcore 10-B Standing Records — Question 1: What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). No phase advancement that depends on the domain may proceed, and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) failure handling applies.
+  - **Failed:**
+    - **What counts as failed:** any one of these:
+      - a milestone missed without **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization;
+      - an avoidable or unrecovered regression; or
+      - a domain unmeasured past its window.
+    - **What follows:**
+      - This is an Adoption Transition milestone failure that opens the ordinary path under [Subcore 10-B Standing Records — Question 1: What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+      - No phase advancement that depends on the domain may proceed.
+      - **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) failure handling applies.
   - **Unmeasured:** treated as unattained and as a measurement priority until measured.
   - **Regression:** any recorded decline needs a published cause analysis and recovery plan by the next major progress report. It becomes **failed** if it was caused by the adopter's avoidable acts or is not recovered by the following report.
 

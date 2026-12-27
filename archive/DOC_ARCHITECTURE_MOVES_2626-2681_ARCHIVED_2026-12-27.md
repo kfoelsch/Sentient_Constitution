@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2680
+# Archived doc_architecture move history: moves 2626–2681
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -108,3 +108,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and seventy-ninth move (Subcore 4-G scope list moved out of the owner statement, and section 1 brought to house style, custodian, asked in session, 2026-12-26, no change of meaning).** The opening of Subcore 4-G now carries only the owner claim over the five-push operational architecture. The items on scaling across adopter types, qualification bridging, civic and capability readiness, gate convergence, and the attainment ledger moved to **Subcore scope** in section 1, because they describe what the file covers. Section 1 now has the **Purpose**, **Role**, and **Subcore scope** lead-ins of CHAPTER-S1-PURPOSE-01. Purpose and Role restate what the file, Article XXXIII, CI-4.275, and CS-4.350 already say, and the scope list links each section. Committed.
 
 **Two thousand six hundred and eightieth move (Subcore 4-G section 2 sub-bullets, custodian, asked in session, 2026-12-26, layout only).** In section 2 of `subcore_04.070_adoption_transition_architecture.md`, the item "Structures, systems, and sentients move together" now lists institutions, technical systems and assets, and qualified sentients as sub-bullets, each with its pushes. No change of meaning. Committed.
+
+**Two thousand six hundred and eighty-first move (Subcore 4-G section 3 chart redrawn to house style, custodian, asked in session, 2026-12-26, layout only).** The five-push chart no longer has crossing links (VIS-CHART-CROSSING-06). The off-ramp now returns through connector circle A, and links already implied by a longer path (Day 1 to Push 3, Push 1 and Push 2 to Push 4, and Push 3 to readiness) are left out. Boxes start with their section numbers, use the shared palette and standard symbols, separate title from content, and share one center axis. The container was removed because links ran through its title; a sentence before the chart says that the pushes run in parallel. No change of meaning. Committed.
