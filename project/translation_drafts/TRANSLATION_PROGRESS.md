@@ -732,3 +732,7 @@ Subcore 3-A definition structure and component requirements is partially drafted
 Subcore 3-B definition integrity, evasion, and non-compliance is partially drafted in [Subcore 3-B definition integrity, evasion, and non-compliance](2026-12-27/ch03b_definition_integrity/README.md). Sections 4.1.1, 4.2, 4.3, 4.4, 4.5, 5.5 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 4-A data types is partially drafted in [Subcore 4-A data types](2026-12-27/ch04a_data_types/README.md). Sections 3, 3.1, 3.2, 3.3, 4.1.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-O public consular and treaty office is partially drafted in [Subcore 7-O public consular and treaty office](2026-12-27/ch07o_public_consular_and_treaty_office/README.md). Sections 2 have unreviewed drafts in all 19 languages.
+
+Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Sections 2, 6 have unreviewed drafts in all 19 languages.

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2765
+# Archived doc_architecture move history: moves 2626–2766
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -290,3 +290,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and sixty-fourth move (Phase in the standby tax steps after a pause, custodian decision, 2026-12-27, changes meaning).** Subcore 7-H §8 now switches on one standby step at each certification after a pause ends, instead of every needed step at the first one, so that a sudden tax rise does not end a recovery. In a certified boom, every step still needed switches on together. The debt ceiling stays at twenty-five percent of trend output. Committed.
 
 **Two thousand seven hundred and sixty-fifth move (Tier 3 section_split: clear Subcores 8-A through 8-D — 9 entries, 100 → 91, custodian, asked in session, 2026-12-27, layout only).** Split all 9 `SECTION-SPLIT-01` entries across Subcores 8-A through 8-D into numbered subsections with lead-in prose (`subcore_08.010_system_classification.md` §5.2 → §§5.2.1–5.2.3, §5.4 → §§5.4.1–5.4.4, §5.5 → §§5.5.1–5.5.4, §8.1 → §§8.1.1–8.1.3; `subcore_08.020_system_alignment_certification_evaluation.md` §4.5 → §§4.5.1–4.5.5, §5.1 → §§5.1.1–5.1.3; `subcore_08.030_certification_seats_forum_roles_sequence.md` §3 → §§3.1–3.4, §4.1 → §§4.1.1–4.1.2; and `subcore_08.040_system_alignment_certification_forum_process_outcomes.md` §4.5 → §§4.5.1–4.5.3). Also removed two redundant `(Subcore 4-D)` parentheticals in `subcore_08.020` §5.1.2, shrinking `tools/architecture/baselines/reference_density.json` by 2 (471 → 469), shrank `tools/architecture/baselines/section_split.json` (100 → 91) and `tools/architecture/baselines/structure_density.json` (1655 → 1654), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
+
+**Two thousand seven hundred and sixty-sixth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 5.1, 5.3 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
