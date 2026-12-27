@@ -268,7 +268,11 @@ Adjustable spending moves on these terms:
 
 - **By degrees:** it moves in proportion to the gauge setting, under a formula published with the budget. Passing a mark never brings a sudden stop or a rush.
 - **Ready before it is needed:** each budget holds a ranked list of approved work that can start quickly. The assembly has already chosen it, so that no new vote is needed when the economy slows.
-- **Finished once started:** a project under way is completed wherever the gauge stands. Only new starts slow down.
+- **Projects under way:** the pace of a started project is a second lever, beside the number of new starts:
+  - **Faster or slower:** when the gauge is low, a project may be brought forward with more crews, more sites at once, or earlier orders. When it is high, a project may be spread over more time, which frees workers and materials that are scarce.
+  - **Only where viable:** the pace changes only where the work stays safe and sound, the change is worth its extra cost, and no one is left waiting for an essential. No one is made to work longer hours for it.
+  - **Planned for:** contracts for adjustable projects say in advance how far the pace may change, with what notice, and at what price.
+  - **Always finished:** a slower project keeps a published end date, and is never stopped or left half done because of the gauge.
 - **Where the slump is:** where one region is hit harder, more of the work goes there.
 
 <a id="62-work-for-those-who-lose-it"></a>
