@@ -540,19 +540,35 @@ Institutions may add measures. They may not drop a family.
 
 These rules govern how the ledger measures.
 
-- **What is measured:**
-  - **Measure what is exercised, not what is on paper:** Policies adopted, training delivered, and forms published are inputs, not attainment.
-  - **Fixed denominators:** Population definitions and denominators are set in the starting measure. Changing one requires:
-    - a versioned change;
-    - a parallel run of old and new measures for at least one reporting cycle;
-    - publication of both; and
-    - retention of the original.
-- **When it is measured:**
-  - **Starting-measure timing:** the plan states, for each domain, the date by which its starting measure is published, no later than the first gate that depends on that domain. A domain whose starting measure is late has status **unmeasured**.
-  - **Unmeasured means unattained:** A domain still unmeasured one reporting cycle after its stated measurement date has status **failed**.
-- **How results are judged and published:**
-  - **Tolerance stated in advance:** The plan states the tolerance band that makes a domain **at risk** and the point at which it becomes **failed**, before results are known.
-  - **Privacy:** Publish aggregates with small-cell suppression. Records of individual gap-affected sentients follow data-minimization limits.
+<a id="1121-what-is-measured"></a>
+##### 11.2.1 What Is Measured
+
+The ledger measures real use against a fixed starting point:
+
+- **Measure what is exercised, not what is on paper:** Policies adopted, training delivered, and forms published are inputs, not attainment.
+- **Fixed denominators:** Population definitions and denominators are set in the starting measure. Changing one requires:
+  - a versioned change;
+  - a parallel run of old and new measures for at least one reporting cycle;
+  - publication of both; and
+  - retention of the original.
+
+<a id="1122-when-it-is-measured"></a>
+##### 11.2.2 When It Is Measured
+
+A late measurement counts against the domain:
+
+- **Starting-measure timing:** the plan states, for each domain, the date by which its starting measure is published, no later than the first gate that depends on that domain. A domain whose starting measure is late has status **unmeasured**.
+- **Unmeasured means unattained:** A domain still unmeasured one reporting cycle after its stated measurement date has status **failed**.
+
+<a id="1123-how-results-are-judged-and-published"></a>
+##### 11.2.3 How Results Are Judged and Published
+
+Results are judged by limits set beforehand and published without exposing anyone:
+
+- **Tolerance stated in advance:** The plan states the tolerance band that makes a domain **at risk** and the point at which it becomes **failed**, before results are known.
+- **Privacy:**
+  - **Published numbers:** Publish totals, never information about one sentient. Where a group is so small that someone could work out who is in it, combine it with another group or leave the number out. Published totals are **Type O** ([Subcore 4-C §5 Type O: Open Public Oversight Baseline Disclosure Data](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)). A number that could still identify a sentient stays **Type I** ([Subcore 4-A §4.6.3 What the rule reaches](subcore_04.010_data_types.md#463-what-the-rule-reaches)).
+  - **Information about one sentient:** Information about a gap-affected sentient is **Type I** ([Subcore 4-D §5 Type I: Personal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)). Collect only what is needed, use it only for the purpose it was collected for, and keep it no longer than needed.
 
 <a id="113-enforcement-readiness-declarations"></a>
 #### 11.3 Enforcement-Readiness Declarations
