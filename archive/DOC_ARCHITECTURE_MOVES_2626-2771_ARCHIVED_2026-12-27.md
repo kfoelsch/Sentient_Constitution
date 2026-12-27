@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2770
+# Archived doc_architecture move history: moves 2626–2771
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -300,3 +300,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and sixty-ninth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 4, 4.1, 6, 7, 8 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and seventieth move (Replace the economic bands with a continuous cycle gauge, custodian decision, 2026-12-27, changes meaning).** Changes move 2762. Subcore 17-B §5 now has one continuous gauge, on which recession, normal, and boom are marks and not separate states. Adjustable spending, the stabilization reserve, and the debt brake move smoothly with it, and the rule of two quarterly readings in a row is dropped for an average of the last two readings. The reserve still fills slowly at the normal mark, and its flow has no jumps (§7). Updated Subcores 7-C §§6.3.4 and 13.2, 7-H §5.2, 7-P §5.2, 7-Q §5.2, and 7-U §6.1, with Chapter Seventeen §3 and CI-7.210. Committed.
+
+**Two thousand seven hundred and seventy-first move (Scale the debt brake with the gauge, custodian decision, 2026-12-27, changes meaning).** Changes move 2764. Subcore 7-H §8 now collects each standby tax step in part between the recession mark and the normal mark, instead of adding one step a year. The strength rises only at the start of a fiscal year and after notice, and falls in any quarter. After a declared emergency it returns over three fiscal years. Committed.
