@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 2 · Partial 58 · Recheck 5 · No tracked draft 68
-- Current complete draft units: 11381/59736 (19.1%; heading × language); partial 304, stale 10849, invalid 0, missing 37202, other/duplicate 0
+- Source files: 133 · Complete 2 · Partial 59 · Recheck 5 · No tracked draft 67
+- Current complete draft units: 11476/60325 (19.0%; heading × language); partial 304, stale 10849, invalid 0, missing 37696, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -26,8 +26,8 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1520 | 0 |
 | 04 · Chapter Four: Foundational Rights | 14 | 1 | 5 | 2 | 6 | 1254/8569 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 893/1292 | 1 |
-| 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 2 | 0 | 37 | 912/18411 | 1 |
+| 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 2 | 0 | 37 | 912/19000 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 1 | 0 | 1 | 6 | 646/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 599 | 16 | 571 | 1958 | 0 |
-| Bengali (bn) | 599 | 16 | 571 | 1958 | 0 |
-| Spanish (es) | 599 | 16 | 571 | 1958 | 0 |
-| Persian (fa) | 599 | 16 | 571 | 1958 | 0 |
-| French (fr) | 599 | 16 | 571 | 1958 | 0 |
-| Hindi (hi) | 599 | 16 | 571 | 1958 | 0 |
-| Indonesian (id) | 599 | 16 | 571 | 1958 | 0 |
-| Japanese (ja) | 599 | 16 | 571 | 1958 | 0 |
-| Korean (ko) | 599 | 16 | 571 | 1958 | 0 |
-| Marathi (mr) | 599 | 16 | 571 | 1958 | 0 |
-| Portuguese (pt) | 599 | 16 | 571 | 1958 | 0 |
-| Russian (ru) | 599 | 16 | 571 | 1958 | 0 |
-| Tamil (ta) | 599 | 16 | 571 | 1958 | 0 |
-| Telugu (te) | 599 | 16 | 571 | 1958 | 0 |
-| Thai (th) | 599 | 16 | 571 | 1958 | 0 |
-| Turkish (tr) | 599 | 16 | 571 | 1958 | 0 |
-| Urdu (ur) | 599 | 16 | 571 | 1958 | 0 |
-| Vietnamese (vi) | 599 | 16 | 571 | 1958 | 0 |
-| Chinese (zh) | 599 | 16 | 571 | 1958 | 0 |
+| Arabic (ar) | 604 | 16 | 571 | 1984 | 0 |
+| Bengali (bn) | 604 | 16 | 571 | 1984 | 0 |
+| Spanish (es) | 604 | 16 | 571 | 1984 | 0 |
+| Persian (fa) | 604 | 16 | 571 | 1984 | 0 |
+| French (fr) | 604 | 16 | 571 | 1984 | 0 |
+| Hindi (hi) | 604 | 16 | 571 | 1984 | 0 |
+| Indonesian (id) | 604 | 16 | 571 | 1984 | 0 |
+| Japanese (ja) | 604 | 16 | 571 | 1984 | 0 |
+| Korean (ko) | 604 | 16 | 571 | 1984 | 0 |
+| Marathi (mr) | 604 | 16 | 571 | 1984 | 0 |
+| Portuguese (pt) | 604 | 16 | 571 | 1984 | 0 |
+| Russian (ru) | 604 | 16 | 571 | 1984 | 0 |
+| Tamil (ta) | 604 | 16 | 571 | 1984 | 0 |
+| Telugu (te) | 604 | 16 | 571 | 1984 | 0 |
+| Thai (th) | 604 | 16 | 571 | 1984 | 0 |
+| Turkish (tr) | 604 | 16 | 571 | 1984 | 0 |
+| Urdu (ur) | 604 | 16 | 571 | 1984 | 0 |
+| Vietnamese (vi) | 604 | 16 | 571 | 1984 | 0 |
+| Chinese (zh) | 604 | 16 | 571 | 1984 | 0 |
 
 ## Published translations and review
 
@@ -157,7 +157,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](../../core_06.000_functional_independence_separation_of_duties.md) | partial · pin changed | 228/475 | [coverage](2026-12-25/ch06_independence/coverage.json) |
-| [SUBCORE 6-A: SEATS AND FUNCTIONAL SEPARATION](../../subcore_06.010_constitutional_lanes.md) | untracked | 0/969 | — |
+| [SUBCORE 6-A: SEATS AND FUNCTIONAL SEPARATION](../../subcore_06.010_constitutional_lanes.md) | partial | 95/969 | [coverage](2026-12-27/ch06a_seats_and_functional_separation/coverage.json) |
 
 </details>
 
@@ -166,9 +166,9 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER SEVEN: INDEPENDENT BODIES](../../core_07.000_independent_bodies.md) | partial · pin changed · 1 unmatched headings | 437/1159 | [coverage](2026-12-25/ch07_independent_bodies/coverage.json) |
-| [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | untracked | 0/437 | — |
-| [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | untracked | 0/874 | — |
-| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/1026 | — |
+| [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | untracked | 0/494 | — |
+| [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | untracked | 0/1045 | — |
+| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/1387 | — |
 | [SUBCORE 7-D: PUBLIC INFORMATION OFFICE](../../subcore_07.040_public_information_office.md) | untracked | 0/380 | — |
 | [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | untracked | 0/627 | — |
 | [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 475/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |

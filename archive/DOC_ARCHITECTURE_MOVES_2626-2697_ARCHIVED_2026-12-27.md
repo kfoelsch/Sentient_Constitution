@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2696
+# Archived doc_architecture move history: moves 2626–2697
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -152,3 +152,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and ninety-fifth move (Continue Subcore 18-C, 18-D administrative drafts, custodian, asked in session, 2026-12-27).** Added partial §2 rationale and citation drafts in all 19 languages. Updated the translation coverage, source pin, and draft hashes. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and ninety-sixth move (Continue Subcore 18-E administrative drafts, custodian, asked in session, 2026-12-27).** Added partial §2 rationale and citation drafts in all 19 languages. Updated the translation coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and ninety-seventh move (Subcore 4-G: every numbered push carries its name; new audit rule PUSH-NAMED-01, custodian, asked in session, 2026-12-27, wording and audit).** The territorial and federated adopter items in section 3 are now sub-bullets. Every numbered push in Subcore 4-G now carries its section name in parentheses, each grouped number ("Pushes 1, 3, 4, and 5") names each push separately, and the chart labels use the full names. The new audit `tools/push_named_audit.py` reads the names from the Subcore 4-G headings and has no baseline. No duty changed. Committed.
