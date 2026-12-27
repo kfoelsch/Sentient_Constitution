@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2694
+# Archived doc_architecture move history: moves 2626–2695
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -148,3 +148,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and ninety-third move (Subcore 4-G chart: Push 4 and Push 5 also lead to section 10, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has direct links from Push 4 and Push 5 to the verified gate in section 10, because section 10 says that each phase gate checks progress across all five pushes. The links through section 9 stay. No operative text changed. Committed.
 
 **Two thousand six hundred and ninety-fourth move (Tier 2 chapter_s1_purpose baseline cleared: 97 → 0, custodian, asked in session, 2026-12-27, no change of meaning).** Standardized §1 Purpose, Role, and Subcore scope lead-in labels across 57 subcore files: renamed `**Scope:**` / `**Chapter scope:**` to `**Subcore scope:**` in 30 subcore files, added `**Subcore scope:**` lead-ins in 7 subcore files (`subcore_12.020`, `12.030`, `16.010`–`16.040`, `20.010`), and added `**Purpose:**`, `**Role:**`, and `**Subcore scope:**` lead-ins in 20 subcore files (`subcore_04.010`, `08.030`, `08.050`, `09.010`, `09.030`, `09.050`, `10.010`, `10.030`, `10.050`, `11.010`, `12.010`, `13.010`, `15.010`, `15.020`, `19.010`–`19.060`). Resolved two touched-line `CHAPTER-CITE-NAME-01` ripples (`subcore_04.010`, `subcore_20.010`), cleared `tools/architecture/baselines/chapter_s1_purpose.json` to 0, and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
+**Two thousand six hundred and ninety-fifth move (Continue Subcore 18-C, 18-D administrative drafts, custodian, asked in session, 2026-12-27).** Added partial §2 rationale and citation drafts in all 19 languages. Updated the translation coverage, source pin, and draft hashes. Drafts remain unreviewed and unpublished. Committed.

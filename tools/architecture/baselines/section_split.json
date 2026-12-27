@@ -3,46 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_07.010_electoral_office.md::cbcab577c6fb",
-      "snippet": "§11.2 Security Incidents That Could Compromise the Vote: 5 groups, 3 run-in"
-    },
-    {
-      "key": "subcore_07.020_public_policy_office.md::2fca763d60b2",
-      "snippet": "§4.5 Constitutional Alignment Screen: 4 groups"
-    },
-    {
-      "key": "subcore_07.020_public_policy_office.md::462eb4f12eb3",
-      "snippet": "§4.7 Similar Proposals: 3 groups"
-    },
-    {
-      "key": "subcore_07.020_public_policy_office.md::a6307ee83ac2",
-      "snippet": "§4.4 Evaluation at Cost: 4 groups"
-    },
-    {
-      "key": "subcore_07.030_public_stewardship_office.md::323c613d162d",
-      "snippet": "§7.3 The Yearly Planning Cycle: 3 groups"
-    },
-    {
-      "key": "subcore_07.030_public_stewardship_office.md::3a22c86e9c32",
-      "snippet": "§10.5 Review of Results: 3 groups"
-    },
-    {
-      "key": "subcore_07.030_public_stewardship_office.md::3bdd3a82d4cb",
-      "snippet": "§6.3 Recession Test: 3 groups"
-    },
-    {
-      "key": "subcore_07.030_public_stewardship_office.md::7ba60d82704e",
-      "snippet": "§4.3 What the Outlook Covers: 3 groups"
-    },
-    {
-      "key": "subcore_07.030_public_stewardship_office.md::c2aa5740d28e",
-      "snippet": "§9.2 Improvement Incentives: 3 groups"
-    },
-    {
-      "key": "subcore_07.030_public_stewardship_office.md::d0e7df913939",
-      "snippet": "§9.4 Fair Awards and Accountability: 4 groups"
-    },
-    {
       "key": "subcore_07.050_public_risk_office.md::dfb623b83fba",
       "snippet": "§4.5 Environmental Stress: 3 groups"
     },

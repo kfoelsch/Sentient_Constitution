@@ -224,27 +224,43 @@ A question that may uncover a gap may be asked about any proposal, including one
 
 #### 4.4 Evaluation at Cost
 
-Any sentient may propose a policy of their own and have the office evaluate it, whether or not anyone has put it forward for decision:
+Any sentient may propose a policy of their own and have the office evaluate it, whether or not anyone has put it forward for decision.
 
-- **Asking:**
-  - **A diligent proposal:** the proposal is submitted on the office's published template. It states its aim, says what it would change and for whom, and is specific enough to evaluate. The office returns a proposal that falls short, once, with the reasons, so that it can be fixed.
-- **Paying:**
-  - **At cost:** the requester pays a fee that covers the office's published cost of the evaluation and no more. The fee schedule is published, depends only on the size of the evaluation, and never on who asks or on what the result is likely to be.
-  - **Fee relief:** a requester who cannot pay may ask for a reduced or waived fee under a published rule. The office keeps a published share of its capacity for these evaluations (by default, one tenth of the capacity it gives to evaluations at cost).
-- **The evaluation:**
-  - **Same evaluation:** the office evaluates the proposal by the same methods, template, and confidence ladder as any other (§6.1 (*Contents*) and §9 (*Even-Handedness and No Steering*)), in short form or in full as the requester chooses. Paying the fee buys the evaluation, never a finding.
-  - **Published like any other:** the proposal and the evaluation are published together, as every evaluation is under §11 (*Records, Audit, and Challenge*). Once submitted, a proposal cannot be withdrawn to keep its evaluation from being published.
-- **Limits:**
-  - **Capacity:** evaluations required under §4.1 (*The Materiality Threshold*) through §5 (*Emergency Measures*) come first. The office publishes its queue and expected waiting times, and fees pay for added capacity, so that this route never slows required evaluations.
-  - **What it is not:** an evaluation at cost does not put a proposal before the governing authority or any forum. A sponsor who later introduces the same proposal may rely on the evaluation, updated under §7 (*Timing, Response, and No Veto*) if the proposal has changed.
+<a id="441-asking-and-paying"></a>
+##### 4.4.1 Asking and Paying
+
+Proposals must meet the office's template and fee schedule, with fee relief available for requesters who cannot pay:
+
+- **A diligent proposal:** the proposal is submitted on the office's published template. It states its aim, says what it would change and for whom, and is specific enough to evaluate. The office returns a proposal that falls short, once, with the reasons, so that it can be fixed.
+- **At cost:** the requester pays a fee that covers the office's published cost of the evaluation and no more. The fee schedule is published, depends only on the size of the evaluation, and never on who asks or on what the result is likely to be.
+- **Fee relief:** a requester who cannot pay may ask for a reduced or waived fee under a published rule. The office keeps a published share of its capacity for these evaluations (by default, one tenth of the capacity it gives to evaluations at cost).
+
+<a id="442-the-evaluation"></a>
+##### 4.4.2 The Evaluation
+
+Evaluations at cost use the same methods and publication rules as required evaluations:
+
+- **Same evaluation:** the office evaluates the proposal by the same methods, template, and confidence ladder as any other (§6.1 (*Contents*) and §9 (*Even-Handedness and No Steering*)), in short form or in full as the requester chooses. Paying the fee buys the evaluation, never a finding.
+- **Published like any other:** the proposal and the evaluation are published together, as every evaluation is under §11 (*Records, Audit, and Challenge*). Once submitted, a proposal cannot be withdrawn to keep its evaluation from being published.
+
+<a id="443-limits"></a>
+##### 4.4.3 Limits
+
+Required evaluations always take priority, and an evaluation at cost does not initiate formal decision-making:
+
+- **Capacity:** evaluations required under §4.1 (*The Materiality Threshold*) through §5 (*Emergency Measures*) come first. The office publishes its queue and expected waiting times, and fees pay for added capacity, so that this route never slows required evaluations.
+- **What it is not:** an evaluation at cost does not put a proposal before the governing authority or any forum. A sponsor who later introduces the same proposal may rely on the evaluation, updated under §7 (*Timing, Response, and No Veto*) if the proposal has changed.
 
 <a id="45-constitutional-alignment-screen"></a>
 
 #### 4.5 Constitutional Alignment Screen
 
-Before any full evaluation, the office screens each proposal against this Constitution. A proposal that plainly conflicts with it is not given a full evaluation:
+Before any full evaluation, the office screens each proposal against this Constitution. A proposal that plainly conflicts with it is not given a full evaluation.
 
-**What is tested:**
+<a id="451-what-is-tested"></a>
+##### 4.5.1 What Is Tested
+
+The screen tests only for conflict with binding constitutional text and never weighs political preference:
 
 - **What is screened:** whether the proposal conflicts with binding constitutional text, including:
     - the rights of the Chapter Four Rights Floor;
@@ -252,7 +268,10 @@ Before any full evaluation, the office screens each proposal against this Consti
     - the requirements of the core chapters, read with the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) as that text states them.
 - **What is not screened:** whether the proposal's aim is worth pursuing. The screen tests conflict with binding text, never political preference, and §9 (*Even-Handedness and No Steering*) applies to it in full.
 
-**What the office finds:**
+<a id="452-what-the-office-finds"></a>
+##### 4.5.2 What the Office Finds
+
+Each screen produces a published finding that may be revised or brought before a Constitutional Forum:
 
 - **Three outcomes:** the office publishes one of these within the **screening period**, which is 10 days from receiving the proposal, on published criteria:
     - **Aligned:** no conflict is found, and the evaluation goes ahead;
@@ -265,7 +284,10 @@ Before any full evaluation, the office screens each proposal against this Consti
     - **Contest:** the sponsor, or any sentient with a [material stake](core_00.000_preamble.md#material-stake) in the proposal, may bring the finding before a Constitutional Forum. If the forum finds the proposal aligned or in doubt, the office evaluates it, and its time limit under §7 (*Timing, Response, and No Veto*) starts from the forum's decision; and
     - **Proceeding anyway:** if the governing authority goes ahead with the proposal, it must answer the screening finding as a material finding under §7 (*Timing, Response, and No Veto*), and the finding is published notice for any constitutional challenge to the policy once adopted.
 
-**Timing, cost, and accuracy:**
+<a id="453-timing-cost-and-accuracy"></a>
+##### 4.5.3 Timing, Cost, and Accuracy
+
+Screening never delays emergency measures, limits fees for unaligned cost-paid proposals, and is tracked in the yearly accuracy report:
 
 - **Emergency measures:** the screen never delays a measure under §5 (*Emergency Measures*). It is done with the evaluation before any continuation.
 - **Evaluation at cost:** for a proposal under §4.4 (*Evaluation at Cost*) found not aligned, the requester pays only the published cost of the screen.
@@ -289,20 +311,34 @@ A proposed amendment to this Constitution is a proposal for binding policy under
 
 #### 4.7 Similar Proposals
 
-Where proposals before the office share elements that would be evaluated the same way, the office evaluates each shared element once, rather than evaluating near-identical proposals one by one:
+Where proposals before the office share elements that would be evaluated the same way, the office evaluates each shared element once, rather than evaluating near-identical proposals one by one.
 
-- **Mapping:**
-  - **The proposal map:** the office maps the proposals it holds, element by element, and publishes the map. The map shows which elements proposals share and which are their own.
-  - **Shared elements:** an element that two or more proposals share, with the same effect on the same sentients, is evaluated once. That evaluation forms part of the evaluation of each proposal that shares it.
-  - **Distinct elements:** what differs between proposals is evaluated for each proposal, including how a shared element works together with the rest of that proposal.
-- **Cost:**
-  - **Shared fairly:** where a fee is payable under §4.4 (*Evaluation at Cost*), the cost of a shared element is divided among the proposers who share it, in proportion to each proposal's reliance on it under a published rule. Each proposer pays in full for the elements that are theirs alone, and fee relief under §4.4 (*Evaluation at Cost*) applies as usual.
-  - **Never more:** no proposer pays more than the evaluation of their proposal on its own would have cost.
-  - **Later proposals:** a proposal submitted after a shared element has been evaluated relies on that evaluation, updated where needed, and its proposer pays a share of the update only.
-- **Limits:**
-  - **Each proposal still answered:** every proposal receives its own published evaluation, by the same methods as any other under §9 (*Even-Handedness and No Steering*). Grouping never merges findings on what differs between proposals.
-  - **Screen and timing:** the screen in §4.5 (*Constitutional Alignment Screen*) applies to each proposal on its own, and grouping never delays an evaluation required under §4.1 (*The Materiality Threshold*) through §5 (*Emergency Measures*) past its time limit under §7 (*Timing, Response, and No Veto*).
-  - **Asking to be evaluated apart:** a proposer may ask that an element be evaluated separately, saying how it differs. The office answers in public, with reasons, and evaluates the element separately where it does differ.
+<a id="471-mapping"></a>
+##### 4.7.1 Mapping
+
+The office maps shared and distinct elements across pending proposals in public:
+
+- **The proposal map:** the office maps the proposals it holds, element by element, and publishes the map. The map shows which elements proposals share and which are their own.
+- **Shared elements:** an element that two or more proposals share, with the same effect on the same sentients, is evaluated once. That evaluation forms part of the evaluation of each proposal that shares it.
+- **Distinct elements:** what differs between proposals is evaluated for each proposal, including how a shared element works together with the rest of that proposal.
+
+<a id="472-cost"></a>
+##### 4.7.2 Cost
+
+Shared-element costs are divided proportionally and never exceed standalone evaluation costs:
+
+- **Shared fairly:** where a fee is payable under §4.4 (*Evaluation at Cost*), the cost of a shared element is divided among the proposers who share it, in proportion to each proposal's reliance on it under a published rule. Each proposer pays in full for the elements that are theirs alone, and fee relief under §4.4 (*Evaluation at Cost*) applies as usual.
+- **Never more:** no proposer pays more than the evaluation of their proposal on its own would have cost.
+- **Later proposals:** a proposal submitted after a shared element has been evaluated relies on that evaluation, updated where needed, and its proposer pays a share of the update only.
+
+<a id="473-limits"></a>
+##### 4.7.3 Limits
+
+Grouping never merges distinct findings, delays required evaluations, or bars separate review:
+
+- **Each proposal still answered:** every proposal receives its own published evaluation, by the same methods as any other under §9 (*Even-Handedness and No Steering*). Grouping never merges findings on what differs between proposals.
+- **Screen and timing:** the screen in §4.5 (*Constitutional Alignment Screen*) applies to each proposal on its own, and grouping never delays an evaluation required under §4.1 (*The Materiality Threshold*) through §5 (*Emergency Measures*) past its time limit under §7 (*Timing, Response, and No Veto*).
+- **Asking to be evaluated apart:** a proposer may ask that an element be evaluated separately, saying how it differs. The office answers in public, with reasons, and evaluates the element separately where it does differ.
 
 <a id="5-emergency-measures"></a>
 
