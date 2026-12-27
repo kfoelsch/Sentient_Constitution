@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
 <!-- canonical-section-sha256: 59b624d8e881bff581eeb9ed2e0f0453891ff3d7bb2145d9617b4f1e193905f1 -->
 <!-- source-title: 2. Why Enforcement Exists -->
 <!-- source-anchor: #2-why-enforcement-exists -->

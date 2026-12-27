@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: f522c2c7edbd614e8b6328730494251dd8c859717f78162f3c9d9772f96b904d -->
 <!-- source-title: 3.2 Prevention — General Standing Locks -->
 <!-- source-anchor: #32-prevention--general-standing-locks -->

@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
-<!-- canonical-section-sha256: ca199ee8dabafa7c9ec0f19b004109aee866592ea2f202147fc4026485e3a35c -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
+<!-- canonical-section-sha256: e2334b840932aaa43af226a0f3f4faf8268ffd67d138c8bb678a2e6f8200e52e -->
 <!-- source-title: 4. Lock Design and Enforcement -->
 <!-- source-anchor: #4-lock-design-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. Desenho e aplicação de bloqueios
 
-*Em termos simples: quando um bloqueio é necessário sob [§3.2 Prevenção — Bloqueios Gerais de Estado](#32-prevention--general-standing-locks), esta seção explica como desenhá-lo e aplicá-lo: especificá-lo, calibrá-lo, mantê-lo visível e revisável, identificar bloqueios especiais obrigatórios e regras especiais de violação que alteram escopo ou processo. Não reabre a medição do Capítulo Dez nem permite que contribuição compense bloqueio.*
+*Em termos simples: quando um bloqueio é necessário sob [§3.2 Prevenção — Bloqueios Gerais de Estado](#32-prevention--general-standing-locks), esta seção explica como desenhá-lo e aplicá-lo: especificá-lo, calibrá-lo, mantê-lo visível e revisável, identificar bloqueios especiais obrigatórios e regras especiais de violação que alteram escopo ou processo. Não reabre a medição do Capítulo Dez (Avaliação do Status) nem permite que contribuição compense bloqueio.*
 
 Desenhe um bloqueio nesta ordem:
 

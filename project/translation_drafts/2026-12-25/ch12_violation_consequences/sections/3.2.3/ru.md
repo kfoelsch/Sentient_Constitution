@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: d65500bfc78ec4f8722c290c1320e76ca707c1d178a547de30a9cd5b666a3cc7 -->
 <!-- source-title: 3.2.3 Special Locks for Particular Findings -->
 <!-- source-anchor: #323-special-locks-for-particular-findings -->

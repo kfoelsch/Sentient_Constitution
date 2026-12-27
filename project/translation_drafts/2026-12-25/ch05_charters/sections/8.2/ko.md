@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 828a0ada71bfaff9651ccbbd3a5894c30e213f1c84f4a0218765022d1eac2acf -->
 <!-- source-title: 8.2 When the Standing Check Fails -->
 <!-- source-anchor: #82-when-the-standing-check-fails -->

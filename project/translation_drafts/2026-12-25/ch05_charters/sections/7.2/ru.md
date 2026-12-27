@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 78c5cf5d5910aeb50633421d94f60237521b3b9e6de30200072e61cd8d8adf11 -->
 <!-- source-title: 7.2 Standing Check -->
 <!-- source-anchor: #72-standing-check -->

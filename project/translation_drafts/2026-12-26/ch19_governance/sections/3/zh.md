@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
 - 子节：[第3.1节](#31-mechanism-families-auditability-and-pluralism)（*机制类别、可审计性与多元性*）；[第3.2节](#32-eligibility-contested-selection-and-democratic-minimums)（*资格、竞争性选拔与民主最低要求*）；[第3.3节](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails)（*罢免类路径与任期中途移交保障*）。
 - 下游：诚信、战略、投票和角色义务依照
   - [第4至7节](#4-ethical-culture-and-integrity-federated-scale)；采纳与批准依照
-  - [第二十一章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)（21.000）；第四章中的正当性、参与和可质疑性，尤其是
+  - [第二十一章](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)（21.000）；第四章 (基本权利)中的正当性、参与和可质疑性，尤其是
   - [第XIV-A条 利益相关者系统参与和代表](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)，
   - [第XIV-B条 加权参与与防止象征性参与的约束](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints)，
   - [第XXVIII条 地位与参与状态](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)，以及下文正文所引的表达、集会和程序公正条款。

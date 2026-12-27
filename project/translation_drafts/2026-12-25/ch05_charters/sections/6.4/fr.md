@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 9eb3f90cf22f718ed04642e17d8b7ddd812e271584c549e9f0b0bbbb8b4b3fd2 -->
 <!-- source-title: 6.4 Which System Charter or Institutional Charter Holds Which Map -->
 <!-- source-anchor: #64-which-system-charter-or-institutional-charter-holds-which-map -->

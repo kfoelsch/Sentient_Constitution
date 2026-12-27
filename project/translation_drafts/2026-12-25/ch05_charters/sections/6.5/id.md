@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 04034c8e89abae57bb0a7267af2c7b0bde0e10ff65429c00d125e9142756eb0e -->
 <!-- source-title: 6.5 Changing Seat Rules and Seat Holders -->
 <!-- source-anchor: #65-changing-seat-rules-and-seat-holders -->

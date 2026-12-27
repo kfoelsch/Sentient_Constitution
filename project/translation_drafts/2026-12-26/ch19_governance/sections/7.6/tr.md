@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: 0ca4840eb08141a279dd7d9bc729d5e7d3935929097111195c79a5069684ebd3 -->
 <!-- source-title: 7.6 Related Rules -->
 <!-- source-anchor: #76-related-rules -->

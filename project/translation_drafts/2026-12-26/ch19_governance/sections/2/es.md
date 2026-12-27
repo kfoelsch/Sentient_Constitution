@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: 53472b2a79a3761ec9cfc7ae5c6d46fd110997586cef450539d89cd6a2ffc17d -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: cf945e4ba99742878d5eef9b6f6a117b2b0e5e5b08633b352f168d30f0072df5 -->
 <!-- source-title: 2. Why the Constitutional Contract Exists -->
 <!-- source-anchor: #2-why-the-constitutional-contract-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@ Todo sistema de reglas descansa en la autoridad de alguien para crearlas. Si esa
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines, a los que sirve este capítulo:
     - [Florecimiento](core_00.000_preamble.md#flourishing): el poder de gobierno se usa para los sintientes, no sobre ellos;
     - [Continuidad](core_00.000_preamble.md#continuity): la gobernanza legítima mantiene estables los sistemas compartidos entre generaciones;
-- Principios del Capítulo Dos:
+- Principios del Capítulo Dos (Valores y principios):
   - [§2.1 Restricciones de principios no negociables: seguridad y verdad](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§16.1 Estándar de administración responsable compartida](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard);
   - [§17 Gobernanza bajo disciplina de administración responsable](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);

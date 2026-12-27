@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: eb9dfeb95526727deb2d188a92ae7f877b4d9ddf8cadcc4797de3992af5e31e3 -->
 <!-- source-title: 4.4.1 Negligence and Neglect -->
 <!-- source-anchor: #441-negligence-and-neglect -->

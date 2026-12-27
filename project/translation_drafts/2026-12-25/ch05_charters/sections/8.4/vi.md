@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 4f110fc9804758d9ae0b8b1d3db2b3864d3332b061723d26dc2dcaea0ba43622 -->
 <!-- source-title: 8.4 When the Authenticity Check Fails -->
 <!-- source-anchor: #84-when-the-authenticity-check-fails -->

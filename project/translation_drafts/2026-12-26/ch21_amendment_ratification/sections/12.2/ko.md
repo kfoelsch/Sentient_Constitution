@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: a771b831f4d71e2e0a3067deaed971159a6f1dc576faebf544d88c9dc367406c -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 60c6f5fbaa33db39c6bbba34eff1d5a555691c216633e8d60aec3ba04d5ebaf8 -->
 <!-- source-title: 12.2 Adoption Document -->
 <!-- source-anchor: #122-adoption-document -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - 선행 사항은 [§12.1](#121-deliberate-adoption) 의도적 채택 요건이다.
 - 후속 사항은 [§7](#7-procedural-test-3--authority-chain-and-custody-validity) 문서 내용에 대한 절차 심사 3의 경로 확인이다.
-- 함께 읽을 사항은 [README.md](README.md) 및 [제3장 *문헌집*](definitions/corpus_and_authority.md#defi13-corpus) (권위 있는 코퍼스와 판 식별자 요건)이다.
+- 함께 읽을 사항은 [README.md](README.md) 및 [제3장(기초 정의) *문헌집*](definitions/corpus_and_authority.md#defi13-corpus) (권위 있는 코퍼스와 판 식별자 요건)이다.
 </details>
 
 <br>

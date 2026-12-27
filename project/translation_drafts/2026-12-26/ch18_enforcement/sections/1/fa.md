@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *به زبان ساده: فصل‌های پیشین رخداد و پیامد آن را تعیین می‌کنند و فصل مراجع می‌گوید چه کسی در اختلاف داوری می‌کند. این فصل درباره گام بعدی است، یعنی اجرای به‌موقع هر دستور الزام‌آور به دست مسئول و جلوگیری از گریز از آن.*
 
-**هدف:** فصل هجدهم می‌گوید [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) فرایند تعیین جایگاه، بازبینی مرجع و گواهی چگونه اجرا می‌شوند، تا دستور تنها با تحویل واقعی اجراشده محسوب شود.
+**هدف:** فصل هجدهم (اجرا) می‌گوید [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) فرایند تعیین جایگاه، بازبینی مرجع و گواهی چگونه اجرا می‌شوند، تا دستور تنها با تحویل واقعی اجراشده محسوب شود.
 
 **نقش:** جایگاه این فصل:
 
@@ -27,7 +27,7 @@
   - مهلت‌های اجرا و پیامد از دست رفتن آن‌ها.
 - **رعایت، حدود و ارجاع ویژه:**
   - امتناع، تعلل و عدم رعایت، از جمله از سوی مؤسسه مأمور اجرا؛
-  - گریز با هزینه، تأخیر، مرز، بازسازی یا تغییر هویت صوری، همراه با [Chapter Twenty §5 Anti-Evasion Clause](core_19.000_non_regression.md#5-anti-evasion-clause)؛
+  - گریز با هزینه، تأخیر، مرز، بازسازی یا تغییر هویت صوری، همراه با [Chapter Twenty §5 Anti-Evasion Clause](core_20.000_non_regression.md#5-anti-evasion-clause)؛
   - حدود خود اجرا تا دستور همان‌گونه که مقرر شده و نه بیشتر تحویل شود؛ و
   - ارجاع به اجرای ویژه برای پول و توقیف، خشونت احتمالی و ارزیابی علل ریشه‌ای.
 

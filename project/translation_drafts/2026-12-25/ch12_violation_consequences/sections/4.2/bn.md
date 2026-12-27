@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 1a771768c31c6c092359f4803073256299f337cf2ca283ead64b2a02c6f35b1d -->
 <!-- source-title: 4.2 Proportionality and Calibration -->
 <!-- source-anchor: #42-proportionality-and-calibration -->

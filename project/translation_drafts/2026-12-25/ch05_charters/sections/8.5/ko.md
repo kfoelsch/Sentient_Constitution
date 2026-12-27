@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 - **판정 주체:** 관할 포럼은 검증된 사실을 근거로 lock이 해당 수단에 적용되는지 판단하며, 적용된다고 주장한 당사자가 입증 책임을 진다.
 - **자체 선언:** 새 당사자라는 헌장 당사자 자체의 선언으로 판단하지 않는다.
 - **다른 운영 주체:** 해산된 주체와 실제로 하나의 운영을 이루지 않는 한 lock은 다른 운영 주체에 적용되지 않는다.
-- **고의적 회피:** 잠금을 피하려고 해산된 헌장 당사자를 다른 이름으로 재형성·부활·운영하거나 승계자, 지배 법인, 명의 대여 또는 페이퍼컴퍼니 보유 기구를 통해 그렇게 하는 것은 반헌법적 부정행위의 한 형태다. 포럼은 검증 사실을 근거로 [14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)에 따라 지정할 수 있다.
+- **고의적 회피:** 잠금을 피하려고 해산된 헌장 당사자를 다른 이름으로 재형성·부활·운영하거나 승계자, 지배 법인, 명의 대여 또는 페이퍼컴퍼니 보유 기구를 통해 그렇게 하는 것은 반헌법적 부정행위의 한 형태다. 포럼은 검증 사실을 근거로 [제14장: 반헌법적 위법행위 지정](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)에 따라 지정할 수 있다.

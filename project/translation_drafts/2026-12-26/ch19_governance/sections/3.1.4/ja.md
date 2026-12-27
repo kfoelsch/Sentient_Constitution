@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: b74c63f0bd0e03a5cbf3c2daa8499b702f3f2cd0b3ae9fb2ffc517ec4c6482db -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: e0fb294c256b4ae322549bb58925560861d599397c908753007e83acebc0f9ba -->
 <!-- source-title: 3.1.4 Contestation, Correction, and Pluralism -->
 <!-- source-anchor: #314-contestation-correction-and-pluralism -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@
   - **第XXIX-A条**（*正義の目的と範囲*）。
   - 採択された実施文書にある該当する手続完全性の保護。
   可能な場合、審査不能な権力の継続を避け、**平和的な継承または再授権**を用意すべきである。
-- **多元性：**本憲法は単一の世界的政体を義務づけない。境界、**非支配**、第四章の権利最低基準が守られれば、連邦間で複数の仕組みが共存できる。
+- **多元性：**本憲法は単一の世界的政体を義務づけない。境界、**非支配**、第四章 (基本的権利)の権利最低基準が守られれば、連邦間で複数の仕組みが共存できる。

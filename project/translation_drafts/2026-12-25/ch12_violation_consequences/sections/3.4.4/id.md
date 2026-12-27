@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 9b95fda0875b439247db70957f50c8b2c27be80d02c6083fafb3996bedf7f411 -->
 <!-- source-title: 3.4.4 Measuring Remedy Parity -->
 <!-- source-anchor: #344-measuring-remedy-parity -->

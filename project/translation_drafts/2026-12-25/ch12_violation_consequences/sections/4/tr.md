@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
-<!-- canonical-section-sha256: ca199ee8dabafa7c9ec0f19b004109aee866592ea2f202147fc4026485e3a35c -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
+<!-- canonical-section-sha256: e2334b840932aaa43af226a0f3f4faf8268ffd67d138c8bb678a2e6f8200e52e -->
 <!-- source-title: 4. Lock Design and Enforcement -->
 <!-- source-anchor: #4-lock-design-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. Kısıtlama tasarımı ve uygulaması
 
-*Yalın ifadeyle [§3.2 Önleme — Genel Statü Kilitleri](#32-prevention--general-standing-locks) uyarınca kısıtlama gerektiğinde bu bölüm onun nasıl tasarlanıp uygulanacağını açıklar. Kısıtlamanın nasıl belirtileceğini, ayarlanacağını, görünür ve incelenebilir tutulacağını, hangi özel kısıtlamaların zorunlu olduğunu ve hangi özel ihlal kurallarının kapsamı veya süreci değiştirdiğini belirtir. Onuncu Bölüm ölçümünü yeniden açmaz ve katkının bir kısıtlamayı mahsup etmesine izin vermez.*
+*Yalın ifadeyle [§3.2 Önleme — Genel Statü Kilitleri](#32-prevention--general-standing-locks) uyarınca kısıtlama gerektiğinde bu bölüm onun nasıl tasarlanıp uygulanacağını açıklar. Kısıtlamanın nasıl belirtileceğini, ayarlanacağını, görünür ve incelenebilir tutulacağını, hangi özel kısıtlamaların zorunlu olduğunu ve hangi özel ihlal kurallarının kapsamı veya süreci değiştirdiğini belirtir. Onuncu Bölüm (Statü Değerlendirmesi) ölçümünü yeniden açmaz ve katkının bir kısıtlamayı mahsup etmesine izin vermez.*
 
 Kısıtlamayı şu sırayla tasarlayın:
 

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: a771b831f4d71e2e0a3067deaed971159a6f1dc576faebf544d88c9dc367406c -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 60c6f5fbaa33db39c6bbba34eff1d5a555691c216633e8d60aec3ba04d5ebaf8 -->
 <!-- source-title: 12.2 Adoption Document -->
 <!-- source-anchor: #122-adoption-document -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - முந்தைய மேற்கோள்கள்: [§12.1](#121-deliberate-adoption) திட்டமிட்ட ஏற்புத் தேவை.
 - பிந்தைய மேற்கோள்கள்: [§7](#7-procedural-test-3--authority-chain-and-custody-validity) நடைமுறைச் சோதனை 3 ஆவண உள்ளடக்கத்துடன் சங்கிலிச் சோதனை.
-- இவற்றுடன் படிக்கவும்: [README.md](README.md) மற்றும் [அத்தியாயம் மூன்று *உரைத் தொகுப்பு*](definitions/corpus_and_authority.md#defi13-corpus) (அதிகாரப்பூர்வ உரைத் தொகுப்பு மற்றும் பதிப்பு அடையாள எதிர்பார்ப்புகள்).
+- இவற்றுடன் படிக்கவும்: [README.md](README.md) மற்றும் [அத்தியாயம் மூன்று (அடிப்படை வரையறைகள்) *உரைத் தொகுப்பு*](definitions/corpus_and_authority.md#defi13-corpus) (அதிகாரப்பூர்வ உரைத் தொகுப்பு மற்றும் பதிப்பு அடையாள எதிர்பார்ப்புகள்).
 </details>
 
 <br>

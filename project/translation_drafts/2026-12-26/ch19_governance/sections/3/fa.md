@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
 - زیربخش‌ها: [§3.1](#31-mechanism-families-auditability-and-pluralism) (*انواع سازوکار، حسابرسی‌پذیری و تکثر*)؛ [§3.2](#32-eligibility-contested-selection-and-democratic-minimums) (*صلاحیت، انتخاب رقابتی و حداقل‌های دموکراتیک*)؛ [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails) (*مسیرهای فراخوان و تضمین‌های انتقال میان‌دوره‌ای*).
 - پایین‌دست: وظایف یکپارچگی، راهبرد، رأی و نقش‌ها طبق
   - [§§ 4–7](#4-ethical-culture-and-integrity-federated-scale)؛ پذیرش و تصویب طبق
-  - [Chapter Twenty-One](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) مشروعیت، مشارکت و امکان اعتراض در فصل چهارم، به‌ویژه
+  - [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) مشروعیت، مشارکت و امکان اعتراض در فصل چهارم (حقوق بنیادین)، به‌ویژه
   - [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)،
   - [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints)،
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)، و مواد بیان، تجمع و انصاف رویه‌ای در متن الزام‌آور زیر.

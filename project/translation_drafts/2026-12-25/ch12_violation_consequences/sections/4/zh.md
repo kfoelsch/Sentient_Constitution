@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
-<!-- canonical-section-sha256: ca199ee8dabafa7c9ec0f19b004109aee866592ea2f202147fc4026485e3a35c -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
+<!-- canonical-section-sha256: e2334b840932aaa43af226a0f3f4faf8268ffd67d138c8bb678a2e6f8200e52e -->
 <!-- source-title: 4. Lock Design and Enforcement -->
 <!-- source-anchor: #4-lock-design-and-enforcement -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -8,7 +8,7 @@
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. 限制的设计与执行
 
-*简言之，依[§3.2 预防——一般持续限制](#32-prevention--general-standing-locks)确定需要限制后，本节规定如何设计和执行，包括明确限制、校准、保持可见和可审查、必须适用的特别限制，以及改变范围或程序的特别违规规则。它不重开第十章的衡量，也不允许以贡献抵销限制。*
+*简言之，依[§3.2 预防——一般持续限制](#32-prevention--general-standing-locks)确定需要限制后，本节规定如何设计和执行，包括明确限制、校准、保持可见和可审查、必须适用的特别限制，以及改变范围或程序的特别违规规则。它不重开第十章（地位评估）的衡量，也不允许以贡献抵销限制。*
 
 按以下顺序设计限制。
 

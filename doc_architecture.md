@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2771:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2771_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2771_ARCHIVED_2026-12-27.md) (base commit `4da24b511c`). Entries retain their original wording.
-
-**Two thousand seven hundred and seventy-second move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 4, 6, 6.4, 7, 7.1, 7.2, 9, 10 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Refreshed source pins and updated §6.3.4 for the cycle-gauge revision in move 2770.
+**Historical moves 2626–2772:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2772_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2772_ARCHIVED_2026-12-27.md) (base commit `fa9ef1c76e`). Entries retain their original wording.
 
 **Two thousand seven hundred and seventy-third move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4, 5 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and twentieth move (Reconcile two Spanish definition drafts, custodian, asked in session, 2026-12-27).** Reused the migrated Spanish text for Def.P-S1 and Def.P-S6 after comparing their English entries with the signed baseline. Corrected source links and article numbering, and recorded the drafts as awaiting review. Other languages remain pending. Published translations are unchanged. Committed.
 
 **Two thousand eight hundred and twenty-first move (Draft signed Subcore 17-B spending sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for §§3.1, 3.2 and 4.2 in all 19 languages against the source signed in move 2818. Updated coverage and the tracker. Other headings remain pending. Drafts are unpublished. Committed.
+
+**Two thousand eight hundred and twenty-second move (Reconcile citation titles in Chapters 5–21, custodian, asked in session, 2026-12-27).** Updated verified citation titles, link paths and navigation in Chapters 5, 12, 18, 19, 20 and 21 across 19 languages. Kept earlier pins for substantive changes and refreshed the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

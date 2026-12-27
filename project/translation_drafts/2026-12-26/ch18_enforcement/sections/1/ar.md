@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *بعبارة بسيطة: تقرر الفصول السابقة ما حدث وما يترتب عليه، ويبين فصل المنتديات من يفصل في النزاعات. يتناول هذا الفصل ما يلي ذلك، وهو ضمان تنفيذ كل أمر ملزم في وقته على يد جهة ما ومنع التحايل عليه.*
 
-**مقصد:** يبين الفصل الثامن عشر كيف تنفذ [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) لمسار الصفة ومراجعة المنتدى وعمليات الاعتماد، فلا يعد الأمر الملزم منفذاً إلا عند تقديمه فعلاً.
+**مقصد:** يبين الفصل الثامن عشر (الإنفاذ) كيف تنفذ [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) لمسار الصفة ومراجعة المنتدى وعمليات الاعتماد، فلا يعد الأمر الملزم منفذاً إلا عند تقديمه فعلاً.
 
 **الدور:** موضع هذا الفصل:
 
@@ -27,7 +27,7 @@
   - مهل التنفيذ وما يترتب على فواتها.
 - **الامتثال والحدود والإحالة الخاصة:**
   - الرفض والتسويف وعدم الامتثال، بما في ذلك من المؤسسة المكلفة بالتنفيذ؛
-  - التحايل بالكلفة أو التأخير أو الحدود أو إعادة الهيكلة أو تغيير الهوية الشكلية، ويقرأ مع [Chapter Twenty §5 Anti-Evasion Clause](core_19.000_non_regression.md#5-anti-evasion-clause)؛
+  - التحايل بالكلفة أو التأخير أو الحدود أو إعادة الهيكلة أو تغيير الهوية الشكلية، ويقرأ مع [Chapter Twenty §5 Anti-Evasion Clause](core_20.000_non_regression.md#5-anti-evasion-clause)؛
   - حدود التنفيذ نفسه حتى يقدم الأمر كما تقرر ولا يتجاوز؛ و
   - الإحالة للإنفاذ الخاص للمال والحجز والعنف المحتمل وتقييم الأسباب الجذرية.
 

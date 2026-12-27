@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *Nói đơn giản, các chương trước quyết định điều gì xảy ra và hệ quả, chương về diễn đàn nêu ai xét tranh chấp. Chương này bảo đảm mọi lệnh ràng buộc được ai đó thi hành đúng hạn và không thể bị né tránh.*
 
-**Mục đích:** Chương Mười tám nêu cách thi hành [lệnh ràng buộc](definitions/accountability_and_redress.md#defa-s14-binding-order) của quy trình xác định vị thế, xem xét tại diễn đàn và chứng nhận, để lệnh chỉ được tính khi thực sự được thực hiện.
+**Mục đích:** Chương Mười tám (Thi hành) nêu cách thi hành [lệnh ràng buộc](definitions/accountability_and_redress.md#defa-s14-binding-order) của quy trình xác định vị thế, xem xét tại diễn đàn và chứng nhận, để lệnh chỉ được tính khi thực sự được thực hiện.
 
 **Vai trò:** Vị trí của chương này
 
@@ -27,7 +27,7 @@
   - thời hạn thi hành và hệ quả khi quá hạn.
 - **Tuân thủ, giới hạn và chuyển tuyến đặc biệt:**
   - từ chối, trì hoãn và không tuân thủ, kể cả bởi thể chế phải thi hành;
-  - lẩn tránh qua chi phí, trì hoãn, biên giới, tái cấu trúc hay đổi danh tính chính thức, đọc cùng [Chương Hai mươi §5 Điều khoản chống lẩn tránh](core_19.000_non_regression.md#5-anti-evasion-clause);
+  - lẩn tránh qua chi phí, trì hoãn, biên giới, tái cấu trúc hay đổi danh tính chính thức, đọc cùng [Chương Hai mươi §5 Điều khoản chống lẩn tránh](core_20.000_non_regression.md#5-anti-evasion-clause);
   - giới hạn thi hành để thực hiện đúng quyết định và không vượt quá; và
   - chuyển đến thi hành đặc biệt đối với tiền và thu giữ, nguy cơ bạo lực và đánh giá nguyên nhân gốc.
 

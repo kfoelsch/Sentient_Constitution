@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: af05efbf1acde4d68463dd670a129c32313ff135e8497204da1045bad70e7bc8 -->
 <!-- source-title: 6.7.3 If Events Remove the Last Qualified Substitute -->
 <!-- source-anchor: #673-if-events-remove-the-last-qualified-substitute -->

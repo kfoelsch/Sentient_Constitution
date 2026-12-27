@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 5161d7d65b4478a229c1ca16bc540d2aea632d1807b33dfb32c54865319541f4 -->
 <!-- source-title: 3.6 If a System Charter or Institutional Charter Is Missing -->
 <!-- source-anchor: #36-if-a-system-charter-or-institutional-charter-is-missing -->

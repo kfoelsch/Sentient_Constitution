@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: f4c6140f47a1598b6a478ad2d0a4fa61a1464901d0569dc8812cff2ae2bdb499 -->
 <!-- source-title: 6.7.2 While a Gap Is Open -->
 <!-- source-anchor: #672-while-a-gap-is-open -->

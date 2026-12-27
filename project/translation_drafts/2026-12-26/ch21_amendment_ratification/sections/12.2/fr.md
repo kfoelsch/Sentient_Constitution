@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: a771b831f4d71e2e0a3067deaed971159a6f1dc576faebf544d88c9dc367406c -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 60c6f5fbaa33db39c6bbba34eff1d5a555691c216633e8d60aec3ba04d5ebaf8 -->
 <!-- source-title: 12.2 Adoption Document -->
 <!-- source-anchor: #122-adoption-document -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - Références en amont : [§12.1](#121-deliberate-adoption) exigence d’adoption délibérée.
 - Références en aval : [§7](#7-procedural-test-3--authority-chain-and-custody-validity) contrôles de chaîne du test procédural 3 selon le document.
-- À lire avec : [README.md](README.md) et [Chapitre Trois *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (attentes relatives au corpus faisant autorité et à l’identifiant d’édition).
+- À lire avec : [README.md](README.md) et [Chapitre Trois (Définitions fondamentales) *Corpus*](definitions/corpus_and_authority.md#defi13-corpus) (attentes relatives au corpus faisant autorité et à l’identifiant d’édition).
 </details>
 
 <br>

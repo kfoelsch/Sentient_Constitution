@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: 08718ed5c604b9501625be7291c9706488905e76c1ef9ec628a7c6107565e6a5 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: 036aebe8ad2f10840c5b3cc10ce5a1474b7d3826cbc24035a556cf7b8d6e5681 -->
 <!-- source-title: 3.2.4 Selection-Funding Boundaries -->
 <!-- source-anchor: #324-selection-funding-boundaries -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - **حدود اور ان کا اطلاق:**
   - **رقم اظہار نہیں:** [**Article XI-B**](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*عام اظہار*) کے تحت انتخاب پر اثر کے لیے دینا یا خرچ کرنا طرز عمل ہے، اظہار نہیں۔ مہم، امیدوار، نامزد شخص اور مقرر کرنے والے کو عطیات محدود کیے جا سکتے اور کرنے چاہئیں، نیچے کی حدیں اظہار پر نہیں۔ مقصد ہے انتخاب مجاز برادری کی عکاسی کرے، امیدوار کے پیچھے رقم کی نہیں۔
   - **دائرہ:** جہاں جواز کا طریقہ مہم، نامزدگی یا مقابلہ جاتی تقرری سے حکمرانی چنتا ہے وہاں یہ حدود لاگو ہیں۔ اپنے دیانت کے اصول والے قرعے یا وفاقی یا معاہداتی ڈیزائن میں رکن اداروں کے توثیقی ووٹوں پر لاگو نہیں۔
-  - **طریقے سے غیر جانب داری:** حدود عطیے کی زیادہ سے زیادہ مقدار لازم کرتی ہیں، امیدوار کے خرچ کی حد یا عوامی مالی مدد نہیں۔ اپنانے والا امیدواروں کے خرچ کی حد رکھ سکتا ہے، جو نقطہ نظر سے غیر جانب دار اور حریف کی مسابقت کے لیے کافی بلند ہو۔ خفیہ یا نااہل رقم سے انتخاب طے ہونے والی ساخت **مقابلہ جاتی انتخاب** میں ناکام ہے۔ بیرونی قانون حد روکے تو جہاں اجازت ہو لاگو کر کے خلا [Chapter Twenty-Two](core_21.000_expansion_supremacy.md#7-relation-to-applicable-external-law) کے تحت شائع کرے۔
+  - **طریقے سے غیر جانب داری:** حدود عطیے کی زیادہ سے زیادہ مقدار لازم کرتی ہیں، امیدوار کے خرچ کی حد یا عوامی مالی مدد نہیں۔ اپنانے والا امیدواروں کے خرچ کی حد رکھ سکتا ہے، جو نقطہ نظر سے غیر جانب دار اور حریف کی مسابقت کے لیے کافی بلند ہو۔ خفیہ یا نااہل رقم سے انتخاب طے ہونے والی ساخت **مقابلہ جاتی انتخاب** میں ناکام ہے۔ بیرونی قانون حد روکے تو جہاں اجازت ہو لاگو کر کے خلا [باب بائیسواں — توسیع اور بالادستی](core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law) کے تحت شائع کرے۔
   - **مخالفت کا تحفظ:** یہ قواعد اوپر محفوظ تنظیم، رابطے اور اختلاف کو روکنے کے لیے نہ ہوں۔
 - **کون دے سکتا ہے:**
   - **اہل ذرائع:** صرف اختیار دینے والی برادری کے صاحب احساس اپنے وسائل سے رقم یا غیر نقد مدد دے سکتے ہیں۔ ادارے، کمپنیاں، یونینیں، انجمنیں اور فنڈ سمیت، اور نظام نہیں دے سکتے۔
@@ -27,5 +27,5 @@
   - **انکشاف:** امیدوار، نامزد یا مقرر کرنے والے کے لیے [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) کی اہم رقم، غیر نقد مدد یا منظم مہم انتخاب سے پہلے اتنی جلدی ظاہر ہو کہ برادری اس پر غور کر سکے۔ [Subcore 18-B §3 Disclosure Register and Protected-Identity Route](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) عطیات کی عوامی فہرست اور انتقام کے خطرے والے عطیہ دہندہ کا نام نجی رکھتے ہوئے رقم ظاہر رکھنے کا طریقہ بتاتا ہے۔
   - **انحصار:** منتخب صاحب احساس اور مددگار کے درمیان نمایاں انحصار پیدا کرنے والی مدد **آرٹیکل XV-A** (*قبضہ مخالف ساخت*) کے تحت ٹکراؤ ہے۔ اسے ظاہر کیا جائے اور منتخب فرد ان معاملات سے الگ رہے جن میں مددگار کا اہم مفاد ہو۔
 - **نفاذ اور جائزہ:**
-  - **نفاذ:** تعمیل کی جانچ امیدواروں اور مقرر کرنے والوں سے ساختی طور پر الگ [**Integrity**](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) فورم یا مساوی آزاد جانچ کرے۔ یہ اصلاح، نااہل رقم کی واپسی اور اہم خلاف ورزی پر نااہلی کا حکم دے سکتا ہے۔ خلاف ورزیاں [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) کے تحت دیانت کے محرک ہیں اور [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) کے تحت نمٹائی جاتی ہیں۔
+  - **نفاذ:** تعمیل کی جانچ امیدواروں اور مقرر کرنے والوں سے ساختی طور پر الگ [**Integrity**](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) فورم یا مساوی آزاد جانچ کرے۔ یہ اصلاح، نااہل رقم کی واپسی اور اہم خلاف ورزی پر نااہلی کا حکم دے سکتا ہے۔ خلاف ورزیاں [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) کے تحت دیانت کے محرک ہیں اور [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) کے تحت نمٹائی جاتی ہیں۔
   - **نتائج کا جائزہ:** [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*اقتدار جمانے کی ممانعت اور دوبارہ جائزے کی اہلیت*) کے تحت ہر دوری تصدیق پر جانچیں کہ حدود قبضہ کم کرتی ہیں یا نہیں، صرف تعمیل نہیں، اور کمی پر انہیں بدلیں۔ شائع کیے جانے والے پیمانے [Subcore 18-B §8 Outcome Review Measures](subcore_19.020_selection_funding.md#8-outcome-review-measures) میں ہیں۔

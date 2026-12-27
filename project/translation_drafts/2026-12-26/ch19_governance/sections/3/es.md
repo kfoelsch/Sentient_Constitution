@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,7 +19,7 @@
 - Subsecciones: [§3.1](#31-mechanism-families-auditability-and-pluralism) (*Familias de mecanismo, auditabilidad y pluralismo*); [§3.2](#32-eligibility-contested-selection-and-democratic-minimums) (*Elegibilidad, selección con contienda y mínimos democráticos*); [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails) (*Vías de clase revocatoria y salvaguardas de transferencia a mitad de ciclo*).
 - Destino: obligaciones de integridad, estrategia, voto y rol bajo
   - [§§ 4–7](#4-ethical-culture-and-integrity-federated-scale); adopción y ratificación bajo
-  - [Capítulo Veintiuno](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000), legitimidad, participación e impugnación en el Capítulo Cuatro, especialmente
+  - [Capítulo Veintiuno](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000), legitimidad, participación e impugnación en el Capítulo Cuatro (Derechos fundamentales), especialmente
   - [Artículo XIV-A: Participación y representación sistémica de las partes afectadas](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation),
   - [Artículo XIV-B: Participación ponderada y restricciones contra la representación simbólica](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints),
   - [Artículo XXVIII: Trayectoria y estatus de participación](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), y los artículos de expresión, asamblea y equidad procedimental indicados en el texto operativo.

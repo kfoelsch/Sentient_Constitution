@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
-<!-- canonical-section-sha256: ad5f3aaf063598c47decb5b44c16ac3197c49e802f1099e783984d6872dae997 -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
+<!-- canonical-section-sha256: 60986b7c0f0c28d9cc133584d20afda8825376dd8e108cb3bca0d35159f928e5 -->
 <!-- source-title: 8.5 When a Dissolved Chartered Party Returns -->
 <!-- source-anchor: #85-when-a-dissolved-chartered-party-returns -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@ El regreso de una Parte constituida disuelta se trata así:
 - **Quién decide:** el foro competente decide, con base en hechos verificados, si el bloqueo alcanza al vehículo. La carga recae en la parte que afirma que sí lo alcanza.
 - **Afirmación propia:** la declaración de la Parte constituida de que es nueva no resuelve la cuestión.
 - **Otras Partes operadoras:** el bloqueo no alcanza a otra Parte operadora, salvo que en realidad constituya una sola operación con la Parte disuelta.
-- **Evasión deliberada:** volver a constituir, reactivar u operar una Parte constituida disuelta bajo otro nombre, o mediante una entidad sucesora, entidad controlada o vehículo bajo titularidad nominativa o de fachada, para eludir el bloqueo, constituye una modalidad de inconducta anticonstitucional. Un foro puede designarla conforme al [14](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), con base en hechos verificados.
+- **Evasión deliberada:** volver a constituir, reactivar u operar una Parte constituida disuelta bajo otro nombre, o mediante una entidad sucesora, entidad controlada o vehículo bajo titularidad nominativa o de fachada, para eludir el bloqueo, constituye una modalidad de inconducta anticonstitucional. Un foro puede designarla conforme al [CAPÍTULO CATORCE: DESIGNACIÓN DE CONDUCTA INDEBIDA ANTICONSTITUCIONAL](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), con base en hechos verificados.

@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: bcd3b89bd0cb4528c10e996e4de5a2f07d11db349e5dd1e1a832bffa15fa7d4c -->
 <!-- source-title: 7.4 What the Formation Check May Use as Evidence -->
 <!-- source-anchor: #74-what-the-formation-check-may-use-as-evidence -->

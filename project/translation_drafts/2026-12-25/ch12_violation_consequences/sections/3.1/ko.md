@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 566e980122f7545ea1b81d451fe8547aafc84b13b67d54f943ad0008fac66986 -->
 <!-- source-title: 3.1 Remedy and Correction -->
 <!-- source-anchor: #31-remedy-and-correction -->

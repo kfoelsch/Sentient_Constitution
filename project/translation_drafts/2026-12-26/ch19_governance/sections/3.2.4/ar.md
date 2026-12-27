@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: 08718ed5c604b9501625be7291c9706488905e76c1ef9ec628a7c6107565e6a5 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: 036aebe8ad2f10840c5b3cc10ce5a1474b7d3826cbc24035a556cf7b8d6e5681 -->
 <!-- source-title: 3.2.4 Selection-Funding Boundaries -->
 <!-- source-anchor: #324-selection-funding-boundaries -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - **الحدود ومجالها:**
   - **المال ليس كلاماً:** بموجب [**Article XI-B**](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*التعبير العادي*)، إعطاء المال أو إنفاقه للتأثير في الاختيار سلوك لا تعبير. يمكن وينبغي تقييد مساهمات الحملات والمرشحين ومن يسميهم ومن يعينهم، والحدود التالية ليست قيوداً على التعبير. الغرض أن يعكس الاختيار المجتمع المفوض لا مال المرشح.
   - **النطاق:** تسري هذه الحدود حيث تختار آلية المشروعية سلطة الحكم بالحملة أو الترشيح أو التعيين التنافسي. لا تسري على القرعة ذات شرط النزاهة الخاص، ولا على تصويت التصديق لهيئات الأعضاء في التصاميم الاتحادية أو التعاهدية.
-  - **حياد الآلية:** تشترط الحدود سقفاً للمساهمات ولا تشترط حداً لإنفاق المرشح أو تمويلاً عاماً. يجوز للمتبني وضع حد للإنفاق للمرشحين ومن رشحوا، على أن يكون محايداً تجاه الرأي ومرتفعاً بما يكفي لمنافسة المعارض. يفشل التصميم الذي يحسم فيه تمويل غير معلن أو غير مؤهل الاختيار فحص **الاختيار التنافسي**. حيث يمنع القانون الخارجي حداً يطبقه المتبني بقدر ما يسمح وينشر الفجوة وفق [Chapter Twenty-Two](core_21.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
+  - **حياد الآلية:** تشترط الحدود سقفاً للمساهمات ولا تشترط حداً لإنفاق المرشح أو تمويلاً عاماً. يجوز للمتبني وضع حد للإنفاق للمرشحين ومن رشحوا، على أن يكون محايداً تجاه الرأي ومرتفعاً بما يكفي لمنافسة المعارض. يفشل التصميم الذي يحسم فيه تمويل غير معلن أو غير مؤهل الاختيار فحص **الاختيار التنافسي**. حيث يمنع القانون الخارجي حداً يطبقه المتبني بقدر ما يسمح وينشر الفجوة وفق [الفصل الثاني والعشرون — التوسع والسمو](core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law).
   - **حماية المعارضة:** لا تستخدم هذه القواعد لردع التنظيم والتواصل والمعارضة المحمية أعلاه.
 - **کالموارد المسموح لها بالعطاء:**
   - **المصادر المؤهلة:** الكائنات ذات الإحساس المنتمية للمجتمع المفوض وحدها، ومن مواردها، تقدم المال أو الدعم العيني. لا يجوز للمؤسسات، بما فيها الشركات والنقابات والجمعيات والصناديق، ولا للنظم ذلك.
@@ -27,5 +27,5 @@
   - **الإفصاح:** يجب إعلان المال المؤثر أو الدعم العيني أو الحملة المنظمة من [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) لمرشح أو مسمى أو معين قبل حسم الاختيار وفي وقت يكفي لوزنها. يبين [Subcore 18-B §3 Disclosure Register and Protected-Identity Route](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) نشر الهبات وحماية اسم المتبرع المعرض للانتقام مع بقاء المبلغ علنياً.
   - **الاعتماد:** الدعم الذي ينشئ اعتماداً مادياً بين الكائن المختار والداعم تعارض بموجب **المادة XV-A** (*بنية منع الاستحواذ*). يجب كشفه وعلى المختار التنحي عن المسائل ذات المصلحة المادية للداعم فيها.
 - **الإنفاذ والمراجعة:**
-  - **الإنفاذ:** تدقق الامتثال هيئة منفصلة بنيوياً عن المرشحين والمعينين، وهي منتدى [**Integrity**](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) أو فحص مستقل مكافئ. يجوز أن تأمر بالتصحيح واسترداد الأموال غير المؤهلة والاستبعاد عند انتهاك مادي. الانتهاكات محفزات نزاهة وفق [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) وتعالج بموجب [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
+  - **الإنفاذ:** تدقق الامتثال هيئة منفصلة بنيوياً عن المرشحين والمعينين، وهي منتدى [**Integrity**](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) أو فحص مستقل مكافئ. يجوز أن تأمر بالتصحيح واسترداد الأموال غير المؤهلة والاستبعاد عند انتهاك مادي. الانتهاكات محفزات نزاهة وفق [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) وتعالج بموجب [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off).
   - **مراجعة النتائج:** عند كل إعادة تحقق دورية بموجب [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*منع ترسيخ السلطة وقابلية المراجعة*) يختبر المتبني هل تقلل الحدود الاستحواذ لا مجرد اتباعها ويعدلها حيث تقصر. المقاييس المنشورة في [Subcore 18-B §8 Outcome Review Measures](subcore_19.020_selection_funding.md#8-outcome-review-measures).

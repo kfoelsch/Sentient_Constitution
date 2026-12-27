@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: a771b831f4d71e2e0a3067deaed971159a6f1dc576faebf544d88c9dc367406c -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 60c6f5fbaa33db39c6bbba34eff1d5a555691c216633e8d60aec3ba04d5ebaf8 -->
 <!-- source-title: 12.2 Adoption Document -->
 <!-- source-anchor: #122-adoption-document -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -12,7 +12,7 @@
 
 - ก่อนหน้า [§12.1](#121-deliberate-adoption) ข้อกำหนดการรับรองโดยเจตนา
 - ขั้นต่อไป [§7](#7-procedural-test-3--authority-chain-and-custody-validity) การตรวจสายตามการทดสอบเชิงกระบวนการ 3 เทียบเนื้อหาเอกสาร
-- อ่านร่วมกับ [README.md](README.md) และ [บทที่ 3 *ประมวล*](definitions/corpus_and_authority.md#defi13-corpus) (ข้อคาดหวังเรื่องคลังข้อความที่มีอำนาจและรหัสฉบับ)
+- อ่านร่วมกับ [README.md](README.md) และ [บทที่ 3 (คำนิยามพื้นฐาน) *ประมวล*](definitions/corpus_and_authority.md#defi13-corpus) (ข้อคาดหวังเรื่องคลังข้อความที่มีอำนาจและรหัสฉบับ)
 </details>
 
 <br>

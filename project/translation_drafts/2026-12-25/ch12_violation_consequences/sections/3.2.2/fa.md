@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: b59435053398b136d9bd085f0c97edce8b109b5b654a61e0aff7cee7a5dc1e8d -->
 <!-- source-title: 3.2.2 Governance-Voting and Stakeholder-Participation Pathways -->
 <!-- source-anchor: #322-governance-voting-and-stakeholder-participation-pathways -->

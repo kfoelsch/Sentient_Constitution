@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 2dd3657346cc73a5349ae55996eaa2c42d1b14c77587b99b1a62ff94fcdeba0c -->
 <!-- source-title: 7. Formation Check: Office-Holder Standing and Authenticity -->
 <!-- source-anchor: #7-formation-check-office-holder-standing-and-authenticity -->

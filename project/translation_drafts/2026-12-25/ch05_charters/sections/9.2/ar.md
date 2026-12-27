@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 07782dcb9e0a2dd35223425d861e115d59df7ceddbaea03500b88c70c8c73125 -->
 <!-- source-title: 9.2 No Quiet Widening of Scope -->
 <!-- source-anchor: #92-no-quiet-widening-of-scope -->

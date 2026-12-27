@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: c072eac44a96622c6f3eec545dd61011c5f46a52868762b9795a0dc6ad4be396 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: a539e3bc9b9c44aa6e37ddcabbc37d2345a28e2202d7b9d2dae172971b58d948 -->
 <!-- source-title: 3.2.1 Reach of the Democratic Minimums -->
 <!-- source-anchor: #321-reach-of-the-democratic-minimums -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 [§3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession](#323-contested-selection-opposition-protection-and-peaceful-succession) இன் ஜனநாயக நிறுவனக் குறைந்தபட்சச் சோதனைகள் எல்லா அதிகாரமளிப்புக்கும் வடிவமைப்புக்கும் பொருந்தும்:
 
-- இச்சோதனைகள் [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (மூன்றாம் அத்தியாயம்) மற்றும் முறையின் வரம்பிலுள்ள பிற அதிகாரமளிப்புச் செயல்களுக்கும் பொருந்தும்.
+- இச்சோதனைகள் [**Foundational Constitutional Choice**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (மூன்றாம் அத்தியாயம் (அடிப்படை வரையறைகள்)) மற்றும் முறையின் வரம்பிலுள்ள பிற அதிகாரமளிப்புச் செயல்களுக்கும் பொருந்தும்.
 - இக்குறைந்தபட்சங்கள் **முறை சாராதவை**, ஒரே ஆட்சிவகையை வற்புறுத்தாது, பிரதிநிதி, குலுக்கல், கூட்டமைப்பு ஒப்புதல், **உடன்படிக்கை, ஒப்பந்தம் அல்லது அரசமைப்புச் சாசனம்**, கலப்பு வடிவங்களுக்கும் பொருந்தும்.
 - **உறுப்புரை XII-A** (*கூட்டம், எதிர்ப்பு, அமைதியான போராட்டம்*) ([*Dissent and peaceful protest floor*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)) பாதுகாக்கும் அதிகாரத்துக்கு எதிரான கருத்து அல்லது அமைதிப் போராட்டம் எவருடைய ஆட்சிப் பங்கேற்பையும் பறிக்கக்கூடாது. அது:
     - ஆட்சியில் வாக்களித்தல், பதவிக்குப் போட்டியிடுதல், பதவி வகித்தல், மன்றத்தில் சேவை அல்லது மீளப்பெறலில் பங்கேற்புரிமையைக் குறைக்கக்கூடாது; அல்லது

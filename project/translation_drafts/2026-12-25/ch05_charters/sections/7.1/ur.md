@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 32217856988bca7ea8bf8a5521cdd67db0a48e131ea7142e3700a500bacef24e -->
 <!-- source-title: 7.1 What Is Covered -->
 <!-- source-anchor: #71-what-is-covered -->

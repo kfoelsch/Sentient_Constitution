@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: c072eac44a96622c6f3eec545dd61011c5f46a52868762b9795a0dc6ad4be396 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: a539e3bc9b9c44aa6e37ddcabbc37d2345a28e2202d7b9d2dae172971b58d948 -->
 <!-- source-title: 3.2.1 Reach of the Democratic Minimums -->
 <!-- source-anchor: #321-reach-of-the-democratic-minimums -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 [§3.2.3 প্রতিদ্বন্দ্বিতামূলক নির্বাচন, বিরোধিতার সুরক্ষা ও শান্তিপূর্ণ উত্তরাধিকার](#323-contested-selection-opposition-protection-and-peaceful-succession) অংশের গণতান্ত্রিক প্রতিষ্ঠানের ন্যূনতম যাচাই সব অনুমোদন ও সব নকশার ক্ষেত্রে প্রযোজ্য।
 
-- এই যাচাই [**মৌলিক সাংবিধানিক নির্বাচন**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (তৃতীয় অধ্যায়) এবং ব্যবস্থার আওতায় অন্য সব অনুমোদনমূলক কাজের ক্ষেত্রে প্রযোজ্য।
+- এই যাচাই [**মৌলিক সাংবিধানিক নির্বাচন**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) (তৃতীয় অধ্যায় (মৌলিক সংজ্ঞা)) এবং ব্যবস্থার আওতায় অন্য সব অনুমোদনমূলক কাজের ক্ষেত্রে প্রযোজ্য।
 - যাচাইগুলো **ব্যবস্থার ধরন সম্পর্কে নিরপেক্ষ**। এগুলো কোনো এক ধরনের রাজনৈতিক ব্যবস্থা চাপিয়ে দেয় না এবং প্রতিনিধিত্বমূলক, লটারিভিত্তিক, ফেডারেটেড অনুমোদন, **চুক্তি, সমঝোতা বা সাংবিধানিক সনদ** এবং সংকর নকশায় সমানভাবে প্রযোজ্য।
 - ক্ষমতাসীনদের বিরুদ্ধে ভিন্নমত বা শান্তিপূর্ণ প্রতিবাদ, যা **অনুচ্ছেদ XII-A** (*সমাবেশ, ভিন্নমত ও শান্তিপূর্ণ প্রতিবাদ*) সুরক্ষিত করে ([*ভিন্নমত ও শান্তিপূর্ণ প্রতিবাদের ন্যূনতম সুরক্ষা*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)), কখনো কাউকে শাসনে অংশ নেওয়া থেকে বঞ্চিত করবে না। এটি
     - শাসনে ভোট দেওয়া, পদপ্রার্থী হওয়া, পদে থাকা, ফোরামে সেবা করা বা প্রত্যাহারে অংশ নেওয়ার অধিকার কমাবে না, এবং

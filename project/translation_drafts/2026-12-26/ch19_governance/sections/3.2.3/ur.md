@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: a13c04adebb04307bdde20ae524f1bb03fb211d920b2abb8b6b9f437cce7afe0 -->
 <!-- source-title: 3.2.3 Contested Selection, Opposition Protection, and Peaceful Succession -->
 <!-- source-anchor: #323-contested-selection-opposition-protection-and-peaceful-succession -->

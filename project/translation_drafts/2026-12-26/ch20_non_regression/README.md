@@ -1,9 +1,7 @@
 # Chapter Twenty Hindi language correction translation drafts
 
-Current coverage: **8 of 8 headings drafted** across 19 languages. All headings are drafted.
+3 headings match current text in all 19 languages. Citation or navigation updates were checked for §§2. Earlier drafts for chapter, 1, 3, 4, 7 retain their original pins for review.
 
-Source: `core_19.000_non_regression.md`, SHA-256 `6b07d3c9a67c429a67d90cb433549bb4757c8d042ed6ed603e74333e47640da8`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_20.000_non_regression.md`, SHA-256 `39b1e45177db5b4f9df86e723eb5aece3aea8100c41f092e06eb5956c1a887aa`. Drafts remain unreviewed and unpublished. The current whole file has not been re-signed.
 
-Drafts follow the current English source and its published structure.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

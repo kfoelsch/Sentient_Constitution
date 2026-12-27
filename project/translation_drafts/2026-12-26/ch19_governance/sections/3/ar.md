@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
 - الأقسام الفرعية: [§3.1](#31-mechanism-families-auditability-and-pluralism) (*أنواع الآليات وقابلية التدقيق والتعددية*)؛ [§3.2](#32-eligibility-contested-selection-and-democratic-minimums) (*الأهلية والاختيار المتنافس عليه والحدود الديمقراطية الدنيا*)؛ [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails) (*مسارات سحب التفويض وضوابط النقل في منتصف الدورة*).
 - اللاحق: واجبات النزاهة والاستراتيجية والتصويت والأدوار بموجب
   - [§§ 4–7](#4-ethical-culture-and-integrity-federated-scale)؛ والتبني والتصديق بموجب
-  - [Chapter Twenty-One](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) المشروعية والمشاركة وقابلية الطعن في الفصل الرابع، خاصة
+  - [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000) المشروعية والمشاركة وقابلية الطعن في الفصل الرابع (الحقوق الأساسية)، خاصة
   - [Article XIV-A: Stakeholder System Participation and Representation](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)،
   - [Article XIV-B: Weighted Participation and Anti-Token Constraints](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints)،
   - [Article XXVIII: Standing and Participation Status](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)، ومواد التعبير والتجمع والإنصاف الإجرائي المشار إليها في النص الملزم أدناه.

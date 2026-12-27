@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
 <!-- canonical-section-sha256: 47d6e94d12c6d1fea02c8de2fcb78fbfaac1bbc20c4209e7849ba04d11fa086d -->
 <!-- source-title: 7.1 Authorized Roles and Competency -->
 <!-- source-anchor: #71-authorized-roles-and-competency -->

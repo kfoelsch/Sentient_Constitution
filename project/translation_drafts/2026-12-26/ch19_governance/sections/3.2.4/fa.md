@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: 08718ed5c604b9501625be7291c9706488905e76c1ef9ec628a7c6107565e6a5 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: 036aebe8ad2f10840c5b3cc10ce5a1474b7d3826cbc24035a556cf7b8d6e5681 -->
 <!-- source-title: 3.2.4 Selection-Funding Boundaries -->
 <!-- source-anchor: #324-selection-funding-boundaries -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -13,7 +13,7 @@
 - **حدود چیست و کجا اعمال می‌شود:**
   - **پول گفتار نیست:** طبق [**Article XI-B**](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) (*بیان عادی*) دادن یا خرج کردن برای اثرگذاری بر انتخاب رفتار است نه بیان. کمک به کارزار، نامزد، معرفی‌شونده و منصوب‌کننده می‌تواند و باید محدود شود و حدود زیر محدودیت بیان نیست. هدف بازتاب جامعه اختیاردهنده است نه پول پشت نامزد.
   - **دامنه:** این حدود جایی است که سازوکار مشروعیت اختیار حکمرانی را با کارزار، نامزدی یا انتصاب رقابتی برمی‌گزیند. بر قرعه با شرط یکپارچگی خود یا رأی تصویب نهادهای عضو در طرح فدرال یا پیمانی اعمال نمی‌شود.
-  - **بی‌طرفی سازوکار:** حدود سقف کمک می‌خواهند، نه محدودیت خرج نامزد یا بودجه عمومی. پذیرنده می‌تواند سقف خرج نامزد و معرفی‌شونده بگذارد، بی‌طرف نسبت به دیدگاه و به اندازه کافی بالا برای رقابت رقیب. طرحی که پول پنهان یا غیرمجاز انتخاب را تعیین کند از آزمون **انتخاب رقابتی** رد می‌شود. اگر قانون بیرونی حدی را منع کند، پذیرنده تا حد مجاز اعمال و شکاف را طبق [Chapter Twenty-Two](core_21.000_expansion_supremacy.md#7-relation-to-applicable-external-law) منتشر می‌کند.
+  - **بی‌طرفی سازوکار:** حدود سقف کمک می‌خواهند، نه محدودیت خرج نامزد یا بودجه عمومی. پذیرنده می‌تواند سقف خرج نامزد و معرفی‌شونده بگذارد، بی‌طرف نسبت به دیدگاه و به اندازه کافی بالا برای رقابت رقیب. طرحی که پول پنهان یا غیرمجاز انتخاب را تعیین کند از آزمون **انتخاب رقابتی** رد می‌شود. اگر قانون بیرونی حدی را منع کند، پذیرنده تا حد مجاز اعمال و شکاف را طبق [فصل بیست و دوم — گسترش و برتری](core_22.000_expansion_supremacy.md#7-relation-to-applicable-external-law) منتشر می‌کند.
   - **حفاظت مخالفت:** قواعد نباید برای بازداشتن سازماندهی، ارتباط و مخالفت حفاظت‌شده بالا به کار روند.
 - **چه کسی می‌تواند بدهد:**
   - **منابع مجاز:** فقط موجودات دارای احساس عضو جامعه اختیاردهنده از منابع خود پول یا حمایت غیرنقدی می‌دهند. نهادها، از جمله شرکت، اتحادیه، انجمن و صندوق، و سامانه‌ها نمی‌توانند.
@@ -27,5 +27,5 @@
   - **افشا:** پول مؤثر، حمایت غیرنقدی یا کارزار سازمان‌یافته [**interested party**](definitions/governance_architecture.md#defa-s46-interested-party) برای نامزد یا منصوب‌کننده باید پیش از تصمیم و به‌موقع علنی شود. [Subcore 18-B §3 Disclosure Register and Protected-Identity Route](subcore_19.020_selection_funding.md#3-disclosure-register-and-protected-identity-route) توضیح می‌دهد هدایا چگونه ثبت و نام اهداکننده در معرض تلافی با علنی ماندن مبلغ پنهان می‌شود.
   - **وابستگی:** حمایتی که وابستگی اساسی میان فرد منتخب و حامی بسازد تعارض طبق **ماده XV-A** (*ساختار ضد تصرف*) است. باید افشا شود و منتخب از موضوع‌های دارای منفعت اساسی حامی کناره گیرد.
 - **اجرا و بازبینی:**
-  - **اجرا:** رعایت باید به دست نهادی ساختاری جدا از نامزدها و منصوب‌کنندگان حسابرسی شود، مرجع [**Integrity**](core_15.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) یا بررسی مستقل معادل. می‌تواند اصلاح، بازپس‌گیری وجوه غیرمجاز و در تخلف اساسی رد صلاحیت را دستور دهد. تخلف‌ها محرک یکپارچگی طبق [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) هستند و طبق [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) رسیدگی می‌شوند.
+  - **اجرا:** رعایت باید به دست نهادی ساختاری جدا از نامزدها و منصوب‌کنندگان حسابرسی شود، مرجع [**Integrity**](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) یا بررسی مستقل معادل. می‌تواند اصلاح، بازپس‌گیری وجوه غیرمجاز و در تخلف اساسی رد صلاحیت را دستور دهد. تخلف‌ها محرک یکپارچگی طبق [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories) هستند و طبق [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off) رسیدگی می‌شوند.
   - **بازبینی نتیجه:** در هر اعتبارسنجی دوره‌ای طبق [**Article XXXII-A**](core_04.060_rights_part_g.md#article-xxxii-a-non-entrenchment-and-revisability) (*منع تثبیت و بازبینی‌پذیری*) پذیرنده باید بسنجد این حدود تصرف را کاهش می‌دهند نه فقط رعایت می‌شوند، و در صورت کمبود اصلاحشان کند. سنجه‌های انتشار در [Subcore 18-B §8 Outcome Review Measures](subcore_19.020_selection_funding.md#8-outcome-review-measures) است.

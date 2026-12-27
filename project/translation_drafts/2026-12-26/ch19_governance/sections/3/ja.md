@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
 - 小節：[§3.1](#31-mechanism-families-auditability-and-pluralism)（*仕組みの類型、監査可能性、多元性*）、[§3.2](#32-eligibility-contested-selection-and-democratic-minimums)（*資格、競争的選出、民主的最低条件*）、[§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails)（*リコール型経路と任期途中の移管保護措置*）。
 - 下流：完全性、戦略、投票、役割の義務は次による。
   - [§§4–7](#4-ethical-culture-and-integrity-federated-scale)。採択と批准は次による。
-  - [第二十一章](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)（21.000）。第四章の正当性、参加、異議申立て可能性、特に次を参照。
+  - [第二十一章](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity)（21.000）。第四章 (基本的権利)の正当性、参加、異議申立て可能性、特に次を参照。
   - [第XIV-A条 利害関係者システムへの参加と代表](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)、
   - [第XIV-B条 重み付き参加と形だけの参加の防止](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints)、
   - [第XXVIII条 地位と参加状態](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status)、および以下の運用本文で参照する表現、集会、手続的公正の条文。

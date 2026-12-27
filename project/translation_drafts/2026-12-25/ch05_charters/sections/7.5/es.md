@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 92ee6837bd52e56a6294941294e9de8f5db06ad12b7184b4b0b9d9deb3b89d91 -->
 <!-- source-title: 7.5 What a Holder Has Said -->
 <!-- source-anchor: #75-what-a-holder-has-said -->

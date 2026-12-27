@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: a26898b0457c3c46f3056d2b14821b39a35a64bdfad10be1aa38ff6c2fdb941c -->
 <!-- source-title: 3.2.1 What a Standing Lock Is -->
 <!-- source-anchor: #321-what-a-standing-lock-is -->

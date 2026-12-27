@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 74a80791545a0d4dd39f8c1314fb2b2c2fa97f9106b5a631571ddc287069c63d -->
 <!-- source-title: 3.4 Remedy Parity and Lock Preconditions -->
 <!-- source-anchor: #34-remedy-parity-and-lock-preconditions -->

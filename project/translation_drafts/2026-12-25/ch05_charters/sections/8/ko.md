@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 145cdd9039008e5174d874bb238f52f26344e478e29a820d3991f96a8649daf4 -->
 <!-- source-title: 8. When a Holder Fails the Formation Check -->
 <!-- source-anchor: #8-when-a-holder-fails-the-formation-check -->

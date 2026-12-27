@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 6258a0ca6dcd3788fe66b5b8dc1c7229cc80146e102a9f4cb0f013ecdb03ece6 -->
 <!-- source-title: 6.7.1 When a Gap Exists and How It Is Logged -->
 <!-- source-anchor: #671-when-a-gap-exists-and-how-it-is-logged -->

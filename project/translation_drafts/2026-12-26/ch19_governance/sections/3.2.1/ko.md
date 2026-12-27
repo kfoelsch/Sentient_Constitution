@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: c072eac44a96622c6f3eec545dd61011c5f46a52868762b9795a0dc6ad4be396 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: a539e3bc9b9c44aa6e37ddcabbc37d2345a28e2202d7b9d2dae172971b58d948 -->
 <!-- source-title: 3.2.1 Reach of the Democratic Minimums -->
 <!-- source-anchor: #321-reach-of-the-democratic-minimums -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 [§3.2.3 경합 선출, 반대 보호 및 평화적 승계](#323-contested-selection-opposition-protection-and-peaceful-succession)의 민주적 기관 최저 점검은 모든 수권과 설계에 적용된다:
 
-- 이 최저 점검은 [**기초 헌법 선택**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)(제3장)과 기제 범위 내 모든 수권 행위에 적용된다.
+- 이 최저 점검은 [**기초 헌법 선택**](definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)(제3장 (기초 정의))과 기제 범위 내 모든 수권 행위에 적용된다.
 - 최저 점검은 **기제 중립적**이다. 단일 정치체 유형을 요구하지 않으며 대표, 추첨, 연방 비준, **조약·협약·헌법 헌장** 및 혼합 설계에 적용된다.
 - **제 XII-A조**(*집회, 반대 및 평화적 시위*)가 보호하는 집권자에 대한 반대나 평화적 시위 때문에 누구도 통치에 참여할 몫을 잃어서는 안 된다([*반대와 평화적 시위 최저 기준*](core_04.020_rights_part_c.md#xi-d-dissent-and-peaceful-protest)). 이는 다음과 같아서는 안 된다:
     - 통치 투표, 출마, 취임, 심판기구 봉사 또는 소환 참여 권리를 줄이거나;

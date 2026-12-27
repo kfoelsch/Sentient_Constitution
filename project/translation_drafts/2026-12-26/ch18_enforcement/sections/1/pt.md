@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 
 *Em termos simples: os capítulos anteriores decidem o que aconteceu e quais as consequências, e o capítulo sobre fóruns diz quem julga disputas. Este capítulo trata do que vem depois: assegurar que alguém execute cada ordem vinculante no prazo e que ela não possa ser evitada.*
 
-**Finalidade:** o Capítulo Dezoito estabelece como se executam as [ordens vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) do processo de determinação de condição, da revisão por fóruns e da certificação, de modo que uma ordem só conte quando efetivamente cumprida.
+**Finalidade:** o Capítulo Dezoito (Execução) estabelece como se executam as [ordens vinculantes](definitions/accountability_and_redress.md#defa-s14-binding-order) do processo de determinação de condição, da revisão por fóruns e da certificação, de modo que uma ordem só conte quando efetivamente cumprida.
 
 **Função:** lugar deste capítulo:
 
@@ -28,7 +28,7 @@
   - os prazos de execução e o que acontece quando não são cumpridos.
 - **Cumprimento, limites e encaminhamento especial:**
   - recusa, protelação e descumprimento, inclusive pela instituição encarregada da execução;
-  - evasão por custo, atraso, fronteiras, reestruturação ou mudança de identidade formal, em conjunto com [Capítulo Vinte §5 Cláusula antievasão](core_19.000_non_regression.md#5-anti-evasion-clause);
+  - evasão por custo, atraso, fronteiras, reestruturação ou mudança de identidade formal, em conjunto com [Capítulo Vinte §5 Cláusula antievasão](core_20.000_non_regression.md#5-anti-evasion-clause);
   - limites à própria execução, para que a ordem seja cumprida conforme decidida e sem excessos; e
   - encaminhamento à execução especial por dinheiro e apreensão, possível violência e avaliação de causas profundas.
 

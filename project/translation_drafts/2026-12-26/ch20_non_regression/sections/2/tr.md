@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 6b07d3c9a67c429a67d90cb433549bb4757c8d042ed6ed603e74333e47640da8 -->
-<!-- canonical-section-sha256: 4a0d679b2d62397a75605efc913bbd8e44f793fc5cf117ae3f795ba9b6ecb81c -->
+<!-- source-file-sha256: 39b1e45177db5b4f9df86e723eb5aece3aea8100c41f092e06eb5956c1a887aa -->
+<!-- canonical-section-sha256: 413b44b84bb0ed51f0910ea4c8ce57811950c84bc6517a2849eabf504a6f065a -->
 <!-- source-title: 2. Why Non-Regression Exists -->
 <!-- source-anchor: #2-why-non-regression-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *Yalın ifadeyle: sessizce kaldırılabilen koruma koruma değildir. Bu bölüm, hiçbir değişikliğin Anayasanın güvencelerini zayıflatamaması için vardır.*
 
-Koruma çoğunlukla yürürlükten kaldırmayla değil küçük adımlarla kaybolur, daha dar tanım, yeni usul, geçici tedbir veya hiç bitmeyen acil durum etiketiyle. Bu bölüm, Anayasanın dayandığı korumaları zayıflatan her değişikliği yapılış biçimi ne olursa olsun geçersiz kılar. Her değişiklik Bölüm On dokuz İkideki usuli testlerden önce bu maddi testi geçmelidir.
+Koruma çoğunlukla yürürlükten kaldırmayla değil küçük adımlarla kaybolur, daha dar tanım, yeni usul, geçici tedbir veya hiç bitmeyen acil durum etiketiyle. Bu bölüm, Anayasanın dayandığı korumaları zayıflatan her değişikliği yapılış biçimi ne olursa olsun geçersiz kılar. Her değişiklik Yirmi Birinci Bölümdeki (Değişiklik ve Onaylama) usuli testlerden önce bu maddi testi geçmelidir.
 
 **Dayanak:**
 
@@ -21,7 +21,7 @@ Koruma çoğunlukla yürürlükten kaldırmayla değil küçük adımlarla kaybo
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bu bölümün hizmet ettiği iki amaç:
     - [Serpilme](core_00.000_preamble.md#flourishing): duyarlı varlıkların dayandığı korumalar sessizce kaldırılamaz;
     - [Süreklilik](core_00.000_preamble.md#continuity): güvenceler zaman ve iktidar değişimleri boyunca sürer;
-- Bölüm İki ilkeleri:
+- Bölüm İki (Değerler ve İlkeler) ilkeleri:
   - [§2.1 Vazgeçilmez İlke Kısıtları: Güvenlik ve Doğruluk](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§13 Mutlak Geçersiz Kılma Yasağı](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§16.5 Direnme Ödevi](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);

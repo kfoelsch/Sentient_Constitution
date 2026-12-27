@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: b74c63f0bd0e03a5cbf3c2daa8499b702f3f2cd0b3ae9fb2ffc517ec4c6482db -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: e0fb294c256b4ae322549bb58925560861d599397c908753007e83acebc0f9ba -->
 <!-- source-title: 3.1.4 Contestation, Correction, and Pluralism -->
 <!-- source-anchor: #314-contestation-correction-and-pluralism -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@
   - **제 XXIX-A조**(*정의의 목적과 범위*); 그리고
   - 채택된 이행 문서에 있는 관련 절차 무결성 안전장치.
   가능한 경우 체계는 검토할 수 없는 권력 지속을 막고 **평화로운 승계 또는 재수권**을 제공해야 한다.
-- **다원주의:** 이 헌법은 단일 세계 정치체를 요구하지 않는다. 경계, **비지배**, 제4장 권리 최저 기준을 충족하면 연방 간 여러 기제가 공존할 수 있다.
+- **다원주의:** 이 헌법은 단일 세계 정치체를 요구하지 않는다. 경계, **비지배**, 제4장 (기본권) 권리 최저 기준을 충족하면 연방 간 여러 기제가 공존할 수 있다.

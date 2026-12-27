@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: f17296e44b3abb156223bb43628d42856354ec11a8c8ff7b05448fa3b7f9fd93 -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: f101e239dc99a7d7d1621388b6609c73d6498e63b1236b6bcad1dd1655949936 -->
 <!-- source-title: 3. Authorization and Legitimacy of Governing Authority -->
 <!-- source-anchor: #3-authorization-and-legitimacy-of-governing-authority -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -18,7 +18,7 @@
 - Tiểu mục: [§3.1](#31-mechanism-families-auditability-and-pluralism) (*Nhóm Cơ chế, Khả năng Kiểm toán và Đa nguyên*); [§3.2](#32-eligibility-contested-selection-and-democratic-minimums) (*Tư cách, Tuyển chọn Cạnh tranh và Mức tối thiểu Dân chủ*); [§3.3](#33-recall-class-pathways-and-mid-cycle-transfer-guardrails) (*Lộ trình Bãi nhiệm và Bảo đảm Chuyển giao Giữa kỳ*).
 - Phía sau: Tính liêm chính, chiến lược, bỏ phiếu và nghĩa vụ vai trò theo
   - [§§4–7](#4-ethical-culture-and-integrity-federated-scale); thông qua và phê chuẩn theo
-  - [Chương Hai mươi mốt](core_20.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000), tính chính đáng, tham gia và khả năng phản đối trong Chương Bốn, nhất là
+  - [Chương Hai mươi mốt](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) (21.000), tính chính đáng, tham gia và khả năng phản đối trong Chương Bốn (Quyền Cơ bản), nhất là
   - [Điều XIV-A Tham gia và Đại diện của Bên liên quan trong Hệ thống](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation),
   - [Điều XIV-B Tham gia có Trọng số và Ràng buộc Chống Hình thức](core_04.020_rights_part_c.md#article-xiv-b-weighted-participation-and-anti-token-constraints),
   - [Điều XXVIII Vị thế và Trạng thái Tham gia](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status), cùng các điều về biểu đạt, hội họp và công bằng thủ tục được dẫn trong văn bản dưới.

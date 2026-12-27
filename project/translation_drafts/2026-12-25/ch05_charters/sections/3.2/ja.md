@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 12b5f535466e3c1c5e2ebf2af9154889d3d47c89cfde218fdb504301e8c1000c -->
+<!-- source-file-sha256: 740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140 -->
 <!-- canonical-section-sha256: 482294d082f1318a26079418a7e35a10bde0e27c1f4ba3e8efb1cb4a0fd85efd -->
 <!-- source-title: 3.2 Which Classes Are Covered -->
 <!-- source-anchor: #32-which-classes-are-covered -->

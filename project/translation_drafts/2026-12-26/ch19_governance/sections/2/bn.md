@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 0745e988642dd5ce5802a1bb1fcc7365f682421c0852e9ee80a5fa25fc4cd366 -->
-<!-- canonical-section-sha256: 53472b2a79a3761ec9cfc7ae5c6d46fd110997586cef450539d89cd6a2ffc17d -->
+<!-- source-file-sha256: 219b5bc7a2c2607a207ac72c6d6da0bb4731727d0daa4b1216cf9dd935d4676c -->
+<!-- canonical-section-sha256: cf945e4ba99742878d5eef9b6f6a117b2b0e5e5b08633b352f168d30f0072df5 -->
 <!-- source-title: 2. Why the Constitutional Contract Exists -->
 <!-- source-anchor: #2-why-the-constitutional-contract-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -23,7 +23,7 @@
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই অধ্যায় উভয় লক্ষ্য পূরণে কাজ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): শাসনক্ষমতা সংবেদনশীল সত্তাদের জন্য ব্যবহৃত হয়, তাদের ওপর নয়;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): বৈধ শাসন প্রজন্মজুড়ে যৌথ ব্যবস্থা স্থিতিশীল রাখে;
-- অধ্যায় দুইয়ের নীতি:
+- অধ্যায় দুইয়ের (মূল্যবোধ ও নীতি) নীতি:
   - [§2.1 আপসহীন নীতি-সীমা: নিরাপত্তা ও সত্য](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§16.1 যৌথ তত্ত্বাবধানের মান](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard);
   - [§17 তত্ত্বাবধানের শৃঙ্খলায় শাসন](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);

@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: ac0333416e0971a8d6812d5ba9ec9299d4040b00f428aa20630649970c246b95 -->
+<!-- source-file-sha256: b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1 -->
 <!-- canonical-section-sha256: 034f12d45badad901a19e5a0588de1c07072139096b9d5ed6986ba25b196ea2b -->
 <!-- source-title: 4.5.4 Perjury Standing Lock -->
 <!-- source-anchor: #454-perjury-standing-lock -->

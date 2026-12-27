@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 0b3511e87c1aa5a723aacc579ba1a6c2ef7c8467363037583b00f1e3e12891f2 -->
-<!-- canonical-section-sha256: 0185cc793896014403a605c274b3e5dc260afc4dd7afb0738b3735f3a6fd49e4 -->
+<!-- source-file-sha256: 974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6 -->
+<!-- canonical-section-sha256: dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 
 *سادہ الفاظ میں، پچھلے ابواب طے کرتے ہیں کہ کیا ہوا اور آگے کیا ہوتا ہے، اور فورم کا باب بتاتا ہے کہ تنازع کون طے کرتا ہے۔ یہ باب اس کے بعد ہر پابند حکم کا بروقت نفاذ یقینی بناتا ہے اور اس سے بچنے کو روکتا ہے۔*
 
-**مقصد:** انیسواں باب بتاتا ہے کہ حیثیت طے کرنے کے عمل، فورم کے جائزے اور تصدیق کے [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) کیسے نافذ ہوتے ہیں، تاکہ حکم حقیقی فراہمی پر ہی نافذ شمار ہو۔
+**مقصد:** اٹھارھواں باب (نفاذ) بتاتا ہے کہ حیثیت طے کرنے کے عمل، فورم کے جائزے اور تصدیق کے [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) کیسے نافذ ہوتے ہیں، تاکہ حکم حقیقی فراہمی پر ہی نافذ شمار ہو۔
 
 **کردار:** اس باب کا مقام:
 
@@ -27,7 +27,7 @@
   - نفاذ کی مدتیں اور ان کے چھوٹنے کے نتائج۔
 - **تعمیل، حدود اور خصوصی حوالہ:**
   - انکار، ٹال مٹول اور عدم تعمیل، نفاذ کے ذمہ دار ادارے کی طرف سے بھی؛
-  - خرچ، تاخیر، سرحد، تنظیم نو یا رسمی شناخت بدل کر گریز، [Chapter Twenty §5 Anti-Evasion Clause](core_19.000_non_regression.md#5-anti-evasion-clause) کے ساتھ پڑھا جائے؛
+  - خرچ، تاخیر، سرحد، تنظیم نو یا رسمی شناخت بدل کر گریز، [Chapter Twenty §5 Anti-Evasion Clause](core_20.000_non_regression.md#5-anti-evasion-clause) کے ساتھ پڑھا جائے؛
   - خود نفاذ کی حدود تاکہ حکم طے شدہ حد تک ہی نافذ ہو؛ اور
   - رقم اور ضبطی، ممکنہ تشدد اور بنیادی اسباب کے جائزے کو خصوصی نفاذ کے لیے بھیجنا۔
 
