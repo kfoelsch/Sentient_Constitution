@@ -64,12 +64,14 @@ Subcore 7-T is the constitutional owner of the **independent evaluator roster**,
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- no body chooses who leads the independent analysis of its own failure, and every lead names their conflicts before work starts;
-- any sentient affected by a failure may ask the office for an independent lead, and gets a public answer with reasons;
-- the lead controls the findings, which the body may answer in public but may not edit or delay;
-- a correction that meets the audit bar is declared fixed only by an independent auditor, never by the body that made it;
-- lessons from one body's failure are published where every other body can learn from them, and each body says in public how it responds; and
-- the office punishes no one, decides no misconduct case, and orders no correction itself: it finds causes and hands what it finds to the bodies and forums that can act.
+- **Independent assignment and findings:**
+  - no body chooses who leads the independent analysis of its own failure, and every lead names their conflicts before work starts;
+  - any sentient affected by a failure may ask the office for an independent lead, and gets a public answer with reasons; and
+  - the lead controls the findings, which the body may answer in public but may not edit or delay;
+- **Verified fixes, shared lessons, and limits:**
+  - a correction that meets the audit bar is declared fixed only by an independent auditor, never by the body that made it;
+  - lessons from one body's failure are published where every other body can learn from them, and each body says in public how it responds; and
+  - the office punishes no one, decides no misconduct case, and orders no correction itself: it finds causes and hands what it finds to the bodies and forums that can act.
 
 <a id="2-why-the-public-root-cause-evaluation-office-exists"></a>
 ### 2. Why the Public Root-Cause Evaluation Office Exists
@@ -144,24 +146,45 @@ These rules are special to this office:
 
 *In plain terms: the office keeps a public list of trained evaluators, screens each one for conflicts, and assigns one by lot when a body needs an independent lead.*
 
-The office keeps the roster on these terms:
+The office keeps the roster under the four subsections below.
 
-- **Who is on it:**
-  - **Open entry:** any sentient who passes the competency gate may join, and the roster is published by field without home addresses or other contact details;
-  - **Kept current:** evaluators renew their qualification on a published cycle, and those who fail to renew leave the roster.
-- **How a lead is assigned:**
+<a id="41-who-is-on-it"></a>
+#### 4.1 Who Is on It
+
+Roster entry and renewal follow these rules:
+
+- **Open entry:** any sentient who passes the competency gate may join, and the roster is published by field without home addresses or other contact details; and
+- **Kept current:** evaluators renew their qualification on a published cycle, and those who fail to renew leave the roster.
+
+<a id="42-how-a-lead-is-assigned"></a>
+#### 4.2 How a Lead Is Assigned
+
+Independent leads are assigned on these terms:
+
+- **Requests and selection:**
   - **On request:** an Operating Party, a forum, or the office itself may ask for an independent lead under [Subcore 2-B §7 Independence and Conflicts of Interest](subcore_02.020_root_cause_analysis_and_corrective_action.md#7-independence-and-conflicts-of-interest). An affected sentient or protected reporter may ask too, where the Operating Party has not;
-  - **Screened, then drawn:** the office screens qualified evaluators in the right field for the conflicts that Subcore 2-B §7 (*Independence and Conflicts of Interest*) lists, then draws one by lot, publishes the draw, and names a drawn alternate;
+  - **Screened, then drawn:** the office screens qualified evaluators in the right field for the conflicts that Subcore 2-B §7 (*Independence and Conflicts of Interest*) lists, then draws one by lot, publishes the draw, and names a drawn alternate; and
   - **No repeat dependence:** no evaluator leads more than a published share of the analyses of any one Operating Party, so that no evaluator comes to depend on one body's work;
-  - **Spot checks of analyses:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year, from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn;
+- **Sampling and capacity:**
+  - **Spot checks of analyses:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L analyses opened per year, from the notices that Operating Parties give it under Subcore 2-B §7 (*Independence and Conflicts of Interest*), and assigns an independent lead to each one drawn; and
   - **Sized to demand:** because every analysis at a Class C or higher System or Institution needs an independent lead, the office keeps the roster large enough in each field to assign one without delay, and publishes any shortage with its plan to close it.
-- **How a correction auditor is assigned:**
-  - **Audit bar:** the office assigns an auditor to every correction that meets the audit bar in [Subcore 2-B §8 Corrective and Preventive Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#8-corrective-and-preventive-action);
-  - **Spot checks:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L corrections closed per year, and audits each one drawn;
-  - **Separate from the lead:** it screens auditors as it screens leads and never assigns the lead who recommended a correction to audit it. The Operating Party repays the auditor's cost on the same terms as a lead's.
-- **How the lead is supported:**
-  - **Paid by the office:** the office pays the lead at its published rate and recovers its cost from the Operating Party, which may not withhold or vary it because of the findings;
-  - **Help where needed:** the office provides method support, specialist advice, and safe-participation support for affected sentients. It never edits the findings.
+
+<a id="43-how-a-correction-auditor-is-assigned"></a>
+#### 4.3 How a Correction Auditor Is Assigned
+
+Correction auditors are assigned on these terms:
+
+- **Audit bar:** the office assigns an auditor to every correction that meets the audit bar in [Subcore 2-B §8 Corrective and Preventive Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#8-corrective-and-preventive-action);
+- **Spot checks:** it draws by lot, and publishes, a sample of at least one in ten of the other Class P and L corrections closed per year, and audits each one drawn; and
+- **Separate from the lead:** it screens auditors as it screens leads and never assigns the lead who recommended a correction to audit it. The Operating Party repays the auditor's cost on the same terms as a lead's.
+
+<a id="44-how-the-lead-is-supported"></a>
+#### 4.4 How the Lead Is Supported
+
+The office supports assigned leads without steering them:
+
+- **Paid by the office:** the office pays the lead at its published rate and recovers its cost from the Operating Party, which may not withhold or vary it because of the findings; and
+- **Help where needed:** the office provides method support, specialist advice, and safe-participation support for affected sentients. It never edits the findings.
 
 <a id="5-analyses-it-leads-itself"></a>
 ### 5. Analyses It Leads Itself
@@ -273,24 +296,38 @@ For this office:
 
 *In plain terms: the office tracks how quickly it supplies leads, how long analyses take, and whether the fixes it recommends actually prevent the same harm.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Assignment time:** time from a request to an assigned lead, and requests it could not fill;
 - **Analysis time:** time from assignment to published findings, by kind of analysis;
 - **Audit verdicts:** the share of audited corrections found verified, not yet shown, or failed, and of spot checks that find a correction failed; and
 - **Lessons that hold:** recurrence of a cause after the recommendation addressing it was accepted and carried out.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some causes return after they are fixed, and which kinds of fix last.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Draws:** draws of leads, auditors, and spot checks that were altered, predicted in advance, or not published, under §4 (*The Evaluator Roster*);
 - **Analysis material:** access to identifiable or protected material obtained for an analysis outside an assigned task, and exposure of affected sentients who took part; and
 - **Roster:** exposure of evaluators' home addresses or other contact details, under §4 (*The Evaluator Roster*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some causes return after they are fixed, and which kinds of fix last.
 
 ---
 

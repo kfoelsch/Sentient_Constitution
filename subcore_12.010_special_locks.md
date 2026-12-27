@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen (*Violation Consequences*), now Chapter Twelve, as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 12-A**. Until 2026-11-21 its text was in the former Chapter Eighteen (*Violation Consequences*), now Chapter Twelve (*Violation Consequences*), as §§4.5.1–4.5.8 (the eight special locks); here they are §§3.1–3.8. §3.9 (*Risk Authority Standing Lock*) was added later. Chapter Twelve (*Violation Consequences*) keeps the §4.5 rules common to every special lock, the list that closes the set at nine, every heading and anchor, each lock's plain-terms summary, and one line for each guarantee.
 >
 > **Upstream:** [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 > **Downstream:** [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority).
@@ -28,9 +28,13 @@ Subcore 12-A is the constitutional owner of the **full terms of the ten special 
 
 <br>
 
-*In plain terms: Chapter Twelve says which serious violations always close a particular door, and what each lock may never take away. This file sets out each lock in full: exactly when it applies, exactly what it closes and leaves open, and exactly what it takes to lift it.*
+*In plain terms: Chapter Twelve (Violation Consequences) says which serious violations always close a particular door, and what each lock may never take away. This file sets out each lock in full: exactly when it applies, exactly what it closes and leaves open, and exactly what it takes to lift it.*
 
-[Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 12-A sets out the exact triggers, scope, limits, and lifting conditions for each of the ten mandatory special locks.
+
+**Role:** [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) states that the special locks are mandatory once their trigger is met, that there are only ten, the rules common to all of them, and each lock's guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the ten special locks in detail.
 
 ### 2. Why the Locks Are the Same for Every Adopter
 
@@ -58,7 +62,7 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): dependents, stakeholders, and the public are protected from the same harm happening again;
     - [Continuity](core_00.000_preamble.md#continuity): forums, certification, and dissolution orders cannot be defeated by a change of name or a proxy;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
   - [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*);
@@ -79,7 +83,7 @@ A special lock restricts a sentient's access to a gated pathway, so its terms mu
 
 <br>
 
-*In plain terms: each lock in full, in the order Chapter Twelve lists them.*
+*In plain terms: each lock in full, in the order Chapter Twelve (Violation Consequences) lists them.*
 
 The rules common to every special lock are in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks): each is mandatory once its verified trigger is met, is recorded with the attachment fields, attaches only to a verified violation finding, and substitutes for no other lock, designation, or remedy.
 
@@ -89,7 +93,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 *In plain terms: a forum member who failed to step aside when recusal was required, and whose bias materially affected the matter, is kept out of forum service roles until independent review finds the risk has been reduced.*
 
-**Trigger:** a verified failure to recuse where recusal was required and impartiality was materially compromised. The lock applies whether or not the violation finding also reaches a Chapter Fourteen designation track.
+**Trigger:** a verified failure to recuse where recusal was required and impartiality was materially compromised. The lock applies whether or not the violation finding also reaches a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation track.
 
 **What the lock closes:**
 
@@ -211,7 +215,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
     - the institution or enterprise through which the wrongdoing occurred;
     - its successors, controlled entities, and any nominee-, shell-, or proxy-held entity through which the subject would hold the same authority; and
     - other institutions or enterprises with the same function or the same protected subjects, where the verified risk would recur and the lock record names them.
-  - forming a successor of the institution or enterprise concerned, alone or through others, while the lock stands ([Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors)).
+  - [Chapter Twelve §4.1.7 Successors](core_12.000_violation_consequences.md#417-successors): forming a successor of the institution or enterprise concerned, alone or through others, while the lock stands.
   - The lock follows the authority, not the label. A change of name, form, or seat does not take the authority outside it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 - **Does not by itself restrict:**
   - **Other institutions and stakeholding:**
@@ -248,7 +252,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
   - **Who reviews:** an independent review, run outside the institution or enterprise concerned and outside any body whose authority the lock limits.
   - **When the lock can change:** when the independent restoration finding above is made.
   - **Closer scrutiny:** use of an institution to carry out a violation gets a closer look when it was intentional, concealed, repeated, retaliatory, or changed the outcome of a matter.
-  - **Risk qualifiers:** if it is unclear whether the same use will happen again, that doubt counts as risk, and the lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)).
+  - **Risk qualifiers** ([Chapter Twelve §4.1.3 Risk Qualifiers](core_12.000_violation_consequences.md#413-risk-qualifiers)): if it is unclear whether the same use will happen again, that doubt counts as risk, and the lock may need to keep the sentient away from nominee, shell, and proxy networks that would recreate the risk.
 
 **Effect and limits:**
 
@@ -289,7 +293,7 @@ The rules common to every special lock are in [Chapter Twelve §4.5 Special Lock
 
 A statement is material when it bears on a fact the forum, verifying authority, certifier, or custodian had to find. Declining to answer under [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never a false statement and never triggers this lock.
 
-The lock applies on the same terms as the Forum-Service Standing Lock, whether or not the violation finding also reaches a Chapter Fourteen designation track. A knowingly false statement that was not given under oath, affirmation, an equivalent truth-duty, or a stated attestation does not trigger this lock; it goes to ordinary gated-pathway locks under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
+The lock applies on the same terms as the Forum-Service Standing Lock, whether or not the violation finding also reaches a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation track. A knowingly false statement that was not given under oath, affirmation, an equivalent truth-duty, or a stated attestation does not trigger this lock; it goes to ordinary gated-pathway locks under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks).
 
 **What the lock closes:**
 
@@ -331,7 +335,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
   - **Review route:** independent review outside the forum, verifying authority, certifier, or record in which the statement was given.
   - **Reassessment point:** the independent restoration finding above. Intentional, concealed, repeated, retaliatory, witness-influencing, or outcome-affecting falsity receives high scrutiny. Recurrence uncertainty and isolation from the networks and settings that recreate the risk apply under [Chapter Twelve §4.1 Definition and Attachment](core_12.000_violation_consequences.md#41-definition-and-attachment).
 - **What never triggers it:**
-  - **No lock from doubt:** a statement that is doubted, contradicted, or unconvincing is weighed on the Standing Record and is not a violation finding ([Chapter Twelve §4.1.2 What a Lock Attaches To](core_12.000_violation_consequences.md#412-what-a-lock-attaches-to)).
+  - **No lock from doubt** ([Chapter Twelve §4.1.2 What a Lock Attaches To](core_12.000_violation_consequences.md#412-what-a-lock-attaches-to)): a statement that is doubted, contradicted, or unconvincing is weighed on the Standing Record and is not a violation finding.
 
 <a id="35-anti-constitutional-trust-lock"></a>
 
@@ -339,7 +343,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 *In plain terms: after a final anti-constitutional misconduct designation, the sentient is closed out of influence over the systems and gated pathways that keep the constitutional order honest. Restoration is exceptional.*
 
-**Trigger:** a final Chapter Fourteen designation for the responsible sentient, group, institution, successor entity, controlled entity, or materially coordinated proxy.
+**Trigger:** a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation for the responsible sentient, group, institution, successor entity, controlled entity, or materially coordinated proxy.
 
 **What the lock closes:**
 
@@ -407,7 +411,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 - not an Operating Party that is a single sentient, or a group of sentients acting together. For such a party:
   - it is never dissolved under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution);
   - it is never the subject of this lock, and no lock under this entry reaches a sentient through it; and
-  - the individual locks and **Chapter Fourteen** apply to the sentients involved instead.
+  - the individual locks and **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) apply to the sentients involved instead.
 
 **How the lock is set:**
 
@@ -459,7 +463,7 @@ The lock applies on the same terms as the Forum-Service Standing Lock, whether o
 
 - **Gate effect:** While the lock stands, the Operating Party lock gate in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to the dissolved Chartered Party and the entities named above, and to any sentient who would take or exercise governing, controlling, or owning authority in one of them. It does not apply to a different Operating Party. The party that says an entity is caught bears the burden of showing it, by look-through on verified facts, and an entity may keep operating while the forum decides unless the forum finds a specific risk.
 - **Systems:** For a System, the lock bars re-launching or operating the retired System, or a successor that carries on the same operation under the same steward control. It does not reach state-bearing components held in archive or sealed custody under **CS-4.350 §8** (*Preservation during Adoption Transition*), and it restricts no sentient. Where a credible sentience indicator is on the Sentience-Status Adjudication Record, the lock bars only the steward's relaunch or operation of that System as a service to others, it is never a permanent bar on the System's own existence, and it is reviewed at each review interval of the Tier that matches the System's class.
-- **Former members:** This lock is not a violation finding against any sentient who belonged to the Chartered Party. Where a sentient is separately found responsible, the other locks, [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, and remedy apply to that sentient on their own terms.
+- **Former members:** This lock is not a violation finding against any sentient who belonged to the Chartered Party. Where a sentient is separately found responsible, the other locks, [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, and remedy apply to that sentient on their own terms.
 
 <a id="37-care-and-stewardship-lock"></a>
 
@@ -481,7 +485,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 - **Gated pathway:**
   - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), and **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - roles that carry unsupervised access to developing or dependent sentients; and
-  - consenting on a new sentient's behalf under the Chapter Three definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent).
+  - consenting on a new sentient's behalf under the Chapter Three (*Foundational Definitions*) definition of [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent).
 - **Does not by itself restrict:**
   - supervised contact that the reviewing forum finds safe and in the dependent's best interest;
   - bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*), or other creation of sentients, which only the Creation Lock in [Chapter Twelve §4.4.7 Capacity Locks](core_12.000_violation_consequences.md#447-capacity-locks) may reach on its own integration record; or
@@ -501,11 +505,11 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **Correction and review:**
 
 - **Corrective conditions:**
-  - remedy to the harmed sentient is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
+  - [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions): remedy to the harmed sentient is opened and is being delivered;
   - correction offered on fair terms is completed and independently verified;
   - an independent reviewer finds that restored authority is safe and in the best interest of each dependent concerned; and
   - restoration proceeds in stages, beginning with supervised contact.
-- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under the Chapter Three definition of [*Graduated Capability*](definitions/development_family_care.md#defp33-graduated-capability).
+- **Review route:** independent review by the forum with jurisdiction. The dependent has an independent representative, and the dependent's own preferences are heard under the Chapter Three (*Foundational Definitions*) definition of [*Graduated Capability*](definitions/development_family_care.md#defp33-graduated-capability).
 - **Reassessment point:** at the intervals stated on the integration record, and on new verified evidence. The lock does not lift on time alone.
 
 <a id="38-financial-authority-standing-lock"></a>
@@ -558,7 +562,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 - **Corrective conditions:**
   - **Remedy and accounting:**
-    - remedy to those harmed is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
+    - [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions): remedy to those harmed is opened and is being delivered;
     - a full accounting of the money and assets concerned is disclosed and independently verified;
   - **Controls, finding, and stages:**
     - the control gap that allowed the conduct is closed, for example by an independent seat, dual control, or another safeguard;
@@ -647,7 +651,7 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 **Correction and review:**
 
 - **Corrective conditions:**
-  - remedy to those harmed is opened and is being delivered ([Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions));
+  - [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions): remedy to those harmed is opened and is being delivered;
   - the cause of the failure is corrected, and the correction is independently verified;
   - a verified period of sound risk handling at the reduced scale; and
   - an independent finding that recurrence risk has been materially reduced.
@@ -657,7 +661,9 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 
 **Effect and limits:**
 
-- **Gate effect:** while the lock is outstanding, the gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) apply to the gated pathway and no further. A body that knowingly seats the subject in the gated pathway, directly or through a nominee, commits evasion of the lock under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A body filling the gated pathway can ask whether the lock applies to it under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+- **Gate effect:** while the lock is outstanding, the authority gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) apply to the gated pathway and no further:
+  - knowingly seating the subject in the gated pathway (directly or through a nominee) is evasion under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority);
+  - a body filling the gated pathway may ask whether the lock applies under [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
 - **Conduct toward others only:** the lock rests on what the subject did to others' safety. It never rests on temperament, belief, wealth, inexperience, or a willingness to innovate. A risk that was disclosed, consented to by those who bore it, and managed with care is not a failure because it turned out badly.
 - **Honest error and withheld capacity:** [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect) applies: a mistake made with reasonable care is not a failure, conditions are examined first, and capacity that was withheld is not the sentient's failing.
 - **Those who decided:** the lock lands on those who made, drove, or approved the choice. It does not land on those who only carried it out without the authority or capacity to refuse, or on anyone who raised the risk.
@@ -672,7 +678,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 
 **What the lock closes, and when:**
 
-- **Gated pathway:** creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
+- **Gated pathway** ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)): creating new sentients by copying, forking, derivation, cloning, commissioning or controlling instantiation, or inducing a branch to elect to be distinct — directly or through an intermediary, affiliate, shell, successor, or controlled system.
 - **Finding:** a verified violation finding — still open or not repaired in a way that matters — of:
   - [*Instantiation Consent*](definitions/development_family_care.md#defp-s43-instantiation-consent) or one of the Articles below, including mass instantiation where the new sentients' Rights Floor cannot be met, instantiation into predictably non-compliant environments, or creating sentients to shift a governance vote:
     - **Article VIII-C** (*Creating New Sentients*) (for a gap in required teaching, only where the creator refuses or keeps failing to fix it);
@@ -680,7 +686,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
     - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*); or
   - **repeated negligence** (including continuing to train, deploy, or instantiate after notice or verified safety warnings) in instantiating systems that exhibit severe deceptive, coercive, or endangering conduct ([Subcore 12-B §3 Upstream Operator Liability and Creation Lock](subcore_12.020_protective_containment_and_stasis.md#3-upstream-operator-liability-and-creation-lock)).
 - **Who:** the creating sentient, the Operating Party, its successors and affiliates, and the decision-makers who drove or approved the instantiation. It does not attach to sentients who raised the risk or lacked authority to refuse.
-- **Body-and-mind limit:** enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind ([Chapter Twelve §4.4.7 Body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit)).
+- **Body-and-mind limit** ([Chapter Twelve §4.4.7 Body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit)): enforced only by denying or conditioning outside means (compute, facilities, authorizations, funding, and institutional authority); never by intruding into any sentient's body or mind.
 
 **Risk and protection:**
 
@@ -690,7 +696,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 **Correction and review:**
 
 - **Corrective conditions:**
-  - full containment funding and remedy for any existing sentients affected are secured and being delivered ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding));
+  - [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding): full containment funding and remedy for any existing sentients affected are secured and being delivered;
   - structural safety and governance defects are corrected and verified by an independent [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) audit; and
   - an independent restoration finding verifies that recurrence risk has been materially reduced.
 - **Never lifted by indispensability:** apology, passage of time, capital, market scale, or claims of technological or economic indispensability cannot lift this lock by itself.
@@ -700,7 +706,7 @@ This rule fills the attachment fields of [Chapter Twelve §4.5.10 Creation Lock]
 **Effect and limits:**
 
 - **Never bodily reproduction:** this lock never reaches bodily reproduction, which stays under **Article VIII-B** (*Reproductive and Lineage Autonomy*) for every sentient.
-- **Never harms existing sentients:** it never reduces the rights of, or authorizes deleting, terminating, or altering, any sentient already created (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*)).
+- **Never harms existing sentients** (**Article XXIX-F** (*Prohibition of Deprivation of Life as a Justice Measure*) and **Article VII-B** (*Self-Ownership of Mind*)): it never reduces the rights of, or authorizes deleting, terminating, or altering, any sentient already created.
 - **Protections preserved:** [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict) applies in full.
 
 ---

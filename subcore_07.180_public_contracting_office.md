@@ -40,11 +40,11 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
   - [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) prevents durable vendor concentration and lock-in.
 - **What stays elsewhere:**
   - adopting budgets and deciding what projects or services to fund belong to assemblies and authorized spending bodies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide);
-  - setting public employee pay belongs to the Public Compensation Office ([Subcore 7-N](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office));
+  - [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office): setting public employee pay belongs to the Public Compensation Office;
   - deciding whether bid-rigging, fraud, or misconduct occurred and imposing debarment or standing locks belong to [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
-  - auditing accounts, change orders, and unit-cost figures belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+  - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office): auditing accounts, change orders, and unit-cost figures belongs to the Public Audit Office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - runs the open public bidding platform and enforces fair, non-tailored bid rules, and sets up standing contracts for any public institution (§4 *Open Fair Bidding and Materiality Tiers*);
@@ -91,7 +91,7 @@ When each spending body runs its own procurement rules, specifications are easil
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): public money must reward honest delivery and never pay for overruns or defects;
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because every bid score, change order, and quality outcome stays public;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
 - Chapter Four Articles:
@@ -112,7 +112,7 @@ When each spending body runs its own procurement rules, specifications are easil
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven independence rule, no vendor or spending agency can lean on its evaluators, and its funding never comes from contractor fees.*
+*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no vendor or spending agency can lean on its evaluators, and its funding never comes from contractor fees.*
 
 The Public Contracting Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
@@ -141,7 +141,7 @@ The office runs one open public bidding platform serving all public institutions
 - **Three materiality tiers:**
   - **Routine small purchases:** below a published materiality threshold, buying bodies purchase directly off open standard catalogs and price benchmarks, with automatic public logging and random audit;
   - **Material contracts:** above the threshold, contracts run through full open bidding under this section; and
-  - **Declared emergencies:** for emergencies under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)).
+  - **Declared emergencies** ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)): for emergencies under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), the office maintains **pre-competed emergency standby contracts** (competed in calm times and activated rapidly in a crisis), with every emergency award entered in the Act Record and audited afterward by the Public Audit Office.
     Standby contracts include reserve production capacity for goods an emergency may call for, so that an order under [Chapter Seventeen §8.5 Emergency Production Orders](core_17.000_assemblies.md#85-emergency-production-orders) is rarely needed.
 - **Vendor-concentration caps:** the office monitors market share across public contracts and enforces per-contractor concentration limits consistent with [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) so no single supplier captures essential public supply.
 
@@ -227,7 +227,7 @@ The office works with other bodies as follows:
 - **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contractor cost-and-quality history, and supplies standard incentive templates for projects funded by [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office) and [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office).
 - **The Public Housing Office:** runs the bidding for homes and home-hazard treatment arranged by [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), sets up its standing contracts, and records how well each contractor performed.
 - **The Public Disclosure Office:** cross-checks bidder beneficial-ownership filings against lobbying, gift, and influence disclosures maintained by [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) audits unit-cost benchmarks, material change orders, emergency standby awards, and random samples of routine small purchases.
 - **The Public Compensation Office:** aligns public-contract outcome incentive rules against proxy divergence with [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office).
 - **The Public Standards Office:** receives post-build durability inspections and open performance benchmarks from [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
@@ -276,23 +276,37 @@ For this office:
 
 *In plain terms: the office tracks how its contracts actually turn out, so that repeated overruns and unfair bidding show up as patterns.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Contract results:** cost and schedule overruns, and change orders, by contract and contractor.
 - **Bidding:** number of bidders, protests upheld, and time to award.
 - **Ledger accuracy:** entries in the ownership and past-performance ledger later corrected.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some kinds of contract overrun, and which contract terms lead to work that lasts.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Bids:** bids or scores seen before bids open, scoring weights changed after publication, and bids altered after submission, under §4 (*Open Fair Bidding and Materiality Tiers*);
 - **Protected bid material:** access to proprietary technical methods protected as Type F outside an assigned task, under §8 (*Records, Audit, and Challenge*); and
 - **Ledger and payments:** ledger and ownership entries changed outside the office's recorded process, and payments to anyone other than the contractor of record, under §5 (*Past-Performance Ledger and New-Entrant Fairness*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some kinds of contract overrun, and which contract terms lead to work that lasts.
 
 ---
 

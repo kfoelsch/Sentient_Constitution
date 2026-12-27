@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-D**; until 2026-11-20 it was the apex file of the Accountability Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Accountability** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Accountability-band clusters, live in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-D**; until 2026-11-20 it was the apex file of the Accountability Tetrad leg in the core. It is the **Chapter Three** (*Foundational Definitions*) canonical O/M/A/C home and hierarchy map for the **Accountability** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Accountability-band clusters, live in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Upstream:** [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 </details>
@@ -14,10 +14,10 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
+  - [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [material stake](../core_00.000_preamble.md#material-stake) scaling.
 - Downstream:
-  - Chapter Two principles that apply this leg:
+  - Chapter Two (*Values and Principles*) principles that apply this leg:
     - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
     - [Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes) (2.050 §19.6);
   - Chapter Two Part B tradeoff homes:
@@ -25,7 +25,7 @@
     - [Chapter Two §12.1.3 Proportionality](../core_02.020_interaction_interpretation.md#1213-proportionality) (2.020 §12.1.3);
     - [Chapter Two §12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](../core_02.020_interaction_interpretation.md#1214-constitutional-floors-safety-and-anti-degrading-process) (2.020 §12.1.4);
     - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5);
-  - Chapter Two interpretation homes:
+  - Chapter Two (*Values and Principles*) interpretation homes:
     - [Chapter Two §12.2.1 Preservation of Epistemic Integrity](../core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity) (2.020 §12.2.1);
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
     - [Chapter Two §14.1.2 Derived-Information Principle](../core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2);
@@ -76,7 +76,7 @@ Every system that affects sentients holds some power over them. Accountability i
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](../core_00.000_preamble.md#flourishing): answerable power is used for sentients, not against them;
     - [Continuity](../core_00.000_preamble.md#continuity): answerable systems stay correctable over time;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](../core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
@@ -125,7 +125,7 @@ Every system that affects sentients holds some power over them. Accountability i
 
 *In plain terms: this map lists the Accountability clusters and the other Tetrad legs; the definitions under this leg inherit the scope of the leg unless they say otherwise.*
 
-Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Dependent clusters** (**Def.A1–Def.A4**) — joint-invocation homes:
 

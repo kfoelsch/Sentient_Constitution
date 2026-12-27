@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*) through **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.110 §2** (*Oversight: Reflexive Transparency and Accountability Terms*) through **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*).
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 
@@ -265,7 +265,7 @@ Transparency, audit, and verification-integrity duties
     - **Article VII-B** (*Self-Ownership of Mind*)
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor
     - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
-    - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
+    - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
   - **Oversight and audit:**
     - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
     - **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*) (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
@@ -946,9 +946,9 @@ Cross-institution coordination and escalation chain
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in cross-institution coordination and escalation chain.
 <a id="cross-institution-coordination-and-escalation-chain-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen**, and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation
+  - **Primary measure:** conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen** (*Standards, Routing, and Forum Cases*), and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation
 
-    **Primary assessment:** Evaluation must verify conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen**, and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation.
+    **Primary assessment:** Evaluation must verify conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen** (*Standards, Routing, and Forum Cases*), and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation.
 <a id="cross-institution-coordination-and-escalation-chain-c"></a>
 - **What must hold**
   - **Primary failure:** Leave shared jurisdiction without a usable escalation path, to resolve deadlock through the body whose independence is materially contested, to transfer matters without a reasoned record, or to let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing.
@@ -976,7 +976,7 @@ Incident and assurance notification urgency (NU)
 *In plain terms: material control failures, integrity incidents, data-handling incidents, and verified corruption or fraud discoveries must trigger notice on a default urgency schedule scaled to harm, reversibility, data sensitivity, dependency, and class.*
 
 - **What it is**
-  - **In scope:** Material control failures, integrity incidents, data-handling incidents, and verified corruption or fraud discoveries must trigger notice on a default urgency schedule scaled to harm, reversibility, data-type sensitivity, dependency, and class. Routine annual or other baseline attestations do not replace incident-driven notice. Institutions must publish their notice windows for each [Notification Urgency](../definitions/timing_and_urgency.md#defc-i29-notification-urgency) band, no longer than the Chapter Three defaults.
+  - **In scope:** Material control failures, integrity incidents, data-handling incidents, and verified corruption or fraud discoveries must trigger notice on a default urgency schedule scaled to harm, reversibility, data-type sensitivity, dependency, and class. Routine annual or other baseline attestations do not replace incident-driven notice. Institutions must publish their notice windows for each [Notification Urgency](../definitions/timing_and_urgency.md#defc-i29-notification-urgency) band, no longer than the Chapter Three (*Foundational Definitions*) defaults.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in incident and assurance notification urgency (NU).
 <a id="incident-and-assurance-notification-urgency-nu-a"></a>
 - **How to measure and assess**
@@ -1036,7 +1036,7 @@ Integrity-trigger routing chain
     **Primary assessment:** Evaluation must verify that intake, triage, evidence custody, independence review, recusal or anti-self-judging controls, cross-institution escalation, forum or specialist support, remediation, disclosure, and referral duties are assigned to the correct owner sections and remain auditable across transfers.
 <a id="integrity-trigger-routing-chain-c"></a>
 - **What must hold**
-  - **Primary failure:** Resolve an integrity trigger by local institutional narration alone when system, forum, assurance, or classification owners are materially implicated, or to use a CJS routing label as a substitute for Subcore 10-D measurement, Chapter Fourteen designation proceedings, CI sanctions, or CF forum procedure.
+  - **Primary failure:** Resolve an integrity trigger by local institutional narration alone when system, forum, assurance, or classification owners are materially implicated, or to use a CJS routing label as a substitute for Subcore 10-D measurement, Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation proceedings, CI sanctions, or CF forum procedure.
 
 <a id="property-custody-and-incentive-separation-control-chain"></a>
 Property-custody and incentive-separation control chain
@@ -1123,7 +1123,7 @@ Three-lines assurance model
 - **What must hold**
   - **Primary failure:** Treat assurance as satisfied when the challenged operational owner also controls the only review or assurance path without an independence safeguard, or when record custody cannot support reconstruction across transfers.
 
-The **NU** bands (**NU-1** immediate, **NU-2** expedited, **NU-3** standard, **NU-4** routine), their tier columns, the notice window, and the **NU-1** declaration window are defined at [Notification Urgency](../definitions/timing_and_urgency.md#defc-i29-notification-urgency) in Chapter Three. The working terms below apply them.
+The **NU** bands (**NU-1** immediate, **NU-2** expedited, **NU-3** standard, **NU-4** routine), their tier columns, the notice window, and the **NU-1** declaration window are defined at [Notification Urgency](../definitions/timing_and_urgency.md#defc-i29-notification-urgency) in Chapter Three (*Foundational Definitions*). The working terms below apply them.
 
 **NU** assignment must govern who is notified, in what order, and by when. **NU-1** and **NU-2** events must invoke **CI-6.215 §2** (*External Assurance Triggers*) external-assurance review when published triggers are met. **Type N** incidents default to at least **NU-2** and to **NU-1** while unlawful access, exposure, or reconstruction risk is ongoing.
 

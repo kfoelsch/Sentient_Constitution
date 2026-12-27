@@ -1,0 +1,29 @@
+<!-- locale: ar -->
+<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- canonical-section-sha256: c69425baa1bc1d13ce009c8754fcce658a7b5f24367e2b4b5a4db9f9d225577d -->
+<!-- source-title: 7. Duties for Each System Class -->
+<!-- source-anchor: #7-duties-for-each-system-class -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="7-duties-for-each-system-class"></a>
+### 7. واجبات كل فئة من فئات النظام
+
+<details>
+<summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
+
+- في المنبع: [القسم الفرعي 8-B تقييم اعتماد مواءمة النظام](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+- يُقرأ مع:
+  - [القسم الفرعي 8-G الواجبات حسب فئة النظام](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class)؛ و
+  - [CS-19.305](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-critical-system-stewardship) (*رعاية الأنظمة الحرجة*).
+
+</details>
+
+<br>
+
+*بعبارة مبسطة: تحدد فئة النظام الواجبات، ويبين القسم الفرعي 8-G ماهيتها.*
+
+لكل فئة من فئات النظام الأنواع نفسها من الواجبات، وتحدد الفئة مدى صرامة كل منها. يحددها [القسم الفرعي 8-G الواجبات حسب فئة النظام](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) في مجموعات، بقسم لكل واجب:
+
+- **كيفية إدارته ورؤيته:** الواجب الأساسي والحوكمة والانفتاح.
+- **كيفية فحصه وحمايته:** التدقيق والأمن.
+- **كيفية تعامله مع الصعوبات:** الإخفاق والتعافي والاستمرارية وقواعد القدرة المشتركة.

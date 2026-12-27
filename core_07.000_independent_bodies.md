@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seven**, *Independent Bodies*: its purpose (§1), why it exists (§2), what makes a body independent (§3), how such a body is funded (§4), how it adds capacity in a surge (§5), how it handles information and answers for its work (§6), and the bodies this Constitution creates (§7). Until 2026-11-20, §3 was Chapter Six §11.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seven** (*Independent Bodies*), *Independent Bodies*: its purpose (§1), why it exists (§2), what makes a body independent (§3), how such a body is funded (§4), how it adds capacity in a surge (§5), how it handles information and answers for its work (§6), and the bodies this Constitution creates (§7). Until 2026-11-20, §3 was Chapter Six §11.
 >
-> **Upstream:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md) (Chapter Six)
+> **Upstream:** [core_06.000_functional_independence_separation_of_duties.md](core_06.000_functional_independence_separation_of_duties.md) (Chapter Six (*Functional Independence and Separation of Duties*))
 > **Attached subcore files:** [Subcore 7-A Electoral Office](subcore_07.010_electoral_office.md#subcore-7-a-electoral-office), [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do), [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here), [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office), [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office), [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office), [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office), [Subcore 7-L Public Remedy and Restoration Office](subcore_07.120_public_remedy_and_restoration_office.md#subcore-7-l-public-remedy-and-restoration-office), [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), [Subcore 7-N Public Compensation Office](subcore_07.140_public_compensation_office.md#subcore-7-n-public-compensation-office), [Subcore 7-O Public Consular and Treaty Office](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office), [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office), [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office), [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office), [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office), [Subcore 7-V Public Education Office](subcore_07.220_public_education_office.md#subcore-7-v-public-education-office), [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office), [Subcore 7-X Public Intelligence Office](subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office), [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office), [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office), [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office), [Subcore 7-AB Public Monetary Office](subcore_07.280_public_monetary_office.md#subcore-7-ab-public-monetary-office), [Subcore 7-AC Public Financial Supervision Office](subcore_07.290_public_financial_supervision_office.md#subcore-7-ac-public-financial-supervision-office), [Subcore 7-AD Public Market Integrity Office](subcore_07.300_public_market_integrity_office.md#subcore-7-ad-public-market-integrity-office), [Subcore 7-AE Public Data Protection Office](subcore_07.310_public_data_protection_office.md#subcore-7-ae-public-data-protection-office), [Subcore 7-AF Public Support and Care Office](subcore_07.320_public_support_and_care_office.md#subcore-7-af-public-support-and-care-office), [Subcore 7-AG Public Labor Office](subcore_07.330_public_labor_office.md#subcore-7-ag-public-labor-office), [Subcore 7-AH Public Refuge and Civil Registry Office](subcore_07.340_public_refuge_and_civil_registry_office.md#subcore-7-ah-public-refuge-and-civil-registry-office), [Subcore 7-AI Public Emergency Management Office](subcore_07.350_public_emergency_management_office.md#subcore-7-ai-public-emergency-management-office), [Subcore 7-AJ Public Advocate Office](subcore_07.360_public_advocate_office.md#subcore-7-aj-public-advocate-office), [Subcore 7-AK Public Registry and Licensing Office](subcore_07.370_public_registry_and_licensing_office.md#subcore-7-ak-public-registry-and-licensing-office), and [Subcore 7-AL Public Archives Office](subcore_07.380_public_archives_office.md#subcore-7-al-public-archives-office) hold the operating rules of the offices listed in §7.
 > **Next:** [subcore_07.010_electoral_office.md](subcore_07.010_electoral_office.md) (Subcore 7-A)
 
@@ -67,16 +67,16 @@
 
 <br>
 
-Chapter Seven is the constitutional owner of **the standard requirements for an Independent Body** and of **the list of the Independent Bodies this Constitution creates**.
+Chapter Seven (*Independent Bodies*) is the constitutional owner of **the standard requirements for an Independent Body** and of **the list of the Independent Bodies this Constitution creates**.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: this chapter sets the rules that keep certain public bodies free from pressure, and lists the bodies the Constitution creates, with what each one promises sentients.*
 
-**Purpose:** Chapter Seven sets the standard requirements that make a body independent, and lists the Independent Bodies this Constitution creates.
+**Purpose:** Chapter Seven (*Independent Bodies*) sets the standard requirements that make a body independent, and lists the Independent Bodies this Constitution creates.
 
-**Role:** The chapter builds on [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties): an Independent Body meets every Chapter Six requirement, and this chapter adds the protections a body needs when its job is to check, fund, measure, or judge others.
+**Role:** The chapter builds on [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties): an Independent Body meets every Chapter Six (*Functional Independence and Separation of Duties*) requirement, and this chapter adds the protections a body needs when its job is to check, fund, measure, or judge others.
 
 **Chapter scope:** The chapter covers:
 
@@ -103,7 +103,7 @@ Where an official's decision can be overturned by a phone call, the public gets 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients get honest findings and sound money they can rely on;
     - [Continuity](core_00.000_preamble.md#continuity): independence keeps public functions working across changes of power;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
@@ -177,39 +177,55 @@ An Independent Body stands outside the control of those it deals with:
 
 *In plain terms: members are drawn by lot from everyone who passes a published competency test, so no one who wants to steer the body can choose who sits on it.*
 
-An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the body can pick who sits on it:
+An Independent Body's decision-makers are chosen by lot from the sentients who pass its competency gate, not by election and not by the choice of any official, so that no one who wants to steer the body can pick who sits on it.
 
-- **Entering the pool:**
-  - **Competency gate:** for each decision seat, the body publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
-    - **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
-    - **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
-    - **Office-specific domains:** each Independent Body subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
-  - **Open entry:** any sentient who passes the competency gate enters the pool by applying. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge; and
-  - **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
-    - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the body's work;
-    - **Barred seat:** hold a seat that *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars; or
-    - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
-    The conflict screen is open to challenge.
-- **Running the draw:**
-  - **The draw:** a public draw that anyone can check:
+<a id="331-entering-the-pool"></a>
+##### 3.3.1 Entering the Pool
+
+Every candidate enters the sortition pool through an open, published competency gate and conflict screen:
+
+- **Competency gate:** for each decision seat, the body publishes role criteria and qualification standards under [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways):
+  - **Passing the competency gate:** a candidate passes by meeting the [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) bar for that seat, applied after the standing-lock check that the same subsection requires;
+  - **Readiness only:** the competency gate tests readiness only, and may not screen out by sponsorship, prestige, or anything else that [Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping) bars; and
+  - **Office-specific domains:** each Independent Body subcore states its office-specific competency domains in a standardized **Competency gate** entry inside its §3 (*Independence and Placement*).
+- **Open entry:** any sentient who passes the competency gate enters the pool by applying. No one nominates, sponsors, vets, or approves a candidate, and a refusal of entry states its reason and is open to challenge; and
+- **Conflict screen:** before the draw, a candidate is set aside for a published reason if they:
+  - **Stake in the work:** hold a [material stake](core_00.000_preamble.md#material-stake) in the body's work;
+  - **Barred seat:** hold a seat that *No dual roles* in [§3.4 Removal, Seats, and Dual Roles](#34-removal-seats-and-dual-roles) bars; or
+  - **Cooling-off period:** are inside a cooling-off period under [**Article XVI-B**](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
+  The conflict screen is open to challenge.
+
+<a id="332-running-the-draw"></a>
+##### 3.3.2 Running the Draw
+
+The draw itself is conducted openly under published rules, with safeguards for stratification, thin pools, and rare fallback methods:
+
+- **The draw:** a public draw that anyone can verify:
+  - **Authority and integrity:**
     - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, under [Subcore 7-A §8 Public Draws](subcore_07.010_electoral_office.md#8-public-draws), and may not change the pool;
-    - **Other draws:** the Electoral Office's own draw, and any draw that a designating text gives to another body, is run as Subcore 7-A §3 *Independence and Placement* or that text says;
-    - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism);
+    - **Other draws:** the Electoral Office's own draw, and any draw that a designating text gives to another body, is run as Subcore 7-A §3 *Independence and Placement* or that text says; and
+    - **Integrity:** the draw meets the sortition integrity requirement of [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism).
+  - **Openness and publication:**
     - **Method published first:** its method and random source are published before the pool closes;
     - **Open and repeatable:** the draw is open to observers, and anyone can rerun it and get the same result; and
     - **Result published:** the pool size and the result are published together.
-  - **Balance:** the draw may be stratified so that the body reflects the fields or places it serves, but only by criteria published before the pool opens;
-  - **Thin pool:** where fewer candidates pass than a published minimum (by default, three for each open seat):
-    - **Wider call:** the body widens and reopens the call, including to the reserve corps of the [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
-    - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Subcore 7-M §5.4 Thin Candidate Pools](subcore_07.130_public_backup_office.md#54-thin-candidate-pools);
-    - **No shortcut:** the body may not lower the competency gate or appoint someone directly; and
-    - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
-  - **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool too small to draw from, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
-- **Once drawn:**
-  - **Terms:** terms are fixed, staggered so that only part of the body changes at once, and not renewable. A former holder may re-enter the pool only after one full term has passed;
-  - **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment;
-  - **No veto:** neither the governing authority nor any body or party the body serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
-  - **Leadership:** where the body has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
+- **Balance:** the draw may be stratified so that the body reflects the fields or places it serves, but only by criteria published before the pool opens;
+- **Thin pool:** where fewer candidates pass than a published minimum (by default, three for each open seat):
+  - **Wider call:** the body widens and reopens the call, including to the reserve corps of the [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office), whose members enter the pool by the same competency gate and draw as any other candidate;
+  - **Training for the gap:** the Public Backup Office sees the thin pool through its standing view of every public institution's staffing figures, and directs training to the competency domains of that competency gate without waiting for notice, under [Subcore 7-M §5.4 Thin Candidate Pools](subcore_07.130_public_backup_office.md#54-thin-candidate-pools);
+  - **No shortcut:** the body may not lower the competency gate or appoint someone directly; and
+  - **Cover in the meantime:** the seat is covered under [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution).
+- **Other methods:** a designating text may use another method for a seat only where it publishes why sortition cannot fill that seat, such as a qualified pool too small to draw from, and the method it uses instead is published, contested, and rotatable appointment under [Chapter Nineteen §3.2 Eligibility, Contested Selection, and Democratic Minimums](core_19.000_governance.md#32-eligibility-contested-selection-and-democratic-minimums) that still meets every other standard requirement.
+
+<a id="333-once-drawn"></a>
+##### 3.3.3 Once Drawn
+
+Drawn members serve fixed, non-renewable terms without external veto:
+
+- **Terms:** terms are fixed, staggered so that only part of the body changes at once, and not renewable. A former holder may re-enter the pool only after one full term has passed;
+- **Vacancy:** a seat that falls vacant is filled by a fresh draw from the current pool, never by appointment;
+- **No veto:** neither the governing authority nor any body or party the body serves, funds, checks, measures, or decides about may veto, confirm, reorder, or delay a drawn candidate. Whoever runs the draw has no power beyond running it by the published rule; and
+- **Leadership:** where the body has a head or chair, the drawn members choose one of themselves by a published rule, or by lot among themselves.
 
 <a id="34-removal-seats-and-dual-roles"></a>
 #### 3.4 Removal, Seats, and Dual Roles
@@ -263,7 +279,7 @@ Where an Independent Body is a forum family, it judges cases, and the standard r
 
 - **Rulings are reviewed on appeal:** a ruling in a forum case is reviewed through appeal and secondary review under [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*), not through *Challenge* in [§6.4 Audit and Challenge](#64-audit-and-challenge). *Challenge* covers its other materially binding acts, such as a refusal of entry to its pool, a draw, its seat map, and how it spends its funding;
 - **Panels come from the drawn members:** the panel for each case is formed from the drawn members under [CF-15.410](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*), never chosen by a party, the governing authority, or anyone the case is about;
-- **The ruling is the record of a case:** each ruling is published with its reasons, the vote of each panel member, and any dissent, under Chapter Fifteen. *Minutes* and *Transcripts* in [§6.5 Open Decisions](#65-open-decisions) apply to its decision meetings on its own administration, not to a panel's deliberation in a case;
+- **The ruling is the record of a case:** each ruling is published with its reasons, the vote of each panel member, and any dissent, under Chapter Fifteen (*Standards, Routing, and Forum Cases*). *Minutes* and *Transcripts* in [§6.5 Open Decisions](#65-open-decisions) apply to its decision meetings on its own administration, not to a panel's deliberation in a case;
 - **No one answers for a ruling outside it:** in the open public session under *Reports and hearings* in [§6.5 Open Decisions](#65-open-decisions), it explains its work, workload, delays, and accounts. It does not discuss a pending case, and it does not defend or explain a ruling beyond the ruling's published reasons; and
 - **Checks on the checker:** a challenge to an act of an Integrity Forum, and an appeal from an Integrity Forum ruling about itself, goes to an independent backup forum under *No self-judging* in [§6.4 Audit and Challenge](#64-audit-and-challenge).
 
@@ -328,24 +344,46 @@ The floor is set on its own track, apart from those the body checks:
 
 The body holds one reserve, which buffers it against the fiscal failures of whoever pays it and pays for surges in its work. It is measured against the body's **full yearly spending**, which is all that the body spends in a [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) on its own costs and on the programs it runs or funds. Money that the body only collects, holds, or passes on for others does not count.
 
-- **How much:**
-  - **Minimum:** the reserve holds at least the body's full yearly spending for one funding cycle. Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
-  - **Target:** the published target is, by default, the body's full yearly spending for three funding cycles, counting rare and severe years in what its programs are expected to cost. A separate program reserve that a designating text sets up counts toward it. A designating text may set a higher target, never a lower one; and
-  - **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the spending rises, and returns earned on the reserve stay in it.
-- **Building and restoring it:**
-  - **Building up:** from the time the body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, in equal monthly amounts on a published schedule that reaches the minimum by the end of the third funding cycle and the target by the end of the eighth;
-  - **No lump sums:** the monthly amount may be raised only by a published change that holds for a whole funding cycle, never by a one-off lump sum, and a missed month is not made good by a later lump sum alone;
-  - **Paid first:** each contribution is a protected commitment paid first under [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first), and a missed contribution is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*); and
-  - **Restored:** after a draw, it is restored by monthly contributions on a published schedule, in the same way, before any increase above the floor.
-- **Keeping it safe:**
-  - **Held apart:** it is held in trust for the body, in its own account, by the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office), outside the governing authority's own accounts, and is released to the body by rule. It is never counted as an asset of the governing authority, pledged for its debts, or open to its creditors;
-  - **Value kept:** it is held in safe and readily available form chosen to keep its purchasing power, never in assets issued by anyone the body funds, checks, measures, or decides about;
-  - **Published:** its balance, minimum, target, schedule, contributions, and every draw are published.
-- **What it may pay for:**
-  - **A shortfall:** keeping the body's floor paid first, and then its programs, during a shortfall or a late budget, under [§4.3 Shortfalls](#43-shortfalls). The floor may draw the reserve down to zero. Programs may draw it down to one cycle's floor;
-  - **Costly program years:** paying what the body's programs owe under its published rules when that costs more than planned, down to the reserve's minimum;
-  - **Surge capacity:** paying for surge capacity under [§5.3 Paying for a Surge](#53-paying-for-a-surge), down to the reserve's minimum and no further, so that a surge never spends the part that buffers a fiscal failure. Surge capacity means called-in members of the body's emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), temporary qualified staff or cross-adopter surge assistance, and accelerated reserve training; and
-  - **Nothing else:** it may not be lent, pledged as security, used to reward or penalize anyone, or spent on unrelated capital projects, perks, or any other purpose.
+<a id="421-how-much"></a>
+##### 4.2.1 How Much
+
+The reserve has a binding minimum and a published multi-cycle target:
+
+- **Minimum:** the reserve holds at least the body's full yearly spending for one funding cycle. Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
+- **Target:** the published target is, by default, the body's full yearly spending for three funding cycles, counting rare and severe years in what its programs are expected to cost. A separate program reserve that a designating text sets up counts toward it. A designating text may set a higher target, never a lower one; and
+- **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the spending rises, and returns earned on the reserve stay in it.
+
+<a id="422-building-and-restoring-the-reserve"></a>
+##### 4.2.2 Building and Restoring the Reserve
+
+Contributions are made on a regular monthly schedule and treated as protected commitments paid first:
+
+- **Building up:** from the time the body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, in equal monthly amounts on a published schedule that reaches the minimum by the end of the third funding cycle and the target by the end of the eighth;
+- **No lump sums:** the monthly amount may be raised only by a published change that holds for a whole funding cycle, never by a one-off lump sum, and a missed month is not made good by a later lump sum alone;
+- **Paid first:** each contribution is a protected commitment paid first under [Subcore 7-H §6 Protected Commitments Paid First](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first), and a missed contribution is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*); and
+- **Restored:** after a draw, it is restored by monthly contributions on a published schedule, in the same way, before any increase above the floor.
+
+<a id="423-keeping-the-reserve-safe"></a>
+##### 4.2.3 Keeping the Reserve Safe
+
+The reserve is held in trust outside the governing authority's own accounts and reported in full:
+
+- **Held apart:** it is held in trust for the body, in its own account, by the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office), outside the governing authority's own accounts, and is released to the body by rule. It is never counted as an asset of the governing authority, pledged for its debts, or open to its creditors;
+- **Value kept:** it is held in safe and readily available form chosen to keep its purchasing power, never in assets issued by anyone the body funds, checks, measures, or decides about;
+- **Published:** its balance, minimum, target, schedule, contributions, and every draw are published.
+
+<a id="424-what-the-reserve-may-pay-for"></a>
+##### 4.2.4 What the Reserve May Pay For
+
+The reserve may be drawn only for shortfalls, costly program years, and surge capacity:
+
+- **A shortfall:** keeping the body's floor paid first, and then its programs, during a shortfall or a late budget, under [§4.3 Shortfalls](#43-shortfalls). The floor may draw the reserve down to zero. Programs may draw it down to one cycle's floor;
+- **Costly program years:** paying what the body's programs owe under its published rules when that costs more than planned, down to the reserve's minimum;
+- **Surge capacity:** paying for surge capacity under [§5.3 Paying for a Surge](#53-paying-for-a-surge), down to the reserve's minimum and no further, so that a surge never spends the part that buffers a fiscal failure. Surge capacity means called-in members of the body's emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster), temporary qualified staff or cross-adopter surge assistance, and accelerated reserve training; and
+- **Nothing else:** it may not be lent, pledged as security, used to reward or penalize anyone, or spent on unrelated capital projects, perks, or any other purpose.
+
+<a id="425-misuse-and-withheld-contributions"></a>
+##### 4.2.5 Misuse and Withheld Contributions
 
 Taking money from the reserve for a purpose these rules do not allow, or holding back a scheduled contribution:
 
@@ -381,20 +419,34 @@ When a declared emergency under **Chapter Seventeen §8** (*Emergencies*) or a v
 
 *In plain terms: every body says in public how much work it can carry, measured the same way each time, so that lent staff, surge money, or a handover start by rule when it is overwhelmed, not when someone decides it is.*
 
-Every Independent Body publishes how much work it can carry, on these terms:
+Every Independent Body publishes how much work it can carry, on the terms below.
 
-- **What it publishes:**
-  - **Capacity figures:** its incoming work, work in hand, staffing, and time taken against its deadlines, published automatically from its working records as they change, with no decision needed to publish them, and used as they stand for its statistical process control;
-  - **Capacity threshold:** its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), the level of those figures past which it can no longer do its work within its deadlines and to its standards; and
-  - **Lower alert threshold:** a lower level, set far enough below the capacity threshold that a surge or a handover does not start and stop on small changes.
-- **How they are set:**
-  - **Published method:** both thresholds are set by a published method from the body's own figures, using the methods of [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);
-  - **Verified:** the Public Audit Office verifies the figures and the method. A change to a threshold takes effect only once it is published and verified, and never during a surge or handover that it would start or end; and
-  - **Interim thresholds:** where a body has no verified thresholds yet, such as when it is new or has changed its method, the Public Audit Office sets temporary thresholds from the body's published capacity figures. These apply until the body's own thresholds are verified, so that a surge or handover can still start and end by rule in the meantime.
-- **What they start:**
-  - **Lent staff:** the Public Backup Office lends members of its reserve corps when the figures near the capacity threshold, under [Subcore 7-M §6.2 Watching Staffing](subcore_07.130_public_backup_office.md#62-watching-staffing);
-  - **Surge:** a surge under [§5 Emergency Capacity and Surge](#5-emergency-capacity-and-surge) starts when the figures pass the capacity threshold and ends when they fall below the lower alert threshold; and
-  - **Handover:** a handover starts under *Is over capacity* in [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover) where neither lent staff nor a surge keeps the body within its capacity threshold.
+<a id="511-what-it-publishes"></a>
+##### 5.1.1 What It Publishes
+
+Each body publishes its live workload figures alongside two standing thresholds:
+
+- **Capacity figures:** its incoming work, work in hand, staffing, and time taken against its deadlines, published automatically from its working records as they change, with no decision needed to publish them, and used as they stand for its statistical process control;
+- **Capacity threshold:** its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), the level of those figures past which it can no longer do its work within its deadlines and to its standards; and
+- **Lower alert threshold:** a lower level, set far enough below the capacity threshold that a surge or a handover does not start and stop on small changes.
+
+<a id="512-how-thresholds-are-set"></a>
+##### 5.1.2 How Thresholds Are Set
+
+Thresholds are derived by a published method and independently verified before taking effect:
+
+- **Published method:** both thresholds are set by a published method from the body's own figures, using the methods of [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);
+- **Verified:** the Public Audit Office verifies the figures and the method. A change to a threshold takes effect only once it is published and verified, and never during a surge or handover that it would start or end; and
+- **Interim thresholds:** where a body has no verified thresholds yet, such as when it is new or has changed its method, the Public Audit Office sets temporary thresholds from the body's published capacity figures. These apply until the body's own thresholds are verified, so that a surge or handover can still start and end by rule in the meantime.
+
+<a id="513-what-they-start"></a>
+##### 5.1.3 What They Start
+
+Crossing the verified thresholds automatically starts lent staffing, surge capacity, or handover:
+
+- **Lent staff:** the Public Backup Office lends members of its reserve corps when the figures near the capacity threshold, under [Subcore 7-M §6.2 Watching Staffing](subcore_07.130_public_backup_office.md#62-watching-staffing);
+- **Surge:** a surge under [§5 Emergency Capacity and Surge](#5-emergency-capacity-and-surge) starts when the figures pass the capacity threshold and ends when they fall below the lower alert threshold; and
+- **Handover:** a handover starts under *Is over capacity* in [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover) where neither lent staff nor a surge keeps the body within its capacity threshold.
 
 Misstating capacity figures is dealt with under *Challenge and anti-manipulation* in [§5.2 Starting and Ending a Surge](#52-starting-and-ending-a-surge).
 
@@ -407,7 +459,7 @@ A surge starts and ends by verified figures, not by anyone's say-so:
   - **No one has to act:** the body's capacity figures are already published automatically under [§5.1 Capacity Figures and Thresholds](#51-capacity-figures-and-thresholds), so the trigger shows as soon as the figures cross the capacity threshold;
   - **Verified quickly:** the Public Audit Office verifies the figures that show the trigger within the Tier A outer bound, or an independent backup auditor does where the Public Audit Office itself is surging; and
   - **Automatic end:** the surge ends automatically when verified figures fall below the body's lower alert threshold, so that it cannot be prolonged or switched on and off by small changes; and
-- **Challenge and anti-manipulation:** any sentient or body may challenge whether the trigger is met before an independent [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window. Misstating workload or capacity figures to trigger or prolong emergency funds or promotions is a violation with standing consequences and may be anti-constitutional misconduct under **Chapter Fourteen**.
+- **Challenge and anti-manipulation:** any sentient or body may challenge whether the trigger is met before an independent [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window. Misstating workload or capacity figures to trigger or prolong emergency funds or promotions is a violation with standing consequences and may be anti-constitutional misconduct under **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*).
 
 <a id="53-paying-for-a-surge"></a>
 #### 5.3 Paying for a Surge
@@ -625,7 +677,7 @@ Each entry below names an Independent Body that this Constitution requires of ev
 
 **Adding bodies:**
 
-- **Adding a body every adopter must have:** by amendment under [Chapter Twenty-One](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), with an entry here and a subcore file attached to this chapter.
+- **Adding a body every adopter must have:** by amendment under [Chapter Twenty-One Amendment and Ratification](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), with an entry here and a subcore file attached to this chapter.
 - **A body one adopter creates for itself:** it follows [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) when it is named as an Independent Body, and its operating rules are adopted implementation text.
 
 <a id="71-how-the-bodies-connect"></a>

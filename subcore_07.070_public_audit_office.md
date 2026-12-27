@@ -38,7 +38,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 - **The auditor of last resort:** where a rule calls for an independent audit and no other qualified auditor is available, or every other one is conflicted or captured, this office audits.
 - **One check among several:** it does not replace the other auditors and reviewers that [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) requires, and no single auditor controls review.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Checking:**
   - verifies the figures listed in §4 (*What It Verifies*), receives audit information automatically, and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort, and audits integrity control maps and integrity trigger logs;
@@ -100,7 +100,7 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
     - [Accountability](definitions/apex_accountability_leg.md#accountability): a body that misstates its figures answers for it;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): verification keeps pace with the windows it serves;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the system's safeguards switch on when they should, and [Flourishing](core_00.000_preamble.md#flourishing), because no one's matter waits on a false number;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:
@@ -123,7 +123,7 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
 
 The Public Audit Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
+- **Competency gate:** this competency gate covers audit, accounting, statistical method, and the operation of forums and public bodies.
 - **No trading in what it audits:** the office sees results before the public does, so all of [Chapter Seven §6.6 Market-Moving Information, Gifts, and Conflicts](core_07.000_independent_bodies.md#66-market-moving-information-gifts-and-conflicts) applies to it. That section bars holdings only for decision-makers and senior staff. Here the bar is wider:
   - **The bar:**
     - **Who:** every decision-maker, staff member, and contractor of the office, whatever their role.
@@ -343,7 +343,12 @@ For this office:
 
 *In plain terms: the auditor watches its own work over time too, and someone outside it checks the result.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="101-processes-it-watches"></a>
+#### 10.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Verification time:** time to verify a figure that triggers a consequence, against the bound in §4 (*What It Verifies*).
 - **Verification errors:** verified figures later found wrong, and the size of the error.
@@ -351,17 +356,26 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Audit of the auditor:** the office never verifies its own monitoring. The independent auditor of §9 (*Records, Audit, and Challenge*) does.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some kinds of figures are wrong more often, and which checks catch errors best.
+<a id="102-capacity"></a>
+#### 10.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="103-security-incidents"></a>
+#### 10.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Information obtained:** access to identifiable or protected data obtained for a verification outside an assigned task, under *Proportion* in §3 (*Independence and Placement*);
 - **Trading:** holdings, trades, or tips that §3 (*Independence and Placement*) bars; and
 - **Findings and flags:** verified figures, findings, and flags changed after publication outside the office's recorded correction process, under §9 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="104-learning-from-patterns"></a>
+#### 10.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some kinds of figures are wrong more often, and which checks catch errors best.
 
 ---
 

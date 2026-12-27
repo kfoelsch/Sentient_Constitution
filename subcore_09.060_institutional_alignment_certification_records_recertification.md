@@ -41,18 +41,18 @@ Subcore 9-F is the constitutional owner of **Institutional Certification Records
 
 If one of an Institution's Systems loses its certification, the Institution answers for what that says about the Institution, and no more. If the Institution is found to have governed badly, its Systems are looked at again.
 
-**Role:** This file is the Institution's counterpart to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing):
+**Role:** This file is the Institution's counterpart to [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing):
 
 - It takes these as fixed:
-  - the outcome from [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes); and
-  - institutional class and evaluation criteria from [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation).
+  - the certification outcome decided under [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes); and
+  - the institution's class and evaluation criteria established under [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation).
 - The figures:
   - [Subcore 9-B §2 Why Institutional Alignment Certification Exists](subcore_09.020_institutional_alignment_certification_evaluation.md#2-why-institutional-alignment-certification-exists) shows how an Institutional Certification Record links to the System Certification Records it cites; and
   - [§4.2.2 Recertification for New Material Authority](#422-recertification-for-new-material-authority) has the figure for the wait on new material authority.
 - It cites System Certification Records by link and does not copy or re-decide them.
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) accepts verified facts from this file only at the verified-input gate (**section 6.3**), and what they do to standing is decided there and in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
+- [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) accepts verified facts from this file only at the verified-input gate (**section 6.3**), and what they do to standing is decided there and in [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
 
-**Scope:** This file covers:
+**Subcore scope:** This file covers:
 
 - the Institutional Certification Record (**section 3**);
 - recertification and reopening (**section 4**);
@@ -61,9 +61,9 @@ If one of an Institution's Systems loses its certification, the Institution answ
 
 It leaves:
 
-- evaluation to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and forum process and outcomes to [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes);
-- System Certification Records and recertification to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); and
-- what an institutional fact does to standing: it is measured under [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its effects follow under [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
+- evaluation to [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and forum process and outcomes to [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes);
+- System Certification Records and recertification to [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing); and
+- what an institutional fact does to standing: it is measured under [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), and its effects follow under [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows).
 
 
 <a id="2-why-institutional-records-and-recertification-exist"></a>
@@ -93,7 +93,7 @@ Institutions merge, split, change owners, and change leaders. A certification th
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients keep the protection the certification promised;
     - [Continuity](core_00.000_preamble.md#continuity): certification stays true through changes of leadership and structure;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
@@ -319,7 +319,7 @@ An Institution that decides to take on new material authority must be recertifie
 The blockers are stated in full in [Subcore 9-E §3.3 Blockers to Clearing New Material Authority](subcore_09.050_new_material_authority_system_reopening.md#33-blockers-to-clearing-new-material-authority). Their guarantees are:
 
 - **What can block:**
-  - **Six blockers only:** misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)).
+  - **Six blockers only** ([§4.2.4 Risks of New Material Authority](#424-risks-of-new-material-authority)): misaligned authority that no certification condition could contain, no accountability for the authority, unresolved misalignment with no readiness to correct it, concealment, concentration of power, and not being ready for the risks.
   - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Institutional Certification Record; competition or protection of an incumbent; the forum's cost or workload; or a good-faith dispute made through the published route.
 - **How a blocker is stated:**
   - **Judgment stays with sentients:** a blocker that calls for judgment may be stated only by a sentient reviewer, on evidence stated on the Institutional Certification Record together with what would clear it.
@@ -522,9 +522,9 @@ An Institutional Certification Record must name the four challenge paths of [Sub
 - **Published record challenge path** — the default entry point for routine disputes over the Institutional Certification Record:
   - the Institutional Certification Record names the contest seat ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)) outside the Institution's control line, who receives the challenge, how to file it, and that windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt;
   - an internal review by the Institution, or its own report or attestation, is not this path.
-- **Component forum path** — a challenge to one finding goes to the Chapter Fifteen forum family that has authority over it.
+- **Component forum path** — a challenge to one finding goes to the Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum family that has authority over it.
 - **Lead-integrity path** — a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon, goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
-- **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Fifteen goes by transfer, a question for ruling, backup routing, or escalation between forum families. It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
+- **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Fifteen (*Standards, Routing, and Forum Cases*) goes by transfer, a question for ruling, backup routing, or escalation between forum families. It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
 
 Direct access to a forum path remains available when delay would materially endanger rights, evidence, independence, or practical restoration, and unfinished use of the published record challenge path may not stall it or use up [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) windows.
 
@@ -545,7 +545,7 @@ Two points are specific to an Institution:
   - [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) (S8-F §6);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims);
   - [Verified Inputs for Standing](definitions/standing.md#defa316-verified-inputs-for-standing).
-- Downstream: [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
+- Downstream: [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Standing Records and verified-input gate*); [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (S10-F) (*standing effects and integration*).
 - Read with:
   - **Article III-A** (*Survival*);
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad).
@@ -567,7 +567,7 @@ For an Institution, verified standing input can come only from its [Institutiona
 - An Institutional Certification Record showing that the Institution's own conduct really lines up with the Rights Floor can supply verified **Flourishing**-side input, for a **contribution Standing Record** ([§6.4 Contribution Standing Record](#64-contribution-standing-record)).
 - An Institutional Certification Record documenting that the Institution was misclassified, hid defects, or operated in ways that defeat the Rights Floor can supply verified **Accountability**-side input, for a **violation Standing Record** ([§6.5 Violation Standing Record](#65-violation-standing-record)).
 
-This bridge covers only what the Institutional Certification Record can pass on. Any other verified input about an Institution, such as a standing finding made in a forum case, reaches standing by its own route under Chapter Ten. Chapter Ten decides which other inputs it accepts, and this bridge neither adds to them nor limits them.
+This bridge covers only what the Institutional Certification Record can pass on. Any other verified input about an Institution, such as a standing finding made in a forum case, reaches standing by its own route under Chapter Ten (*Standing Assessment*). Chapter Ten (*Standing Assessment*) decides which other inputs it accepts, and this bridge neither adds to them nor limits them.
 
 **Scope of the bridge:** this bridge carries only facts recorded in the Institutional Certification Record. Any separate operation that feeds other information to standing—whether run directly by the Institution or through a System—lies outside this bridge and is classified and certified as its own [System](definitions/systems_institutions_charters.md#defc-s98-system) under [Subcore 8-F §6.1 What a System Certification Record Can Pass on to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#61-what-a-system-certification-record-can-pass-on-to-standing), with all outputs still subject to [§6.3 Verified-Input Gate](#63-verified-input-gate).
 
@@ -584,12 +584,12 @@ This bridge covers only what the Institutional Certification Record can pass on.
 
 #### 6.3 Verified-Input Gate
 
-An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct; the meaning and handling of data it handles under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md); disclosure and auditability; forum review; Subcores 3-A to 3-C; and whichever Chapter Fifteen process applies:
+An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct; the meaning and handling of data it handles under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md); disclosure and auditability; forum review; Subcores 3-A to 3-C; and whichever Chapter Fifteen process applies:
 
 - Apply [Subcore 9-B §§3–4](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) to classify and evaluate the Institution as a whole. Separately, [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) tests the data it handles and how those data are treated;
 - Include each [Subcore 9-B §5 or §6 evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) whose stated trigger applies to the Institution's conduct;
 - Verify disclosure and auditability under §3.2 Transparency and Auditability of the Institutional Certification Record, then apply [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process); and
-- the applicable Chapter Fifteen process, read alongside Subcores 3-A to 3-C.
+- the applicable Chapter Fifteen (*Standards, Routing, and Forum Cases*) process, read alongside Subcores 3-A to 3-C.
 
 <a id="64-contribution-standing-record"></a>
 

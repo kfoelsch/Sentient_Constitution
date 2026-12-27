@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **markets incentives innovation**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **markets incentives innovation**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -603,7 +603,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - sunset.
   - **Tertiary failure:**
     - exclusion that creates [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in), anti-competitive bottlenecks, material [Harm](harm_and_proportionality.md#defa15-harm), or avoidable dependence on a single claimant where less-restrictive reward tools would work as well or better; or
-    - reward claims resting on concealment, inadequate disclosure, or pretextual restriction beyond what Chapter Two and Chapter Four justify.
+    - reward claims resting on concealment, inadequate disclosure, or pretextual restriction beyond what Chapter Two (*Values and Principles*) and Chapter Four (*Foundational Rights*) justify.
 
 ---
 
@@ -694,7 +694,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     - [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad): keeping the Tetrad free of capture, scaled by [material stake](../core_00.000_preamble.md#material-stake);
     - [Chapter Two §17 Governance under Stewardship Discipline](../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) (2.050 §17);
   - certification: [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
-- Chapter Two rules:
+- Chapter Two (*Values and Principles*) rules:
   - the alignment rule:
     - [Chapter Two §19.1 Alignment Requirement](../core_02.050_governance_incentive_application.md#191-alignment-requirement) (2.050 §19.1);
     - [Chapter Two §19.2 Convenient Proxies and Proxy Divergence](../core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence) (2.050 §19.2);
@@ -732,7 +732,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
       - governance signals; and
       - other mechanisms that work the same way.
     - **Rule:** incentives must push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture.
-      - **the full analysis:** the system-level analysis follows the adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-One and incorporated through [Chapter Twenty-Three](../core_23.000_incorporation.md);
+      - **the full analysis:** the system-level analysis follows the adopted implementation requirements on incentive alignment and mechanism integrity, adopted under Chapter Twenty-One (*Amendment and Ratification*) and incorporated through [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md);
       - **this entry's job:** it links compliance findings to those requirements and does not restate them.
     - **Not a defense:** meeting a proxy score or compliance indicator while the incentives still undermine constitutional outcomes.
   - **Out of scope:** ordinary pay or targets that do not predictably shape how stewards, operators, or system parts behave.
@@ -766,7 +766,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
     and real outcomes material to [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), or [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity).
 <a id="incentive-alignment-c"></a>
 - **What must hold**
-  - **Primary failure:** sustained incentives that predictably undermine Chapter Two values without:
+  - **Primary failure:** sustained incentives that predictably undermine Chapter Two (*Values and Principles*) values without:
     - mitigation;
     - disclosure; or
     - feasible override.
@@ -943,7 +943,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 
 <br>
 
-*In plain terms: once misalignment is verified, rewards that came through a misaligned or corrupt reward pathway cannot be quietly kept. Chapter Twelve decides how they are forfeited, clawed back, reported, and corrected.*
+*In plain terms: once misalignment is verified, rewards that came through a misaligned or corrupt reward pathway cannot be quietly kept. Chapter Twelve (Violation Consequences) decides how they are forfeited, clawed back, reported, and corrected.*
 
 - **What it is**
   - **In scope:**

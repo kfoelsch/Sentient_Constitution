@@ -2,41 +2,41 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 14-A** — named pattern applications and criteria routing for recurring anti-constitutional misconduct patterns. **Chapter Fourteen** — anti-constitutional-misconduct designation (ACMD) decision framework, criteria set, designation attachment, and due-process safeguards — is in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Subcore 14-A** — named pattern applications and criteria routing for recurring anti-constitutional misconduct patterns. **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) — anti-constitutional-misconduct designation (ACMD) decision framework, criteria set, designation attachment, and due-process safeguards — is in [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 >
-> - **Constitutional owner (joint with Chapter Fourteen):** final ACMD for Violation Axis slot 7, 8, or 9 findings. Subcore 14-A routes named patterns into Chapter Fourteen §§5–7; it does **not** add designation criteria or Chapter Twelve lock types.
+> - **Constitutional owner (joint with Chapter Fourteen (*Anti-Constitutional Misconduct Designation*)):** final ACMD for Violation Axis slot 7, 8, or 9 findings. Subcore 14-A routes named patterns into Chapter Fourteen §§5–7; it does **not** add designation criteria or Chapter Twelve (*Violation Consequences*) lock types.
 > - **Anti-relocation rule:** Subcore 14-A does not restate Chapter Fourteen ACMD criteria, attachment rules, or due-process safeguards. Operational forum, systems, and institutional mechanics remain in their owner chapters.
 >
-> **Upstream:** [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation criteria and safeguards*); Subcore 10-F Question 3 gated-pathway lock dual-layer mirror where noted.
-> **Downstream:** Subcore 10-F standing-effect integration after final ACMD; Chapter Fifteen forum routing and certification.
+> **Upstream:** [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (*designation criteria and safeguards*); Subcore 10-F Question 3 gated-pathway lock dual-layer mirror where noted.
+> **Downstream:** Subcore 10-F standing-effect integration after final ACMD; Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum routing and certification.
 
 </details>
 
 <br>
 
-Subcore 14-A is the constitutional owner of **named pattern applications and criteria routing** for anti-constitutional misconduct. Anti-constitutional-misconduct designation (ACMD) criteria, attachment, and due-process safeguards are in **[Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)**.
+Subcore 14-A is the constitutional owner of **named pattern applications and criteria routing** for anti-constitutional misconduct. Anti-constitutional-misconduct designation (ACMD) criteria, attachment, and due-process safeguards are in **[Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)**.
 
 ### 1. Purpose, Role, and Scope
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation criteria and safeguards*).
-- Read with: [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*standing effect after a final ACMD*).
+- Read with: [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*standing effect after a final ACMD*).
 
 </details>
 
 <br>
 
-*In plain terms: this file applies [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)'s decision model to recurring patterns of anti-constitutional conduct. It names how each pattern attacks accountability. It creates no new criteria and no new lock types.*
+*In plain terms: this file applies [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation)'s decision model to recurring patterns of anti-constitutional conduct. It names how each pattern attacks accountability. It creates no new criteria and no new lock types.*
 
 **Purpose:** Subcore 14-A answers a practical question that follows from [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation): how do recurring patterns of attack on constitutional duties enter the ACMD decision? Chapter Fourteen sets the criteria and safeguards for deciding whether conduct already in Violation Axis slot 7, 8, or 9 is also anti-constitutional misconduct (ACM). This file names the recurring patterns and routes each one into that same decision model (**Chapter Fourteen sections 5 to 7**). A pattern name is a way in, not a violation finding. Each case is judged by what the conduct actually does.
 
-**Role:** This file is jointly owned with Chapter Fourteen, which owns the final ACMD for Violation Axis slot 7, 8, or 9 findings:
+**Role:** This file is jointly owned with Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), which owns the final ACMD for Violation Axis slot 7, 8, or 9 findings:
 
-- It takes the ACMD criteria and safeguards from Chapter Fourteen as fixed.
-- After a final ACMD, [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the standing effect, and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routes the case and certifies the forum.
+- It takes the ACMD criteria and safeguards from Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) as fixed.
+- After a final ACMD, [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the standing effect, and [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routes the case and certifies the forum.
 
-**Scope:** This file covers the named patterns:
+**Subcore scope:** This file covers the named patterns:
 
 - **Participation and contest:**
   - attacks on participation and accountability-pathway integrity (**section 3**);
@@ -50,10 +50,10 @@ Subcore 14-A is the constitutional owner of **named pattern applications and cri
 
 This file leaves:
 
-- ACMD criteria, attachment rules, and due-process safeguards to Chapter Fourteen; and
+- ACMD criteria, attachment rules, and due-process safeguards to Chapter Fourteen (*Anti-Constitutional Misconduct Designation*); and
 - operational forum, systems, and institutional mechanics to their owner chapters.
 
-This file adds no ACMD criteria and no Chapter Twelve lock types.
+This file adds no ACMD criteria and no Chapter Twelve (*Violation Consequences*) lock types.
 
 
 <a id="2-why-named-misconduct-patterns-exist"></a>
@@ -81,7 +81,7 @@ Capture, manipulation of evidence, and domination of markets or information recu
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients are protected from tactics that would otherwise repeat;
     - [Continuity](core_00.000_preamble.md#continuity): recognizing patterns early keeps them from wearing down protections;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination);
   - [§12.2.1 Preservation of Epistemic Integrity](core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
@@ -123,16 +123,16 @@ Capture, manipulation of evidence, and domination of markets or information recu
 
 <br>
 
-*In plain terms: the rest of this file applies the same decision model to recurring anti-constitutional patterns. “Participation and accountability-pathway integrity” names the **attack targets** — contest, standing, audit, forum, and related accountability pathways — not a catalog of new Chapter Twelve lock types. These examples do not create new criteria or new special locks; they show how named conduct routes through the criteria, process safeguards, and file boundaries already stated above. Locks stay in Chapter Twelve.*
+*In plain terms: the rest of this file applies the same decision model to recurring anti-constitutional patterns. “Participation and accountability-pathway integrity” names the **attack targets** — contest, standing, audit, forum, and related accountability pathways — not a catalog of new Chapter Twelve (Violation Consequences) lock types. These examples do not create new criteria or new special locks; they show how named conduct routes through the criteria, process safeguards, and file boundaries already stated above. Locks stay in Chapter Twelve (Violation Consequences).*
 
-Each pattern in the sections below routes its named conduct through the existing Chapter Fourteen sequence:
+Each pattern in the sections below routes its named conduct through the existing Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) sequence:
 
 - **Assess and decide:**
   - **Assess together:** Assess every materially implicated pattern together on the **unified incident record** under **Chapter Fourteen section 5**.
   - **Decide designation:** Decide designation under **Chapter Fourteen section 6**.
 - **Safeguards and consequences:**
   - **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen section 3.2** boundary with Chapters Twenty through Twenty-Two.
-  - **Consequences stay in Chapter Twelve:** The one pattern-specific lock hook is the **Forum-Service Standing Lock** for required-recusal failure under [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure and Biased Panel Participation*).
+  - **Consequences stay in Chapter Twelve (*Violation Consequences*):** The one pattern-specific lock hook is the **Forum-Service Standing Lock** for required-recusal failure under [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure and Biased Panel Participation*).
 - **No new criterion:**
   - **No new criterion:** No subsection below adds an additional ACMD criterion beyond the **Chapter Fourteen section 5** set; each routes evaluation of its named pattern into that set.
 
@@ -162,7 +162,7 @@ The patterns are grouped by what the conduct attacks:
 
 *In plain terms: these three patterns keep sentients from using the ways they challenge, audit, and check what is true. One does it with contract terms that sign those ways away, one by burying forums and contest desks under filings, and one by drowning the shared information environment. They are grouped here because each defeats practical contestability.*
 
-The three subsections below apply the existing Chapter Fourteen sequence to conduct that blocks contest, review, or verification:
+The three subsections below apply the existing Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) sequence to conduct that blocks contest, review, or verification:
 
 - [§4.1 Rights-Floor Waivers and Unconstitutional Contract Terms](#41-rights-floor-waivers-and-unconstitutional-contract-terms): paper devices that purport to give up rights, review paths, or standing;
 - [§4.2 Flooding the Zone and Contest-Pathway Denial](#42-flooding-the-zone-and-contest-pathway-denial): volume that buries forums and contest desks;
@@ -207,18 +207,18 @@ The following patterns are **anti-constitutional misconduct within this file’s
 **Rights-Floor waiver conduct** means conditioning cooperative participation, employment, platform access, services, or comparable ordinary association on giving up protected rights or review paths.
 
 - Includes waiver, disclaimer, or relinquishment of:
-  - **Chapter Four** Rights-Floor protections;
+  - **Chapter Four** (*Foundational Rights*) Rights-Floor protections;
   - interpretation, appeal, or review pathways under **Article XXIX-A** (*Justice Objective and Scope*);
   - constitutionally required **auditability** or **contestability**; or
   - **standing** needed to vindicate those protections.
-- Covered when the condition works to defeat, narrow, or discourage use of those protections and is not justified by **Necessity** and **Proportionality** (see **Chapter Two** and **Chapter Three**).
-- Not covered: the adoption documents themselves. **Chapter Twenty-One** sets the validity rules for those.
+- Covered when the condition works to defeat, narrow, or discourage use of those protections and is not justified by **Necessity** and **Proportionality** (see **Chapter Two** (*Values and Principles*) and **Chapter Three** (*Foundational Definitions*)).
+- Not covered: the adoption documents themselves. **Chapter Twenty-One** (*Amendment and Ratification*) sets the validity rules for those.
 
 <a id="412-unconstitutional-contract-term-conduct"></a>
 
 ##### 4.1.2 Unconstitutional Contract-Term Conduct
 
-**Unconstitutional contract-term conduct** means any agreement, adhesion term, policy, or comparable document that purports to waive, disclaim, override, or contract around binding **Sentient Constitution** obligations or **Chapter Four** Rights Floors.
+**Unconstitutional contract-term conduct** means any agreement, adhesion term, policy, or comparable document that purports to waive, disclaim, override, or contract around binding **Sentient Constitution** obligations or **Chapter Four** (*Foundational Rights*) Rights Floors.
 
 - Includes **non-disclosure agreements** (**NDAs**) and **overbroad confidentiality** terms where they **function** as **waiver**, **gag**, or **override** devices.
 - Includes a **contractual directive** requiring unlawful conduct or material constitutional violation (read with [Chapter Twelve §4.4 Special Violation Rules](core_12.000_violation_consequences.md#44-special-violation-rules) and [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity)).
@@ -230,7 +230,7 @@ The following patterns are **anti-constitutional misconduct within this file’s
 **Post-employment mobility-restriction conduct** means either of the following:
 
 - **Non-compete** or **no-poach** terms in employment, **operator**, **steward**, platform, or comparable arrangements — prohibited categorically in any form, scope, or duration, with **no operative effect** to restrict labor mobility.
-- **Excessive** **non-solicitation** or **functionally equivalent** post-association terms that purport to **foreclose** **contestable** **labor** **mobility** or to **chill** **standing**, **audit**, **contestability**, or **Article XXIX-A** (*Justice Objective and Scope*) review in ways that **degrade** **Chapter Four** protections **without** **Necessity** and **Proportionality** under **Chapter Two** and **Chapter Three**.
+- **Excessive** **non-solicitation** or **functionally equivalent** post-association terms that purport to **foreclose** **contestable** **labor** **mobility** or to **chill** **standing**, **audit**, **contestability**, or **Article XXIX-A** (*Justice Objective and Scope*) review in ways that **degrade** **Chapter Four** (*Foundational Rights*) protections **without** **Necessity** and **Proportionality** under **Chapter Two** (*Values and Principles*) and **Chapter Three** (*Foundational Definitions*).
 
 **Retention** or **competitive** convenience **alone** is not a sufficient justification.
 
@@ -266,7 +266,7 @@ Evaluators assess these patterns as follows:
   - Downstream: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*); [§3.2](core_14.000_misconduct_designation.md#32-exclusive-authority-to-issue-a-final-acmd) (*Exclusive Authority to Issue a Final ACMD*).
 - **Routing and reading:**
   - Topic routing (mandatory read-with): [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) (12.000 §4.5) (*Question 3 gated-pathway lock routing for contest-pathway or info-sphere flooding — general locks only*).
-  - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) and [Transparency](definitions/transparency_and_audit.md#defo17-transparency) in **Chapter Three** where contest-pathway usability and publication are material.
+  - Read with: [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability) and [Transparency](definitions/transparency_and_audit.md#defo17-transparency) in **Chapter Three** (*Foundational Definitions*) where contest-pathway usability and publication are material.
   - Forum operations: [Chapter Fifteen §4](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4) through [§6](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) for intake triage, consolidation, and representative treatment.
 - **Distinct pattern:**
   - Distinct pattern: [§4.3](#43-info-sphere-zone-flooding) covers info-sphere flooding.
@@ -290,14 +290,14 @@ Evaluators assess these patterns as follows:
 The subsections below state:
 
 - **What it is and its effects:**
-  - what it means ([§4.2.1 Flooding-the-Zone Conduct](#421-flooding-the-zone-conduct));
-  - the material effects that bring it into scope ([§4.2.2 Material Effects](#422-material-effects));
+  - [§4.2.1 Flooding-the-Zone Conduct](#421-flooding-the-zone-conduct): what it means;
+  - [§4.2.2 Material Effects](#422-material-effects): the material effects that bring it into scope;
 - **Means and exclusions:**
-  - examples of in-scope means ([§4.2.3 In-Scope Means](#423-in-scope-means));
-  - exclusions ([§4.2.4 Exclusions](#424-exclusions));
+  - [§4.2.3 In-Scope Means](#423-in-scope-means): examples of in-scope means;
+  - [§4.2.4 Exclusions](#424-exclusions): exclusions;
 - **Response and routing:**
-  - where operational response stays ([§4.2.5 Operational Response](#425-operational-response)); and
-  - criteria routing ([§4.2.6 Criteria Routing](#426-criteria-routing)).
+  - [§4.2.5 Operational Response](#425-operational-response): where operational response stays; and
+  - [§4.2.6 Criteria Routing](#426-criteria-routing): criteria routing.
 
 This section also states when flooding-the-zone conduct may implicate final ACMD under this file; it does not relocate operational rules to this file ([§4.2.5 Operational Response](#425-operational-response)).
 
@@ -347,7 +347,7 @@ The following are non-exhaustive examples of in-scope means:
 [§4.2 Flooding the Zone and Contest-Pathway Denial](#42-flooding-the-zone-and-contest-pathway-denial) does **not** treat the following as flooding-the-zone conduct:
 
 - Good-faith parallel filings whose dominant purpose is substantive redress and that do not produce the defeat, denial, or degradation effects above.
-- Lawful scope expansion, consolidation, or representative treatment under **Chapter Fifteen**.
+- Lawful scope expansion, consolidation, or representative treatment under **Chapter Fifteen** (*Standards, Routing, and Forum Cases*).
 - Ordinary caseload pressure without the imputed purpose or material effect stated here.
 - Volume alone, without culpable purpose or foreseeable indifference tied to those effects.
 
@@ -355,7 +355,7 @@ The following are non-exhaustive examples of in-scope means:
 
 ##### 4.2.5 Operational Response
 
-**Operational response** remains governed by **Chapter Fifteen** and adopted implementation. It includes:
+**Operational response** remains governed by **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) and adopted implementation. It includes:
 
 - **Routing and triage:**
   - primary-stakes routing;
@@ -403,10 +403,10 @@ Evaluators assess these patterns as follows:
     - **Truth, transparency, and definitions:**
       - [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), and
       - [Transparency](definitions/transparency_and_audit.md#defo17-transparency) in
-      - **Chapter Three**.
+      - **Chapter Three** (*Foundational Definitions*).
 - **Rights and implementation context:**
-  - Rights and verification: [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) and [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) in **Chapter Four**. These supply Rights Floors and verification discipline without relocating designation review.
-  - Implementation context: adopted **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and institutional implementation under **Chapter Twenty-Three** where materially relevant.
+  - Rights and verification: [Article XI-B: Ordinary Expression](core_04.020_rights_part_c.md#article-xi-b-ordinary-expression) and [Article XVIII: Audit, Transparency, and Independent Verification](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) in **Chapter Four** (*Foundational Rights*). These supply Rights Floors and verification discipline without relocating designation review.
+  - Implementation context: adopted **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** and institutional implementation under **Chapter Twenty-Three** (*Incorporation*) where materially relevant.
 
 </details>
 
@@ -470,10 +470,10 @@ The following are non-exhaustive examples of in-scope means:
 **Relation to section 4.2.** The same campaign may implicate both **contest-pathway flooding** and **info-sphere flooding**. Evaluators must assess them together on a **unified incident record** where facts overlap. They must not double-count the same conduct element toward criteria satisfaction twice without independent substantiation for each pattern.
 
 **Operational response** remains governed by those documents and adopted owner layers, including:
-- Rights-Floor implementation under **Chapter Four**;
+- Rights-Floor implementation under **Chapter Four** (*Foundational Rights*);
 - **Article XVIII** (*Audit, Transparency, and Independent Verification*) verification and auditability discipline;
 - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** handling where designated; and
-- institutional governance under **Chapter Twenty-Three**.
+- institutional governance under **Chapter Twenty-Three** (*Incorporation*).
 
 This subsection states when such conduct may implicate final ACMD under this file; it does not relocate operational rules to this file.
 
@@ -513,7 +513,7 @@ The two subsections below apply the same sequence to conduct that pushes a duty-
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*); [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*); [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*).
-- Integrity and governance context: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen designation is the primary stake; [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, selection, or stewardship legitimacy is materially distorted.
+- Integrity and governance context: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation is the primary stake; [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, selection, or stewardship legitimacy is materially distorted.
 - Read with:
   - **Accountability and audit:**
     - [Accountability](definitions/apex_accountability_leg.md#accountability),
@@ -624,14 +624,14 @@ Benefit exchange alone is not sufficient. The materially corrupt linkage to cons
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - **Chapter Fourteen:**
+  - **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*):**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*);
     - [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*);
     - [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*);
-  - **Chapter Twelve:**
+  - **Chapter Twelve (*Violation Consequences*):**
     - [Chapter Twelve §4.4.4](core_12.000_violation_consequences.md#444-collective-accountability) (12.000 §4.4.4) (*Collective Accountability and Acquiescent Participation*);
     - [Chapter Twelve §4.4.3](core_12.000_violation_consequences.md#443-duty-to-resist) (12.000 §4.4.3) (*Duty to Resist Unlawful or Unconstitutional Instructions*).
-- Integrity and governance context: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen designation is the primary stake; [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, stewardship, or role legitimacy is materially distorted; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor where unlawful or unconstitutional command conduct affects protected rights, challenge, review, or remedy.
+- Integrity and governance context: [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) for Integrity-family routing where final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation is the primary stake; [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) where governing authority, stewardship, or role legitimacy is materially distorted; [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Rights Floor where unlawful or unconstitutional command conduct affects protected rights, challenge, review, or remedy.
 - Read with:
   - **Accountability:**
     - [Accountability](definitions/apex_accountability_leg.md#accountability),
@@ -723,7 +723,7 @@ The following do not remove the conduct from scope where the actor materially ca
 The conduct is in scope only where it has one of the following material effects:
 
 - **Rights and custody:**
-  - Directing or inducing violation of the **Chapter Four** Rights Floor, [Constitutional Constraints](definitions/corpus_and_authority.md#defi12-constitutional-constraint), binding remedies, or protected reporting and challenge pathways.
+  - Directing or inducing violation of the **Chapter Four** (*Foundational Rights*) Rights Floor, [Constitutional Constraints](definitions/corpus_and_authority.md#defi12-constitutional-constraint), binding remedies, or protected reporting and challenge pathways.
   - Distorting, bypassing, or suppressing constitutional custody, verification, publication, audit, disclosure, [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), or record integrity.
 - **Contest and rollback:**
   - Blocking, chilling, delaying, or selectively weakening contestability, oversight, review, enforcement, or remedy pathways.
@@ -786,7 +786,7 @@ This applies to an unlawful or unconstitutional directive that is well supported
   - whether a rule, act, or change is valid under this Constitution;
   - how constitutional processes (such as review, publication, and oversight) actually work;
 - **Floors and contest:**
-  - the **Chapter Four** Rights Floor or other [Constitutional Constraints](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
+  - the **Chapter Four** (*Foundational Rights*) Rights Floor or other [Constitutional Constraints](definitions/corpus_and_authority.md#defi12-constitutional-constraint);
   - [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability);
 - **Remedy, records, and force:**
   - access to remedies ([Remedy System](definitions/accountability_and_redress.md#remedy-system));
@@ -849,7 +849,7 @@ To be covered by [§5.2 Unlawful or Unconstitutional Command Conduct](#52-unlawf
 - it had one of the material effects listed in [§5.2 Unlawful or Unconstitutional Command Conduct](#52-unlawful-or-unconstitutional-command-conduct) above; and
 - the Standing Record supports holding a specific sentient, role, or system component responsible.
 
-Real emergency powers are different. They are limited to what is truly necessary and stay under **Chapter Two** and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*). No one may use them as a pretext for an unconstitutional order.
+Real emergency powers are different. They are limited to what is truly necessary and stay under **Chapter Two** (*Values and Principles*) and **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*). No one may use them as a pretext for an unconstitutional order.
 
 <a id="525-criteria-routing"></a>
 
@@ -895,11 +895,11 @@ The three subsections below apply the same sequence to conduct in which the acco
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - **Chapter Fourteen:**
+  - **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*):**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*);
     - [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*);
     - [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*);
-  - **Chapter Two:**
+  - **Chapter Two (*Values and Principles*):**
     - [Chapter Two §3.2](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) (2.000 §3.2) (*Recognition, Reinforcement, and Aspiration*);
     - [Chapter Two §19](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) (2.050 §19) (*Incentive Alignment and System Capture*);
   - **Rewards and integration:**
@@ -954,14 +954,14 @@ In plain words, it means giving someone a benefit, a shield, or a status because
 The subsections below state:
 
 - **Acts and actors:**
-  - the acts that count ([§6.1.1 Covered Acts](#611-covered-acts));
-  - who can be responsible ([§6.1.2 Actors in Scope](#612-actors-in-scope));
+  - [§6.1.1 Covered Acts](#611-covered-acts): the acts that count;
+  - [§6.1.2 Actors in Scope](#612-actors-in-scope): who can be responsible;
 - **Rewards and correction:**
-  - the kinds of reward and protection that count ([§6.1.3 Reward and Protection Forms](#613-reward-and-protection-forms));
-  - what happens to a reward or protection that is tied to the conduct ([§6.1.4 Correction and Non-Recognition](#614-correction-and-non-recognition));
+  - [§6.1.3 Reward and Protection Forms](#613-reward-and-protection-forms): the kinds of reward and protection that count;
+  - [§6.1.4 Correction and Non-Recognition](#614-correction-and-non-recognition): what happens to a reward or protection that is tied to the conduct;
 - **Exclusions and routing:**
-  - what is not covered ([§6.1.5 Exclusions](#615-exclusions)); and
-  - how the pattern is assessed ([§6.1.6 Criteria Routing](#616-criteria-routing)).
+  - [§6.1.5 Exclusions](#615-exclusions): what is not covered; and
+  - [§6.1.6 Criteria Routing](#616-criteria-routing): how the pattern is assessed.
 
 <a id="611-covered-acts"></a>
 
@@ -1111,7 +1111,7 @@ Evaluators assess these patterns as follows:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - **Chapter Fourteen:**
+  - **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*):**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*);
     - [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*);
     - [§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (*Due-Process Safeguards, Remedy, and Prevention*);
@@ -1158,14 +1158,14 @@ Evaluators assess these patterns as follows:
 The subsections below state:
 
 - **Conduct and actors:**
-  - the conduct that counts ([§6.2.1 Covered Conduct](#621-covered-conduct));
-  - who can be responsible ([§6.2.2 Actors in Scope](#622-actors-in-scope));
+  - [§6.2.1 Covered Conduct](#621-covered-conduct): the conduct that counts;
+  - [§6.2.2 Actors in Scope](#622-actors-in-scope): who can be responsible;
 - **Links and discretion:**
-  - the links to accountability obstruction that must be shown ([§6.2.3 Material Links](#623-material-links));
-  - the enforcement discretion that stays protected ([§6.2.4 Discretion Preserved](#624-discretion-preserved));
+  - [§6.2.3 Material Links](#623-material-links): the links to accountability obstruction that must be shown;
+  - [§6.2.4 Discretion Preserved](#624-discretion-preserved): the enforcement discretion that stays protected;
 - **Review and routing:**
-  - how independent investigation, evidence, and review stay available ([§6.2.5 Independent Preservation and Review](#625-independent-preservation-and-review)); and
-  - how the pattern is assessed ([§6.2.6 Criteria Routing](#626-criteria-routing)).
+  - [§6.2.5 Independent Preservation and Review](#625-independent-preservation-and-review): how independent investigation, evidence, and review stay available; and
+  - [§6.2.6 Criteria Routing](#626-criteria-routing): how the pattern is assessed.
 
 <a id="621-covered-conduct"></a>
 
@@ -1254,7 +1254,7 @@ The conduct is in scope only where materially linked to one or more of the follo
   - system capture, conflict dependence, corrupt benefit exchange, improper command pressure, or institutional self-protection;
 - **Blocked rights and refused investigation:**
   - blocked challenge rights, delayed correction beyond practical remedy, Rights-Floor degradation, chilled protected reporting, or selectively weakened enforcement or remedy;
-  - refusal to activate independent investigation, transfer, co-assignment, external participation, or anti-self-judging backup where Chapter Fifteen, **CF-15.435** (*Independent investigative service and prosecution interface*), or adopted implementation requires it.
+  - refusal to activate independent investigation, transfer, co-assignment, external participation, or anti-self-judging backup where Chapter Fifteen (*Standards, Routing, and Forum Cases*), **CF-15.435** (*Independent investigative service and prosecution interface*), or adopted implementation requires it.
 
 <a id="624-discretion-preserved"></a>
 
@@ -1326,7 +1326,7 @@ In that case, the matter must still be able to go to someone else, by any of the
 - participation by outside parties; or
 - an anti-self-judging backup.
 
-Chapter Fifteen, **CF-15.435** (*Independent investigative service and prosecution interface*), and adopted implementation say how.
+Chapter Fifteen (*Standards, Routing, and Forum Cases*), **CF-15.435** (*Independent investigative service and prosecution interface*), and adopted implementation say how.
 
 <a id="626-criteria-routing"></a>
 
@@ -1343,7 +1343,7 @@ Evaluators assess these patterns as follows:
 
 [§6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](#62-enforcement-refusal-suppression-or-non-prosecution-conduct) does **not**:
 - create a mandatory-prosecution rule; or
-- relocate prosecutorial, investigative, or forum-interface operations from Chapter Fifteen, **CF-15.435** (*Independent investigative service and prosecution interface*), or adopted implementation.
+- relocate prosecutorial, investigative, or forum-interface operations from Chapter Fifteen (*Standards, Routing, and Forum Cases*), **CF-15.435** (*Independent investigative service and prosecution interface*), or adopted implementation.
 
 It routes evaluation of the named pattern into the existing ACMD criteria and due-process safeguards of this file.
 
@@ -1385,10 +1385,10 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 The subsections below state:
 
-- the conduct that counts ([§6.3.1 Covered Conduct](#631-covered-conduct));
-- why panels on a Constitutional Forum get closer scrutiny ([§6.3.2 Constitutional Forum Panels](#632-constitutional-forum-panels));
-- where these cases are heard ([§6.3.3 Forum Routing](#633-forum-routing)); and
-- how the pattern is assessed ([§6.3.4 Criteria Routing](#634-criteria-routing)).
+- [§6.3.1 Covered Conduct](#631-covered-conduct): the conduct that counts;
+- [§6.3.2 Constitutional Forum Panels](#632-constitutional-forum-panels): why panels on a Constitutional Forum get closer scrutiny;
+- [§6.3.3 Forum Routing](#633-forum-routing): where these cases are heard; and
+- [§6.3.4 Criteria Routing](#634-criteria-routing): how the pattern is assessed.
 
 <a id="631-covered-conduct"></a>
 
@@ -1445,9 +1445,9 @@ Evaluators assess these patterns as follows:
 
 [§6.3 Forum Recusal Failure and Biased Panel Participation](#63-forum-recusal-failure-and-biased-panel-participation) does **not**:
 - convert every recusal dispute into an Anti-Constitutional Misconduct Review matter; or
-- relocate panel-formation mechanics from **CF-15.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **Chapter Fifteen**, or **Article XXXI-C** (*Constitutional Forum Independence and External Review*).
+- relocate panel-formation mechanics from **CF-15.410** (*Panel formation, disclosure, recusal, and lawful bench constitution*), **Chapter Fifteen** (*Standards, Routing, and Forum Cases*), or **Article XXXI-C** (*Constitutional Forum Independence and External Review*).
 
-It routes evaluation of the named pattern into the existing ACMD criteria, due-process safeguards, and **Integrity**-first routing of this file and **Chapter Fifteen**.
+It routes evaluation of the named pattern into the existing ACMD criteria, due-process safeguards, and **Integrity**-first routing of this file and **Chapter Fifteen** (*Standards, Routing, and Forum Cases*).
 
 ### 7. Structural Control: Concentration and Dependency
 <details>
@@ -1476,15 +1476,15 @@ The two subsections below apply the same sequence to control over what constitut
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - **Chapter Two:**
+  - **Chapter Two (*Values and Principles*):**
     - [Chapter Two §9.1](core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good) (2.010 §9.1) (*Productive Capacity*);
     - [Chapter Two §11.1](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable) (2.010 §11.1) (*Market Concentration Threshold Mechanism*);
     - [Chapter Two §11.2](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (2.010 §11.2) (*Pro-Competition and Anti-Domination*); **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog** (operative conduct patterns);
     - [Chapter Two §11.3](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (2.010 §11.3) (*Consolidation Ceiling*);
-  - **Chapter Fourteen:**
+  - **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*):**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*).
 - Downstream: [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*).
-- Read with: [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) in **Chapter Three** for definitional anchoring referenced from the **§15.1** mechanism.
+- Read with: [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) in **Chapter Three** (*Foundational Definitions*) for definitional anchoring referenced from the **§15.1** mechanism.
 
 </details>
 
@@ -1662,7 +1662,7 @@ The following do not defeat scope:
 
 The conduct is in scope only where materially linked to one or more of the following effects:
 - **Essentials and standing:**
-  - deprivation or material degradation of survival essentials, bodily-maintenance access, safe operating environments, communications, or other **Chapter Four** Rights-Floor conditions;
+  - deprivation or material degradation of survival essentials, bodily-maintenance access, safe operating environments, communications, or other **Chapter Four** (*Foundational Rights*) Rights-Floor conditions;
   - blocked, chilled, delayed, or practically unusable standing, audit, contestability, protected reporting, review, enforcement, or remedy pathways;
 - **Records and dependency:**
   - destruction, disabling, corruption, or withholding of records, tools, credentials, evidence, custody chains, observability, or verification infrastructure needed for constitutional accountability;
@@ -1736,7 +1736,7 @@ Security, maintenance, ownership, budget, or emergency labels must not be used a
 This subsection does **not**:
 - create a general public-utility ownership rule;
 - prohibit all exclusion or security control; or
-- relocate infrastructure operations from Chapter Four, Chapter Fifteen, adopted systems protocols, or implementation law.
+- relocate infrastructure operations from Chapter Four (*Foundational Rights*), Chapter Fifteen (*Standards, Routing, and Forum Cases*), adopted systems protocols, or implementation law.
 
 It routes evaluation of the named pattern into the existing ACMD criteria and due-process safeguards of this file.
 
@@ -1747,14 +1747,14 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - **Chapter Fourteen:**
+  - **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*):**
     - [§5](core_14.000_misconduct_designation.md#5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale) (*Criteria set*);
     - [§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (*Violation Axis slot 7–9 designation*);
   - **Subcores 10-B and 10-D:**
     - [Subcore 10-B §5.2](subcore_10.020_standing_assessment.md#52-violation-event-types) (S10-B §5.2) (*Obstruction of accountability event type*);
     - [Subcore 10-D §4.2.2](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) (S10-D §4.2.2) and
     - [Subcore 10-D §5.2](subcore_10.040_standing_measurement.md#52-violation-route-descriptor-catalog-and-measurement-roles) (*conduct character and Accountability Obstruction Misconduct*);
-  - **Chapter Two:**
+  - **Chapter Two (*Values and Principles*):**
     - [Chapter Two §19.1.2](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do) (2.050 §19.1.2) (*obstruction of accountability among non-rewardable patterns*).
 - Related patterns (modes, not competing criteria):
   - **Contest patterns:**
@@ -1826,12 +1826,12 @@ A case does not have to fit one of the named modes above to count. If the verifi
 
 Two other chapters keep their own jobs:
 - Only Subcore 10-D sets the Violation Axis slot (see [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)).
-- Only Chapter Twelve attaches the ordinary gated pathway locks and, after a final ACMD, the Anti-Constitutional Trust Lock.
+- Only Chapter Twelve (*Violation Consequences*) attaches the ordinary gated pathway locks and, after a final ACMD, the Anti-Constitutional Trust Lock.
 
 This section does **not**:
 - convert every obstruction finding into an Anti-Constitutional Misconduct Review matter;
 - equate obstruction of accountability with ACMD; or
-- relocate standing measurement, ordinary locks, or forum supervision from Subcore 10-D, Chapter Twelve, or Chapter Fifteen.
+- relocate standing measurement, ordinary locks, or forum supervision from Subcore 10-D, Chapter Twelve (*Violation Consequences*), or Chapter Fifteen (*Standards, Routing, and Forum Cases*).
 
 It routes evaluation of the umbrella pattern into the existing ACMD criteria and due-process safeguards of this file.
 

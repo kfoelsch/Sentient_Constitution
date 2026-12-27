@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-C**. Until 2026-11-21 its tables were in Subcore 10-D as §§5.1.1–5.1.5 and §§5.2.1–5.2.5 (the route descriptor catalogs) and §§7.1–7.3 (the constitutional input tables); here they are §§3–5. Subcore 10-D keeps the descriptor rule, the catalog-completeness rules, the duty to identify constitutional inputs, the application limits, and every rule of measurement.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-C**. Until 2026-11-21 its tables were in Subcore 10-D as §§5.1.1–5.1.5 and §§5.2.1–5.2.5 (the route descriptor catalogs) and §§7.1–7.3 (the constitutional input tables); here they are §§3–5. Subcore 10-D keeps the descriptor rule, the catalog-completeness rules, the duty to identify constitutional inputs, the application limits, and every rule of measurement.
 >
 > **Upstream:** [Subcore 10-D §5 Route Descriptor Catalogs and Measurement Roles](subcore_10.040_standing_measurement.md#5-route-descriptor-catalogs-and-measurement-roles) and [Subcore 10-D §7 Constitutional Inputs to Axis Assignment](subcore_10.040_standing_measurement.md#7-constitutional-inputs-to-axis-assignment).
 > **Downstream:** [Subcore 10-F §5 Descriptor Integration and Attachment Normalization](subcore_10.060_standing_integration.md#5-descriptor-integration-and-attachment-normalization), which attaches standing effects to these descriptors.
@@ -30,7 +30,11 @@ Subcore 10-C is the constitutional owner of the **tables** Question 2 works from
 
 *In plain terms: Subcore 10-D says how to measure how good or bad something was. This file holds the reference tables used along the way: the named kinds of help and harm, and the constitutional sources to check.*
 
-[Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) states the rules for using these tables: descriptors stack and rank below the slot, the catalogs are a base and not the full set, every applicable source must be identified, and none of this reopens Question 1 or merges the axes. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 10-C supplies the reference catalogs and constitutional input tables used to classify and measure standing.
+
+**Role:** [Subcore 10-D Standing Measurement](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) states the rules for using these tables: descriptors stack and rank below the slot, the catalogs are a base and not the full set, every applicable source must be identified, and none of this reopens Question 1 or merges the axes. Where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers contribution route descriptors, violation route descriptors, and constitutional input tables.
 
 ### 2. Why the Tables Are the Same for Every Adopter
 
@@ -57,7 +61,7 @@ Standing Records move between adopters, and effects on standing are drawn from t
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): care, repair, teaching, and agency are named as routes of benefit;
     - [Continuity](core_00.000_preamble.md#continuity): ecology and diligence are a domain of their own on both axes;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles);
 - Chapter Four Articles:
   - [Article XXVIII](core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Standing and Participation Status*).
@@ -182,10 +186,10 @@ These tables are used under [Subcore 10-D §5.2 Violation Route Descriptor Catal
 | **Harm-route descriptor** | **What it measures in Question 2** |
 | --- | --- |
 | **System Misconduct** | Diffusion (responsibility spread across actors) and structural enablement are recorded separately. |
-| **Accountability Obstruction Misconduct** | Covers obstructing accountability: getting in the way of a harm being answered for. It is recorded as a way the harm happened. How the obstruction was carried out (for example, concealment or negligence) is recorded as a separate fact. When the slot is among the highest (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)), the case may also be recorded as **Anti-Constitutional Misconduct** so it can be sent to [Anti-Constitutional Misconduct Review](definitions/standing.md#defa31-anti-constitutional-misconduct-review) in Chapter Fourteen. Being sent there is not the same as being designated for anti-constitutional misconduct: Chapter Fourteen decides that separately. |
+| **Accountability Obstruction Misconduct** | Covers obstructing accountability: getting in the way of a harm being answered for. It is recorded as a way the harm happened. How the obstruction was carried out (for example, concealment or negligence) is recorded as a separate fact. When the slot is among the highest (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)), the case may also be recorded as **Anti-Constitutional Misconduct** so it can be sent to [Anti-Constitutional Misconduct Review](definitions/standing.md#defa31-anti-constitutional-misconduct-review) in Chapter Fourteen (*Anti-Constitutional Misconduct Designation*). Being sent there is not the same as being designated for anti-constitutional misconduct: Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) decides that separately. |
 | **Exit and Lock-In Misconduct** | Carries the features of System Misconduct, plus diffusion or capture when these are structural (built into how the system works). |
 | **Lifecycle and Irreversibility Misconduct** | Irreversibility affects the size of the LEQU loss. Concealment or negligence stays separately recorded as character. |
-| **Anti-Constitutional Misconduct** (descriptor) | Sends a violation in the highest slots (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) to Chapter Fourteen designation review without changing its impact slot. |
+| **Anti-Constitutional Misconduct** (descriptor) | Sends a violation in the highest slots (see [Subcore 10-D §6.1 Table 1 — Slot Display Labels](subcore_10.040_standing_measurement.md#61-table-1--slot-display-labels)) to Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation review without changing its impact slot. |
 
 <a id="45-ecology-and-diligence"></a>
 

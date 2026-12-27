@@ -76,26 +76,26 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 31d | 7-P | [subcore_07.160_public_infrastructure_office.md](../../subcore_07.160_public_infrastructure_office.md) | Done | Signed off |
 | 31e | 7-Q | [subcore_07.170_public_ecology_office.md](../../subcore_07.170_public_ecology_office.md) | Done | Signed off |
 | 31f | 7-R | [subcore_07.180_public_contracting_office.md](../../subcore_07.180_public_contracting_office.md) | Done | Signed off |
-| 31g | 7-S | [subcore_07.190_public_standards_office.md](../../subcore_07.190_public_standards_office.md) | Not checked |  |
-| 31h | 7-T | [subcore_07.200_public_root_cause_evaluation_office.md](../../subcore_07.200_public_root_cause_evaluation_office.md) | Not checked |  |
-| 31i | 7-U | [subcore_07.210_public_reserve_office.md](../../subcore_07.210_public_reserve_office.md) | Not checked |  |
-| 31j | 7-V | [subcore_07.220_public_education_office.md](../../subcore_07.220_public_education_office.md) | Not checked |  |
-| 31k | 7-W | [subcore_07.230_exceptional_powers_review_office.md](../../subcore_07.230_exceptional_powers_review_office.md) | Not checked | Expanded for custody inspection (move 2644); Named parties added |
-| 31l | 7-X | [subcore_07.240_public_intelligence_office.md](../../subcore_07.240_public_intelligence_office.md) | Not checked |  |
+| 31g | 7-S | [subcore_07.190_public_standards_office.md](../../subcore_07.190_public_standards_office.md) | Checked 2026-12-27 | Cleanup applied (4 bare chapter cites, 5 structure-density items, §9 SPC split); 8 newer `core_07.000` §7.3 *Works with* back-links noted below; custodian confirmation pending |
+| 31h | 7-T | [subcore_07.200_public_root_cause_evaluation_office.md](../../subcore_07.200_public_root_cause_evaluation_office.md) | Checked 2026-12-27 | Cleanup applied (2 structure-density items, §4 and §9 SPC splits); 4 newer `core_07.000` §7.3 *Works with* back-links noted below; custodian confirmation pending |
+| 31i | 7-U | [subcore_07.210_public_reserve_office.md](../../subcore_07.210_public_reserve_office.md) | Checked 2026-12-27 | Cleanup applied (4 structure-density items, §9 SPC split); 1 newer `core_07.000` §7.3 *Works with* back-link (`7-AB`) noted below; custodian confirmation pending |
+| 31j | 7-V | [subcore_07.220_public_education_office.md](../../subcore_07.220_public_education_office.md) | Checked 2026-12-27 | Cleanup applied (4 structure-density items, §9 SPC split); 2 newer `core_07.000` §7.3 *Works with* back-links (`7-AF`, `7-AK`) noted below; custodian confirmation pending |
+| 31k | 7-W | [subcore_07.230_exceptional_powers_review_office.md](../../subcore_07.230_exceptional_powers_review_office.md) | Checked 2026-12-27 | Expanded for custody inspection (move 2644); Named parties added; cleanup applied (3 structure-density items, §9 SPC split); 2 newer *Works with* back-links (`7-AE`, `7-AJ`) noted below; custodian confirmation pending |
+| 31l | 7-X | [subcore_07.240_public_intelligence_office.md](../../subcore_07.240_public_intelligence_office.md) | Checked 2026-12-27 | Fixed 3 broken `Article XXVII (*...*)-A/-B/-C` citations; cleanup applied (4 structure-density items, §9 SPC split); 1 newer *Works with* back-link (`7-AE`) noted below; custodian confirmation pending |
 | 31m | 7-Y | [subcore_07.250_public_health_office.md](../../subcore_07.250_public_health_office.md) | Checked | Expanded for food/water recall handoff (move 2644); re-sign-off pending |
-| 31n | 7-Z | [subcore_07.260_public_housing_office.md](../../subcore_07.260_public_housing_office.md) | Not checked | New 2026-12-26 (move 2576) |
-| 31o | 7-AA | [subcore_07.270_public_inspection_office.md](../../subcore_07.270_public_inspection_office.md) | Not checked | New 2026-12-26 (move 2602); expanded for food/water and recall inspection (move 2644) |
-| 31p | 7-AB | [subcore_07.280_public_monetary_office.md](../../subcore_07.280_public_monetary_office.md) | Not checked | New 2026-12-26 (move 2627) |
-| 31q | 7-AC | [subcore_07.290_public_financial_supervision_office.md](../../subcore_07.290_public_financial_supervision_office.md) | Not checked | New 2026-12-26 (move 2628) |
-| 31r | 7-AD | [subcore_07.300_public_market_integrity_office.md](../../subcore_07.300_public_market_integrity_office.md) | Not checked | New 2026-12-26 (move 2629) |
-| 31s | 7-AE | [subcore_07.310_public_data_protection_office.md](../../subcore_07.310_public_data_protection_office.md) | Not checked | New 2026-12-26 (move 2630) |
-| 31t | 7-AF | [subcore_07.320_public_support_and_care_office.md](../../subcore_07.320_public_support_and_care_office.md) | Not checked | New 2026-12-26 (move 2631) |
-| 31u | 7-AG | [subcore_07.330_public_labor_office.md](../../subcore_07.330_public_labor_office.md) | Not checked | New 2026-12-26 (move 2632) |
-| 31v | 7-AH | [subcore_07.340_public_refuge_and_civil_registry_office.md](../../subcore_07.340_public_refuge_and_civil_registry_office.md) | Not checked | New 2026-12-26 (move 2635) |
-| 31w | 7-AI | [subcore_07.350_public_emergency_management_office.md](../../subcore_07.350_public_emergency_management_office.md) | Not checked | New 2026-12-26 (move 2637) |
-| 31x | 7-AJ | [subcore_07.360_public_advocate_office.md](../../subcore_07.360_public_advocate_office.md) | Not checked | New 2026-12-26 (move 2639) |
-| 31y | 7-AK | [subcore_07.370_public_registry_and_licensing_office.md](../../subcore_07.370_public_registry_and_licensing_office.md) | Not checked | New 2026-12-26 (move 2641) |
-| 31z | 7-AL | [subcore_07.380_public_archives_office.md](../../subcore_07.380_public_archives_office.md) | Not checked | New 2026-12-26 (move 2643) |
+| 31n | 7-Z | [subcore_07.260_public_housing_office.md](../../subcore_07.260_public_housing_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2576); clean on all layout/cite audits; 4 newer *Works with* back-links (`7-AF`, `7-AH`, `7-AI`, `7-AJ`) noted below; custodian confirmation pending |
+| 31o | 7-AA | [subcore_07.270_public_inspection_office.md](../../subcore_07.270_public_inspection_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2602); expanded (move 2644); clean on all layout/cite audits; 1 newer *Works with* back-link (`7-AG`) noted below; custodian confirmation pending |
+| 31p | 7-AB | [subcore_07.280_public_monetary_office.md](../../subcore_07.280_public_monetary_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2627); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
+| 31q | 7-AC | [subcore_07.290_public_financial_supervision_office.md](../../subcore_07.290_public_financial_supervision_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2628); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
+| 31r | 7-AD | [subcore_07.300_public_market_integrity_office.md](../../subcore_07.300_public_market_integrity_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2629); clean on all layout/cite audits; 2 newer *Works with* back-links (`7-AG`, `7-AK`) noted below; custodian confirmation pending |
+| 31s | 7-AE | [subcore_07.310_public_data_protection_office.md](../../subcore_07.310_public_data_protection_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2630); clean on all layout/cite audits; 2 newer *Works with* back-links (`7-AH`, `7-AL`) noted below; custodian confirmation pending |
+| 31t | 7-AF | [subcore_07.320_public_support_and_care_office.md](../../subcore_07.320_public_support_and_care_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2631); clean on all layout/cite audits; 3 newer *Works with* back-links (`7-AH`, `7-AI`, `7-AJ`) noted below; custodian confirmation pending |
+| 31u | 7-AG | [subcore_07.330_public_labor_office.md](../../subcore_07.330_public_labor_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2632); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
+| 31v | 7-AH | [subcore_07.340_public_refuge_and_civil_registry_office.md](../../subcore_07.340_public_refuge_and_civil_registry_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2635); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
+| 31w | 7-AI | [subcore_07.350_public_emergency_management_office.md](../../subcore_07.350_public_emergency_management_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2637); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
+| 31x | 7-AJ | [subcore_07.360_public_advocate_office.md](../../subcore_07.360_public_advocate_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2639); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
+| 31y | 7-AK | [subcore_07.370_public_registry_and_licensing_office.md](../../subcore_07.370_public_registry_and_licensing_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2641); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
+| 31z | 7-AL | [subcore_07.380_public_archives_office.md](../../subcore_07.380_public_archives_office.md) | Checked 2026-12-27 | New 2026-12-26 (move 2643); clean on all layout, cite, and *Works with* checks; custodian confirmation pending |
 | 32 | 8-A | [subcore_08.010_system_classification.md](../../subcore_08.010_system_classification.md) | Done 2026-12-25 (move 2412; custodian signed off) |  |
 | 33 | 8-B | [subcore_08.020_system_alignment_certification_evaluation.md](../../subcore_08.020_system_alignment_certification_evaluation.md) | Done | former chapter: "this chapter" / "Chapter scope" residue |
 | 34 | 8-C | [subcore_08.030_certification_seats_forum_roles_sequence.md](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | Done |  |
@@ -247,5 +247,24 @@ Move 1801 corrects 14 numeric chapter labels in 3-M, 3-N, 3-O1, and 3-O2 against
 Moves 1827–1831 separated linked dependencies, trace references, measure lists, and failure alternatives. They refreshed the Chapter Three worked example, shrank the reference-density baseline, and added Rule fields from existing failure and measurement text. The full audit passed after those changes.
 
 The general wording and layout pass is complete. Custodian confirmation remains pending for the checked files. Specialized 3-K3 entries remain for custodian review. Earlier sign-offs in the table apply to their recorded moves.
+
+### Chapter Seven offices 7-S to 7-AL (checked 2026-12-27)
+
+Checked all 19 previously unchecked Chapter Seven office subcores (`7-S` through `7-X` and `7-Z` through `7-AL`) against `core_07.000_independent_bodies.md` §7.3, sibling offices, implementation-corpus citations (`CF-15.440`), house style, and layout audits:
+
+- **What works across all 19:** placement blocks (`Upstream`/`Read with`/`Downstream`), §1 `Purpose`/`Role`/`Subcore scope`/`Out of scope`/`Guarantees to every sentient`, §2 `Grounded in`, §3 `Competency gate` and `Named parties`, Trace blocks, plain-terms lines, internal `§` self-references, and the Previous/Next footer chain (`07.180` → `07.380` → `core_08.000`) are all present and consistent. No meaning conflicts with `core_07.000` §7.3 were found.
+- **Cleanup applied (no change of meaning):** fixed 3 broken `**Article XXVII** (*...*)-A/-B/-C` citations in `7-X`; qualified 4 bare `Chapter` cites in `7-S`; split `§9 Statistical Process Control` in `7-S` through `7-X` into the standard `9.1`–`9.4` subsections and split `7-T` §4 into `4.1`–`4.4` (clearing 7 `section_split` baseline entries); and grouped/split all 22 `structure_density` baseline entries across `7-S` through `7-X`.
+- **Optional wiring follow-up (for custodian review before adding cross-office bullets):** 11 subcores written before later 2026-12-26 offices were added do not yet mirror back-links in their `Working with Other Bodies` / `Working with the Other Offices` sections for newer siblings already listed under `*Works with:*` in `core_07.000` §7.3:
+  - `7-S` (missing `7-V`, `7-Y`, `7-AB`, `7-AC`, `7-AD`, `7-AE`, `7-AK`, `7-AL`);
+  - `7-T` (missing `7-AC`, `7-AE`, `7-AI`, `7-AJ`);
+  - `7-U` (missing `7-AB`);
+  - `7-V` (missing `7-AF`, `7-AK`);
+  - `7-W` (missing `7-AE`, `7-AJ`);
+  - `7-X` (missing `7-AE`);
+  - `7-Z` (missing `7-AF`, `7-AH`, `7-AI`, `7-AJ`);
+  - `7-AA` (missing `7-AG`);
+  - `7-AD` (missing `7-AG`, `7-AK`);
+  - `7-AE` (missing `7-AH`, `7-AL`); and
+  - `7-AF` (missing `7-AH`, `7-AI`, `7-AJ`).
 
 **Decision for the custodian.** [Subcore 3-C §3](../../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation) says verified non-compliance reopens a certification on its own. [Subcore 8-F §4.2](../../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) says review reopens for material verified non-compliance on the certified scope, and [Subcore 9-F §4.2](../../subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) applies the system triggers to institutions. Recommend stating that material verified non-compliance on the certified scope reopens review. The wording has been left for sign-off because the choice affects when review reopens.

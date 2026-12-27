@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Subcore 9-B (then Chapter Eleven): §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Subcore 9-B keeps one line for each guarantee and links the full text here. §§6–7 were Subcore 8-A §§10–11 until 2026-12-24, and §§8–9 were Subcore 8-A §10 and §11.1 until 2026-12-25.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-A**. Until 2026-11-21 its text was in Subcore 9-B (then Chapter Eleven (*Contribution Consequences*)): §3 was the numbered factors of §3.1 (*Institution Class*), §4 was the eight items and the two further parts of §4 (*Whole-Institution Certification Evaluation*), and §5 was the trigger list of §6 (*Rights-Floor and Domain Evaluations*). Subcore 9-B keeps one line for each guarantee and links the full text here. §§6–7 were Subcore 8-A §§10–11 until 2026-12-24, and §§8–9 were Subcore 8-A §10 and §11.1 until 2026-12-25.
 >
-> **Upstream:** [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), which keeps who is certified, the rule that certification is no gate on forming or running, the first-certification window, scaling by class, and the evaluations where implicated whole, and one line for each guarantee in this file; [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), whose evaluations this file applies to an Institution.
+> **Upstream:** [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation), which keeps who is certified, the rule that certification is no gate on forming or running, the first-certification window, scaling by class, and the evaluations where implicated whole, and one line for each guarantee in this file; [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation), whose evaluations this file applies to an Institution.
 > **Downstream:** [Subcore 9-D §3 Forum Process](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#3-forum-process) (*the findings the forums review*); [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
 
 </details>
@@ -28,9 +28,11 @@ Subcore 9-A is the constitutional owner of the **detailed tests of an Institutio
 
 <br>
 
-*In plain terms: Chapter Nine says what an Institution's certification looks at. This file says exactly how each thing is tested, so that every adopter evaluates Institutions the same way.*
+*In plain terms: Chapter Nine (Institutional Alignment Certification) says what an Institution's certification looks at. This file says exactly how each thing is tested, so that every adopter evaluates Institutions the same way.*
 
-[Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 9-A supplies the detailed evaluation factors, items, and triggers used to classify and evaluate an Institution.
+
+**Role:** [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 This file also decides when an organization is a **Critical System Steward**, and at which stewardship level (**CSS-A** to **CSS-C**), in [§6 Classification as Steward](#6-classification-as-steward) and the section after it. Those tests start from the system class that Subcore 8-A finds.
 
@@ -38,6 +40,8 @@ Two rules on what organizations do close the file:
 
 - [§8 Small Businesses: Routine Decisions and Policy-Once Rule](#8-small-businesses-routine-decisions-and-policy-once-rule) sets how a small business applies the lines to its own decisions; and
 - [§9 Published Domain Map](#9-published-domain-map) sets the map that organizations publish of the industries and domains they work in.
+
+**Subcore scope:** This file covers institution class factors, the eight evaluation items, Rights-Floor and domain triggers, steward classification and criticality levels, small-business routine decisions, and the published domain map.
 
 ### 2. Why the Tests Are the Same for Every Adopter
 
@@ -65,7 +69,7 @@ An Institution decides a great deal for those who depend on it, and it has every
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients who depend on an Institution can trust its certified status;
     - [Continuity](core_00.000_preamble.md#continuity): what an Institution rewards is tested for long-horizon harm as well as short-term results;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
   - [§19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes);
 - Chapter Four Articles:
@@ -133,7 +137,7 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
      - cumulative extraction from shared foundations; and
      - any arrangement that splits one function into parts so that each part escapes a class or a duty.
 3. **Accountable authority:**
-   - Each authority the Institution exercises over others is attributable to an accountable office that can be named, and that office is answerable under the rules of [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) and **CI-6.205 §3** (*authority chain and delegation controls*).
+   - Each authority the Institution exercises over others is attributable to an accountable office that can be named, and that office is answerable under the rules of [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) and **CI-6.205 §3** (*authority chain and delegation controls*).
    - A change of ownership, control, or structure does not release responsibility ([Chapter Two §19.6 Keeping Responsibility When Ownership or Structure Changes](core_02.050_governance_incentive_application.md#196-keeping-responsibility-when-ownership-or-structure-changes)).
 4. **Rewards and incentives:**
    - The Institution's own pay, promotion, targets, and rewards are put to the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): what the structure actually rewards, and whether that points toward the Constitution's two aims or away from them.

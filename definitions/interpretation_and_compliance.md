@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **interpretation and compliance**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **interpretation and compliance**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -252,7 +252,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     **Primary assessment:** Where two or more readings or rules apply to the same obligation or risk and the choice is material under [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), check:
     - what each one preserves of the protective, safety, accountability, and traceability requirements, taken together;
     - that the one applied is the one that preserves the most; and
-    - that the [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) non-contraction default still holds.
+    - that the [Chapter Four Foundational Rights](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) non-contraction default still holds.
 <a id="fullest-protective-effect-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
@@ -336,7 +336,7 @@ The short form for **Constitutional Collision Record** in this Constitution is *
   - [Chapter Two §19.3 Misalignment Detection](../core_02.050_governance_incentive_application.md#193-misalignment-detection) (2.050 §19.3) and
   - [§19.4 Misalignment Correction and Capture Response](../core_02.050_governance_incentive_application.md#194-misalignment-correction-and-capture-response) — **constitutional misalignment** is stewardship and incentive divergence, not a substitute label for **non-compliance**;
   - [Residual Risk / Misalignment](materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment) — bounded residual risk after mitigation;
-  - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) — certification bridge in Chapter Eight, not the general non-compliance verdict.
+  - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) — certification bridge in Chapter Eight (*System Alignment Certification*), not the general non-compliance verdict.
 
 </details>
 
@@ -350,13 +350,13 @@ The short form for **Constitutional Collision Record** in this Constitution is *
     - **Rule:** a definition is met only when its four parts, Ontological (O), Measurement (M), Assessment (A), and Compliance (C), all hold together:
       - for the same working system as a whole;
       - under the same evaluation conditions; and
-      - over time, including through updates, new versions, retraining, and changes in where the system is used ([Subcore 3-B §4.4 Temporal Integrity and Continuity Constraint](../subcore_03.020_definition_integrity.md#44-temporal-integrity-and-continuity-constraint)).
+      - [Subcore 3-B §4.4 Temporal Integrity and Continuity Constraint](../subcore_03.020_definition_integrity.md#44-temporal-integrity-and-continuity-constraint): over time, including through updates, new versions, retraining, and changes in where the system is used.
     - **Not a defense:** behavior that narrows a definition's full meaning, its assessment, or its real-world requirements. Such evasion is itself non-compliance under [Subcore 3-B](../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance).
   - **Out of scope:**
     - **constitutional misalignment** at the stewardship and incentive layer (Chapter Two §19 (*Incentive Alignment and System Capture*));
     - [Residual Risk / Misalignment](materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment) as a bounded risk state after mitigation;
-    - system alignment certification status under Chapter Eight; and
-    - how serious a verified violation is, which [Subcore 10-D](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) rates on its Violation Axis. That rating comes after a finding of non-compliance and does not decide it.
+    - system alignment certification status under Chapter Eight (*System Alignment Certification*); and
+    - how serious a verified violation is, which [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) rates on its Violation Axis. That rating comes after a finding of non-compliance and does not decide it.
 <a id="non-compliance-a"></a>
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality — [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) scales duty intensity under [material stake](../core_00.000_preamble.md#material-stake); not a separate measurement category.

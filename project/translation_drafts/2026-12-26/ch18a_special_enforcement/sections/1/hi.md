@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
-- पूर्ववर्ती: [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement)।
+- पूर्ववर्ती: [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement)।
 - साथ पढ़ें: [Subcore 17-B §1 Purpose, Role, and Scope](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope)।
 
 </details>
@@ -23,8 +23,8 @@
 
 **भूमिका:** इस फ़ाइल का स्थान:
 
-- यह वे कदम लेता है जिन्हें [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement) यहाँ भेजता है। आदेश का शेष भाग [Chapter Eighteen Enforcement](core_17.000_enforcement.md#chapter-eighteen-enforcement) के अधीन रहता है।
-- यह [Chapter Eighteen](core_17.000_enforcement.md#chapter-eighteen-enforcement) की धाराओं 3 से 7 में जोड़ता है और उन्हें कभी कम नहीं करता। यह नई परिणति नहीं जोड़ता और किसी आदेश को फिर नहीं खोलता।
+- यह वे कदम लेता है जिन्हें [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement) यहाँ भेजता है। आदेश का शेष भाग [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) के अधीन रहता है।
+- यह [अध्याय अठारह: प्रवर्तन](core_18.000_enforcement.md#chapter-eighteen-enforcement) की धाराओं 3 से 7 में जोड़ता है और उन्हें कभी कम नहीं करता। यह नई परिणति नहीं जोड़ता और किसी आदेश को फिर नहीं खोलता।
 - इसके नियम **अनुच्छेद XXIX** (*सत्यापित उल्लंघन के बाद न्याय*) के साथ पढ़े जाते हैं ताकि कोई कदम बदला, क्रूरता या दूसरा दंड न बने।
 
 इस फ़ाइल का हर कदम इन सिद्धांतों को लागू करता है:
@@ -35,7 +35,7 @@
 
 यह फ़ाइल बताती है कि धन, संपत्ति या बल के मामले में वे सिद्धांत कैसे लागू होते हैं, उन्हें दोहराती नहीं।
 
-**अध्याय का दायरा:** इसमें शामिल हैं:
+**उपखंड का दायरा:** इसमें शामिल हैं:
 
 - **धन और जब्ती:** धन, निधि या अन्य संपत्ति रोकना, जब्त करना, लेना या वापस पाना, जिसमें संवेदनशील प्राणी की जीविका और पक्ष पर निर्भर लोगों की रक्षा शामिल है।
 - **संभावित हिंसा:** शारीरिक बल का कोई उपयोग या धमकी और किसी आदेश का ऐसा निष्पादन जहाँ हिंसा की यथोचित आशंका हो, पहले तनाव घटाना और बल केवल अंतिम उपाय के रूप में।

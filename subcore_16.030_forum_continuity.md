@@ -24,6 +24,8 @@ Subcore 16-C is the constitutional owner of **forum continuity floors**.
 
 **Role:** These floors are the same for every adopter. The continuity modes an adopter publishes, record custody, communication, coordination, and exercises stay in **CF-15.450** (*Forum continuity*). Advance naming of fallback venues and backup forums stays in **CF-15.455** (*Fallback operation*). Post-incident findings stay in **CF-15.460** (*Emergency adjudication*).
 
+**Subcore scope:** This file covers the Rights-Floor continuity rule, activation triggers, minimum functions, temporary quorum, capture-sensitive and family-capture fallback, emergency triage, independent review, restoration, non-compliant patterns, and reserve, substitute, and surge capacity.
+
 **Out of scope:** This file does not govern emergency measures against a party, which stay under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden).
 
 ### 2. Why Forum Continuity Needs Floors
@@ -34,7 +36,7 @@ An outage, a capture, or a staffing collapse can stop a forum just when harm is 
 
 **Grounded in:**
 
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§8 Continuity Aim: Introduction](core_02.010_values_principles_continuity_aim.md#8-continuity-aim-introduction).
 - Chapter Four Articles:
   - [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor).
@@ -77,7 +79,7 @@ Activation records must state:
 - who authorized activation;
 - when independent review will occur.
 
-Shared expiry, reauthorization, restoration, and closure-evidence requirements follow [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), where constitutional-system continuity is implicated. Forum activation records add the **Chapter Fifteen** routing and family-specific adjudication details listed here.
+Shared expiry, reauthorization, restoration, and closure-evidence requirements follow [**CS-4.345**](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), where constitutional-system continuity is implicated. Forum activation records add the **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) routing and family-specific adjudication details listed here.
 
 ### 5. Continuity Minimum Functions
 
@@ -157,7 +159,7 @@ Where capacity is insufficient for normal operations, forums must prioritize:
 
 - matters involving imminent loss of life or irreversible harm;
 - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) needs likely to become impossible if delayed;
-- detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*));
+- [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window**;
 - inability-to-form and anti-self-judging cases that block lawful merits adjudication;
 - matters where delay would predictably extinguish practical remedy.
 

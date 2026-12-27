@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-I**; until 2026-11-20 it was the apex file of the Timeliness Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Timeliness** Tetrad leg. Read the **O/M/A/C** definition first. Timeliness has no band letter of its own: the definitions under it live in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map) and [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-I**; until 2026-11-20 it was the apex file of the Timeliness Tetrad leg in the core. It is the **Chapter Three** (*Foundational Definitions*) canonical O/M/A/C home and hierarchy map for the **Timeliness** Tetrad leg. Read the **O/M/A/C** definition first. Timeliness has no band letter of its own: the definitions under it live in [Accountability definitions (**Def.A** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map) and [Continuity definitions (**Def.C** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Upstream:** [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** the definitions listed in the [Tetrad Leg Decomposition](#timeliness-tetrad-leg-decomposition).
 
 </details>
@@ -14,17 +14,17 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
+  - [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [material stake](../core_00.000_preamble.md#material-stake) scaling;
   - [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*): the Chapter Four Rights Floor this leg serves.
 - Downstream:
-  - Chapter Two principles that apply this leg:
+  - Chapter Two (*Values and Principles*) principles that apply this leg:
     - [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
     - [Chapter Two §16 Consequential Stewardship](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) (2.040 §16);
   - Chapter Two Part B tradeoff homes:
     - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5);
     - [Chapter Two §12.3 Minimization of Avoidable Burden](../core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3);
-  - Chapter Two interpretation homes:
+  - Chapter Two (*Values and Principles*) interpretation homes:
     - [Chapter Two §12.2.1 Preservation of Epistemic Integrity](../core_02.020_interaction_interpretation.md#1221-preservation-of-epistemic-integrity) (2.020 §12.2.1);
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
     - [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) (2.030 §14.4.4);
@@ -70,11 +70,11 @@ Every protection in this Constitution can be defeated by delay: a review that ne
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](../core_00.000_preamble.md#flourishing): a remedy that comes too late is no remedy;
     - [Continuity](../core_00.000_preamble.md#continuity): acting in time stops small failures from becoming lasting ones;
-- Chapter Two principles: [§16 Consequential Stewardship](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role): stewards correct their own failures;
+- Chapter Two (*Values and Principles*) principles: [§16 Consequential Stewardship](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role): stewards correct their own failures;
 - Chapter Four Articles:
   - [Article XXX](../core_04.050_rights_part_f.md#article-xxx-timely-retrospective-review-and-restorative-alignment) (*Timely Retrospective Review and Restorative Alignment*);
   - [Article XXX-C](../core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*);
-- Chapter Sixteen: [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
+- Chapter Sixteen (*Forum Families, Escalation, and Timeliness*): [§5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 ---
 
@@ -127,7 +127,7 @@ Every protection in this Constitution can be defeated by delay: a review that ne
 
 *In plain terms: this map lists the definitions under Timeliness and the other Tetrad legs; the definitions inherit the scope of the leg unless they say otherwise.*
 
-Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Definitions under this leg** (no dependent clusters; each is its own home):
 

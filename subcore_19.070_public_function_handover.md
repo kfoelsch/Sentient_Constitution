@@ -37,7 +37,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.
 - The Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
 
-**Scope:** This file covers:
+**Subcore scope:** This file covers:
 
 - **Before a handover:** the handover line every public institution publishes and the standing agreements behind it (§3 *The Handover Line*);
 - **Starting a handover:** when a handover starts, who receives the work, and what happens on overflow (§4 *Starting a Handover*);
@@ -84,7 +84,7 @@ This Constitution gives many institutions windows to act and says that a missed 
     - [Accountability](definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
     - [Oversight](definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
 - Chapter Four Articles:
@@ -199,7 +199,7 @@ Each public institution publishes a **handover line** for each function it holds
 
 - **Same protections:** each data type keeps the handling that [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) sets for it, and personal data moves only as far as the matter needs.
 - **Logged:** each transfer is logged, and the sentient named is told unless a forum orders otherwise for a stated time.
-- **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data, and stays under the protections of the adopter it came from.
+- **Across adopters:** data that crosses to another adopter goes no further than the gatekeeper checks of [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) allow for that kind of data, and stays under the protections of the adopter it came from.
 
 <a id="6-sentients-and-clocks"></a>
 ### 6. Sentients and Clocks

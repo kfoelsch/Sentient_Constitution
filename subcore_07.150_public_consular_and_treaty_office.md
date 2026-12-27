@@ -40,11 +40,11 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
   - [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) requires documenting and mitigating conflicts with external legal orders.
 - **What stays elsewhere:**
   - foreign-policy direction, alliances, diplomatic recognition, and treaty negotiation belong to the national executive, answerable to the national assembly under [Chapter Seventeen §11.1 Conduct of Foreign Policy and Diplomatic Service](core_17.000_assemblies.md#111-conduct-of-foreign-policy-and-diplomatic-service);
-  - pre-ratification impact evaluation belongs to the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do));
-  - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support); and
-  - foreign-influence contact records belong to the Public Disclosure Office ([Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office)).
+  - [Subcore 7-B Public Policy Office — Predicting What a Policy Will Do](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do): pre-ratification impact evaluation belongs to the Public Policy Office;
+  - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen Forum Families, Escalation, and Timeliness](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support); and
+  - [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office): foreign-influence contact records belong to the Public Disclosure Office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - administers consular protection and travel or identity credentials (§4 *Consular Protection and Travel Credentials*);
@@ -96,7 +96,7 @@ Foreign policy requires an accountable executive that can negotiate and answer t
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because binding external commitments stay public and checkable;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because sentients keep protection and movement rights across borders and across changes of government;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
 - Chapter Four Articles:
@@ -117,7 +117,7 @@ Foreign policy requires an accountable executive that can negotiate and answer t
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven independence rule, sits outside the diplomatic chain of command, and cannot be ordered by the executive to deny a passport, abandon a sentient abroad, or hide a treaty.*
+*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, sits outside the diplomatic chain of command, and cannot be ordered by the executive to deny a passport, abandon a sentient abroad, or hide a treaty.*
 
 The Public Consular and Treaty Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
@@ -145,7 +145,7 @@ The office administers neutral consular services and travel or identity credenti
 - **Equal travel and identity credentials:** the office issues, renews, and verifies travel and identity credentials on published, uniform eligibility rules. It may withhold or restrict a credential only on a lawful forum order or a narrow, published identity-verification failure, never on an executive directive or political ground.
 - **Assistance abroad:** the office provides neutral consular assistance to covered sentients who are detained, injured, displaced, or threatened in foreign jurisdictions, including access to independent counsel, contact with trusted contacts, and emergency return support on equal terms.
 - **External-prohibition protection:** where a foreign legal order prohibits or penalizes a [Protected Characteristic](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, the office applies the non-assistance and exposure-risk data protections of [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) and [Subcore 4-A §4.2 Protective storage, transmission, and key custody](subcore_04.010_data_types.md#42-protective-storage-transmission-and-key-custody).
-- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Two.
+- **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and identity credential and verification material also **Private K**, under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) (and **Type N** or **Type S** where internal-state or safety-critical exposure-risk data is present, under the most-restrictive-type rule). They stay confidential under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy) and are never handed to the executive, intelligence bodies, or foreign authorities except with the sentient's informed consent or on a lawful forum order consistent with Chapter Twenty-Two (*Expansion and Supremacy*).
 
 <a id="5-public-treaty-and-external-obligations-register"></a>
 ### 5. Public Treaty and External-Obligations Register
@@ -182,12 +182,12 @@ The office maintains the public **Treaty and External-Obligations Register** as 
 
 <br>
 
-*In plain terms: the office reports plainly on whether treaty duties and Chapter Twenty-Two safeguards are being met, and keeps neutral administrative bridges open with other adopters.*
+*In plain terms: the office reports plainly on whether treaty duties and Chapter Twenty-Two (Expansion and Supremacy) safeguards are being met, and keeps neutral administrative bridges open with other adopters.*
 
 The office supports transparency across borders without setting political policy:
 
-- **Compliance reporting:** each reporting year, the office publishes a neutral report comparing the polity's registered treaty obligations against observed domestic compliance, flagging conflicts with the Chapter Four Rights Floor, delayed mitigations under Chapter Twenty-Two, or unreviewed operational annexes.
-- **Cross-adopter liaison:** where multiple polities or institutions adopt this Constitution, the office maintains neutral registry and verification links for published adoption documents, reciprocal consular arrangements, and [Subcore 13-A](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) cross-adopter record verification, without deciding any adopter's level of trust (which remains contestable before an [Institutional Forum](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)).
+- **Compliance reporting:** each reporting year, the office publishes a neutral report comparing the polity's registered treaty obligations against observed domestic compliance, flagging conflicts with the Chapter Four Rights Floor, delayed mitigations under Chapter Twenty-Two (*Expansion and Supremacy*), or unreviewed operational annexes.
+- **Cross-adopter liaison:** where multiple polities or institutions adopt this Constitution, the office maintains neutral registry and verification links for published adoption documents, reciprocal consular arrangements, and [Subcore 13-A Cross-Adopter Checks and Remedy-System Durability](subcore_13.010_cross_adopter_checks_remedy_durability.md#subcore-13-a-cross-adopter-checks-and-remedy-system-durability) cross-adopter record verification, without deciding any adopter's level of trust (which remains contestable before an [Institutional Forum](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums)).
 
 <a id="7-working-with-other-bodies"></a>
 ### 7. Working with Other Bodies
@@ -207,9 +207,9 @@ The office supports transparency across borders without setting political policy
 The office works with other bodies as follows:
 
 - **National executive and diplomatic service:** coordinates on physical security, host-state diplomatic accreditation, and logistics for consular staff abroad, while keeping credential decisions, case files, and treaty registration independent.
-- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) directly to the treaty's entry in the register.
-- **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by [Subcore 7-I](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
+- **The Public Policy Office:** links every pre-ratification evaluation and post-adoption review of a treaty by [Subcore 7-B Public Policy Office — Predicting What a Policy Will Do](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) directly to the treaty's entry in the register.
+- **The Public Disclosure Office:** cross-links treaty entries with foreign-influence contact records maintained by [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the office's consular service-level figures, register completeness, and operational-annex review counts.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
@@ -253,23 +253,37 @@ For this office:
 
 *In plain terms: the office tracks how quickly and accurately it issues credentials and helps sentients abroad.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Credentials:** time to issue travel and identity credentials, and credentials issued wrongly or refused wrongly.
 - **Help abroad:** time from a request for consular help to a response, especially in emergencies.
 - **Treaty register:** time from a change in an obligation to its entry in the register.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why sentients need help abroad more often in some places, and which checks stop false credentials without refusing true ones.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Credentials:** credentials issued on false or stolen identities, forged or altered credentials, blank credential stock lost or stolen, and failed verification checks, under §4 (*Consular Protection and Travel Credentials*);
 - **Case files:** access to consular case files and to credential and verification material outside an assigned task, and any release of them, under *No compelled disclosure* in §4 (*Consular Protection and Travel Credentials*); and
 - **Treaty register:** register entries changed or removed outside the office's recorded process, under §5 (*Public Treaty and External-Obligations Register*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why sentients need help abroad more often in some places, and which checks stop false credentials without refusing true ones.
 
 ---
 

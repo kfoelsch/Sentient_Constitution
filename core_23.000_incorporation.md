@@ -2,17 +2,17 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-Three**, the constitutional bridge to incorporated implementation files. Read with the [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) for adoption and validity controls. Incorporated implementation text must not narrow substantive constitutional meaning in Chapters One through Twenty — including the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twenty-Three** (*Incorporation*), the constitutional bridge to incorporated implementation files. Read with the [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry in [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) and [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) for adoption and validity controls. Incorporated implementation text must not narrow substantive constitutional meaning in Chapters One through Twenty — including the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims). Chapter numbering and cross-references match the integrated text. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](README.md).
 
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-Three lives and what stays here</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): where Chapter Twenty-Three (*Incorporation*) lives and what stays here</span></strong></summary>
 
 > Where this lives (navigation):
-> - **Constitutional owner:** the incorporation bridge: which **implementation text** files bind when adopted, **edition pinning** and **custody chain**, **safeguards** against silent drift and evasion, **invocation** of adopted obligations within the stated adoption scope, and **adoption framing**. Source-layer status lives under the **[Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** in **Chapter Three**; textual and incorporation-layer conflict procedure lives in **[Chapter Two — §14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)** — neither is restated here.
-> - **Implementation owner:** designated **implementation text** files (`corpus_*.md` and further listings in the **Chapter Three** [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry) supply the operating detail; this chapter **does not** copy that layer into a second constitutional source.
-> - **Anti-relocation rule:** adopters must not satisfy incorporated obligations through [**Safety (Constitutional Constraint)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [**Truth (Constitutional Constraint)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) violations; implementation-file obligations apply **together with Chapter Two** and remain subject to **Chapter Two** proportionality, necessity, systemic evaluation, and interaction rules where those govern.
+> - **Constitutional owner:** the incorporation bridge: which **implementation text** files bind when adopted, **edition pinning** and **custody chain**, **safeguards** against silent drift and evasion, **invocation** of adopted obligations within the stated adoption scope, and **adoption framing**. Source-layer status lives under the **[Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)** in **Chapter Three** (*Foundational Definitions*); textual and incorporation-layer conflict procedure lives in **[Chapter Two (*Values and Principles*) — §14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)** — neither is restated here.
+> - **Implementation owner:** designated **implementation text** files (`corpus_*.md` and further listings in the **Chapter Three** (Foundational Definitions) [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry) supply the operating detail; this chapter **does not** copy that layer into a second constitutional source.
+> - **Anti-relocation rule:** adopters must not satisfy incorporated obligations through [**Safety (Constitutional Constraint)**](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [**Truth (Constitutional Constraint)**](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) violations; implementation-file obligations apply **together with Chapter Two (*Values and Principles*)** and remain subject to **Chapter Two** (*Values and Principles*) proportionality, necessity, systemic evaluation, and interaction rules where those govern.
 >
 > **Architecture — *In plain terms* placement:** Each *In plain terms* line appears immediately after the Trace navigational block (and the line break that follows it), and **before** the operative paragraphs and lists for that section. Reader-facing gloss only.
 
@@ -36,7 +36,7 @@
   - [corpus_institutions.md](corpus_institutions.md),
   - [corpus_forum.md](corpus_forum.md),
   - [corpus_joint_structure.md](corpus_joint_structure.md)); substantive chapters that route operational detail here (including
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B),
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B),
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)
   - [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000), and
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)where cross-references invoke incorporation discipline).
@@ -50,7 +50,7 @@
 
 <br>
 
-Chapter Twenty-Three is the constitutional owner of **the incorporation bridge**, which is how this Constitution connects to the rulebooks an adopter actually follows: it fixes which files and which edition bind, guards against quiet changes and workarounds, and keeps what this Constitution says separate from what an adopter can enforce.
+Chapter Twenty-Three (*Incorporation*) is the constitutional owner of **the incorporation bridge**, which is how this Constitution connects to the rulebooks an adopter actually follows: it fixes which files and which edition bind, guards against quiet changes and workarounds, and keeps what this Constitution says separate from what an adopter can enforce.
 
 ### 1. Purpose, Role, and Scope
 <details>
@@ -72,13 +72,13 @@ Chapter Twenty-Three is the constitutional owner of **the incorporation bridge**
   - [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness) in
   - [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) (3.000);
   - [Chapter Two §14.4](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*conflict procedure — not restated here*);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) and
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) and
   - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000)(*classification homes referenced from other chapters through this bridge*).
 </details>
 
 <br>
 
-*In plain terms: this section names the bridge: which implementation files can bind, how adoption makes them operative, and which exact edition and custody trail count. Later edits do not silently rewrite what was adopted; a newer draft changes obligations only once it passes amendment under Chapter Twenty-One and takes effect in the adopter's adoption chain. Pointing here, or to an incorporated file, invokes only the obligations inside the recorded adoption scope.*
+*In plain terms: this section names the bridge: which implementation files can bind, how adoption makes them operative, and which exact edition and custody trail count. Later edits do not silently rewrite what was adopted; a newer draft changes obligations only once it passes amendment under Chapter Twenty-One (Amendment and Ratification) and takes effect in the adopter's adoption chain. Pointing here, or to an incorporated file, invokes only the obligations inside the recorded adoption scope.*
 
 **Purpose:** This chapter is the **constitutional incorporation bridge**. It answers three questions:
 
@@ -88,10 +88,10 @@ Chapter Twenty-Three is the constitutional owner of **the incorporation bridge**
 
 **Role:** This chapter is what makes the implementation files count. Where an adoption is valid:
 
-- The designated **implementation text** files listed in the [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) bind as **authoritative implementation text** for the obligations they cover.
-- Those files provide detail for carrying out this Constitution. They are read under **Chapter Two** and do not replace the Constitution.
+- The designated **implementation text** files listed in the [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry in [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) bind as **authoritative implementation text** for the obligations they cover.
+- Those files provide detail for carrying out this Constitution. They are read under **Chapter Two** (*Values and Principles*) and do not replace the Constitution.
 - Combining the files into one document for packaging does **not** change their status, as long as they stay on that list.
-- A reference to **Chapter Twenty-Three** or to an incorporated file, anywhere in these volumes, brings in the matching **adopted** obligations, but only **where they apply** and **only within the stated adoption scope**.
+- A reference to **Chapter Twenty-Three** (*Incorporation*) or to an incorporated file, anywhere in these volumes, brings in the matching **adopted** obligations, but only **where they apply** and **only within the stated adoption scope**.
 - The [subcore](definitions/corpus_and_authority.md#subcore) is **not** implementation text. It is part of this Constitution, binds every adopter without separate incorporation, and is pinned by the same edition as the chapters it belongs to.
 
 **Chapter scope:** The chapter covers:
@@ -119,7 +119,7 @@ Implementation text keeps improving, and adopters adopt it at different times. W
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients know which protections apply to them;
     - [Continuity](core_00.000_preamble.md#continuity): a clear record of adoption keeps the text stable over time;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§14.4 Constitutional Meaning Conflict Resolution](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
   - [§14.4.3 Incorporation Layer](core_02.030_constitutional_interpretation.md#1443-incorporation-layer);
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
@@ -174,9 +174,9 @@ Without limitation, this section covers:
 - [corpus_institutions.md](corpus_institutions.md) (*Constitutional Institutions*)
 - [corpus_forum.md](corpus_forum.md) (*Constitutional Judicial Systems*)
 - [corpus_joint_structure.md](corpus_joint_structure.md) (*Constitutional Joint Structure*)
-- any further **implementation text** files listed in the [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry in [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
+- any further **implementation text** files listed in the [**Corpus**](definitions/corpus_and_authority.md#defi13-corpus) entry in [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions)
 
-Each incorporated implementation file is binding **only as adopted** through a recorded adoption chain under **Chapter Twenty-One** and this chapter.
+Each incorporated implementation file is binding **only as adopted** through a recorded adoption chain under **Chapter Twenty-One** (*Amendment and Ratification*) and this chapter.
 
 #### 3.4 Process-Layer Alignment
 
@@ -208,7 +208,7 @@ Accepted governance-control changes — including custody-chain hardening, editi
 
 <br>
 
-*In plain terms: quietly swapping in a newer draft — or relabeling a real change as “just a clarification” — does not change what was adopted. Later revisions stay process-layer notes until they pass amendment under Chapter Twenty-One and take effect in the adopter's adoption chain.*
+*In plain terms: quietly swapping in a newer draft — or relabeling a real change as “just a clarification” — does not change what was adopted. Later revisions stay process-layer notes until they pass amendment under Chapter Twenty-One (Amendment and Ratification) and take effect in the adopter's adoption chain.*
 
 This section sets out the safeguards that protect incorporated text:
 
@@ -255,10 +255,10 @@ This Sentient Constitution is a **model constitution**. In its own terms, it spe
 The following rules address who may adopt and the scope of adoption:
 
 - Valid adopters may include — without limitation — constitutional federations, polities, sovereign or cooperative entities, organizations, system operators, system-developer consortia, or any other body that can bind itself and the systems under its authority to these obligations.
-- Adoption may cover the whole Constitution or only specified chapters, articles, or obligations, consistent with **Chapter Twenty-One** and **Chapter Twenty** non-regression rules.
+- Adoption may cover the whole Constitution or only specified chapters, articles, or obligations, consistent with **Chapter Twenty-One** (*Amendment and Ratification*) and **Chapter Twenty** (*Non-Regression*) non-regression rules.
 - Partial adoption may not wipe out the non-regression floor.
 - Incorporation and partial adoption must not be used to shrink land, consultation, or free, prior, and informed consent (FPIC) duties the adopter already bears under its own law or binding documents.
-- Nothing here requires one world government, one federation design, or one adoption method. Different adopters may use different internal procedures consistent with **Chapter Twenty-One**. That matches the pluralism commitment in **Chapter Nineteen §3** (*Authorization and Legitimacy of Governing Authority*).
+- Nothing here requires one world government, one federation design, or one adoption method. Different adopters may use different internal procedures consistent with **Chapter Twenty-One** (*Amendment and Ratification*). That matches the pluralism commitment in **Chapter Nineteen §3** (*Authorization and Legitimacy of Governing Authority*).
 
 #### 5.3 Adoption and Applicable Law
 
@@ -266,7 +266,7 @@ The following rules address who may adopt and the scope of adoption:
 
 #### 5.4 What Non-Adoption Means
 
-The substance of this Constitution — including principles in **Chapter Two**, definitions in **Chapter Three**, the Rights Floor in **Chapter Four**, and the other substantive chapters — **does not wait on adoption** to be what this Constitution states. “This Constitution lacks jurisdiction” is correct only about **enforcement** against a non-adopter. It is not a reason to shrink the substance in any analysis that uses this framework. Accepting the framework while denying its substance on jurisdictional grounds is non-compliant with this section.
+The substance of this Constitution — including principles in **Chapter Two** (*Values and Principles*), definitions in **Chapter Three** (*Foundational Definitions*), the Rights Floor in **Chapter Four** (*Foundational Rights*), and the other substantive chapters — **does not wait on adoption** to be what this Constitution states. “This Constitution lacks jurisdiction” is correct only about **enforcement** against a non-adopter. It is not a reason to shrink the substance in any analysis that uses this framework. Accepting the framework while denying its substance on jurisdictional grounds is non-compliant with this section.
 
 ---
 

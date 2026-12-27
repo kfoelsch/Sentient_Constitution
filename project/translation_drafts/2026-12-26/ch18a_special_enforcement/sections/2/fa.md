@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: ba3755c7060ff091d8e3c07da52b1e8f3dd754718c081af56b0a7293a74c7c56 -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: a7ee18e816ff51b88a1a72f12465fcca17d88a7b71eb525471d57c93f7f90a39 -->
 <!-- source-title: 2. Why Special Enforcement Exists -->
 <!-- source-anchor: #2-why-special-enforcement-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [Chapter Eighteen §2 Why Enforcement Exists](core_17.000_enforcement.md#2-why-enforcement-exists).
+- بالادست: [Chapter Eighteen §2 Why Enforcement Exists](core_18.000_enforcement.md#2-why-enforcement-exists).
 - همراه بخوانید: [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 
 </details>
@@ -35,7 +35,7 @@
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): هر دو هدف این فایل:
     - [Flourishing](core_00.000_preamble.md#flourishing): موجودات از فرد همچنان خطرناک ایمن می‌مانند؛
     - [Continuity](core_00.000_preamble.md#continuity): بازپس‌گیری حق، اصلاح آسیب را ممکن می‌کند؛
-- اصول فصل دوم:
+- اصول فصل دوم (*ارزش‌ها و اصول*):
   - [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process)؛
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity)؛
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality)؛

@@ -29,12 +29,16 @@ Subcore 19-E is the constitutional owner of the **published rules for role holde
 
 *In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the bodies that interpret the Constitution must not be stacked by one group.*
 
-Related rules sit elsewhere:
+**Purpose:** Subcore 19-E establishes public role criteria, appointment and removal standards, interpretive-body safeguards, and private primary-role registers.
+
+**Role:** Related rules sit elsewhere:
 
 - the seat catalog is in [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries); and
 - practice licenses are in [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
 
 Staffing depth, periodic review, and each institution's role map stay in [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+
+**Subcore scope:** This file covers role criteria, appointment standards, and removal paths, interpretive-body composition controls, and private primary roles.
 
 ### 2. Why These Rules Are the Same for Every Adopter
 <details>
@@ -82,7 +86,7 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
 
 This section states institutional owner duties: each institution must publish role criteria, qualification and disqualification standards, succession coverage, rotation or cooling-off rules where needed for independence, and a removal pathway with due process. Role assignment must not rely on arbitrary gatekeeping. Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency bar and clearance only after checking for a controlling general or special standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 
-**Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competency gate for the draw under *Appointment by sortition* in [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Everyone who passes the gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
+**Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competency gate for the draw under *Appointment by sortition* in [Chapter Seven §3 Independent Bodies](core_07.000_independent_bodies.md#3-what-makes-a-body-independent). Everyone who passes the competency gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
 
 **Oath of office.** For each public office, the role criteria include the oath of office under [**Article XV-D**](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*): the holder swears or affirms, before using any power of the office, to uphold this Constitution and faithfully carry out its duties. No one holds the office before the oath, so nothing done before it is done in the office, as that Article states. A sentient who declines the oath is not appointed, with no other penalty. Enforcement roles, including roles held under delegated authority, take it before first using enforcement power, with the added promises that Article requires of enforcers. For each steward role that sub-Article names, the role criteria include the stewardship oath in the same way.
 

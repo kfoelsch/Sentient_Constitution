@@ -1,0 +1,124 @@
+{
+  "recorded_utc": "2026-12-27 06:42:37 UTC",
+  "base_commit": "1b91bc2f5ed2ef044badc3abe2757f0d1bfeb162",
+  "edition": "SC-Corpus-2026.11.25",
+  "supersedes_for_fresh_execution": "source_manifest.json (preserved as historical 2026-10-20 baseline)",
+  "note": "Rebaseline manifest capturing current file paths and SHA-256 hashes after Chapter Four split, Chapter Seven completion, Chapter Six/Fifteen/Sixteen/Twenty-One/Twenty-Three renumbering, and promotion of system classification to Subcore 8-A. No resolver index is a meaning source.",
+  "sources": [
+    {
+      "path": "core_03.000_definitions_home.md",
+      "sha256": "ef3586dc05646356b0354743c137d3cebaeae4784db54250edb0cd6df007d899",
+      "mapping_from_2026_10_20": "core_03.000_definitions_home.md"
+    },
+    {
+      "path": "core_04.010_rights_part_b.md",
+      "sha256": "58fe909f242151dd46d4fa143e60b5e2739dcf8f1f21ef35522f7abc80b04c18",
+      "mapping_from_2026_10_20": "core_04.010_rights_part_b.md"
+    },
+    {
+      "path": "core_04.020_rights_part_c.md",
+      "sha256": "548cdfb5386c942ff5ea6335fa1affc6dde691b680f74184e57601a887f27a9a",
+      "mapping_from_2026_10_20": "core_04.015_rights_part_c.md (renumbered; Chapter Four split into Parts A\u2013G)"
+    },
+    {
+      "path": "core_04.030_rights_part_d.md",
+      "sha256": "d573b0d6013976414e342007b293f4c0a2ceba94470918260693fe26aab16fc9",
+      "mapping_from_2026_10_20": "core_04.015_rights_part_c.md (Article XVII-A / XVII-B redress moved to Part D)"
+    },
+    {
+      "path": "core_05.000_charters.md",
+      "sha256": "2c588bed214bbb1448519359a03d1ddd0b6be28c75e1b0dccf5b6792933a1f39",
+      "mapping_from_2026_10_20": "core_05.000_charters.md"
+    },
+    {
+      "path": "core_06.000_functional_independence_separation_of_duties.md",
+      "sha256": "246e8bc63ce3465abfd902708bbc2e221406bd0da5061c84736c4549945e5a61",
+      "mapping_from_2026_10_20": "core_06.000_functional_independence_segregation_of_duties.md (renamed)"
+    },
+    {
+      "path": "subcore_06.010_constitutional_lanes.md",
+      "sha256": "4a84853b782fd46ec85a598cb294cc1f1389dad6aefb8ee2cbaa8bf507cb929a",
+      "mapping_from_2026_10_20": "new subcore holding seat catalog and lane rules"
+    },
+    {
+      "path": "core_07.000_independent_bodies.md",
+      "sha256": "f3a0b82306d209415d6e735580d7488dd8c74d12dd8d12de58ff2b6820790f57",
+      "mapping_from_2026_10_20": "new/finished Chapter Seven (Independent Bodies; \u00a73.8 Scaling and Shared Bodies)"
+    },
+    {
+      "path": "subcore_08.010_system_classification.md",
+      "sha256": "141413f9ef7eea5513be4ab965e90a1fa4d1afed1b734b0cc52cd014a68dca64",
+      "mapping_from_2026_10_20": "corpus_systems/cs_08.310_system_impact_classifications.md (promoted to subcore)"
+    },
+    {
+      "path": "subcore_08.070_duties_by_system_class.md",
+      "sha256": "c13308828fd0b6e08203ab0d0803411bb9e2b7ded9725e11e04588ca5a146887",
+      "mapping_from_2026_10_20": "new subcore summarizing duties by system class"
+    },
+    {
+      "path": "core_15.000_forum.md",
+      "sha256": "0fa16e4ce0c33f43af3ce0cbd6b8ad798347857d3ec4851dcc624f0637703bc3",
+      "mapping_from_2026_10_20": "core_12.000_forum.md (renumbered to Chapter Fifteen)"
+    },
+    {
+      "path": "core_16.000_forum_families_escalation_timeliness_support.md",
+      "sha256": "5e89b2d661c51c268f7dd4207d03c9e10322797e0c96506ce546fa05e78da6a9",
+      "mapping_from_2026_10_20": "core_12.000_forum.md (split into Chapter Sixteen: forum families, timeliness, emergencies)"
+    },
+    {
+      "path": "core_21.000_amendment_ratification.md",
+      "sha256": "6c3a01c9505cb7358126ff7cd043051fea5fef640e1fe1ffeaae7dd9508ef79e",
+      "mapping_from_2026_10_20": "core_16.000_amendment_ratification.md (renumbered to Chapter Twenty-One; \u00a712 adoption)"
+    },
+    {
+      "path": "core_23.000_incorporation.md",
+      "sha256": "5b06c7144f29fa055f4e01c1cfb81f12722be62298285234fec9c3f43ee18ac3",
+      "mapping_from_2026_10_20": "core_17.000_incorporation.md (renumbered to Chapter Twenty-Three)"
+    },
+    {
+      "path": "corpus_systems/cs_08.305_system_classification_machinery.md",
+      "sha256": "88bc4ec51f675510fded353cf10cf459b74e468e378417f6f82feecb8df9a867",
+      "mapping_from_2026_10_20": "corpus_systems/cs_08.305_system_classification_machinery.md"
+    },
+    {
+      "path": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md",
+      "sha256": "0a6e0632bd71d9fbfb22e1dbecc4b2088ad1079990f5be55d352827c4c465678",
+      "mapping_from_2026_10_20": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md"
+    },
+    {
+      "path": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md",
+      "sha256": "817a9b7245abef51a3d7a08f065be8b55d28d52b9745fff7e8c9c1d0cede3141",
+      "mapping_from_2026_10_20": "corpus_institutions/ci_12.205_procedure_integrity_contestability_secondary_review.md (renumbered)"
+    },
+    {
+      "path": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md",
+      "sha256": "c4a08e08cf791a55da642f4f90955aaf88cdf54353db58e0a8fa4564be75fc27",
+      "mapping_from_2026_10_20": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md"
+    },
+    {
+      "path": "implementation/adoption/FIRST_ADOPTER_KIT.md",
+      "sha256": "1d91f38131e9ff8d3fdbff8bb6e19b2a7f3fa7405ce320e36ae1d18b90805e32",
+      "mapping_from_2026_10_20": "implementation/adoption/FIRST_ADOPTER_KIT.md"
+    },
+    {
+      "path": "implementation/adoption/COOPERATION_SCALING_KIT.md",
+      "sha256": "1e4219f6878b6b8d6a22e8e2052544726cd5b0bc71b7f9e6b7dfa884f4cd76f2",
+      "mapping_from_2026_10_20": "implementation/adoption/COOPERATION_SCALING_KIT.md"
+    },
+    {
+      "path": "implementation/adoption/INSTITUTION_FOUNDATION_KIT.md",
+      "sha256": "bb95ee5366a0a885dd009eaca78117907e8aa1cf9a73f5c020d509124b09c792",
+      "mapping_from_2026_10_20": "implementation/adoption/INSTITUTION_FOUNDATION_KIT.md"
+    },
+    {
+      "path": "implementation/adoption/FORUM_FOUNDATION_KIT.md",
+      "sha256": "8b4f3e9fb39f5db2edb2c992cb191c5b200227d798801d354450bedb192cdcb6",
+      "mapping_from_2026_10_20": "implementation/adoption/FORUM_FOUNDATION_KIT.md"
+    },
+    {
+      "path": "implementation/adoption/MINIMUM_VIABLE_ADOPTER.md",
+      "sha256": "37e8693c9d4e94354f3ff8ebf3c8e0026a48004549167e933e8348da14b49135",
+      "mapping_from_2026_10_20": "implementation/adoption/MINIMUM_VIABLE_ADOPTER.md"
+    }
+  ]
+}

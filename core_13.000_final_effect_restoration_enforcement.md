@@ -2,17 +2,17 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Thirteen** — the final standing effect for each gated pathway (§3), restoration and reassessment (§4), and enforcement realism and remedy systems (§5). The other three chapters are [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Eleven §3); and [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4). Each chapter numbers its own sections.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Thirteen** (*Final Standing Effect, Restoration, and Enforcement*) — the final standing effect for each gated pathway (§3), restoration and reassessment (§4), and enforcement realism and remedy systems (§5). The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Eleven §3); and [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4). Each chapter numbers its own sections.
 >
-> - **Constitutional owner (joint with Chapters Ten – Twelve):** the single statement of effect at the end of Question 3, and the conditions for restoring it and for making it enforceable. Chapter Thirteen takes the contribution outcomes of Chapter Eleven and the violation outcomes of Chapter Twelve as given; a lock controls.
-> - **Anti-relocation rule:** Chapter Thirteen does not restate Chapter Eleven contribution rules or Chapter Twelve remedy, correction, and lock rules. Anti-constitutional-misconduct designation stays in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+> - **Constitutional owner (joint with Chapters Ten – Twelve):** the single statement of effect at the end of Question 3, and the conditions for restoring it and for making it enforceable. Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) takes the contribution outcomes of Chapter Eleven (*Contribution Consequences*) and the violation outcomes of Chapter Twelve (*Violation Consequences*) as given; a lock controls.
+> - **Anti-relocation rule:** Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) does not restate Chapter Eleven (*Contribution Consequences*) contribution rules or Chapter Twelve (*Violation Consequences*) remedy, correction, and lock rules. Anti-constitutional-misconduct designation stays in [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution outcomes*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*violation outcomes and locks*); [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*decision order*).
+- Upstream: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution outcomes*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*violation outcomes and locks*); [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*decision order*).
 - This file: Question 3 final standing effect, restoration and reassessment, and enforcement realism and remedy systems.
 - Downstream: [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) (14.000) (*designation only*); [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000) (*forum supervision*); [CI-18.210](corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md#ci-18210-remedy-systems-and-institutional-redress-capacity) (*Remedy systems and institutional redress capacity*).
 - Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
@@ -20,16 +20,16 @@
 
 <br>
 
-Chapter Thirteen is the constitutional owner of the **final standing effect** for each applicable gated pathway, of how that effect is restored or reassessed, and of the check that it can be enforced.
+Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) is the constitutional owner of the **final standing effect** for each applicable gated pathway, of how that effect is restored or reassessed, and of the check that it can be enforced.
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: when the earlier steps are done, the system must state, one gated pathway at a time, what is open, limited, or blocked. That statement is not a dignity rank or a merged score. A lock that is not permanent must have a real way back.*
 
-**Purpose:** Chapter Thirteen states one final standing effect for each applicable gated pathway (**section 3**). It then sets restoration and reassessment (**section 4**) and confirms that standing consequences and redress can be delivered by real institutions (**section 5**), applying the **Chapter Two section 6.1** (*Correction and Remedy*) principle.
+**Purpose:** Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) states one final standing effect for each applicable gated pathway (**section 3**). It then sets restoration and reassessment (**section 4**) and confirms that standing consequences and redress can be delivered by real institutions (**section 5**), applying the **Chapter Two section 6.1** (*Correction and Remedy*) principle.
 
 **Role:** The chapter is where the two tracks of Question 3 meet:
 
-- It takes the contribution result from Chapter Eleven and the violation result from Chapter Twelve as fixed, in the order **Chapter Ten section 4.4** sets.
+- It takes the contribution result from Chapter Eleven (*Contribution Consequences*) and the violation result from Chapter Twelve (*Violation Consequences*) as fixed, in the order **Chapter Ten section 4.4** sets.
 - Gated-pathway effects are never aggregated (**section 3.1**). A gated pathway a lock blocks stays closed, whatever the contribution track found.
 - Restoration is not automatic forgiveness, record erasure, or letting past help cancel verified harm.
 
@@ -41,7 +41,7 @@ Chapter Thirteen is the constitutional owner of the **final standing effect** fo
 
 The chapter leaves:
 
-- the decision order to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows);
+- the decision order to [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows);
 - how contribution and violation results are reached to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) and [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks); and
 - day-to-day staffing, funding, backlog, and succession rules to adopted implementation text.
 
@@ -62,7 +62,7 @@ After the earlier steps, the results have to land somewhere concrete. If they be
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a sentient can always see what is open and closed to them;
     - [Continuity](core_00.000_preamble.md#continuity): restoring standing returns sentients to full part in shared life;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§5.2 Plain-Language Accessibility (Participation and Stewardship Duty)](core_02.000_values_principles.md#52-plain-language-accessibility-participation-and-stewardship-duty);
   - [§12.2.4 Proxy-Divergence Invalidation](core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation);
@@ -117,43 +117,51 @@ It must also expose the inputs, weights, rules, and review routes used. The fina
 
 *In plain terms: this chapter says what standing is not. This subsection stops anyone from building the thing it is not. Effects are stated one gated pathway at a time and shown only to whoever gates that gated pathway. A gatekeeper, such as an institution hiring into a gated role, may ask whether an effect applies to that role and gets an answer about that role alone; it may not pass the answer on, and no one may make the subject show it. Stitching them together into a profile, a rank, or a public display constructs the merged score this chapter forbids — and doing so is itself a violation.*
 
-This subsection sets out who may see gated-pathway effects, what a gatekeeper may ask and do with the answer, and what aggregation is prohibited:
+This subsection sets out who may see gated-pathway effects, what a gatekeeper may ask and do with the answer, and what aggregation is prohibited.
 
-**Who may ask, and what they learn:**
+<a id="311-who-may-ask-and-what-they-learn"></a>
+##### 3.1.1 Who May Ask and What They Learn
+
+Disclosure is bounded to the subject, the relevant gated-pathway gatekeeper, and authorized reviewers:
 
 - **Disclosure scope:** The final effect for a gated pathway is disclosed to the subject, to the gatekeeper of that gated pathway, and to authorized reviewers. It is not disclosed to gatekeepers of other gated pathways as a matter of course.
-- **Gatekeeper check:** A **gatekeeper** is a party that decides who takes or keeps a role or access on a gated pathway, including an institution that hires or appoints into one. When it decides whether the subject takes or keeps that role or access, the gatekeeper may ask the record custodian whether a standing lock or other standing effect applies to **that gated pathway** for the subject, and is entitled to an answer.
-  - The answer states only whether an effect applies to the gated pathway the gatekeeper gates, what it opens, limits, or blocks there, and when it expires or is next reviewed. It does not state the facts, the findings, the slot, the descriptors, the evidence, or any effect on another gated pathway.
-  - Where no effect applies to that gated pathway, the answer says only that none does. It does not say whether the subject has a Standing Record or an effect elsewhere.
-  - A lock reaches a gatekeeper only through the gated pathway the lock closes or limits, as the lock record names it. A gatekeeper whose gated pathway the lock does not reach gets the answer that none applies.
-  - A role or access that is not a gated pathway has no gatekeeper under this subsection, and whoever fills it gets no answer.
-  - Each request is recorded on the subject's Standing Record: who asked, for which gated pathway, and when. The subject may see the entry.
-  - **Answer window:** The record custodian answers inside the **check-answer window**, which is four calendar days from the day the request reaches the custodian or, for a request from another adopter, the office-level contact named under [§3.4 Gatekeeper Checks Across Adopters and Levels of Trust](#34-gatekeeper-checks-across-adopters-and-levels-of-trust). An answer that the requester is not a gatekeeper of a gated pathway is also an answer, and it too comes inside the window.
-  - **Silence:** If the window ends with no answer, that is a failure of the answering custodian. It is never the answer that no effect applies, and it is never an adverse fact about the subject. The gatekeeper may wait, or may decide that gated pathway without the answer, as the subject chooses. Neither choice is an adverse fact about the subject.
+- **Gatekeeper check:** A **gatekeeper** is a party that decides who takes or keeps a role or access on a gated pathway, including an institution that hires or appoints into one. When deciding that role or access, the gatekeeper may ask the record custodian whether a standing lock or other standing effect applies to **that gated pathway** for the subject, and is entitled to an answer:
+  - **What the answer covers:**
+    - The answer states only whether an effect applies to the gated pathway the gatekeeper gates, what it opens, limits, or blocks there, and when it expires or is next reviewed. It does not state the facts, the findings, the slot, the descriptors, the evidence, or any effect on another gated pathway.
+    - Where no effect applies to that gated pathway, the answer says only that none does. It does not say whether the subject has a Standing Record or an effect elsewhere.
+  - **Reach and logging:**
+    - A lock reaches a gatekeeper only through the gated pathway the lock closes or limits, as the lock record names it. A gatekeeper whose gated pathway the lock does not reach gets the answer that none applies.
+    - A role or access that is not a gated pathway has no gatekeeper under this subsection, and whoever fills it gets no answer.
+    - Each request is recorded on the subject's Standing Record: who asked, for which gated pathway, and when. The subject may see the entry.
+  - **Timing and silence:**
+    - **Answer window:** The record custodian answers inside the **check-answer window**, which is four calendar days from the day the request reaches the custodian or, for a request from another adopter, the office-level contact named under [§3.4 Gatekeeper Checks Across Adopters and Levels of Trust](#34-gatekeeper-checks-across-adopters-and-levels-of-trust). An answer that the requester is not a gatekeeper of a gated pathway is also an answer, and it too comes inside the window.
+    - **Silence:** If the window ends with no answer, that is a failure of the answering custodian. It is never the answer that no effect applies, and it is never an adverse fact about the subject. The gatekeeper may wait, or may decide that gated pathway without the answer, as the subject chooses. Neither choice is an adverse fact about the subject.
 
-**What no one may do:**
+<a id="312-what-no-one-may-do"></a>
+##### 3.1.2 What No One May Do
 
-- **No passing on:** The gatekeeper may use the answer only to decide that gated pathway. It may share the answer only with the sentients who decide it, and keep it only as long as the decision and any challenge to it need. It must not pass the answer on to another institution, another gated pathway, a data service, or the public. It may give the answer to the subject, to an authorized reviewer, or to a forum in a proceeding about that decision.
+Gatekeepers and other parties are barred from sharing answers onward, requiring subjects to show records, or building aggregated scores:
+
+- **No passing on:** The gatekeeper may use the answer only to decide that gated pathway:
+  - It may share the answer only with the sentients who decide it, and keep it only as long as the decision and any challenge to it need.
+  - It must not pass the answer on to another institution, another gated pathway, a data service, or the public.
+  - It may give the answer to the subject, to an authorized reviewer, or to a forum in a proceeding about that decision.
 - **No requiring the subject to show it:** Outside the gatekeeper check, no one may require a subject to show, attest to, or consent to the release of a standing effect or any part of a Standing Record. A request counts as a requirement when refusing it is treated as an adverse fact or costs the subject the role or access.
-- **Violation conduct:** Passing an answer on, keeping it beyond the point above, and requiring a subject to show an effect or record outside the gatekeeper check are each independently measurable violation conduct under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), read with [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
-- **Prohibited aggregation:** The following construct a merged score and are independently measurable violation conduct under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), read with [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), whose aggregation discipline this subsection mirrors for standing:
-  - assembling final effects across gated pathways into:
-    - a profile;
-    - a composite;
-    - a ranking;
-    - a grade;
-    - a badge;
-    - a public display; or
-    - a comparable artifact;
+- **Violation conduct:** Passing an answer on, keeping it beyond the point above, and requiring a subject to show an effect or record outside the gatekeeper check are each independently measurable violation conduct under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), read with [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*).
+- **Prohibited aggregation:** The following construct a merged score and are independently measurable violation conduct under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), read with [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*), whose aggregation discipline this subsection mirrors for standing:
+  - assembling final effects across gated pathways into a profile, a composite, a ranking, a grade, a badge, a public display, or a comparable artifact;
   - transferring an effect to a gated pathway that did not produce it; or
   - inferring general trustworthiness, worth, or risk from the set of a subject's effects.
 
-**Exceptions and public display:**
+<a id="313-exceptions-and-public-display"></a>
+##### 3.1.3 Exceptions and Public Display
+
+Cross-pathway viewing is limited to narrow oversight and protection proceedings, and slots are not published as general attributes:
 
 - **Bounded exceptions:** Only the following proceedings may view cross-pathway records, under recusal rules and [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) clocks, strictly for that proceeding:
   - **Oversight and misconduct:**
     - [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examining capture or pattern claims;
-    - [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review; and
+    - [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation review; and
     - [§5.4 Anti-Evasion and Look-through Authority](#54-anti-evasion-and-look-through-authority) look-through.
   - **Protection from abuse:**
     - protective-order, separation-lock, or coercive-control proceedings under [Subcore 18-C Domestic Violence and Coercive Control](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control); and
@@ -185,9 +193,12 @@ This subsection sets out what the subject must be told when an effect attaches:
 
 *In plain terms: a verified violation at slot 5 or higher is published as a notice about the event, whoever the subject is, once review has ended and for as long as the violation record is active. Violations at slots 1 to 4 stay private. Contribution stays private unless the contributor chooses to publish it. The sentient harmed is not named unless that sentient chooses. Publishing a notice never licenses turning published notices into a score or screening product, and a notice carries no contact, location, or activity data about the subject.*
 
-This subsection sets out what is public, what stays private, and how a public notice is limited:
+This subsection sets out what is public, what stays private, and how a public notice is limited.
 
-**What is published, and when:**
+<a id="331-what-is-published-and-when"></a>
+##### 3.3.1 What Is Published and When
+
+Only final violation findings at Violation Axis slot 5 or higher are published, and only while the violation record remains active:
 
 - **Which are published:** The record custodian publishes a public notice for each verified violation finding at Violation Axis slot **5 or higher**, whether the subject is a sentient, an institution, or a system.
   - Violation findings at slots **1 to 4** are private. They appear in the Standing Record, in forum proceedings, to the sentients harmed, and in the gatekeeper answer under [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects).
@@ -195,13 +206,19 @@ This subsection sets out what is public, what stays private, and how a public no
 - **When it is published:** Only once the violation finding is final: the time to review or challenge it under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) has run, or the review has ended with the violation finding standing.
   - A hold, an allegation, or a violation finding still under review is never published.
   - If a published violation finding is later set aside or corrected, the custodian publishes the correction in the same place with the same prominence and takes the original down.
-- **What the notice says:** the event or pattern; the subject found responsible; the duty violated; what was found; the Violation Axis slot for that event; the remedy ordered and whether it has been delivered; and the name of any lock imposed and the gated pathway it closes.
-  - The slot is a statement about the event. It is not a label of the subject.
-  - The notice is kept current. When a lock lifts or the remedy is delivered, the notice says so.
-  - The notice states no other standing effect, and it is not a gatekeeper answer under [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects).
+- **What the notice says:** Each notice states the event and its formal outcome, and nothing more:
+  - **Event and finding:** the event or pattern, the subject found responsible, the duty violated, and what was found;
+  - **Slot, remedy, and lock:** the Violation Axis slot for that event, the remedy ordered and whether it has been delivered, and the name of any lock imposed and the gated pathway it closes;
+  - **Scope of the notice:**
+    - The slot is a statement about the event. It is not a label of the subject.
+    - The notice is kept current. When a lock lifts or the remedy is delivered, the notice says so.
+    - The notice states no other standing effect, and it is not a gatekeeper answer under [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects).
 - **How long it stays up:** while the violation Standing Record is active. It comes down when that violation Standing Record is archived under [§4.3 Rest State and Archival](#43-rest-state-and-archival). A violation at slot 7, 8, or 9 stays active, so its notice stays up while it does. Taking a notice down does not erase the Standing Record.
 
-**Who is protected:**
+<a id="332-who-is-protected"></a>
+##### 3.3.2 Who Is Protected
+
+Sentients harmed, protected reporters and witnesses, and developing sentients are shielded from publication:
 
 - **Sentients harmed and others protected:** The notice does not identify the sentient harmed, or any protected reporter or witness, unless that sentient chooses to be identified.
   - The choice must be informed and free of pressure from the subject, the forum, or any party, and it may be withdrawn for later publication.
@@ -209,7 +226,10 @@ This subsection sets out what is public, what stays private, and how a public no
   - A sentient who chooses to be identified is named as the sentient harmed.
 - **Developing sentients:** A violation finding against a developing sentient is not published. The notice for the adult, institution, or system responsible is.
 
-**Limits on use and accuracy:**
+<a id="333-limits-on-use-and-accuracy"></a>
+##### 3.3.3 Limits on Use and Accuracy
+
+Published notices may not be turned into scoring products, omit personal contact or location data, and undergo factual review before publication:
 
 - **No scoring or screening from notices:** Publishing a notice does not license anyone to use published notices to build a score, ranking, grade, badge, or screening product about a subject that is used to decide access or treatment, or to infer general trustworthiness, worth, or risk from them. That is the aggregation [§3.1 Anti-Aggregation of Gated-Pathway Effects](#31-anti-aggregation-of-gated-pathway-effects) bars, and doing it is itself violation conduct.
   - Reporting, research, journalism, and oversight work that draws on published notices is not barred.
@@ -222,22 +242,31 @@ This subsection sets out what is public, what stays private, and how a public no
 
 *In plain terms: a gatekeeper at one adopter may send the same narrow question to another adopter's record custodian that it could send at home, and gets an answer as far as the answering adopter trusts the asker. The level of trust changes who may ask and what kind of answer is given. It never changes how much of a Standing Record is disclosed. Each adopter decides the level of trust it extends for itself, and the adopter on the other side cannot contest that decision. Each adopter keeps its own Standing Records and its own keys, and the door stays open for adopters to merge later.*
 
-The full rules are in [Subcore 13-A — §3 Gatekeeper Checks Across Adopters](subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters). Their guarantees are:
+The full rules are in [Subcore 13-A — §3 Gatekeeper Checks Across Adopters](subcore_13.010_cross_adopter_checks_remedy_durability.md#3-gatekeeper-checks-across-adopters). The subsections below state their core guarantees.
 
-**The question and the levels of trust:**
+<a id="341-the-question-and-the-levels-of-trust"></a>
+##### 3.4.1 The Question and the Levels of Trust
+
+Cross-adopter inquiries use the same narrow question as domestic ones and operate within four levels of trust:
 
 - **Same narrow question:** a gatekeeper at one adopter asks another adopter's record custodian, through the office-level contact in its Adoption Charter or Adoption Transition Record, the same narrow gatekeeper check it could ask at home.
 - **Four levels of trust, public by default:** each adopter decides the [Level of Trust](definitions/inter_adopter_relations.md#defc-s114-level-of-trust) it extends to each other adopter (public, notice, query, or joint), and the default is the public level. A level of trust is one-way unless both agree otherwise.
 - <a id="34-lock-floor"></a>**Lock floor:** whatever the level of trust, every adopter answers a lock check from a gatekeeper at any adopter with a published Adoption Charter or Adoption Transition Record, with only whether a lock applies to that gated pathway, so a verified lock follows the sentient without the Standing Record behind it.
 - **What no level of trust does:** no level of trust widens what a gatekeeper check may answer, makes private data public, lets anyone require the subject to show a Standing Record, or ends a sentient's right to direct disclosure of their own Standing Record.
 
-**How a level of trust is set:**
+<a id="342-how-a-level-of-trust-is-set"></a>
+##### 3.4.2 How a Level of Trust Is Set
+
+Each adopter sets, lowers, and reviews its own levels of trust through published institutional procedures:
 
 - **Who decides, and how:** the adopter's Institutional Forum decides, separate from the record custodian seat, on published technical advice. A departure from that advice meets [High Scrutiny](definitions/materiality_and_scrutiny.md#defo-i6-high-scrutiny), and the decision is published in the Adoption Charter.
 - **Lowering with notice:** a level of trust is lowered on published reasons and notice to the other adopter, at once if urgent and otherwise after the **lowering notice period** of fourteen calendar days, and lowering never ends a lock already in force.
 - **Own decision, own checks:** the other adopter cannot contest a level of trust, but a sentient under the deciding adopter's authority may challenge it in that adopter's own forums.
 
-**Keys and escape:**
+<a id="343-keys-and-escape"></a>
+##### 3.4.3 Keys and Escape
+
+Each adopter retains its own keys below the joint level, and binding obligations travel across adopter boundaries even without a lookup route:
 
 - **Own keys, no forced merging:** each adopter keeps its own data and keys below the joint level, and the joint level is a deliberate transfer, made only after the sentient is told and with a reversible exit.
 - **No relationship, no escape:** a verified lock, remedy, safeguard, or review obligation binds across the boundary under [§5.3 Cross-Jurisdiction Continuity](#53-cross-jurisdiction-continuity) even where no lookup route exists.
@@ -256,19 +285,38 @@ The subsections below cover how reassessment works, when a lock may be permanent
 
 *In plain terms: reassessment asks whether the repair was really delivered and the risk really went down. Restoration can be partial, and it is not forgiveness or erasure of the violation record.*
 
-Reassessment begins when the integration record's stated trigger is met or when material new verified facts require review. It asks:
+Reassessment begins when the integration record's stated trigger is met or when material new verified facts require review.
 
-- **Delivery:**
-  - whether remedy and correction obligations were actually completed;
-  - whether affected sentients and interests received practical redress;
-- **Risk and readiness:**
-  - whether recurrence, evasion, dependency, and gated pathway risks materially declined;
-  - whether current competence and reliability satisfy any applicable bar and support clearance;
-- **Continued restriction and renewed access:**
-  - whether continued restriction remains needed and proportionate; and
-  - whether renewed access is compatible with the Rights Floor and the protected constitutional interests.
+<a id="411-delivery"></a>
+##### 4.1.1 Delivery
 
-Restoration is not automatic forgiveness, record erasure, or contribution offset. Partial completion may justify a narrower lock only when the remaining protection is sufficient. Completed remedy does not end the need for prevention. If the same harm or pattern is verified to repeat after the remedy was otherwise completed, or verified recurrence risk otherwise remains live, a general standing lock under [§3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) may be set or continued (a recurrence-persistence lock). It is not a separate lock type, and it must still meet [§4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement). The special restoration rules for Forum-Service, Stakeholder-Participation, Institutional Authority, and Anti-Constitutional Trust Locks control over this general rule. The Dissolution Reformation Lock follows the permanence rule in [§4.2 Permanent Locks](#42-permanent-locks).
+Reassessment first asks whether repair and correction reached those harmed:
+
+- whether remedy and correction obligations were actually completed;
+- whether affected sentients and interests received practical redress;
+
+<a id="412-risk-and-readiness"></a>
+##### 4.1.2 Risk and Readiness
+
+Reassessment next asks whether recurrence risk has declined and current readiness is verified:
+
+- whether recurrence, evasion, dependency, and gated pathway risks materially declined;
+- whether current competence and reliability satisfy any applicable bar and support clearance;
+
+<a id="413-continued-restriction-and-renewed-access"></a>
+##### 4.1.3 Continued Restriction and Renewed Access
+
+Reassessment then weighs whether continued restriction remains proportionate and whether renewed access is safe:
+
+- whether continued restriction remains needed and proportionate; and
+- whether renewed access is compatible with the Rights Floor and the protected constitutional interests.
+
+<a id="414-scope-of-restoration-and-recurrence-persistence-locks"></a>
+##### 4.1.4 Scope of Restoration and Recurrence-Persistence Locks
+
+Restoration is not automatic forgiveness, record erasure, or contribution offset. Partial completion may justify a narrower lock only when the remaining protection is sufficient. Completed remedy does not end the need for prevention.
+
+If the same harm or pattern is verified to repeat after the remedy was otherwise completed, or verified recurrence risk otherwise remains live, a general standing lock under [§3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) may be set or continued (a recurrence-persistence lock). It is not a separate lock type, and it must still meet [§4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement). The special restoration rules for Forum-Service, Stakeholder-Participation, Institutional Authority, and Anti-Constitutional Trust Locks control over this general rule. The Dissolution Reformation Lock follows the permanence rule in [§4.2 Permanent Locks](#42-permanent-locks).
 
 <a id="42-permanent-locks"></a>
 #### 4.2 Permanent Locks
@@ -277,7 +325,7 @@ Restoration is not automatic forgiveness, record erasure, or contribution offset
 
 A lock is permanent only where the forum that sets it records, in the lock record and on the verified violation findings, one of two permanent-lock grounds:
 
-- **Pervasive anti-constitutional conduct:** a final [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, with a finding that the conduct runs through the subject's control, operation, or purpose, so that no part of the subject can be separated from it and trusted; or
+- **Pervasive anti-constitutional conduct:** a final [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), with a forum finding that the conduct runs through the subject's control, operation, or purpose, so that no part of the subject can be separated from it and trusted; or
 - **Unremedied Irreversible Harm:** verified [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) for which the remedy owed has not been delivered and cannot be delivered by restitution or lawful substitute restoration. Insolvency of the subject is not, by itself, a remedy that cannot be delivered, and this Unremedied Irreversible Harm ground is recorded or confirmed at the final accounting, when the outcome of the liquidation is known, and not at the order.
 
 - **Which locks can be permanent:**
@@ -297,7 +345,7 @@ Contribution has a currentness half-life under [§3.1 Recency and Currentness](c
 
 - slot **1**, **2**, or **3** findings are archived on completed restoration;
 - slot **4**, **5**, or **6** findings are archived after a published period that may not exceed the [§3.1 Recency and Currentness](core_11.000_contribution_consequences.md#31-recency-and-currentness) contribution half-life;
-- slot **7**, **8**, or **9** findings remain active indefinitely, subject to [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) restoration rules and Chapter Fourteen.
+- slot **7**, **8**, or **9** findings remain active indefinitely, subject to [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks) restoration rules and Chapter Fourteen (*Anti-Constitutional Misconduct Designation*).
 
 A public notice under [§3.3 Public Notice of Violation Findings](#33-public-notice-of-violation-findings) comes down when its violation Standing Record is archived.
 
@@ -320,7 +368,7 @@ Consequences under this chapter only count if real institutions can carry them o
   - monitor follow-through;
   - enforce safeguards; and
   - review locks.
-- **Read with:** **Article XVII-B** (*Right to Redress and Remedy*), and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) for forum supervision.
+- **Read with:** **Article XVII-B** (*Right to Redress and Remedy*), and [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) for forum supervision.
 
 Standing integration fails if consequences exist only on paper. Adopters must keep the practical capacity, and keep it timely, to:
 

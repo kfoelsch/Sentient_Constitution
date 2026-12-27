@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **community and fairness**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **community and fairness**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -236,9 +236,9 @@ This file is the constitutional owner of definitions on **community and fairness
       - **stakeholder-participation** as an affected party in a system's decisions ([Article XIV](../core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Stakeholder System Participation, Representation, and Due Process*)); and
       - ordinary access to notice, verification, challenge, dispute resolution, and remedy — including ordinary dispute-sequencing routes before filing a Direct Case.
     - **Rule:** Keep ordinary participation open by default to eligible sentients without competency clearance or prior contribution standing.
-    - **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a gate.
+    - **Not a defense:** Relabeling ordinary participation as a trust-sensitive role does not justify a competency gate.
   - **Restriction boundary:** Ordinary participation may not be closed by a Competency Bar, credential monopoly, social ranking, or the absence of a Standing Record. It may be narrowed or suspended only through:
-    - an active [Standing Lock](standing.md#defa311-standing-lock) resting on a verified violation finding (or a final Chapter Fourteen **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility)); or
+    - an active [Standing Lock](standing.md#defa311-standing-lock) resting on a verified violation finding (or a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) **anti-constitutional misconduct** withholding of foundational governance vote under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility)); or
     - a narrow, time-bounded **Interim Hold** or lawful protective restriction subject to [Article XXVIII-D](../core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*) and [Article XXIX-B](../core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
     No restriction on ordinary participation may cut off **Article III-A** (*Survival*) essentials or constitutionally protected access to challenge and remedy.
   - **Out of scope:**
@@ -484,7 +484,7 @@ This file is the constitutional owner of definitions on **community and fairness
       - material disadvantage;
       - exclusion;
       - degradation of [Dignity and Equal Moral Standing](sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-      - denial of rights Chapter Four guarantees for survival-critical resources and for equal inclusion in adjudication and operations.
+      - denial of rights Chapter Four (*Foundational Rights*) guarantees for survival-critical resources and for equal inclusion in adjudication and operations.
 
       Justification must satisfy:
       - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
@@ -696,7 +696,7 @@ This file is the constitutional owner of definitions on **community and fairness
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 - Upstream: Principles: [Chapter Two §3.1 Fairness](../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — especially [Chapter Two §3.1.2 Benefits and Burdens](../core_02.000_values_principles.md#312-benefits-and-burdens) (2.000 §3.1.2).
-- Downstream: Participation measurement family (*Fairness, access, and agency as constitutional measurement*); Principles: [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and Chapter Four nondiscrimination and Rights-Floor guarantees where outcome fairness is material.
+- Downstream: Participation measurement family (*Fairness, access, and agency as constitutional measurement*); Principles: [12.1 Core Tradeoff Principles](../core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and Chapter Four (*Foundational Rights*) nondiscrimination and Rights-Floor guarantees where outcome fairness is material.
 - Cluster component: [the dependent cluster *Substantive and Procedural Fairness*](community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Read with:
   - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics),

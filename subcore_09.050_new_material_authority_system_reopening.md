@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-E**. Until 2026-11-21 its text was in Subcore 9-F (then Chapter Thirteen) as §§4.2.1–4.2.3 (*New material authority*) and §4.6 (*Reopening the Institution's Systems*); here they are §§3.1–3.4 and §4. Subcore 9-F keeps every heading and anchor, the wait that **Article XIII-C** (*Recertification for New Material Authority*) states, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-E**. Until 2026-11-21 its text was in Subcore 9-F (then Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*)) as §§4.2.1–4.2.3 (*New material authority*) and §4.6 (*Reopening the Institution's Systems*); here they are §§3.1–3.4 and §4. Subcore 9-F keeps every heading and anchor, the wait that **Article XIII-C** (*Recertification for New Material Authority*) states, and one line for each guarantee.
 >
 > **Upstream:** [Subcore 9-F §4 Recertification and Reopening](subcore_09.060_institutional_alignment_certification_records_recertification.md#4-recertification-and-reopening), which lists the reopening triggers, and [Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running).
 > **Downstream:** [Subcore 8-F §4.1 Recertification Schedule and the New System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#41-recertification-schedule-and-the-new-system-certification-record), under which each reopened System review runs; [CS-8.320 §12 Illustrative Institution Walkthroughs](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-12-illustrative-institution-walkthroughs).
@@ -28,9 +28,13 @@ Subcore 9-E is the constitutional owner of three procedures of institutional rec
 
 <br>
 
-*In plain terms: Chapter Nine says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
+*In plain terms: Chapter Nine (Institutional Alignment Certification) says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
 
-[Subcore 9-F Institutional Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 9-E sets out the step-by-step procedures for clearing new material institutional authority, pre-operation readiness, and reopening an Institution's Systems after governance failure.
+
+**Role:** [Subcore 9-F Institutional Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers new material authority recertification and reopening the Institution's Systems.
 
 ### 2. Why the Procedure Is the Same for Every Adopter
 
@@ -59,7 +63,7 @@ New authority over others is where an Institution can do the most harm before an
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): Institutions may form, run, and grow without permission, and new ventures are not blocked to protect incumbents;
     - [Continuity](core_00.000_preamble.md#continuity): power over others is not taken on unexamined, and a governance failure is followed into every System it reaches;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
   - [§12.3 Minimization of Avoidable Burden](core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden);
 - Chapter Four Articles:
@@ -104,7 +108,7 @@ It includes:
 
 It does not include:
 
-- **Authority stated at formation:** authority that the Institution states in its first Institutional Charter, since there is no gate on forming ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running));
+- **Authority stated at formation** ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)): authority that the Institution states in its first Institutional Charter, since there is no gate on forming;
 - **More of what is covered:** growth within a scope the Institutional Certification Record already evaluated, which the dependency growth and material change triggers above handle; and
 - **A new System:** a new System goes live on its own certification ([Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate)). If the System also gives the Institution authority that its Institutional Certification Record does not cover, that authority is new material authority.
 
@@ -146,7 +150,7 @@ An Institution that decides to take on new material authority must be recertifie
 - **First use:**
   - **Checked at first use:** The moment the new authority is claimed or put into use, it is checked, whether the certification is provisional or full.
     - **At that moment:** an automated verification, wherever feasible, confirms that the clearance is in force, that it covers what is claimed, and that every certification condition required before the authority is exercised is met. Where it fails, the authority is not exercised, and exercising it is practice outside the Institutional Charter.
-    - **From that moment:** the lead forum begins to check whether the plan for the risks works in practice ([§3.4.4 Checking That the Plan Works](#344-checking-that-the-plan-works)).
+    - **From that moment** ([§3.4.4 Checking That the Plan Works](#344-checking-that-the-plan-works)): the lead forum begins to check whether the plan for the risks works in practice.
 - **Presumption and meaning:**
   - **Presumed cleared:** The authority is presumed cleared. The lead forum declines to clear it only where it shows, on evidence stated on the Institutional Certification Record, a blocker listed in [§3.3 Blockers to Clearing New Material Authority](#33-blockers-to-clearing-new-material-authority). Where certification conditions tied to the blocker could contain it, the authority is cleared with those certification conditions and not refused.
   - **What cleared means:** The recertification ends in provisional or full certification, with or without certification conditions, and every certification condition required before the authority is exercised has been independently verified.
@@ -219,7 +223,7 @@ These are not blockers:
 - the size, age, or wealth of the Institution, or that it has no earlier Institutional Certification Record;
 - competition with other Institutions, or protection of an incumbent;
 - the cost or workload of the recertification for the forum; or
-- a good-faith dispute with a finding, made through the published route ([Subcore 8-D §4.3.1 Willingness](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#431-willingness)).
+- [Subcore 8-D §4.3.1 Willingness](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#431-willingness): a good-faith dispute with a finding, made through the published route.
 
 **Holds and locks still apply.** The three narrow gates of **Article XIII-A** (*Locks and Holds on Institutional Authority*) apply on their own terms. An [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) or a standing lock on a named sentient bars that sentient, within its gated pathway, from taking or exercising the new authority. It bars the sentient and not the Institution, and it is not a blocker on the Institution, so the authority can still be cleared for another holder.
 
@@ -285,7 +289,7 @@ A risk plan is unorthodox where it relies, for a material part of preventing, de
 
 The lead forum checks the plan for the risks in practice, after the new authority is cleared:
 
-- **From first use:** from the moment the new authority is claimed or put into use, whether the certification is provisional or full, the lead forum begins to check on evidence whether the plan for its risks works in practice, and it states what it finds on the Institutional Certification Record no later than the audit midpoint of the Institution's class ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), *Review cadence*).
+- **From first use** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), *Review cadence*): once the new authority is claimed or used (provisional or full), the lead forum checks on evidence whether the risk plan works and records its finding by the audit midpoint of the Institution's class.
 - **What may follow:** where the plan does not work, the forum adds or tightens certification conditions, which may narrow the new authority, or reopens review. It does not by itself end the authority or change the status the Institution holds for what it already does.
 
 <a id="35-readiness-before-an-institution-begins-operations"></a>
@@ -307,7 +311,7 @@ This section applies [Chapter Two §4.1 Engaging Risk](core_02.000_values_princi
   - **What stays open:** forming, publishing its Institutional Charter, raising funds, hiring and training staff, and acquiring, installing, and testing equipment, so long as testing puts no one at material risk who has not agreed to it. The wait never bars a sentient from forming, joining, or working in an Operating Party, and it is not a license.
 - **Other classes and Systems:**
   - **Other classes:** An Institution of Class L does not wait for a finding, but it must have its plan in place before it begins to exercise material authority over others, as set out under *A plan for every class* below. A Class P Institution exercises no material authority over others, so this section does not reach it.
-  - **Systems:** A System goes live only through its own certification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate). This section adds nothing to that gate. Where an Institution's first operations run through a System, both apply.
+  - **Systems:** A System goes live only through its own certification under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate). This section adds nothing to that go-live gate. Where an Institution's first operations run through a System, both apply.
 
 **How readiness is decided:**
 

@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-E**. Until 2026-11-20 its text was in the former Chapter Sixteen (*Standing Integration*), now Subcore 10-F: §3 was the lists in §3.1 (*Records the Decision Uses*), §4 was §4.2 (*What the Integration Record Identifies*), §5 was the steps of §4.4 (*Processing Order*), and §6 was the second paragraph of §4.5 (*Inspection and Outage Continuity*). Subcore 10-F keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-E**. Until 2026-11-20 its text was in the former Chapter Sixteen (*Standing Integration*), now Subcore 10-F: §3 was the lists in §3.1 (*Records the Decision Uses*), §4 was §4.2 (*What the Integration Record Identifies*), §5 was the steps of §4.4 (*Processing Order*), and §6 was the second paragraph of §4.5 (*Inspection and Outage Continuity*). Subcore 10-F keeps one line for each guarantee and links the full text here.
 >
-> **Upstream:** [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which keeps the absent-axis, fixed-measurement, verified-input, change-route, and Rights Floor rules whole, and one line for each guarantee in this file.
-> **Downstream:** [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*the steps of the processing order*).
+> **Upstream:** [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which keeps the absent-axis, fixed-measurement, verified-input, change-route, and Rights Floor rules whole, and one line for each guarantee in this file.
+> **Downstream:** [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences), [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks), and [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (*the steps of the processing order*).
 
 </details>
 
@@ -30,7 +30,11 @@ Subcore 10-E is the constitutional owner of the **mechanics of standing integrat
 
 *In plain terms: Subcore 10-F says what a Question 3 decision may and may not do. This file lists exactly what goes into the decision, what the integration record must show, and the order of the steps, so that every adopter runs the decision the same way.*
 
-[Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 10-E specifies the integration-record fields, processing order, and outage-continuity rules for Question 3 standing integration.
+
+**Role:** [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the contents of the Standing Records used, what the integration record identifies, processing order, and outage continuity.
 
 ### 2. Why the Mechanics Are the Same for Every Adopter
 
@@ -58,7 +62,7 @@ The guarantees of Subcore 10-F depend on the order in which the steps run and on
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a sentient can see exactly why a gated pathway is open or closed;
     - [Continuity](core_00.000_preamble.md#continuity): decisions keep running the same way when the technology fails;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:
   - [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
@@ -136,7 +140,7 @@ Each integration record must identify the following, in four groups:
    - implementation milestones;
    - the review route;
    - reassessment triggers; and
-   - any Chapter Fourteen gateway status.
+   - any Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) gateway status.
 
 <a id="5-processing-order"></a>
 ### 5. Processing Order
@@ -186,12 +190,12 @@ The following processing order applies to both automated and manual decisions. I
 **Verify and route:**
 
 7. verify practical enforceability; and
-8. route a qualifying Violation Axis slot 7–9 finding to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) where anti-constitutional-misconduct designation (ACMD) is at issue.
+8. route a qualifying Violation Axis slot 7–9 finding to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) where anti-constitutional-misconduct designation (ACMD) is at issue.
 
 Steps 3 and 4 do not depend on each other. They can be decided in either order or together, and both are finished before step 5. Two rules govern how the tracks meet:
 
 - **Independence:** remedy, correction, safeguards, and locks come from the violation Standing Record alone, and contribution is not an input to them ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)). The one exception is help given after the violation, which can count as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy).
-- **Lock precedence:** an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)).
+- **Lock precedence** ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)): an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway.
 
 <a id="6-outage-continuity"></a>
 ### 6. Outage Continuity

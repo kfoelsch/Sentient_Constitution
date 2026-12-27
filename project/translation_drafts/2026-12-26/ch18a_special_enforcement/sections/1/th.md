@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ร่องรอย</span></strong></summary>
 
-- ต้นทาง: [บทที่สิบแปด §8 การส่งต่อไปยังการบังคับใช้พิเศษ](core_17.000_enforcement.md#8-routing-to-special-enforcement)
+- ต้นทาง: [บทที่สิบแปด §8 การส่งต่อไปยังการบังคับใช้พิเศษ](core_18.000_enforcement.md#8-routing-to-special-enforcement)
 - อ่านร่วมกับ: [ซับคอร์ 18-B §1 วัตถุประสงค์ บทบาท และขอบเขต](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope)
 
 </details>
@@ -23,8 +23,8 @@
 
 **บทบาท:** ตำแหน่งของไฟล์นี้
 
-- รับขั้นตอนที่ [บทที่สิบแปด §8 การส่งต่อไปยังการบังคับใช้พิเศษ](core_17.000_enforcement.md#8-routing-to-special-enforcement) ส่งมา ส่วนที่เหลืออยู่ภายใต้ [บทที่สิบแปด การบังคับใช้](core_17.000_enforcement.md#chapter-eighteen-enforcement)
-- เพิ่มจากส่วน 3 ถึง 7 ของ [บทที่สิบแปด](core_17.000_enforcement.md#chapter-eighteen-enforcement) และไม่ลดมาตรฐาน ไม่เพิ่มผลชนิดใหม่หรือเปิดคำสั่งใดพิจารณาอีก
+- รับขั้นตอนที่ [บทที่สิบแปด §8 การส่งต่อไปยังการบังคับใช้พิเศษ](core_18.000_enforcement.md#8-routing-to-special-enforcement) ส่งมา ส่วนที่เหลืออยู่ภายใต้ [บทที่สิบแปด การบังคับใช้](core_18.000_enforcement.md#chapter-eighteen-enforcement)
+- เพิ่มจากส่วน 3 ถึง 7 ของ [บทที่สิบแปด การบังคับใช้](core_18.000_enforcement.md#chapter-eighteen-enforcement) และไม่ลดมาตรฐาน ไม่เพิ่มผลชนิดใหม่หรือเปิดคำสั่งใดพิจารณาอีก
 - อ่านกฎร่วมกับ **มาตรา XXIX** (*ความยุติธรรมหลังยืนยันการละเมิด*) เพื่อไม่ให้ขั้นตอนใดเป็นการแก้แค้น ความโหดร้าย หรือการลงโทษครั้งที่สอง
 
 ทุกขั้นตอนในไฟล์นี้ใช้หลักการต่อไปนี้
@@ -35,7 +35,7 @@
 
 ไฟล์นี้ระบุวิธีใช้หลักการเมื่อเกี่ยวกับเงิน ทรัพย์สิน หรือกำลัง โดยไม่กล่าวซ้ำ
 
-**ขอบเขตบท:** บทนี้ครอบคลุม
+**ขอบเขตบทบัญญัติย่อย:** บทนี้ครอบคลุม
 
 - **เงินและการยึด:** อายัด ยึด เอา หรือเรียกคืนเงิน กองทุน หรือทรัพย์อื่น รวมถึงคุ้มครองสิ่งจำเป็นต่อชีวิตของผู้มีความรู้สึกและผู้พึ่งพาเขา;
 - **ความรุนแรงที่อาจเกิด:** การใช้หรือขู่ใช้กำลังทางกาย และการปฏิบัติตามคำสั่งที่คาดความรุนแรงได้อย่างสมเหตุผล โดยลดความตึงเครียดก่อนและใช้กำลังเป็นทางเลือกสุดท้าย;

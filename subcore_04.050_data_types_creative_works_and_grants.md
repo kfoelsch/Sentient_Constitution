@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-E**. Its text was split from Subcore 4-A on 2026-12-16, where it was §§12.10–12.15. It became a subcore of its own on 2026-12-18, when §1 and §2 were added and its sections were renumbered from §3.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
+> **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to; [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types).
 > **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
@@ -171,7 +171,7 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
   - use default settings, bundling, or pressure to push creators toward wider release or broader use
 - **Export and classification integrity:**
   - degrade a work, strip its metadata, or hold it in forms that defeat export
-  - relabel a work as **Type H**, **Type O**, or any other type to escape these duties ([Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification))
+  - [Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification): relabel a work as **Type H**, **Type O**, or any other type to escape these duties
 
 
 ### 4. Type W: Works, Published
@@ -256,7 +256,7 @@ Information **about** the work (Type I for personal information and Type H for n
 **Core rule.** Each contribution to a shared work keeps its own type and its own creator. A shared work does **not** create a new owner:
 - no contributor controls another contributor's part;
 - a system that hosts, arranges, or distributes a shared work does **not** become a contributor by doing so; and
-- shared-work status must **not** be used to defeat any contributor's access, export, withdrawal, or deletion rights ([Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification)).
+- [Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification): shared-work status must **not** be used to defeat any contributor's access, export, withdrawal, or deletion rights.
 
 **Appearing is not contributing.** A sentient shown or described in a work, or a sentient who receives a message, is not a contributor by that fact alone. Their protections come from their own data types and from **Article IX-A** (*Self-Ownership of Likeness and Reputation*).
 
@@ -397,10 +397,10 @@ These rules cover contributors who cannot act and contributors who disagree:
 - **Transfers and authorized use:**
   - **sell, assign, sublicense, pledge, or otherwise pass** the grant or the work to any other party, whether directly, through an affiliate, or through a change of control;
   - use the work beyond the grant's recorded scope, term, territory, or medium;
-  - treat the grant as consent to training-data use, profiling, or any other use the grant does not name ([§8](#8-commercial-grants) (*Commercial Grants*));
+  - [§8](#8-commercial-grants) (*Commercial Grants*): treat the grant as consent to training-data use, profiling, or any other use the grant does not name;
 - **Term and classification:**
   - extend the term by renewal the creator has not freshly agreed to; or
-  - relabel a **Type T** arrangement as **Type U**, or a **Type U** grant as a public license, to avoid either type's duties ([Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification)).
+  - [Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification): relabel a **Type T** arrangement as **Type U**, or a **Type U** grant as a public license, to avoid either type's duties.
 
 
 ### 7. Type T: Transferred
@@ -418,7 +418,7 @@ Examples include:
 - **Songs, books, and designs:**
   - a songwriter selling the rights in a song to a music publisher;
   - an author selling the rights in a novel, or the film rights to it, to a studio;
-  - a designer's work assigned to an employer under an explicit work agreement ([§8](#8-commercial-grants) (*Commercial Grants*));
+  - [§8](#8-commercial-grants) (*Commercial Grants*): a designer's work assigned to an employer under an explicit work agreement;
 - **Code and inventions:**
   - a startup selling the rights in its founders' code to an acquiring company; and
   - an inventor selling a patent-like right during its term under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
@@ -472,7 +472,7 @@ Examples include:
   - lawful quotation, criticism, and reporting under **Article XXIII-E** (*Creative and Expressive Works*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); and
 - honor the creator's reserved rights in [§8](#8-commercial-grants) (*Commercial Grants*) whoever holds the work.
 
-**Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public. A rights-holder may show, through the dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
+**Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public. A rights-holder may show, through the dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
 
 **End of the term.** When the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) ends, or is shortened under those Articles:
 - the rights-holder's control ends, and the work leaves **Type T**;
@@ -511,7 +511,7 @@ A commercial grant may cover only **works** that are **Type Y** or **Type W** wh
   - an institution, system, or other non-sentient party is never the **creator** of a work. Where employees, contractors, or members make a work, they are its creators, and the institution holds commercial rights in it only through **Type U** or **Type T**;
   - rights a system needs only to host, store, display, or deliver a work at the creator's request are **not** a commercial grant. They are service use under [§3](#3-type-y-yours) (*Type Y: Yours*), and a system may not enlarge them into a grant; and
 - **Multiple contributors:**
-  - in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share of the work is material, unless they agreed otherwise in advance ([§5](#5-shared-works) (*Shared Works*)).
+  - [§5](#5-shared-works) (*Shared Works*): in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share of the work is material, unless they agreed otherwise in advance.
 
 
 #### 8.2 Making a Grant

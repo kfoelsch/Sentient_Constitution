@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Sumber sebelumnya: [Bab Delapan belas §8 Pengarahan ke Penegakan Khusus](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- Sumber sebelumnya: [Bab Delapan belas §8 Pengarahan ke Penegakan Khusus](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - Baca bersama: [Subinti 18-B §1 Tujuan, Peran, dan Cakupan](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **Peran:** Kedudukan berkas ini:
 
-- Berkas ini menerima langkah yang dikirim [Bab Delapan belas §8 Pengarahan ke Penegakan Khusus](core_17.000_enforcement.md#8-routing-to-special-enforcement). Sisa perintah tetap di bawah [Bab Delapan belas Penegakan](core_17.000_enforcement.md#chapter-eighteen-enforcement).
-- Berkas ini menambah bagian 3 hingga 7 [Bab Delapan belas](core_17.000_enforcement.md#chapter-eighteen-enforcement) dan tidak menurunkan standarnya. Tidak ada jenis akibat baru dan tidak ada perintah yang dibuka kembali.
+- Berkas ini menerima langkah yang dikirim [Bab Delapan belas §8 Pengarahan ke Penegakan Khusus](core_18.000_enforcement.md#8-routing-to-special-enforcement). Sisa perintah tetap di bawah [Bab Delapan belas Penegakan](core_18.000_enforcement.md#chapter-eighteen-enforcement).
+- Berkas ini menambah bagian 3 hingga 7 [Bab Delapan Belas Penegakan](core_18.000_enforcement.md#chapter-eighteen-enforcement) dan tidak menurunkan standarnya. Tidak ada jenis akibat baru dan tidak ada perintah yang dibuka kembali.
 - Aturannya dibaca bersama **Pasal XXIX** (*Keadilan Setelah Pelanggaran Terverifikasi*), agar langkah di sini tidak menjadi balas dendam, kekejaman, atau hukuman kedua.
 
 Setiap langkah dalam berkas ini menerapkan prinsip berikut:
@@ -35,7 +35,7 @@ Setiap langkah dalam berkas ini menerapkan prinsip berikut:
 
 Berkas ini menjelaskan penerapan prinsip tersebut ketika uang, aset, atau kekuatan terlibat tanpa mengulanginya.
 
-**Cakupan bab:** Bab ini mencakup:
+**Ruang lingkup subinti:** Bab ini mencakup:
 
 - **uang dan penyitaan:** membekukan, menyita, mengambil, atau memulihkan uang, dana, atau aset lain, termasuk melindungi kebutuhan hidup pihak berkesadaran dan orang yang bergantung padanya;
 - **potensi kekerasan:** setiap penggunaan atau ancaman kekuatan fisik dan setiap pelaksanaan perintah ketika kekerasan wajar diperkirakan, dengan mengurangi ketegangan dahulu dan kekuatan sebagai jalan terakhir;

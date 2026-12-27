@@ -1148,6 +1148,16 @@
       "run": "auto",
       "writes": false
     },
+    "push-named-audit": {
+      "category": "vocab",
+      "run": "auto",
+      "writes": false
+    },
+    "push-named-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
+    },
     "chart-orientation-audit": {
       "category": "links",
       "run": "auto",

@@ -7,7 +7,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D position in Chapter Four</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Part D position in Chapter Four (*Foundational Rights*)</span></strong></summary>
 
 > **Part A** in [core_04.000_rights_part_a.md](core_04.000_rights_part_a.md) carries the chapter-wide Interpretive Boundaries, planet-first reading order, and interpretive hubs. **Part D** presents **Articles XVII–XXIV** in that order.
 
@@ -27,7 +27,7 @@ Chapter Four, Part D, is the constitutional owner of **Rights Floors for trustwo
 
 **Purpose:** Part D states the Rights Floors that keep systems trustworthy, understandable, and self-correcting — from design, checking, and lifecycle to root-cause diagnosis — protects the shared information environment from manipulation, leaves room to innovate and create safely without durable enclosure, and guarantees interoperability, portability, and exit.
 
-**Role:** Part D is the fourth of the seven parts of Chapter Four. It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
+**Role:** Part D is the fourth of the seven parts of Chapter Four (*Foundational Rights*). It is read with [Part A §1](core_04.000_rights_part_a.md#1-purpose-role-and-scope), which states the chapter's purpose, role, and scope, and with [Part A §2](core_04.000_rights_part_a.md#2-why-the-rights-floor-exists), which says how the Rights Floors work in practice and how far locks and liberty restrictions may reach.
 
 **Part scope:** Part D covers Articles XVII through XXIV:
 
@@ -93,14 +93,14 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Survival:** Read with **Article III-A** (*Survival*) where system behavior sustains survival essentials.
-- **Read together:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) — without substituting certification for the floors stated here.
+- **Read together:** [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) and [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) — without substituting certification for the floors stated here.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§3 Foundational Objective: Wellbeing](core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
@@ -138,7 +138,7 @@ Sentients have the right to interact with systems that are reliable and trustwor
 
 Two safeguards work together to secure this right: certification makes a system worthy of that trust, and the rights of sentients keep it honest.
 
-**Certification builds trust from the system's side:** When an important system has a real effect on how sentients rely on it, [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies. It checks that sentients can rely on:
+**Certification builds trust from the system's side:** When an important system has a real effect on how sentients rely on it, [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) applies. It checks that sentients can rely on:
 
 - what the system says it does
 - its limits and risks
@@ -155,13 +155,13 @@ If the system meets the importance threshold in **Article XVII** (*Right to Reli
 
 **Status is not proof:** A system being certified, officially recognized, or widely relied on does not mean it meets the minimum protections in this Article.
 
-**When this applies:** This Article applies where system behavior materially gates or sustains **Chapter Four** Rights Floors — including survival essentials under **Article III-A** (*Survival*).
+**When this applies:** This Article applies where system behavior materially gates or sustains **Chapter Four** (*Foundational Rights*) Rights Floors — including survival essentials under **Article III-A** (*Survival*).
 
 #### Article XVII-A: Reliability and Trustworthiness Baseline
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
@@ -205,8 +205,8 @@ This Article sets out the trust guarantee for systems that materially affect sen
 - **Right to challenge and review:** Sentients have the right to:
   - challenge the reliability, integrity, or trustworthiness of systems that materially affect them;
   - access appropriate mechanisms for review and audit;
-  - make **protected reports** within the meaning of **Chapter Three** (*Protected Reporting (Whistleblowing)*) concerning systems that materially affect them, consistent with **Safety (Constitutional Constraint)** and **Truth (Constraint)** in **Chapter Three**.
-- **No suppression:** Good-faith challenges (*Good Faith*, **Chapter Three**), review requests, and protected reports must not be suppressed, obstructed, or penalized.
+  - make **protected reports** within the meaning of **Chapter Three** (*Protected Reporting (Whistleblowing)*) concerning systems that materially affect them, consistent with **Safety (Constitutional Constraint)** and **Truth (Constraint)** in **Chapter Three** (*Foundational Definitions*).
+- **No suppression:** Good-faith challenges (*Good Faith*, **Chapter Three** (*Foundational Definitions*)), review requests, and protected reports must not be suppressed, obstructed, or penalized.
 - **No retaliation:** Retaliation against such reporting, within the meaning of that definition, is incompatible with the protections in this Article.
   - Protected escalation and anti-retaliation implementation requirements are stated in **[CI-4.205](corpus_institutions/ci_04.205_transparency_participation_accessible_pathways.md#ci-4205-transparency-participation-and-accessible-challenge-and-service-pathways)** (*Transparency, participation, and accessible challenge and service pathways*).
 
@@ -216,7 +216,7 @@ The two guarantees are two sides of ongoing trust: the trust guarantee makes rel
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) (principle floor),
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and
@@ -249,7 +249,7 @@ This Article sets out the right to redress and remedy and what makes it usable i
   - practical access to correction; and
   - proportionate remediation.
 
-  Redress and remediation for material impacts are governed by **Chapter Three** Independent Definitions (*Redress and Remediation*).
+  Redress and remediation for material impacts are governed by **Chapter Three** (*Foundational Definitions*) Independent Definitions (*Redress and Remediation*).
 - **Remedy-system durability:** Redress requires a real [Remedy System](definitions/accountability_and_redress.md#remedy-system) — durable institutional capacity, not a paper remedy pathway — with correction costs borne by those responsible, as [Chapter Two §6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy) requires.
 - **Timely redress:** Practical access includes:
   - time-bounded intake;
@@ -262,8 +262,8 @@ This Article sets out the right to redress and remedy and what makes it usable i
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
-- Read with: Chapter Three [Trust](definitions/stewardship_and_trust.md#defc41-trust) and [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness), for what counts as unjustified trust and how trustworthiness is assessed.
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
+- Read with: Chapter Three (*Foundational Definitions*) [Trust](definitions/stewardship_and_trust.md#defc41-trust) and [Trustworthiness](definitions/stewardship_and_trust.md#defc43-trustworthiness), for what counts as unjustified trust and how trustworthiness is assessed.
 </details>
 
 <details>
@@ -291,7 +291,7 @@ Systems that induce reliance without meeting the conditions of this Article are 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
@@ -319,7 +319,7 @@ This Article sets out the right-level constraints on trust and safety incentives
   - misleading behavior;
   - agency-undermining conduct.
 
-  This sets the minimum. The detailed rules for how incentives must be designed are in Chapter Three, under [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment).
+  This sets the minimum. The detailed rules for how incentives must be designed are in Chapter Three (*Foundational Definitions*), under [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment).
 - **Safety-incentive alignment (right-level constraint):** Sentients have the right not to be subjected to systems whose underlying incentives predictably produce harmful behavior — including conduct that:
   - degrades reliability;
   - obscures risk;
@@ -332,7 +332,7 @@ This Article sets out the right-level constraints on trust and safety incentives
   - subject to audit, challenge, and correction under:
     - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*);
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*);
-    - **Chapter Three**, where materially relevant; and
+    - **Chapter Three** (*Foundational Definitions*), where materially relevant; and
     - incorporated implementation obligations, where designated.
 - **Reward priority:** Incentives acting on systems that materially affect sentients must reward:
   - contestability under **Article XVII-A** (*Reliability and Trustworthiness Baseline*);
@@ -346,7 +346,7 @@ This Article sets out the right-level constraints on trust and safety incentives
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §12.1.5 Rights-Collision Procedure](core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 </details>
 
 <details>
@@ -375,9 +375,9 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 
   This includes general-purpose AI agents that have been given **tools**, **API** access, the ability to file documents or send messages, or similar power to act.
 - **No exemption:** These systems must follow the same rules as everyone else:
-  - **Truth** in **Chapter Two**;
+  - **Truth** in **Chapter Two** (*Values and Principles*);
   - **Article XXII** (*Info-Sphere Integrity*) and **Article XVIII** (*Audit, Transparency, and Independent Verification*);
-  - **Chapter Fourteen** where it applies; and
+  - **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) where it applies; and
   - corrective measures under **Article XXXIII-G** (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*).
 
   This applies whenever the system's operation materially weakens sentients' ability to challenge decisions, the honesty of shared information, or constitutional process.
@@ -436,7 +436,7 @@ This Article sets out how high-autonomy systems stay bound by process integrity 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
@@ -474,12 +474,12 @@ This Article sets out the recovery baseline, from detection through root-cause c
 
 **What recovery must do:**
 
-- **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. Here, [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) sets the governing design principle, and [Self-Healing](definitions/safety_resilience_emergency.md#defc-s68-self-healing) in Chapter Three defines what counts as genuine self-healing.
+- **What this requires:** Every system covered by this Article must be able to recover from failures. The more impact a system has, the more others depend on it, and the riskier it is, the stronger its recovery must be. Here, [Chapter Two §10 Resilience and Self-Healing Design](core_02.010_values_principles_continuity_aim.md#10-resilience-and-self-healing-design) sets the governing design principle, and [Self-Healing](definitions/safety_resilience_emergency.md#defc-s68-self-healing) in Chapter Three (*Foundational Definitions*) defines what counts as genuine self-healing.
 - **Notice problems in time:** A system must spot faults, slowdowns, partial breakdowns, and violations of constitutional limits quickly enough, and visibly enough, to meet the record-keeping standard in **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](definitions/transparency_and_audit.md#defo11-auditability)). This applies to the recovery process itself, not only to normal operation.
 - **Keep the damage contained:** Recovery must limit how far a failure spreads. While recovering, a system must not:
   - pass the failure on to other parts or other systems (see [Cascading Failure](definitions/safety_resilience_emergency.md#defc-s61-cascading-failure));
   - change stored data, credentials, obligations, or settings that belong to sentients, operators, or other systems **outside** the area it has declared as broken and under repair;
-    - The only exception is a change that is recorded and traceable to whoever made it under **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](definitions/transparency_and_audit.md#defo11-auditability)) and that, where others are materially affected, comes with proportionate notice, permission, or a handoff they can challenge, consistent with **Chapter Four**;
+    - The only exception is a change that is recorded and traceable to whoever made it under **Article XVIII-A** (*Auditability and Observable Evidence*) ([Auditability](definitions/transparency_and_audit.md#defo11-auditability)) and that, where others are materially affected, comes with proportionate notice, permission, or a handoff they can challenge, consistent with **Chapter Four** (*Foundational Rights*);
   - expand its own authority — its permissions, access, or range of actions it may take — beyond what it held before the failure.
 - **When unsure, fail safely:**
   - If it is not clear that an automatic repair will work, the system must not try a repair that is only a guess; instead, it must:
@@ -492,7 +492,7 @@ This Article sets out the recovery baseline, from detection through root-cause c
 
 - **No covering up:** Automatic recovery must not hide, erase, or delay the evidence needed to work out why the failure happened under **Article XXI** (*Root Cause Analysis and Adaptive Response*).
   - Every recovery action, every recovery attempt, and every recovery attempt that was held back or blocked must itself be recorded under **Article XVIII-A** (*Auditability and Observable Evidence*), and each can be challenged (see [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)).
-- **Rights stay protected in a reduced mode:** When a system is running in a reduced or backup mode, it must still protect the **Chapter Four** Rights Floor. If it cannot, it must escalate the problem openly rather than quietly cut back those protections.
+- **Rights stay protected in a reduced mode:** When a system is running in a reduced or backup mode, it must still protect the **Chapter Four** (*Foundational Rights*) Rights Floor. If it cannot, it must escalate the problem openly rather than quietly cut back those protections.
   - Quietly weakening Rights Floor protections in the name of "self-healing" is a violation of this Constitution. Such cases fall under **Article XVII-C** (*Prohibition of False Trust and Misleading Reliance*) (prohibition of false trust) and **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) (Adoption Transition governance).
 - **Limits on systems that act on their own:** When a high-autonomy system repairs itself, **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*) applies.
   - The power to recover may never be used to get around anyone's right to challenge (see [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability)), challenges under **Article XVII-A** (*Reliability and Trustworthiness Baseline*), or independent checking under **Article XVIII** (*Audit, Transparency, and Independent Verification*).
@@ -516,10 +516,10 @@ One set of audit rules, in three layers. Oversight means someone outside can reb
 | Layer | Job | Where it lives | What it is not |
 |---|---|---|---|
 | **1. Floor** | What sentients are owed: records that let an outsider rebuild what happened, checking by someone independent, and a challenge they can actually reach | This Article, including XVIII-A through XVIII-E | Not a procedure. Not a definition. Not a checklist from adopted implementation text. |
-| **2. Property** | What "rebuildable" means: an outsider can reconstruct and check what the system did at the times, in the states, and in the situations that matter | [Auditability](definitions/transparency_and_audit.md#defo11-auditability) (Chapter Three) | Not the Rights Floor. Not instructions for how or when to audit. |
+| **2. Property** | What "rebuildable" means: an outsider can reconstruct and check what the system did at the times, in the states, and in the situations that matter | [Auditability](definitions/transparency_and_audit.md#defo11-auditability) (Chapter Three (*Foundational Definitions*)) | Not the Rights Floor. Not instructions for how or when to audit. |
 | **3. Process** | How and when to run audits across systems, institutions, and forums | [CJS-3.115 §3](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3) (*Audit process home*). Operator annexes: [CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*) (who may see audit results), [CJS-3.110 §5](corpus_joint_structure/cjs_03.110_oversight_operations.md) (*Oversight: Independent Verification and Claim-Integrity Terms*) (checking claims) | Not system alignment certification. Cannot stand in for layers 1 and 2. |
 
-**Chapter Eight is not a fourth layer.** [Subcore 8-B — System alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one large process, supervised by a forum, that **uses** these three layers. It must meet layers 1 and 2. Other kinds of audit use them too: audits of a system's classification record or data-types record, checks of claims, and ongoing monitoring. None of them is a new place where audit rules live.
+**Chapter Eight (*System Alignment Certification*) is not a fourth layer.** [Subcore 8-B — System alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one large process, supervised by a forum, that **uses** these three layers. It must meet layers 1 and 2. Other kinds of audit use them too: audits of a system's classification record or data-types record, checks of claims, and ongoing monitoring. None of them is a new place where audit rules live.
 
 CS, CI, CF, and the CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3 (*Audit Process Home (oDef.3)*) through CJS-3.110 §5 (*Oversight: Independent Verification and Claim-Integrity Terms*) annexes say how to run audits (layer 3) in a particular area. They must meet layers 1 and 2. Deadlines, secrecy, and local policy rank below the floor.
 
@@ -531,18 +531,18 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Oversight includes auditing:** Under the **oversight** check of the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), this Article is where the right to audit lives.
-  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit — supervised by a forum, covering many areas, and granting formal certification. Other kinds of audit sit beside it (audits of a System Data Types Record or System Classification Record, steward assurance reviews, continuous audit, complexity audits, and claim verification); the operational audit process and sibling-mode owner map are listed in the Implementation widget below.
+  - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) is one especially large, high-stakes audit — supervised by a forum, covering many areas, and granting formal certification. Other kinds of audit sit beside it (audits of a System Data Types Record or System Classification Record, steward assurance reviews, continuous audit, complexity audits, and claim verification); the operational audit process and sibling-mode owner map are listed in the Implementation widget below.
 - **Checking tools:** **Subcores 3-A to 3-C** supply the definitions, burden of proof, observability, and verification accessibility that this Article puts into practice as a Rights Floor.
 - **Duties to give facts:** [**Article XVIII-D**](#article-xviii-d-duties-to-give-facts) (*Duties to Give Facts*) states the duties to keep and hand over records, make required disclosures, and give [Compelled Testimony](definitions/truth_and_publication.md#defa-i1-compelled-testimony), each subject to the protections of [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*).
 - **Inspection:** [**Article XVIII-E**](#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*) states when the workplaces, systems, and records of institutions may be inspected. [**Article VII-F**](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*) keeps the homes and belongings of sentients closed to those inspections.
-- **Classification:** Duties grow with [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification). In short: if a system's class is uncertain, treat it as the higher class until that is settled — the rule itself is in [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) (Chapter Three), with classification machinery listed in the Implementation widget below.
+- **Classification:** Duties grow with [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification). In short: if a system's class is uncertain, treat it as the higher class until that is settled — the rule itself is in [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) (Chapter Three (*Foundational Definitions*)), with classification machinery listed in the Implementation widget below.
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
@@ -553,7 +553,7 @@ Steward pointer (process support): [`implementation/STEWARD_ENTRY_DOORS.md`](imp
   - [Article XVII-A](#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) for the right to challenge a system, which audits support but do not replace;
   - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), the auditor of last resort, which verifies the figures this Constitution attaches consequences to and is one safeguard among several and controls no review;
   - [Article XXII](#article-xxii-info-sphere-integrity) (*Info-Sphere Integrity*) where records about information, and the ability to challenge that information, are at stake;
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) and
   - [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) where evidence that a system is aligned must stay open to independent checking.
 </details>
 
@@ -600,7 +600,7 @@ This Article sets the minimum protections — the Rights Floor — for checking 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 </details>
 
 <details>
@@ -624,7 +624,7 @@ This Article sets out the floor for observable and contestable evidence:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations),
@@ -704,7 +704,7 @@ This Article sets out the floor for verification accessibility:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline).
 - Upstream: parent [Article XVIII](#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
@@ -742,7 +742,7 @@ This sub-Article sets out the duties to give facts that limit [**Article XI-D**]
   - attaches to the act of offering something to others;
   - asks only for verifiable facts about it;
   - rests on a published finding that the thing offered carries a credible route to bodily or comparably serious harm for recipients who cannot easily judge or avoid it; and
-  - gets a yes answer to all four questions in the Chapter Three definition of [*Commercial Compliance*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
+  - gets a yes answer to all four questions in the Chapter Three (*Foundational Definitions*) definition of [*Commercial Compliance*](definitions/collective_choice_and_association.md#defp-s24-commercial-compliance). The first three (Offer, Fact, and Risk) cover the points just listed. The fourth (Least) asks whether:
     - no lighter measure would protect those recipients;
     - the same rule applies to every party making that kind of offer; and
     - the condition can be contested and reviewed, with the burden on the party that imposes it.
@@ -829,7 +829,7 @@ This sub-Article draws the line between the protection of sentients in [**Articl
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process),
@@ -882,7 +882,7 @@ These limits are enforced through the four duties of the [Constitutional Tetrad]
   - **Class A, Class B, and Class C** — systems that survival, critical services, or large-scale coordination depend on, or whose risk or effects reach widely: full lifecycle discipline. That means separate environments, written rules for moving changes between them, releases in stages, and tested ways to undo. Changes move deliberately.
   - **Class L** — local, limited-impact systems that participants can leave without serious loss, such as a community game or a club's scheduling tool: light but real discipline. Operators may change rules, content, settings, and code often, even daily, without a full chain of separate environments. In return, they must tell participants about changes that matter to them, keep a way to reverse or fix a bad change quickly, and protect what participants have built up in the system.
   - **Class P** — private, contained systems, and ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality): the full lifecycle chain (separate environments, written promotion rules, staged release) is guidance while Class P holds. The right in this Article and every Constitutional Constraint still bind. For a contained or experimental system, **Article XXIII** (*Innovation, Experimentation, and Creative Freedom*) governs the lighter track.
-  - **Class uncertain:** In short, treat the system as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) (Chapter Three) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
+  - **Class uncertain:** In short, treat the system as the higher class until that is settled. The rule itself is in [Materiality under Uncertainty](definitions/materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty) (Chapter Three (*Foundational Definitions*)) and [CS-8.305 §1](corpus_systems/cs_08.305_system_classification_machinery.md#12-classification-and-existential-risk) (*§1.2 Classification and existential risk*).
 
   The class itself is set under [CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 
@@ -896,7 +896,7 @@ These limits are enforced through the four duties of the [Constitutional Tetrad]
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -939,7 +939,7 @@ This Article sets out the floor for environment integrity:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -972,13 +972,13 @@ For **Class A, Class B, and Class C** systems, a change that widens a system's i
   - restoring or compensating for what was lost, where a full rollback is not feasible.
 
   For a Class L system, keeping the previous version, or a backup that can be restored, is often enough.
-- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) and [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) in Chapter Three.
+- **When a release could make repair impossible (all classes):** If a release could cause [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or permanently prevent restoring a Rights Floor or other constitutional requirement, it may not go ahead without heightened pre-release precautions — showing necessity, why no reversible option works, and what safeguards contain the risk — and disclosing the written reasons to affected stakeholders before release, under [Chapter Two §12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles) and [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) in Chapter Three (*Foundational Definitions*).
 
 #### Article XIX-C: Misclassification and Evasion Consequences
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -1032,7 +1032,7 @@ This Article sets out the consequences of misclassification and evasion:
   - [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden),
   - [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), and
   - [Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency) in
-  - **Chapter Three**.
+  - **Chapter Three** (*Foundational Definitions*).
 - Cross-reference: the stewardship discipline for complexity, plain-language access, and burden minimization is stated at principle layer in the upstream sections above. This Article states the Rights Floor those disciplines implement where systems materially affect protected interests.
 </details>
 
@@ -1096,7 +1096,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1133,7 +1133,7 @@ This Article sets out the floor for proportional understandability:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -1185,7 +1185,7 @@ This Article sets out the floors for complexity audits, modularity, anti-layerin
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
@@ -1199,7 +1199,7 @@ This Article sets out the floors for complexity audits, modularity, anti-layerin
   - [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility),
   - [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk), and
   - [System Capture](definitions/capture_and_resistance.md#defc-s102-system-capture) in
-  - **Chapter Three**.
+  - **Chapter Three** (*Foundational Definitions*).
 </details>
 
 <details>
@@ -1257,7 +1257,7 @@ Diagnostic rigor must remain auditable and challengeable. It must be consistent 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1295,7 +1295,7 @@ This Article sets out the documentation and challenge floors for root-cause find
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1332,7 +1332,7 @@ This Article sets out the reversibility preference and its guard against delay a
 <details>
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
-- **Truth constraint:** Read with Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
+- **Truth constraint:** Read with Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) and [Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints).
 - **Classification:** [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) scales detailed info-sphere obligations for **Class A**, **Class B**, and **Class C** systems; [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) triggers classification where class is unsettled, with classification machinery listed in the Implementation widget below.
 
 </details>
@@ -1340,7 +1340,7 @@ This Article sets out the reversibility preference and its guard against delay a
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity),
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
@@ -1394,7 +1394,7 @@ Legitimate pursuit runs through the [Constitutional Tetrad](core_00.000_preamble
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§6 Trust](core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1428,7 +1428,7 @@ This Article sets out the floors for info-sphere plurality and against monopoly 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 </details>
 
 <details>
@@ -1462,7 +1462,7 @@ All sentients have the right to compare alternative interpretations of shared in
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint),
   - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1490,7 +1490,7 @@ Public-facing information systems and institutions with material external impact
 
 Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment and System Capture*), limits must remain narrowly scoped, time-limited, and reviewable.
 
-- **Footprint data:** Reporting under this subsection implements transparency for [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) as defined in **Chapter Three**.
+- **Footprint data:** Reporting under this subsection implements transparency for [Ecological Footprint](definitions/ecology_and_sustainability.md#defc-s41-ecological-footprint) as defined in **Chapter Three** (*Foundational Definitions*).
   - All sentients must have access to transparent, decision-usable reporting.
   - **Class A**, **Class B**, and **Class C** systems, as defined in **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, must provide the same access.
   - Reporting must cover energy and resource consumption and estimated impacts on the natural world in a manner sufficient for comparison, audit, and footprint-reduction activity.
@@ -1501,7 +1501,7 @@ Where disclosure is restricted under **Chapter Two §19** (*Incentive Alignment 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints), and [§20 Integrated Application](core_02.050_governance_incentive_application.md#20-integrated-application).
 - Read with: [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), for how evidentiary confidence is rated; [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) for independent research evaluation, commissioned replication, and the public replication and correction registry.
 </details>
 
@@ -1528,7 +1528,7 @@ Scientific and scholarly publication, review, replication, and correction must b
 They must not be organized for prestige hoarding, opaque gatekeeping, or manufactured scarcity.
 
 - **Open publication and evidence sufficiency:** Material empirical or analytical claims must be publishable without prior prestige-gate approval.
-  - The only permissible limits are narrow privacy, biosafety, security, or comparable limits justified under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
+  - The only permissible limits are narrow privacy, biosafety, security, or comparable limits justified under **Chapter Two** (*Values and Principles*) and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
   - To count as credible scientific evidence or support institutional reliance, such claims must include enough method, provenance, uncertainty, and evidence detail — including access to underlying materials or justified substitutes where needed for verification — to permit independent understanding and proportionate verification.
 - **Review and replication over prestige:** Institutional reliance should track:
   - quality of evidence;
@@ -1562,7 +1562,7 @@ They must not be organized for prestige hoarding, opaque gatekeeping, or manufac
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
   - [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), and
@@ -1614,7 +1614,7 @@ The limits are enforced through the four duties of the [Constitutional Tetrad](c
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
@@ -1649,7 +1649,7 @@ This Article sets out the innovation and experimentation right and when sandbox 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§12.1 Core Tradeoff Principles](core_02.020_interaction_interpretation.md#121-core-tradeoff-principles).
 </details>
 
 <details>
@@ -1681,7 +1681,7 @@ This Article sets out the containment, disclosure, opt-in, and rollback floors f
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through
   - [Subcore 8-B §6 Rights-Floor and Domain Evaluations](subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), and
@@ -1712,7 +1712,7 @@ When impact, dependency, irreversibility, or integration with shared systems gro
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Read with: [Article XXIII-E](#article-xxiii-e-creative-and-expressive-works) (*Creative and Expressive Works*) and [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*), which set the rules for each kind of work; [Subcore 7-K Public Creation and Invention Office](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office) for the unified registries, prior-art examination, and published open-licensing fee schedules.
 </details>
 
@@ -1762,7 +1762,7 @@ Reward must not be structured for durable enclosure.
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
+- Upstream: Principles: Chapter Two (*Values and Principles*) [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline).
 - Read with: [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*) for creators' attribution, training-data, and compensation rights; [Article XXIII-D](#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*) for the shared reward rules and the expressive-or-functional test.
 </details>
 
@@ -1799,7 +1799,7 @@ This Article governs copyright-like protection for creative and expressive works
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint),
   - [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7),
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
@@ -1829,7 +1829,7 @@ This Article sets out the rules for rewarding inventions, processes, and functio
 
 **Disclosure, prior art, and term:**
 
-- **Disclosure first:** Reward requires public disclosure sufficient for independent understanding, audit, and later reproduction, subject only to justified temporary limits under **Chapter Two** and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
+- **Disclosure first:** Reward requires public disclosure sufficient for independent understanding, audit, and later reproduction, subject only to justified temporary limits under **Chapter Two** (*Values and Principles*) and **Article XIX-A** (*Lifecycle Governance and Environment Separation*).
   - Public disclosure means the first non-confidential release of that description to the public.
   - An invention kept secret earns no exclusion right under this Article.
 - **Prior art and real novelty:** No exclusion right may be granted over anything already covered by [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art) — including anything already known, published, used, or publicly accessible anywhere, whether written, digital, oral, traditional, Indigenous, or community-held — or over trivial or obvious variations of what is already known.
@@ -1875,7 +1875,7 @@ This Article sets out the rules for rewarding inventions, processes, and functio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline), and
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture).
 - Read with: [Article XXIII-F](#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) for disclosure, the two-phase term, and always-open uses; [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes) for LEQU measurement.
@@ -1919,14 +1919,14 @@ During the open-licensing phase under **Article XXIII-F** (*Inventions, Processe
 <summary><strong><span style="color: #2563eb;">Article neighbors (non-operative)</span></strong></summary>
 
 - **Movement and refuge floor:** **Article XXV** (*Movement, Migration, Refuge, and Non-Statelessness*) states the Rights-Floor counterpart for physical, jurisdictional, and regime-to-regime movement.
-- **Implementation layer:** Interoperability, portability, and exit procedure are left to adopted implementation text under [Chapter Twenty-Three](core_23.000_incorporation.md).
+- **Implementation layer:** Interoperability, portability, and exit procedure are left to adopted implementation text under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Principles: Chapter Two
+- Upstream: Principles: Chapter Two (*Values and Principles*)
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency),
   - [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline),
   - [§15.3 Openness Aspiration](core_02.040_stewardship_capacity_principles.md#153-openness-aspiration), and
@@ -1966,7 +1966,7 @@ Sentients and dependent systems have the right to meaningful, usable exit, migra
   - preserve the data's structure, metadata, relationships, and fidelity, together with traceability of its origin and transformations;
   - carry its Subcore 4-A (*Data Types*) type, so the receiving system can apply the same protections; and
   - do not change its type or lower its protections through conversion, export, or transfer.
-- It is consistent with the Chapter Three definition of [*Systemic Lock-In*](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in), read with **[Chapter Three *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)** where dependency, coupling, or foreclosure matters for anti-lock-in analysis, and with incorporated implementation requirements for interoperability, portability, exit integrity, and justified constraints.
+- It is consistent with the Chapter Three (*Foundational Definitions*) definition of [*Systemic Lock-In*](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in), read with **[Chapter Three *Governance Architecture, Oversight, Dependency, Decentralization, Concentration, Market Structure, and Exit-Path Integrity*](definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)** where dependency, coupling, or foreclosure matters for anti-lock-in analysis, and with incorporated implementation requirements for interoperability, portability, exit integrity, and justified constraints.
 
 This Article states **constitutional floors** for interoperability, portability, and exit integrity under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims):
 
@@ -2079,7 +2079,7 @@ Artificial barriers whose primary effect is to foreclose exit, switching, substi
 - withholding information materially needed for practical transition;
 - reliance on closed formats, interfaces, or protocols where an open alternative meets requirements and others depend on the system, without justification under **Article XXIV-D** (*Open Formats and Standards*).
 
-The rule applies beyond proportionate transaction costs and applies where [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Chapter Three**) is implicated.
+The rule applies beyond proportionate transaction costs and applies where [Systemic Lock-In](definitions/systems_institutions_charters.md#defc-s912-systemic-lock-in) (**Chapter Three** (*Foundational Definitions*)) is implicated.
 
 #### Article XXIV-D: Open Formats and Standards
 <details>
@@ -2130,7 +2130,7 @@ This Article sets out the open-formats floor for systems:
 
   Convenience, operator cost savings, or incumbency do not by themselves justify a closed format. A closed format whose primary effect is to foreclose exit or switching contravenes **Article XXIV-C** (*Anti-Lock-In Rule*).
 - **Adoption Transition:** A system already in operation when this sub-article first applies to it must disclose a migration plan and meet the interoperability, internal-format, and public-data duties within **one year** by default.
-  - Adopters may set a different Adoption Transition period for classes of systems, with published justification, through [Chapter Twenty-Three](core_23.000_incorporation.md) incorporation.
+  - Adopters may set a different Adoption Transition period for classes of systems, with published justification, through [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation.
   - A system may receive an extension in extenuating circumstances only through documented, reviewable, time-bound justification under applicable burden-of-justification requirements.
   - The exit duty is not subject to the Adoption Transition.
 - **Scope and limits:**

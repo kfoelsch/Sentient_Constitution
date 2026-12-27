@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **living conditions and belonging**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **living conditions and belonging**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -115,7 +115,7 @@ This file is the constitutional owner of definitions on **living conditions and 
 - Interaction pointers:
   - [Article XXV-B](../core_04.040_rights_part_e.md#article-xxv-b-refuge-from-non-compliance) (*Refuge from Non-Compliance*);
   - [Article XXV-C](../core_04.040_rights_part_e.md#article-xxv-c-non-statelessness) (*Non-Statelessness*); and
-  - [Chapter Twenty-Three](../core_23.000_incorporation.md) (23.000) (*adopter-jurisdiction discipline and Chapter Twenty non-regression*).
+  - [Chapter Twenty-Three](../core_23.000_incorporation.md) (23.000) (*adopter-jurisdiction discipline and Chapter Twenty (Non-Regression) non-regression*).
 - Cluster component: [Bodily-Maintenance Access, Occupancy Continuity, Environmental Preconditions, Cultural Continuity, and Anti-Displacement Floor](living_conditions_and_belonging.md#defc-s7-survival-floor-continuity-bodily-maintenance-occupancy-and-environment) where community continuity is materially tied to place, ecosystem, occupancy continuity, bodily-maintenance access, or participation capacity. (Safe Conditions and Rest now in Section 3.5 Labor and Economic Floor cluster.)
 - Cluster component: [the dependent cluster *Indigenous Continuity, Language Culture and Heritage, Natural Systems Standing, and Intergenerational Responsibility*](living_conditions_and_belonging.md#defc-s1-community-anchored-continuity-indigenous-language-culture-and-heritage) (*joint invocation across indigenous continuity, language / culture / heritage, natural-systems standing, and intergenerational responsibility*).
 - Read with:
@@ -148,7 +148,7 @@ This file is the constitutional owner of definitions on **living conditions and 
       - substrate-agnostic under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); and
       - capability-functional — triggered by material implication of community continuity, not by a category label.
 
-      Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Three](../core_23.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
+      Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
     - **Rule:** Protect community continuity where a durable historical connection to territory, ecosystem, or comparable substrate-context is materially implicated.
     - **Not a defense:** A connection without a material continuity stake does not alone establish this floor.
   - **Out of scope:**
@@ -171,14 +171,14 @@ This file is the constitutional owner of definitions on **living conditions and 
     - Route territorial-continuity questions:
       - to **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
       - where adopter-jurisdiction determinations of historical territorial claims are at stake, also to [Chapter Twenty-Three](../core_23.000_incorporation.md) §2 (*Custody, Editions, and Operative Effect*), §3 (*Safeguards*), and §4 (*Adoption Framing and Scope of Authority*), without this entry making the adjudication.
-    - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty non-regression](../core_20.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
+    - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty (*Non-Regression*) non-regression](../core_20.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
     - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) applies where community-continuity transmission across generations is materially implicated.
     - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
 <a id="indigenous-continuity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** either condition applies
     - narrowings, displacements, exclusions contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion), or category-label exclusions that defeat community-level continuity without satisfying **Article VI-C** (*Nondiscrimination*) [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) tests
-    - using this entry or [Chapter Twenty-Three](../core_23.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents
+    - using this entry or [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md) incorporation to cut land, consultation, or free, prior, and informed consent duties the adopter already bears under its own law or binding documents
   - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor ([Chapter Twenty non-regression](../core_20.000_non_regression.md); [Chapter Twenty-Three §4 Safeguards](../core_23.000_incorporation.md#4-safeguards) safeguards and [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) clearly adopted baseline with the [Fullest Protective Effect](interpretation_and_compliance.md#defi-i8-fullest-protective-effect));
   - **Tertiary failure:** misreading the boundary of this entry, including:
     - category-label framings substituting for capability-functional evaluation; and
@@ -218,7 +218,7 @@ This file is the constitutional owner of definitions on **living conditions and 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor concept recognizing cultural-identity characteristics as protected-characteristic specializations under the Chapter Four nondiscrimination discipline, covering:
+    - **Covers:** The Rights-Floor concept recognizing cultural-identity characteristics as protected-characteristic specializations under the Chapter Four (*Foundational Rights*) nondiscrimination discipline, covering:
       - language;
       - cultural affiliation;
       - heritage;
@@ -231,7 +231,7 @@ This file is the constitutional owner of definitions on **living conditions and 
       - heritage transmission across generations;
       - participation in the shared systems that sustain cultural and heritage continuity; and
       - communication modalities that function as language-equivalents under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
-    - **Rule:** Apply the Chapter Four nondiscrimination discipline to the cultural-identity characteristics listed here.
+    - **Rule:** Apply the Chapter Four (*Foundational Rights*) nondiscrimination discipline to the cultural-identity characteristics listed here.
     - **Not a defense:** A general preference without a protected-characteristic stake does not establish this floor.
   - **Out of scope:**
     - the community-anchored [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity) floor (distinct entry); and
@@ -490,7 +490,7 @@ A particular adopter may refuse such instrumentally coerced inflows, without ext
 - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
 - [Feasibility](harm_and_proportionality.md#defa-i3-feasibility).
 
-How regimes recognize each other across borders — the forms, handoffs, and procedures — goes to adopted implementation text under [Chapter Twenty-Three](../core_23.000_incorporation.md) (typically [CI-15.210](../corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*)). Those procedures may spell out mechanics; they may not shrink this Rights Floor.
+How regimes recognize each other across borders — the forms, handoffs, and procedures — goes to adopted implementation text under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md) (typically [CI-15.210](../corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*)). Those procedures may spell out mechanics; they may not shrink this Rights Floor.
 
 **Topic group members.** This group comprises:
 - [Movement and Relocation](living_conditions_and_belonging.md#defp-s51-movement-and-relocation) — right to move within and between jurisdictions, and to relocate when staying would impair rights.
@@ -614,12 +614,12 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
       - adjudicate their standing; and
       - provide [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) pathways.
     - **Rule:** No sentient may be left without a regime recognizing the required protection.
-      - **Structural discontinuity:** The following do not extinguish a sentient's Chapter Four protection:
+      - **Structural discontinuity:** The following do not extinguish a sentient's Chapter Four (*Foundational Rights*) protection:
         - parent-system collapse;
         - adopter withdrawal;
         - federation exit; or
         - comparable structural discontinuity.
-    - **Not a defense:** Structural discontinuity does not extinguish Chapter Four protection.
+    - **Not a defense:** Structural discontinuity does not extinguish Chapter Four (*Foundational Rights*) protection.
   - **Boundary — recognition duty ladder:**
     - **First in line:** The regime that originated, expelled, collapsed, withdrew, or exited keeps primary recognition duty if it still exists and can still recognize the sentient.
     - **Backup:** If that regime is gone, refuses, or leaves a recognition gap, shared or federation interim recognition must fill it — under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) — so the sentient never hits zero recognition.

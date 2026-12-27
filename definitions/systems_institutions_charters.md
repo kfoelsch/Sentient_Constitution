@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **systems institutions charters**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **systems institutions charters**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -56,7 +56,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The cited System entries are stated in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and the effect of a cited System's failure, withdrawal, or expiry in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three meaning only.
+  - The cited System entries are stated in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents), and the effect of a cited System's failure, withdrawal, or expiry in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="cited-system-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -90,11 +90,11 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 <br>
 
-*In plain terms: the **operator** of a System is the party that operates, stewards, or materially controls it and answers for it in its certification. Chapter Eight writes "operator or steward" for the role. It is narrower than an [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party), which is whoever does any activity.*
+*In plain terms: the **operator** of a System is the party that operates, stewards, or materially controls it and answers for it in its certification. Chapter Eight (System Alignment Certification) writes "operator or steward" for the role. It is narrower than an [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party), which is whoever does any activity.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The party that operates, stewards, or materially controls a [System](systems_institutions_charters.md#defc-s98-system) and answers for it in its certification. Where an Institution does so, the Institution is the operator of that System. In the Institution's own certification, Chapter Eleven reads the Institution's governing authority for operator where it applies Chapter Eight's denial and revocation rules.
+    - **Covers:** The party that operates, stewards, or materially controls a [System](systems_institutions_charters.md#defc-s98-system) and answers for it in its certification. Where an Institution does so, the Institution is the operator of that System. In the Institution's own certification, Chapter Eleven (*Contribution Consequences*) reads the Institution's governing authority for operator where it applies Chapter Eight's denial and revocation rules.
     - **Rule:** Identify the party operating, stewarding, or materially controlling the System and answering for it in certification.
     - **Not a defense:** A nominal title alone does not establish operational responsibility.
   - **Out of scope:**
@@ -104,7 +104,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - **Depends on:**
     - [System](systems_institutions_charters.md#defc-s98-system)
     - [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party)
-  - The operator's duties are stated in Chapter Eight; the reading rule for an Institution is stated in [Subcore 9-D §4.4 Denial and Revocation for an Institution](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution); this entry is the Chapter Three meaning only.
+  - The operator's duties are stated in Chapter Eight (*System Alignment Certification*); the reading rule for an Institution is stated in [Subcore 9-D §4.4 Denial and Revocation for an Institution](../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="operator-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -270,7 +270,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - the seat types and their boundaries, which are fixed in [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) and [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
     - an organization chart, staff directory, or list of titles that places no seat;
     - the standards for qualifying a steward, which the map records the results of but does not set; and
-    - a seat that constitutional routing assigns and the System Charter or Institutional Charter does not. In a system alignment certification, the forums that hold the verify-or-authorize seat are assigned under Chapter Eight and Chapter Fifteen, so the map does not choose them.
+    - a seat that constitutional routing assigns and the System Charter or Institutional Charter does not. In a system alignment certification, the forums that hold the verify-or-authorize seat are assigned under Chapter Eight (*System Alignment Certification*) and Chapter Fifteen (*Standards, Routing, and Forum Cases*), so the map does not choose them.
 <a id="charter-role-map-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility for use of authority.
@@ -320,13 +320,13 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality),
   - [Governance](governance_architecture.md#defa-s43-governance), and
   - [Material Control Line](governance_architecture.md#defa-s48-material-control-line).
-- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both. It adds no duty, no class, and no gate. Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry.
+- Distinguish: a Chartered Party is not a third kind of thing beside Systems and Institutions. It is a System or an Institution named from the side of the System Charter or Institutional Charter it holds or must hold, so that one term covers both. It adds no duty, no class, and no formation gate. Whether a System Charter or Institutional Charter is required, and what it must state, are fixed in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000), and the class that triggers the duty is fixed under [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), not in this entry.
 
 </details>
 
 <br>
 
-*In plain terms: a **Chartered Party** is a system or an institution that has published a System Charter or Institutional Charter, or that Chapter Five requires to. Chapter Five uses the one term so it does not have to say "system or institution" every time. A Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published one is not a Chartered Party, and becomes one the day it publishes. Using the term does not add a duty. The duties come from the chapter and from the party's class.*
+*In plain terms: a **Chartered Party** is a system or an institution that has published a System Charter or Institutional Charter, or that Chapter Five (System and Institutional Charters) requires to. Chapter Five (System and Institutional Charters) uses the one term so it does not have to say "system or institution" every time. A Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published one is not a Chartered Party, and becomes one the day it publishes. Using the term does not add a duty. The duties come from the chapter and from the party's class.*
 
 - **What it is**
   - **In scope:**
@@ -517,7 +517,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
       - the **portfolio rationale**: why the Institution runs those particular Systems, how they serve its stated purpose and relate to one another, and which dependencies they share; and
       - a Charter Pointer to its current **integrity control map** under [Subcore 4-F §3.3 Integrity Control Map](../subcore_04.060_integrity_triggers_enforcement.md#33-integrity-control-map).
 
-      The Institutional Charter supports institutional creation under [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) by making the whole portfolio of operated scope reviewable without narrowing that floor. An Institutional Charter is required at Class L or higher and voluntary at Class P. The duty to publish one, its minimum contents, and its amendment and review rules are stated in [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters).
+      The Institutional Charter supports institutional creation under [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) by making the whole portfolio of operated scope reviewable without narrowing that floor. An Institutional Charter is required at Class L or higher and voluntary at Class P. The duty to publish one, its minimum contents, and its amendment and review rules are stated in [Chapter Five System and Institutional Charters](../core_05.000_charters.md#chapter-five-system-and-institutional-charters).
     - **Rule:** Publish and maintain the amendable scope document for an Institution meeting the portfolio conditions listed here.
     - **Not a defense:** A System Charter does not replace a required Institutional Charter.
   - **Out of scope:**
@@ -563,7 +563,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Timely Resolution](accountability_and_redress.md#defa-s123-timely-resolution),
   - [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action), and
   - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification).
-- Distinguish: [Due Process](accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Fifteen is a routing act, not a Process in this sense.
+- Distinguish: [Due Process](accountability_and_redress.md#defa-s18-due-process) and [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) are standards a process must meet; they do not define what a process is. A forum-to-forum transfer under Chapter Fifteen (*Standards, Routing, and Forum Cases*) is a routing act, not a Process in this sense.
 
 </details>
 
@@ -730,7 +730,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
 - Constitutional frame: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **oversight**, **accountability**, and **timeliness**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims); scales with [material stake](../core_00.000_preamble.md#material-stake).
 - Downstream:
   - [Chapter Five](../core_05.000_charters.md#chapter-five-system-and-institutional-charters) (5.000) (*when a System Charter is required, what it states, and how it changes*);
-  - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System and Institutional Certification Record scope and reopening*);
+  - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System and Institutional Certification Record scope and reopening*);
   - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*the System Charter names or points to the record-opening authority and record custodian for Standing Records concerning its chartered scope*);
   - **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*); institutional publication of binding-governance and weighting rules under
   - **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) /

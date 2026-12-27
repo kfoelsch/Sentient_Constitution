@@ -42,13 +42,13 @@
 
 <br>
 
-Chapter Eighteen is the constitutional owner of **how [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
+Chapter Eighteen (*Enforcement*) is the constitutional owner of **how [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) are carried out**: who may do it, within what time, and the safeguards that keep them from being avoided or delayed.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: earlier chapters decide what happened and what follows, and the forum chapter says who rules on disputes. This chapter is about what comes next: making sure every binding order is carried out, on time, by someone, and that it cannot be dodged.*
 
-**Purpose:** Chapter Eighteen states how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
+**Purpose:** Chapter Eighteen (*Enforcement*) states how the [binding orders](definitions/accountability_and_redress.md#defa-s14-binding-order) of the standing pipeline, forum review, and certification processes are carried out, so that a binding order counts only when it is actually delivered.
 
 **Role:** Where this chapter sits:
 
@@ -112,11 +112,11 @@ This section says which [binding orders](definitions/accountability_and_redress.
 
 - **What counts as a binding order:** a [binding order](definitions/accountability_and_redress.md#defa-s14-binding-order) is any of the following that requires someone to act or to stop acting:
   - **Standing and violation directives:**
-    - a final standing effect ([Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect));
-    - a remedy or correction order ([Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction)); and
-    - a standing lock or special lock ([Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement)).
+    - [Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect): a final standing effect;
+    - [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction): a remedy or correction order; and
+    - [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement): a standing lock or special lock.
   - **Forum and certification directives:**
-    - a forum order, including an interim or emergency measure ([Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden)); and
+    - [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden): a forum order, including an interim or emergency measure; and
     - a certification outcome that requires a system or institution to act.
 - **From when:** an interim or emergency measure binds when it is issued. Any other binding order binds from the date it states, or, where it states none, from the date it becomes final.
 - **Review does not pause it:** a pending challenge, appeal, or secondary review does not suspend a binding order unless the forum hearing it orders a [Freeze](definitions/accountability_and_redress.md#defa-s112-freeze), with stated reasons and a defined lifting condition (bounded by [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) anti-delay limits).
@@ -178,7 +178,7 @@ This section says which clocks apply to carrying a binding order out and what fo
 - **The clocks:** remedy commencement, correction milestones, lock review, and reassessment follow [Chapter Thirteen §5.5 Timely Implementation](core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation), the tier windows of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline), and **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*). This chapter adds no clock table.
 - **A missed time limit is non-performance:** any sentient affected by the binding order, or the body that verifies it, may bring the missed limit to the forum that issued the order. The forum may:
   - order completion by a new date;
-  - order another enforcement body to carry the binding order out, at the cost of the actor bound by it where that actor can lawfully bear it ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)); and
+  - [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding): order another enforcement body to carry the binding order out, at the cost of the actor bound by it where that actor can lawfully bear it; and
   - issue a verified violation finding directly on the non-performance (after notice and a fair chance to respond, where the forum has jurisdiction) or refer the failure to a forum with jurisdiction — and, where an authority refuses or suppresses enforcement, refer it under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
 - **Not carried by the sentient harmed:** delay in carrying a binding order out is never counted against the sentient it protects, and does not shorten any window that sentient has.
 
@@ -187,16 +187,25 @@ This section says which clocks apply to carrying a binding order out and what fo
 
 *In plain terms: you cannot escape a binding order by refusing, stalling, going broke, moving, or changing your name. The rules that stop this already exist; this section gathers them.*
 
-This section gathers the rules that stop a binding order from being refused, stalled, or escaped.
+This section gathers the rules that stop a binding order from being refused, stalled, or escaped under the two subsections below.
 
-- **Refusal and stalling:**
-  - **Non-performance by anyone:** refusing or stalling a binding order is non-performance under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines), whoever does it — including the institution meant to carry the order out.
-  - **Official refusal or suppression:** where an enforcement, oversight, or referral authority refuses or stalls knowingly, recklessly, corruptly, selectively, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
-- **Evasion and capacity:**
-  - **Cost and insolvency:** expense, insolvency, restructuring, or asset transfer does not by itself defeat a verified obligation, and successors inherit proportionate duties ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)).
-  - **Borders:** obligations stay actionable across boundaries wherever applicable law permits ([Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)).
-  - **Change of form or identity:** forums look through formal structure to functional control ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)), read with [Chapter Twenty §5 Anti-Evasion Clause](core_20.000_non_regression.md#5-anti-evasion-clause), which this chapter does not narrow.
-  - **No evasion by underfunding:** an adopter may not dodge binding orders by starving enforcement or remedy systems of staffing or funding — it must keep durable delivery capacity, including remedy parity so repair is never starved while locks grow ([Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)).
+<a id="61-refusal-and-stalling"></a>
+#### 6.1 Refusal and Stalling
+
+Refusal or stalling triggers non-performance and misconduct routes:
+
+- **Non-performance by anyone:** refusing or stalling a binding order is non-performance under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines), whoever does it — including the institution meant to carry the order out.
+- **Official refusal or suppression:** where an enforcement, oversight, or referral authority refuses or stalls knowingly, recklessly, corruptly, selectively, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct).
+
+<a id="62-evasion-and-capacity"></a>
+#### 6.2 Evasion and Capacity
+
+Structural, geographic, or funding workarounds do not defeat a binding order:
+
+- **Cost and insolvency** ([Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding)): expense, insolvency, restructuring, or asset transfer does not by itself defeat a verified obligation, and successors inherit proportionate duties.
+- **Borders** ([Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)): obligations stay actionable across boundaries wherever applicable law permits.
+- **Change of form or identity:** forums look through formal structure to functional control ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)), read with [Chapter Twenty §5 Anti-Evasion Clause](core_20.000_non_regression.md#5-anti-evasion-clause), which this chapter does not narrow.
+- **No evasion by underfunding** ([Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability)): an adopter may not dodge binding orders by starving enforcement or remedy systems of staffing or funding — it must keep durable delivery capacity, including remedy parity so repair is never starved while locks grow.
 
 <a id="7-delivered-as-found-and-no-further"></a>
 ### 7. Delivered as Found, and No Further
@@ -212,31 +221,46 @@ This section sets the limits on carrying a binding order out.
 - <a id="mal-enforcement"></a>**Mal-enforcement can be challenged:**
   - **What counts:** carrying a binding order out further, longer, or more harshly than it requires, or outside the limits this chapter and [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) set on how it is carried out, is mal-enforcement.
   - **Challenge and remedy:** the bound actor, or any sentient affected, may challenge mal-enforcement before the forum that issued the binding order; mal-enforcement found on that challenge is remedied under [Chapter Twelve §3.1 Remedy and Correction](core_12.000_violation_consequences.md#31-remedy-and-correction) on the same terms as any other harm.
-- **The binding order ends when it ends:** when a binding order is complete, or a lock ends or is lifted, carrying it out stops at once, and the Forum Case Record says so ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)).
+- **The binding order ends when it ends** ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)): when a binding order is complete, or a lock ends or is lifted, carrying it out stops at once, and the Forum Case Record says so.
 
 <a id="8-routing-to-special-enforcement"></a>
 ### 8. Routing to Special Enforcement
 
 *In plain terms: freezing or seizing money or property, anything that could turn violent, domestic violence or coercive-control disputes, and fixing the root causes of enforcement failure need rules of their own. They sit in Subcores 18-A through 19-E. This section says which matters go there.*
 
-This section says which steps go to special enforcement under [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) and the domestic-violence and survivor-safeguard subcores.
+This section says which steps go to special enforcement under [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) and the domestic-violence and survivor-safeguard subcores, under the three subsections below.
 
-- **What special enforcement covers:**
-  - freezing, seizing, taking, or recovering money, funds, or other assets;
-  - any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable;
-  - protective separation, coercive-control, and survivor-safeguard steps in domestic violence or intimate-power disputes; and
-  - evaluating the root causes of enforcement failure, so that they can be removed rather than repeated.
-- **Routing:**
-  - A step that carrying out a binding order requires is routed to special enforcement when it involves money or assets, or force, as listed above. The rest of the binding order stays under this chapter.
-  - Where the same kind of binding order keeps missing its time limits, or refusals or stalling recur at the same body or across the same class of systems or institutions, the forum that sees the pattern refers it for root-cause evaluation. Individual cases continue under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines) meanwhile.
-  - Where it is unclear whether a step belongs to special enforcement, it is treated as belonging there.
-  - A routed step starts from an [Enforcement Record](subcore_18.010_special_enforcement.md#enforcement-record) that the issuing forum issues under [Subcore 18-A §3.1 Whether to Act](subcore_18.010_special_enforcement.md#31-whether-to-act).
-- **Both apply:** special-enforcement rules add to sections 3 to 7 and never lower them.
-- **Special-enforcement rules:**
-  - **Shared floors:** a step routed to [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) is taken under its [§3 Shared Floors](subcore_18.010_special_enforcement.md#3-shared-floors) and the section for its kind of step;
-  - **Detailed procedures:** full procedures for asset seizure, potential violence and force, and root-cause evaluation live in [Subcore 18-B — Special Enforcement Procedure](subcore_18.020_special_enforcement_procedure.md#subcore-18-b-special-enforcement-procedure); and
-  - **Domestic violence, coercive control, and survivor safeguards:** binding orders involving domestic violence, coercive control, or sentients at risk of violence also follow [Subcore 18-C — Domestic Violence and Coercive Control](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control) and [Subcore 18-D — Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
-  - **Safe participation and contact:** apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) across these procedures, including when protection is requested before a binding order.
+<a id="81-what-special-enforcement-covers"></a>
+#### 8.1 What Special Enforcement Covers
+
+Special enforcement covers these steps:
+
+- freezing, seizing, taking, or recovering money, funds, or other assets;
+- any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable;
+- protective separation, coercive-control, and survivor-safeguard steps in domestic violence or intimate-power disputes; and
+- evaluating the root causes of enforcement failure, so that they can be removed rather than repeated.
+
+<a id="82-routing"></a>
+#### 8.2 Routing
+
+Steps route to special enforcement on these terms:
+
+- A step that carrying out a binding order requires is routed to special enforcement when it involves money or assets, or force, as listed above. The rest of the binding order stays under this chapter.
+- Where the same kind of binding order keeps missing its time limits, or refusals or stalling recur at the same body or across the same class of systems or institutions, the forum that sees the pattern refers it for root-cause evaluation. Individual cases continue under [§5 Time Limits and Missed Deadlines](#5-time-limits-and-missed-deadlines) meanwhile.
+- Where it is unclear whether a step belongs to special enforcement, it is treated as belonging there.
+- A routed step starts from an [Enforcement Record](subcore_18.010_special_enforcement.md#enforcement-record) that the issuing forum issues under [Subcore 18-A §3.1 Whether to Act](subcore_18.010_special_enforcement.md#31-whether-to-act).
+
+**Both apply:** special-enforcement rules add to sections 3 to 7 and never lower them.
+
+<a id="83-special-enforcement-rules"></a>
+#### 8.3 Special-Enforcement Rules
+
+Routed steps follow these subcores:
+
+- **Shared floors:** a step routed to [Subcore 18-A — Special Enforcement](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement) is taken under its [§3 Shared Floors](subcore_18.010_special_enforcement.md#3-shared-floors) and the section for its kind of step;
+- **Detailed procedures:** full procedures for asset seizure, potential violence and force, and root-cause evaluation live in [Subcore 18-B — Special Enforcement Procedure](subcore_18.020_special_enforcement_procedure.md#subcore-18-b-special-enforcement-procedure);
+- **Domestic violence, coercive control, and survivor safeguards:** binding orders involving domestic violence, coercive control, or sentients at risk of violence also follow [Subcore 18-C — Domestic Violence and Coercive Control](subcore_18.030_domestic_violence_and_coercive_control.md#subcore-18-c-domestic-violence-and-coercive-control) and [Subcore 18-D — Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors); and
+- **Safe participation and contact:** apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) across these procedures, including when protection is requested before a binding order.
 
 <a id="9-statistical-process-control-in-enforcement"></a>
 ### 9. Statistical Process Control in Enforcement
@@ -252,32 +276,45 @@ This section says which steps go to special enforcement under [Subcore 18-A — 
 
 *In plain terms: every body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.*
 
-Every body named to carry out binding orders under §4 (*Who Carries Out Binding Orders*) applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+Every body named to carry out binding orders under §4 (*Who Carries Out Binding Orders*) applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+Each body watches at least these processes:
 
 - **Completion:** time from a binding order taking effect to its completion, against the clocks of §5 (*Time Limits and Missed Deadlines*), and orders not carried out;
 - **Delivered as found:** steps that went beyond the order under §7 (*Delivered as Found, and No Further*), and steps taken against the wrong party or asset; and
 - **Harm:** injuries, damage, and complaints per step taken, by kind of step.
 
-**Special enforcement adds:**
+<a id="92-special-enforcement-and-protection-services"></a>
+#### 9.2 Special Enforcement and Protection Services
 
-- **Procedure:** [Subcore 18-B §5.1 Statistical Process Control](subcore_18.020_special_enforcement_procedure.md#51-statistical-process-control);
-- **Special Enforcement Office:** [Subcore 18-A §3.5.3 Statistical Process Control and Independent Checks](subcore_18.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
-- **Domestic Enforcement Office:** [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction).
+Additional monitoring rules apply to specialized enforcement and protection services:
 
-**Protection for those at risk of violence adds:**
+- **Special enforcement adds:**
+  - **Procedure:** [Subcore 18-B §5.1 Statistical Process Control](subcore_18.020_special_enforcement_procedure.md#51-statistical-process-control);
+  - **Special Enforcement Office:** [Subcore 18-A §3.5.3 Statistical Process Control and Independent Checks](subcore_18.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
+  - **Domestic Enforcement Office:** [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction).
+- **Protection for those at risk of violence adds:**
+  - **Protection services:** [Subcore 18-D §6 Statistical Process Control in Protection Services](subcore_18.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services); and
+  - **Safe contact and data protection:** [Subcore 18-E §12 Statistical Process Control for Safe Contact and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection).
 
-- **Protection services:** [Subcore 18-D §6 Statistical Process Control in Protection Services](subcore_18.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services); and
-- **Safe contact and data protection:** [Subcore 18-E §12 Statistical Process Control for Safe Contact and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection).
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For enforcement, questions worth asking include why some kinds of steps lead to injury more often, and which approaches complete an order without force.
-
-**Security incidents:** each such body also watches these incidents, counting near misses beside incidents:
+Each such body also watches these incidents, counting near misses beside incidents:
 
 - **Orders:** steps taken on a forged, altered, or expired binding order;
 - **Systems and plans:** access to enforcement systems and records outside an assigned task, and plans for a step disclosed before it is taken; and
 - **Custody:** gaps in the custody of seized assets, frozen funds, and evidence, and amounts that do not reconcile.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For enforcement, questions worth asking include why some kinds of steps lead to injury more often, and which approaches complete an order without force.
 
 ---
 

@@ -41,10 +41,10 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
 - **What stays elsewhere:**
   - enacting environmental laws, land-use rules, emissions limits, and harm taxes belongs to assemblies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide);
   - adjudicating ecological disputes, violations, and ordered remediation belongs to [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums);
-  - publishing century-scale outlooks, basic research grants, and innovation prizes belongs to the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)); and
+  - [Subcore 7-C Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here): publishing century-scale outlooks, basic research grants, and innovation prizes belongs to the Public Stewardship Office; and
   - [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office): monitoring total environmental stress, watching present cross-domain risks, and issuing warnings.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - runs continuous ecological baseline monitoring and keeps a pre-approved, locally consulted restoration shelf (§4 *Ecological Monitoring and Restoration Shelf*);
@@ -93,7 +93,7 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability) and [Oversight](definitions/apex_oversight_leg.md#oversight), because ecological baselines and restoration outcomes are measured and audited in public;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity) and [Flourishing](core_00.000_preamble.md#flourishing), because living systems recover and sentients gain dignified work during slowdowns;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Chapter Four Articles:
@@ -115,7 +115,7 @@ Ecological restoration is a natural countercyclical partner to heavy public infr
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven independence rule, no official can raid its reserve in a boom or pressure it to soften ecological measurements, and no one with a financial stake in extractive industries or restoration contractors sits on its board.*
+*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, no official can raid its reserve in a boom or pressure it to soften ecological measurements, and no one with a financial stake in extractive industries or restoration contractors sits on its board.*
 
 The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
@@ -141,7 +141,7 @@ The Public Ecology Office is an Independent Body and meets [Chapter Seven §3 Wh
 
 The office prepares ecological evidence and restoration work across all phases of the economic cycle:
 
-- **Public ecological baseline register:** the office maintains an open register tracking water, soil, air, biodiversity, watershed health, invasive-species pressure, and ecosystem recovery capacity, feeding [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) disclosures, [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), and the long-term outlook of the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)).
+- **Public ecological baseline register** ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)): the office maintains an open register tracking water, soil, air, biodiversity, watershed health, invasive-species pressure, and ecosystem recovery capacity, feeding [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) disclosures, [Environment Forums](core_16.000_forum_families_escalation_timeliness_support.md#34-environment-forums), and the long-term outlook of the Public Stewardship Office.
 - **Pre-approved restoration shelf:** drawing on assembly-approved ecological priorities, the Long-Term Risk Register, and local consultation under §6 (*Ecological Integrity, Local Consultation, and Fair Work*), the office designs, permits, and pre-stages a shelf of high-value restoration projects (such as watershed and wetland rebuilding, native reforestation, wildfire-buffer clearing, invasive removal, soil remediation, and wildlife corridors) ready for rapid mobilization.
 - **Upfront maintenance lock-in:** no project may enter the restoration shelf unless its budget locks in multi-year follow-up care and ecological survival monitoring upfront, so restored ecosystems are never planted during a downturn and abandoned during a boom.
 
@@ -177,8 +177,8 @@ Three functions run continuously across every phase of the economic cycle and ar
 Beyond that steady ecological baseline, how fast the office launches large-scale restoration projects from its shelf follows a published, **graduated countercyclical formula** — speeding up when the economy slows and slowing down when it runs hot — applied automatically without political interference:
 
 - **Shared verified slack triggers:** the throttle uses the same verified economic-slack indicators (unemployment and underemployment, real median-income gap, and output gap) as [Subcore 7-P §5.2 Graduated Countercyclical Throttle](subcore_07.160_public_infrastructure_office.md#52-graduated-countercyclical-throttle):
-  - published by the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office));
-  - verified by the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)); and
+  - [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office): published by the Public Information Office;
+  - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office): verified by the Public Audit Office; and
   - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
 - **Boom restraint and downturn surge:** when labor markets are tight, the office focuses on the steady ecological baseline floor and banks surplus inflows into its reserve; as verified slack widens, it automatically releases shelf projects and ramps up rapid-training conservation work, weighting releases toward regions with deeper verified slack.
 - **No mid-project abandonment:** an economic recovery never cuts off an active restoration site or its locked-in multi-year upkeep; the throttle governs the rate of *new* surge launches.
@@ -235,7 +235,7 @@ The office works with other bodies in the two groups below.
 These bodies share its measurements and its restoration work:
 
 - **The Public Risk Office:** sends its field measurements to [Subcore 7-E §4.5 Environmental Stress](subcore_07.050_public_risk_office.md#45-environmental-stress), which adds up the stress from all sources and warns when it is too much. Neither office directs the other.
-- **The Public Stewardship Office:** shares ecological baseline data with [Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Subcore 7-C.
+- **The Public Stewardship Office:** shares ecological baseline data with [Subcore 7-C Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) and draws on its Long-Term Risk Register to prioritize restoration, while leaving century-scale outlooks, basic research grants, and innovation prizes with Subcore 7-C.
 - **The Public Infrastructure Office:** coordinates regional slack releases and shared natural-infrastructure projects (such as floodplains and green stormwater systems) with [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 - **The Public Contracting Office:** material restoration contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). Repeated and urgent work may use [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
 
@@ -244,8 +244,8 @@ These bodies share its measurements and its restoration work:
 These bodies set its measuring standards, check its results, and route its funds:
 
 - **The Public Standards Office:** draws on ecological-measurement protocols and the Chemical Safety and Ecological Fate Registry maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
-- **The Public Research Evaluation Office and Public Audit Office:** [Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
-- **The Public Tax Office:** [Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
+- **The Public Research Evaluation Office and Public Audit Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) reviews ecological-restoration outcome claims where contested, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies throttle triggers, harm-tax reserve inflows, and restoration survival audits.
+- **The Public Tax Office:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) routes the dedicated harm-tax reserve share and coordinates recession-pause borrowing headroom.
 
 <a id="8-records-audit-and-challenge"></a>
 ### 8. Records, Audit, and Challenge
@@ -292,23 +292,37 @@ For this office:
 
 *In plain terms: the office watches its own monitoring and response over time, so that gaps in watching nature, or slow responses, are found early.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Monitoring coverage:** gaps in ecological monitoring data, by place.
 - **Response time:** time from a threshold signal to protective action.
 - **Restoration results:** restored sites that hold, and those that fail, over time.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some restored sites hold and others fail, and which early signs come before an ecosystem collapses.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Fragile sites:** release of location data that would expose fragile sites to poaching or destruction, under §8 (*Records, Audit, and Challenge*);
 - **Monitoring data:** baseline register data and readings altered, and monitoring equipment tampered with, under §4 (*Ecological Monitoring and Restoration Shelf*); and
 - **Workers' data:** exposure of the personal data of restoration workers.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some restored sites hold and others fail, and which early signs come before an ecosystem collapses.
 
 ---
 

@@ -2,14 +2,14 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 10-F** — the standing-pipeline integration layer: purpose and role, the fixed Subcore 10-B and Subcore 10-D inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5). The consequences follow in three more files, read in order: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Eleven §3); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4); and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Thirteen §§3–5). Each chapter numbers its own sections, and §§1–2 of each give its purpose and why it exists. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) exclusively owns verified facts and Standing Records. [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) exclusively owns standing measurement and every Contribution Axis and Violation Axis slot. This file accepts those inputs as fixed and answers Question 3: what follows. [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) decides only whether a qualifying slot 7, 8, or 9 violation receives the matching anti-constitutional-misconduct designation (ACMD).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Subcore 10-F** — the standing-pipeline integration layer: purpose and role, the fixed Subcore 10-B and Subcore 10-D inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5). The consequences follow in three more files, read in order: [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Eleven §3); [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4); and [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Thirteen §§3–5). Each chapter numbers its own sections, and §§1–2 of each give its purpose and why it exists. [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) exclusively owns verified facts and Standing Records. [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) exclusively owns standing measurement and every Contribution Axis and Violation Axis slot. This file accepts those inputs as fixed and answers Question 3: what follows. [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) decides only whether a qualifying slot 7, 8, or 9 violation receives the matching anti-constitutional-misconduct designation (ACMD).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): chapter sequence</span></strong></summary>
 
-> Read the four files in order. **Subcore 10-F** (this file): purpose and role; immutable Subcore 10-B and Subcore 10-D inputs; integration record and decision order; descriptor integration and attachment normalization. **Chapter Eleven**: contribution consequences (recency and currentness, then competency bars and clearances). **Chapter Twelve**: violation consequences (remedy and correction; general standing locks, then voluntary public accountability expression where used and remedy parity; then lock design and enforcement: definition and attachment, proportionality and calibration, record visibility and escalation, special violation rules, special locks, and interim holds). **Chapter Thirteen**: final standing effect; restoration and reassessment; enforcement realism and remedy systems.
+> Read the four files in order. **Subcore 10-F** (this file): purpose and role; immutable Subcore 10-B and Subcore 10-D inputs; integration record and decision order; descriptor integration and attachment normalization. **Chapter Eleven** (*Contribution Consequences*): contribution consequences (recency and currentness, then competency bars and clearances). **Chapter Twelve** (*Violation Consequences*): violation consequences (remedy and correction; general standing locks, then voluntary public accountability expression where used and remedy parity; then lock design and enforcement: definition and attachment, proportionality and calibration, record visibility and escalation, special violation rules, special locks, and interim holds). **Chapter Thirteen** (*Final Standing Effect, Restoration, and Enforcement*): final standing effect; restoration and reassessment; enforcement realism and remedy systems.
 
 </details>
 
@@ -18,8 +18,8 @@
 
 - **Upstream and this file:**
   - Upstream:
-    - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*);
-    - [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; standing measurement and every slot*).
+    - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B) (*Question 1; verified Standing Records*);
+    - [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) (S10-D) (*Question 2; standing measurement and every slot*).
   - This file (Subcore 10-F): Question 3 purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization.
 - **Continues and downstream:**
   - Continues in: [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution consequences*); [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*remedy, correction, and locks*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*).
@@ -51,43 +51,43 @@ Subcore 10-F, read with Chapters Eleven to Thirteen, is the constitutional owner
 
 *In plain terms: once help and harm are verified, this file says what actually follows — remedy, locks, and real effects — without rewriting the facts or folding the two tracks into one score. This section says what this file is for, what it takes as fixed, what it leaves to other files, and where each step is found. The rules themselves are in the sections it points to.*
 
-**Purpose:** Subcore 10-F answers Question 3 of the standing pipeline: what follows from verified Standing Records. [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) establishes what happened (Question 1). [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures how good or bad it was (Question 2). This file takes both as fixed. It converts the verified Standing Records into consequences, applying the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
+**Purpose:** Subcore 10-F answers Question 3 of the standing pipeline: what follows from verified Standing Records. [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) establishes what happened (Question 1). [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measures how good or bad it was (Question 2). This file takes both as fixed. It converts the verified Standing Records into consequences, applying the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) and [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 
 A **[gated pathway](definitions/standing.md#defa35-gated-pathway)** is a specific role, privilege, or kind of access that a standing effect can open, limit, or close, such as voting on governance, holding authority in an institution, or serving in a forum. [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) lists the types.
 
 **Role:** Where this file sits:
 
-- [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) come first. This file takes their Standing Records and slots as fixed.
+- [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) come first. This file takes their Standing Records and slots as fixed.
 - Chapters Ten through Thirteen together own standing integration and standing effects:
   - this file opens the group. It fixes the Standing Records the group starts from ([§3 Chapter Ten Records Do Not Change](#3-chapter-ten-records-do-not-change)) and sets the eight-step order every decision follows ([§4.4 Processing Order](#44-processing-order));
-  - [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) holds the contribution consequences;
-  - [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) holds the violation consequences; and
-  - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) holds the final standing effect, restoration, and enforcement.
-- A qualifying Violation Axis slot 7–9 Standing Record goes to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), which decides only the anti-constitutional-misconduct designation (ACMD).
-  - Where a case looks like an attack family in [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), this file decides only whether the sentient is kept out of a gated pathway, based on the sentient's verified Standing Record. Chapter Fourteen separately decides the ACMD.
-- [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums supervise these decisions. A forum that verifies a pipeline error or material new facts may set a Standing Record aside or require it to be updated, corrected, or superseded ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
+  - [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) holds the contribution consequences;
+  - [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) holds the violation consequences; and
+  - [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) holds the final standing effect, restoration, and enforcement.
+- A qualifying Violation Axis slot 7–9 Standing Record goes to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), which decides only the anti-constitutional-misconduct designation (ACMD).
+  - Where a case looks like an attack family in [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), this file decides only whether the sentient is kept out of a gated pathway, based on the sentient's verified Standing Record. Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) separately decides the ACMD.
+- [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums supervise these decisions. A forum that verifies a pipeline error or material new facts may set a Standing Record aside or require it to be updated, corrected, or superseded ([§3.5 Changes Come Only through Chapter Ten Standing Assessment](#35-changes-come-only-through-chapter-ten)).
 
-**Scope:** This file works in this order, and [§4.4 Processing Order](#44-processing-order) sets the full sequence:
+**Subcore scope:** This file works in this order, and [§4.4 Processing Order](#44-processing-order) sets the full sequence:
 
 - **Inputs:**
-  - it starts from the verified Standing Records, unchanged ([§3 Chapter Ten Records Do Not Change](#3-chapter-ten-records-do-not-change));
-  - it normalizes shared descriptors and attachments without changing either slot ([§5 Descriptor Integration and Attachment Normalization](#5-descriptor-integration-and-attachment-normalization));
+  - [§3 Chapter Ten Records Do Not Change](#3-chapter-ten-records-do-not-change): it starts from the verified Standing Records, unchanged;
+  - [§5 Descriptor Integration and Attachment Normalization](#5-descriptor-integration-and-attachment-normalization): it normalizes shared descriptors and attachments without changing either slot;
 - **The two tracks:**
-  - it decides contribution consequences from the contribution Standing Record: currentness, then competency bars and clearances ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences));
+  - [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences): it decides contribution consequences from the contribution Standing Record: currentness, then competency bars and clearances;
   - it decides violation consequences from the violation Standing Record alone:
-    - remedy and correction ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention));
-    - then locks ([Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement)); and
-    - the two tracks do not wait for each other, and a lock controls: no contribution result opens a blocked gated pathway ([§4.4 Processing Order](#44-processing-order));
+    - [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention): remedy and correction;
+    - [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement): then locks; and
+    - [§4.4 Processing Order](#44-processing-order): the two tracks do not wait for each other, and a lock controls: no contribution result opens a blocked gated pathway;
 - **The outcome:**
-  - it states one final standing effect for each applicable gated pathway ([Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect)); and
-  - it sets restoration and reassessment and confirms that the result can be enforced ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems)).
+  - [Chapter Thirteen §3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect): it states one final standing effect for each applicable gated pathway; and
+  - [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems): it sets restoration and reassessment and confirms that the result can be enforced.
 
 This file does not:
 
-- reopen the facts, choose a slot to produce a desired consequence, recalculate LEQU impact, or combine the two axes into a net score ([§3.3 Facts and Measurements Stay Fixed](#33-facts-and-measurements-stay-fixed));
-- let verified contribution offset a verified harm, cancel a lock, or open a blocked gated pathway ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences));
+- [§3.3 Facts and Measurements Stay Fixed](#33-facts-and-measurements-stay-fixed): reopen the facts, choose a slot to produce a desired consequence, recalculate LEQU impact, or combine the two axes into a net score;
+- [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences): let verified contribution offset a verified harm, cancel a lock, or open a blocked gated pathway;
 - reduce the [Rights Floor](core_04.000_rights_part_a.md#chapter-four-foundational-rights), which does not depend on standing ([§3.6 The Rights Floor Is Not Reduced](#36-the-rights-floor-is-not-reduced)); or
-- make a [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation. It routes a qualifying Violation Axis slot 7–9 Standing Record there where anti-constitutional-misconduct designation (ACMD) is at issue ([§4.4 Processing Order](#44-processing-order)).
+- make a [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation. It routes a qualifying Violation Axis slot 7–9 Standing Record there where anti-constitutional-misconduct designation (ACMD) is at issue ([§4.4 Processing Order](#44-processing-order)).
 
 Worked examples of Question 3 are kept with the other application vignettes in [CJS-14.105](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (*Application vignettes*). They apply the rules in this file and add no rule or lock type.
 
@@ -117,7 +117,7 @@ Subcore 10-B and Subcore 10-D settle what happened and how much it mattered. Som
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): help and harm stay separate, so no one can hide harm behind credit;
     - [Continuity](core_00.000_preamble.md#continuity): a predictable order keeps standing from drifting over time;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§19.1.2 What Incentives Must Not Do](core_02.050_governance_incentive_application.md#1912-what-incentives-must-not-do);
@@ -142,7 +142,7 @@ Subcore 10-B and Subcore 10-D settle what happened and how much it mattered. Som
 
 *In plain terms: this is the first step of the decision order. Consequences are worked out from the verified Standing Records that Subcore 10-B and Subcore 10-D already made, so Question 3 never changes the facts or the measurement. This file may not reopen the facts, guess a missing track, or pick a rating to get a preferred result.*
 
-The chart shows the same path as [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope), with the two tracks side by side. They stay separate and are never merged into a net score. Neither track waits for the other. They meet only at the final standing effect, where a lock controls: a gated pathway a lock blocks stays closed, whatever the contribution track found. The two dashed lines at the bottom lead out of this file: a qualifying Violation Axis slot 7–9 Standing Record goes to Chapter Fourteen, and Chapter Fifteen forums supervise these decisions and can send a Standing Record back to Subcore 10-B.
+The chart shows the same path as [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope), with the two tracks side by side. They stay separate and are never merged into a net score. Neither track waits for the other. They meet only at the final standing effect, where a lock controls: a gated pathway a lock blocks stays closed, whatever the contribution track found. The two dashed lines at the bottom lead out of this file: a qualifying Violation Axis slot 7–9 Standing Record goes to Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), and Chapter Fifteen (*Standards, Routing, and Forum Cases*) forums supervise these decisions and can send a Standing Record back to Subcore 10-B.
 
 ```mermaid
 flowchart TB
@@ -230,12 +230,12 @@ A slot is the Subcore 10-D number (1 to 9) that says how big the benefit or harm
 
 **Nothing in this file changes a slot, on either axis. None of the following does:**
 
-- a descriptor or an attachment ([§5 Descriptor Integration and Attachment Normalization](#5-descriptor-integration-and-attachment-normalization));
-- the kind of conduct involved, which this file calls character ([Chapter Twelve §4.1.2 What a Lock Attaches To](core_12.000_violation_consequences.md#412-what-a-lock-attaches-to));
-- a lock, remedy, or safeguard ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) and [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement)); or
-- recency, a competency bar or clearance, or contribution ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)).
+- [§5 Descriptor Integration and Attachment Normalization](#5-descriptor-integration-and-attachment-normalization): a descriptor or an attachment;
+- [Chapter Twelve §4.1.2 What a Lock Attaches To](core_12.000_violation_consequences.md#412-what-a-lock-attaches-to): the kind of conduct involved, which this file calls character;
+- [Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention) and [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement): a lock, remedy, or safeguard; or
+- [Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences): recency, a competency bar or clearance, or contribution.
 
-A slot changes only through the route in [§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten).
+A slot changes only through the route in [§3.5 Changes Come Only through Chapter Ten Standing Assessment](#35-changes-come-only-through-chapter-ten).
 
 <a id="34-what-does-not-count-as-standing"></a>
 #### 3.4 What Does Not Count as Standing
@@ -325,8 +325,8 @@ Every decision follows one fixed processing order of eight steps, set out in [Su
   - **Tracks do not wait:** the contribution track and the violation track are decided from their own Standing Records, in either order or together, and both finish before the final standing effect is stated, as [Chapter Two §15.5.1 Parallelization](core_02.040_stewardship_capacity_principles.md#1551-parallelization) requires of independent steps.
 - **How the tracks meet:**
   - **Independence:** remedy, correction, safeguards, and locks come from the violation Standing Record alone, and contribution is not an input to them ([Chapter Twelve §3 Violation, Correction, and Prevention](core_12.000_violation_consequences.md#3-violation-correction-and-prevention)). The one exception is help given after the violation, which can count as restitution under [Chapter Twelve §3.1.2 Remedy](core_12.000_violation_consequences.md#312-remedy).
-  - **Lock precedence:** an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)).
-  - **Enforceable, and routed only when it qualifies:** practical enforceability is verified before the decision stands, and only a qualifying Violation Axis slot 7–9 finding goes to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), where anti-constitutional-misconduct designation (ACMD) is at issue.
+  - **Lock precedence** ([Chapter Eleven §3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences)): an applicable standing lock controls the gated pathway it attaches to, and no contribution result opens a blocked gated pathway.
+  - **Enforceable, and routed only when it qualifies:** practical enforceability is verified before the decision stands, and only a qualifying Violation Axis slot 7–9 finding goes to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), where anti-constitutional-misconduct designation (ACMD) is at issue.
 
 <a id="45-inspection-and-outage-continuity"></a>
 #### 4.5 Inspection and Outage Continuity
@@ -396,7 +396,7 @@ Violation attachments follow these rules:
     - negligence;
     - concealment;
     - recurrence; and
-    - duty-related character, including the duty to resist unlawful or unconstitutional instructions ([Chapter Twelve §4.4.3 Duty to Resist](core_12.000_violation_consequences.md#443-duty-to-resist)).
+    - [Chapter Twelve §4.4.3 Duty to Resist](core_12.000_violation_consequences.md#443-duty-to-resist): duty-related character, including the duty to resist unlawful or unconstitutional instructions.
 - Constitutional-floor character applies where verified conduct violates:
   - **Constraints and floors:**
     - Constitutional Constraints;
@@ -410,7 +410,7 @@ Violation attachments follow these rules:
 <a id="54-what-descriptors-and-attachments-may-do"></a>
 #### 5.4 What Descriptors and Attachments May Do
 
-*In plain terms: descriptors and attachments point to the matching bars, remedies, safeguards, and locks. They are not a second score, and they do not make a Chapter Fourteen designation.*
+*In plain terms: descriptors and attachments point to the matching bars, remedies, safeguards, and locks. They are not a second score, and they do not make a Chapter Fourteen (Anti-Constitutional Misconduct Designation) designation.*
 
 <a id="73-stackable-harm-and-conduct-descriptors-violation-nature-supplement"></a>
 Descriptors and attachments are limited in these ways:
@@ -418,7 +418,7 @@ Descriptors and attachments are limited in these ways:
 - Contribution descriptors may orient matched competency bars and clearances.
 - Violation descriptors and attachments may orient matched remedy, safeguard, and lock scope.
 - Neither descriptors nor attachments form a second measurement ladder.
-- Neither descriptors nor attachments supply a Chapter Fourteen designation.
+- Neither descriptors nor attachments supply a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation.
 
 ---
 

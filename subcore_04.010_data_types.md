@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 4-A**. Until 2026-11-20 its text was implementation text in the systems corpus: §1 and §§3–8 were sections 1 to 7 of CS-4.305 (*Information types and handling*), §9 was its sections 1.1 to 1.3, and §10 was section 9 of CS-4.310 (*Data Classifications*). §2 was added on 2026-11-20. On 2026-12-16 its §§7–12 were split into separate files, and on 2026-12-18 those became Subcores 4-B to 4-E; the §12 overview stayed here as §7. Until 2026-12-18 this file was `subcore_04.070_data_types.md`.
 >
-> **Upstream:** [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to.
+> **Upstream:** [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), the chapter this file is attached to.
 > **Downstream:** [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md) (*Information types and handling*: the System Data Types Record and its governance).
 
 </details>
@@ -19,6 +19,12 @@ Subcore 4-A is the constitutional owner of **data types**: how data is typed, th
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: this is where the Constitution says what kinds of data there are and how each kind must be handled, so that the Chapter Four Rights Floors rest on trustworthy data. Every material dataset gets a type, and the type sets who may see it and how it must be protected. Subcores 4-B to 4-E carry the rules for access, integrity, identity self-ownership, and Class A/B/C continuity, and the duties of each type. Systems must stay able to publish the truth, with safeguards that grow stronger as impact grows.*
+
+**Purpose:** Subcore 4-A establishes the constitutional data-typing system so that every material dataset receives functional protections matched to its effects.
+
+**Role:** This subcore implements Chapter Four (*Foundational Rights*) info-sphere, audit, privacy, and comprehensibility duties in the systems layer, alongside Subcores 4-B to 4-E.
+
+**Subcore scope:** This file covers determination of classification, access-posture bands, temporal, systemic, and dependency scope of rights, anti-circumvention and classification integrity, and the data classifications.
 
 **Sentient Constitution Chapter Four** (Articles **I**–**XXXIII**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, reproducible data handling, including info-sphere, audit, and comprehensibility duties. Examples include:
 
@@ -56,14 +62,14 @@ Access defaults and public-baseline rules set who may see each type:
 
 - **Default access posture** — each data type belongs to one of six **access-posture bands** defined in **[§4 Access-posture bands](#4-access-posture-bands)** and **[§7 Data Classifications](#7-data-classifications)** (*open / accessible by default*; *audit-accessible, not public*; *restricted by default*; *non-accessible by default*; *public by creator release*; *licensed or assigned*), plus type-specific disclosure, consent, and handling rules. Bands group shared defaults; they are **not** a ranked sensitivity score
 - **Type O public-baseline (Class A/B/C)** — for high-impact systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) must be released by default as **Type O** data defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)**, with substitute and holding-back limits in [Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)
-- **Type O certification data (all classes)** — the published content of every System Certification Record and Institutional Certification Record is **Type O**, whatever the system class or institution class, under the same substitute and holding-back limits ([Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions))
+- **Type O certification data (all classes)** ([Subcore 4-B §6 Type O Baseline for Class A/B/C Systems and Institutions](subcore_04.020_data_governance_and_control.md#6-type-o-baseline-for-class-abc-systems-and-institutions)): the published content of every System Certification Record and Institutional Certification Record is **Type O**, whatever the system class or institution class, under the same substitute and holding-back limits
 
 #### 1.3 Sentients' Control over Their Own Data
 
 Sentients keep control over their own identity, collection, deletion, and exit data:
 
-- **Identity self-ownership** — identity and attribution data remain under sentient control through revocation, rotation, correction, and recoverability ([Subcore 4-B §7.1 Identity self-ownership and recoverability](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability); **Article VII** (*Self-Ownership*))
-- **Collection notice and deletion** — every system that collects data about sentients must disclose what it collects, why, and how to delete it, and must honor deletion requests except on narrow, disclosed grounds ([Subcore 4-B §7.3 Collection notice and deletion](subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion); **Article II-E** (*Data Handling and Network Dependency*))
+- **Identity self-ownership** ([Subcore 4-B §7.1 Identity self-ownership and recoverability](subcore_04.020_data_governance_and_control.md#71-identity-self-ownership-and-recoverability); **Article VII** (*Self-Ownership*)): identity and attribution data remain under sentient control through revocation, rotation, correction, and recoverability
+- **Collection notice and deletion** ([Subcore 4-B §7.3 Collection notice and deletion](subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion); **Article II-E** (*Data Handling and Network Dependency*)): every system that collects data about sentients must disclose what it collects, why, and how to delete it, and must honor deletion requests except on narrow, disclosed grounds
 - **Continuity and exit** — for **Class A**, **Class B**, and **Class C** systems, sentients must be able to take their continuity-critical data with them when a service ends or changes hands, under:
   - [Subcore 4-B §7.2 Continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)
   - **Article II-E** (*Data Handling and Network Dependency*)
@@ -88,7 +94,7 @@ Cross-domain governance, separation, and record-keeping rules carry out the data
       - [Subcore 4-B §4.5 Proportional attribution and retention](subcore_04.020_data_governance_and_control.md#45-proportional-attribution-and-retention)
       - **Typing integrity and anti-evasion:** these remain in [§3 Determination of Classification](#3-determination-of-classification)–[§6 Anti-Circumvention and Integrity of Classification](#6-anti-circumvention-and-integrity-of-classification)
 - **Separation and documentation:**
-  - **Separation and attribution** — keep higher-sensitivity domains from leaking through linkage or inference, and preserve attributable action ([Subcore 4-B §5 Data Separation and Attribution](subcore_04.020_data_governance_and_control.md#5-data-separation-and-attribution))
+  - **Separation and attribution** ([Subcore 4-B §5 Data Separation and Attribution](subcore_04.020_data_governance_and_control.md#5-data-separation-and-attribution)): keep higher-sensitivity domains from leaking through linkage or inference, and preserve attributable action
   - **System Data Types Record** — for every system with **material impact**, operators must maintain a [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record) stating types in scope, handling posture, and re-evaluation status.
     - **System Charter access:** The System Charter points to the current System Data Types Record or its public view under [Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states).
     - **Audited information:** That System Data Types Record is **material audited information**: auditing processes require it, and System Data Types Record audits check it between and beside [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) cycles ([§8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance)).
@@ -111,7 +117,7 @@ Data about sentients can protect them or be used against them, and the differenc
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sensitive data is protected, so sentients are not exposed;
     - [Continuity](core_00.000_preamble.md#continuity): data that keeps systems running stays available and sound;
-- Chapter Two principles: [§12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination);
+- Chapter Two (*Values and Principles*) principles: [§12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination);
 - Chapter Four Articles:
   - [Article II-E](core_04.000_rights_part_a.md#article-ii-e-data-handling-and-network-dependency) (*Data Handling and Network Dependency*);
   - [Article VII](core_04.010_rights_part_b.md#article-vii-self-ownership) (*Self-Ownership*);
@@ -148,7 +154,7 @@ If two arrangements work the same way in practice, they get the same classificat
 Mislabeling data, arranging it to dodge the rules, or achieving the same harmful access through a different structure violates:
 
 - **informational integrity** (**Article XXII** (*Info-Sphere Integrity*))
-- auditability where evidence is implicated (**Article XVIII-A** (*Auditability and Observable Evidence*))
+- **Article XVIII-A** (*Auditability and Observable Evidence*): auditability where evidence is implicated
 - applicable rights under **Chapter Four, Articles VI through X**
 
 ### 4. Access-posture bands
@@ -244,7 +250,7 @@ These requirements have four limits:
 
 - **Owner's own copy:** A system does not have to encrypt a copy that the data's owner chooses to keep in their own hands — the creator for **Type Y**, or the sentient the data is about for **Type I**, **Type N**, and their own **Private K** credentials or personal keys — as long as:
   - the choice is genuinely theirs under the [shared consent-integrity standard](#44-shared-consent-integrity), not nudged by defaults or pressure;
-  - it does not weaken anyone else's protections in the same data (**Article IX-B** (*Experiential and Derived Data Rights*)); and
+  - **Article IX-B** (*Experiential and Derived Data Rights*): it does not weaken anyone else's protections in the same data; and
   - **Type S** data (temporary safety, security, and restricted investigation material) has no owner exception; this limit applies to system or institutional security and investigation secrets, and does not override a sentient's right to keep their own **Private K** copy.
 - **Keys are protected material:** Keys and other secret cryptographic material that protect this data are **Private K** under [Subcore 4-D §6 Type K: Key — Identity and Verification Data](subcore_04.040_data_types_restricted_and_non_accessible.md#6-type-k-key--identity-and-verification-data), governed by protective custody, rotation, revocation, and irreversible destruction rather than **Type S**'s temporary-secrecy and expiry-to-disclosure rules.
 - **No lock-out:** Encryption, key rotation, and key loss must not defeat export under [Subcore 4-B §7.2 Continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability) or access-control integrity under [Subcore 4-B §4.2 Transparency levels and audit access](subcore_04.020_data_governance_and_control.md#42-transparency-levels-and-audit-access).
@@ -258,7 +264,7 @@ Across all types, systems must **not**:
 #### 4.4 Shared consent integrity
 Where access, use, or disclosure depends on consent, systems must treat consent as:
 - **explicit and informed**
-- freely given without coercion, manipulation, or deceptive framing (**Article VII-B** (*Self-Ownership of Mind*))
+- **Article VII-B** (*Self-Ownership of Mind*): freely given without coercion, manipulation, or deceptive framing
 - specific to intended use and scope
 - revocable where technically feasible
 

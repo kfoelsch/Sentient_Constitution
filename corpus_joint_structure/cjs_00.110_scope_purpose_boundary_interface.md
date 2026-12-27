@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-0.110** (*Scope, purpose, and boundary interface*), including **CJS-0.110 §0** (*Purpose, Role, and Scope*), **CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*).
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-0.110** (*Scope, purpose, and boundary interface*), including **CJS-0.110 §0** (*Purpose, Role, and Scope*), **CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*).
 >
 > How to enter this layer: [joint-structure reader guide](cjs_reader_guide.md). Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier notes and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 
@@ -79,7 +79,7 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
 
 - **Joint expectations and shared contract:**
   - joint structural expectations and integration interfaces that apply when two or more implementation layers materially interact;
-  - the shared implementation-corpus contract other layers cite (**CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*));
+  - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*): the shared implementation-corpus contract other layers cite;
 - **Identifiers, oDef, and routing:**
   - section-identifier, **Def.*** / **oDef** home, and parse-mechanics rules for this corpus (**CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) through **CJS-3.140 §14** (*Operational Clusters*) in [cjs_03.140_odef_parse_mechanics.md](cjs_03.140_odef_parse_mechanics.md));
   - reusable joint operational definitions (**oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23));
@@ -88,14 +88,14 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
 **What this layer does not own**
 
 - **Constitutional text:**
-  - constitutional term meaning and O/M/A/C definition mechanics — those remain in the Sentient Constitution (Chapter Three, including its subcore);
-  - Rights Floors — those remain in Chapter Four;
+  - constitutional term meaning and O/M/A/C definition mechanics — those remain in the Sentient Constitution (Chapter Three (*Foundational Definitions*), including its subcore);
+  - Rights Floors — those remain in Chapter Four (*Foundational Rights*);
 - **Other layers:**
   - system-class and steward taxonomies — those belong to **CS**;
   - institutional formation, authorization, oversight, correction, and dissolution — those belong to **CI**;
-  - forum-family operational doctrine under Chapter Fifteen — those belong to **CF**.
+  - forum-family operational doctrine under Chapter Fifteen (*Standards, Routing, and Forum Cases*) — those belong to **CF**.
 
-**Authority stack.** This file does not create a separate authority stack. Use the constitutional [Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) in Chapter Three, read with [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) for incorporation, edition custody, and anti-drift rules. Domain owners: [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
+**Authority stack.** This file does not create a separate authority stack. Use the constitutional [Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy) in Chapter Three (*Foundational Definitions*), read with [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) for incorporation, edition custody, and anti-drift rules. Domain owners: [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
 
 ## CJS-0.110 §0: Purpose, Role, and Scope
 
@@ -124,7 +124,7 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
 
 *In plain terms: this file is the front door to the how-to books. The Constitution says what must be true; this layer tells you how the systems, institutions, and forum books fit together when more than one of them applies.*
 
-**Role in the implementation corpus.** Adopted CJS text adds joint how-to detail within adoption scope; it must satisfy the Sentient Constitution and must not weaken constitutional requirements or Rights Floors. Under [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge), the non-core corpus is four adopted layers:
+**Role in the implementation corpus.** Adopted CJS text adds joint how-to detail within adoption scope; it must satisfy the Sentient Constitution and must not weaken constitutional requirements or Rights Floors. Under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge), the non-core corpus is four adopted layers:
 
 | Layer | Landing page | What it is for |
 |---|---|---|
@@ -174,8 +174,8 @@ A reader-facing lookup table lives in the [joint-structure reader guide](cjs_rea
 | **Preamble** | **Preamble §2 Measurements Overview** | Foundational requirements that open the Constitution |
 | **Constitutional Tetrad** | **Participation**, **Oversight**, **Accountability**, **Timeliness** | The four scaling principles in the Preamble |
 | **Two Constitutional Aims** | **Flourishing**, **Continuity** | The two aims in the Preamble |
-| **Article** (Chapter Four) | **Article XX** (*Comprehensibility and Complexity Stewardship*), **Article XXV-C** (*Non-Statelessness*) | Rights articles in Chapter Four |
-| **Def** (Chapter Three definitions) | **Trust**, **Oversight**, **Def.O1**, **Def.C4** | Dictionary terms and clusters in Chapter Three |
+| **Article** (Chapter Four (*Foundational Rights*)) | **Article XX** (*Comprehensibility and Complexity Stewardship*), **Article XXV-C** (*Non-Statelessness*) | Rights articles in Chapter Four (*Foundational Rights*) |
+| **Def** (Chapter Three (*Foundational Definitions*) definitions) | **Trust**, **Oversight**, **Def.O1**, **Def.C4** | Dictionary terms and clusters in Chapter Three (*Foundational Definitions*) |
 
 **Corpus references**
 
@@ -222,11 +222,11 @@ This subsection is the shared starting contract those layers point to instead of
 | If you are trying to… | Do this |
 |------------------------|---------|
 | Use a constitutional term | Use its canonical meaning. Do not redefine constitutional terms, Rights Floors, or O/M/A/C definition mechanics. Shorthand inside a subsection stays local to that subsection unless a canonical owner later adopts it; if local shorthand conflicts with canonical definitions, the canonical definitions control. |
-| Apply participation, oversight, and accountability | Read implementation obligations through [Chapter Two](../core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) — including the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**participation**, **oversight**, **accountability**, and **timeliness** scaled to [material stake](../core_00.000_preamble.md#material-stake)) and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims) (**Flourishing** and **Continuity**). Do not hollow the Tetrad below material-stake requirements. |
+| Apply participation, oversight, and accountability | Read implementation obligations through [Chapter Two Values and Principles](../core_02.040_stewardship_capacity_principles.md#chapter-02-part-e-stewardship-and-the-steward-role) — including the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) (**participation**, **oversight**, **accountability**, and **timeliness** scaled to [material stake](../core_00.000_preamble.md#material-stake)) and [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims) (**Flourishing** and **Continuity**). Do not hollow the Tetrad below material-stake requirements. |
 | Tell "Continuity aim" from operational continuity | Constitutional **Continuity aim** ([Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims)) is distinct from operational or protocol continuity (for example forum continuity, institutional continuity, or **CS-4.330** partition resilience). Do not treat operational continuity language as narrowing the Continuity aim. |
 | Tell Constitutional Contract Layer from Stakeholder System Participation | The **Constitutional Contract Layer** (who may govern, by what legitimacy mechanism, on what durable terms) is distinct from **Stakeholder System Participation** (voice, representation, contestability, and due process inside already-authorized systems). Canonical split: [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers). Do not treat stakeholder participation as a substitute for constitutional authorization, or constitutional authorization as erasing Stakeholder System Participation duties. Finding-profile codes **CCL** / **SSP** / **INT** are audit shorthand, not a third governance layer. |
 | Add detail in an implementation file | Add only what belongs inside that file's assigned scope. Keep the text understandable under **Article XX** (*Comprehensibility and Complexity Stewardship*). |
-| Find which file owns a topic | Start at [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*) and the [non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md). For which *layer* owns the domain: [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (chapters and adopted corpora); then that layer's owns / does-not-own list on **CJS-0.110** (*Scope, purpose, and boundary interface*), **CS-0.310**, **CI-0.210**, or **CF-0.410**. Editors and auditors use **CJS-0.105 §1** for the authoritative row table. |
+| Find which file owns a topic | Start at [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*) and the [non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md). For which *layer* owns the domain: [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (chapters and adopted corpora); then that layer's owns / does-not-own list on **CJS-0.110** (*Scope, purpose, and boundary interface*), **CS-0.310**, **CI-0.210**, or **CF-0.410**. Editors and auditors use **CJS-0.105 §1** for the authoritative row table. |
 | Apply more than one of **CJS**, **CS**, **CI**, and **CF** to the same facts | Use the default reading stack in [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations). Read [CJS-0.105 §1](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) for **primary owner**, **mandatory read-with**, and when joint obligations apply. Combined satisfaction and the [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule: [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) and [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer). Domain-specific joint rules: **CJS-6.105 §9**–**CJS-6.105 §11**. Deliberate-split, two-layer, and primary-owner-to-CJS seam drafting contracts (**CJS-23.105 §7**, **CJS-23.105 §8**, **CJS-23.105 §8.1**) are for editors and auditors. |
 | Resolve two rules that disagree on the same risk | The core controls constitutional meaning; adopted implementation may be stricter but not laxer. The [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule between implementation files: [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule). CJS vs **primary owner** collision (editors/auditors): **CJS-23.105 §8** with the seam rule in **CJS-23.105 §8.1**. |
 | Use intervention or override language | Keep **CJS-3.135 §23** (*technical intervention and override integrity*) separate from **CJS-3.125 §14** (*governance authorization*). Both apply where relevant. |

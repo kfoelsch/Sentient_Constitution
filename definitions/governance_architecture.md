@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **governance architecture**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **governance architecture**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -298,7 +298,7 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
     - The official trail is fragmented across records that are not attributable or reliably linked
     - conflicting versions cannot be resolved
     - a correction or challenge is detached from the affected version
-    - a process-specific record is used to narrow the Chapter Six minimum
+    - a process-specific record is used to narrow the Chapter Six (*Functional Independence and Separation of Duties*) minimum
 
 ---
 
@@ -633,7 +633,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     - **Covers:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Fifteen**; every **Stakeholder System Participation** body; and the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies. Its members, panelists, officers, and staff are bound as that body's members, panelists, officers, and staff.
     - **Rule:** Apply [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) to bodies exercising the covered decision, adjudicative, or interpretive authority.
     - **Not a defense:** A public office outside such a body remains subject to the applicable separate duties.
-  - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two, not by this term.
+  - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two (*Values and Principles*), not by this term.
   - **Depends on:** [Material stake](../core_00.000_preamble.md#material-stake), by which requirements on a covered body scale.
 <a id="covered-body-a"></a>
 - **How to measure and assess**
@@ -747,7 +747,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
       - economic; and
       - socio-technical layers that materially affect sentients.
 
-      At principle layer, **Governance** is subordinate to [Stewardship](stewardship_and_trust.md#defc36-stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Nineteen** and the **Constitutional Contract Layer** continue to own operative authorization requirements.
+      At principle layer, **Governance** is subordinate to [Stewardship](stewardship_and_trust.md#defc36-stewardship) when authorized structures, incentives, or procedures would otherwise allow foreseeable constitutional misalignment, Rights-Floor degradation, or short-term optimization that defeats durable alignment. **Chapter Nineteen** (*Governance and Legitimacy*) and the **Constitutional Contract Layer** continue to own operative authorization requirements.
     - **Rule:** Apply the structures, rules, authority distribution, and processes that direct and constrain systems and institutions.
     - **Not a defense:** Private club rules alone do not establish authority over a constitutionally governed system.
   - **Out of scope:** private club bylaws, brand style guides, or informal social coordination that do not direct or constrain systems this Constitution governs.
@@ -782,7 +782,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
@@ -816,7 +816,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - **Out of scope:**
     - Expertise, advice, professional association, shared infrastructure, administrative support, appointment history, or ordinary coordination does not by itself defeat independence. Practical control or a material stake in the particular act does.
     - Independence is not indifference. An independent holder may hold views, work in the same field, or belong to the same community.
-    - Which seats exist, who may hold them, and how a map places them are Chapter Six questions, not part of this definition.
+    - Which seats exist, who may hold them, and how a map places them are Chapter Six (*Functional Independence and Separation of Duties*) questions, not part of this definition.
     - "Independent term" and "semi-independent term" in this chapter are labels for how a definition stands. They do not use this meaning.
   - **Depends on:**
     - [Material Control Line](governance_architecture.md#defa-s48-material-control-line)
@@ -937,7 +937,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
       Interested-party status is decided matter by matter. A sentient can be interested in one matter and not in another.
     - **Rule:** Identify material stake in the particular outcome, including those acting for or within the party’s Material Control Line.
     - **Not a defense:** General public interest or expertise alone does not establish a material stake.
-  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three meaning only.
+  - **Out of scope:** A general interest in the outcome shared with the public, expertise, advice, advocacy for a cause with no stake of the advocate's own, professional association, or ordinary participation does not by itself make a sentient an interested party. The stake must be material to the particular matter. Interested-party status never removes a right to participate, be heard, or contest. It governs how the party may contact the sentients deciding the matter and which seats it may hold. Those rules are stated in [Chapter Six Functional Independence and Separation of Duties](../core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), [Article XVI-A](../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*), and the implementation text listed above; this entry is the Chapter Three (*Foundational Definitions*) meaning only.
   - **Depends on:**
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
@@ -1013,7 +1013,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - Downstream:
   - [Chapter Six §4 Independence, Conflict, and Control Lines](../core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) (6.000 §4);
-  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen forum anti-self-judging;
+  - [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7); Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum anti-self-judging;
   - **CI-6.205 §2** (*Functional Separation and Seat Placement*);
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries);
   - **CI-6.210** (*Conflict, integrity, anti-capture, and anti-corruption*); and
@@ -1166,7 +1166,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
     - It is non-compliant to use a private, undisclosed, or unreviewable standard in place of a published one when affected stakeholders depend on it.
     - A Standardization label for a standard that is not published, versioned, open to review, and contestable has no effect in the situation being evaluated and is non-compliant.
   - **Secondary failure:**
-    - A standard that overrides a Chapter Four right, a binding safety or truth requirement, or a lawful choice that falls outside what this definition standardizes is non-compliant to that extent.
+    - A standard that overrides a Chapter Four (*Foundational Rights*) right, a binding safety or truth requirement, or a lawful choice that falls outside what this definition standardizes is non-compliant to that extent.
     - A standard captured by a dominant actor, or one that locks in dependents or blocks exit or substitution, is non-compliant. It must be corrected under [Anti-Capture](capture_and_resistance.md#defc-s101-anti-capture).
     - Standardization used to centralize authority without [Necessity](harm_and_proportionality.md#defa-i6-necessity), or to break apart [Decentralization](governance_architecture.md#defa-s42-decentralization) where local capacity suffices, is non-compliant.
 

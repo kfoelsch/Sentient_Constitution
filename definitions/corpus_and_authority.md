@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **corpus and authority**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **corpus and authority**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -62,7 +62,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - [documented legitimacy mechanisms](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism) under [Chapter Nineteen §3.1 Mechanism Families, Auditability, and Pluralism](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism);
       - [adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) and [reauthorization](../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism) rules ([Chapter Nineteen §3.3 Recall-Class Pathways and Mid-Cycle Transfer Guardrails](../core_19.000_governance.md#33-recall-class-pathways-and-mid-cycle-transfer-guardrails); [Chapter Twenty-Three §5 Adoption Framing and Scope of Authority](../core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); and
       - the [political-equality floor](../core_19.000_governance.md#61-entitlement-and-eligibility) for constituting or durably restructuring governing authority.
-    - **Rule:** entitled sentients have equal voice at that layer ([Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)).
+    - **Rule** ([Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*)): entitled sentients have equal voice at that layer.
   - **Out of scope:**
     - **ordinary participation**, which does not authorize anyone to govern:
       - stakeholder consultation;
@@ -70,8 +70,8 @@ This file is the constitutional owner of definitions on **corpus and authority**
       - system use, branding, or market presence as such;
     - the day-to-day decisions and rule-making of a body that already holds governing authority, made within the limits and terms on which that authority was granted; and
     - ordinary [Stakeholder Weight](collective_choice_and_association.md#defp-s62-stakeholder-weight) — giving more say to those more affected — used to set founding or reauthorization votes ([Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers)).
-  - **Operative home:** [Chapter Nineteen](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
-  - **Rights Floor:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Nineteen rules must not narrow.
+  - **Operative home:** [Chapter Nineteen Governance and Legitimacy](../core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) states the binding authorization, legitimacy, and stewardship rules for this layer.
+  - **Rights Floor:** [Article X-B](../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*) states the equal-participation entitlement those Chapter Nineteen (*Governance and Legitimacy*) rules must not narrow.
 <a id="constitutional-contract-layer-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
@@ -86,7 +86,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
     - Check that the authority being claimed is legitimate under this Constitution. It must:
       - come from a [documented legitimacy mechanism](corpus_and_authority.md#defi-i6-documented-legitimacy-mechanism);
       - give every entitled sentient an equal voice where a founding choice is being made (the [political-equality floor](../core_19.000_governance.md#61-entitlement-and-eligibility)); and
-      - keep governing power answerable through the stewardship and Rights-Floor duties ([Chapter Two §19.1 Alignment Requirement](../core_02.050_governance_incentive_application.md#191-alignment-requirement)).
+      - [Chapter Two §19.1 Alignment Requirement](../core_02.050_governance_incentive_application.md#191-alignment-requirement): keep governing power answerable through the stewardship and Rights-Floor duties.
     - Apply [Preamble §3.2 governance-layer discipline](../core_00.000_preamble.md#32-governance-layers): keep founding authorization separate from ordinary stakeholder participation inside already-authorized systems.
     - Do not treat silence, merely using a system, market presence, or branding as the Constitutional Contract or as consent to be governed.
 <a id="constitutional-contract-layer-c"></a>
@@ -227,7 +227,7 @@ This file is the constitutional owner of definitions on **corpus and authority**
     - **why it fails:** using them for a founding question takes away the equal voice every entitled sentient has there.
   - **Secondary failure:** building weighting by impact into the design of a legitimacy mechanism, so that the mechanism escapes the political-equality floor.
   - **Tertiary failure:**
-    - using a loss of standing to take away a sentient's lasting political voice in a way that fails the *Durable political-voice floor* tests in Chapter Nineteen §6.1 *Entitlement and eligibility*. The one exception is voice withheld after a final Chapter Fourteen finding of anti-constitutional misconduct, until full restitution is made; or
+    - using a loss of standing to take away a sentient's lasting political voice in a way that fails the *Durable political-voice floor* tests in Chapter Nineteen §6.1 *Entitlement and eligibility*. The one exception is voice withheld after a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) finding of anti-constitutional misconduct, until full restitution is made; or
     - giving more or less voice because of substrate class, calendar age, or lineage ([Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion)).
 
 ---
@@ -246,18 +246,18 @@ This file is the constitutional owner of definitions on **corpus and authority**
   - **Primary aim:** Continuity; and
   - **Scale:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), which scales with [material stake](../core_00.000_preamble.md#material-stake).
 - Cross-leg note: **Oversight**, **Accountability**, and **Participation** — authority stack spans all Tetrad legs.
-- Chapter Two basis: Chapter Two §14.1, §6, Chapter Two §12.2, §19.2, §16 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §14.1, §6, Chapter Two §12.2, §19.2, §16 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Auditability](transparency_and_audit.md#defo11-auditability),
   - [Contestability](accountability_and_redress.md#defa-s17-contestability),
   - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint),
-  - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and Chapter Twenty / Chapter Twenty-One mechanics where materially implicated.
+  - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality), and Chapter Twenty (*Non-Regression*) / Chapter Twenty-One (*Amendment and Ratification*) mechanics where materially implicated.
 
 </details>
 
 <br>
 
-*In plain terms: this cluster answers which text is binding, which source wins in a conflict, whether claimed duties can actually be checked and enforced, and — with the Chapter One owner register — who owns which topic.*
+*In plain terms: this cluster answers which text is binding, which source wins in a conflict, whether claimed duties can actually be checked and enforced, and — with the Chapter One (Constitutional Map) owner register — who owns which topic.*
 
 **Admission scope.** This cluster applies where a matter materially concerns:
 
@@ -313,9 +313,9 @@ See **Anti-Segmentation Principle**.
 - Downstream:
   - Principles:
     - [14. Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)
-    - [20. Integrated Application](../core_02.050_governance_incentive_application.md#20-integrated-application) (Authority Stack vs Internal Hierarchy read-with Chapter Two).
+    - [20. Integrated Application](../core_02.050_governance_incentive_application.md#20-integrated-application) (Authority Stack vs Internal Hierarchy read-with Chapter Two (*Values and Principles*)).
 - Downstream:
-  - [Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (2.030 §14) (integrated reading and last-resort hierarchy);
+  - [Chapter Two (*Values and Principles*) — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) (2.030 §14) (integrated reading and last-resort hierarchy);
   - [Chapter Two §14.4 Constitutional Meaning Conflict Resolution](../core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution) (2.030 §14.4) (*single conflict procedure, including incorporation layer*);
   - [Chapter Twenty-Two — Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) (22.000);
   - [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge) (23.000) (*incorporation bridge — custody, editions, adoption; not a second stack or conflict-order home*).
@@ -323,7 +323,7 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - which text and which owner:
     - [Corpus](corpus_and_authority.md#defi13-corpus);
-    - [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*which chapter owns which topic*, sections 6–11);
+    - [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*which chapter owns which topic*, sections 6–11);
     - [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint);
   - making binding claims enforceable in practice:
     - [Auditability](transparency_and_audit.md#defo11-auditability);
@@ -348,7 +348,7 @@ See **Anti-Segmentation Principle**.
           - the [Preamble](../core_00.000_preamble.md), [Chapter Two Values and Principles](../core_02.000_values_principles.md), and the other numbered chapters of this Constitution;
           - the [subcore](corpus_and_authority.md#subcore) files each chapter lists; and
           - the definition files, which are subcore files of [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions) and are listed in its [compass and definition map](../core_03.000_definitions_home.md#6-compass-and-definition-map);
-        - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-One](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Three](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge); and
+        - **binding incorporated implementation sources** — designated obligations in adopted implementation text, within valid adoption and incorporation scope under [Chapter Twenty-One Amendment and Ratification](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity) and [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge); and
         - **process and map support sources** — architecture maps, worklists, and regression or evidence records (including [doc_architecture.md](../doc_architecture.md)), unless a valid adopting document expressly incorporates them as binding.
 
     - **Rule:** how each of the two rules works:
@@ -358,20 +358,20 @@ See **Anti-Segmentation Principle**.
         - is support material that does not bind.
 
         That answer governs how the text is read, what effect adoption gives it, and what status it has;
-      - **Internal Hierarchy:** the last-resort ordering rule. It applies only when, after integrated reading under [Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation), a real conflict still remains inside the binding constitutional text. Within that text:
-        - Chapter Two principles govern high-level constitutional direction;
+      - **Internal Hierarchy:** the last-resort ordering rule. It applies only when, after integrated reading under [Chapter Two (*Values and Principles*) — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation), a real conflict still remains inside the binding constitutional text. Within that text:
+        - Chapter Two (*Values and Principles*) principles govern high-level constitutional direction;
         - article-level obligations and Rights Floors govern specific operative requirements;
         - principles control over articles only where the two truly cannot both apply; and
         - articles control over definitions read as independent statements of substance; and
-      - **terms keep their meaning:** canonical Chapter Three definitions still govern the meaning of the terms used at each layer.
+      - **terms keep their meaning:** canonical Chapter Three (*Foundational Definitions*) definitions still govern the meaning of the terms used at each layer.
 
     <a id="owner-non-relocation"></a>
     <a id="constitutional-owner-layers"></a>
     <a id="constitutional-owner-layers-a"></a>
     <a id="constitutional-owner-layers-c"></a>
-    - **Owner register and non-relocation:** The positive register of which chapter owns which substantive domain is the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11), read with chapter opening owner statements. That register works with this entry as follows:
+    - **Owner register and non-relocation:** The positive register of which chapter owns which substantive domain is the [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (sections 6–11), read with chapter opening owner statements. That register works with this entry as follows:
       1. identify source status under the Authority Stack;
-      2. identify the substantive owner under the Chapter One register (and the chapter's binding opening owner claim);
+      2. identify the substantive owner under the Chapter One (*Constitutional Map*) register (and the chapter's binding opening owner claim);
       3. apply Internal Hierarchy only for genuine residual incompatibility within the binding constitutional source.
     - **Non-relocation rule:** Under ordinary operation, text in one owner layer must not import obligations from another owner layer except by:
       - pointer;
@@ -391,9 +391,9 @@ See **Anti-Segmentation Principle**.
 
     Practical enforceability of binding claims — observable, contestable compliance rather than paper promises — is assessed under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability). Governance-layer anti-substitution (Constitutional Contract vs Stakeholder System Participation) lives under [Preamble §3.2 Governance Layers](../core_00.000_preamble.md#32-governance-layers) and [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
-    For adopters, [Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Two** applies this same paired rule at the line between the binding Constitution and adopted implementation text:
+    For adopters, [Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Two** (*Expansion and Supremacy*) applies this same paired rule at the line between the binding Constitution and adopted implementation text:
     - this Constitution and its integrated definitions control how the text is read and what counts as compliance; and
-    - adopted implementation text applies only within the scope that was actually adopted, and cannot walk back [Chapter Twenty non-regression](../core_20.000_non_regression.md) or the supremacy effect stated in this entry.
+    - adopted implementation text applies only within the scope that was actually adopted, and cannot walk back [Chapter Twenty (*Non-Regression*) non-regression](../core_20.000_non_regression.md) or the supremacy effect stated in this entry.
   - **Out of scope:** this entry does not govern:
     - explanations in support documents, maps, worklists, or adoption branding, which are not Authority Stack layers; and
     - optional guidance that does not claim to reorder which sources take precedence or to displace binding obligations.
@@ -409,11 +409,11 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:**
     - **Work in this order:**
       1. Identify the operative edition, the chain of custody of its official copy, and the source layer under the Authority Stack.
-      2. Identify the owner home in the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (and the chapter's opening owner claim). Take substance only from that owner home; elsewhere, use pointers only. For implementation topics spread across the implementation corpora, then apply **CJS-0.105 §1** (*Cross-File Routing*).
-      3. Apply integrated reading under [Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
+      2. Identify the owner home in the [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (and the chapter's opening owner claim). Take substance only from that owner home; elsewhere, use pointers only. For implementation topics spread across the implementation corpora, then apply **CJS-0.105 §1** (*Cross-File Routing*).
+      3. Apply integrated reading under [Chapter Two (*Values and Principles*) — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation).
     - **Guard rails:**
-      - Preserve the Constitution's [Fullest Protective Effect](interpretation_and_compliance.md#defi-i8-fullest-protective-effect) and the [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) non-contraction default.
-      - Use Internal Hierarchy only as a last resort. Do not use it in place of ordinary integrated reading, or to settle a mere disagreement over what a term means: there, the Chapter Three canonical definition governs at every layer.
+      - Preserve the Constitution's [Fullest Protective Effect](interpretation_and_compliance.md#defi-i8-fullest-protective-effect) and the [Chapter Four Foundational Rights](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) non-contraction default.
+      - Use Internal Hierarchy only as a last resort. Do not use it in place of ordinary integrated reading, or to settle a mere disagreement over what a term means: there, the Chapter Three (*Foundational Definitions*) canonical definition governs at every layer.
       - Reject interpretations that invert which source takes precedence, obscure a source's status, treat process text that was not incorporated as binding constitutional law, or let incorporated or support layers narrow what this Constitution means.
     - **Supremacy and enforcement:**
       - Confirm that binding obligations prevail within the limits of valid adoption and of their governance layer, and that calling something implementation, support, private, or an emergency does not narrow them.
@@ -433,12 +433,12 @@ See **Anti-Segmentation Principle**.
     - **cross owner lines:**
       - substantively restate one owner layer's obligations inside another owner layer, including giving reader-guidance prose operative effect;
       - treat words in a validity or governance chapter that only start a review, refer a matter, or pass it to a higher level as if they were the final decision on what kind of violation occurred or what penalty follows, when that decision is reserved for the chapters from [Chapter Ten Standing Assessment](../core_10.000_standing_assessment.md#chapter-ten-standing-assessment) through [Chapter Fourteen Anti-Constitutional Misconduct Designation](../core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation);
-      - invent parallel taxonomies or workflows in non-owner layers when the [Chapter One owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) already assigns a canonical home;
+      - invent parallel taxonomies or workflows in non-owner layers when the [Chapter One (*Constitutional Map*) owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) already assigns a canonical home;
     - **narrow rights or misuse the hierarchy:**
-      - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty](../core_20.000_non_regression.md) non-regression and the Chapter Four opening contract;
-      - use Internal Hierarchy as a shortcut to pick a harsher reading, to shrink [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights-Floor protections outside what [Chapter Two](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) expressly allows, or to swap one source layer for another in ordinary reading;
-      - treat Chapter Three definitions as a rival body of law that overrides principles or articles ([Chapter Two — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation)); or
-      - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty](../core_20.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Two**).
+      - recast a question as one of process, governance, or implementation in order to narrow, redefine, or move [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floors contrary to [Chapter Twenty Non-Regression](../core_20.000_non_regression.md) non-regression and the Chapter Four (*Foundational Rights*) opening contract;
+      - use Internal Hierarchy as a shortcut to pick a harsher reading, to shrink [Chapter Four](../core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights-Floor protections outside what [Chapter Two Values and Principles](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation) expressly allows, or to swap one source layer for another in ordinary reading;
+      - [Chapter Two (*Values and Principles*) — §14 Constitutional Interpretation](../core_02.030_constitutional_interpretation.md#14-constitutional-interpretation): treat Chapter Three (*Foundational Definitions*) definitions as a rival body of law that overrides principles or articles; or
+      - for adopters, treat adopted implementation text as overriding this Constitution within the scope of adoption, or as relaxing [Chapter Twenty Non-Regression](../core_20.000_non_regression.md) non-regression floors ([Internal Hierarchy for Adopters](../core_22.000_expansion_supremacy.md#51-internal-hierarchy-for-adopters) in **Chapter Twenty-Two** (*Expansion and Supremacy*)).
 
 ---
 
@@ -505,7 +505,7 @@ See **Anti-Segmentation Principle**.
       - whether an amendment was validly made;
       - which outside texts have been incorporated, and who holds the official copy of each; and
       - how much authority each source carries.
-    - Classified obligations remain owned by their canonical owner homes under the [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
+    - Classified obligations remain owned by their canonical owner homes under the [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights).
     - Practical enforceability of binding constraint claims routes under [Auditability](transparency_and_audit.md#defo11-auditability) and [Contestability](accountability_and_redress.md#defa-s17-contestability).
   - **Out of scope:** Optional guidance, aspirational norms, or policy preferences that do not determine validity of a constitutional claim, system action, or governance act.
 <a id="constitutional-constraint-a"></a>
@@ -554,7 +554,7 @@ See **Anti-Segmentation Principle**.
 - Read with:
   - [Authority Stack and Internal Hierarchy](corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy)
   - [Constitutional Constraint](corpus_and_authority.md#defi12-constitutional-constraint)
-- Read with: [Chapter One — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*positive domain→owner map*, sections 6–11).
+- Read with: [Chapter One (*Constitutional Map*) — constitutional owner register](../core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (*positive domain→owner map*, sections 6–11).
 
 </details>
 
@@ -574,7 +574,7 @@ See **Anti-Segmentation Principle**.
     - **Subcore:** binding constitutional text kept outside the core, in separate files, so the chapters stay readable. The subcore works as follows:
       - **Part of this Constitution:** Each subcore file belongs to one numbered chapter, which lists it. It has the same force as that chapter and binds every adopter without separate incorporation.
       - **Includes the definitions:** The definition files are subcore files of [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions). They hold the full definitions, and its [compass and definition map](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists them.
-      - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-One](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), including high scrutiny under its section 4 for a change that affects rights.
+      - **Amended the same way:** A subcore file changes only by amendment under [Chapter Twenty-One Amendment and Ratification](../core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity), including high scrutiny under its section 4 for a change that affects rights.
       - **Details, never narrows:**
         - the chapter states each guarantee at least in one plain line, and its subcore file gives the full rule and procedure;
         - a subcore file may not narrow its chapter; and

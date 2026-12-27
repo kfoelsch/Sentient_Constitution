@@ -40,7 +40,7 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 - **Not the taxing power:** only an assembly sets taxes, by general rule under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide). The office applies rules and chooses no rate, base, or taxpayer.
 - **Certifies, does not verify itself:** the office certifies fiscal figures, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies those that carry a consequence.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Money in and out:**
   - assesses and collects tax (§4 *Revenue Administration*);
@@ -101,7 +101,7 @@ An assembly decides taxes and spending, and that does not change. Without an ind
     - [Oversight](definitions/apex_oversight_leg.md#oversight): revenue and debt are forecast and certified by an office with no stake in the result;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): the brake switches on as soon as debt passes the ceiling, after a warning well before that, not after a crisis has begun;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because the polity keeps room to borrow in a crisis, and [Flourishing](core_00.000_preamble.md#flourishing), because protected commitments are paid and no one below the survival floor pays more;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness);
 - Chapter Four Articles:
@@ -124,7 +124,7 @@ An assembly decides taxes and spending, and that does not change. Without an ind
 
 The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
+- **Competency gate:** this competency gate covers tax law, public finance, economic forecasting, and the rights of taxpayers.
 - **Named parties:** every firm that advises taxpayers on tax.
 - **No tax advice:** no decision-maker or senior staff member may advise taxpayers on tax, while serving or during the cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **No pay by results:** Subcore 17-A §5.1 *Never Allowed* (*Pay collectors by results*) applies to every decision-maker, staff member, contractor, and system of the office.
@@ -144,17 +144,26 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 
 *In plain terms: the office collects the taxes the law sets, the same way for everyone, and keeps taxpayers' rights.*
 
-The office assesses and collects every tax an assembly enacts, under [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation):
+The office assesses and collects every tax an assembly enacts, under [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation), under the two subsections below.
 
-- **Applying the rules:**
-  - **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 17-A §5.1 *Never Allowed* (*Make secret deals*).
-  - **Even enforcement:** it enforces under Subcore 17-A §7 (*Enforcement*), including the graduated response and the limits on collection.
-  - **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
-- **Serving taxpayers:**
-  - **Taxpayer rights:** it publishes and keeps the rights of Subcore 17-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
-  - **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 17-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
-  - **Ease of use:** it meets the duties of Subcore 17-A §6 (*Ease of Use*).
-  - **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 17-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
+<a id="41-applying-the-rules"></a>
+#### 4.1 Applying the Rules
+
+Collection and enforcement follow enacted rules evenly:
+
+- **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 17-A §5.1 *Never Allowed* (*Make secret deals*).
+- **Even enforcement:** it enforces under Subcore 17-A §7 (*Enforcement*), including the graduated response and the limits on collection.
+- **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
+
+<a id="42-serving-taxpayers"></a>
+#### 4.2 Serving Taxpayers
+
+Taxpayer protections and multi-tier collection follow these rules:
+
+- **Taxpayer rights:** it publishes and keeps the rights of Subcore 17-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
+- **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 17-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+- **Ease of use:** it meets the duties of Subcore 17-A §6 (*Ease of Use*).
+- **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 17-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
 
 <a id="5-forecasts-and-certified-figures"></a>
 ### 5. Forecasts and Certified Figures
@@ -306,7 +315,7 @@ The office applies the schedule as written, without discretion:
 
 To meet the ceiling or the surplus, no assembly, executive, or office may:
 
-- reduce the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor of [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
+- reduce the Rights Floor of Chapter Four (*Foundational Rights*), or any payment that keeps a sentient at the survival floor of [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*);
 - reduce the protected funding floors or reserves of Independent Bodies or forums, or the emergency capacity reserves; or
 - default on public debt without a general rule of the assembly.
 
@@ -404,7 +413,12 @@ For this office:
 
 *In plain terms: the tax office tracks its own errors and delays over time, and how far its forecasts miss.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="111-processes-it-watches"></a>
+#### 11.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Assessment accuracy:** assessments corrected on review or challenge, in each direction, per thousand assessments.
 - **Refunds and corrections:** time to pay refunds and to correct errors.
@@ -413,17 +427,26 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Errors that lean one way:** assessment errors are also charted by kind of taxpayer, so that errors that always fall on the same sentients are found and corrected.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why errors fall more often on some taxpayers, and which forms and guidance prevent honest mistakes.
+<a id="112-capacity"></a>
+#### 11.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="113-security-incidents"></a>
+#### 11.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Taxpayer records:** access to a taxpayer's records outside an assigned task, and release of them outside a published rule;
 - **Payments and refunds:** refunds and protected payments sent to the wrong account, false refund claims paid, and payments made on altered records; and
 - **Records altered:** assessments and ledgers changed outside the office's recorded process, under §10 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="114-learning-from-patterns"></a>
+#### 11.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why errors fall more often on some taxpayers, and which forms and guidance prevent honest mistakes.
 
 ---
 

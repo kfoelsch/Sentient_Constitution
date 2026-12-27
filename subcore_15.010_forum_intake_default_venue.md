@@ -29,7 +29,11 @@ Subcore 15-A is the constitutional owner of **forum intake and default venue**: 
 
 *In plain terms: when a case is filed, the first-touch desk works out what the fight is really about and uses the table here to pick which forum family leads. The table is in the Constitution so the starting forum is the same for every adopter and cannot be chosen by whoever has the most power.*
 
-[Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) states the duty to keep an intake triage body, the primary-stakes test, and the rules that keep routing honest and timely; this file states how a matter is routed.
+**Purpose:** Subcore 15-A establishes the shared intake-triage sequence and default venue table so forum routing is consistent across adopters.
+
+**Role:** [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes) states the duty to keep an intake triage body, the primary-stakes test, and the rules that keep routing honest and timely; this file states how a matter is routed.
+
+**Subcore scope:** This file covers the intake triage body, routing sequence at filing, the default venue table, lead-default limits, special routing rules, and limits on cross-institution coordination.
 
 ### 2. Why Default Venue Is Fixed in the Constitution
 <details>
@@ -55,7 +59,7 @@ Where a case starts shapes how it ends: which experts are heard, which evidence 
     - [Oversight](definitions/apex_oversight_leg.md#oversight): the desk that routes a case cannot decide it;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): a case does not stall while parties argue over where it belongs;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), since disputes that reach the right forum early do less lasting harm;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness): a fixed default venue is first a matter of fairness;
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
@@ -109,7 +113,7 @@ That body also stays within three limits. It:
 
 *In plain terms: the desk first notes what is already verified, treats accusations as unproven, and then picks the lead forum from the table.*
 
-**Routing map from Subcore 10-B §6 (*Verification and Record Requirements*).** Subcore 10-B and Chapter Ten tell forums how to record and *measure* what happened. They do **not** by themselves pick which forum hears the case. At filing, the family's **intake triage body** (first-touch desk) works through this sequence:
+**Routing map from Subcore 10-B §6 (*Verification and Record Requirements*).** Subcore 10-B and Chapter Ten (*Standing Assessment*) tell forums how to record and *measure* what happened. They do **not** by themselves pick which forum hears the case. At filing, the family's **intake triage body** (first-touch desk) works through this sequence:
 
 1. **Check what is already verified:** Note any verified Chapter Ten **Contribution Axis** or **Violation Axis** material — including the impact slot, severity band, process / response character, and standing effect — when those already exist.
 2. **Do not treat accusations as settled facts:** Allegations and provisional labels guide routing and evidence preservation only, until findings exist under **Subcores 3-A to 3-C**.
@@ -138,7 +142,7 @@ At filing, **default** venue follows these rules unless [Chapter Fifteen §6 Tra
 | **Technical Forum Domains** | Any party pattern, but **primary** stake is technical-governance procedure, system-alignment specifications, expert-evidence standards, scientific / engineering / medical administration, comparable knowledge-governance within adopted scope, **or** **Article VI-B** (*Sentience-Status Adjudication Floor*) sentience-status determination on indicators / expert evidence / bounded uncertainty | **Technical** standards, system-alignment specifications, measurement and testing methods, expert administrative procedure, evidence stewardship, textbook or curriculum integrity, standards governance, bounded uncertainty-reduction relevant to adjudication, regulation, or alignment certification, **or** sentience-status indicator adjudication under **Article VI-B** (*Sentience-Status Adjudication Floor*) |
 | **Institutional** | Any **institution** is a **necessary** party **or** the main fight is about what an institution is allowed to do, what it is charged to do, or whether it followed the rules that govern it | What an institution may do, what it is charged to do, the scope it is supervised under, how it is classified, or whether it followed its duties |
 | **Environment** | Anyone can be a party, not only systems, and an Environment Forum must also take part in reviewing any system whose alignment materially affects the environment | **Ecological integrity**, **environmental preconditions**, restoration or remediation of shared ecological systems, attributable environmental burdens, lifecycle or systemic ecological harm, environmental-alignment component review for systems with material ecological exposure, or **pattern** or **systemic** ecological failure where classification, alignment certification, recertification, or Rights-Floor enforcement depends on that determination |
-| **Integrity** | **Integrity** as **the** main issue (including **grave** violation of conflict, procedure, or capture controls), official **constitutional alignment certification** or **ongoing alignment validation** for systems and institutions, **or** a **Chapter Fourteen** ACMD for a Chapter Ten **slot 7, 8, or 9** impact slot as **the** **primary** stake | **Integrity** of office, process, contest pathways, disclosure, conflict rules, anti-capture duties, official system-alignment certification, validation, and recertification using technical-forum inputs and Environment Forum environmental-alignment component determinations where material (**including** **pattern** or **systemic** failure **across** institutions or systems where **Chapter Ten** measurement, a corresponding **Chapter Fourteen** designation, or **Rights-Floor** enforcement depends on that determination) |
+| **Integrity** | **Integrity** as **the** main issue (including **grave** violation of conflict, procedure, or capture controls), official **constitutional alignment certification** or **ongoing alignment validation** for systems and institutions, **or** a **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) ACMD for a Chapter Ten (*Standing Assessment*) **slot 7, 8, or 9** impact slot as **the** **primary** stake | **Integrity** of office, process, contest pathways, disclosure, conflict rules, anti-capture duties, official system-alignment certification, validation, and recertification using technical-forum inputs and Environment Forum environmental-alignment component determinations where material (**including** **pattern** or **systemic** failure **across** institutions or systems where **Chapter Ten** (*Standing Assessment*) measurement, a corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation, or **Rights-Floor** enforcement depends on that determination) |
 | **Constitutional** | **Structural** constitutional validity, **norm** meaning for **all** interpreters, or remedy that **restructures** governance **by constitutional requirement** | **Constitutional** validity or meaning, action **beyond lawful authority**, supremacy, or **class-wide** **structural** remedy |
 
 <a id="6-lead-default-limits"></a>
@@ -158,9 +162,9 @@ At filing, **default** venue follows these rules unless [Chapter Fifteen §6 Tra
 
 These rules limit how the table's default leads interact. They do not replace [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Sixteen section 4**, or the mixed-stakes and asymmetry rules in [Chapter Fifteen §4.4 Mixed Stakes and Routing Asymmetry](core_15.000_forum.md#44-mixed-stakes-and-routing-asymmetry).
 
-- **Primary-stakes collision:** If the main fight is about what an institution is allowed to do, what it is charged to do, or whether it followed the rules that govern it, the Chapter Fourteen **Integrity** lead default (set in **section 7**) does not override the **Institutional** row. **Chapter Fifteen sections 4.4 and 6** govern mixed stakes, necessary institutional parties, and lead forum selection.
-- **Constitutional questions for ruling:** **Integrity** lead for a Chapter Fourteen designation does not displace Chapter Ten numeric slot measurement, sending a question for ruling, or escalation to **Constitutional** forums under **Chapter Sixteen section 4** where constitutional meaning, validity, or class-wide structural remedy requires determination under the **Constitutional** row or through family-to-family escalation.
-- **Anti-self-judging backup:** Where material allegations warrant independent merits review of **Integrity** forum integrity in a Chapter Fourteen designation proceeding concerning a Chapter Ten slot 7–9 record, backup routing under **Chapter Fifteen section 5** and **Chapter Sixteen section 3** applies without narrowing **Chapter Fourteen section 7** or **Article XXIX** (*Justice After Verified Violation*).
+- **Primary-stakes collision:** If the main fight is about what an institution is allowed to do, what it is charged to do, or whether it followed the rules that govern it, the Chapter Fourteen **Integrity** lead default (set in **section 7**) does not override the **Institutional** row. **Chapter Fifteen (*Standards, Routing, and Forum Cases*) sections 4.4 and 6** govern mixed stakes, necessary institutional parties, and lead forum selection.
+- **Constitutional questions for ruling:** **Integrity** lead for a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation does not displace Chapter Ten (*Standing Assessment*) numeric slot measurement, sending a question for ruling, or escalation to **Constitutional** forums under **Chapter Sixteen section 4** where constitutional meaning, validity, or class-wide structural remedy requires determination under the **Constitutional** row or through family-to-family escalation.
+- **Anti-self-judging backup:** Where material allegations warrant independent merits review of **Integrity** forum integrity in a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation proceeding concerning a Chapter Ten (*Standing Assessment*) slot 7–9 record, backup routing under **Chapter Fifteen section 5** and **Chapter Sixteen section 3** applies without narrowing **Chapter Fourteen section 7** or **Article XXIX** (*Justice After Verified Violation*).
 
 <a id="7-special-routing-rules"></a>
 
@@ -179,8 +183,8 @@ These rules limit how the table's default leads interact. They do not replace [C
 
 These rules apply on top of the default venue table in **section 5**. **Section 6** limits how the table's default leads interact.
 
-- **Chapter Fourteen designation:** Where a **Chapter Fourteen** ACMD is the **primary** stake, **Integrity** is the default lead. Keep:
-  - the Chapter Ten numeric impact slot;
+- **Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation:** Where a **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) ACMD is the **primary** stake, **Integrity** is the default lead. Keep:
+  - the Chapter Ten (*Standing Assessment*) numeric impact slot;
   - **Constitutional** certification where needed;
   - institutional-party rules; and
   - anti-self-judging backup under [Chapter Fifteen §6 Transfer, Consolidation, and Anti-Self-Judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) and **Chapter Sixteen section 4**.

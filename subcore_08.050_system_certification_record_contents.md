@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-E**. Until 2026-11-21 its text was in Subcore 8-F (then Chapter Ten) as §§3.1.1–3.1.9 (*Minimum Record Contents*); here they are §§3.1–3.9. Subcore 8-F keeps the overview of the contents, the record-integrity rules, and §3.1.10 *Completeness*.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 8-E**. Until 2026-11-21 its text was in Subcore 8-F (then Chapter Ten (*Standing Assessment*)) as §§3.1.1–3.1.9 (*Minimum Record Contents*); here they are §§3.1–3.9. Subcore 8-F keeps the overview of the contents, the record-integrity rules, and §3.1.10 *Completeness*.
 >
 > **Upstream:** [Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record), which states what the System Certification Record is, who keeps it, and when it is incomplete.
 > **Downstream:** [Subcore 9-F §3 Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record), which follows these contents for an Institution; [CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*).
@@ -28,9 +28,13 @@ Subcore 8-E is the constitutional owner of the **minimum contents of a System Ce
 
 <br>
 
-*In plain terms: Chapter Eight says every certified system has a public, auditable case file. This file is the checklist of what that case file must contain.*
+*In plain terms: Chapter Eight (System Alignment Certification) says every certified system has a public, auditable case file. This file is the checklist of what that case file must contain.*
 
-[Subcore 8-F System Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) states what the System Certification Record is, who keeps it, how it is versioned and challenged, and when it is incomplete; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 8-E specifies every required field of a System Certification Record so that every certified system has an auditable, comparable public case file.
+
+**Role:** [Subcore 8-F System Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) states what the System Certification Record is, who keeps it, how it is versioned and challenged, and when it is incomplete; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the minimum contents of the System Certification Record.
 
 ### 2. Why the Contents Are the Same for Every Adopter
 
@@ -59,7 +63,7 @@ A certification is only as trustworthy as the System Certification Record behind
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients can see what a certified system may and may not be relied on for;
     - [Continuity](core_00.000_preamble.md#continuity): each recertification builds on a complete record of the last;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
 - Chapter Four Articles:
   - [Article XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*).
@@ -213,7 +217,7 @@ The System Certification Record must identify, at minimum:
 
 - **Forum supervision:** the forum family or authority that issued, adopted, referred, sent for ruling, stayed, or reviewed each component, and the supervisory sequence (who oversees what, and in what order) under [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence);
 - **Functional-independence record:**
-  - the four seats required by [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (initiating, verify-or-authorize, record, and contest), including each holder and authority, and the [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) version in force when each seat was held;
+  - the four seats required by [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (initiating, verify-or-authorize, record, and contest), including each holder and authority, and the [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) version in force when each seat was held;
   - every recusal, delegation, substitute, permitted merger, or emergency departure; and
   - enough control-line information to show that the operator or proponent did not verify its own certification claim or control the challenge to it;
 - **Challenge paths:** the named [Subcore 8-F — contestability paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) under [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) and the contestability chain under [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain), showing how affected parties can challenge at each step.

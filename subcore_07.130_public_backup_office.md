@@ -38,7 +38,7 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
 - **Institutions' own reserves:** each institution keeps its own substitutes and emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster). This office comes after them and does not replace them.
 - **Forums:** forums keep their own reserve and succession under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). This office may lend them staff, but never decides a case.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - keeps a reserve corps and lends it to public institutions (§4 *General Reserve Capacity*);
@@ -87,7 +87,7 @@ Every institution could keep its own spare staff, but most would keep too few, a
     - [Oversight](definitions/apex_oversight_leg.md#oversight): competence outside each institution makes capture harder;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient may train in the work of public institutions;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
 - Chapter Four Articles:
@@ -110,7 +110,7 @@ Every institution could keep its own spare staff, but most would keep too few, a
 
 The Public Backup Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers public-institution continuity and handover planning, cross-training and workforce readiness, operational risk assessment, and conflict-free emergency deployment.
+- **Competency gate:** this competency gate covers public-institution continuity and handover planning, cross-training and workforce readiness, operational risk assessment, and conflict-free emergency deployment.
 - **No stake:** no member is lent to an institution in which they hold a [material stake](core_00.000_preamble.md#material-stake), or to a matter in which they have a conflict under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*).
 - **No direction of lent members:** a member lent to an institution works under the rules that govern that institution's function and its independence. Neither the office, nor the institution that pays, nor the governing authority directs their findings or decisions.
 - **No reward from failure:** the office's funding floor does not grow with the number of handovers, and no decision-maker or staff member is paid or ranked by them, so the office never gains when others fail.
@@ -134,16 +134,25 @@ The Public Backup Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 The office keeps a **reserve corps**: sentients who have passed its training in the work of one or more kinds of public institution, sized by a published method to the risk of breakdowns across the institutions it serves.
 
-**How the corps helps:**
+<a id="41-how-the-corps-helps"></a>
+#### 4.1 How the Corps Helps
+
+The corps supports public institutions in four ways:
 
 - **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
 - **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under [Chapter Seven §3.3 Appointment by Sortition](core_07.000_independent_bodies.md#33-appointment-by-sortition). Membership in the corps gives no seat by itself.
 - **Moving to permanent staff:** where a surge persists under [Chapter Seven §5.5 Persistent Surge](core_07.000_independent_bodies.md#55-persistent-surge), a member lent to that body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
-**What it never takes on:** the office never decides a forum case, never exercises enforcement, never imposes or lifts a standing lock, and never takes on a function that checks, funds, or measures the office itself.
+<a id="42-what-it-never-takes-on"></a>
+#### 4.2 What It Never Takes On
 
-**When it is full:** the office publishes its capacity. When it is past that capacity, a handover line skips it under [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover), and it reports the shortfall to the governing authority that funds it.
+The office never decides a forum case, never exercises enforcement, never imposes or lifts a standing lock, and never takes on a function that checks, funds, or measures the office itself.
+
+<a id="43-when-it-is-full"></a>
+#### 4.3 When It Is Full
+
+The office publishes its capacity. When it is past that capacity, a handover line skips it under [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover), and it reports the shortfall to the governing authority that funds it.
 
 <a id="5-cross-training"></a>
 ### 5. Cross-Training
@@ -304,7 +313,12 @@ For this office:
 
 *In plain terms: the office watches how quickly it can send help, how ready its reserve is, and how well its training works.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Deployment time:** time from a request to reserve sentients at work.
 - **Readiness:** reserve roles that could not be filled when needed.
@@ -312,16 +326,25 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Handovers:** the handover measures of [Subcore 19-G §10 Watching Handover Patterns](subcore_19.070_public_function_handover.md#10-watching-handover-patterns) apply in addition.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which training carries over best to real work, and why breakdowns cluster in some institutions.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Access in a handover:** access to a host institution's systems and data that lent members kept after their task ended, under §4 (*General Reserve Capacity*); and
 - **Handover register:** entries in the public handover register changed outside the office's recorded process, under §6 (*Readiness Support*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which training carries over best to real work, and why breakdowns cluster in some institutions.
 
 ---
 

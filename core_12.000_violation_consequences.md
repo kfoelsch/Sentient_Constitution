@@ -2,10 +2,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twelve** — violation consequences (§§3–4): remedy and correction; prevention through general standing locks, with voluntary public accountability expression where used and remedy parity; and lock design and enforcement, including special violation rules, special locks, and interim holds. The other three chapters are [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Sixteen §3); and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Eighteen §§3–5). Each chapter numbers its own sections.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Twelve** (*Violation Consequences*) — violation consequences (§§3–4): remedy and correction; prevention through general standing locks, with voluntary public accountability expression where used and remedy parity; and lock design and enforcement, including special violation rules, special locks, and interim holds. The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) — contribution consequences (Chapter Sixteen §3); and [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Eighteen §§3–5). Each chapter numbers its own sections.
 >
-> - **Constitutional owner (joint with Chapters Ten, Eleven, and Thirteen):** what follows from a verified violation Standing Record. Chapter Twelve decides remedy, correction, safeguards, and locks from that violation Standing Record alone; contribution is not an input to them, except that help given after the violation can count as restitution ([§3.1.2 Remedy](#312-remedy)).
-> - **Anti-relocation rule:** Chapter Twelve does not restate the decision order in Subcore 10-F, the contribution rules in Chapter Eleven, or the final standing effect in Chapter Thirteen. Anti-constitutional-misconduct designation criteria stay in [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+> - **Constitutional owner (joint with Chapters Ten, Eleven, and Thirteen):** what follows from a verified violation Standing Record. Chapter Twelve (*Violation Consequences*) decides remedy, correction, safeguards, and locks from that violation Standing Record alone; contribution is not an input to them, except that help given after the violation can count as restitution ([§3.1.2 Remedy](#312-remedy)).
+> - **Anti-relocation rule:** Chapter Twelve (*Violation Consequences*) does not restate the decision order in Subcore 10-F, the contribution rules in Chapter Eleven (*Contribution Consequences*), or the final standing effect in Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*). Anti-constitutional-misconduct designation criteria stay in [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 > - **Consequence orders against a Chartered Party:** opening a consequence matter, the findings before any order, the ladder from directed correction to receivership, dissolution, and review and enforcement of every order are in [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution).
 
 </details>
@@ -14,9 +14,9 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*inputs and decision order*);
+  - [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*inputs and decision order*);
   - [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) (11.000) (*contribution consequences; not an input here, and never an offset*);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D Questions 1 and 2](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it).
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-D Questions 1 and 2](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it).
 - This file: Question 3 violation consequences: remedy and correction, general standing locks, voluntary public accountability expression, remedy parity, and lock design and enforcement.
 - Downstream:
   - [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect, restoration, and enforcement realism*);
@@ -31,21 +31,21 @@
 
 <br>
 
-Chapter Twelve is the constitutional owner of **violation consequences**: what remedy and correction are owed after a verified violation, which locks prevent recurrence, and how locks are designed and enforced. Its first section sets the order: remedy and correction, then locks.
+Chapter Twelve (*Violation Consequences*) is the constitutional owner of **violation consequences**: what remedy and correction are owed after a verified violation, which locks prevent recurrence, and how locks are designed and enforced. Its first section sets the order: remedy and correction, then locks.
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: something bad happened. This chapter says how to make a durable fix: remedy and correction first, then prevention locks, then voluntary public accountability expression where a restorative pathway uses it, and the remedy-parity rule that keeps the cheap half from outrunning the expensive half.*
 
-**Purpose:** Chapter Twelve decides what follows from a verified violation. It states:
+**Purpose:** Chapter Twelve (*Violation Consequences*) decides what follows from a verified violation. It states:
 
 - remedy and correction, general standing locks, voluntary public accountability expression, and remedy parity and lock preconditions (**section 3**); and
 - how a lock is designed and enforced: definition and attachment, proportionality and calibration, record visibility and escalation, special violation rules, special locks, and interim holds (**section 4**).
 
 **Role:** The chapter is the violation track of Question 3:
 
-- It decides from the violation Standing Record alone, and takes the verified violation record and the slot as fixed. It does not reopen [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measurement.
+- It decides from the violation Standing Record alone, and takes the verified violation record and the slot as fixed. It does not reopen [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measurement.
 - It follows the decision order in **Chapter Ten section 4.4**. A lock controls: no contribution result opens a gated pathway a lock blocks.
-- It hands its result to the final standing effect in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
+- It hands its result to the final standing effect in [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
 
 **Chapter scope:** The chapter covers:
 
@@ -54,9 +54,9 @@ Chapter Twelve is the constitutional owner of **violation consequences**: what r
 
 The chapter leaves:
 
-- contribution consequences to [Chapter Eleven](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences);
-- the decision order to [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) and the final standing effect to Chapter Eighteen; and
-- the anti-constitutional-misconduct designation for qualifying slot 7 to 9 findings to [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+- contribution consequences to [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences);
+- the decision order to [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) and the final standing effect to Chapter Eighteen (*Enforcement*); and
+- the anti-constitutional-misconduct designation for qualifying slot 7 to 9 findings to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 
 
 <a id="2-why-violation-consequences-exist"></a>
@@ -75,7 +75,7 @@ Punishment alone leaves the harmed sentient unrepaired and the cause in place. T
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): those harmed are made whole where possible;
     - [Continuity](core_00.000_preamble.md#continuity): stopping harm from recurring protects shared systems;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§6.1 Correction and Remedy](core_02.000_values_principles.md#61-correction-and-remedy);
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
@@ -88,11 +88,13 @@ Punishment alone leaves the harmed sentient unrepaired and the cause in place. T
 
 ### 3. Violation, Correction, and Prevention
 
-*In plain terms: Something bad happened. How do we create a durable fix? This section answers in order — **remedy and correction**, then **prevention** locks, then **voluntary public accountability expression** where a restorative pathway uses it, and finally the **remedy-parity** rule that keeps the cheap half of this section from outrunning the expensive half. Once Chapter Ten has verified a violation, remedy and correction come from that Standing Record alone — fix what was broken, and change what caused it — then prevention locks hold sensitive gated pathways closed until those conditions are met. Public acknowledgment or apology, if used, is supplementary and never substitutes for repair or locks. Past contribution does not soften the duty, cancel a lock, or substitute for verified repair. Forums supervise implementation and challenge; they do not invent a different consequence from the verified Standing Record.*
+*In plain terms: Something bad happened. How do we create a durable fix? This section answers in order — **remedy and correction**, then **prevention** locks, then **voluntary public accountability expression** where a restorative pathway uses it, and finally the **remedy-parity** rule that keeps the cheap half of this section from outrunning the expensive half. Once Chapter Ten (Standing Assessment) has verified a violation, remedy and correction come from that Standing Record alone — fix what was broken, and change what caused it — then prevention locks hold sensitive gated pathways closed until those conditions are met. Public acknowledgment or apology, if used, is supplementary and never substitutes for repair or locks. Past contribution does not soften the duty, cancel a lock, or substitute for verified repair. Forums supervise implementation and challenge; they do not invent a different consequence from the verified Standing Record.*
 
-This section is the violation side of Question 3. It starts from a violation Standing Record that [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) has verified and [Subcore 10-D](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) has measured, and it decides the violation-side consequences (remedy, correction, and prevention) from that violation Standing Record alone ([Subcore 10-F §4.4 Processing Order](subcore_10.060_standing_integration.md#44-processing-order), step 4). **Independence:** contribution, which [§3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences) covers, is not an input to remedy, correction, safeguard, lock assignment, or voluntary public accountability expression. It may show capacity to perform an obligation, but it cannot change the obligation or the unresolved status that supports it. The one exception is help given after the violation, which can count as restitution under [§3.1.2 Remedy](#312-remedy); help given before the violation never does.
+This section is the violation side of Question 3. It starts from a violation Standing Record verified under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and measured under [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it).
 
-Forums under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) supervise lawful implementation, challenge, interim relief, and timely movement of these decisions. They do not replace this chapter's duty to decide remedy, correction, and prevention from the verified Standing Record. How a forum's work reaches the Standing Record itself is in [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
+From that violation Standing Record alone, it decides remedy, correction, and prevention ([Subcore 10-F §4.4 Processing Order](subcore_10.060_standing_integration.md#44-processing-order), step 4). **Independence:** contribution, which [§3 Contribution Consequences](core_11.000_contribution_consequences.md#3-contribution-consequences) covers, is not an input to remedy, correction, safeguard, lock assignment, or voluntary public accountability expression. It may show capacity to perform an obligation, but it cannot change the obligation or the unresolved status that supports it. The one exception is help given after the violation, which can count as restitution under [§3.1.2 Remedy](#312-remedy); help given before the violation never does.
+
+Forums under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) supervise lawful implementation, challenge, interim relief, and timely movement of these decisions. They do not replace this chapter's duty to decide remedy, correction, and prevention from the verified Standing Record. How a forum's work reaches the Standing Record itself is in [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary).
 
 <a id="31-remedy-and-correction"></a>
 #### 3.1 Remedy and Correction
@@ -149,7 +151,7 @@ Remedy also follows these four rules:
   - Interim relief while a matter is pending stays under [Chapter Sixteen §4 Interim Protection](core_16.000_forum_families_escalation_timeliness_support.md#interim-protection).
 - **Later help as restitution:** Help given before the violation does not count toward remedy. Verified help given by the party who owes the remedy after the conduct the violation finding rests on (for conduct that continues, after it stops) counts as restitution to the extent it repairs, compensates, restores, or makes up the loss to the affected sentients and interests.
   - The integration record credits the help against the remedy owed and says how much of it the help covers.
-  - The credit reduces the remedy still owed. It does not change the violation finding, the Chapter Ten slot, the correction duties, or any lock.
+  - The credit reduces the remedy still owed. It does not change the violation finding, the Chapter Ten (*Standing Assessment*) slot, the correction duties, or any lock.
   - Completed restitution, including credited help, has the effects stated in [Article XXVIII-F](core_04.050_rights_part_f.md#article-xxviii-f-violations-and-standing-locks) (*Violations and Standing Locks*) and [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment).
 
 <a id="313-correction"></a>
@@ -315,7 +317,7 @@ Where restorative pathways for a verified violation include public acknowledgmen
   - independently reviewable for voluntariness and authenticity.
 - Refusal to participate in public expression must not, by itself, increase baseline sanctions, widen a standing lock, or substitute for remedy or correction owed under [§3.1 Remedy and Correction](#31-remedy-and-correction).
 - **Inauthentic or abusive expression:** Public acknowledgment or apology that is materially insincere, manipulative, performative without truthful accountability, or abusive toward affected parties or the public does not satisfy restorative requirements.
-  - It may carry negative justice consequences for the accountable party — including reduced credit for rehabilitation and other lawful restrictions under **Article XXIX-B** (*Restriction Floors*) and [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+  - It may carry negative justice consequences for the accountable party — including reduced credit for rehabilitation and other lawful restrictions under **Article XXIX-B** (*Restriction Floors*) and [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
   - Treating a fake or abusive apology as sufficient repair, or using it to avoid necessary protection, remediation, or locks under [§3.1 Remedy and Correction](#31-remedy-and-correction) and [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks), is non-compliant.
 - No format may impose any of the following beyond what is necessary for truthful accountability and proportionate remediation:
   - degrading treatment;
@@ -401,7 +403,7 @@ The ratio is not a neutral operations metric.
 <a id="4-lock-design-and-enforcement"></a>
 ### 4. Lock Design and Enforcement
 
-*In plain terms: once a lock is needed under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks), this section says how to design and enforce it—how to specify the lock, calibrate it, keep it visible and reviewable, which special locks are mandatory, and which special violation rules change scope or process. It does not reopen Chapter Ten measurement, and it does not let contribution offset a lock.*
+*In plain terms: once a lock is needed under [§3.2 Prevention — General Standing Locks](#32-prevention--general-standing-locks), this section says how to design and enforce it—how to specify the lock, calibrate it, keep it visible and reviewable, which special locks are mandatory, and which special violation rules change scope or process. It does not reopen Chapter Ten (Standing Assessment) measurement, and it does not let contribution offset a lock.*
 
 Design a lock in this order:
 
@@ -504,10 +506,10 @@ A standing lock does not by itself cut off:
 
 - ordinary speech, petition, testimony, defense, or whistleblowing. An expression lock under [§4.4.8 Expression Locks](#448-expression-locks) closes only the verified expression conduct it names;
 - participation as an affected party;
-- the Rights-Floor minimums that standing never reduces: inherent dignity, equal moral standing, survival-critical access, and the required challenge, review, appeal, and remedy pathways ([Subcore 10-F §3.6 The Rights Floor Is Not Reduced](subcore_10.060_standing_integration.md#36-the-rights-floor-is-not-reduced)); or
+- [Subcore 10-F §3.6 The Rights Floor Is Not Reduced](subcore_10.060_standing_integration.md#36-the-rights-floor-is-not-reduced): the Rights-Floor minimums that standing never reduces: inherent dignity, equal moral standing, survival-critical access, and the required challenge, review, appeal, and remedy pathways; or
 - the right to receive regular wages for work that is not part of the verified violation gated pathway.
 
-A gated pathway is not itself a Rights-Floor minimum ([Chapter Four §2.3 Locks and Liberty Restrictions](core_04.000_rights_part_a.md#23-locks-and-liberty-restrictions)). Where Chapter Four sets conditions on a gated pathway, such as the governance vote under [**Article X-B**](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
+A gated pathway is not itself a Rights-Floor minimum ([Chapter Four §2.3 Locks and Liberty Restrictions](core_04.000_rights_part_a.md#23-locks-and-liberty-restrictions)). Where Chapter Four (*Foundational Rights*) sets conditions on a gated pathway, such as the governance vote under [**Article X-B**](core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Governance Participation and Voting Entitlement*), a lock may close it only on those conditions.
 
 A lock may still close any gated pathway listed in [§3.2.1 What a Standing Lock Is](#321-what-a-standing-lock-is) that is tied to the verified risk, including **governance-voting** and **stakeholder-participation**. It may not use those gated pathway limits as a back door to extinguish the protections above.
 
@@ -536,7 +538,7 @@ Special violation rules and special locks later in this section do not replace t
 
 *In plain terms: a lock cannot be escaped by setting up a look-alike. An Operating Party that carries on the locked authority, or is held open for the locked sentient, is a successor and the lock reaches it. Being in the same trade or hiring former colleagues is not enough.*
 
-This test applies wherever a lock, or a gate or limit on a lock, speaks of a successor, including the gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*) and the special locks in [§4.5 Special Locks](#45-special-locks). The party that says an Operating Party is a successor must show it.
+This test applies wherever a lock, or an authority gate or limit on a lock, speaks of a successor, including the authority gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*) and the special locks in [§4.5 Special Locks](#45-special-locks). The party that says an Operating Party is a successor must show it.
 
 <a id="what-counts-as-a-successor"></a>
 - **What counts as a successor:** an Operating Party shown on verified facts to meet at least one of these. For a lock on the Operating Party itself, only the first applies.
@@ -726,7 +728,7 @@ This rule fills the attachment fields as follows:
 <a id="442-adoption-transition-exception-misaligned-rewards"></a>
 - **Adoption Transition exception:** During approved Adoption Transition phases under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*), read with [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), the reporting duty and the forfeiture and retention rules for misaligned rewards do **not** apply to rewards flowing through shared systems solely because those systems are **not yet alignment-certified** or are **not yet fully aligned**, provided:
   - operation stays within a **documented Adoption Transition plan** and published [Adoption Transition gate criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria) under **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*);
-  - the system is proceeding toward [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) on a published cadence, including **conditional** or **deferred certification** where Chapter Eight allows; and
+  - the system is proceeding toward [System Alignment Certification](definitions/system_certification.md#defc-s81-system-alignment-certification) on a published cadence, including **conditional** or **deferred certification** where Chapter Eight (*System Alignment Certification*) allows; and
   - operators and beneficiaries are not **knowingly concealing** misalignment, operating outside approved Adoption Transition scope, or using Adoption Transition status to evade certification, correction, or protected reporting.
 
   The exception does **not** apply where any of the following is present:
@@ -747,7 +749,7 @@ This rule fills the attachment fields as follows:
     - preserve evidence;
     - freeze or separate disputed rewards where proportionate;
     - fix the broken incentives; and
-    - send qualifying Violation Axis slot 7–9 findings to Chapter Fourteen.
+    - send qualifying Violation Axis slot 7–9 findings to Chapter Fourteen (*Anti-Constitutional Misconduct Designation*).
   - **Related locks:** any related lock must satisfy [§4.1 Definition and Attachment](#41-definition-and-attachment), including isolation from networks or environments that recreate the same exploitable gated pathway.
 
 <a id="443-duty-to-resist"></a>
@@ -910,7 +912,7 @@ This rule fills the attachment fields as follows:
   - gaslighting of named sentients: dishonest statements meant to make them doubt their own memory, perception, or judgment, or to damage their trust;
   - threats or calls for force against named sentients, bodies, or places;
   - a named false claim the sentient knowingly spread to defraud, to falsify a custody or verification record, or to flood the info-sphere.
-- **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), or another Chapter Three definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](definitions/agency_consent_expression.md#defp43-hard-content) is never a finding.
+- **Finding:** a verified violation finding in which the sentient's own expression was the means of the harm, under [Harassment and Bullying](definitions/harm_and_proportionality.md#defa14-harassment-and-bullying), [Cruelty](definitions/harm_and_proportionality.md#defa13-cruelty), [Coercion and Manipulation](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) (gaslighting among its forms), [Psychological Harm](definitions/harm_and_proportionality.md#defa17-psychological-harm), or another Chapter Three (*Foundational Definitions*) definition the violation rests on. Expression that is only offensive, disturbing, critical, unpopular, or [hard content](definitions/agency_consent_expression.md#defp43-hard-content) is never a finding.
 - **Choosing the form:**
   - The lock is a limit based on what is said, so it must pass [highest scrutiny](definitions/materiality_and_scrutiny.md#highest-scrutiny) under **Article XI-B** (*Ordinary Expression*). The verified violation finding is the evidence that review needs.
   - It is drawn as narrowly as the conduct allows: a no-contact bar toward the sentients harmed comes before any limit on what the sentient may say to others.
@@ -922,7 +924,7 @@ This rule fills the attachment fields as follows:
 - **Protected subjects or interests:** the sentients harmed, the sentients, bodies, or places the conduct targeted, and, for a false claim, the custody or verification record or the info-sphere it corrupted.
 - **Does not by itself restrict:**
   - expression on the same topic or from the same point of view that is not the named conduct;
-  - criticism of any sentient or institution, dissent, advocacy for changing authority or the Constitution by lawful means, peaceful protest, and press activity ([Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out));
+  - [Chapter Fourteen §5.5 Dissent and Peaceful Protest Carve-Out](core_14.000_misconduct_designation.md#55-dissent-and-peaceful-protest-carve-out): criticism of any sentient or institution, dissent, advocacy for changing authority or the Constitution by lawful means, peaceful protest, and press activity;
   - the protections in [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict), including petition, testimony, defense, whistleblowing, and the sentient's own challenge to the lock.
 
 **Enforcement and correction:**
@@ -947,7 +949,7 @@ Every special lock follows these shared rules:
 
 - **Attachment and restoration:** each carries pre-defined scope and carve-outs, must be recorded using the [§4.1 Definition and Attachment](#41-definition-and-attachment) attachment fields, and may not be lifted, narrowed, or suspended except through its stated independent restoration route.
 - **Verified violation finding only:** each attaches only to a verified violation finding ([§4.1.2 What a Lock Attaches To](#412-what-a-lock-attaches-to)); an Interim Hold is not a lock ([§4.6 Interim Holds and Locks](#46-interim-holds-and-locks)).
-- **No substitution:** a special lock never substitutes for another lock, a [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, or remedy. Where several apply on separately verified facts, each is attached and justified on its own integration record.
+- **No substitution:** a special lock never substitutes for another lock, a [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) designation, or remedy. Where several apply on separately verified facts, each is attached and justified on its own integration record.
 
 These ten are the only special locks. The following fact families do not create one:
 
@@ -979,7 +981,7 @@ This subsection has ten locks:
 
 The full terms are in [Subcore 12-A — §3.1 Forum-Service Standing Lock](subcore_12.010_special_locks.md#31-forum-service-standing-lock). Its guarantees are:
 
-- **Trigger:** a verified failure to recuse where recusal was required and impartiality was materially compromised, whether or not the violation finding also reaches a Chapter Fourteen designation track.
+- **Trigger:** a verified failure to recuse where recusal was required and impartiality was materially compromised, whether or not the violation finding also reaches a Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation track.
 - **What it closes:** merits, appellate, review, emergency, certifier, contested panel-coordination, reserve, substitute, and materially supporting forum roles, across forum families.
 - **How it lifts:** only on a complete independent restoration finding, made outside the compromised forum pathway, that recurrence risk and public-trust injury have been materially reduced after disclosure, correction of affected matters, repair, and recusal requalification. Expertise scarcity, staffing shortage, prior service, reputation, apology, or contribution cannot lift it by itself.
 
@@ -1030,7 +1032,7 @@ The full terms are in [Subcore 12-A — §3.4 Perjury Standing Lock](subcore_12.
 
 The full terms are in [Subcore 12-A — §3.5 Anti-Constitutional Trust Lock](subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock). Its guarantees are:
 
-- **Trigger:** only a final Chapter Fourteen designation.
+- **Trigger:** only a final Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) designation.
 - **What it closes:** direct or indirect influence over Class A, B, and C systems, Constitutional Forums, alignment certification, critical-system stewardship, and the audit, evidence, safety, enforcement, restitution, and protected-reporting pathways, and authority affecting those functions, with look-through to shells, nominees, and other means of functional control.
 - **What it leaves open:** the protections of [§4.1.4 What a Lock Does Not Itself Restrict](#414-what-a-lock-does-not-itself-restrict) in full; it never cuts off the challenge, review, appeal, and remedy pathways the Rights-Floor minimums require.
 - **Restoration is exceptional:** it requires verified restitution, structural correction, disclosure, anti-recurrence safeguards, monitoring, and a published finding of independent review. After a Grave or Catastrophic designation, covered-system and forum influence stays barred unless an independent reviewer publishes specific findings that reinstatement is necessary, proportionate, non-capturing, and safer than continued exclusion.
@@ -1127,7 +1129,7 @@ The full terms are in [Subcore 12-A — §3.10 Creation Lock](subcore_12.010_spe
 An [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway) is interim protection and not a lock. This subsection keeps the two apart:
 
 - **Different trigger:** A hold rests on the Interim Hold grounds in [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway). A lock attaches only to a verified violation finding ([§4.1 Definition and Attachment](#41-definition-and-attachment)).
-- **No standing effect:** A hold is not a verified input, a [Standing Record](definitions/standing.md#defa312-standing-record), or a standing effect. It supplies nothing to Chapter Ten, and its lapse or its being set aside supplies nothing either.
+- **No standing effect:** A hold is not a verified input, a [Standing Record](definitions/standing.md#defa312-standing-record), or a standing effect. It supplies nothing to Chapter Ten (*Standing Assessment*), and its lapse or its being set aside supplies nothing either.
 - **Never converted:** A hold is not turned into a lock by passing time, by an extension, or by the merits matter being opened. If a violation finding is verified, the lock is designed and justified on its own integration record from the finding.
 - **Time counts:** Where a lock with a time bound later attaches on the same gated pathway for the same facts, time already spent under a hold on that gated pathway counts toward that bound. It does not count toward the corrective conditions, which are met by what is done.
 - **No substitute for a lock:** Once the hold's bound and its single extension have passed ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline)), the gated pathway reopens unless a verified violation finding supports a lock.

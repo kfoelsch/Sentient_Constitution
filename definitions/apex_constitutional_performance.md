@@ -5,9 +5,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-J**; until 2026-11-20 it was the Constitutional Performance band file in the core, and until 2026-12-11 it was Subcore 3-O, *Constitutional Performance Definitions*, placed after the band files. It is the **Chapter Three** home of the **Constitutional Performance** measurement family, which serves both constitutional aims and is not a Tetrad leg. Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-J**; until 2026-11-20 it was the Constitutional Performance band file in the core, and until 2026-12-11 it was Subcore 3-O, *Constitutional Performance Definitions*, placed after the band files. It is the **Chapter Three** (*Foundational Definitions*) home of the **Constitutional Performance** measurement family, which serves both constitutional aims and is not a Tetrad leg. Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Upstream:** [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty).
 
 </details>
@@ -16,7 +16,7 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
+  - [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
 - Downstream: the definitions this family measures, in the topic group [*Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty*](efficiency_capacity_dependency.md#defc-s2-constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty).
 - Read with: [Subcore 8-B §4 Whole-System Certification Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) (S8-B §4) through [Subcore 8-B §6 Rights-Floor and Domain Evaluations](../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) (S8-B §6), where whole-system performance is in question.
@@ -51,7 +51,7 @@ A system can satisfy each process requirement and still deliver little, or deliv
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](../core_00.000_preamble.md#flourishing): outcomes for sentients are what the rules exist to deliver;
     - [Continuity](../core_00.000_preamble.md#continuity): measuring waste protects the time and resources shared systems need;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§9.1 Productive Capacity (Instrumental Good)](../core_02.010_values_principles_continuity_aim.md#91-productive-capacity-instrumental-good);
   - [§9.2 Constitutional Efficiency](../core_02.010_values_principles_continuity_aim.md#92-constitutional-efficiency);
   - [§12.3 Minimization of Avoidable Burden](../core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden).

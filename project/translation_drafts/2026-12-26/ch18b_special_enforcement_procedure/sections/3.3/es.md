@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 0c49a33eed98f08b107b51e1f59cc8fa7d32b4e497ebc66446fca526aef210bc -->
+<!-- source-file-sha256: b843443c32290c441ec0791e9cf359a06a277a60b464e25bb7fe3d1f930cdfbf -->
 <!-- canonical-section-sha256: b4bf33c75c018641bf0925b5d848181cf7b98be6f89dd46c50e9b2b5ecceaeef -->
 <!-- source-title: 3.3 Seizure, Third Parties, and Return -->
 <!-- source-anchor: #33-seizure-third-parties-and-return -->

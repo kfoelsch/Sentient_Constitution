@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-F**; until 2026-11-20 it was the apex file of the Flourishing aim in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Flourishing** constitutional aim. Read the **O/M/A/C** definition first; the definitions of its building blocks, measures, and clusters live in the topic files linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-F**; until 2026-11-20 it was the apex file of the Flourishing aim in the core. It is the **Chapter Three** (*Foundational Definitions*) canonical O/M/A/C home and hierarchy map for the **Flourishing** constitutional aim. Read the **O/M/A/C** definition first; the definitions of its building blocks, measures, and clusters live in the topic files linked from [Constitutional Aim Decomposition](#constitutional-aim-decomposition). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Upstream:** [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** the topic files, listed in the [Chapter Three Compass and Definition Map](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 </details>
@@ -13,13 +13,13 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
+- Upstream: [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Downstream:
   - Chapter Two Flourishing Aim principles:
     - [Chapter Two §2.1 Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (2.000 §2.1);
     - [Chapter Two §3 Foundational Objective: Wellbeing](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim) (2.000 §3);
     - [Chapter Two §6 Trust](../core_02.000_values_principles.md#6-trust-and-trustworthiness-coordination-integrity) (2.000 §6);
-  - Chapter Two governance application: [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](../core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5);
+  - Chapter Two (*Values and Principles*) governance application: [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](../core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5);
   - the definitions under this aim: [Constitutional Aim Decomposition](#constitutional-aim-decomposition) and the topic files listed in the [Chapter Three Compass and Definition Map](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000).
 - Read with:
   - the definitions this aim leans on most:
@@ -66,7 +66,7 @@ A system can meet every procedural rule and still leave the sentients it serves 
     - [Oversight](apex_oversight_leg.md#oversight): outcomes are checked, not assumed;
     - [Timeliness](apex_timeliness_leg.md#timeliness): help that comes too late does not serve wellbeing;
   - [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims): the [Flourishing](../core_00.000_preamble.md#flourishing) aim, which this file defines;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§2 Flourishing Aim: Introduction](../core_02.000_values_principles.md#2-flourishing-aim-introduction);
   - [§3 Foundational Objective: Wellbeing (Flourishing Aim)](../core_02.000_values_principles.md#3-foundational-objective-wellbeing-flourishing-aim).
 
@@ -92,7 +92,7 @@ A system can meet every procedural rule and still leave the sentients it serves 
   - **Primary measure:** [Flourishing measurement family](#measuring-flourishing) — *Are sentients actually sustained in life, safety, and access to essentials?* This line only points to the measures; the how-to-measure rules sit on each linked definition.
     - **Main outcome measure:** [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing).
     - **Topic map:** [Constitutional Aim Decomposition](#constitutional-aim-decomposition).
-    - **Searchable index:** [Chapter Three alphabetical directory](../core_03.000_definitions_home.md#definitions-a-z).
+    - **Searchable index:** [Chapter Three (*Foundational Definitions*) alphabetical directory](../core_03.000_definitions_home.md#definitions-a-z).
   - **Primary assessment:**
     - Judge under the [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad), scaled to [material stake](../core_00.000_preamble.md#material-stake).
     - Tie claimed flourishing results to the [constituent](#constitutional-aim-decomposition) conditions and to outcomes sentients actually experience, under Subcore 3-C and [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](../core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline).
@@ -114,7 +114,7 @@ A system can meet every procedural rule and still leave the sentients it serves 
 
 *In plain terms: this map lists Flourishing's building blocks — truth, safety, trustworthiness, and meaningful agency — and where each definition lives.*
 
-Definitions under this aim inherit this aim's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+Definitions under this aim inherit this aim's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Constituents** (named in [Preamble §1 The Model](../core_00.000_preamble.md#flourishing)) — definition home and joint-invocation cluster:
 

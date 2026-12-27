@@ -51,12 +51,12 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 - **Its work:**
   - watches and assesses material risks to others across every field ([§4 Watching and Assessing Risk](#4-watching-and-assessing-risk)), including the risk finding on which a practice license or practice clearance may be required;
   - [§4.5 Environmental Stress](#45-environmental-stress): monitors environmental stress at all times, as a primary responsibility;
-  - keeps the Public Risk Register and issues warnings ([§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings)); and
-  - refers risks to the forums and other bodies that can act on them ([§6 Referral](#6-referral)).
+  - [§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings): keeps the Public Risk Register and issues warnings; and
+  - [§6 Referral](#6-referral): refers risks to the forums and other bodies that can act on them.
 - **Its bounds:**
-  - works within firm limits on its power and accuracy-based incentives ([§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives));
+  - [§3.3 Limits on Power and Accuracy Incentives](#33-limits-on-power-and-accuracy-incentives): works within firm limits on its power and accuracy-based incentives;
   - [§7 Working with the Other Offices](#7-working-with-the-other-offices): works with the other offices; and
-  - keeps a public trail of its work, including its track record of past warnings against what happened, and can be audited and challenged ([§8 Records, Audit, and Challenge](#8-records-audit-and-challenge)).
+  - [§8 Records, Audit, and Challenge](#8-records-audit-and-challenge): keeps a public trail of its work, including its track record of past warnings against what happened, and can be audited and challenged.
 
 **Out of scope:**
 
@@ -67,7 +67,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - **Openness and honesty:**
-  - every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors ([Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections));
+  - [Subcore 19-A §3.2 Public Institutions: Open Basis, Public Reply, and Track Record](subcore_19.010_governance_disclosure.md#32-public-institutions-open-basis-public-reply-and-track-record) and [Chapter Seven §6.3 Open Work and Corrections](core_07.000_independent_bodies.md#63-open-work-and-corrections): every finding, warning, public reply, and scored track record follows the shared public-institution and Independent Body openness floors;
   - each risk assessment maps root causes and interdependent risk factors and compares candidate mitigation strategies — including the risks of restricting, delaying, or not acting; and
   - the office says just as plainly when a feared risk is small.
 - **Protection and limits:**
@@ -99,7 +99,7 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
     - [Participation](definitions/apex_participation_leg.md#participation): sentients can see the risks they are exposed to and report risks they see;
     - [Timeliness](definitions/apex_timeliness_leg.md#timeliness): risks are seen and brought before those who can act early enough to matter;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because irreversible and catastrophic harm is seen early, and [Flourishing](core_00.000_preamble.md#flourishing), because a claim of risk is tested in public before it is used to restrict anyone;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
@@ -222,7 +222,7 @@ The office watches these risks:
 Each assessment follows these rules:
 
 - **Measurement and standards:**
-  - **One measure of risk:** the office assesses each risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units ([Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk)).
+  - **One measure of risk** ([Subcore 10-D LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk)): the office assesses each risk as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it, names who would bear it and whether they accepted it, and — wherever shared standards allow — states its size in Lifespan Equivalent Units.
   - **Figures for environmental stress:** for each pressure on living systems, such as greenhouse gases, water use, habitat loss, or lasting pollutants, it publishes how many Lifespan Equivalent Units each unit added can be expected to cost others:
     - **What the figure covers:** every material kind of harm, how the pressures worsen one another, how stressed the affected ecosystem already is, and the chance of crossing a tipping point, with its uncertainty stated and updated as the evidence changes
     - **Who uses it:** Operating Parties, under [Subcore 2-A §3.3 Environmental Stress](subcore_02.010_process_monitoring_statistical_process_control.md#33-environmental-stress)
@@ -356,7 +356,7 @@ Information held or published by the office follows [Subcore 4-A §7 Data Classi
 - **Public baseline (Type O):** the Public Risk Register, warnings, findings, methods, referrals, and responses are **Type O** public oversight disclosures.
 - **Personal and reporter data (Type I):** identities of sentients who submit protected reports and any personal details not within the sole-operator exception in [§5.2 Warnings and Naming](#52-warnings-and-naming) remain protected as **Type I**.
 - **Temporary security details (Type S):** exploit or vulnerability details whose immediate release would enable harm are held temporarily as **Type S** and published once the restriction window ends under [§9 Statistical Process Control](#9-statistical-process-control).
-- **Non-accessible data (Type N):** the office never collects, holds, or releases **Type N** neurocognitive or internal data ([Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)).
+- **Non-accessible data (Type N)** ([Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*)): the office never collects, holds, or releases **Type N** neurocognitive or internal data.
 
 <a id="6-referral"></a>
 ### 6. Referral
@@ -506,24 +506,38 @@ For this office:
 
 *In plain terms: the office scores its own warnings against what actually happened, so that its stated confidence can be trusted and its blind spots found.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Warnings scored:** its findings and warnings compared, over time, with the published outcome data of the Public Information Office and the Public Safety Office, as [§7 Working with the Other Offices](#7-working-with-the-other-offices) provides.
 - **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
 - **Environmental stress:** how closely its past estimates of the total and its trend match what was later measured.
 - **Timeliness:** time from a report or referral to a published finding, and findings overturned on challenge.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which early signs come before harm, and why some risks rise together.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Register and warnings:** entries in the Public Risk Register and published warnings changed outside the office's recorded process, under [§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings);
 - **Warnings seen early:** warnings seen by any recipient before their release to everyone, under [§5.2 Warnings and Naming](#52-warnings-and-naming); and
 - **Those who report:** exposure of the identity of a sentient who reported a risk.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which early signs come before harm, and why some risks rise together.
 
 ---
 

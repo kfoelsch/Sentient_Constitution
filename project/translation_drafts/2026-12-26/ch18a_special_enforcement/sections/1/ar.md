@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-- المصدر السابق: [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- المصدر السابق: [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - اقرأ مع: [Subcore 17-B §1 Purpose, Role, and Scope](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **الدور:** موضع هذا الملف:
 
-- يتلقى الخطوات التي يحيلها إليه [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement). ويبقى باقي الأمر الملزم بموجب [Chapter Eighteen Enforcement](core_17.000_enforcement.md#chapter-eighteen-enforcement).
-- يضيف إلى الأقسام 3 إلى 7 من [Chapter Eighteen](core_17.000_enforcement.md#chapter-eighteen-enforcement) ولا يخفضها قط. ولا يضيف نوعاً جديداً من العواقب ولا يعيد فتح أي أمر ملزم.
+- يتلقى الخطوات التي يحيلها إليه [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement). ويبقى باقي الأمر الملزم بموجب [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement).
+- يضيف إلى الأقسام 3 إلى 7 من [الفصل الثامن عشر: التنفيذ](core_18.000_enforcement.md#chapter-eighteen-enforcement) ولا يخفضها قط. ولا يضيف نوعاً جديداً من العواقب ولا يعيد فتح أي أمر ملزم.
 - تقرأ قواعده مع **المادة XXIX** (*العدالة بعد انتهاك موثق*) حتى لا تتحول أي خطوة إلى انتقام أو قسوة أو عقوبة ثانية.
 
 تطبق كل خطوة في هذا الملف هذه المبادئ:
@@ -35,7 +35,7 @@
 
 يبين الملف كيف تطبق المبادئ حين يتعلق الأمر بالمال أو الأصول أو القوة، ولا يعيد بيانها.
 
-**نطاق الفصل:** يشمل:
+**نطاق الفرع الدستوري:** يشمل:
 
 - **المال والحجز:** تجميد المال أو الأموال أو الأصول الأخرى أو حجزها أو أخذها أو استردادها، مع حماية ما يحتاجه الكائن ذو الإحساس للعيش ومن يعتمد على الطرف.
 - **العنف المحتمل:** أي استخدام للقوة البدنية أو تهديد بها، وأي تنفيذ لأمر ملزم يتوقع فيه العنف على نحو معقول، مع خفض التصعيد أولاً والقوة كملاذ أخير فقط.

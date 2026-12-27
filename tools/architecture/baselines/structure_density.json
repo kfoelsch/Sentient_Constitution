@@ -75,10 +75,6 @@
       "snippet": "ungrouped | 8.2 How the Full Chain Fits Together | 1. **Separate the seats for every materially binding act** ([Chapter Six](core_06.000_functional_ind"
     },
     {
-      "key": "core_02.000_values_principles.md::11b20515a7fa",
-      "snippet": "ungrouped | 4.1 Engaging Risk | - **What counts:** risk is assessed as [Risk](definitions/safety_resilience_emergency.md#defc-s65-ri"
-    },
-    {
       "key": "core_02.000_values_principles.md::1dec15f6e1d1",
       "snippet": "ungrouped | 3.1.3 Fair Treatment | - Sentients in similar situations should be treated by the same basic rules."
     },
@@ -109,10 +105,6 @@
     {
       "key": "core_02.000_values_principles.md::c7e3121667d3",
       "snippet": "ungrouped | 3.3 Anti-Degrading Process | - degrading treatment;"
-    },
-    {
-      "key": "core_02.000_values_principles.md::d4218b1fc522",
-      "snippet": "overlong | 4.1 Engaging Risk | - **Watched in public:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#s"
     },
     {
       "key": "core_02.000_values_principles.md::d9740c51d8f6",
@@ -165,10 +157,6 @@
     {
       "key": "core_02.010_values_principles_continuity_aim.md::5c9d34c5e0f8",
       "snippet": "ungrouped | 11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable) | - sentient opportunity;"
-    },
-    {
-      "key": "core_02.010_values_principles_continuity_aim.md::6b97c6d9153a",
-      "snippet": "ungrouped | 8. Continuity Aim: Introduction | - **Continuity starts from an honest picture:**"
     },
     {
       "key": "core_02.010_values_principles_continuity_aim.md::7b0327b055f2",
@@ -251,24 +239,8 @@
       "snippet": "ungrouped | 14.1 Constitutional No-Bypass Principle | - label;"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::01b5276801eb",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **Only to a backup that can take it:** a backup that is over capacity by its published measure is "
-    },
-    {
       "key": "core_02.040_stewardship_capacity_principles.md::0624ad6e47b6",
       "snippet": "ungrouped | 16.5 Duty to Resist | - **No compliance defense:** No instruction, order, policy, or contract requiring unlawful or uncons"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::0e1ff322e23e",
-      "snippet": "ungrouped | 16.4 Aligned Self-Organization | - Contribution creates no duty, license, or mandate to look for wrongdoing, investigate suspected wr"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::1b6854a42e38",
-      "snippet": "ungrouped | 15.8 Emergency Reserve Roster | - **Only in an emergency:** a call is made only to restore capacity in a declared emergency, a capac"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::1d337b9f213d",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goe"
     },
     {
       "key": "core_02.040_stewardship_capacity_principles.md::3b24bd2cfd58",
@@ -279,18 +251,6 @@
       "snippet": "ungrouped | 15.3 Openness Aspiration | - **What it is:** the throughline connecting **Pillar 3**'s two facets — [§15.1 Distributed Understa"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::3cc7f2856385",
-      "snippet": "ungrouped | 15.7 Missed Windows Escalate | - **What stands keeps standing:** the requirement, protection, or duty stays as it was until the rev"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::68054549bbd8",
-      "snippet": "ungrouped | 16.4 Aligned Self-Organization | - inquiry"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::8440b3556c96",
-      "snippet": "ungrouped | 15.7 Missed Windows Escalate | - **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahe"
-    },
-    {
       "key": "core_02.040_stewardship_capacity_principles.md::a07d589d6b0e",
       "snippet": "ungrouped | 16.6 Portable Competence | - **Seats stay separate:** Learning another seat's work is not holding that seat. Rotation must not "
     },
@@ -299,16 +259,8 @@
       "snippet": "ungrouped | 15.5.1 Parallelization | - **What can run in parallel:**"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::b9fe4738d765",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body a"
-    },
-    {
       "key": "core_02.040_stewardship_capacity_principles.md::caa834a69569",
       "snippet": "overlong | 16.6 Portable Competence | - **Understanding across the seams:** Stewards of neighboring functions know enough of each other's "
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::fa28f1577ad7",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **In a capacity emergency, the panel first:** where no backup with capacity can begin in time, the"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::010fc45f7ff2",
@@ -317,10 +269,6 @@
     {
       "key": "core_02.050_governance_incentive_application.md::078f2fb70f88",
       "snippet": "ungrouped | 17.6 Standardization | - It does not standardize values, ends, or lawful choices."
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::0aa500428994",
-      "snippet": "overlong | 17.9 Private Primary Roles | - **No rivals:** no sentient holds Primary Roles in two institutions that compete in the same market"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::0bc7197252d7",
@@ -341,10 +289,6 @@
     {
       "key": "core_02.050_governance_incentive_application.md::51ca88b912ca",
       "snippet": "ungrouped | 19.1.2 What Incentives Must Not Do | - anti-constitutional conduct;"
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::888e79a515ad",
-      "snippet": "overlong | 17.9 Private Primary Roles | - **Cooling-off after public service:** a sentient who leaves a public Primary Role takes no Primary"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::88b71618c349",
@@ -369,10 +313,6 @@
     {
       "key": "core_02.050_governance_incentive_application.md::c5d27a75cf23",
       "snippet": "ungrouped | 17.6 Standardization | - Published"
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::cb1dfff0753f",
-      "snippet": "ungrouped | 17.9 Private Primary Roles | - **No rivals:** no sentient holds Primary Roles in two institutions that compete in the same market"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::deede96a3e1b",
@@ -737,10 +677,6 @@
     {
       "key": "core_04.020_rights_part_c.md::7557f02003b4",
       "snippet": "ungrouped | Article XV-B: Procedural Integrity and External Review | - **Requirement:** At defined intervals, independent external review of covered bodies is m"
-    },
-    {
-      "key": "core_04.020_rights_part_c.md::78590c1a8d3b",
-      "snippet": "ungrouped | Article XII-A: Assembly, Dissent, and Peaceful Protest | - open, support, extend, or aggravate a violation Standing Record under [Subcore 10-B](subc"
     },
     {
       "key": "core_04.020_rights_part_c.md::8ce2a850b20e",
@@ -1119,10 +1055,6 @@
       "snippet": "ungrouped | Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives | - **Adoption Transition-scoped Asset Remediation:** A **docume"
     },
     {
-      "key": "core_04.060_rights_part_g.md::3d1f8d0c7a46",
-      "snippet": "overlong | Article XXXIII-G: Non-Compliant Property and Systems; Voluntary Turnover Incentives | - **Possession floor:** If you lawfully own or use something, t"
-    },
-    {
       "key": "core_04.060_rights_part_g.md::68cb54037e98",
       "snippet": "ungrouped | Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization | - administrative convenience;"
     },
@@ -1223,10 +1155,6 @@
       "snippet": "ungrouped | 8.7 If a Failure Is Not Resolved | - directed correction;"
     },
     {
-      "key": "core_05.000_charters.md::30518997c651",
-      "snippet": "ungrouped | 9.3 Regular Review | - **How often:** On the cadence its class sets in [Chapter Sixteen §5 Timely Resolution, Materiality"
-    },
-    {
       "key": "core_05.000_charters.md::39b350d4dd61",
       "snippet": "overlong | 3.6 If a System Charter or Institutional Charter Is Missing | - **Response window:** The Chartered Party responds inside the response window, which i"
     },
@@ -1237,10 +1165,6 @@
     {
       "key": "core_05.000_charters.md::63b84415ba2f",
       "snippet": "ungrouped | 7.7 The Formation Check Statement | - names each covered office;"
-    },
-    {
-      "key": "core_05.000_charters.md::6556b7faa7c7",
-      "snippet": "ungrouped | 9.3 Regular Review | - whether the stated purpose and limits still match what the Chartered Party actually does, and its "
     },
     {
       "key": "core_05.000_charters.md::677728e7cebe",
@@ -1291,10 +1215,6 @@
       "snippet": "overlong | 5.1 What a System Charter States | 13. **System Data Types Record:** for a system with material impact, a [Charter Pointer](definitions"
     },
     {
-      "key": "core_05.000_charters.md::ac99f486d93e",
-      "snippet": "ungrouped | 9.3 Regular Review | - a material incident happens, meaning an event, or a connected series of events, whose harm (actual"
-    },
-    {
       "key": "core_05.000_charters.md::b25e3c61629e",
       "snippet": "ungrouped | 8.5 When a Dissolved Chartered Party Returns | - **When the lock applies:** The Dissolution Reformation Lock under [Chapter Twelve §4.5 Special Loc"
     },
@@ -1337,10 +1257,6 @@
     {
       "key": "core_06.000_functional_independence_separation_of_duties.md::07c2609d1950",
       "snippet": "overlong | 7.4 Joint Professional Practice | - **Listed acts:** For an act listed for a practice license or practice clearance under [Article XII"
-    },
-    {
-      "key": "core_06.000_functional_independence_separation_of_duties.md::28ed4b2e9761",
-      "snippet": "ungrouped | 7.3 Seats Held in Common | - **Identity and attribution data (Type K; also Type I where personal):** used only to verify who he"
     },
     {
       "key": "core_06.000_functional_independence_separation_of_duties.md::2ed6d1af8678",
@@ -1395,10 +1311,6 @@
       "snippet": "ungrouped | 5. Wrong-Seat Routing | 1. decline that step without purporting to decide its merits;"
     },
     {
-      "key": "core_06.000_functional_independence_separation_of_duties.md::ffe64276bee7",
-      "snippet": "ungrouped | 7.3 Seats Held in Common | - is stated in the group's System Charter or Institutional Charter ([Chapter Five §5.1 What a System"
-    },
-    {
       "key": "core_07.000_independent_bodies.md::24e60f4bd292",
       "snippet": "ungrouped | 6.1.3 One-Way Statistics | - **Constitutional alignment:** measuring how well public work serves the [Two Constitutional Aims]("
     },
@@ -1421,10 +1333,6 @@
     {
       "key": "core_07.000_independent_bodies.md::74ad565e601e",
       "snippet": "ungrouped | 3.7 Forum Families | - **Rulings are reviewed on appeal:** a ruling in a forum case is reviewed through appeal and second"
-    },
-    {
-      "key": "core_07.000_independent_bodies.md::7d5ac2789e41",
-      "snippet": "ungrouped | 3.3 Appointment by Sortition | - **Who runs it:** the Electoral Office runs the draw from the pool the body certifies, under [Subco"
     },
     {
       "key": "core_07.000_independent_bodies.md::87a3a71d323b",
@@ -1457,10 +1365,6 @@
     {
       "key": "core_07.000_independent_bodies.md::f6d975933aaa",
       "snippet": "ungrouped | 5.4 Staffing a Surge | - **Accelerated training:** it may run funded, accelerated reserve training;"
-    },
-    {
-      "key": "core_11.000_contribution_consequences.md::0369a31a1b20",
-      "snippet": "ungrouped | 3.2 Competency Bars and Clearances | - **Clearance continues:** once granted and open, clearance stays in force by default. Retesting hap"
     },
     {
       "key": "core_11.000_contribution_consequences.md::0dcee51fb173",
@@ -1603,10 +1507,6 @@
       "snippet": "overlong | 3.4.1 Opened-Remedy Precondition | - <a id=\"341-special-locks-urgency-bridge\"></a>**Special locks:** this precondition applies to the s"
     },
     {
-      "key": "core_12.000_violation_consequences.md::9f4f5627e7de",
-      "snippet": "overlong-prose | 3. Violation, Correction, and Prevention | This section is the violation side of Question 3. It starts from a violation Standing Record that [S"
-    },
-    {
       "key": "core_12.000_violation_consequences.md::a30c918e44ec",
       "snippet": "overlong | 4.5.9 Risk Authority Standing Lock | - **Trigger:** a verified violation finding of one failure or more in handling a risk to others that"
     },
@@ -1671,28 +1571,8 @@
       "snippet": "ungrouped | 4.5.4 Perjury Standing Lock | - **Trigger:** a verified violation finding, still open or not repaired in a way that matters, that "
     },
     {
-      "key": "core_13.000_final_effect_restoration_enforcement.md::0f0a0d57a5d2",
-      "snippet": "ungrouped | 3.1 Anti-Aggregation of Gated-Pathway Effects | - a profile;"
-    },
-    {
-      "key": "core_13.000_final_effect_restoration_enforcement.md::35da15ae9c1a",
-      "snippet": "inline-list | 3.3 Public Notice of Violation Findings | - **What the notice says:** the event or pattern; the subject found responsible; the duty violated; "
-    },
-    {
       "key": "core_13.000_final_effect_restoration_enforcement.md::3ddcd935e86d",
       "snippet": "overlong | 3.2 Plain Statement of Effect and Burden | - **Felt-burden measure:** Adopters must measure, under the [Participation measurement family](defin"
-    },
-    {
-      "key": "core_13.000_final_effect_restoration_enforcement.md::54a22dc0f934",
-      "snippet": "overlong | 3.1 Anti-Aggregation of Gated-Pathway Effects | - **Gatekeeper check:** A **gatekeeper** is a party that decides who takes or keeps a role or access"
-    },
-    {
-      "key": "core_13.000_final_effect_restoration_enforcement.md::5fff311db848",
-      "snippet": "ungrouped | 3.1 Anti-Aggregation of Gated-Pathway Effects | - The answer states only whether an effect applies to the gated pathway the gatekeeper gates, what i"
-    },
-    {
-      "key": "core_13.000_final_effect_restoration_enforcement.md::697cd2f1a811",
-      "snippet": "overlong | 3.1 Anti-Aggregation of Gated-Pathway Effects | - **No passing on:** The gatekeeper may use the answer only to decide that gated pathway. It may sha"
     },
     {
       "key": "core_13.000_final_effect_restoration_enforcement.md::6dbbef2f22db",
@@ -1701,10 +1581,6 @@
     {
       "key": "core_13.000_final_effect_restoration_enforcement.md::6f06822a1a7b",
       "snippet": "overlong-prose | 5.4 Anti-Evasion and Look-through Authority | **Forming a successor despite an outstanding lock.** Forming a successor ([Chapter Twelve §4.1.7 "
-    },
-    {
-      "key": "core_13.000_final_effect_restoration_enforcement.md::80e2718590ea",
-      "snippet": "overlong-prose | 4.1 Reassessment and Restoration Outcomes | Restoration is not automatic forgiveness, record erasure, or contribution offset. Partial completio"
     },
     {
       "key": "core_13.000_final_effect_restoration_enforcement.md::8ffe3f26ecb6",
@@ -1921,10 +1797,6 @@
     {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::8dba393c0d83",
       "snippet": "ungrouped | 3.3 Institutional Forums | - what an institution is allowed to do;"
-    },
-    {
-      "key": "core_16.000_forum_families_escalation_timeliness_support.md::8fdf06a8c14d",
-      "snippet": "overlong | 7.3 Starting and Ending a Capacity Emergency | - **Too long:** a capacity emergency that continues past three consecutive reviews under [Subcore 16"
     },
     {
       "key": "core_16.000_forum_families_escalation_timeliness_support.md::9e0a28458afd",
@@ -2167,10 +2039,6 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - amendment procedure requirements (**section 3**);"
     },
     {
-      "key": "core_21.000_amendment_ratification.md::3496e0fe5b30",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - numeric Contribution and Violation slots to [Subcore 10-D](subcore_10.040_standing_measurement.md#"
-    },
-    {
       "key": "core_21.000_amendment_ratification.md::43b0df115954",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **How a change is made:** the one procedure by which a change is proposed, heard, answered, decide"
     },
@@ -2189,10 +2057,6 @@
     {
       "key": "core_21.000_amendment_ratification.md::a9ddbc8e2280",
       "snippet": "ungrouped | 12.1 Deliberate Adoption | - **Auditable to scale:** auditability must meet a standard proportionate to system class, material "
-    },
-    {
-      "key": "core_21.000_amendment_ratification.md::cc1389b603df",
-      "snippet": "ungrouped | 9. Review Triggers | - rights (**Chapter Four**)"
     },
     {
       "key": "core_21.000_amendment_ratification.md::ea957a6b0f30",
@@ -2237,10 +2101,6 @@
     {
       "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::9a2b392ed85a",
       "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - which forum family decides which primary question, and why — that remains in Chapter Fifteen;"
-    },
-    {
-      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::e240e0e4221b",
-      "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - forum formation, chamber structure, panel formation, disclosure, and recusal (**CF-15.405** (*Foru"
     },
     {
       "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::53ad5db8c6b6",
@@ -2339,6 +2199,10 @@
       "snippet": "overlong-prose | CF-15.415 §1 Purpose, Role, and Scope | **Constitutional linkage.** Each forum family must have an intake triage body — its first-touch desk"
     },
     {
+      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4b7605105df1",
+      "snippet": "ungrouped | CF-15.415 §1 Purpose, Role, and Scope | - **CF-15.415 §3** (*Published Intake Classes*), **CF-15.415 §4** (*Intake Triage Body*): published "
+    },
+    {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4fe7c805ef4a",
       "snippet": "ungrouped | CF-15.415 §6 Capacity-Failure Routing | - The **Integrity** family is the default lead. Where Integrity is itself the body in question, the "
     },
@@ -2349,10 +2213,6 @@
     {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::b2c488b99332",
       "snippet": "ungrouped | CF-15.415 §10 Restricted Information Authority | - It does not decide the merits, admissibility, or weight. Those stay with forums."
-    },
-    {
-      "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::b506958c7dd9",
-      "snippet": "ungrouped | CF-15.415 §1 Purpose, Role, and Scope | - published intake classes and intake triage (**CF-15.415 §3** (*Published Intake Classes*), **CF-15"
     },
     {
       "key": "corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::c3bf820f6565",
@@ -2805,10 +2665,6 @@
     {
       "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::19251fffab7f",
       "snippet": "overlong | CI-4.255 §3: Institutional Interfaces and Local Duties | - **continuity and succession routing** — who preserves governance records, handoff authorit"
-    },
-    {
-      "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::35bb3ad9c743",
-      "snippet": "overlong | CI-4.255 §3: Institutional Interfaces and Local Duties | - **commons-governance records recognition** — who accepts legible records of stewardship ro"
     },
     {
       "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::6bd681a84b20",
@@ -3531,10 +3387,6 @@
       "snippet": "ungrouped | CS-4.355 §5 Replacement and Reconstitution Procedure | - **define trusted baseline and integrity acceptance criteria before re-entry**"
     },
     {
-      "key": "corpus_systems/cs_08.305_system_classification_machinery.md::81414d9e7112",
-      "snippet": "ungrouped | CS-8.305 §1 Purpose, Role, and Scope | - **Holistic multi-dimension classification** — evaluate impact, dependency, and risk together under"
-    },
-    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::01d5ee2e803e",
       "snippet": "ungrouped | CS-8.320 §7 Illustrative Educational-Capability Application by System Class | - Whether those learning and credential pathways produce practical cap"
     },
@@ -3609,10 +3461,6 @@
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::41358c17094e",
       "snippet": "ungrouped | CS-8.320 §8 Illustrative Cross-System Support Application by System Class | - Shared identity and authentication infrastructure;"
-    },
-    {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::43c6a7f2641c",
-      "snippet": "ungrouped | CS-8.320: System Alignment Certification Illustrations | - **Evaluation requirements:** owned by [Subcore 8-B](../subcore_08.020_system_alignment_ce"
     },
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::48b1b26580ec",
@@ -4161,10 +4009,6 @@
     {
       "key": "definitions/capture_and_resistance.md::15da04239b8a",
       "snippet": "ungrouped | Def.C-S10.2 System Capture | - [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment);"
-    },
-    {
-      "key": "definitions/capture_and_resistance.md::1d0ade7027d8",
-      "snippet": "ungrouped | Def.C-S10.1 Anti-Capture | - separating the one who acted from the one who checks ([Chapter Six §3 Four-Seat Constitutional Req"
     },
     {
       "key": "definitions/capture_and_resistance.md::26e6bcafc168",
@@ -5151,10 +4995,6 @@
       "snippet": "ungrouped | Def.A3.15 Unified Incident Record | - intent;"
     },
     {
-      "key": "definitions/standing.md::680585b14831",
-      "snippet": "ungrouped | Def.A3.10 Standing Effect | - Keep every **standing effect** traceable to [Subcore 10-B](../subcore_10.020_standing_assessment.m"
-    },
-    {
       "key": "definitions/standing.md::8405613e6def",
       "snippet": "ungrouped | Def.A3.16 Verified Inputs for Standing | - unverified allegations;"
     },
@@ -5329,10 +5169,6 @@
     {
       "key": "definitions/stewardship_and_trust.md::fe0570b0b94f",
       "snippet": "ungrouped | Def.C4.2 Trust Degradation and Misleading Reliance | - subscription;"
-    },
-    {
-      "key": "definitions/system_certification.md::114ae350b8d9",
-      "snippet": "ungrouped | Def.C-S8.1 System Alignment Certification | 1. materially impactful alignment review ran through forum-supervised process under [Subcore 8-B](.."
     },
     {
       "key": "definitions/system_certification.md::2acb00e847ad",
@@ -5647,24 +5483,8 @@
       "snippet": "inline-list | 11.9 Publication | - **Content of the live ledger:** a plain-language dashboard showing, for each domain, the starting "
     },
     {
-      "key": "subcore_04.070_adoption_transition_architecture.md::41eea9b58ea5",
-      "snippet": "ungrouped | 11.4 Interim Enforcement of Restraint Duties | - Until a forum or equivalent is declared ready for an enforceability scope, the restraint duties in"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::482fa69c0540",
-      "snippet": "inline-list | 11.3 Enforcement-Readiness Declarations | - **Culture and legitimacy:** contest uptake across groups; retaliation reports and findings; survey"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::5210332591dc",
-      "snippet": "inline-list | 11.3 Enforcement-Readiness Declarations | - **Institutions:** forum capacity measured against expected volume (for example time to first heari"
-    },
-    {
       "key": "subcore_04.070_adoption_transition_architecture.md::7ff01c65caad",
       "snippet": "ungrouped | 11.6 Verification (Scaled to Material Stake) | - **Lower stake:** self-reported with an audit trail and periodic independent spot-checks."
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::d4725691b5e8",
-      "snippet": "ungrouped | 11.2 Measurement Rules | - **Measure what is exercised, not what is on paper:** Policies adopted, training delivered, and for"
     },
     {
       "key": "subcore_04.070_adoption_transition_architecture.md::eaa57a4a3646",
@@ -5847,10 +5667,6 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - travel and identity credentials and consular assistance abroad are provided on equal published rul"
     },
     {
-      "key": "subcore_07.160_public_infrastructure_office.md::2eaeef230a4f",
-      "snippet": "ungrouped | 7. Working with Other Bodies | - **The Public Information Office:** [Subcore 7-D](subcore_07.040_public_information_office.md#subco"
-    },
-    {
       "key": "subcore_07.160_public_infrastructure_office.md::5e497dd73fd9",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - safety-critical maintenance and project planning run steadily in all phases of the economic cycle "
     },
@@ -5877,94 +5693,6 @@
     {
       "key": "subcore_07.180_public_contracting_office.md::532dbc95485f",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every material public contract is competed openly on scoring weights published before bids open, w"
-    },
-    {
-      "key": "subcore_07.190_public_standards_office.md::5e726e584cfa",
-      "snippet": "overlong | 5.3 Health, Pharmaceuticals, and Ecological Chemistry | - **Pharmaceutical and Medical Products:** publishes open clinical-trial, manufacturing-purit"
-    },
-    {
-      "key": "subcore_07.190_public_standards_office.md::754c0fb4f0c9",
-      "snippet": "overlong | 5.3 Health, Pharmaceuticals, and Ecological Chemistry | - **Chemical Engineering and Ecological Chemistry:** applies a dual lifecycle test evaluating"
-    },
-    {
-      "key": "subcore_07.190_public_standards_office.md::8af0d62d4fdc",
-      "snippet": "ungrouped | 4. Universal Standards Rules | - **Free and open-access:** every published standard, test protocol, and open reference design is fr"
-    },
-    {
-      "key": "subcore_07.190_public_standards_office.md::8c4c7e84512a",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every standard, test protocol, and open reference design is free and open-access, performance-base"
-    },
-    {
-      "key": "subcore_07.190_public_standards_office.md::fcd2565f32d3",
-      "snippet": "inline-list | 5.1 Built World, Energy, and Product Stewardship | - **Civil Engineering and Physical Infrastructure:** sets performance-based structural safety, "
-    },
-    {
-      "key": "subcore_07.200_public_root_cause_evaluation_office.md::9a07f597761c",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - no body chooses who leads the independent analysis of its own failure, and every lead names their "
-    },
-    {
-      "key": "subcore_07.200_public_root_cause_evaluation_office.md::e1ec74891289",
-      "snippet": "ungrouped | 4. The Evaluator Roster | - **On request:** an Operating Party, a forum, or the office itself may ask for an independent lead "
-    },
-    {
-      "key": "subcore_07.210_public_reserve_office.md::07853a5352ef",
-      "snippet": "inline-list | 8. Records, Audit, and Challenge | - **Public trail:** each account's balance, minimum, target, and schedule; each contribution, missed"
-    },
-    {
-      "key": "subcore_07.210_public_reserve_office.md::2942834e0416",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - each Independent Body's reserve is held outside the governing authority's accounts, is never count"
-    },
-    {
-      "key": "subcore_07.210_public_reserve_office.md::82273a956ea4",
-      "snippet": "ungrouped | 6. Releasing Funds | - **What it checks:** on a body's request, the office checks only that:"
-    },
-    {
-      "key": "subcore_07.210_public_reserve_office.md::d413afa6d646",
-      "snippet": "overlong-prose | 2. Why the Public Reserve Office Exists | A reserve is only a buffer if it is there when the money from the payer stops. A reserve kept in the"
-    },
-    {
-      "key": "subcore_07.220_public_education_office.md::06c2922d8cf4",
-      "snippet": "inline-list | 8. Records, Audit, and Challenge | - **Public trail:** each framework and its changes; each test specification; each test's review for "
-    },
-    {
-      "key": "subcore_07.220_public_education_office.md::2a5ee9c70b73",
-      "snippet": "ungrouped | 7. Working with Other Bodies | - **Evidence on methods:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_res"
-    },
-    {
-      "key": "subcore_07.220_public_education_office.md::b051fc0ab428",
-      "snippet": "overlong-prose | 2. Why the Public Education Office Exists | A right to education means little if the guidance is locked behind fees, and if what a sentient lea"
-    },
-    {
-      "key": "subcore_07.220_public_education_office.md::f51cfb965a54",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - its learning guidance, frameworks, practice materials, and test specifications are free and open f"
-    },
-    {
-      "key": "subcore_07.230_exceptional_powers_review_office.md::1085d08383ef",
-      "snippet": "ungrouped | 7. Working with Other Bodies | - **The oversight panel:** it shares its findings with the Exceptional Powers Oversight Panel of [Su"
-    },
-    {
-      "key": "subcore_07.230_exceptional_powers_review_office.md::493b8de22c69",
-      "snippet": "inline-list | 8. Records, Audit, and Challenge | - **Public trail:** the number of reviews, investigations, and complaints by covered body and kind; "
-    },
-    {
-      "key": "subcore_07.230_exceptional_powers_review_office.md::5b0f27639741",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every use or threat of force by an exceptional-powers body is reviewed, and every death or serious"
-    },
-    {
-      "key": "subcore_07.240_public_intelligence_office.md::04c698aabb9b",
-      "snippet": "inline-list | 8. Records, Audit, and Challenge | - **Public trail:** assessments and their scores; withheld details and their release dates; vetting "
-    },
-    {
-      "key": "subcore_07.240_public_intelligence_office.md::1eec2ffe9889",
-      "snippet": "ungrouped | 5. Protective Security | - **Vetting standards:** it publishes the vetting standards that public bodies apply to roles with a"
-    },
-    {
-      "key": "subcore_07.240_public_intelligence_office.md::375d003c22d2",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - the office collects only from open sources, and uses no covert measure of any kind;"
-    },
-    {
-      "key": "subcore_07.240_public_intelligence_office.md::9211dc35f7c7",
-      "snippet": "ungrouped | 7. Working with Other Bodies | - **Defense:** the defense forces plan their size and readiness against its assessments under [Subco"
     },
     {
       "key": "subcore_07.250_public_health_office.md::c2f870d1537f",
@@ -5997,10 +5725,6 @@
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::a99aa079baaa",
       "snippet": "overlong | 6.2.2 System Class Scaling and Escalation | - If the system tests or licenses the operators of infrastructure that sentients need to survive, an"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::b8d1a7685c49",
-      "snippet": "inline-list | 6.6.1 Evaluation Requirement | - that safety and health information can be used by sentients with different sensory, cognitive, and"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::c9d03cab504d",
@@ -6201,10 +5925,6 @@
     {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::6520413365a1",
       "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Automated where it can be:** The notice, the comparison of the new authority with the Institutio"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::71fab0528c48",
-      "snippet": "overlong | 3.4.4 Checking That the Plan Works | - **From first use:** from the moment the new authority is claimed or put into use, whether the cert"
     },
     {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::a260ebfbf772",
@@ -6557,10 +6277,6 @@
     {
       "key": "subcore_12.010_special_locks.md::880e08709def",
       "snippet": "overlong | 3.8 Financial Authority Standing Lock | - **Gate effect:** While the lock is outstanding, the gated pathway is closed to the subject and no "
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::bab77593dd80",
-      "snippet": "overlong | 3.9 Risk Authority Standing Lock | - **Gate effect:** while the lock is outstanding, the gates in [Article XIII-A](core_04.020_rights_p"
     },
     {
       "key": "subcore_12.010_special_locks.md::ccb6b5b89e52",

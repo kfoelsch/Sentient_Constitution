@@ -34,8 +34,8 @@ Start with these six. Together they cover ordinary life, serious harm, AI, and a
 | Unusable challenge path | [S04](../../evaluation/lived_situations/packets/S04_disability_unusable_path.md) | Access needs and a deadline |
 | Takeover of decisions | [S06](../../evaluation/lived_situations/packets/S06_mental_health_takeover.md) | Voice, consent, and urgent care |
 | Worker under pressure | [S07](../../evaluation/lived_situations/packets/S07_worker_not_owner.md) | Unequal power and a disputed status |
-| Paused AI whose sentience is contested | To be written | Containment, representation, and the route to a decision |
-| Small group starting out | [Agent cooperative packet](../trials/agent_cooperative_2026-10-20/CASE_PACKET.md), rechecked against current text | What a small adopter can staff, and what it cannot |
+| Paused AI whose sentience is contested | [Paused AI contested-sentience packet](../trials/paused_ai_contested_sentience_2026-12-27/CASE_PACKET.md) | Containment, representation, and the route to a decision |
+| Small group starting out | [Agent cooperative packet](../trials/agent_cooperative_2026-10-20/CASE_PACKET.md) ([2026-12-27 rebaseline](../trials/agent_cooperative_2026-10-20/REBASELINE_2026-12-27.md)) | What a small adopter can staff, and what it cannot |
 
 Use the packets for their facts only. This is a separate exercise from the [lived-situations sitting](../../evaluation/lived_situations/README.md), and its results do not count as sitting results. Readers here may use the reader guides, because real readers will.
 

@@ -107,7 +107,7 @@ def dumps_payload(payload: dict[str, Any], list_keys: tuple[str, ...] = LIST_KEY
             lines.append(f"  {json.dumps(key)}: [")
             for i, item in enumerate(value):
                 tail = "," if i < len(value) - 1 else ""
-                lines.append("    " + json.dumps(item, ensure_ascii=False, separators=(",", ":")) + tail)
+                lines.append(json.dumps(item, ensure_ascii=False, separators=(",", ":")) + tail)
             lines.append("  ]" + comma)
         else:
             lines.append(f"  {json.dumps(key)}: {json.dumps(value, ensure_ascii=False)}{comma}")

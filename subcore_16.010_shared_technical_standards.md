@@ -24,6 +24,8 @@ Subcore 16-A is the constitutional owner of **shared technical standards**.
 
 **Role:** These rules are the same for every adopter. Which chambers an adopter creates, how cases are routed to them, and how panels are staffed stay in **CF-15.440** (*Technical specialist forums and specialist chambers*).
 
+**Subcore scope:** This file covers standard-setting constraints, departure and variance, cross-jurisdiction recognition, and research and uncertainty-reduction authority.
+
 **Out of scope:** This file does not decide which forum family leads a dispute, which stays under [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes).
 
 ### 2. Why Shared Standards Need Fixed Rules
@@ -34,7 +36,7 @@ Shared standards let many forums decide alike without one forum deciding everyth
 
 **Grounded in:**
 
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
 - Chapter Four Articles:
   - [Article XVIII-A: Auditability and Observable Evidence](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence);
@@ -83,7 +85,7 @@ A repeated, unexplained refusal to recognize materially applicable shared standa
 
 - escalation under [**CI-15.210**](corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md#ci-15210-cross-institution-coordination-and-escalation) (*Cross-institution coordination and escalation*);
 - external assurance;
-- potential **Chapter Fourteen** anti-constitutional misconduct routing;
+- potential **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) anti-constitutional misconduct routing;
 - cross-jurisdiction enforcement continuity rules.
 
 ### 6. Research and Uncertainty-Reduction Authority

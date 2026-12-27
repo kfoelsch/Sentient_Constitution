@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **agency consent expression**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **agency consent expression**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -217,7 +217,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
     Apply that assessment consistently with **Article XII-B** (*Non-Imposition and Consent in Association*), [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), and **Article VII-E** (*Adult consensual commercial sexual services and sexual exploitation*) where applicable.
 <a id="coercion-and-manipulation-constitutional-c"></a>
 - **What must hold**
-  - **Primary failure:** Systematic or material coercion or manipulation in systems with material impact on sentients is non-compliant where applicable rights or Chapter Two constraints are violated, or where [Consent](agency_consent_expression.md#defp-s12-consent), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), or [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency) are materially impaired.
+  - **Primary failure:** Systematic or material coercion or manipulation in systems with material impact on sentients is non-compliant where applicable rights or Chapter Two (*Values and Principles*) constraints are violated, or where [Consent](agency_consent_expression.md#defp-s12-consent), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), or [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency) are materially impaired.
 
 ---
 
@@ -461,7 +461,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Constitutional frame: **Participation** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
-- Chapter Two basis: §16, Chapter Two §14.1, §6 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: §16, Chapter Two §14.1, §6 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 - Read with: Apply
   - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation),
   - [Consent](agency_consent_expression.md#defp-s12-consent),
@@ -476,7 +476,7 @@ This file is the constitutional owner of definitions on **agency, consent, and e
 
 <br>
 
-**Admission scope.** This cluster applies where a matter materially concerns autonomy of thought, expression, education, volitional continuity, or manipulation-resistant agency — especially where those freedoms are materially interdependent under Chapter Twenty. Outside that cluster's scope, individual entries such as [Self-Determination](agency_consent_expression.md#defp44-self-determination) may operate alone. Within the admission scope, this is the joint-invocation home: read the cluster members together rather than treating one as enough on its own.
+**Admission scope.** This cluster applies where a matter materially concerns autonomy of thought, expression, education, volitional continuity, or manipulation-resistant agency — especially where those freedoms are materially interdependent under Chapter Twenty (*Non-Regression*). Outside that cluster's scope, individual entries such as [Self-Determination](agency_consent_expression.md#defp44-self-determination) may operate alone. Within the admission scope, this is the joint-invocation home: read the cluster members together rather than treating one as enough on its own.
 
 **Cluster members.** This cluster comprises:
 

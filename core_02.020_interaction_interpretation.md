@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Chapter Three vocabulary anchor and cluster index</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): Chapter Three (*Foundational Definitions*) vocabulary anchor and cluster index</span></strong></summary>
 
 <a id="chapter-two-part-a-chapter-five-vocabulary-anchor"></a>
 
@@ -21,9 +21,9 @@
 
 - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) — **participation**, **oversight**, **accountability**, and **timeliness**, scaled to [material stake](core_00.000_preamble.md#material-stake)
 - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) — [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity) (constitutional **Continuity aim**, distinct from operational or protocol continuity elsewhere in the corpus)
-- [material stake](core_00.000_preamble.md#material-stake) — impact, dependency, and risk scaling for tetrad duties; read with Integrative Materiality ([Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality)) and Chapter Three entries below
+- [material stake](core_00.000_preamble.md#material-stake) — impact, dependency, and risk scaling for tetrad duties; read with Integrative Materiality ([Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality)) and Chapter Three (*Foundational Definitions*) entries below
 
-**Chapter Three proxy definitions** (O/M/A/C satisfaction — trace under Subcores 3-A to 3-C when materially relevant):
+**Chapter Three (*Foundational Definitions*) proxy definitions** (O/M/A/C satisfaction — trace under Subcores 3-A to 3-C when materially relevant):
 
 - [Wellbeing](definitions/safety_resilience_emergency.md#defc-s69-wellbeing) (Flourishing aim)
 - [Oversight](definitions/apex_oversight_leg.md#oversight), [Accountability](definitions/apex_accountability_leg.md#accountability), [Contestability](definitions/accountability_and_redress.md#defa-s17-contestability), [Governance](definitions/governance_architecture.md#defa-s43-governance), [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance)
@@ -388,7 +388,7 @@ The following are non-compliant:
 
 **Relationship to constitutional floors.** Harm minimization operates *above* the constitutional floors stated in [§12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](#1214-constitutional-floors-safety-and-anti-degrading-process). It never authorizes:
 - permanent extinguishment of Rights-Floor minimums;
-- degrading process — a restriction, remedy, or process designed, framed, or carried out as humiliation, spectacle, retaliation, discriminatory burdening, or convenience-driven rights erosion ([§12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](#1214-constitutional-floors-safety-and-anti-degrading-process));
+- [§12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](#1214-constitutional-floors-safety-and-anti-degrading-process): degrading process — a restriction, remedy, or process designed, framed, or carried out as humiliation, spectacle, retaliation, discriminatory burdening, or convenience-driven rights erosion;
 - pushing below the Safety floor.
 
 Harm minimization selects among options that already clear those floors — it does not trade below them.
@@ -441,7 +441,7 @@ Harm minimization selects among options that already clear those floors — it d
 
 *In plain terms: proportionality verifies that the scale of a restriction fits the scale of the harm it addresses. A necessary, harm-minimizing option still fails if the option's scope, duration, or intensity is disproportionate to what's actually at stake. The more irreversible, systemic, or dependency-creating the risk, the stronger the justification and scrutiny must be. The same rule against too little accountability and oversight applies to power: greater authorized power or consequential role must raise accountability and oversight, not lower them.*
 
-Limitations on constitutional **values** — including **Chapter Four** Rights-Floor protections and other principles and protections subject to tradeoff under [§12 Constitutional Collision Resolution Process](#12-constitutional-collision-resolution-process) — must be proportionate to the magnitude and likelihood of the **harm** or **systemic impact** legitimately addressed, consistent with [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) in **Chapter Three**.
+Limitations on constitutional **values** — including **Chapter Four** (*Foundational Rights*) Rights-Floor protections and other principles and protections subject to tradeoff under [§12 Constitutional Collision Resolution Process](#12-constitutional-collision-resolution-process) — must be proportionate to the magnitude and likelihood of the **harm** or **systemic impact** legitimately addressed, consistent with [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality) in **Chapter Three** (*Foundational Definitions*).
 
 **Classification floor.** No system may be governed at a level lower than that required by its highest applicable classification. A lower administrative label cannot reduce the scrutiny required by the highest applicable risk, dependency, rights, or system-impact classification.
 
@@ -694,7 +694,7 @@ This section distinguishes three patterns:
   - where privacy collides with transparency, audit, safety, or accountability, resolve the Constitutional Collision under the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) requirements;
   - privacy is not automatically subordinate.
 
-Any justified limit must preserve the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** leg through protected records (including the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) for the limit itself), independent review, secure access, redaction, delayed release, or comparable safeguards. It must **not** defeat informed [contestability](definitions/accountability_and_redress.md#defa-s17-contestability) or applicable **Chapter Four** transparency, audit, or review duties except as [§12.2.1 Preservation of Epistemic Integrity](#1221-preservation-of-epistemic-integrity) expressly permits.
+Any justified limit must preserve the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** leg through protected records (including the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) for the limit itself), independent review, secure access, redaction, delayed release, or comparable safeguards. It must **not** defeat informed [contestability](definitions/accountability_and_redress.md#defa-s17-contestability) or applicable **Chapter Four** (*Foundational Rights*) transparency, audit, or review duties except as [§12.2.1 Preservation of Epistemic Integrity](#1221-preservation-of-epistemic-integrity) expressly permits.
 
 Safety-sensitive limits on publication, data access, method disclosure, or replication materials are governed here and under [§5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support). Such limits must **not** become a means to suppress unfavorable evidence, hide safety defects, or manufacture apparent consensus.
 
@@ -979,7 +979,7 @@ Most privacy handling runs through **Types H, I, K, N, S, and Y**; the map from 
 A metric, score, or checkbox is only a stand-in for something real. If materially relevant evidence shows that a stand-in has stopped tracking what it was meant to measure (what the Constitution actually cares about), a compliance claim that rests on it does not count. This gap is called [proxy divergence](definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence). The claim stays invalid until the problem is corrected.
 
 A correction counts only if it is on the official record:
-- **Traceable:** it follows the traceability rules in [Subcore 3-C](subcore_03.030_burden_traceability_verification.md) and the proxy definitions in Chapter Three, so anyone can see what was wrong and what changed.
+- **Traceable:** it follows the traceability rules in [Subcore 3-C](subcore_03.030_burden_traceability_verification.md) and the proxy definitions in Chapter Three (*Foundational Definitions*), so anyone can see what was wrong and what changed.
 - **Escalated:** the problem was raised to someone with the authority to act on it.
 - **Reviewed:** the fix was checked, and both the escalation and the review are documented.
 
@@ -1043,7 +1043,7 @@ For this section:
 This section:
 - operates **only within** the set of options that already satisfy Safety, Truth, the Rights Floor, and the tradeoff principles in §12.1 (*Core Tradeoff Principles*). It does **not** authorize reducing burden by weakening those protections.
 - pairs with **Least-Restrictive Effective Selection** in the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) requirements. Where this section applies, the selected action should be both the least-restrictive and the least-burdensome effective option.
-- treats over-process, over-restriction, and over-burden with no checkable link to a constitutional benefit as constitutional defects. Such defects are reviewable under **Chapter Fourteen** and correctable under **Subcore 3-C** traceability of definitions to results.
+- treats over-process, over-restriction, and over-burden with no checkable link to a constitutional benefit as constitutional defects. Such defects are reviewable under **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) and correctable under **Subcore 3-C** traceability of definitions to results.
 
 Claims that a given burden is constitutionally required must satisfy **Subcore 3-C** evidentiary and traceability requirements. Convenience, institutional inertia, tradition, or preference alone are not sufficient to sustain a burden that lacks a checkable link to a constitutional outcome, consistent with the [Constitutional Collision Record](definitions/interpretation_and_compliance.md#defi-i3-constitutional-collision-record) requirements.
 

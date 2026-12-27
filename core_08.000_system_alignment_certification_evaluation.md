@@ -10,7 +10,7 @@
 
 <br>
 
-Chapter Eight is the constitutional owner of **system alignment certification**: classification, evaluation, forum review, outcomes, go-live conditions, records, challenge, monitoring, recertification, and reopening.
+Chapter Eight (*System Alignment Certification*) is the constitutional owner of **system alignment certification**: classification, evaluation, forum review, outcomes, go-live conditions, records, challenge, monitoring, recertification, and reopening.
 
 ### 1. Purpose, Role, and Scope
 
@@ -18,7 +18,7 @@ Chapter Eight is the constitutional owner of **system alignment certification**:
 
 **Role:** This chapter governs system alignment certification, together with its equally binding detail subcores.
 
-**Chapter scope:** Certification depth, record burden, review intervals, stakeholder review, and contest paths scale with material stake. A system's impact class sets the depth of assurance; it does not waive a required evaluation. Classification is in [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and evaluation is in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md).
+**Chapter scope:** Certification depth, record burden, review intervals, stakeholder review, and contest paths scale with material stake. A system's impact class sets the depth of assurance; it does not waive a required evaluation. Classification is in [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and evaluation is in [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md).
 
 The duties that certification tests for each system class are in [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class).
 
@@ -29,7 +29,11 @@ The duties that certification tests for each system class are in [Subcore 8-G Du
 - It tests observed and reasonably foreseeable impact, dependency, risk, Rights-Floor protections, and applicable domains.
 - It requires a reasoned disposition and a System Certification Record.
 
-The detailed evaluation and domain tests are in [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md); forum seats and sequence are in [Subcore 8-C](subcore_08.030_certification_seats_forum_roles_sequence.md); forum process and outcomes are in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md).
+The detailed certification rules live in the attached subcores:
+
+- [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md): detailed evaluation and domain tests;
+- [Subcore 8-C Certification Seats, Forum Roles, and Default Sequence](subcore_08.030_certification_seats_forum_roles_sequence.md): forum seats and sequence; and
+- [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md): forum process and outcomes.
 
 ### 3. Certification Sequence
 
@@ -62,17 +66,17 @@ flowchart TB
   C5 -.->|Verified inputs only| ST
 ```
 
-The disposition may be full, provisional, or not certified under the applicable standards. Certification conditions required before go-live must be completed and independently verified. The forum procedure, outcomes, and go-live rules are in [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md).
+The disposition may be full, provisional, or not certified under the applicable standards. Certification conditions required before go-live must be completed and independently verified. The forum procedure, outcomes, and go-live rules are in [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md).
 
 ### 4. Records and Continuing Review
 
-The System Certification Record carries the classification, evaluation, disposition, conditions, and review material required by the detailed rules. Its contents are in [Subcore 8-E](subcore_08.050_system_certification_record_contents.md). Publication, monitoring, challenge, recertification, and reopening are governed by [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md). Worked illustrations are in [CS-8.320 — System Alignment Certification Illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations).
+The System Certification Record carries the classification, evaluation, disposition, conditions, and review material required by the detailed rules. Its contents are in [Subcore 8-E System Certification Record Contents](subcore_08.050_system_certification_record_contents.md). Publication, monitoring, challenge, recertification, and reopening are governed by [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md). Worked illustrations are in [CS-8.320 — System Alignment Certification Illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations).
 
 At certification and recertification, the reviewing forum must check the System’s compliance with [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) where it applies. The System Certification Record must show which corrections proved effective, the evidence for that conclusion, and what remains open for follow-up.
 
 ### 5. Relationship to Standing
 
-Certification findings and system operation may supply facts to Standing Records only through the verified-input rules. Certification does not replace the separate standing questions in Chapter Ten.
+Certification findings and system operation may supply facts to Standing Records only through the verified-input rules. Certification does not replace the separate standing questions in Chapter Ten (*Standing Assessment*).
 
 ---
 

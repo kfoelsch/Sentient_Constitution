@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. Until 2026-11-20 it was a chapter of its own. It contains **Subcore 3-C**: burden of proof, definition traceability, observability, verification under security limits, and verification accessibility.
 >
-> **Upstream:** [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](subcore_03.010_definition_structure.md).
+> **Upstream:** [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions); [Subcores 3-A and 3-B — Definition mechanics](subcore_03.010_definition_structure.md).
 > **Downstream:** [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation); [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 </details>
@@ -15,9 +15,9 @@
 
 > Where this lives (navigation):
 > - **Tetrad map:** Burden allocation, evidence, traceability, observability, and verification implement the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **oversight** and **accountability** legs established in [Preamble](core_00.000_preamble.md#preamble--foundational-requirements); **participation** where materially required through practical observability and independent challenge under sections **4** and **5**. Requirements scale with [material stake](core_00.000_preamble.md#material-stake).
-> - **Constitutional owner:** burden allocation, compliance evidence, definition traceability, observability, and security-constrained verification. **[Chapter Ten](core_10.000_standing_assessment.md#chapter-ten-standing-assessment)** owns Standing Records and the verified-input gate read with this Subcore.
+> - **Constitutional owner:** burden allocation, compliance evidence, definition traceability, observability, and security-constrained verification. **[Chapter Ten Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment)** owns Standing Records and the verified-input gate read with this Subcore.
 > - **Implementation owner:** deployment, data-handling, and assurance mechanics in designated implementation files must remain consistent with these rules and may be stricter where the corpus already provides a [Fullest Protective Effect](definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule.
-> - **Anti-relocation rule:** this Subcore governs burden, trace, observability, security limits, and evidence only. It does not restate Chapter Three definitions, **Subcore 10-D** contribution or standing measurement, or Chapter Fourteen anti-constitutional-misconduct criteria. Verified non-compliance routing to standing is governed by [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) and [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). **Section 3** states why System Alignment Certification and Institutional Alignment Certification do not lift the burden of proof.
+> - **Anti-relocation rule:** this Subcore governs burden, trace, observability, security limits, and evidence only. It does not restate Chapter Three (*Foundational Definitions*) definitions, **Subcore 10-D** contribution or standing measurement, or Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) anti-constitutional-misconduct criteria. Verified non-compliance routing to standing is governed by [Subcore 3-B §5 — Non-Compliance Findings, Violation Findings, and Standing](subcore_03.020_definition_integrity.md#5-non-compliance-findings-violation-findings-and-standing) and [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). **Section 3** states why System Alignment Certification and Institutional Alignment Certification do not lift the burden of proof.
 
 </details>
 
@@ -35,10 +35,10 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 - It takes as fixed:
   - the definition mechanics in Subcores 3-A and [3-B](subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance); and
-  - the definitions themselves. [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of those definitions, and its apex and topic files hold them in full, listed in the [Chapter Three compass](core_03.000_definitions_home.md#6-compass-and-definition-map):
+  - the definitions themselves. [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) is the overview of those definitions, and its apex and topic files hold them in full, listed in the [Chapter Three (*Foundational Definitions*) compass](core_03.000_definitions_home.md#6-compass-and-definition-map):
     - one apex file for each aim and leg ([Subcore 3-D](definitions/apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg) to 3-I); and
     - topic files for every other definition.
-- It hands those rules to Chapter Eight and Chapter Nine, where System Alignment Certification and Institutional Alignment Certification apply them, and to Subcore 10-B, where Standing Records rest on verified facts.
+- It hands those rules to Chapter Eight (*System Alignment Certification*) and Chapter Nine (*Institutional Alignment Certification*), where System Alignment Certification and Institutional Alignment Certification apply them, and to Subcore 10-B, where Standing Records rest on verified facts.
 - They apply whenever compliance is evaluated, with or without certification, and a current certification is not a way around them (**section 3**).
 
 **Subcore scope:** This Subcore covers:
@@ -50,10 +50,10 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 This Subcore leaves:
 
 - the certification processes themselves, and the Certification Records they produce:
-  - for systems, to [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 8-F](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing);
-  - for institutions, to [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing);
-- the meaning of each definition to Chapter Three; and
-- Standing Records and their effects to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
+  - for systems, to [Subcore 8-B — System Alignment Certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) and [Subcore 8-F System Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing);
+  - for institutions, to [Subcore 9-B — Institutional Alignment Certification](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) and [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing);
+- the meaning of each definition to Chapter Three (*Foundational Definitions*); and
+- Standing Records and their effects to [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened).
 
 
 ### 2. Why the Burden of Proof Exists
@@ -71,7 +71,7 @@ The sentient affected by a system usually knows least about how it works, and th
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): a sentient harmed by a system is not left to prove what went wrong;
     - [Continuity](core_00.000_preamble.md#continuity): verified compliance keeps shared systems trustworthy;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action);
 - Chapter Four Articles:
@@ -87,7 +87,7 @@ This section sets out who bears the burden of proof and how this Subcore is enfo
 - **Burden on the asserter:** The burden of demonstrating compliance rests on the system or actor asserting it.
 - **Exclusive enforcement pathway:** All evaluation standards referenced elsewhere in this Subcore are enforced exclusively through sections **1** through **7** of this Subcore.
 - **Integrated pipeline:** Sections **1** through **7** implement one verification pipeline; failure in any section fails the whole.
-- **Certification does not discharge the burden:** System Alignment Certification under Chapter Eight and Institutional Alignment Certification under Chapter Nine apply Subcores 3-A to 3-C; they do not replace them:
+- **Certification does not discharge the burden:** System Alignment Certification under Chapter Eight (*System Alignment Certification*) and Institutional Alignment Certification under Chapter Nine (*Institutional Alignment Certification*) apply Subcores 3-A to 3-C; they do not replace them:
   - a System Certification Record or Institutional Certification Record is not a substitute for meeting sections **3** through **7** whenever compliance is evaluated;
   - a certification, conditional certification, or recertification does not lower the proof, trace, or evidence standards in this Subcore; and
   - verified non-compliance under Subcores 3-A to 3-C reopens a certification on its own, as a reopening trigger under [Subcore 8-F §4.2 Reopening Triggers](subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 9-F §4.2 Reopening Triggers](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers), however long the system or institution has held the certification.
@@ -137,7 +137,7 @@ Three rules follow:
 
 *In plain terms: show a checkable map from each applicable definition's parts — O, M, A, and C — to what the system actually does, before **sections 5** through **7** judge whether anyone can verify it and whether the proof holds.*
 
-This section requires a **structured trace map**. For every definition that materially applies to system behavior — including every materially required **Chapter Three** definition — the map must link each part to **observable** behavior and real-world effects:
+This section requires a **structured trace map**. For every definition that materially applies to system behavior — including every materially required **Chapter Three** (*Foundational Definitions*) definition — the map must link each part to **observable** behavior and real-world effects:
 
 - **what it is (O)** — what the term is about
 - **how it is measured (M)** — which measure applies at each layer
@@ -152,7 +152,7 @@ The trace map must also:
   - each definition component (O/M/A/C) maps to observable system behavior and effects, including direct, indirect, delayed, and aggregated effects where materially relevant
   - all materially relevant system behaviors must be mapped completely and representatively, without omission of materially relevant behaviors or conditions
 
-Failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full. Partial, selective, or non-representative tracing is non-compliant.
+Failure to invoke or correctly apply any materially required **Chapter Three** (*Foundational Definitions*) definition invalidates the associated evaluation, evidence, and compliance determination in full. Partial, selective, or non-representative tracing is non-compliant.
 
 ### 5. Observability of Traceability Requirement
 <details>
@@ -176,10 +176,10 @@ Section 4 requires a trace map; this section requires the system to expose enoug
 
 **Starting from the System Charter or Institutional Charter.** The observability a system must provide starts from what it publicly claims, and is not limited by it:
 
-- **System Charter:** access must reach every in-scope activity and every material dependency the System Charter states, and the System Data Types Record it points to ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), items 3, 5, and 13);
-- **Institutional Charter:** for an institution, access must reach the institution's own stated items and every System Charter its Institutional Charter holds ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds));
-- **Charter Role Map seats:** the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map names are among the authorized parties who must be able to check the trace map ([Chapter Five §6.1 What the Seats Are, and Why They Exist](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)); and
-- **No narrowing by drafting:** a narrower chartered scope does not narrow what must be observable, because observability follows what the system really does and what depends on it ([Chapter Five §9.2 No Quiet Widening of Scope](core_05.000_charters.md#92-no-quiet-widening-of-scope)).
+- **System Charter** ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), items 3, 5, and 13): access must reach every in-scope activity and every material dependency the System Charter states, and the System Data Types Record it points to;
+- **Institutional Charter** ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds)): for an institution, access must reach the institution's own stated items and every System Charter its Institutional Charter holds;
+- **Charter Role Map seats** ([Chapter Five §6.1 What the Seats Are, and Why They Exist](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)): the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map names are among the authorized parties who must be able to check the trace map; and
+- **No narrowing by drafting** ([Chapter Five §9.2 No Quiet Widening of Scope](core_05.000_charters.md#92-no-quiet-widening-of-scope)): a narrower chartered scope does not narrow what must be observable, because observability follows what the system really does and what depends on it.
 
 **Systems must:**
 - **Give enough access to check the trace map:**
@@ -264,7 +264,7 @@ Cryptography and information-type handling:
     - [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint) (S3-B §4.5) — substantive definition and non-compliance rules; **§7** states evidence-layer requirements only and does not restate those rules.
 - Downstream: [Subcore 10-B — Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B).
 - Read with:
-  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** definition invalidates the associated evaluation, evidence, and compliance determination in full;
+  - [Subcore 3-C, section 4 — Definition Traceability Requirement](#4-definition-traceability-requirement) — failure to invoke or correctly apply any materially required **Chapter Three** (*Foundational Definitions*) definition invalidates the associated evaluation, evidence, and compliance determination in full;
   - [Chapter Two, §12 — Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) (2.020 §12);
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims) where scaling affects tradeoffs between sentient wellbeing and long-horizon stability;
   - for science-informed evidence alignment on empirical, predictive, or causal claims:

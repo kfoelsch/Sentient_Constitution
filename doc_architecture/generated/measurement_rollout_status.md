@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-26T21:20:08+00:00
+Generated: 2026-12-27T08:38:07+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **349/349** terms pass tier audit.
+Approved progress: **350/350** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -116,6 +116,7 @@ Approved progress: **349/349** terms pass tier audit.
 | Reopened Review | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Reopening Trigger | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Residual Risk / Misalignment | approved | primary_only | independent | `definitions/materiality_and_scrutiny.md` | yes | pass |
+| Restraint Record | approved | primary_only | independent | `definitions/adoption_and_transition.md` | yes | pass |
 | Reversibility | approved | primary_secondary | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |
 | Review and Correction Duty | approved | primary_only | cluster_member | `definitions/stewardship_and_trust.md` | yes | pass |
 | Self-Healing | approved | primary_only | cluster_member | `definitions/safety_resilience_emergency.md` | yes | pass |

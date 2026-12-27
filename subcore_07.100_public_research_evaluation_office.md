@@ -45,7 +45,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 - **Whom it protects:**
   - **Protects good-faith inquiry:** honest mistakes, preliminary or incomplete work, and good-faith disagreement belong on the lower rungs of the confidence ladder (Rungs 1 to 4) and are never treated as violations.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - evaluates external scientific and empirical claims relied on for public decisions, safety, or governance (§4 *Evaluating Research Claims*);
@@ -105,7 +105,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
     - [Accountability](definitions/apex_accountability_leg.md#accountability): evaluations, replications, and corrections stay on the public record, and the office scores its own past ratings against later evidence;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient may submit replications, null results, or critiques and challenge an evaluation;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because durable decisions on health, ecology, technology, and safety depend on reliable, self-correcting knowledge;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§12.2 Epistemic Disclosure Constraints](core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
@@ -164,35 +164,44 @@ These rules are special to this office:
 
 *In plain terms: when a public body or high-impact system wants to rely on scientific research, this office rates how strongly the evidence supports the claim on the nine-rung confidence ladder, shows its reasoning, and lets the authors respond before publication.*
 
-The office evaluates external scientific and empirical claims under these rules:
+The office evaluates external scientific and empirical claims under the two subsections below.
 
-- **Choosing and rating:**
-  - **Priority and triggers:** the office publishes clear, neutral priority rules focused on [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) claims that are policy-relevant, safety-relevant, or dependency-relevant. Evaluations may be triggered by:
-    - a public body, Independent Body, or forum proposing to rely on a claim for a materially consequential decision;
-    - a request from one of these offices:
-      - the [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do);
-      - the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); or
-      - the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), on a research request under [Subcore 7-F §11.6 Research Requests](subcore_07.060_public_safety_office.md#116-research-requests); or
-    - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
-  - **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
-  - **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated. A low rung reflects the current state of evidence, never a finding of misconduct or violation.
-- **Publishing and updating:**
-  - **Author notice and response:** before publishing a final evaluation, the office shares its draft with the original authors or institutional custodian within a published response window.
-    - **What they may do:** supply missing method or data details, clarify misunderstandings, or issue a good-faith correction.
-    - **Published together:** any response is published alongside the final evaluation.
-  - **Open evaluation record:**
-    - **What it states:** every published evaluation states:
-      - the exact claim rated and the rung assigned;
-      - the evidence reviewed, material contrary findings, and uncertainty and limitations; and
-      - reviewer conflict disclosures and any dissent.
-    - **Checked before release:** a qualified reviewer in the independent check seat, outside the evaluating team, checks the rating before release.
-  - **Living ratings:** when new replications, reanalyses, or corrections arrive, the office updates the rating, states the reason, and keeps the prior rating visible beside it.
-  - **Suspected misconduct:** the office refers it and never decides it:
-    - **What it refers:** evidence that an evaluation uncovers of fabrication, concealment of errors, suppression of inconvenient results, retaliation against reviewers or replicators, or hidden manipulation of the scientific record.
-    - **Where it goes:** the office refers the documented record to one of these:
-      - the relevant institutional ombuds, under [CI-4.270 §7](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-7-ombuds-escalation-and-technical-forum-referral) (*Ombuds, Escalation, and Technical Forum Referral*);
-      - a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); or
-      - an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
+<a id="41-choosing-and-rating"></a>
+#### 4.1 Choosing and Rating
+
+The office selects and rates claims on these terms:
+
+- **Priority and triggers:** the office publishes clear, neutral priority rules focused on [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) claims that are policy-relevant, safety-relevant, or dependency-relevant. Evaluations may be triggered by:
+  - a public body, Independent Body, or forum proposing to rely on a claim for a materially consequential decision;
+  - a request from one of these offices:
+    - the [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do);
+    - the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office); or
+    - the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), on a research request under [Subcore 7-F §11.6 Research Requests](subcore_07.060_public_safety_office.md#116-research-requests); or
+  - a public request or discrepancy in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*) that meets the office's published priority rules.
+- **Applying the confidence ladder:** the office rates each evaluated claim on the nine-rung confidence ladder of [Subcore 7-D §5 The Confidence Ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder), assessing confirmation, method quality, and statistical strength together against the evidence-sufficiency standards of [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*).
+- **Lower rungs are not violations:** early, exploratory, preliminary, or single-study work is labeled accurately on Rungs 1 to 4 with its limitations stated. A low rung reflects the current state of evidence, never a finding of misconduct or violation.
+
+<a id="42-publishing-and-updating"></a>
+#### 4.2 Publishing and Updating
+
+The office publishes, updates, and refers findings on these terms:
+
+- **Author notice and response:** before publishing a final evaluation, the office shares its draft with the original authors or institutional custodian within a published response window.
+  - **What they may do:** supply missing method or data details, clarify misunderstandings, or issue a good-faith correction.
+  - **Published together:** any response is published alongside the final evaluation.
+- **Open evaluation record:**
+  - **What it states:** every published evaluation states:
+    - the exact claim rated and the rung assigned;
+    - the evidence reviewed, material contrary findings, and uncertainty and limitations; and
+    - reviewer conflict disclosures and any dissent.
+  - **Checked before release:** a qualified reviewer in the independent check seat, outside the evaluating team, checks the rating before release.
+- **Living ratings:** when new replications, reanalyses, or corrections arrive, the office updates the rating, states the reason, and keeps the prior rating visible beside it.
+- **Suspected misconduct:** the office refers it and never decides it:
+  - **What it refers:** evidence that an evaluation uncovers of fabrication, concealment of errors, suppression of inconvenient results, retaliation against reviewers or replicators, or hidden manipulation of the scientific record.
+  - **Where it goes:** the office refers the documented record to one of these:
+    - the relevant institutional ombuds, under [CI-4.270 §7](corpus_institutions/ci_04.270_scientific_publication_peer_review_replication_evidence_stewardship.md#ci-4270-7-ombuds-escalation-and-technical-forum-referral) (*Ombuds, Escalation, and Technical Forum Referral*);
+    - a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains); or
+    - an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums).
 
 <a id="5-commissioning-independent-replication-and-adversarial-review"></a>
 ### 5. Commissioning Independent Replication and Adversarial Review
@@ -209,16 +218,28 @@ The office evaluates external scientific and empirical claims under these rules:
 
 *In plain terms: when a high-impact claim has never been independently checked, this office pays independent teams to test it, and publishes every result, whether the claim holds up or falls apart.*
 
-To fulfill the strong presumption of independent replication and adversarial review in [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), the office operates a protected replication and adversarial-review program:
+To fulfill the strong presumption of independent replication and adversarial review in [Article XXII-D](core_04.030_rights_part_d.md#article-xxii-d-scientific-publication-review-and-replication-integrity) (*Scientific Publication, Review, and Replication Integrity*), the office operates a protected replication and adversarial-review program under the three subsections below.
 
-- **Funding and calls:**
-  - **Dedicated replication budget:** the office's protected funding track includes a published allocation for commissioning independent replications, reanalyses, and adversarial reviews of Material Impact policy-relevant, safety-relevant, or dependency-relevant claims.
-  - **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Subcore 7-D §5.2.1 Assessing the Evidence](subcore_07.040_public_information_office.md#521-assessing-the-evidence).
-- **Doing and publishing the work:**
-  - **Pre-registered protocols:** where feasible, commissioned replication protocols and analysis plans are published before data collection or analysis begins, with any later deviation recorded and explained.
-  - **Mandatory publication of all outcomes:** every commissioned replication or adversarial review, whether confirming, mixed, inconclusive, or null, is published in full in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*). No author, sponsor, or official may suppress or delay publication because of what the result shows.
-- **Missing materials:**
-  - **Access to underlying materials:** where a claim is relied on for a public decision or high-impact system and underlying materials are withheld without a narrow lawful justification under **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*), the office records that access gap and reflects it in the claim's confidence rating.
+<a id="51-funding-and-calls"></a>
+#### 5.1 Funding and Calls
+
+Replication funding and selection follow these rules:
+
+- **Dedicated replication budget:** the office's protected funding track includes a published allocation for commissioning independent replications, reanalyses, and adversarial reviews of Material Impact policy-relevant, safety-relevant, or dependency-relevant claims.
+- **Open, conflict-screened calls:** replication and adversarial-review awards are made through published, open calls to qualified teams that are independent of the original authors, sponsors, and interested parties. Shared data, methods, funding, or institutional ties are disclosed and screened under [Subcore 7-D §5.2.1 Assessing the Evidence](subcore_07.040_public_information_office.md#521-assessing-the-evidence).
+
+<a id="52-doing-and-publishing-the-work"></a>
+#### 5.2 Doing and Publishing the Work
+
+Commissioned studies are pre-registered and published in full:
+
+- **Pre-registered protocols:** where feasible, commissioned replication protocols and analysis plans are published before data collection or analysis begins, with any later deviation recorded and explained.
+- **Mandatory publication of all outcomes:** every commissioned replication or adversarial review, whether confirming, mixed, inconclusive, or null, is published in full in the registry (§6 *Public Registry of Replications, Null Results, and Corrections*). No author, sponsor, or official may suppress or delay publication because of what the result shows.
+
+<a id="53-missing-materials"></a>
+#### 5.3 Missing Materials
+
+Where a claim is relied on for a public decision or high-impact system and underlying materials are withheld without a narrow lawful justification under **Article XXII-D** (*Scientific Publication, Review, and Replication Integrity*), the office records that access gap and reflects it in the claim's confidence rating.
 
 <a id="6-public-registry-of-replications-null-results-and-corrections"></a>
 ### 6. Public Registry of Replications, Null Results, and Corrections
@@ -313,22 +334,36 @@ For this office:
 
 *In plain terms: the office checks over time how its evaluations hold up against later replications and corrections.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Evaluations that hold up:** its evaluations later contradicted by replication or correction.
 - **Turnaround:** time from a request to a published evaluation.
 - **Replications completed:** funded replications completed, abandoned, or late, and time to register null results and corrections.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why results in some fields are repeated less often, and which research methods hold up best.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Correction trail:** earlier versions, ratings, and corrections removed or changed outside the published correction trail, under §6 (*Public Registry of Replications, Null Results, and Corrections*); and
 - **Restricted material:** access, outside an assigned task, to material withheld under the privacy, biosafety, and security limits of §6 (*Public Registry of Replications, Null Results, and Corrections*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why results in some fields are repeated less often, and which research methods hold up best.
 
 ---
 

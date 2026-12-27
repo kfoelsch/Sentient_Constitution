@@ -1235,6 +1235,9 @@
     "criterion-named-audit": {
       "scope": "corpus"
     },
+    "push-named-audit": {
+      "scope": "corpus"
+    },
     "chart-orientation-audit": {
       "scope": "corpus"
     },

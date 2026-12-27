@@ -49,7 +49,7 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
 - **Public accounts:**
   - The governing authority's published accounts report the obligations that later generations will carry, and this office takes them into account.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Looking ahead:**
   - publishes the Long-Term Outlook (§4 *Long-Term Outlook*) and keeps the Long-Term Risk Register (§5 *Long-Term Risk Register*);
@@ -110,9 +110,9 @@ Those who govern answer to the sentients alive and able to vote now, over terms 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims:
     - [Flourishing](core_00.000_preamble.md#flourishing): wellbeing is pursued for those who come later as well as those here now;
     - [Continuity](core_00.000_preamble.md#continuity): risks to survival, ecology, and productive capacity are seen early enough to act on;
-- Chapter Nineteen:
+- Chapter Nineteen (*Governance and Legitimacy*):
   - [§5 Strategy, Stewardship Direction, and Ecosystem Value](core_19.000_governance.md#5-strategy-stewardship-direction-and-ecosystem-value-non-corporate), including the [Strategic Stewardship Obligation](definitions/stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
-- Chapter Two:
+- Chapter Two (*Values and Principles*):
   - [§16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests): representing those a system or institution affects includes planning for their future;
 - Chapter Four Articles:
   - [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*);
@@ -520,7 +520,7 @@ A rating below 3 opens the body to forum contest:
 
 - **Who may bring it:** any sentient the body represents or materially affects, or the office itself. For a public body, any sentient may bring it;
 - **What the forum decides:** whether the body has failed its duty to plan for those it represents under [Chapter Two §16.7 Duty to Represent Stakeholder Interests](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
-- **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
+- **What the forum may order:** a revised plan by a set date, a renewed hearing of the body's stakeholders under [Article XIV-A](core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), and, where the failure continues across two cycles, an entry in the body's Standing Records under [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened);
 - **What the forum may not order:** the content of the plan, or any step that directs the body's lawful activity beyond planning properly.
 
 <a id="9-stewardship-fund-improvement-incentives-public-education-and-basic-research"></a>
@@ -774,24 +774,33 @@ The office speaks for future generations without power to command:
 
 *In plain terms: the office makes sure everyone with public responsibility has a plan and reports on it, but it never writes those plans or tells anyone what to produce, buy, or do.*
 
-The office coordinates with other bodies but directs none of them:
+The office coordinates with other bodies but directs none of them, under the two subsections below.
 
-- **Its powers:**
-  - **What the office may do:**
-      - require plans and reports under §7 (*Stewardship Plans and Progress Reports*); and
-      - offer incentives and grants under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
-  - **Where its power ends:** outside the office, it does not:
-      - plan production;
-      - allocate resources beyond its own fund;
-      - set binding targets; or
-      - direct how any institution, system, or sentient carries out its work.
-  - **Inside the office:** it plans and runs its own work, including the Stewardship Fund's programs.
-- **Advice, not command:**
-  - An incentive is an offer, never a duty. No one is penalized for declining one, and no public body may make an incentive a condition of any right or service.
-  - Its guidance is advice. No rule, contract, or funding decision may treat it as a command. There are two exceptions:
-      - **The strategic-development list:** it limits what a tax incentive may support under [Subcore 17-A §4.6 Tax Incentives](subcore_17.010_taxation.md#46-tax-incentives), and requires no one to offer an incentive; and
-      - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §8 (*Pause in an Emergency or Recession*), and requires no one to act.
-  - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism).
+<a id="131-its-powers"></a>
+#### 13.1 Its Powers
+
+The office's operational authority is bounded as follows:
+
+- **What the office may do:**
+    - require plans and reports under §7 (*Stewardship Plans and Progress Reports*); and
+    - offer incentives and grants under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*).
+- **Where its power ends:** outside the office, it does not:
+    - plan production;
+    - allocate resources beyond its own fund;
+    - set binding targets; or
+    - direct how any institution, system, or sentient carries out its work.
+- **Inside the office:** it plans and runs its own work, including the Stewardship Fund's programs.
+
+<a id="132-advice-not-command"></a>
+#### 13.2 Advice, Not Command
+
+Incentives and guidance remain voluntary, with two narrow exceptions:
+
+- An incentive is an offer, never a duty. No one is penalized for declining one, and no public body may make an incentive a condition of any right or service.
+- Its guidance is advice. No rule, contract, or funding decision may treat it as a command. There are two exceptions:
+    - **The strategic-development list:** it limits what a tax incentive may support under [Subcore 17-A §4.6 Tax Incentives](subcore_17.010_taxation.md#46-tax-incentives), and requires no one to offer an incentive; and
+    - **The recession test:** it decides when the fiscal brake pauses under Subcore 7-H §8 (*Pause in an Emergency or Recession*), and requires no one to act.
+- More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism).
 
 <a id="14-records-audit-and-challenge"></a>
 ### 14. Records, Audit, and Challenge
@@ -857,23 +866,37 @@ The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](core_07.
 
 *In plain terms: the office scores its own long-range warnings as they come due, and watches whether its reports and fund decisions arrive on time.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="161-processes-it-watches"></a>
+#### 16.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Warnings scored as they come due:** how often its warnings and outlooks proved right, early, late, or wrong.
 - **Reports on time:** required plans, reports, and alignment ratings published late against their published dates.
 - **Fund decisions:** time to decide on Stewardship Fund applications, and awards later found to have been made in error.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which early signs best foretell a long-range danger, and why some warnings come too early or too late.
+<a id="162-capacity"></a>
+#### 16.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="163-security-incidents"></a>
+#### 16.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Fund payments:** Stewardship Fund payments made to the wrong recipient, in the wrong amount, or without a recorded award decision, under §9 (*Stewardship Fund: Improvement Incentives, Public Education, and Basic Research*);
 - **Plans and ratings:** submitted stewardship plans, progress reports, and alignment ratings changed outside the office's recorded process, under §7 (*Stewardship Plans and Progress Reports*); and
 - **Restricted material:** access to security-sensitive material (Type S) in submitted plans outside an assigned task.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="164-learning-from-patterns"></a>
+#### 16.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which early signs best foretell a long-range danger, and why some warnings come too early or too late.
 
 ---
 

@@ -41,7 +41,7 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
   - forfeiture of rewards gained through misconduct is decided by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards); and
   - the awards of the Stewardship Fund ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) and the registries of the Public Creation and Invention Office ([Subcore 7-K](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office)) stay with those offices.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - sets the public pay schedule (§4 *Public Pay Schedule*);
@@ -90,7 +90,7 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 - Preamble:
   - [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions): a system fails when doing right goes unrewarded or is penalized, and when doing wrong pays;
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Accountability](definitions/apex_accountability_leg.md#accountability), because rewards follow results that are measured in public;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do);
   - [§19.2 Convenient Proxies and Proxy Divergence](core_02.050_governance_incentive_application.md#192-convenient-proxies-and-proxy-divergence);
 - Chapter Four Articles:
@@ -114,7 +114,7 @@ Pay set by each public body for itself invites self-dealing. Pay set by whoever 
 
 The Public Compensation Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers labor economics, fair-compensation and LEQU valuation, job-classification methodology, public finance, and conflict-free incentive design.
+- **Competency gate:** this competency gate covers labor economics, fair-compensation and LEQU valuation, job-classification methodology, public finance, and conflict-free incentive design.
 - **Named parties:** public-role holders, public-sector unions or associations, executive pay committees, and private compensation consultancies with a stake in public pay formulas.
 - **Its own pay:** the pay of the office's own seats and staff follows the same published schedule as other public roles, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) places the office's own roles in their pay categories under §4 (*Public Pay Schedule*), by the same published rule that places every other role, and verifies their pay. The office does not set or score its own pay.
 
@@ -233,7 +233,7 @@ Outcome rewards are deferred and held as follows:
 The office works with other bodies as follows:
 
 - **Outcome data:** the Public Information Office ([Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office)) publishes the outcome data that rewards are scored against. Where no such data exists, the office says so.
-- **The Public Audit Office:** [Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
+- **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies the schedule's inputs, the scores, and the deferred reward accounts.
 - **Accuracy rewards:** the accuracy rewards of the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)) and the Public Stewardship Office ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) are scored and held under this Subcore.
 - **The reserve corps:** the published scale on which the Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) pays members who answer a call is part of the public pay schedule.
 
@@ -278,7 +278,12 @@ For this office:
 
 *In plain terms: the pay office tracks its own errors and delays in paying public roles.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Pay accuracy:** pay calculated wrongly, in each direction, and time to correct it.
 - **Deferred rewards:** deferred rewards settled late or wrongly.
@@ -286,17 +291,26 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Not a ranking:** these measures describe the office's processes. They never rank individual role holders, under [Subcore 2-A §7 Comparable Measures and Guardrails](subcore_02.010_process_monitoring_statistical_process_control.md#7-comparable-measures-and-guardrails).
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include how pay affects the quality of public work, and why a reward sometimes moves a measure without improving the result.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Payroll:** pay sent to the wrong account, pay for roles that do not exist or to sentients no longer in them, and pay records changed outside the office's recorded process;
 - **Formula inputs:** outcome measures and other formula inputs altered before pay is calculated, under §5.2 (*Keeping Measures Honest*); and
 - **Pay records:** access to a role holder's pay records outside an assigned task.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include how pay affects the quality of public work, and why a reward sometimes moves a measure without improving the result.
 
 ---
 

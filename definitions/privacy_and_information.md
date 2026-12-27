@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **privacy and information**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **privacy and information**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -33,7 +33,7 @@ This file is the constitutional owner of definitions on **privacy and informatio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Downstream: Participation measurement family (*Privacy and data stewardship as constitutional measurement*); Principles: [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), [Chapter Two §12.2.3 Privacy and Informational Self-Determination](../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3), and Chapter Four privacy-distribution articles where informational handling affects agency, dignity, security, or truth.
+- Downstream: Participation measurement family (*Privacy and data stewardship as constitutional measurement*); Principles: [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), [2.1. Non-Negotiable Constraints: Safety and Truth](../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), [Chapter Two §12.2.3 Privacy and Informational Self-Determination](../core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3), and Chapter Four (*Foundational Rights*) privacy-distribution articles where informational handling affects agency, dignity, security, or truth.
 - Downstream:
   - [Article VII-A](../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*self-ownership of body*);
   - [Article VII-B](../core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*self-ownership of mind*);
@@ -54,7 +54,7 @@ This file is the constitutional owner of definitions on **privacy and informatio
 
 - Constitutional frame: **Continuity** band; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 - Cross-leg note: integrative with **Participation** and **Oversight**.
-- Chapter Two basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
+- Chapter Two (*Values and Principles*) basis: Chapter Two §14.2, §6, §19.1, §19.2 (see [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000) map).
 </details>
 
 <br>
@@ -62,7 +62,7 @@ This file is the constitutional owner of definitions on **privacy and informatio
 **Dependent cluster context** (joint invocation under admission scope):
 
 - **Admission scope:** privacy matters that materially implicate more than one article-level locus in the members list, or where informational handling, internal-state protection, or surveillance-boundary analysis is materially interdependent. Outside that cluster's scope, individual definitions may operate alone.
-- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Privacy (Informational)**, **Protected Internal-State Boundary**, **Identity Data Protection**, and **Surveillance Boundary**, and the peer-level joint-invocation home for distributed privacy coverage across Chapter Four articles under [§4.1 Joint Invocation and Satisfaction](../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction).
+- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Privacy (Informational)**, **Protected Internal-State Boundary**, **Identity Data Protection**, and **Surveillance Boundary**, and the peer-level joint-invocation home for distributed privacy coverage across Chapter Four (*Foundational Rights*) articles under [§4.1 Joint Invocation and Satisfaction](../core_03.000_definitions_home.md#41-joint-invocation-and-satisfaction).
 - **Operational alignment:** data handling must align with **[Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*), which is the systems-layer rulebook for this cluster (see the [privacy paragraph](../subcore_04.010_data_types.md#privacy-owner-link) in its purpose and scope).
   - The restricted and non-accessible types name their privacy homes in the [Subcore 4-A privacy link](../subcore_04.010_data_types.md#privacy-link): **Type I** for personal, relational, behavioral, likeness, and metadata information, with **Type H** for non-personal system history; **Type K** for identity and verification information, which is also **Type I** where it concerns a sentient; **Type N** for internal states; **Type S** for protected-party data during justified investigations; and **Type Y** for a creator's private and shared works, whose protections carry into **Type W**, **Type U**, and **Type T**.
   - Proportional safeguards apply to all [Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*) data types, and personal content inside open or audit-accessible material keeps its protective type.
@@ -306,9 +306,9 @@ See **Anti-Segmentation Principle**.
         - **use:** it is used to do any of those things; or
         - **capability:** the holder, or a recipient with means reasonably at hand, could readily use it to do any of those things; and
       - **which data type it takes:** derived information takes the data type, under [Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types), of the most sensitive thing it reveals or can rebuild, not the type of its inputs:
-        - **typed by result:** data that can be rebuilt, transformed, or combined into something more sensitive is handled under that more sensitive type ([Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification));
-        - **retyped after a change:** when combining, rebuilding, or aggregating changes what the data enables, how it can be used, or how sensitive it is, the result is evaluated and typed again ([Subcore 4-B §4 Cross-Domain Governance Principles](../subcore_04.020_data_governance_and_control.md#4-cross-domain-governance-principles)); and
-        - **inferences about the mind:** inferences about a sentient's beliefs, intent, or cognition are Type N data ([Subcore 4-B §5.1 Separation of Data Domains](../subcore_04.020_data_governance_and_control.md#51-separation-of-data-domains)).
+        - **typed by result** ([Subcore 4-A §3 Determination of Classification](../subcore_04.010_data_types.md#3-determination-of-classification)): data that can be rebuilt, transformed, or combined into something more sensitive is handled under that more sensitive type;
+        - **retyped after a change** ([Subcore 4-B §4 Cross-Domain Governance Principles](../subcore_04.020_data_governance_and_control.md#4-cross-domain-governance-principles)): when combining, rebuilding, or aggregating changes what the data enables, how it can be used, or how sensitive it is, the result is evaluated and typed again; and
+        - **inferences about the mind** ([Subcore 4-B §5.1 Separation of Data Domains](../subcore_04.020_data_governance_and_control.md#51-separation-of-data-domains)): inferences about a sentient's beliefs, intent, or cognition are Type N data.
     - **Not a defense:** that no one meant to reveal anything.
   - **Depends on:** [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) and [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary) (the protections its output may engage).
   - **Out of scope:** ordinary operational aggregates, such as anonymous traffic or sales totals, that are not traced to specific sentients and cannot reasonably be used to re-identify or reconstruct anything protected.
@@ -481,7 +481,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Treat info-sphere effects as systemic where propagation, concentration, dependency, or single-point mediation is material. Assess alignment with [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Transparency](transparency_and_audit.md#defo17-transparency), and [Contestability](accountability_and_redress.md#defa-s17-contestability).
 <a id="info-sphere-c"></a>
 - **What must hold**
-  - **Primary failure:** material monopolization, [capture](capture_and_resistance.md#defc-s102-system-capture), or degradation of mediation that forecloses plural, [contestable](accountability_and_redress.md#defa-s17-contestability) access to survival- or rights-relevant understanding, where such conduct lacks justification under Chapter Two and Chapter Four.
+  - **Primary failure:** material monopolization, [capture](capture_and_resistance.md#defc-s102-system-capture), or degradation of mediation that forecloses plural, [contestable](accountability_and_redress.md#defa-s17-contestability) access to survival- or rights-relevant understanding, where such conduct lacks justification under Chapter Two (*Values and Principles*) and Chapter Four (*Foundational Rights*).
 
 ---
 

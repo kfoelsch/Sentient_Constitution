@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **efficiency capacity dependency**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **efficiency capacity dependency**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -53,7 +53,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - the amount of any funding floor or reserve, which [Chapter Seven §4 Protected Funding](../core_07.000_independent_bodies.md#4-protected-funding) and adopted text set —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three meaning only.
+  - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="funding-cycle-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -97,7 +97,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **Depends on:**
     - [Institution](systems_institutions_charters.md#defc-s95-institution)
     - [System](systems_institutions_charters.md#defc-s98-system)
-  - The portfolio test is stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and the entries for the portfolio in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents); this entry is the Chapter Three meaning only.
+  - The portfolio test is stated in [Subcore 9-B §4 Whole-Institution Certification Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and the entries for the portfolio in [Subcore 9-F §3.1 Minimum Record Contents](../subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="portfolio-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -324,7 +324,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
       - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
       - the Chapter Four Rights Floor; and
       - the other tradeoff principles in Chapter Two §12.1 (*Core Tradeoff Principles*).
-    - **Not a defense:** reducing burden does not justify narrowing Safety, Truth, Chapter Four floor protections, audit, contestability, or retrospective-review obligations.
+    - **Not a defense:** reducing burden does not justify narrowing Safety, Truth, Chapter Four (*Foundational Rights*) floor protections, audit, contestability, or retrospective-review obligations.
   - **Out of scope:** ordinary process simplification among options that already satisfy [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), the Chapter Four Rights Floor, and Chapter Two §12.1 (*Core Tradeoff Principles*) — when no burden-reduction duty claim is at issue.
 <a id="burden-reduction-duty-constitutional-a"></a>
 - **How to measure and assess**
@@ -353,7 +353,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **Primary failure:** pursuing or defending lower burden by narrowing:
     - Safety;
     - Truth;
-    - Chapter Four floor protections; or
+    - Chapter Four (*Foundational Rights*) floor protections; or
     - Chapter Two §15 (*Stewardship in Depth*) tradeoff compliance.
   - **Secondary failure:** weakening the following to lower burden, or labeling such narrowing as burden reduction:
     - audit;
@@ -623,7 +623,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - **Joint invocation:** where dependency mapping, resource-flow transparency, or cross-system extraction is material.
 - **Scope:** where joint invocation is met, shared reliance and return-flow adequacy — the Continuity home for how much sentients and systems rely on one another, and what systems drawing value from shared foundations must put back.
 - **Owner floor:** implements [Article V](../core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*) — typically [Article V-A](../core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) read with [Article V-B](../core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*Cross-System Fairness and Sustainability*).
-- **Cluster boundary:** [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record) remains outside this cluster — it is the Chapter Eight gate that may *check* these duties when shared-infrastructure reliance is in scope, not a member of the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
+- **Cluster boundary:** [System Alignment Certification, System Certification Record, System Classification Record, and System Data Types Record](system_certification.md#defc-s8-system-alignment-certification-system-certification-record-system-classification-record-and-system-data-types-record) remains outside this cluster — it is the Chapter Eight (*System Alignment Certification*) gate that may *check* these duties when shared-infrastructure reliance is in scope, not a member of the **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) pair.
 
 **Topic group members.** This group comprises:
 - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) — how much a sentient or system relies on another for survival, function, stability, or participation, including chained, asymmetric, and hard-to-see relationships;
@@ -677,7 +677,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - **Rule:** Return proportionate support when drawing shared flows from infrastructure or foundational dependencies others rely on.
     - **Not a defense:** Access to shared infrastructure alone does not satisfy the support obligation.
   - **Out of scope:**
-    - data access, data use, sale to external parties, targeted advertising, and profiling, which are governed by [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) and the Chapter Four privacy and info-sphere protections and evaluated under [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
+    - data access, data use, sale to external parties, targeted advertising, and profiling, which are governed by [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) and the Chapter Four (*Foundational Rights*) privacy and info-sphere protections and evaluated under [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
     - extraction of protected internal states, which is governed by [Protected Internal-State Boundary](privacy_and_information.md#defc23-protected-internal-state-boundary);
     - the ecological burden of natural-resource use as such, which is evaluated under [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint), although draw on shared source capacity that other systems rely on stays in scope; and
     - ordinary commercial exchange that pays for the shared substrate at a rate that sustains it.

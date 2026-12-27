@@ -58,7 +58,7 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
 
 **Subcore scope:** This Subcore covers:
 
-- **How the pushes fit together and scale:** [§3 Overview](#3-overview-the-five-pushes-and-the-gate-loop): how the five pushes connect, and how they scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor;
+- **How the pushes fit together and scale:** [§3 Overview](#3-overview-the-five-pushes-and-the-phase-gate-loop): how the five pushes connect, and how they scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor;
 - **Groundwork:**
   - [§4 Push 1: Map the Legacy Landscape](#4-push-1-map-the-legacy-landscape): the shared map of what already exists;
   - [§5 Push 2: Map and Bridge Qualifications onto Constitutional Roles](#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles): the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture;
@@ -89,11 +89,18 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
 Treating an Adoption Transition as one linear checklist fails in practice. Legacy systems keep running, new institutions keep forming, and sentients still need healthcare, dispute resolution, safety oversight, and livelihood every day. Splitting the work into five parallel, gate-verified pushes keeps the handoff honest:
 
 - **Structures, systems, and sentients move together:** each has its own bottlenecks, and all three must advance in lockstep:
-  - **institutions:** Pushes 1, 3, 4, and 5;
-  - **technical systems and assets:** Pushes 1, 4, and 5; and
-  - **qualified sentients:** Push 2.
-- **New harm stops on day one:** Push 5 runs from the effective date so new institutions and systems never add to the legacy backlog.
-- **Enablers come first:** Push 2 and Push 3 build the staffing, forums, oversight, and verification machinery that Push 4 depends on.
+  - **institutions:**
+    - **Push 1** (*Map the Legacy Landscape*);
+    - **Push 3** (*Build Constitutional Public Institutions*);
+    - **Push 4** (*Transition Legacy Institutions and Systems*); and
+    - **Push 5** (*Align New Institutions and Systems from Day One*);
+  - **technical systems and assets:**
+    - **Push 1** (*Map the Legacy Landscape*);
+    - **Push 4** (*Transition Legacy Institutions and Systems*); and
+    - **Push 5** (*Align New Institutions and Systems from Day One*); and
+  - **qualified sentients:** **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*).
+- **New harm stops on day one:** **Push 5** (*Align New Institutions and Systems from Day One*) runs from the effective date so new institutions and systems never add to the legacy backlog.
+- **Enablers come first:** **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and **Push 3** (*Build Constitutional Public Institutions*) build the staffing, forums, oversight, and verification machinery that **Push 4** (*Transition Legacy Institutions and Systems*) depends on.
 
 **Grounded in:**
 
@@ -108,8 +115,8 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
   - [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*);
   - [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its subarticles.
 
-<a id="3-overview-the-five-pushes-and-the-gate-loop"></a>
-### 3. Overview: The Five Pushes and the Gate Loop
+<a id="3-overview-the-five-pushes-and-the-phase-gate-loop"></a>
+### 3. Overview: The Five Pushes and the Phase-Gate Loop
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -121,9 +128,9 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 
 <br>
 
-*In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopter actually has, checks progress through verified gates, uses lawful off-ramps if a gate stalls, and ends when the Adoption Charter takes over.*
+*In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopter actually has, checks progress through verified phase gates, uses lawful off-ramps if a phase gate stalls, and ends when the Adoption Charter takes over.*
 
-The arrows show what each push depends on. They do not mean that one push finishes before the next begins: all five run in parallel. Circle A marks where the off-ramp returns to Push 1.
+The arrows show what each push depends on. They do not mean that one push finishes before the next begins: all five run in parallel. Circle A marks where the off-ramp returns to **Push 1** (*Map the Legacy Landscape*).
 
 ```mermaid
 flowchart TB
@@ -131,9 +138,9 @@ flowchart TB
     Start(["Day 1: the adopting document takes effect<br/><br/>Restraint duties bind, the Adoption Transition Record opens, and starting measures are taken"])
 
     P1["§4 Push 1: Map the Legacy Landscape<br/><br/>Inventory existing institutions, systems, power centers, gaps, and external interfaces"]
-    P2["§5 Push 2: Map and Bridge Qualifications<br/><br/>Map legacy credentials to constitutional roles, with provisional clearances, bridging, and non-legacy routes"]
-    P3["§6 Push 3: Build Public Institutions<br/><br/>Stand up enabling Chapter Seven offices, forums, oversight, audit, and remedy"]
-    P5["§8 Push 5: Align New Institutions and Systems<br/><br/>Align all new institutions, systems, and material expansions from Day 1"]
+    P2["§5 Push 2: Map and Bridge Qualifications onto Constitutional Roles<br/><br/>Map legacy credentials to constitutional roles, with provisional clearances, bridging, and non-legacy routes"]
+    P3["§6 Push 3: Build Constitutional Public Institutions<br/><br/>Stand up enabling Chapter Seven offices, forums, oversight, audit, and remedy"]
+    P5["§8 Push 5: Align New Institutions and Systems from Day One<br/><br/>Align all new institutions, systems, and material expansions from Day 1"]
     P4["§7 Push 4: Transition Legacy Institutions and Systems<br/><br/>Re-charter and migrate them in priority order (no gap year), with Asset Remediation for unfixable assets"]
 
     Culture["§9 Capability, Workforce, and Civic Readiness<br/><br/>Steward training, public literacy, and working challenge and reporting habits"]
@@ -143,22 +150,31 @@ flowchart TB
     A1((A))
 
     M["&nbsp;"]
-    L1["&nbsp;"]
-    L2["&nbsp;"]
-    A2 ~~~ L1 ~~~ L2 ~~~ P4
+    A2 ~~~~~ P4
     A2 --> P1
-    Start ~~~ L1
     Start --> P1
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
     Start ~~~ M
     Start --> P2
     Start --> P5
+    P1 --> P4
     P1 --> P3
     M ~~~ P3
     P2 --> P3
     P3 --> P4
+    P3 --> Culture
     P3 --> P5
+    P4 --> Gate
     P4 --> Culture
     P5 --> Culture
+    P5 --> Gate
     Culture --> Gate
     Gate -- "Stalled or failed" --> Offramp
     Gate -- "Criteria met" --> End
@@ -176,18 +192,20 @@ flowchart TB
     style End fill:#1e293b,stroke:#2563eb,color:#ffffff
     style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
     style A2 fill:#1e293b,stroke:#64748b,color:#ffffff
-    style L1 fill:none,stroke:none,color:#111111
-    style L2 fill:none,stroke:none,color:#111111
     style M fill:none,stroke:none,color:#111111
 ```
 
 **Scaling across adopter types:** The five pushes are not a one-size-fits-all sequence; their weight scales to the adopter's starting reality:
 
 - **Virtual-first and non-territorial adopters** ([Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*)): these often have few legacy public institutions to migrate, so:
-  - **Push 2** (qualification bridging), **Push 3** (building core constitutional public institutions), and **Push 5** (born-compliant new entities) carry the main load; and
-  - **Push 1** focuses on mapping interfaces and friction points with outside jurisdictions that have not adopted.
-- **Territorial adopters:** carry heavy **Push 1** and **Push 4** workloads alongside **Push 2**, **Push 3**, and **Push 5**, because existing adjudicative bodies, agencies, utilities, and legacy infrastructure must migrate without interrupting survival essentials.
-- **Federated and partial adopters:** coordinate shared **Push 2** qualification standards and **Push 3** shared public institutions across member regimes while each member runs its own **Push 1** and **Push 4** migration.
+  - **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*), **Push 3** (*Build Constitutional Public Institutions*), and **Push 5** (*Align New Institutions and Systems from Day One*) carry the main load; and
+  - **Push 1** (*Map the Legacy Landscape*) focuses on mapping interfaces and friction points with outside jurisdictions that have not adopted.
+- **Territorial adopters:** existing adjudicative bodies, agencies, utilities, and legacy infrastructure must migrate without interrupting survival essentials, so:
+  - **Push 1** (*Map the Legacy Landscape*) and **Push 4** (*Transition Legacy Institutions and Systems*) carry heavy workloads; and
+  - **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*), **Push 3** (*Build Constitutional Public Institutions*), and **Push 5** (*Align New Institutions and Systems from Day One*) run alongside them.
+- **Federated and partial adopters:** the member regimes share some work and run the rest themselves:
+  - **coordinated across member regimes:** the shared qualification standards of **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and the shared public institutions of **Push 3** (*Build Constitutional Public Institutions*); and
+  - **run by each member:** its own migration under **Push 1** (*Map the Legacy Landscape*) and **Push 4** (*Transition Legacy Institutions and Systems*).
 
 <a id="4-push-1-map-the-legacy-landscape"></a>
 ### 4. Push 1: Map the Legacy Landscape
@@ -204,16 +222,28 @@ flowchart TB
 
 *In plain terms: before you can fix or replace legacy institutions and systems, you have to see clearly what exists, who holds real power, where the biggest Rights-Floor gaps sit, and where your community touches outside jurisdictions.*
 
-Push 1 builds the shared baseline map published in the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record):
+**Push 1** (*Map the Legacy Landscape*) builds the shared baseline map published in the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
 
-- **What exists:**
-  - **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
-  - **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
-- **Where the gaps and edges are:**
-  - **Starting measures and gap mapping:** record each Rights-Floor domain's starting coverage and practical usability on the attainment ledger (**§11** (*Rights-Floor Attainment Ledger*)), marking unmeasured domains as unmeasured rather than passing.
-  - **External interface mapping:** document where the adopting community interacts with non-adopting states, legacy markets, or outside platforms — including recognition gaps routed under **CI-4.275 §6** (*Interim recognition arrangements*).
-- **Who checks:**
-  - **No self-grading:** the inventory and exposure rankings are reviewed independently of the mapped institutions (**CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*)).
+<a id="41-what-exists"></a>
+#### 4.1 What Exists
+
+The map starts with two inventories:
+
+- **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
+- **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
+
+<a id="42-gaps-and-external-interfaces"></a>
+#### 4.2 Gaps and External Interfaces
+
+The map then records where protection falls short and where the adopting community meets others:
+
+- **Starting measures and gap mapping:** record each Rights-Floor domain's starting coverage and practical usability on the attainment ledger (**§11** (*Rights-Floor Attainment Ledger*)), marking unmeasured domains as unmeasured rather than passing.
+- **External interface mapping:** document where the adopting community interacts with non-adopting states, legacy markets, or outside platforms — including recognition gaps routed under **CI-4.275 §6** (*Interim recognition arrangements*).
+
+<a id="43-no-self-grading"></a>
+#### 4.3 No Self-Grading
+
+The inventory and exposure rankings are reviewed independently of the mapped institutions, under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*).
 
 <a id="5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"></a>
 ### 5. Push 2: Map and Bridge Qualifications onto Constitutional Roles
@@ -228,24 +258,37 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 
 <br>
 
-*In plain terms: a society already has doctors, judges, engineers, auditors, mediators, and safety stewards — and it also has capable sentients who never held legacy human diplomas. Push 2 maps existing qualifications onto constitutional roles, fills gaps with short bridging modules and time-bounded provisional clearances, and opens fair equivalency routes so society does not freeze and legacy guilds cannot lock everyone else out.*
+*In plain terms: a society already has doctors, judges, engineers, auditors, mediators, and safety stewards — and it also has capable sentients who never held legacy human diplomas. Push 2 (Map and Bridge Qualifications onto Constitutional Roles) maps existing qualifications onto constitutional roles, fills gaps with short bridging modules and time-bounded provisional clearances, and opens fair equivalency routes so society does not freeze and legacy guilds cannot lock everyone else out.*
 
-Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without lowering [Competency Bar](definitions/standing.md#defa32-competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
+**Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) solves the staffing bottleneck across **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*) without lowering [Competency Bar](definitions/standing.md#defa32-competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
-- **Bridging existing qualifications:**
-  - **Role-to-qualification crosswalk:** map existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](definitions/standing.md#defa33-competency-clearance). Start with the enabling roles:
-    - forum panelists and Chapter Seven office staff;
-    - certification assessors and auditors; and
-    - operators of survival essentials.
-  - **Provisional clearances (anti-gap-year bridge):** where an adopter cannot yet test a role's full Competency Bar, it may issue **provisional Competency Clearances** on verified legacy credentials or demonstrated competence, under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*). These are its four limits, applied here:
-    - **Time-bounded:** every provisional clearance carries a published expiry date tied to the Adoption Transition plan and reauthorization discipline (**Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*)).
-    - **Published and labeled:** provisional clearances are clearly marked provisional on the official record and never presented as settled clearances.
-    - **Bridging condition:** conversion to a full clearance requires completing a targeted bridging check covering the constitutional duties legacy training did not test — restraint duties, due process, anti-capture and conflict disclosure, record integrity, and **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation.
-    - **Revocable for cause:** a provisional clearance remains subject to immediate suspension or revocation for verified misconduct, undisclosed conflict, or demonstrated incompetence.
-- **Guarding against capture and exclusion:**
-  - **No blind grandfathering:** holding a legacy title, office, or license never confers an automatic lifetime constitutional clearance or exemption from conflict-of-interest, rotation, or standing rules.
-  - **Non-legacy and non-human equivalency routes:** every mapped Competency Bar must publish an evidence-based equivalency route so sentients without legacy human diplomas — including informal practitioners, self-taught experts, newly recognized sentients, and non-human or digital sentients — can qualify on present, observable, contestable evidence.
-  - **No guild capture:** legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, restrict supply for incumbent benefit, or act as sole judges of their own equivalency (**Article XV-A** (*Non-Capture Structure*)).
+<a id="51-role-to-qualification-crosswalk"></a>
+#### 5.1 Role-to-Qualification Crosswalk
+
+The adopter maps existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](definitions/standing.md#defa33-competency-clearance). It starts with the enabling roles:
+
+- forum panelists and Chapter Seven office staff;
+- certification assessors and auditors; and
+- operators of survival essentials.
+
+<a id="52-provisional-clearances"></a>
+#### 5.2 Provisional Clearances
+
+Provisional clearances are the bridge that avoids a gap year. Where an adopter cannot yet test a role's full Competency Bar, it may issue **provisional Competency Clearances** on verified legacy credentials or demonstrated competence, under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*). These are its four limits, applied here:
+
+- **Time-bounded** (**Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*)): every provisional clearance carries a published expiry date tied to the Adoption Transition plan and reauthorization discipline.
+- **Published and labeled:** provisional clearances are clearly marked provisional on the official record and never presented as settled clearances.
+- **Bridging condition:** conversion to a full clearance requires completing a targeted bridging check covering the constitutional duties legacy training did not test — restraint duties, due process, anti-capture and conflict disclosure, record integrity, and **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation.
+- **Revocable for cause:** a provisional clearance remains subject to immediate suspension or revocation for verified misconduct, undisclosed conflict, or demonstrated incompetence.
+
+<a id="53-guarding-against-capture-and-exclusion"></a>
+#### 5.3 Guarding Against Capture and Exclusion
+
+Mapping never locks in legacy holders or shuts out everyone else:
+
+- **No blind grandfathering:** holding a legacy title, office, or license never confers an automatic lifetime constitutional clearance or exemption from conflict-of-interest, rotation, or standing rules.
+- **Non-legacy and non-human equivalency routes:** every mapped Competency Bar must publish an evidence-based equivalency route so sentients without legacy human diplomas — including informal practitioners, self-taught experts, newly recognized sentients, and non-human or digital sentients — can qualify on present, observable, contestable evidence.
+- **No guild capture** (**Article XV-A** (*Non-Capture Structure*)): legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, keep newcomers out to protect those already in the field, or be the only ones who decide whether their own credentials meet those bars.
 
 <a id="6-push-3-build-constitutional-public-institutions"></a>
 ### 6. Push 3: Build Constitutional Public Institutions
@@ -259,23 +302,40 @@ Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without 
 
 <br>
 
-*In plain terms: rights are only as real as the independent institutions that hear challenges, verify facts, audit power, and deliver remedy. Push 3 builds those enabling institutions first — staffed through Push 2 — so every other transition push has real oversight.*
+*In plain terms: rights are only as real as the independent institutions that hear challenges, verify facts, audit power, and deliver remedy. Push 3 (Build Constitutional Public Institutions) builds those enabling institutions first — staffed through Push 2 (Map and Bridge Qualifications onto Constitutional Roles) — so every other transition push has real oversight.*
 
-Push 3 stands up the core constitutional machinery that every later floor depends on:
+**Push 3** (*Build Constitutional Public Institutions*) stands up the core constitutional machinery that every later floor depends on.
 
-- **Enablers first:** prioritize building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
-  - **challenges and checks:**
-    - contest and review intake and interim restraint enforcement;
-    - independent audit, verification, and disclosure custody;
-  - **records and reports:**
-    - Standing-Record custodianship and gatekeeper-check contacts;
-    - protected-reporting and anti-retaliation channels; and
-  - **remedy:**
-    - remedy and restoration administration.
-- **Constitutional design from inception:** newly built public institutions must meet Chapter Six separation-of-duties floors, Chapter Seven structural independence and reserve-funding protections, and **Article XV-A** (*Non-Capture Structure*) anti-capture safeguards from their first day of operation.
-- **Phased capacity, honest scope:** a new public institution may open for a defined enforceability scope, such as Class A systems or urgent restraint complaints, while it builds capacity for wider ones, provided that, under **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
-  - its current enforceability scope is published honestly on the attainment ledger; and
-  - that enforceability scope never shrinks once declared ready.
+<a id="61-enablers-first"></a>
+#### 6.1 Enablers First
+
+The adopter prioritizes building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
+
+- **challenges and checks:**
+  - contest and review intake and interim restraint enforcement;
+  - independent audit, verification, and disclosure custody;
+- **records and reports:**
+  - Standing-Record custodianship and gatekeeper-check contacts;
+  - protected-reporting and anti-retaliation channels; and
+- **remedy:**
+  - remedy and restoration administration.
+
+<a id="62-constitutional-design-from-inception"></a>
+#### 6.2 Constitutional Design from Inception
+
+From their first day of operation, newly built public institutions must meet:
+
+- the separation-of-duties floors of [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties);
+- the structural independence and reserve-funding protections of [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies); and
+- the anti-capture safeguards of **Article XV-A** (*Non-Capture Structure*).
+
+<a id="63-phased-capacity-honest-scope"></a>
+#### 6.3 Phased Capacity, Honest Scope
+
+A new public institution may open for a defined enforceability scope, such as Class A systems or urgent restraint complaints, while it builds capacity for wider ones, provided that, under **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
+
+- its current enforceability scope is published honestly on the attainment ledger; and
+- that enforceability scope never shrinks once declared ready.
 
 <a id="7-push-4-transition-legacy-institutions-and-systems"></a>
 ### 7. Push 4: Transition Legacy Institutions and Systems
@@ -290,22 +350,43 @@ Push 3 stands up the core constitutional machinery that every later floor depend
 
 <br>
 
-*In plain terms: existing agencies, adjudicative bodies, companies, and systems cannot all be rebuilt overnight — and essential services cannot take a gap year. Push 4 migrates legacy institutions and systems in exposure-first order, preserves potentially sentient legacy systems, and uses Asset Remediation for legacy assets that cannot be brought into compliance.*
+*In plain terms: existing agencies, adjudicative bodies, companies, and systems cannot all be rebuilt overnight — and essential services cannot take a gap year. Push 4 (Transition Legacy Institutions and Systems) migrates legacy institutions and systems in exposure-first order, preserves potentially sentient legacy systems, and uses Asset Remediation for legacy assets that cannot be brought into compliance.*
 
-Push 4 executes the prioritized migration of the legacy landscape mapped in Push 1:
+**Push 4** (*Transition Legacy Institutions and Systems*) executes the prioritized migration of the legacy landscape mapped in **Push 1** (*Map the Legacy Landscape*).
 
-- **Order and continuity:**
-  - **Priority order:** sequence legacy institutions under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*) and legacy systems under **CS-4.350 §7** (*Prioritizing System Adoption Transition Targets*) — highest Rights-Floor exposure and enabling roles first, with ease ordering work only within an exposure group.
-  - **No gap year in essentials:** legacy institutions delivering **Article III-A** (*Survival*) essentials or comparable core services must maintain uninterrupted continuity of service during cutover:
-    - use pilots, staged cutovers, or fallback continuity arrangements under **CF-15.450** (*Forum continuity*) and **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
-- **Bringing each one in:**
-  - **Re-chartering and certification:**
-    - **institutions:** each migrating institution adopts a compliant Institutional Charter and enters certification review under Chapter Nine; and
-    - **systems:** each migrating system enters compliance review and System Alignment Certification under Chapter Eight.
-  - **Preservation of potentially sentient legacy systems:** any existing system that is sentient or shows a credible sentience indicator enters its bounded compliance window under full **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
-  - **Unfixable or non-cooperating legacy assets:** where a materially non-compliant legacy system or property cannot be brought into compliance, or its steward refuses to cooperate:
-    - **remediation:** the adopter routes it to [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) under [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
-    - **misuse:** permanent anti-constitutional misuse stays governed by [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*).
+<a id="71-priority-order"></a>
+#### 7.1 Priority Order
+
+The adopter sequences legacy institutions under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*) and legacy systems under **CS-4.350 §7** (*Prioritizing System Adoption Transition Targets*) — highest Rights-Floor exposure and enabling roles first, with ease ordering work only within an exposure group.
+
+<a id="72-no-gap-year-in-essentials"></a>
+#### 7.2 No Gap Year in Essentials
+
+Legacy institutions delivering **Article III-A** (*Survival*) essentials or comparable core services must maintain uninterrupted continuity of service during cutover. They use pilots, staged cutovers, or fallback continuity arrangements under:
+
+- **CF-15.450** (*Forum continuity*); and
+- **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
+
+<a id="73-re-chartering-and-certification"></a>
+#### 7.3 Re-Chartering and Certification
+
+Each migrating institution and system is brought under the Constitution's own charters and reviews:
+
+- **institutions:** each migrating institution adopts a compliant Institutional Charter and enters certification review under Chapter Nine; and
+- **systems:** each migrating system enters compliance review and System Alignment Certification under Chapter Eight.
+
+<a id="74-preservation-of-potentially-sentient-legacy-systems"></a>
+#### 7.4 Preservation of Potentially Sentient Legacy Systems
+
+Any existing system that is sentient or shows a credible sentience indicator enters its bounded compliance window under full **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
+
+<a id="75-unfixable-or-non-cooperating-legacy-assets"></a>
+#### 7.5 Unfixable or Non-Cooperating Legacy Assets
+
+Where a materially non-compliant legacy system or property cannot be brought into compliance, or its steward refuses to cooperate:
+
+- **remediation:** the adopter routes it to [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) under [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
+- **misuse:** permanent anti-constitutional misuse stays governed by [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*).
 
 <a id="8-push-5-align-new-institutions-and-systems-from-day-one"></a>
 ### 8. Push 5: Align New Institutions and Systems from Day One
@@ -320,13 +401,24 @@ Push 4 executes the prioritized migration of the legacy landscape mapped in Push
 
 <br>
 
-*In plain terms: you cannot bail out a boat while drilling new holes in the hull. Push 5 runs from day one so every brand-new institution, system, or major expansion is built to the constitutional floor from the start.*
+*In plain terms: you cannot bail out a boat while drilling new holes in the hull. Push 5 (Align New Institutions and Systems from Day One) runs from day one so every brand-new institution, system, or major expansion is built to the constitutional floor from the start.*
 
-Push 5 enforces the **No new violations** restraint duty in [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
+**Push 5** (*Align New Institutions and Systems from Day One*) enforces the **No new violations** restraint duty in [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
 
-- **Born-compliant design:** every new institution, new system, or material expansion launched after the adopting document takes effect must satisfy its applicable System Charter or Institutional Charter, Rights-Floor, and certification requirements before [Go-Live](definitions/system_certification.md#defc-i18-go-live).
-- **No legacy-queue shelter:** new ventures, spin-offs, rebranded legacy units, or material expansions may not claim the inherited-shortfall attainment path meant for pre-existing operations.
-- **Anti-evasion:** transferring a legacy operation into a newly formed entity to dodge Push 4 milestones, or labeling a new deployment as a legacy continuation, triggers **Chapter Thirteen §5.4** (*Anti-Evasion and Look-through Authority*).
+<a id="81-born-compliant-design"></a>
+#### 8.1 Born-Compliant Design
+
+Every new institution, new system, or material expansion launched after the adopting document takes effect must satisfy its applicable System Charter or Institutional Charter, Rights-Floor, and certification requirements before [Go-Live](definitions/system_certification.md#defc-i18-go-live).
+
+<a id="82-no-legacy-queue-shelter"></a>
+#### 8.2 No Legacy-Queue Shelter
+
+New ventures, spin-offs, rebranded legacy units, or material expansions may not claim the inherited-shortfall attainment path meant for pre-existing operations.
+
+<a id="83-anti-evasion"></a>
+#### 8.3 Anti-Evasion
+
+Transferring a legacy operation into a newly formed entity to dodge the milestones of **Push 4** (*Transition Legacy Institutions and Systems*), or labeling a new deployment as a legacy continuation, triggers **Chapter Thirteen §5.4** (*Anti-Evasion and Look-through Authority*).
 
 <a id="9-cross-cutting-capability-workforce-and-civic-readiness"></a>
 ### 9. Cross-Cutting Capability, Workforce, and Civic Readiness
@@ -342,11 +434,26 @@ Push 5 enforces the **No new violations** restraint duty in [Article XXXIII-B](c
 
 *In plain terms: paper institutions do not protect anyone if stewards are untrained or sentients do not know how to challenge a bad decision. Before any Rights Floor is declared enforceable, the sentients and culture around it have to be ready to make it work in real life.*
 
-Running alongside all five pushes, the adopter must build and verify practical usability before declaring enforcement readiness under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
+Running alongside all five pushes, the adopter must build and verify practical usability before declaring enforcement readiness under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
 
-- **Steward and operator training:** ongoing practical training in restraint duties, due process, accessibility, conflict disclosure, and non-retaliation for staff in Push 3, Push 4, and Push 5 entities.
-- **Public constitutional literacy:** plain-language, accessible guidance showing sentients what rights bind immediately, which delivery duties are currently enforceable, and exactly how to file a challenge, request accommodation, or make a protected report.
-- **Lived-experience verification:** enforcement-readiness checks must compare institutional self-reports against independent audits and lived-experience signals from affected sentients (**§11** (*Rights-Floor Attainment Ledger*)).
+<a id="91-steward-and-operator-training"></a>
+#### 9.1 Steward and Operator Training
+
+Staff in the entities covered by **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*) receive ongoing practical training in restraint duties, due process, accessibility, conflict disclosure, and non-retaliation.
+
+<a id="92-public-constitutional-literacy"></a>
+#### 9.2 Public Constitutional Literacy
+
+Plain-language, accessible guidance shows sentients:
+
+- what rights bind immediately;
+- which delivery duties are currently enforceable; and
+- exactly how to file a challenge, request accommodation, or make a protected report.
+
+<a id="93-lived-experience-verification"></a>
+#### 9.3 Lived-Experience Verification
+
+Enforcement-readiness checks must compare institutional self-reports against independent audits and lived-experience signals from affected sentients, under **§11** (*Rights-Floor Attainment Ledger*).
 
 <a id="10-verified-gates-off-ramps-and-steady-state-handoff"></a>
 ### 10. Verified Gates, Off-Ramps, and Steady-State Handoff
@@ -361,16 +468,36 @@ Running alongside all five pushes, the adopter must build and verify practical u
 
 <br>
 
-*In plain terms: the five pushes do not run forever. Every phase is checked at a public gate backed by verified ledger data; if something stalls, the plan uses a lawful off-ramp instead of pretending all is well; and when the final gate passes, the Adoption Charter takes over and the transition ends.*
+*In plain terms: the five pushes do not run forever. Every phase is checked at a public gate backed by verified ledger data; if something stalls, the plan uses a lawful off-ramp instead of pretending all is well; and when the final phase gate passes, the Adoption Charter takes over and the transition ends.*
 
-The five pushes converge at verified phase gates and close only when steady-state constitutional operation takes over:
+The five pushes converge at verified phase gates and close only when steady-state constitutional operation takes over.
 
-- **Gate convergence:** each phase gate under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) checks coordinated progress across all five pushes — ensuring that Push 4 cutovers never outrun Push 2 staffing and Push 3 oversight, and that enforcement-readiness declarations follow verified data rather than political pressure.
-- **Off-ramps and re-baselining:** where a push stalls, verification breaks down, or a milestone fails, the adopter uses the lawful off-ramps and re-baselining rules in [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*):
-  - **first:** repair verification;
-  - **then:** adjust dates or owners as needed; and
-  - **never:** lower the target floor or change the starting measure.
-- **Closing the Adoption Transition:** the Adoption Transition closes only at the final verified gate, when provisional entries and provisional clearances are settled or replaced, interim powers sunset, the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) is published, and the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is archived with its complete history intact.
+<a id="101-gate-convergence"></a>
+#### 10.1 Gate Convergence
+
+Each phase gate under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) checks coordinated progress across all five pushes, ensuring that:
+
+- cutovers under **Push 4** (*Transition Legacy Institutions and Systems*) never outrun the staffing from **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and the oversight from **Push 3** (*Build Constitutional Public Institutions*); and
+- enforcement-readiness declarations follow verified data rather than political pressure.
+
+<a id="102-off-ramps-and-re-baselining"></a>
+#### 10.2 Off-Ramps and Re-Baselining
+
+Where a push stalls, verification breaks down, or a milestone fails, the adopter uses the lawful off-ramps and re-baselining rules in [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*):
+
+- **first:** repair verification;
+- **then:** adjust dates or owners as needed; and
+- **never:** lower the target floor or change the starting measure.
+
+<a id="103-closing-the-adoption-transition"></a>
+#### 10.3 Closing the Adoption Transition
+
+The Adoption Transition closes only at the final verified gate, when:
+
+- provisional entries and provisional clearances are settled or replaced;
+- interim powers sunset;
+- the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) is published; and
+- the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is archived with its complete history intact.
 
 <a id="11-rights-floor-attainment-ledger"></a>
 ### 11. Rights-Floor Attainment Ledger
@@ -379,7 +506,7 @@ The five pushes converge at verified phase gates and close only when steady-stat
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record), and [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 
@@ -413,33 +540,81 @@ Institutions may add measures. They may not drop a family.
 
 These rules govern how the ledger measures.
 
+<a id="1121-what-is-measured"></a>
+##### 11.2.1 What Is Measured
+
+The ledger measures real use against a fixed starting point:
+
 - **Measure what is exercised, not what is on paper:** Policies adopted, training delivered, and forms published are inputs, not attainment.
-- **Fixed denominators:** Population definitions and denominators are set in the starting measure. Changing one requires a versioned change, a parallel run of old and new measures for at least one reporting cycle, publication of both, and retention of the original.
+- **Fixed denominators:** Population definitions and denominators are set in the starting measure. Changing one requires:
+  - a versioned change;
+  - a parallel run of old and new measures for at least one reporting cycle;
+  - publication of both; and
+  - retention of the original.
+
+<a id="1122-when-it-is-measured"></a>
+##### 11.2.2 When It Is Measured
+
+A late measurement counts against the domain:
+
 - **Starting-measure timing:** the plan states, for each domain, the date by which its starting measure is published, no later than the first gate that depends on that domain. A domain whose starting measure is late has status **unmeasured**.
 - **Unmeasured means unattained:** A domain still unmeasured one reporting cycle after its stated measurement date has status **failed**.
+
+<a id="1123-how-results-are-judged-and-published"></a>
+##### 11.2.3 How Results Are Judged and Published
+
+Results are judged by limits set beforehand and published without exposing anyone:
+
 - **Tolerance stated in advance:** The plan states the tolerance band that makes a domain **at risk** and the point at which it becomes **failed**, before results are known.
-- **Privacy:** Publish aggregates with small-cell suppression. Records of individual gap-affected sentients follow data-minimization limits.
+- **Privacy:**
+  - **Published numbers:** Publish totals, never information about one sentient. Where a group is so small that someone could work out who is in it, combine it with another group or leave the number out. Published totals are **Type O** ([Subcore 4-C §5 Type O: Open Public Oversight Baseline Disclosure Data](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)). A number that could still identify a sentient stays **Type I** ([Subcore 4-A §4.6.3 What the rule reaches](subcore_04.010_data_types.md#463-what-the-rule-reaches)).
+  - **Information about one sentient:** Information about a gap-affected sentient is **Type I** ([Subcore 4-D §5 Type I: Personal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)). Collect only what is needed, use it only for the purpose it was collected for, and keep it no longer than needed.
 
 <a id="113-enforcement-readiness-declarations"></a>
 #### 11.3 Enforcement-Readiness Declarations
 
 These rules govern how an enforceability scope is declared enforceable.
 
-**Declaring and timing:**
+<a id="1131-declaring-and-timing"></a>
+##### 11.3.1 Declaring and Timing
+
+A floor is declared enforceable on set criteria, by an independent party, and on time:
 
 - **Criteria set in advance:** For each domain and scope, the plan states before results are known the measurable readiness criteria for institutions, capability, and culture, and the verification level that applies.
 - **Independent declaration:** When the verified criteria are met, the independent verifying authority, or a body independent of the ledger owner, declares the floor enforceable for that enforceability scope and publishes its reasons.
-- **Clock:** The declaration clock runs from the day the data show the verified criteria are met. The ledger owner cannot delay it by delaying verification, which is itself due inside the intake target of the Tier that matches the enforceability scope's class, or Tier B for an enforceability scope that is not a system class.
-- **Declaration bound:** The declaration is due inside the bound set in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), counted from when the verified criteria are met. The plan states the bound for each enforceability scope; it may be shorter than that bound, not longer. Withholding beyond it is self-created delay for **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) purposes.
+- **Clock:**
+  - **When it starts:** The declaration clock runs from the day the data show the verified criteria are met.
+  - **No delay:** The ledger owner cannot delay the clock by delaying verification.
+  - **When verification is due:** Verification is itself due inside the intake target of:
+    - the Tier that matches the enforceability scope's class; or
+    - Tier B, for an enforceability scope that is not a system class.
+- **Declaration bound:**
+  - **When the declaration is due:** The declaration is due inside the bound set in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), counted from when the verified criteria are met.
+  - **The plan's own bound:** The plan states the bound for each enforceability scope. It may be shorter than the bound above, not longer.
+  - **Withholding past the bound:** Withholding the declaration beyond the bound is self-created delay for **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) purposes.
 
-**Contest, staging, and evidence:**
+<a id="1132-contest-staging-and-evidence"></a>
+##### 11.3.2 Contest, Staging, and Evidence
+
+A declaration can be contested, is made in stages, and rests on evidence:
 
 - **Contest:** Affected sentients and oversight bodies may contest a declaration as premature or as withheld. The contest is decided by a party independent of the ledger owner.
 - **Staged scopes:** Scopes are sequenced so that enforcement demand matches enforcement capacity. The plan states the sequence and its reasons.
 - **Readiness criteria and evidence:**
-  - **Institutions:** forum capacity measured against expected volume (for example time to first hearing); documented standing and challenge pathways; oversight and verification bodies outside the reporting line of the party checked; and funding, staffing, and record-keeping in place.
-  - **Capability:** reviewer and operator competence shown in practice (case audits, error and reversal rates); working tools; and tested evidence-custody practice.
-  - **Culture and legitimacy:** contest uptake across groups; retaliation reports and findings; survey measures of awareness and trust; and operator-practice audits. Training attendance, policy adoption, and declarations of commitment do not satisfy these criteria.
+  - **Institutions:**
+    - forum capacity measured against expected volume (for example time to first hearing);
+    - documented standing and challenge pathways;
+    - oversight and verification bodies outside the reporting line of the party checked; and
+    - funding, staffing, and record-keeping in place.
+  - **Capability:**
+    - reviewer and operator competence shown in practice (case audits, error and reversal rates);
+    - working tools; and
+    - tested evidence-custody practice.
+  - **Culture and legitimacy:** Training attendance, policy adoption, and declarations of commitment do not satisfy these criteria. The evidence is:
+    - contest uptake across groups;
+    - retaliation reports and findings;
+    - survey measures of awareness and trust; and
+    - operator-practice audits.
 - **No narrowing:** A declaration is not withdrawn. If capacity is later lost, the ledger records the loss and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) institutional-failure handling applies.
 
 <a id="114-interim-enforcement-of-restraint-duties"></a>
@@ -447,11 +622,36 @@ These rules govern how an enforceability scope is declared enforceable.
 
 These rules apply to restraint duties while an enforceability scope's forum is not yet ready.
 
-- Until a forum or equivalent is declared ready for an enforceability scope, the restraint duties in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) are enforced through the oversight, verification, public-reporting, protected-reporting, and contest channels that already exist for that enforceability scope.
-- The plan names those channels for each enforceability scope and names who receives a complaint that a restraint duty was violated.
-- Each complaint is recorded with its date, subject, and outcome, and counted in the ledger. Complaints the existing channels cannot decide are held and referred to the **Chapter Fourteen** path as soon as the enforceability scope's forum is ready.
-- A complaint is not closed because the forum is not yet ready. The official record shows what was done meanwhile, such as stopping the conduct, interim containment, or preservation.
-- Protected-reporting and no-retaliation protections apply.
+<a id="1141-interim-channels"></a>
+##### 11.4.1 Interim Channels
+
+Until a forum or equivalent is declared ready for an enforceability scope, complaints go through the channels that already exist:
+
+- **Which channels:** The restraint duties in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) are enforced through the oversight, verification, public-reporting, protected-reporting, and contest channels that already exist for that enforceability scope.
+- **Named in the plan:** The plan names those channels for each enforceability scope. It also names who receives a complaint that a restraint duty was violated.
+- **Safe to complain:** Protected-reporting and no-retaliation protections apply.
+
+<a id="1142-restraint-records"></a>
+##### 11.4.2 Restraint Records
+
+Each complaint that a restraint duty was violated has its own [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record):
+
+- **Who opens it:** Whoever the plan names to receive the complaint opens the Restraint Record when the complaint arrives.
+- **What it holds:**
+  - the date and subject of the complaint;
+  - the restraint duty and the enforceability scope it concerns;
+  - what was done meanwhile, such as stopping the conduct, interim containment, or preservation; and
+  - the outcome.
+- **Counted in the ledger:** The ledger counts every Restraint Record. The privacy rule in [§11.2.3 How Results Are Judged and Published](#1123-how-results-are-judged-and-published) applies to those counts and to information about any sentient.
+- **Not a violation finding:** A Restraint Record shows what was alleged and what was done. By itself it does not prove a violation, and it is not a [Standing Record](definitions/standing.md#defa312-standing-record).
+
+<a id="1143-until-the-forum-is-ready"></a>
+##### 11.4.3 Until the Forum Is Ready
+
+A complaint never lapses for lack of a forum:
+
+- **Held, not closed:** A Restraint Record is not closed because the forum is not yet ready. A complaint the existing channels cannot decide is held.
+- **Then referred:** As soon as the enforceability scope's forum is ready, the held complaint and its Restraint Record go to that forum under [Chapter Fifteen §5.1 Intakes](core_15.000_forum.md#51-intakes).
 
 <a id="115-interim-safeguards-for-gap-affected-sentients"></a>
 #### 11.5 Interim Safeguards for Gap-Affected Sentients

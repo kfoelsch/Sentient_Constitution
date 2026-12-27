@@ -5,7 +5,7 @@
 
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 6-A**. Until 2026-11-20 its text was the term *Constitutional lane and functional separation* in CJS-3.125 §11 (*Accountability: Distributed and Proportional Authority Terms*). On 2026-12-22 the separate "constitutional lane" and "lane map" layer was retired in favor of direct seat placement on the Charter Role Map.
 >
-> **Upstream:** [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), the chapter this file is attached to.
+> **Upstream:** [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), the chapter this file is attached to.
 > **Downstream:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), each institution's published seat placement and Charter Role Map.
 
 </details>
@@ -60,8 +60,8 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
   - [§8 Investigation Roles and Required Separations](#8-investigation-roles-and-required-separations): separate investigation, security-support, enforcement, and forum roles;
   - [§9 No Self-Investigation](#9-no-self-investigation): the ban on self-investigation and backup routing; and
 - **Stays in implementation:**
-  - local institutional seat placement and delegation controls ([CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional Design, Separation of Powers, and Authority Custody*)); and
-  - local role assignments and appointment mechanics ([CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, Competency, Rotation, and Removal*)).
+  - [CI-6.205](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional Design, Separation of Powers, and Authority Custody*): local institutional seat placement and delegation controls; and
+  - [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, Competency, Rotation, and Removal*): local role assignments and appointment mechanics.
 
 ### 2. Why Seat Separation Extends Across the Institution
 
@@ -88,12 +88,12 @@ Subcore 6-A is the constitutional owner of **institutional seat placement and fu
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): failures are caught before they harm sentients;
     - [Continuity](core_00.000_preamble.md#continuity): separated seats with real staffing make capture of a whole institution harder;
-- Chapter Two principles: [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
+- Chapter Two (*Values and Principles*) principles: [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles: [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*);
-- Chapter Five and Chapter Six:
-  - Chapter Five [§6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody);
-  - Chapter Six [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); and
-  - Chapter Six [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting).
+- Chapter Five (*System and Institutional Charters*) and Chapter Six (*Functional Independence and Separation of Duties*):
+  - Chapter Five (*System and Institutional Charters*) [§6 The Charter Role Map and Standing-Record Custody](core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody);
+  - Chapter Six (*Functional Independence and Separation of Duties*) [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement); and
+  - Chapter Six (*Functional Independence and Separation of Duties*) [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting).
 
 ### 3. Seat Placement and Functional Separation
 
@@ -235,7 +235,7 @@ These bounds apply to every covered body, whatever the adopter publishes.
 The rotating-service bounds below distinguish deciding authority from support work:
 
 - **Covered:** members who hold voting, deciding, verifying, or authorizing authority over the body's [materially binding acts](definitions/governance_architecture.md#defa-s33-materially-binding-act), including panel or chamber members and any sole officer authorized to decide under [§4.2 The Hybrid Mix](#42-the-hybrid-mix).
-- **Not covered:** support, clerical, administrative, technical, research, or advisory staff who assist the body without deciding ([Chapter Six §6.4 Delegation](core_06.000_functional_independence_separation_of_duties.md#64-delegation)).
+- **Not covered** ([Chapter Six §6.4 Delegation](core_06.000_functional_independence_separation_of_duties.md#64-delegation)): support, clerical, administrative, technical, research, or advisory staff who assist the body without deciding.
 - **No label evasion:** a role labeled support or advisory is still covered if it exercises practical deciding, gatekeeping, or veto power over those acts.
 
 ##### 4.4.2 Minimum Class Floors
@@ -389,7 +389,7 @@ The response ends on a set date unless its continuation is proved, and ordinary 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: Chapter Three definitions of
+- Upstream: Chapter Three (*Foundational Definitions*) definitions of
   - [Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat),
   - [Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
   - [Record Seat](definitions/governance_architecture.md#defa-s37-record-seat),
@@ -433,10 +433,10 @@ This catalog supplies the constitutional layer between [Chapter Six §3 Four-Sea
 These rules apply to every seat type in this catalog — core, special-authority, and advisory — for human and AI stewards alike under [Chapter Two §16.1 Shared Stewardship Standard](core_02.040_stewardship_capacity_principles.md#161-shared-stewardship-standard): <a id="ci-46-shared-seat-rules"></a>
 
 - **Core seat rules bind every seat type here:** the cross-process rules in [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) govern every seat type in this catalog, including the special-authority seats and the advisory non-seat:
-  - act-relative seating, barred pairings, and title limits ([Chapter Six §1 Purpose, Role, and Scope](core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) and [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement));
-  - independence from the initiating Material Control Line, conflict recusal, and wrong-seat routing ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) and [§5 Wrong-Seat Routing](core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing));
-  - published placement, vacancy, substitution, delegation, proportional scaling, and merged hosting ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) and [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)); and
-  - attributing every materially binding act in an Act Record ([Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs)).
+  - [Chapter Six §1 Purpose, Role, and Scope](core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) and [§3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement): act-relative seating, barred pairings, and title limits;
+  - [Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines) and [§5 Wrong-Seat Routing](core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing): independence from the initiating Material Control Line, conflict recusal, and wrong-seat routing;
+  - [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) and [§7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting): published placement, vacancy, substitution, delegation, proportional scaling, and merged hosting; and
+  - [Chapter Six §9 Act Records and Attributable Handoffs](core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs): attributing every materially binding act in an Act Record.
 - **Steward duties are seat-independent:** [Chapter Two §16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist) (*halt, refuse, document, escalate*), the **CS-19.305 — Critical system stewardship** §10 inspectable-action set, and the Rights Floor attach to whoever is asked, in whatever seat. A steward asked to endorse a parallel duty stack, suppress a material safety disclosure, or drop reconstructable logs refuses from any seat, including an advisory one. No seat type is a softer duty stack.
 - **Adopted implementation text and copied summaries cannot widen a seat past core:** an attach pack, local policy, or copied summary that would let a seat take a step this catalog or a core home bars — close a contest seat for convenience, let an initiating seat self-certify, or let a containment seat defer participation permanently — is invalid to that extent under [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md); the steward applies live core and logs the divergence.
 
@@ -646,7 +646,7 @@ Different actors may help the investigation, but each must remain within its ass
 Where investigative, security-support, or enforcement-adjacent bodies exercise materially binding delegated authority, their authorizing documents must publish the local and nonlocal participation design that protects independence, continuity, and capture resistance:
 
 - **Forum bodies:** for [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums, chambers, divisions, and designated panels, apply the forum composition rule (**CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*)) together with the delegated-body composition rules above.
-- **Non-forum bodies:** for non-forum security-support or enforcement-adjacent delegated binding bodies, apply [§4 Composition of Delegated Binding Bodies](#4-composition-of-delegated-binding-bodies) together with the institutional separation and delegated-subunit rules (**CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*)).
+- **Non-forum bodies** (**CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attachment Discipline*)): for non-forum security-support or enforcement-adjacent delegated binding bodies, apply [§4 Composition of Delegated Binding Bodies](#4-composition-of-delegated-binding-bodies) together with the institutional separation and delegated-subunit rules.
 - **When local independence is not credible:** apply stricter independence, external-participation, or backup-route requirements.
 
 #### 8.1 Non-Forum Investigative, Security-Support, and Enforcement Roles
@@ -742,7 +742,7 @@ The no-self-investigation rule also governs Standing Records under [Subcore 10-B
 
 When the investigative service is designated to verify independently, its role stays strictly bounded:
 
-- **What it produces:** it produces the standing finding that a Standing Record may rest on under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) and hands it to the named record-opening authority or supervising forum ([CF-15.435 §9 Records, Referrals, and Backup Routes](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-9-records-referrals-and-backup-routes)).
+- **What it produces** ([CF-15.435 §9 Records, Referrals, and Backup Routes](corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-9-records-referrals-and-backup-routes)): it produces the standing finding that a Standing Record may rest on under [Subcore 10-B §6.1 Minimum Record Contents](subcore_10.020_standing_assessment.md#61-minimum-record-contents) and hands it to the named record-opening authority or supervising forum.
 - **What it does not do:** it does not measure the standing finding under Subcore 10-D §3 (*Question 2 — How Good or Bad Was It?*), apply [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) effects, or become the record custodian.
 - **Internal stewards remain witnesses:** a steward inside the operator who halted, logged, preserved, and escalated under [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) is a witness to that verification, not its author.
 

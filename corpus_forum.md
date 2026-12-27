@@ -20,24 +20,24 @@ This page is the non-operative navigation home for the Forums layer. The substan
 **Does not:**
 
 - Redefine constitutional terms, Rights Floors, or offense taxonomy
-- Create new forum families beyond those authorized in [Chapter Fifteen](core_15.000_forum.md)
+- Create new forum families beyond those authorized in [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md)
 - Replace institutional governance ([Institutions](corpus_institutions.md)) or system classification ([Systems and Data](corpus_systems.md))
 
 **Implements from the core files:**
 
-- [Chapter Three](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
+- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
 - [Chapter Four](core_04.030_rights_part_d.md) hearing-facing Rights Floor themes — especially [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*) and [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*), [Article XVIII-A](core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) (*Auditability and Observable Evidence*), [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*), [**Article XXIX** (*Justice After Verified Violation*)](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation), and [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) where forums support the Adoption Transition
-- Chapter Fifteen owns [supervision, routing, forum cases, and transfer](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), and [forum-family definitions, escalation, timeliness, and support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)
+- Chapter Fifteen (*Standards, Routing, and Forum Cases*) owns [supervision, routing, forum cases, and transfer](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases), and [forum-family definitions, escalation, timeliness, and support](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support)
 - [The certification and standing tracks](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): Chapters Eight through Thirteen cover system and institutional certification; Chapters Ten through Fourteen cover standing. Forums supervise, hear, and route matters without replacing standing measurement owners
 
 **Siblings:**
 
-- Core [README](README.md) — standing pipeline and constitutional forum owner ([Chapter Fifteen](core_15.000_forum.md)) before operational detail
+- Core [README](README.md) — standing pipeline and constitutional forum owner ([Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md)) before operational detail
 - [Institutions](corpus_institutions.md) — body formation, authorization, oversight, correction, and dissolution
 - [Systems and Data](corpus_systems.md) — systems that support filing, records, routing, or forum continuity
 - [Joint Structure](corpus_joint_structure.md) — when this layer and another both apply to the same facts, or when you need shared operational terms
 
-**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
+**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
 **Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Forums index** below. Identifier rules remain in the [forums registry](corpus_forum/cf_00.405_registry_and_reading_rules.md).
 
@@ -48,7 +48,7 @@ This page is the non-operative navigation home for the Forums layer. The substan
 >
 > **Compatibility entrypoint:** this root file is the stable navigation wrapper for the forum implementation file. Substantive CF text lives in the `corpus_forum/` subfiles. Broad references to `corpus_forum.md` continue to mean the forum implementation file as a whole.
 >
-> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_forum.md` is incorporated under Sentient Constitution Chapter Twenty-Three. This wrapper is an index.
+> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_forum.md` is incorporated under Sentient Constitution Chapter Twenty-Three (*Incorporation*). This wrapper is an index.
 
 </details>
 
@@ -107,7 +107,7 @@ This page is the non-operative navigation home for the Forums layer. The substan
 <!-- END GENERATED FAMILY INDEX -->
 </details>
 
-**Dedicated record protocol (not a CF family):** the [Sentience-Status Adjudication Record](corpus_forum/cf_15.475_sentience_status_record.md) is the Chapter Twenty-Three–enumerated status-file format. It implements, and does not narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). It is not a substitute for **CF-15.465** (*Standard records, forms, and evidence artifacts*).
+**Dedicated record protocol (not a CF family):** the [Sentience-Status Adjudication Record](corpus_forum/cf_15.475_sentience_status_record.md) is the Chapter Twenty-Three (*Incorporation*)–enumerated status-file format. It implements, and does not narrow, **Article VI-B** (*Sentience-Status Adjudication Floor*). It is not a substitute for **CF-15.465** (*Standard records, forms, and evidence artifacts*).
 
 **What to do now:** Continue to the next file. It states this layer’s boundary: what it owns here, and what remains in the Constitution or in the other implementation folders.
 

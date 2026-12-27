@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
-- بالادست: [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- بالادست: [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - همراه بخوانید: [Subcore 17-B §1 Purpose, Role, and Scope](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **نقش:** جایگاه این فایل:
 
-- گام‌هایی را می‌گیرد که [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement) به اینجا می‌فرستد. بقیه دستور زیر [Chapter Eighteen Enforcement](core_17.000_enforcement.md#chapter-eighteen-enforcement) می‌ماند.
-- به بخش‌های 3 تا 7 [Chapter Eighteen](core_17.000_enforcement.md#chapter-eighteen-enforcement) می‌افزاید و هرگز از آن‌ها نمی‌کاهد. نوع تازه‌ای از پیامد نمی‌افزاید و هیچ دستوری را باز نمی‌کند.
+- گام‌هایی را می‌گیرد که [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement) به اینجا می‌فرستد. بقیه دستور زیر [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) می‌ماند.
+- به بخش‌های 3 تا 7 [فصل هجدهم: اجرا](core_18.000_enforcement.md#chapter-eighteen-enforcement) می‌افزاید و هرگز از آن‌ها نمی‌کاهد. نوع تازه‌ای از پیامد نمی‌افزاید و هیچ دستوری را باز نمی‌کند.
 - قواعد آن با **ماده XXIX** (*عدالت پس از تخلف تأییدشده*) خوانده می‌شود تا هیچ گامی انتقام، بی‌رحمی یا مجازات دوم نشود.
 
 هر گام این فایل این اصول را اعمال می‌کند:
@@ -35,7 +35,7 @@
 
 این فایل می‌گوید اصول هنگام دخالت پول، دارایی یا زور چگونه اعمال می‌شوند و آن‌ها را بازگو نمی‌کند.
 
-**دامنه فصل:** دربرمی‌گیرد:
+**دامنه زیرمتن:** دربرمی‌گیرد:
 
 - **پول و توقیف:** مسدود کردن، توقیف، گرفتن یا بازپس‌گیری پول و وجوه و دارایی‌های دیگر، همراه با حفاظت از نیازهای زندگی موجود دارای احساس و وابستگان طرف.
 - **خشونت احتمالی:** هر کاربرد یا تهدید نیروی جسمی و اجرای دستوری که خشونت در آن به‌طور معقول پیش‌بینی می‌شود، با اولویت کاهش تنش و زور تنها به عنوان آخرین راه.

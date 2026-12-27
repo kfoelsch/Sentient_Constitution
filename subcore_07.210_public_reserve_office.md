@@ -68,11 +68,13 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- each Independent Body's reserve is held outside the governing authority's accounts, is never counted as its assets or pledged for its debts, and cannot be borrowed or frozen by whoever pays the body;
-- one body's reserve never pays for another body's draw or loss;
-- a body allowed to draw on its reserve is paid within a short published time, with no conditions and no questions about its work;
-- every missed or short contribution is published at once; and
-- every account, contribution, release, investment, and cost is public and verified by the Public Audit Office.
+- **Protected custody:**
+  - each Independent Body's reserve is held outside the governing authority's accounts, is never counted as its assets or pledged for its debts, and cannot be borrowed or frozen by whoever pays the body; and
+  - one body's reserve never pays for another body's draw or loss;
+- **Fast release and transparency:**
+  - a body allowed to draw on its reserve is paid within a short published time, with no conditions and no questions about its work;
+  - every missed or short contribution is published at once; and
+  - every account, contribution, release, investment, and cost is public and verified by the Public Audit Office.
 
 <a id="2-why-the-public-reserve-office-exists"></a>
 ### 2. Why the Public Reserve Office Exists
@@ -89,7 +91,9 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 
 *In plain terms: a reserve held by whoever pays the body can be borrowed, frozen, or spent in a crisis. A reserve held by each body alone costs more to manage and invites each one to chase returns. One independent holder avoids both.*
 
-A reserve is only a buffer if it is there when the money from the payer stops. A reserve kept in the payer's own accounts can be counted against its debts, frozen in a dispute, or quietly borrowed in a crisis, which is exactly when the body needs it. A reserve kept by each body alone is small, costly to invest well, and tempts each body to take risks with it or to treat it as spending money. Experience with pooled public trust funds and independent custodians shows that one holder, bound by a published investment policy and a separate account for each owner, keeps money safer at lower cost and makes every movement visible.
+A reserve is only a buffer if it is there when the money from the payer stops. A reserve kept in the payer's own accounts can be counted against its debts, frozen in a dispute, or quietly borrowed in a crisis, which is exactly when the body needs it.
+
+A reserve kept by each body alone is small, costly to invest well, and tempts each body to take risks with it or to treat it as spending money. Experience with pooled public trust funds and independent custodians shows that one holder, bound by a published investment policy and a separate account for each owner, keeps money safer at lower cost and makes every movement visible.
 
 **Grounded in:**
 
@@ -227,13 +231,24 @@ The office watches whether each tier could pay for an emergency today, on these 
 
 *In plain terms: when a body is allowed to draw, the office pays it quickly and checks only that the draw is of an allowed kind. It does not ask what the body is doing with its work or add conditions.*
 
-The office releases reserve funds on these terms:
+The office releases reserve funds under the two subsections below.
+
+<a id="61-checks-and-timing"></a>
+#### 6.1 Checks and Timing
+
+The office verifies eligibility and pays on time:
 
 - **What it checks:** on a body's request, the office checks only that:
   - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
 - **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
 - **How fast:** for every other draw, it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A draw for a surge or for program costs is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
+
+<a id="62-limits-recovery-and-closure"></a>
+#### 6.2 Limits, Recovery, and Closure
+
+Releases stay unconditional, with clear recovery and wind-down rules:
+
 - **No conditions:** it may not refuse, delay, reduce, or attach any condition to a release that meets these terms, and may not ask about or weigh the body's decisions or work.
 - **Wrongful draws:** where verified figures later show that a draw was not of an allowed kind, the office publishes the finding and the body restores the amount on a published schedule. Misstated figures are dealt with under *Challenge and anti-manipulation* in [Chapter Seven §5.2 Starting and Ending a Surge](core_07.000_independent_bodies.md#52-starting-and-ending-a-surge).
 - **When a body ends:** where a body is dissolved or merged, its accounts pass to the body that takes over its duties, or, where none does, return to whoever paid them, by a rule published in advance.
@@ -284,7 +299,11 @@ These apply in full:
 For this office:
 
 - **Emergency funding:** how long each emergency response reserve would last, and the result of each payment test.
-- **Public trail:** each account's balance, minimum, target, and schedule; each contribution, missed month, and release; the investment policy and what the pool holds; the pool's returns; and the office's costs.
+- **Public trail:**
+  - each account's balance, minimum, target, and schedule;
+  - each contribution, missed month, and release;
+  - the investment policy, what the pool holds, and the pool's returns; and
+  - the office's costs.
 - **Challenge:** a body whose reserve the office holds, a payer, or any sentient affected by the office's acts, including a refusal or delay to release funds, may challenge them before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) on a Tier A window.
 
 <a id="9-statistical-process-control"></a>
@@ -301,23 +320,37 @@ For this office:
 
 *In plain terms: the office tracks how fast it pays out, how often contributions arrive late or short, and whether the pool keeps its value.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Release time:** time from a request to payment, by kind of draw, and releases paid late;
 - **Contributions:** the share of scheduled contributions that arrive late, short, or as lump sums, by payer;
 - **Ready money:** the share of each account held in ready form against the draws it may face; and
 - **Kept value:** the pool's purchasing power after costs, against the published policy.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some payers contribute late, and how money held in reserve best keeps its value.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Payments:** payments made to the wrong account, altered, or attempted without a valid request; and
 - **Access:** access to account or payment systems outside an assigned task.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some payers contribute late, and how money held in reserve best keeps its value.
 
 ---
 

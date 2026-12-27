@@ -3,12 +3,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Five**: the requirement to publish scope documents for a system and for an institution: the System Charter and the Institutional Charter. It follows the Chapter Four Rights Floor and precedes [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), which separates the seats inside any materially binding act.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Five** (*System and Institutional Charters*): the requirement to publish scope documents for a system and for an institution: the System Charter and the Institutional Charter. It follows the Chapter Four Rights Floor and precedes [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties), which separates the seats inside any materially binding act.
 >
 > - **Constitutional owner:** when a system must publish a System Charter and when an institution must publish an Institutional Charter (required at Class L or higher, voluntary at Class P), the minimum each must state, how each changes and is reviewed, and the formation check on the standing and authenticity of the holders of covered offices.
-> - **Definition home:** [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map), [Chartered Party](definitions/systems_institutions_charters.md#defc-s93-chartered-party), and [Operating Party](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) are defined in Chapter Three. This chapter applies them and does not redefine them.
+> - **Definition home:** [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map), [Chartered Party](definitions/systems_institutions_charters.md#defc-s93-chartered-party), and [Operating Party](definitions/materiality_and_scrutiny.md#defo-i7-operating-party) are defined in Chapter Three (*Foundational Definitions*). This chapter applies them and does not redefine them.
 > - **Implementation owner:** [CI-6.205 §6](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-6-system-and-institutional-charter-contents-review-and-formation-template) (*System and Institutional Charter Contents, Review, and Formation Template*) holds the full field template, the review checklist, the formation procedure, and the formation check statement template. It may be stricter and may add fields. It may not narrow this chapter. Its text binds as incorporated implementation text only within valid adoption scope ([Chapter Twenty-Three §5 Adoption Framing and Scope of Authority](core_23.000_incorporation.md#5-adoption-framing-and-scope-of-authority)); the requirements in this chapter bind as core text.
-> - **Downstream consumers:** [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) requires the Charter Role Map. Chapter Eight reads the System Charter for scope and boundary findings, and Chapter Eleven tests the formation check statement for an Institution. [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) applies it to Standing Records. [Chapter Sixteen §3.3 Institutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) hears disputes about the Institutional Charter.
+> - **Downstream consumers:** [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) requires the Charter Role Map. Chapter Eight (*System Alignment Certification*) reads the System Charter for scope and boundary findings, and Chapter Eleven (*Contribution Consequences*) tests the formation check statement for an Institution. [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) applies it to Standing Records. [Chapter Sixteen §3.3 Institutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums) hears disputes about the Institutional Charter.
 >
 > Reading order: §3 when System and Institutional Charters are required, with the chart that maps the process → §4 the right to form and five narrow limits → §5 what they must state → §6 the Charter Role Map and Standing-Record custody → §7 the formation check on office-holder standing and authenticity → §8 when a holder fails the formation check → §9 amendment, review, and scope misalignment.
 
@@ -29,8 +29,8 @@
   - [§9](#9-amendment-review-and-scope-misalignment).
 - Downstream:
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) (6.000);
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) designated implementation text named above.
 - Read with:
@@ -43,32 +43,32 @@
 
 <br>
 
-Chapter Five is the constitutional owner of **System Charters, Institutional Charters, and published scope**.
+Chapter Five (*System and Institutional Charters*) is the constitutional owner of **System Charters, Institutional Charters, and published scope**.
 
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: before anyone can judge whether a system or institution stayed within its limits, the limits have to be written down where everyone can read them. This chapter says who must publish a System Charter or an Institutional Charter, what each must state, and how it is checked and kept true. Nobody needs permission to form.*
 
-**Purpose:** Chapter Five decides:
+**Purpose:** Chapter Five (*System and Institutional Charters*) decides:
 
 - when a system must publish a System Charter and when an institution must publish an Institutional Charter (required at Class L or higher, voluntary at Class P);
 - the minimum each must state;
 - how each changes and is reviewed; and
 - the formation check on the standing and authenticity of the holders of covered offices.
 
-**Role:** The chapter follows the [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floor and comes before the seats in [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):
+**Role:** The chapter follows the [Chapter Four](core_04.000_rights_part_a.md#chapter-four-foundational-rights) Rights Floor and comes before the seats in [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):
 
-- It applies the terms System Charter, Institutional Charter, Charter Role Map, Chartered Party, and Operating Party, which [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines. It does not redefine them.
+- It applies the terms System Charter, Institutional Charter, Charter Role Map, Chartered Party, and Operating Party, which [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines. It does not redefine them.
 - **Chapter Six section 6** (*Published Placement, Vacancy, and Substitution*) requires the Charter Role Map this chapter describes.
-- [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) reads the System Charter for scope and boundary findings, and [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) tests the formation check statement for an Institution.
+- [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) reads the System Charter for scope and boundary findings, and [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) tests the formation check statement for an Institution.
 - **Subcore 10-B section 7** applies the Charter Role Map to Standing Records, and **Chapter Twenty-One section 3.3** hears disputes about the Institutional Charter.
 - CI-6.205 (*Institutional Design, Separation of Powers, and Authority Custody*) **section 7** holds the full field template, review checklist, and formation procedure. It may be stricter and may not narrow this chapter.
 
 Three chapters work as one chain:
 
 - **Chapter Five (this chapter):** says what a [Chartered Party](definitions/systems_institutions_charters.md#defc-s93-chartered-party) claims to do and who may hold each seat when it acts.
-- **[Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):** says how those seats must be kept apart.
-- **[Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation):** certifies a system, and separately an institution, each of which is one binding act that uses the seats. It sends what it finds back to the System Charter or Institutional Charter.
+- **[Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties):** says how those seats must be kept apart.
+- **[Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation):** certifies a system, and separately an institution, each of which is one binding act that uses the seats. It sends what it finds back to the System Charter or Institutional Charter.
 
 Other chapters own the definitions, the seat rules, the standing locks, and the decision rules this chapter points to. **CI-6.205 §6** (*System and Institutional Charter Contents, Review, and Formation Template*) holds the field template, the formation procedure, and the review checklist.
 
@@ -84,8 +84,8 @@ Other chapters own the definitions, the seat rules, the standing locks, and the 
 
 The chapter leaves:
 
-- the seats and separation of duties to Chapter Six;
-- the definitions to Chapter Three; and
+- the seats and separation of duties to Chapter Six (*Functional Independence and Separation of Duties*);
+- the definitions to Chapter Three (*Foundational Definitions*); and
 - disputes about an Institutional Charter to **Chapter Twenty-One section 3.3**.
 
 
@@ -106,7 +106,7 @@ Every later check (certification, standing, forum review) asks whether a system 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients can rely on systems and institutions that keep to published limits;
     - [Continuity](core_00.000_preamble.md#continuity): written limits keep a system or institution within bounds as it grows;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation);
   - [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure);
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);
@@ -156,7 +156,7 @@ Every later check (certification, standing, forum review) asks whether a system 
 
 *In plain terms: before anyone can judge whether a system or institution stayed within its limits, the limits have to be written down where everyone can read them. A system that is material to others in any of the nine areas of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) needs a published System Charter. An institution publishes the one that fits the systems it runs. Class P is voluntary: a quilting circle that gives quilts to refugees is the pattern.*
 
-A System Charter or Institutional Charter is the published scope of a Chartered Party: what it claims authority to do, what it does not, and who holds each seat when it acts. It is the scope that the seats in Chapter Six are placed under and that certification in Chapter Eight reads back against real operation. Whether an Operating Party has to publish one depends on its class: **required at Class L or higher, voluntary at Class P.** If it has to publish one, it also has to keep it accurate.
+A System Charter or Institutional Charter is the published scope of a Chartered Party: what it claims authority to do, what it does not, and who holds each seat when it acts. It is the scope that the seats in Chapter Six (*Functional Independence and Separation of Duties*) are placed under and that certification in Chapter Eight (*System Alignment Certification*) reads back against real operation. Whether an Operating Party has to publish one depends on its class: **required at Class L or higher, voluntary at Class P.** If it has to publish one, it also has to keep it accurate.
 
 The five system impact classes are the frame for everything below. From most to least consequential, in one line each (a high enough yearly risk can also place a system in any system class from Class L up by itself):
 
@@ -212,17 +212,17 @@ An Operating Party is Class P only while its activity stays below the line in ev
 - **Staying below every line:** It stays Class P however many members it has.
 - **Those inside:** Class P also depends on those inside it. Anyone inside who notices the Operating Party crossing a line has a duty to report it, and the report is protected ([Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)).
 
-The Four-Seat Requirement in Chapter Six does not apply to a Class P Operating Party's acts, which stay inside its private unit, so a single sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled, which crosses the line in the authority-over-others domain and makes it at least Class L.
+The Four-Seat Requirement in Chapter Six (*Functional Independence and Separation of Duties*) does not apply to a Class P Operating Party's acts, which stay inside its private unit, so a single sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled, which crosses the line in the authority-over-others domain and makes it at least Class L.
 
 <a id="34-class-p-optional-charters-and-when-they-become-required"></a>
 #### 3.4 Class P: Optional Charters, and When They Become Required
 
 A Class P Operating Party is encouraged to publish the [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter) (for a single system) or [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) (for more than one system, or none) that fits what it runs. It may use the content list in [§5 What System and Institutional Charters Must State](#5-what-system-and-institutional-charters-must-state) and the seat map in [§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody) as a template. Publishing one creates no duty under this chapter's process:
 
-- no due date ([§3.5 When a System Charter or Institutional Charter Is Due](#35-when-a-system-charter-or-institutional-charter-is-due));
-- no formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity));
+- [§3.5 When a System Charter or Institutional Charter Is Due](#35-when-a-system-charter-or-institutional-charter-is-due): no due date;
+- [§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity): no formation check;
 - no required [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ([§6 The Charter Role Map and Standing-Record Custody](#6-the-charter-role-map-and-standing-record-custody)), though it may keep one with its voluntary System Charter or Institutional Charter or publish it on its own; and
-- no required amendment or review cycle ([§9 Amendment, Review, and Scope Misalignment](#9-amendment-review-and-scope-misalignment)).
+- [§9 Amendment, Review, and Scope Misalignment](#9-amendment-review-and-scope-misalignment): no required amendment or review cycle.
 
 If either of these happens, publishing stops being optional.
 
@@ -372,7 +372,7 @@ flowchart TB
   - **An outstanding lock** ([§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient)) attaches to a named sentient in one office that controls the Chartered Party, and to that sentient forming its successor.
   - **An Interim Hold** ([§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts)) attaches only to one named sentient in one office that controls the Chartered Party.
   - **A lock on the Operating Party itself** ([§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself)) attaches to a Chartered Party that is itself under a lock, including one that a forum has dissolved.
-- **The fourth is not a gate:** It is a practice license or clearance ([§4.5 Fourth Limit: A Practice License or Clearance](#45-fourth-limit-a-practice-license-or-clearance)).
+- **The fourth is not an authority gate:** It is a practice license or clearance ([§4.5 Fourth Limit: A Practice License or Clearance](#45-fourth-limit-a-practice-license-or-clearance)).
 - **The fifth is not a gate on forming:** It is a wait for new material authority ([§4.6 Fifth Limit: A Wait for New Material Authority](#46-fifth-limit-a-wait-for-new-material-authority)).
 
 <a id="41-the-right-to-form"></a>
@@ -380,12 +380,18 @@ flowchart TB
 
 Anyone may form a new system, institution, or business. That right is set out in [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*). This chapter adds the duty that comes next. Once what an Operating Party does is material to others in any one of the nine areas of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), it must say in public, ahead of time, what it claims authority to do ([§3 When System and Institutional Charters Are Required](#3-when-system-and-institutional-charters-are-required)). Adopting a System Charter or Institutional Charter must not be read to narrow that right, or any Rights Floor protection.
 
-**Who the right to form does not cover.** Apart from the three gates in [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient), [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts), and [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself), **Article XIII-B** (*Institutional Formation and Business Creation*) does not protect:
+**Who the right to form does not cover.** Apart from these three authority gates:
+
+- [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient);
+- [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts); and
+- [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself),
+
+**Article XIII-B** (*Institutional Formation and Business Creation*) does not protect:
 
 - an Operating Party designed to break a Constitutional Constraint, to undermine Safety or Truth, or to concentrate power in ways [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) rules out; or
 - an Operating Party formed or run by a founder who is not authentically aligned with its stated purpose, as shown by verified conduct, control, and rewards, or who means to mislead others about its purpose, control, or interests, or to harm others.
 
-Forums decide these cases under that Article, and the only consequences are the three gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*): the outstanding-lock gate, the Interim Hold, and a lock on the Operating Party itself. A failed formation check is one piece of evidence the forum weighs, which means the formation check alone does not decide the case.
+Forums decide these cases under that Article, and the only consequences are the three authority gates in **Article XIII-A** (*Locks and Holds on Institutional Authority*): the outstanding-lock gate, the Interim Hold, and a lock on the Operating Party itself. A failed formation check is one piece of evidence the forum weighs, which means the formation check alone does not decide the case.
 
 <a id="42-first-limit-an-outstanding-lock-on-a-sentient"></a>
 #### 4.2 First Limit: An Outstanding Lock on a Sentient
@@ -404,12 +410,12 @@ This limit applies when a forum with jurisdiction has ordered an [Interim Hold](
 <a id="44-third-limit-a-lock-on-the-operating-party-itself"></a>
 #### 4.4 Third Limit: A Lock on the Operating Party Itself
 
-A lock can sit on an Operating Party and not only on a sentient. The gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. A [Risk Authority Standing Lock](core_12.000_violation_consequences.md#459-risk-authority-standing-lock) also does this, for an Operating Party that mishandled a material risk to others: it reduces the risky activity and bars its expansion, and it does not dissolve the Operating Party. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.020_rights_part_c.md#what-counts-as-a-successor).
+A lock can sit on an Operating Party and not only on a sentient. The lock gate then bars what the lock's gated pathway names, in that Operating Party and in its successors, controlled entities, and nominee- or shell-held entities. A [Risk Authority Standing Lock](core_12.000_violation_consequences.md#459-risk-authority-standing-lock) also does this, for an Operating Party that mishandled a material risk to others: it reduces the risky activity and bars its expansion, and it does not dissolve the Operating Party. It does not bar any other Operating Party. What a successor is: [What counts as a successor](core_04.020_rights_part_c.md#what-counts-as-a-successor).
 
-- A lock set by a final anti-constitutional-misconduct designation (ACMD): the [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does this where the final ACMD names an institution, successor entity, or controlled entity. The gate then bars what the lock's gated pathway names, in the Chartered Party and in its successors, controlled entities, and nominee- or shell-held entities.
+- A lock set by a final anti-constitutional-misconduct designation (ACMD): the [Anti-Constitutional Trust Lock](core_12.000_violation_consequences.md#45-special-locks) does this where the final ACMD names an institution, successor entity, or controlled entity. The lock gate then bars what the lock's gated pathway names, in the Chartered Party and in its successors, controlled entities, and nominee- or shell-held entities.
 - A dissolved Chartered Party: a final dissolution order under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution) sets a [Dissolution Reformation Lock](core_12.000_violation_consequences.md#45-special-locks). The dissolved Chartered Party, its successors, controlled entities, nominee- or shell-held entities, and any Operating Party that is one operation with them may not be re-formed, revived, or run under any name or form while it stands. Where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment)), the lock is permanent: time, a resolved cause, or a change of holders does not lift it, and it ends only if the dissolution order is set aside on review or material new verified facts show that its violation finding was wrong. Otherwise it ends on an independent finding that the cause is resolved, the remedy is delivered, and a return is safer than continued exclusion. It bars no sentient from forming a different Operating Party.
 
-None of the three gates stops a new Operating Party from publishing its System Charter or Institutional Charter or getting to work, and none stops one from forming, except that a sentient under an outstanding lock may not form a successor. The only party they stop is one that is itself under a lock, such as a dissolved Chartered Party trying to come back. The three gates are applied at the formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)).
+None of the three authority gates stops a new Operating Party from publishing its System Charter or Institutional Charter or getting to work, and none stops one from forming, except that a sentient under an outstanding lock may not form a successor. The only party they stop is one that is itself under a lock, such as a dissolved Chartered Party trying to come back. The three authority gates are applied at the formation check ([§7 Formation Check: Office-Holder Standing and Authenticity](#7-formation-check-office-holder-standing-and-authenticity)).
 
 <a id="45-fourth-limit-a-practice-license-or-clearance"></a>
 #### 4.5 Fourth Limit: A Practice License or Clearance
@@ -551,8 +557,8 @@ Some parts of a System Charter or Institutional Charter scale with class and som
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): how this section is laid out</span></strong></summary>
 
-- [§6.1 What the Seats Are, and Why They Exist](#61-what-the-seats-are-and-why-they-exist) reminds the reader of the four seats and why no party may fill the pairings Chapter Six prohibits on the same act.
-- [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid) says that Chapter Six sets the tests (independence, vacancy and substitution, merged hosting), and the map only records who sits where.
+- [§6.1 What the Seats Are, and Why They Exist](#61-what-the-seats-are-and-why-they-exist) reminds the reader of the four seats and why no party may fill the pairings Chapter Six (*Functional Independence and Separation of Duties*) prohibits on the same act.
+- [§6.2 What Makes a Seat Placement Valid](#62-what-makes-a-seat-placement-valid) says that Chapter Six (*Functional Independence and Separation of Duties*) sets the tests (independence, vacancy and substitution, merged hosting), and the map only records who sits where.
 - [§6.3 How a System Charter or Institutional Charter Must Provide the Map](#63-how-a-system-charter-or-institutional-charter-must-provide-the-map) says that the System Charter or Institutional Charter must contain the map or point to it, and that a missing map, a dead pointer, or an out-of-date map is a defect in that System Charter or Institutional Charter.
 - [§6.4 Which System Charter or Institutional Charter Holds Which Map](#64-which-system-charter-or-institutional-charter-holds-which-map) covers several Systems under one Institutional Charter, and a shared map.
 - [§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders) says that changing who may hold a seat is an amendment, and changing who holds it now is a new dated version of the map that takes effect only after notice and a chance to contest.
@@ -586,7 +592,7 @@ Some parts of a System Charter or Institutional Charter scale with class and som
 
 <br>
 
-*In plain terms: the System Charter or Institutional Charter is where the seats get names. It carries a published list of who may hold each seat for the acts it covers, so a party can't pick its own checker. The rules for what counts as a valid seat placement stay in Chapter Six. Keeping the Standing Records safe isn't a separate list: it's the same map.*
+*In plain terms: the System Charter or Institutional Charter is where the seats get names. It carries a published list of who may hold each seat for the acts it covers, so a party can't pick its own checker. The rules for what counts as a valid seat placement stay in Chapter Six (Functional Independence and Separation of Duties). Keeping the Standing Records safe isn't a separate list: it's the same map.*
 
 Every System Charter or Institutional Charter carries a [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map): a published list of who holds each seat. [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) requires it of every adopter that takes materially binding acts and says what it must name. This section says what the System Charter or Institutional Charter does with it.
 
@@ -600,16 +606,16 @@ Every [Materially Binding Act](definitions/governance_architecture.md#defa-s33-m
 - **[Record Seat](definitions/governance_architecture.md#defa-s37-record-seat):** keeps the official record of what the Verify-or-Authorize Seat decided.
 - **[Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat):** hears a challenge, and corrects, limits, or routes it.
 
-The seats exist so that no party can ask for an outcome, check its own request, control the record of that checking, and also judge the challenge to it. A seat is a job on one act, not a job title, so the same sentient, office, or system may hold different seats for different acts, but never a pairing Chapter Six prohibits on the same act. The map is where each seat gets a named holder.
+The seats exist so that no party can ask for an outcome, check its own request, control the record of that checking, and also judge the challenge to it. A seat is a job on one act, not a job title, so the same sentient, office, or system may hold different seats for different acts, but never a pairing Chapter Six (*Functional Independence and Separation of Duties*) prohibits on the same act. The map is where each seat gets a named holder.
 
 <a id="62-what-makes-a-seat-placement-valid"></a>
 #### 6.2 What Makes a Seat Placement Valid
 
-Chapter Six sets the tests, and the map only records who sits where:
+Chapter Six (*Functional Independence and Separation of Duties*) sets the tests, and the map only records who sits where:
 
 - **Material Control Line:** the real chain of power around one act. The party whose act is at issue is the one that begins the act, or whose act is being verified, challenged, or recorded. That party controls a seat when, for that act, it can direct, overrule, reward, punish, or remove the holder, or delay the holder's work. The sentients, offices, and systems that can do this make up that party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) for the act.
 - **Independence:** a seat that checks an act is not independent if the party whose act is at issue can control it ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)). So the map must put the record seat, the contest seat, and every verify-or-authorize seat outside that party's Material Control Line. The party also can't change who holds those seats by its own decision alone ([§6.5 Changing Seat Rules and Seat Holders](#65-changing-seat-rules-and-seat-holders)).
-- **Vacancy, substitutes, and delegation:** who steps in when a holder is absent or conflicted ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)).
+- **Vacancy, substitutes, and delegation** ([Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution)): who steps in when a holder is absent or conflicted.
 - **Merged hosting:** the only cases where a small party may put two seats in one office. The map lists each permitted arrangement and the independence safeguard that goes with it ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting)).
 
 <a id="63-how-a-system-charter-or-institutional-charter-must-provide-the-map"></a>
@@ -958,7 +964,7 @@ A failed or late formation check is a defect to log and correct. On its own it i
 
 - **No block from the failure itself:** An Operating Party that is not under a lock can still form, publish its System Charter or Institutional Charter, and keep operating. An Operating Party that is under a lock, such as a dissolved Chartered Party that comes back, is stopped by the lock and not by the failed formation check ([§8.5 When a Dissolved Chartered Party Returns](#85-when-a-dissolved-chartered-party-returns)).
 - **Certification:** It enters the Chartered Party's next certification as a finding.
-- **No gate comes from the failure itself:** The formation check applies the three gates, and a failure does not create one. The gates come only from:
+- **No authority gate comes from the failure itself:** The formation check applies the three authority gates, and a failure does not create one. Those authority gates come only from:
   - [§4.2 First Limit: An Outstanding Lock on a Sentient](#42-first-limit-an-outstanding-lock-on-a-sentient);
   - [§4.3 Second Limit: A Short Hold on Specific Verified Facts](#43-second-limit-a-short-hold-on-specific-verified-facts), which only a forum can order as an Interim Hold; or
   - [§4.4 Third Limit: A Lock on the Operating Party Itself](#44-third-limit-a-lock-on-the-operating-party-itself).
@@ -1011,7 +1017,7 @@ A dissolved Chartered Party that comes back is handled as follows:
 - **Who decides:** The forum with jurisdiction decides whether the lock reaches that entity, on verified facts, and the party that says it does bears the burden.
 - **Own statement:** The Chartered Party's own statement that it is new does not decide it.
 - **Other Operating Parties:** The lock does not reach a different Operating Party, unless it is in fact one operation with the dissolved one.
-- **Deliberate evasion:** Re-forming, reviving, or running a dissolved Chartered Party under another name, or through a successor, controlled entity, or nominee- or shell-held entity, in order to get around the lock is a form of anti-constitutional misconduct. A forum may designate it under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) on verified facts.
+- **Deliberate evasion:** Re-forming, reviving, or running a dissolved Chartered Party under another name, or through a successor, controlled entity, or nominee- or shell-held entity, in order to get around the lock is a form of anti-constitutional misconduct. A forum may designate it under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) on verified facts.
 
 <a id="86-response-and-resolution-windows"></a>
 #### 8.6 Response and Resolution Windows
@@ -1039,7 +1045,7 @@ If a failure is still not resolved when the resolution window ends:
   - as a last step, dissolution.
 - **The forum decides:** Only the forum with jurisdiction decides which step to take, if any. No step follows automatically from a missed window or a failed finding. Whichever step is taken, the continuity safeguards keep services, records, and challenge rights in place.
 - **Dissolution:** A dissolution carries a Dissolution Reformation Lock, so the dissolved Chartered Party and its successor entities may not be re-formed, and the lock is permanent where the order finds pervasive anti-constitutional conduct or unremedied Irreversible Harm ([§4 The Right to Form, and Five Narrow Limits](#4-the-right-to-form-and-five-narrow-limits)).
-- **Not a substitute:** Dissolution never replaces ACMD under Chapter Fourteen or the accountability of the responsible sentients.
+- **Not a substitute:** Dissolution never replaces ACMD under Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) or the accountability of the responsible sentients.
 
 <a id="88-fairness-to-the-holder"></a>
 #### 8.8 Fairness to the Holder
@@ -1109,21 +1115,36 @@ A Chartered Party stays inside the scope its System Charter or Institutional Cha
 <a id="93-regular-review"></a>
 #### 9.3 Regular Review
 
-The Chartered Party reviews its System Charter or Institutional Charter on a schedule, and sooner when something goes wrong:
+The Chartered Party reviews its System Charter or Institutional Charter on a schedule, and sooner when something goes wrong, under the three subsections below.
+
+<a id="931-when-a-review-runs"></a>
+##### 9.3.1 When a Review Runs
+
+Reviews follow the class schedule and trigger early on material change:
 
 - **How often:** On the cadence its class sets in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*).
 - **Sooner when:**
-  - a material incident happens, meaning an event, or a connected series of events, whose harm (actual or likely) is big enough to change which duties apply ([Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
-  - dependencies grow;
-  - the class changes;
-  - there is a credible challenge; or
-  - the Chartered Party is seen operating outside its stated scope.
-- **What every review checks:**
-  - whether the stated purpose and limits still match what the Chartered Party actually does, and its [System Boundaries](definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
+  - **Material change:** a material incident happens, meaning an event, or a connected series of events, whose harm (actual or likely) is big enough to change which duties apply ([Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality)), dependencies grow, or the class changes; or
+  - **Challenge or scope departure:** there is a credible challenge, or the Chartered Party is seen operating outside its stated scope.
+
+<a id="932-what-every-review-checks"></a>
+##### 9.3.2 What Every Review Checks
+
+Every review verifies accuracy, honesty, and live routes:
+
+- **Scope and honesty:**
+  - whether the stated purpose and limits still match what the Chartered Party actually does, and its [System Boundaries](definitions/systems_institutions_charters.md#defc-s99-system-boundaries); and
   - whether the classification assumptions are honest;
+- **Live routes and pointers:**
   - whether the amendment and contest paths work in practice;
   - whether every Charter Pointer still leads somewhere; and
   - whether the Charter Role Map still leads to live offices and their current holders.
+
+<a id="933-extra-checks-for-institutional-charters-and-formation-checks"></a>
+##### 9.3.3 Extra Checks for Institutional Charters and Formation Checks
+
+Where applicable, the review adds these review items:
+
 - **Extra checks for an Institutional Charter:**
   - whether the portfolio rationale still explains every System the Institution runs; and
   - whether every included System Charter is current.

@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-H**; until 2026-11-20 it was the apex file of the Participation Tetrad leg in the core. It is the **Chapter Three** canonical O/M/A/C home and hierarchy map for the **Participation** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Participation-band clusters, live in [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> This file is **part of the Sentient Constitution**: a [subcore](corpus_and_authority.md#subcore) file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 3-H**; until 2026-11-20 it was the apex file of the Participation Tetrad leg in the core. It is the **Chapter Three** (*Foundational Definitions*) canonical O/M/A/C home and hierarchy map for the **Participation** Tetrad leg. Read the **O/M/A/C** definition first; the definitions under this leg, and the Participation-band clusters, live in [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map). Reading order and the compass live in [core_03.000_definitions_home.md](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 >
-> **Upstream:** [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
+> **Upstream:** [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions).
 > **Downstream:** [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 </details>
@@ -14,11 +14,11 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream:
-  - [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
+  - [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) (3.000);
   - [Preamble §1 The Model](../core_00.000_preamble.md#the-model);
   - [material stake](../core_00.000_preamble.md#material-stake) scaling.
 - Downstream:
-  - Chapter Two principles that apply this leg:
+  - Chapter Two (*Values and Principles*) principles that apply this leg:
     - [Chapter Two §7 Freedom](../core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7);
     - [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth) (2.040 §15);
     - [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](../core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) (2.050 §19.1.5);
@@ -27,7 +27,7 @@
     - [Chapter Two §12.1.4 Constitutional Floors, Safety, and Anti-Degrading Process](../core_02.020_interaction_interpretation.md#1214-constitutional-floors-safety-and-anti-degrading-process) (2.020 §12.1.4);
     - [Chapter Two §12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](../core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) (2.020 §12.1.5);
     - [Chapter Two §12.3 Minimization of Avoidable Burden](../core_02.020_interaction_interpretation.md#123-minimization-of-avoidable-burden) (2.020 §12.3);
-  - Chapter Two interpretation homes:
+  - Chapter Two (*Values and Principles*) interpretation homes:
     - [Chapter Two §12.2 Epistemic Disclosure Constraints](../core_02.020_interaction_interpretation.md#122-epistemic-disclosure-constraints) (2.020 §12.2);
     - [Chapter Two §14.1 Constitutional No-Bypass Principle](../core_02.030_constitutional_interpretation.md#141-constitutional-no-bypass-principle) (2.030 §14.1);
     - [Chapter Two §14.1.2 Derived-Information Principle](../core_02.030_constitutional_interpretation.md#1412-derived-information-principle) (2.030 §14.1.2);
@@ -75,7 +75,7 @@ Decisions made without those they affect miss harms that only those sentients ca
     - [Flourishing](../core_00.000_preamble.md#flourishing): a real say is part of living well;
     - [Continuity](../core_00.000_preamble.md#continuity): those affected often see risks to shared systems first;
   - [material stake](../core_00.000_preamble.md#material-stake);
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§7 Freedom (Bounded Agency)](../core_02.000_values_principles.md#7-freedom-bounded-agency);
   - [§16.7 Duty to Represent Stakeholder Interests](../core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
 - Chapter Four Articles:
@@ -144,7 +144,7 @@ Decisions made without those they affect miss harms that only those sentients ca
 
 *In plain terms: this map lists the Participation clusters and the other Tetrad legs; the definitions under this leg inherit the scope of the leg unless they say otherwise.*
 
-Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+Definitions under this leg inherit this leg's scope unless they expressly narrow or widen it. Full topic map: [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Dependent clusters** (**Def.P1–Def.P3**) — joint-invocation homes:
 
@@ -194,7 +194,7 @@ The detailed how-to-measure rules live on each definition:
   - [Educational Agency](agency_consent_expression.md#defp41-educational-agency)
 - **Privacy:** the [Privacy (Informational) cluster](privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) in the Continuity band.
 
-Binding nondiscrimination, accommodation, education, or privacy requirements arise when Chapter Four, [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
+Binding nondiscrimination, accommodation, education, or privacy requirements arise when Chapter Four (*Foundational Rights*), [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation), or incorporated documents expressly require them.
 
 ---
 

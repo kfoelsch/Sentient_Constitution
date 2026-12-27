@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **adoption and transition**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **adoption and transition**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -18,6 +18,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 | Def.C-I1 | Adoption Charter |
 | Def.C-I2 | Adoption Transition |
 | Def.C-I3 | Adoption Transition Record |
+| Def.C-I45 | Restraint Record |
 | Def.O-I1 | Adoption Transition Gate |
 | Def.O-I2 | Adoption Transition Gate Criteria |
 
@@ -80,7 +81,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); and
     - the meaning of each entry it states, which the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions own.
   - **Depends on:** [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), the minimum that must be published openly so sentients can understand, oversee, and challenge what affects them. The Adoption Charter is published under that standard, so anyone, including other adopters, can read it without asking. Its content is [Type O](../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) data, open to the public by default, as set out in Subcore 4-C §5 (*Type O: Open Public Oversight Baseline Disclosure Data*).
-  - This entry gives the Chapter Three meaning only. A duty to publish an Adoption Charter, its minimum contents, and the levels of trust an adopter may extend must be stated in an operative chapter. This entry does not create one.
+  - This entry gives the Chapter Three (*Foundational Definitions*) meaning only. A duty to publish an Adoption Charter, its minimum contents, and the levels of trust an adopter may extend must be stated in an operative chapter. This entry does not create one.
 <a id="adoption-charter-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -151,13 +152,13 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - labor displacement and individual career change —
     those sit under their own homes, not under this entry.
   - **Depends on:** [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
-  - The operative rules are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry is the Chapter Three meaning only. Where the corpus uses the bare word "transition" it has an ordinary meaning, and the defined term is always written **Adoption Transition**.
+  - The operative rules are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry is the Chapter Three (*Foundational Definitions*) meaning only. Where the corpus uses the bare word "transition" it has an ordinary meaning, and the defined term is always written **Adoption Transition**.
 <a id="adoption-transition-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. the Adoption Transition runs on a published, phased plan whose gates open on published gate criteria met on verified evidence, and not on elapsed time, convenience, or pressure;
+    1. the Adoption Transition runs on a published, phased plan whose phase gates open on published phase-gate criteria met on verified evidence, and not on elapsed time, convenience, or pressure;
     2. restraint duties were honored from the day the adopting document took effect, and each delivery duty not yet enforceable was treated as an attainment gap measured against a published starting measure and closed on a dated path, and not as a waiver; and
     3. interim authority shrank over time, and was extended only by reauthorization or re-baselining on published reasons.
 <a id="adoption-transition-c"></a>
@@ -226,7 +227,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - a [Go-Live](system_certification.md#defc-i18-go-live) record for a new system or a material expansion; or
     - a stewardship self-application declaration, which is not phase entry, gate evidence, or valid adoption.
   - **Depends on:** [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition).
-  - The operative rules for the plan, gates, ledger, and interim authority are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry gives the Chapter Three meaning only and creates no new duty.
+  - The operative rules for the plan, gates, ledger, and interim authority are stated in [Article XXXIII](../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) and its sub-articles; this entry gives the Chapter Three (*Foundational Definitions*) meaning only and creates no new duty.
 <a id="adoption-transition-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -240,15 +241,71 @@ This file is the constitutional owner of definitions on **adoption and transitio
 <a id="adoption-transition-record-c"></a>
 - **What must hold**
   - **Primary failure:**
-    - presenting provisional entries as settled, or letting them run on after the final gate without a published Adoption Charter;
+    - presenting provisional entries as settled, or letting them run on after the final phase gate without a published Adoption Charter;
     - using the Adoption Transition Record to postpone a duty that already binds, or to treat an open attainment gap as a defense to violation of a restraint duty; or
     - closing the Adoption Transition Record without the hand-over, so that no published document names the custodian and contact.
   - **Secondary failure:**
     - The Adoption Transition Record is out of date.
-    - A gate passes with no evidence recorded.
+    - A phase gate passes with no evidence recorded.
     - A ledger entry has no starting measure or dated path.
     - Provisional entries outlast their stated period.
   - **Tertiary failure:** archiving the Adoption Transition Record in a way that erases or hides the history of the transition.
+
+---
+
+
+<a id="restraint-record"></a>
+
+### Def.C-I45 Restraint Record
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Subcore 4-G §11.4 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties).
+- Upstream: [Article XXXIII-B](../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
+- Cluster component: none. This entry stands alone in the Continuity band.
+- Read with:
+  - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), and
+  - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record).
+- Distinguish: a Restraint Record is not a [Standing Record](standing.md#defa312-standing-record), which is opened only on verified facts. It also does not record holding or confining a sentient, which is governed by [Article XXIX-C](../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) (*Restraint of Movement, House Arrest, and Imprisonment*).
+
+</details>
+
+<br>
+
+*In plain terms: some things are forbidden from the first day of an Adoption Transition, even before there is a forum ready to hear complaints about them. A **Restraint Record** makes sure such a complaint is not lost. It says what was complained about, what was done in the meantime, and how it ended, and it stays open until someone with authority decides the complaint.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The official record of one complaint, made during an [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition) before the forum for the enforceability scope is ready, that a restraint duty under [Article XXXIII-B](../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) was violated. It holds:
+      - the date and subject of the complaint;
+      - the restraint duty and the enforceability scope it concerns;
+      - what was done meanwhile; and
+      - the outcome.
+    - **Rule:** Keep one Restraint Record for each complaint, from the day the complaint is received until it is decided.
+    - **Not a defense:** The lack of a ready forum is not a reason to refuse, close, or leave out a complaint.
+  - **Out of scope:**
+    - a [Standing Record](standing.md#defa312-standing-record) or a verified violation finding, because a Restraint Record alone proves no violation;
+    - a [Forum Case Record](forums_and_routing.md#defa25-forum-case-record), which the forum opens once it takes the case; and
+    - a shortfall in a delivery duty that is not yet enforceable, which the Rights-Floor attainment ledger tracks as an attainment gap.
+  - **Depends on:** [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition).
+  - The rules for opening, holding, and referring it are stated in [Subcore 4-G §11.4 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties); this entry gives only the meaning of the term.
+<a id="restraint-record-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. every complaint received has a Restraint Record, and the ledger count matches;
+    2. each Restraint Record shows what was done meanwhile and the outcome, or that the complaint is still held; and
+    3. every held complaint reached the forum once the forum was ready.
+<a id="restraint-record-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - closing or refusing a complaint because no forum is ready;
+    - receiving a complaint and opening no Restraint Record for it; or
+    - treating a Restraint Record as proof that a violation occurred.
+  - **Secondary failure:** a held complaint that is not referred once the forum is ready, or a Restraint Record that does not show what was done meanwhile.
 
 ---
 
@@ -290,12 +347,12 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - approval steps decided by discretion alone, with no published criteria to meet; or
     - other constitutional gates owned by their own chapters:
       - **Systems and staffing:**
-        - **go-live and certification gates** ([Chapter Eight](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification)) and
+        - **go-live and certification gates** ([Chapter Eight System Alignment Certification](../core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) and [Chapter Nine Institutional Alignment Certification](../core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification)) and
         - **competency gates** for Independent Bodies and public roles ([Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) and [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances)).
       - **Decisions and standing:**
         - **verified-input gates** for Standing Records ([Subcore 10-B Standing Records](../subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened));
         - **legitimacy and binding-effect gates** ([Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](../core_19.000_governance.md#62-records-gates-and-method-neutrality)); and
-        - **standing and outstanding-lock gates** ([Chapter Twelve](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
+        - **standing and outstanding-lock gates** ([Chapter Twelve Violation Consequences](../core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks)).
 <a id="adoption-transition-gate-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*

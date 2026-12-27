@@ -38,10 +38,10 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 **Role:** Where it sits:
 
 - [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) and [Subcore 19-C Voting Entitlement](subcore_19.030_voting_entitlement.md#subcore-19-c-voting-entitlement) say who may vote. This office applies those rules and does not change them.
-- [Chapter Seventeen](core_17.000_assemblies.md#chapter-seventeen-assemblies) and [Chapter Nineteen §3 Authorization and Legitimacy of Governing Authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
+- [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies) and [Chapter Nineteen §3 Authorization and Legitimacy of Governing Authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
 - Forums decide disputes about entitlement, results, and draws. The office decides first, and its decisions can be challenged.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **The vote:**
   - [§4 The Electorate Roll](#4-the-electorate-roll): keeps the electorate roll for every governance tier (such as local, regional, and national);
@@ -50,7 +50,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - **Money and lots:**
   - [§7 Selection-Funding Register](#7-selection-funding-register): keeps the selection-funding disclosure register and compares each gift with the caps;
   - [§8 Public Draws](#8-public-draws): runs the public draws that fill seats by lot; and
-- **Its own accuracy:** reports each year on turnout, access, errors found, and how each was corrected ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)).
+- **Its own accuracy** ([§9 Records, Audit, and Challenge](#9-records-audit-and-challenge)): reports each year on turnout, access, errors found, and how each was corrected.
 
 **Out of scope:** The office does not:
 
@@ -103,7 +103,7 @@ Those rules must apply equally to every kind of sentient and stay open to public
     - [Participation](definitions/apex_participation_leg.md#participation): every entitled sentient is on the roll and can vote;
     - [Oversight](definitions/apex_oversight_leg.md#oversight): the roll, the count, and the draws are run outside those who compete;
     - [Accountability](definitions/apex_accountability_leg.md#accountability): every result and every correction is published and can be checked;
-- Chapter Nineteen:
+- Chapter Nineteen (*Governance and Legitimacy*):
   - [§6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility), whose entitlement, residence, and one-subject rules the roll applies;
   - [§6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality), which requires rules in advance and verifiable outcomes;
 - Chapter Four Articles:
@@ -134,7 +134,7 @@ The Electoral Office is an Independent Body and meets [Chapter Seven §3 What Ma
 
 These rules cover who may sit, and whom they must stay independent of:
 
-- **Competency gate:** the gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
+- **Competency gate:** this competency gate covers election administration, auditable voting and risk-limiting count verification, verifiable random-draw methods, voter-roll data protection, and non-partisan procedural fairness.
 - **Seats and terms:** the office does not run its own draw. An Integrity registrar under [Subcore 10-B §9.2 Integrity Registrar](subcore_10.020_standing_assessment.md#92-integrity-registrar) runs it by the published rule of [Subcore 19-E §3 Role Criteria, Appointment Standards, and Removal Pathways](subcore_19.050_role_holders_interpretive_bodies.md#3-role-criteria-appointment-standards-and-removal-pathways).
 - **Named parties:** every candidate, party, and campaign in a vote or draw the office runs.
 - **No stake:** no one may hold a decision seat or senior staff post in the office while a candidate, a candidate's agent, or an officer of a party or campaign, or within one full electoral cycle after. No decision-maker or senior staff member may hold a [material stake](core_00.000_preamble.md#material-stake) in, work for, or advise a candidate, party, or campaign.

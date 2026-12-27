@@ -3,9 +3,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-C**. Until 2026-11-21 its text was in Subcore 9-D (then Chapter Twelve): §3 was §3.1 (*Four Seats in an Institutional Certification*), §4 was §3.2 (*Forum Roles and Sequence*), §5 was §4.3 (*Remediation Readiness for an Institution*), and §6 was §4.4 (*Denial and Revocation for an Institution*). Subcore 9-D keeps one line for each guarantee and links the full text here.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 9-C**. Until 2026-11-21 its text was in Subcore 9-D (then Chapter Twelve (*Violation Consequences*)): §3 was §3.1 (*Four Seats in an Institutional Certification*), §4 was §3.2 (*Forum Roles and Sequence*), §5 was §4.3 (*Remediation Readiness for an Institution*), and §6 was §4.4 (*Denial and Revocation for an Institution*). Subcore 9-D keeps one line for each guarantee and links the full text here.
 >
-> **Upstream:** [Subcore 9-D](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes), which keeps §3.3 (*Forums, Certifiers, and Record Offices as Institutions*), the outcomes in §4, go-live in §4.1, defects in §4.2, and the effects of denial and revocation in §4.5 whole, and one line for each guarantee in this file; [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), whose rules this file adapts.
+> **Upstream:** [Subcore 9-D Institutional Alignment Certification — Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes), which keeps §3.3 (*Forums, Certifiers, and Record Offices as Institutions*), the outcomes in §4, go-live in §4.1, defects in §4.2, and the effects of denial and revocation in §4.5 whole, and one line for each guarantee in this file; [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), whose rules this file adapts.
 > **Downstream:** [Subcore 9-F Institutional Certification Record](subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record).
 
 </details>
@@ -28,9 +28,13 @@ Subcore 9-C is the constitutional owner of the **detailed adaptations of Subcore
 
 <br>
 
-*In plain terms: Chapter Nine says what an Institution's certification review must guarantee. This file sets out who sits where, in what order the forums act, what they weigh, and how a one-System Institution is kept from being treated worse, so that every adopter runs the review the same way.*
+*In plain terms: Chapter Nine (Institutional Alignment Certification) says what an Institution's certification review must guarantee. This file sets out who sits where, in what order the forums act, what they weigh, and how a one-System Institution is kept from being treated worse, so that every adopter runs the review the same way.*
 
-[Subcore 9-D Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 9-C adapts system-certification seats, forum sequence, remediation readiness, and denial or revocation rules to Institutions.
+
+**Role:** [Subcore 9-D Forum Process and Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#subcore-9-d-institutional-alignment-certification--forum-process-and-outcomes) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the four seats in an institutional certification, forum roles and sequence, remediation readiness factors, and denial and revocation grounds including the one-System rule.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 
@@ -58,7 +62,7 @@ An Institution is often more powerful than any one sentient it affects, and it h
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients can rely on an Institution's certified status;
     - [Continuity](core_00.000_preamble.md#continuity): failings are found and corrected before they spread to the Institution's Systems;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§17 Governance under Stewardship Discipline](core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline);
 - Chapter Four Articles:
   - [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*);
@@ -79,16 +83,16 @@ An Institution is often more powerful than any one sentient it affects, and it h
 
 *In plain terms: who holds each of the four seats when an Institution is certified, and what happens if the Institution places a seat inside its own control.*
 
-This section is how institutional certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement), and it is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. An institutional certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), so every certification pass has the four seats. This file adds no seat and relaxes no rule of Chapter Six. [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) applies with these substitutions:
+This section is how institutional certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement), and it is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. An institutional certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), so every certification pass has the four seats. This file adds no seat and relaxes no rule of Chapter Six (*Functional Independence and Separation of Duties*). [Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification) applies with these substitutions:
 
 - **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** the Institution's governing authority.
   - **Role:** it requests certification or is the proponent who must supply the evidence.
   - **A certification pass opened on a trigger:** it is opened by the lead forum's order, and the governing authority remains the proponent.
-- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Fifteen.
+- **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat):** the lead forum for the outcome, and each component authority for its own finding, assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence) and Chapter Fifteen (*Standards, Routing, and Forum Cases*).
   - **Seat placement:** the [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) does not place this seat.
   - **What the Institution cannot do:** choose, appoint, fund through a channel it controls, or remove its own verifying authority.
   - **Who may hold it:** no one who works for the Institution, is owned by it, or answers to it may hold this seat for its certification, and everyone who holds it must have no interest that the outcome decides.
-  - **Systems:** the same rule applies to a system certification ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *Outside the operator*).
+  - **Systems** ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification), *Outside the operator*): the same rule applies to a system certification.
 - **[Record Seat](definitions/governance_architecture.md#defa-s37-record-seat):** the office the Institutional Charter's Charter Role Map places.
   - **Role:** it opens, amends, preserves, and publishes the Institutional Certification Record.
   - **Position:** it sits outside the Institution's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
@@ -97,7 +101,7 @@ This section is how institutional certification applies the [Chapter Six §3 Fou
 
 **Self-placement.** The Institution publishes the map that places the record seat and the contest seat for its own certification.
 
-- **Invalid placement:** a placement of either seat inside the Institution's own Material Control Line is not a valid placement for an Institutional Certification Record in which the Institution is the subject, whatever the map says ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)).
+- **Invalid placement** ([Chapter Six §4 Independence, Conflict, and Control Lines](core_06.000_functional_independence_separation_of_duties.md#4-independence-conflict-and-control-lines)): a placement of either seat inside the Institution's own Material Control Line is not a valid placement for an Institutional Certification Record in which the Institution is the subject, whatever the map says.
 - **Routing:** the certification pass then routes as [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) provides. The seat's work goes to the independent route the Charter Role Map names, and the seat does not pass to the Institution or to anyone in its control line.
 - **Finding:** the defective placement of the seat is itself a finding under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
 
@@ -123,7 +127,7 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
 **Who decides each part:**
 
 - **Lead:** An **Integrity** forum leads each certification pass.
-  - **Exception:** Chapter Fifteen may assign a different lawful lead for the primary stake.
+  - **Exception:** Chapter Fifteen (*Standards, Routing, and Forum Cases*) may assign a different lawful lead for the primary stake.
   - **Record seat:** the lead forum directs the record seat holder and does not hold the record seat on the same act.
 - **Institutional Forums hold the core components:**
   - **Necessary party:** an Institution is always a necessary party to its own certification.
@@ -186,10 +190,10 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
   - **Seats, Institutional Charter, and Systems:**
     - restoring an independent seat placement on its [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
     - correcting its Institutional Charter or its portfolio of Systems; and
-    - answering for any System whose cause finding traced back to the Institution ([Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications)).
+    - [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications): answering for any System whose cause finding traced back to the Institution.
 - **Capacity:** In addition to the factors in [Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), the forums look at whether:
-  - the offices that must act have the authority to do so (**CI-6.205 §3** (*Authority Chain and Delegation Controls*));
-  - the Institution has the funds, staff, and succession plan for the work (**CI-19.205 §1** (*Shared Staffing and Competency Requirement*); **CI-18.210** (*Remedy systems and institutional redress capacity*)); and
+  - **CI-6.205 §3** (*Authority Chain and Delegation Controls*): the offices that must act have the authority to do so;
+  - **CI-19.205 §1** (*Shared Staffing and Competency Requirement*); **CI-18.210** (*Remedy systems and institutional redress capacity*): the Institution has the funds, staff, and succession plan for the work; and
   - an independent verifying authority can test the correction, with the access and the time it is actually given ([Subcore 8-D §4.3.2 Capacity](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#432-capacity), *Verifiability*). A correction nobody can verify is not capacity.
 - **One System:** An Institution that runs exactly one System gets one readiness check, in the one-System evaluation. The readiness check states its denial grounds separately for the System and for the Institution, as [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) requires.
 

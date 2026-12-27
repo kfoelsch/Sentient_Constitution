@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
-- En amont : [Chapitre Dix-Huit §8 Renvoi à l’exécution spéciale](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- En amont : [Chapitre Dix-Huit §8 Renvoi à l’exécution spéciale](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - À lire avec : [Sous-noyau 18-B §1 But, rôle et champ](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **Rôle :** place de ce fichier :
 
-- Il reçoit les étapes que lui envoie le [Chapitre Dix-Huit §8 Renvoi à l’exécution spéciale](core_17.000_enforcement.md#8-routing-to-special-enforcement). Le reste de l’ordre relève du [Chapitre Dix-Huit Exécution](core_17.000_enforcement.md#chapter-eighteen-enforcement).
-- Il complète les sections 3 à 7 du [Chapitre Dix-Huit](core_17.000_enforcement.md#chapter-eighteen-enforcement) sans jamais en réduire les exigences. Il n’ajoute aucun nouveau type de conséquence et ne rouvre aucun ordre.
+- Il reçoit les étapes que lui envoie le [Chapitre Dix-Huit §8 Renvoi à l’exécution spéciale](core_18.000_enforcement.md#8-routing-to-special-enforcement). Le reste de l’ordre relève du [Chapitre Dix-Huit Exécution](core_18.000_enforcement.md#chapter-eighteen-enforcement).
+- Il complète les sections 3 à 7 du [Chapitre Dix-Huit Exécution](core_18.000_enforcement.md#chapter-eighteen-enforcement) sans jamais en réduire les exigences. Il n’ajoute aucun nouveau type de conséquence et ne rouvre aucun ordre.
 - Ses règles se lisent avec l’**Article XXIX** (*Justice après violation vérifiée*), pour qu’aucune étape ne devienne vengeance, cruauté ou seconde punition.
 
 Chaque étape de ce fichier applique ces principes :
@@ -35,7 +35,7 @@ Chaque étape de ce fichier applique ces principes :
 
 Ce fichier indique comment ces principes s’appliquent lorsque des fonds, des actifs ou la force sont en jeu. Il ne les répète pas.
 
-**Champ du chapitre :** il couvre :
+**Portée du Sous-corpus :** il couvre :
 
 - **Fonds et saisie :** gel, saisie, prise ou récupération de fonds et autres actifs, avec protection de ce dont un sentient et ses dépendants ont besoin pour vivre ;
 - **Violence possible :** tout recours ou menace de force physique et toute exécution d’un ordre lorsque la violence est raisonnablement prévisible, en privilégiant la désescalade et la force en dernier ressort ;

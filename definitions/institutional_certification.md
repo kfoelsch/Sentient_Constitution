@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **institutional certification**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **institutional certification**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -53,7 +53,7 @@ This file is the constitutional owner of definitions on **institutional certific
     - [Institution](systems_institutions_charters.md#defc-s95-institution)
     - [Portfolio](efficiency_capacity_dependency.md#defc-i33-portfolio)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
-  - The classification factors, common-control rule, and reclassification triggers are stated in [Subcore 9-B §3.1 Institution Class](../subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); this entry is the Chapter Three meaning only.
+  - The classification factors, common-control rule, and reclassification triggers are stated in [Subcore 9-B §3.1 Institution Class](../subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="institution-class-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -111,14 +111,14 @@ This file is the constitutional owner of definitions on **institutional certific
   - **Out of scope:**
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) of any System the Institution runs, which belongs to that System and is never repeated or overridden here;
     - any permission to form, join, or run an Institution, which [Article XIII-B](../core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*) protects and this process does not condition;
-    - forum-to-forum referral and sending for ruling under Chapter Fifteen; or
+    - forum-to-forum referral and sending for ruling under Chapter Fifteen (*Standards, Routing, and Forum Cases*); or
     - a [Standing Record](standing.md#defa312-standing-record) or any standing effect —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [Institution](systems_institutions_charters.md#defc-s95-institution)
     - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter)
     - [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification)
-  - Who must be certified, what is evaluated, who holds each seat, how a failed System certification reaches the Institution, and when review reopens are stated in [Subcore 9-B](../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); this entry is the Chapter Three meaning only.
+  - Who must be certified, what is evaluated, who holds each seat, how a failed System certification reaches the Institution, and when review reopens are stated in [Subcore 9-B Institutional Alignment Certification — Evaluation](../subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="institutional-alignment-certification-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -172,13 +172,13 @@ This file is the constitutional owner of definitions on **institutional certific
     - **Not a defense:** An unreviewable summary does not establish an Institutional Certification Record.
   - **Out of scope:**
     - a [System Certification Record](system_certification.md#defc-s82-system-certification-record), which stays the record of one System and is cited here and never absorbed;
-    - a [Standing Record](standing.md#defa312-standing-record), which Chapter Ten owns; or
+    - a [Standing Record](standing.md#defa312-standing-record), which Chapter Ten (*Standing Assessment*) owns; or
     - an Institution's own annual report, audit statement, or attestation offered in place of the Institutional Certification Record —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [Institutional Alignment Certification](institutional_certification.md#defc-i21-institutional-alignment-certification)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The minimum contents and the integrity rules are stated in [Subcore 9-F §3 Institutional Certification Record](../subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); this entry is the Chapter Three meaning only.
+  - The minimum contents and the integrity rules are stated in [Subcore 9-F §3 Institutional Certification Record](../subcore_09.060_institutional_alignment_certification_records_recertification.md#3-institutional-certification-record); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="institutional-certification-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

@@ -30,7 +30,7 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
 
 *In plain terms: good public rules need honest, open technical standards — for bridges, cybersecurity, AI safety, repairable products, medicines, and chemicals — that are never locked behind paywalls or written by industry lobbyists. This independent office drafts free, performance-based standards and open reference designs across nine core divisions, checks proprietary formulas confidentially while publishing every hazard and unknown, and lets assemblies decide which codes bind the wider public.*
 
-**Purpose:** This subcore establishes the Public Standards Office as an independent Chapter Seven body responsible for proactive public technical standard-setting, modular reference designs, and verification registries that remain free of paywalls and industry capture.
+**Purpose:** This subcore establishes the Public Standards Office as an independent [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) body responsible for proactive public technical standard-setting, modular reference designs, and verification registries that remain free of paywalls and industry capture.
 
 **Role:** Where it sits:
 
@@ -41,10 +41,10 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
 - **What stays elsewhere:**
   - enacting binding general codes, market bans, or product restrictions belongs to assemblies under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide);
   - adjudicating technical disputes and maintaining adjudicative evidentiary standards belong to [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains);
-  - issuing cross-domain risk warnings and practice-license risk findings belongs to the Public Risk Office ([Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office)); and
+  - [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office): issuing cross-domain risk warnings and practice-license risk findings belongs to the Public Risk Office; and
   - collecting incident data and replicating scientific claims belong to the Public Safety Office ([Subcore 7-F](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office)) and the Public Research Evaluation Office ([Subcore 7-J](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office)).
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - applies universal open, performance-based, anti-capture rules across every division (§4 *Universal Standards Rules*);
@@ -64,11 +64,13 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
-- every standard, test protocol, and open reference design is free and open-access, performance-based rather than brand-locked, and paired with an open equivalency pathway for new methods and materials;
-- every division is publicly funded only — never by industry user fees — and governed by its own firewalled, competency-gated sortition panel;
-- proprietary formulas may be verified confidentially while every hazard, persistence risk, raw trial outcome, and untested gap is published openly, and chemicals face dual sentient and ecological lifecycle standards that stop regrettable substitution;
-- published standards serve as the baseline for publicly funded works and as open model codes for assemblies to enact; and
-- it imposes no unilateral bans, licenses, or fines, and never displaces Technical, Environment, or Integrity Forums.
+- **Open, independent standards:**
+  - every standard, test protocol, and open reference design is free and open-access, performance-based rather than brand-locked, and paired with an open equivalency pathway for new methods and materials;
+  - every division is publicly funded only — never by industry user fees — and governed by its own firewalled, competency-gated sortition panel; and
+  - proprietary formulas may be verified confidentially while every hazard, persistence risk, raw trial outcome, and untested gap is published openly, and chemicals face dual sentient and ecological lifecycle standards that stop regrettable substitution;
+- **Role and limits:**
+  - published standards serve as the baseline for publicly funded works and as open model codes for assemblies to enact; and
+  - it imposes no unilateral bans, licenses, or fines, and never displaces Technical, Environment, or Integrity Forums.
 
 <a id="2-why-the-public-standards-office-exists"></a>
 ### 2. Why the Public Standards Office Exists
@@ -85,14 +87,14 @@ Subcore 7-S is the constitutional owner of **proactive public technical standard
 
 *In plain terms: when industries fund their own standard-setters, codes end up behind paywalls, favor incumbent materials, and treat new chemicals as safe until proven harmful. Putting proactive standard-setting in one publicly funded office with firewalled specialist panels keeps standards free, honest, and separate from both builders and lobbyists.*
 
-When a building agency writes its own engineering standards, it faces pressure to cut corners to stretch budgets or gold-plate specifications. When private associations write building, pharmaceutical, or chemical standards on industry user fees, codes become paywalled barriers that lock in incumbent suppliers and allow "regrettable substitution" of unstudied chemical cousins. Housing nine core technical divisions under one publicly funded Independent Body gives every domain the same open, performance-based, anti-capture floor without multiplying separate offices across Chapter Seven.
+When a building agency writes its own engineering standards, it faces pressure to cut corners to stretch budgets or gold-plate specifications. When private associations write building, pharmaceutical, or chemical standards on industry user fees, codes become paywalled barriers that lock in incumbent suppliers and allow "regrettable substitution" of unstudied chemical cousins. Housing nine core technical divisions under one publicly funded Independent Body gives every domain the same open, performance-based, anti-capture floor without multiplying separate offices across Chapter Seven (*Independent Bodies*).
 
 **Grounded in:**
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): [Oversight](definitions/apex_oversight_leg.md#oversight) and [Accountability](definitions/apex_accountability_leg.md#accountability), because technical rules are open, testable, and challengeable;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity) and [Flourishing](core_00.000_preamble.md#flourishing), because shared infrastructure, digital networks, medicines, and chemicals stay safe for sentients and ecosystems;
-- Chapter Two principles:
+- Chapter Two (*Values, Principles, and Framework*) principles:
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure);
@@ -114,7 +116,7 @@ When a building agency writes its own engineering standards, it faces pressure t
 
 <br>
 
-*In plain terms: the office meets every Chapter Seven independence rule, each technical division has its own firewalled specialist panel drawn by lot, and no industry user fees are ever allowed.*
+*In plain terms: the office meets every Chapter Seven (Independent Bodies) independence rule, each technical division has its own firewalled specialist panel drawn by lot, and no industry user fees are ever allowed.*
 
 The Public Standards Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
@@ -138,11 +140,22 @@ The Public Standards Office is an Independent Body and meets [Chapter Seven §3 
 
 *In plain terms: every standard this office writes is free for anyone to read and use, tests real performance instead of naming favorite brands, gives new ideas a fair test, and leaves binding public lawmaking to elected assemblies.*
 
-Every division of the office obeys six standing rules:
+Every division of the office obeys the six standing rules in the two subsections below.
+
+<a id="41-open-access-and-neutrality"></a>
+#### 4.1 Open Access and Neutrality
+
+Every published standard stays open and brand-neutral:
 
 - **Free and open-access:** every published standard, test protocol, and open reference design is free to read, download, and implement without paywalls or royalty barriers.
 - **Performance-based and neutral:** standards specify measurable safety, durability, interoperability, or ecological performance rather than prescriptive brand names or incumbent materials.
 - **Equivalency and innovation pathway:** any creator, builder, or supplier may qualify a new material, design, or method by passing the division's published performance tests on equal terms.
+
+<a id="42-verification-adoption-and-review"></a>
+#### 4.2 Verification, Adoption, and Review
+
+Every division handles proprietary checks, adoption, and updates on these terms:
+
 - **Confidential formula verification, public hazards:** where a party submits proprietary manufacturing or formula details under [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*), the division verifies them confidentially while publishing every hazard, persistence risk, allergen, and untested gap openly.
 - **Baseline for public works, model codes for assemblies:** published standards govern publicly funded infrastructure and public systems automatically unless an assembly explicitly overrides a standard with published reasons and a [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) review. For private activity, the office's standards serve as open model codes that assemblies may enact into binding general rules under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide).
 - **Scheduled review:** every standard states its review cycle and is updated openly when real-world safety or durability evidence changes.
@@ -169,7 +182,11 @@ The office maintains nine core mandatory divisions, grouped into three domains:
 
 These three divisions set open technical baselines for physical works, energy and ecological accounting, and durable goods:
 
-- **Civil Engineering and Physical Infrastructure:** sets performance-based structural safety, seismic and climate resilience, and lifecycle durability standards; publishes open modular reference designs for public works; verifies project designs before they enter the shovel-ready shelf of the Public Infrastructure Office ([Subcore 7-P](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office)); and conducts post-build physical durability scoring feeding the Public Contracting Office ([Subcore 7-R](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office)).
+- **Civil Engineering and Physical Infrastructure:**
+  - sets performance-based structural safety, seismic and climate resilience, and lifecycle durability standards;
+  - publishes open modular reference designs for public works;
+  - [Subcore 7-P Public Infrastructure Office](subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office): verifies project designs before they enter the Public Infrastructure Office's shovel-ready shelf; and
+  - [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office): conducts post-build physical durability scoring feeding the Public Contracting Office.
 - **Energy, Grid, and Ecological Measurement:** sets open grid and energy-storage interoperability and safety standards, together with standardized lifecycle measurement protocols for [Article I-B](core_04.000_rights_part_a.md#article-i-b-ecological-footprint-and-transparency) (*Ecological Footprint and Transparency*) so emissions, water, and ecological footprints are measured on one honest ruler.
 - **Product Durability, Repairability, and Lifecycle:** publishes testable benchmarks for repairability, parts interchangeability, anti-designed-obsolescence, and post-sale access supporting [Article II](core_04.000_rights_part_a.md#article-ii-material-stewardship-and-durable-use-integrity) (*Material Stewardship and Durable-Use Integrity*).
 
@@ -189,8 +206,13 @@ These three divisions set open technical baselines for biological safety, medica
 
 - **Health, Food, Water, and Bio-Safety Technical Baselines:** publishes technical sanitation, drinking-water and food purity, medical-device interoperability and safety, and bio-safety containment standards.
   - **Healthy homes:** it also publishes standards for fresh air, for limits on radon, carbon monoxide, carbon dioxide, and mold in homes, for pest-resistant building, and for the safest effective pest and hazard treatment.
-- **Pharmaceutical and Medical Products:** publishes open clinical-trial, manufacturing-purity, potency, bioequivalence, and adverse-event reporting standards; maintains an open pharmacopoeia and generic or biosimilar reference library; and verifies confidential manufacturing details while publishing safety, efficacy, raw trial data, null results, and untested gaps. This division respects [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) and [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) by separating open safety verification from blanket bans, allowing assemblies to set pre-market clearance for mass-marketed drugs while preserving informed-consent experimental access.
-- **Chemical Engineering and Ecological Chemistry:** applies a dual lifecycle test evaluating every chemical class for **both** sentient safety ([Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*)) and ecological safety — persistence, bioaccumulation, breakdown products, soil and water mobility, and [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*). It sets class-based standards to prevent regrettable substitution of unstudied chemical analogues, enforces the rule that untested chemicals are explicitly labeled *untested* and never presumed safe, and maintains an open **Chemical Safety and Ecological Fate Registry** alongside safe-by-design reference benchmarks.
+- **Pharmaceutical and Medical Products:**
+  - publishes open clinical-trial, manufacturing-purity, potency, bioequivalence, and adverse-event reporting standards, and maintains an open pharmacopoeia and generic or biosimilar reference library;
+  - verifies confidential manufacturing details while publishing safety, efficacy, raw trial data, null results, and untested gaps; and
+  - respects [Article VII-A](core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) (*Self-Ownership of Body*) and [Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*) by separating open safety verification from blanket bans, allowing assemblies to set pre-market clearance for mass-marketed drugs while preserving informed-consent experimental access.
+- **Chemical Engineering and Ecological Chemistry:**
+  - applies a dual lifecycle test evaluating every chemical class for **both** sentient safety ([Article III-F](core_04.000_rights_part_a.md#article-iii-f-safe-products-and-health-information) (*Safe Products and Health Information*)) and ecological safety — persistence, bioaccumulation, breakdown products, soil and water mobility, and [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*); and
+  - sets class-based standards to prevent regrettable substitution of unstudied chemical analogues, enforces the rule that untested chemicals are explicitly labeled *untested* and never presumed safe, and maintains an open **Chemical Safety and Ecological Fate Registry** alongside safe-by-design reference benchmarks.
 
 <a id="6-extensible-technical-divisions"></a>
 ### 6. Extensible Technical Divisions
@@ -289,23 +311,37 @@ For this office:
 
 *In plain terms: the office tracks how its standards perform in use, and how quickly it fixes them.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Standards in use:** field failures traced to a standard or reference design.
 - **Corrections:** errors found in published standards, and time to correct them.
 - **Timeliness:** time to publish or update a standard after a request.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why designs that pass their tests still fail in use, and which tests best predict real results.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Published standards:** standards, test protocols, and reference designs changed outside the office's recorded process, and copies in circulation that differ from the published version, under §4 (*Universal Standards Rules*);
 - **Confidential formulas:** access to proprietary formula details outside an assigned task, under *Confidential formula verification, public hazards* in §4 (*Universal Standards Rules*); and
 - **Security standards:** weaknesses found in its published cryptographic and security standards, and time from discovery to a corrected standard, under §5.2 (*Digital Systems, AI, and Inclusion*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why designs that pass their tests still fail in use, and which tests best predict real results.
 
 ---
 

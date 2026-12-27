@@ -3,13 +3,13 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Six**: the cross-process requirement for functional independence and separation of duties. It follows [Chapter Five](core_05.000_charters.md#chapter-five-system-and-institutional-charters), which states the System Charter or Institutional Charter that carries the published seat map, and precedes the constitutional process chapters beginning with [Subcore 8-B — system alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Six** (*Functional Independence and Separation of Duties*): the cross-process requirement for functional independence and separation of duties. It follows [Chapter Five System and Institutional Charters](core_05.000_charters.md#chapter-five-system-and-institutional-charters), which states the System Charter or Institutional Charter that carries the published seat map, and precedes the constitutional process chapters beginning with [Subcore 8-B — system alignment certification](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation).
 >
-> - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record); independence from the actor and the actor's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); published seat and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven on 2026-11-20.
+> - **Constitutional owner:** the separation-of-duties requirement for materially binding acts, met through distinct seats; the universal minimum contents of each [Materially Binding Act Record](definitions/governance_architecture.md#defa-s34-materially-binding-act-record); independence from the actor and the actor's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); published seat and role placement; conflict, vacancy, substitution, and wrong-seat routing; proportionate merged hosting; attributable handoffs; the minimum independence conditions that every later constitutional process must apply. The standard requirements for a body named as an Independent Body moved to Chapter Seven (*Independent Bodies*) on 2026-11-20.
 > - **Principle-layer source:** [Chapter Two §17.3](core_02.050_governance_incentive_application.md#173-separation-of-duties) requires governance to preserve functional independence and routes the operative seat architecture here.
 > - **Seats and functional separation:** [Subcore 6-A Seats and Functional Separation](subcore_06.010_constitutional_lanes.md#subcore-6-a-seats-and-functional-separation), attached to this chapter, states institutional seat placement on the Charter Role Map, seat staffing floors, the nine seat types, delegated body composition, and investigation separations.
 > - **Implementation owner:** [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*), and [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries) place and operationalize the seats. They may be stricter and may add bounded special-authority seat types; they may not narrow this chapter.
-> - **Process-specific application remains downstream:** Chapter Eight applies this requirement to system alignment certification and to institutional alignment certification; [Subcore 10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) applies it to Standing Records; Chapter Fifteen and [corpus_forum.md](corpus_forum.md) apply it to forum process. Those chapters may add safeguards required by their subject matter; they may not create a weaker substitute.
+> - **Process-specific application remains downstream:** Chapter Eight (*System Alignment Certification*) applies this requirement to system alignment certification and to institutional alignment certification; [Subcore 10-B §7.1](subcore_10.020_standing_assessment.md#71-separation-of-duties) applies it to Standing Records; Chapter Fifteen (*Standards, Routing, and Forum Cases*) and [corpus_forum.md](corpus_forum.md) apply it to forum process. Those chapters may add safeguards required by their subject matter; they may not create a weaker substitute.
 >
 > Reading order: §1 purpose and scope → §2 why the jobs are separated → §3 Four-Seat Requirement → §4 independence and conflicts → §5 wrong-seat routing → §6 published placement, substitutes, and delegation → §7 proportional scaling → §8 emergencies → §9 Act Records and handoffs → §10 downstream application.
 
@@ -35,8 +35,8 @@
   - [§9](#9-act-records-and-attributable-handoffs);
   - [§10](#10-relationship-to-later-processes).
 - Downstream:
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000) designated implementation text named above.
 - Read with:
@@ -50,7 +50,7 @@
 
 <br>
 
-Chapter Six is the constitutional owner of the **functional-independence and separation-of-duties requirement for materially binding acts**.
+Chapter Six (*Functional Independence and Separation of Duties*) is the constitutional owner of the **functional-independence and separation-of-duties requirement for materially binding acts**.
 
 <a id="1-purpose-role-and-scope"></a>
 
@@ -72,15 +72,15 @@ Chapter Six is the constitutional owner of the **functional-independence and sep
 
 *In plain terms: before a constitutional process—or a stakeholder-level decision inside an already-authorized system, institution, or bounded decision domain—can be trusted, the jobs inside it must be separated. This requirement applies both to the [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) and to [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight). A sentient, office, AI system, stakeholder body, or representative seeking an outcome cannot also supply the supposedly independent check, control its official record, or decide the challenge to it.*
 
-**Purpose:** Chapter Six keeps the jobs inside a materially binding act apart, using four seats: ask or act, check, keep the official record, and hear the challenge.
+**Purpose:** Chapter Six (*Functional Independence and Separation of Duties*) keeps the jobs inside a materially binding act apart, using four seats: ask or act, check, keep the official record, and hear the challenge.
 
 **Role:** Where it sits:
 
 - It applies both to the [Constitutional Contract Layer](definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer) and to [Stakeholder System Participation](definitions/collective_choice_and_association.md#defp-s6-stakeholder-status-and-weight).
-- [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines the terms it uses, including Materially Binding Act.
+- [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions) defines the terms it uses, including Materially Binding Act.
 - Every later constitutional process must explain how it assigns and uses all four seats. A later chapter may add stronger separation, recusal, custody, panel, or review requirements, and may not narrow this chapter's (**section 10**).
 
-**Chapter scope:** This chapter applies to every [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), as Chapter Three defines it, including:
+**Chapter scope:** This chapter applies to every [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), as Chapter Three (*Foundational Definitions*) defines it, including:
 
 - a decision;
 - an authorization or certification;
@@ -104,7 +104,7 @@ The chapter's sections cover:
 - act records and attributable handoffs (**section 9**);
 - the relationship to later processes (**section 10**).
 
-The standard independence requirements for a body named as an Independent Body are in [Chapter Seven](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), *Independent Bodies*.
+The standard independence requirements for a body named as an Independent Body are in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies), *Independent Bodies*.
 
 **Out of scope:** This chapter does not apply to a Class P Operating Party. Its acts stay inside its [private unit](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit), a single sentient, a household, or a tightly bounded private circle whose members all chose to be in it, and an Operating Party whose acts others must follow or may rely on as settled is at least Class L under **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*). A sole sentient with a computer needs no second seat-holder. The requirement applies from the day the Operating Party takes a Materially Binding Act.
 
@@ -133,7 +133,7 @@ These examples do not show that any one system is flawless. They show that the i
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): mistakes and lies are caught before they harm sentients;
     - [Continuity](core_00.000_preamble.md#continuity): separated duties make capture and slow decay harder;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§16.5 Duty to Resist](core_02.040_stewardship_capacity_principles.md#165-duty-to-resist);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
@@ -227,7 +227,7 @@ flowchart TB
 
 The dotted arrows inside the seat box show a typical record lifecycle. The arrows to implementation are trace links, not a mandatory wait-for-review sequence.
 
-Every materially binding act has four functionally distinct seats. Chapter Three supplies their canonical meanings; this section states the cross-process placement and incompatibility rules:
+Every materially binding act has four functionally distinct seats. Chapter Three (*Foundational Definitions*) supplies their canonical meanings; this section states the cross-process placement and incompatibility rules:
 
 1. **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat)** — requests, proposes, operates, claims, or otherwise begins the act.
 2. **[Verify-or-Authorize Seat](definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)** — checks the evidence and authority against the governing standard and verifies, authorizes, declines, or conditions the act.
@@ -260,7 +260,7 @@ Where scope is mixed or classification is uncertain, apply the highest applicabl
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§3](#3-four-seat-constitutional-requirement); [Authority-scaled answerability](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure); [Article XXXI](core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
-- Downstream: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Chapter Eight certification component roles; Chapter Fourteen record custody; Chapter Fifteen forum anti-self-judging.
+- Downstream: [§5](#5-wrong-seat-routing); [§6](#6-published-placement-vacancy-and-substitution); [§9](#9-act-records-and-attributable-handoffs); Chapter Eight (*System Alignment Certification*) certification component roles; Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) record custody; Chapter Fifteen (*Standards, Routing, and Forum Cases*) forum anti-self-judging.
 - Read with: [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line); [CI-6.210](corpus_institutions/ci_06.210_conflict_integrity_anti_capture_anti_corruption.md#ci-6210-conflict-integrity-anti-capture-and-anti-corruption) (*Conflict integrity, anti-capture, and anti-corruption*) and [CF-15.425](corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support) (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) for operational conflict and anti-self-judging safeguards.
 </details>
 
@@ -332,7 +332,7 @@ That response is performance of duty, not abandonment of the act. The act procee
   - [§4](#4-independence-conflict-and-control-lines);
   - [Transparency](definitions/transparency_and_audit.md#defo17-transparency);
   - [Auditability](definitions/transparency_and_audit.md#defo11-auditability).
-- Downstream: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*); Chapter Eight and Chapter Fourteen records.
+- Downstream: [§9](#9-act-records-and-attributable-handoffs); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*); [CI-19.205 §5](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-5-authorized-roles-and-accountability-chains) (*Authorized Roles and Accountability Chains*); Chapter Eight (*System Alignment Certification*) and Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) records.
 - Read with:
   - [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter),
   - [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter);
@@ -408,7 +408,7 @@ A holder may use staff or tools to help with the seat's work, such as gathering 
   - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity);
   - [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality).
 - Downstream: [Subcore 10-B §7.9](subcore_10.020_standing_assessment.md#79-informal-and-small-scope-records) (S10-B §7.9); [CJS-23.110 §4](corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md#cjs-23110-4-class-scaled-seat-staffing-and-competency-redundancy) (*Class-Scaled Seat Staffing and Competency Redundancy*); [CI-6.205 §2](corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-2-functional-separation-and-seat-placement) (*Functional Separation and Seat Placement*).
-- Read with: [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and Chapter Two [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process).
+- Read with: [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and Chapter Two (*Values and Principles*) [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process).
 </details>
 
 <br>
@@ -435,9 +435,12 @@ A small or informal adopter may place two seats in one office or sentient only w
 <a id="73-seats-held-in-common"></a>
 #### 7.3 Seats Held in Common
 
-A business run by a single sentient or a few may place its verify-or-authorize, record, or contest seat with a local cooperative or association of such businesses, or with any other independent relying body. This is not a merger, because the seats stay with separate holders. It is how a business too small to staff four seats still meets the separation-of-duties requirement in [§3 Four-Seat Constitutional Requirement](#3-four-seat-constitutional-requirement). The same independence rules apply as to any seat placement, together with these rules for the group:
+A business run by a single sentient or a few may place its verify-or-authorize, record, or contest seat with a local cooperative or association of such businesses, or with any other independent relying body. This is not a merger, because the seats stay with separate holders. It is how a business too small to staff four seats still meets the separation-of-duties requirement in [§3 Four-Seat Constitutional Requirement](#3-four-seat-constitutional-requirement). The same independence rules apply as to any seat placement, together with the rules in the three subsections below.
 
-**Independence of the group:**
+<a id="731-independence-of-the-group"></a>
+##### 7.3.1 Independence of the Group
+
+The group stays independent of every business it serves:
 
 - **Independent of the business:** The holder is [independent](definitions/governance_architecture.md#independence) of the initiating business. It is outside the business's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line), and nothing the act decides gives it a stake. A supplier, lender, landlord, or customer that the business depends on is not independent for an act about that dependence, such as a dispute over the supplier's own contract, because the act decides something for them too.
 - **One map for the group:** The group publishes one [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) for the seats it hosts, and each member may adopt it by reference. A member's own map still names its substitute and its independent route.
@@ -447,34 +450,39 @@ A business run by a single sentient or a few may place its verify-or-authorize, 
   - publishes its own System Charter or Institutional Charter; and
   - keeps an independent route outside itself (another group, a forum, or a public office), so it never judges itself or a member it controls.
 
-**Joining:**
+<a id="732-joining"></a>
+##### 7.3.2 Joining
+
+Joining a group is voluntary and governed by published, evenhanded admission limits:
 
 - **No compulsion:** No business is required to join, and no group is the only route.
 - **Admission limits:** A group may refuse or defer an applicant for a reason tied to what the group can serve, so that it is never forced to take on more than it can carry. Such reasons include:
   - **Capacity:** the applicant's expected volume of material acts would use up capacity that existing members rely on. The group may cap the volume it takes from any one member or keep a waiting list;
-  - **Fit:** the applicant's kind of acts or class is outside what the group's seat holders are qualified and staffed to serve, such as work that needs more competency redundancy than the group has ([§7.6 Stake, Class, and What Does Not Justify a Merger](#76-stake-class-and-what-does-not-justify-a-merger));
+  - **Fit** ([§7.6 Stake, Class, and What Does Not Justify a Merger](#76-stake-class-and-what-does-not-justify-a-merger)): the applicant's kind of acts or class is outside what the group's seat holders are qualified and staffed to serve, such as work that needs more competency redundancy than the group has;
   - **Independence:** the group's holders could not serve the applicant's acts independently, because the applicant is inside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of one of them; and
   - **Conduct:** the applicant has broken the group's published terms before, or will not accept them.
-- **How the limits are applied:** Every admission limit:
-  - is stated in the group's System Charter or Institutional Charter ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states)), so it is published before it is applied;
-  - applies the same way to like applicants;
-  - is not used to shield members from competition or to make the group the only route to a seat in its area;
-  - is explained in writing to a refused applicant; and
-  - can be contested through the independent route outside the group, because deciding whether to admit an applicant is a materially binding act of the group (see *The group's own acts*, above).
+- **How the limits are applied:** Every admission limit obeys these rules:
+  - **Published and evenhanded:** it is stated in the group's System Charter or Institutional Charter ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states)) before it is applied, applies the same way to like applicants, and is not used to shield members from competition or to make the group the only route to a seat in its area; and
+  - **Reasoned and contestable:** it is explained in writing to a refused applicant, and can be contested through the independent route outside the group, because deciding whether to admit an applicant is a materially binding act of the group (see *The group's own acts*, above).
 
-**Cost, leaving, and data:**
+<a id="733-cost-leaving-and-data"></a>
+##### 7.3.3 Cost, Leaving, and Data
+
+Cost, exit, and data handling follow these rules:
 
 - **No trap:** A group's terms may not make the seat a cost the business cannot bear ([Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
 - **Leaving:** A member that leaves takes its official records with it. The group may not hold them back or make leaving depend on leaving them behind. The group:
   - gives the member a full export of its Act Records and the data in them, in a form the member or a new host can use ([Subcore 4-B §7.2 Continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)), and discloses up front any lawful limit on the export;
-  - hands the record seat for those acts to the holder the member names, and stays the record seat holder until the member names one, so the Act Records stay reconstructable while a challenge, correction, or remedy is open ([§9 Act Records and Attributable Handoffs](#9-act-records-and-attributable-handoffs)); and
-  - keeps only what its own duties still require, such as the Act Record of an act it hosted for another member or of an act still under challenge, and only for the retention period it disclosed ([Subcore 4-B §7.3 Collection notice and deletion](subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion)).
+  - [§9 Act Records and Attributable Handoffs](#9-act-records-and-attributable-handoffs): hands the record seat for those acts to the holder the member names, and stays the record seat holder until the member names one, so the Act Records stay reconstructable while a challenge, correction, or remedy is open; and
+  - [Subcore 4-B §7.3 Collection notice and deletion](subcore_04.020_data_governance_and_control.md#73-collection-notice-and-deletion): keeps only what its own duties still require, such as the Act Record of an act it hosted for another member or of an act still under challenge, and only for the retention period it disclosed.
 - **Data kept by the group:** What the group keeps is handled by data type under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications):
-  - **Identity and attribution data (Type K; also Type I where personal):** used only to verify who held each seat and who acted;
-  - **Participation and transaction data (Type I where personal; Type H where non-personal):** used only for the official record, audit, and challenge duties of the act;
-  - **Governance source data (Type G):** open to audit and not public by default;
-  - **Safety, security, and investigation material (Type S):** kept only for its time-bound review; and
-  - **The member's own works (Type Y and Type W):** returned to the member, and deleted from the group's copies when the member directs.
+  - **Act and governance records:**
+    - **Identity and attribution data (Type K; also Type I where personal):** used only to verify who held each seat and who acted;
+    - **Participation and transaction data (Type I where personal; Type H where non-personal):** used only for the official record, audit, and challenge duties of the act; and
+    - **Governance source data (Type G):** open to audit and not public by default;
+  - **Restricted and member-owned material:**
+    - **Safety, security, and investigation material (Type S):** kept only for its time-bound review; and
+    - **The member's own works (Type Y and Type W):** returned to the member, and deleted from the group's copies when the member directs.
 
 <a id="74-joint-professional-practice"></a>
 #### 7.4 Joint Professional Practice
@@ -604,11 +612,11 @@ Logs show who did what, but they do not by themselves prove that the action was 
 
 - Upstream: [§1](#1-purpose-role-and-scope) through [§9](#9-act-records-and-attributable-handoffs).
 - Downstream:
-  - [Subcore 8-B](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
-  - [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
+  - [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B);
+  - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) (S10-B);
   - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) (15.000)
   - [Chapter Nineteen](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) (19.000)
-- Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation) and the [Chapter One owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
+- Read with: [Authority Stack and Internal Hierarchy](definitions/corpus_and_authority.md#owner-non-relocation) and the [Chapter One (*Constitutional Map*) owner register](core_01.000_constitutional_map.md#6-principles-definitions-and-rights) (1.000).
 </details>
 
 <br>

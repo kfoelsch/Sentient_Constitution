@@ -7,7 +7,7 @@
 >
 > On 2026-12-15 its §9 was added from §5 of **CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 >
-> **Upstream:** [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests), which keeps the intake rules, the kinds of records, and the keeping of Forum Case Records whole, and one line for each guarantee in this file; [Subcore 15-A](subcore_15.010_forum_intake_default_venue.md#subcore-15-a-forum-intake-and-default-venue) (*forum intake and default venue*).
+> **Upstream:** [Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests), which keeps the intake rules, the kinds of records, and the keeping of Forum Case Records whole, and one line for each guarantee in this file; [Subcore 15-A Forum Intake and Default Venue](subcore_15.010_forum_intake_default_venue.md#subcore-15-a-forum-intake-and-default-venue) (*forum intake and default venue*).
 > **Downstream:** [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*); [CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*Routing Operations, Transfer, Questions for Ruling, and Representative Treatment*).
 
 </details>
@@ -29,9 +29,13 @@ Subcore 15-B is the constitutional owner of the **detail of forum cases**: the i
 
 <br>
 
-*In plain terms: Chapter Fifteen says how a sentient can bring or contest a case and what the forum may and may not do. This file sets out who sits where and which forum hears which contest, so that every adopter runs forum cases the same way.*
+*In plain terms: Chapter Fifteen (Standards, Routing, and Forum Cases) says how a sentient can bring or contest a case and what the forum may and may not do. This file sets out who sits where and which forum hears which contest, so that every adopter runs forum cases the same way.*
 
-[Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 15-B specifies the intake table, forum-case seats, contest routes, and independent assignment safeguards for forum proceedings.
+
+**Role:** [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the intake table, seats in a forum case, certification, Standing-Record, and Adoption Transition Record contests, review-body assignment, and shared administration safeguards.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 <details>
@@ -59,7 +63,7 @@ A right to contest is only as good as the forum that hears it. If adopters could
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): wrong or misused Standing Records can be corrected;
     - [Continuity](core_00.000_preamble.md#continuity): an Adoption Transition is kept honest without being rerun;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§3.1 Fairness](core_02.000_values_principles.md#31-fairness);
 - Chapter Four Articles:
   - [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*).
@@ -85,7 +89,7 @@ A case reaches a forum in one of four ways. The intake triage body records the i
 | **Direct case** (a [Direct Case](definitions/forums_and_routing.md#defa23-direct-case)) | A dispute that does not contest a Certification Record, a Standing Record, or an Adoption Transition Record: sentient-to-sentient, community, institutional, integrity, ecological, or constitutional claims. | Filing with the forum, after the ordinary participation path under [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) where one applies. | Primary stakes, under the default venue table in [Subcore 15-A — §5 Default Venue Table](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table). |
 | **Certification contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to a System or Institutional Certification Record or one of its certification findings. | The Certification Record's published challenge path, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The four challenge paths, under **section 5**. |
 | **Standing-Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to a contribution Standing Record or violation Standing Record. | Logged on the Standing Record and set *under challenge* by its custodian, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The real issue in the challenge, under **section 6**. |
-| **Adoption Transition Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to an adopter's [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record): a gate decision, an enforcement-readiness declaration, a ledger entry, interim authority, or a provisional entry. | The challenge route the adopter publishes with the Adoption Transition Record, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The real issue in the challenge, under **section 7**. |
+| **Adoption Transition Record contest** (a [Review Case](definitions/forums_and_routing.md#defa215-review-case)) | A challenge to an adopter's [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record): a phase-gate decision, an enforcement-readiness declaration, a ledger entry, interim authority, or a provisional entry. | The challenge route the adopter publishes with the Adoption Transition Record, or direct access where delay would materially endanger rights, evidence, independence, or practical restoration. | The real issue in the challenge, under **section 7**. |
 
 <a id="4-seats-in-a-forum-case"></a>
 ### 4. Seats in a Forum Case
@@ -101,7 +105,7 @@ A case reaches a forum in one of four ways. The intake triage body records the i
 
 *In plain terms: who holds each seat for each kind of case, and how the seats change with who is being heard.*
 
-A forum case is a materially binding act, so it has the four seats in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement), under Chapter Six's names. This section is how Chapter Fifteen applies that requirement, as [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of every later process. It adds no seat and relaxes no rule of Chapter Six. Forensic and technical support under **Chapter Sixteen section 6** feeds the verify-or-authorize seat. It is not a fifth seat.
+A forum case is a materially binding act, so it has the four seats in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement), under Chapter Six's names. This section is how Chapter Fifteen (*Standards, Routing, and Forum Cases*) applies that requirement, as [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of every later process. It adds no seat and relaxes no rule of Chapter Six (*Functional Independence and Separation of Duties*). Forensic and technical support under **Chapter Sixteen section 6** feeds the verify-or-authorize seat. It is not a fifth seat.
 
 Who holds each seat depends on the intake:
 
@@ -115,15 +119,15 @@ Who holds each seat depends on the intake:
 
 A review case has two layers of seats:
 
-- For the earlier act (the certification, the opening of the Standing Record, or the gate decision or declaration on the Adoption Transition Record), the forum with jurisdiction fills the Contest Seat.
+- For the earlier act (the certification, the opening of the Standing Record, or the phase-gate decision or declaration on the Adoption Transition Record), the forum with jurisdiction fills the Contest Seat.
 - For the review itself, the forum case is a new act with its own four seats.
 - Whoever held the verify-or-authorize seat or the Record Seat on the earlier act is a respondent or witness in the review. That office holds no seat on the review.
 - The forum, panel, or office that made the contested finding, decision, or declaration never hears the contest of it. A challenge to a component finding goes to a forum that did not make it, and [CF-15.420](corpus_forum/cf_15.420_appeal_secondary_review_exhaustion_pathways.md#cf-15420-appeal-secondary-review-and-exhaustion-pathways) (*Appeal, Secondary Review, and Exhaustion Pathways*) says when the review must leave the family.
 
 The incompatibilities in [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) apply to each act in a forum case:
 
-- No forum, panel member, or office may hold seats on the same act that Chapter Six prohibits.
-- A forum family may hold different seats on different acts. It may not use its family label to merge seats that Chapter Six prohibits on the same act.
+- No forum, panel member, or office may hold seats on the same act that Chapter Six (*Functional Independence and Separation of Duties*) prohibits.
+- A forum family may hold different seats on different acts. It may not use its family label to merge seats that Chapter Six (*Functional Independence and Separation of Duties*) prohibits on the same act.
 
 Who holds the seats also depends on who is being heard:
 
@@ -146,7 +150,7 @@ Who holds the seats also depends on who is being heard:
 
 *In plain terms: the four ways to challenge a certification, and which forum takes each.*
 
-A certification contest is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). A System or Institutional Certification Record names four challenge paths ([Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [Subcore 9-F §5.2 Contestability Paths](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)). The paths apply [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) under **Chapter Fifteen section 4**. They are routes into the forums, not a new forum, and Chapter Fifteen decides which forum takes each:
+A certification contest is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). A System or Institutional Certification Record names four challenge paths ([Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths); [Subcore 9-F §5.2 Contestability Paths](subcore_09.060_institutional_alignment_certification_records_recertification.md#52-contestability-paths)). The paths apply [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) under **Chapter Fifteen section 4**. They are routes into the forums, not a new forum, and Chapter Fifteen (*Standards, Routing, and Forum Cases*) decides which forum takes each:
 
 - The **published record challenge path** is the ordinary first step for an ordinary dispute about the Certification Record. A challenge raised there is logged on the Certification Record, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from its receipt. Internal operator review, vendor attestation, or technical sign-off is not this path.
 - The **component forum path** takes a challenge to one certification finding to the forum family that has jurisdiction over it under the default venue table in [Subcore 15-A — §5 Default Venue Table](subcore_15.010_forum_intake_default_venue.md#5-default-venue-table).
@@ -226,7 +230,7 @@ A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#d
   - **Integrity, environment, and constitution:**
     - capture, concealment, retaliation, or process-integrity claims go to **Integrity** forums where integrity is primary;
     - environmental merits go to **Environment** forums where ecological stakes are primary;
-    - constitutional validity or meaning goes to **Constitutional** forums through certification or direct routing where Chapter Fifteen allows it.
+    - constitutional validity or meaning goes to **Constitutional** forums through certification or direct routing where Chapter Fifteen (*Standards, Routing, and Forum Cases*) allows it.
 
 <a id="7-adoption-transition-record-contests"></a>
 ### 7. Adoption Transition Record Contests
@@ -245,7 +249,7 @@ A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#d
 A contest of an [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The adopter keeps and publishes the Adoption Transition Record under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), and this section does not change that duty. An affected sentient, institution, community, or oversight body may contest:
 
 - **Gates and readiness:**
-  - a gate decision, its criteria, or the evidence it rested on;
+  - a phase-gate decision, its criteria, or the evidence it rested on;
   - an enforcement-readiness declaration, as premature or as withheld;
 - **Ledger and interim authority:**
   - a ledger entry that cannot be independently verified, or a gap presented as closed without verified ledger data;
@@ -264,20 +268,20 @@ Routing follows the real issue in the contest:
 - what the adopter may do, is charged to do, or whether it followed its own published plan goes to **Institutional** forums;
 - capture, concealment, falsified or withheld ledger data, or retaliation goes to **Integrity** forums where integrity is primary;
 - ledger measurement methods and evidence standards go to **Technical Forum Domains**;
-- a plan or re-baselining that lowers the fixed Rights-Floor target, or an action beyond lawful authority, goes to **Constitutional** forums through certification or direct routing where Chapter Fifteen allows it.
+- a plan or re-baselining that lowers the fixed Rights-Floor target, or an action beyond lawful authority, goes to **Constitutional** forums through certification or direct routing where Chapter Fifteen (*Standards, Routing, and Forum Cases*) allows it.
 
 The forum's job is to review the contested decision or entry and the way it is being relied on. It may:
 
 - **Settle the entry:**
   - confirm it;
   - require correction or a new entry;
-  - order a gate reopened or a declaration issued;
+  - order a phase gate reopened or a declaration issued;
 - **Limit or send on:**
   - limit reliance on it;
   - send an underlying issue to the right forum; or
   - send a constitutional question for ruling.
 
-The forum must **not** set the plan, its gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
+The forum must **not** set the plan, its phase-gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
 
 **Adoption Charter entries:** A contest of an entry in an adopter's [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter), such as its record custodian, its gatekeeper-check contact, or its forum authority assignment, follows this section in the same way, including who hears it and what the forum may and may not do. A contest of a level of trust the adopter extends is not heard under this section; [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) governs it.
 
@@ -314,7 +318,7 @@ Adopting documents may use Constitutional Forum members, reserve Constitutional 
 
 - retry ordinary facts, credibility, sanctions, technical standards, ecological merits, institutional mandate, alignment certification, or other primary-stakes questions assigned to another forum family, except to the extent a constitutional floor makes the challenged disposition unlawful;
 - displace another forum family's lawful jurisdiction after the constitutional error is corrected;
-- convert specialist evidence or component findings into general constitutional doctrine without the publication, decision, and disposition-effect records required by **CF-15.420 §3** (*Disposition-Effect Categories and Record Labels*) and Chapter Fifteen;
+- convert specialist evidence or component findings into general constitutional doctrine without the publication, decision, and disposition-effect records required by **CF-15.420 §3** (*Disposition-Effect Categories and Record Labels*) and Chapter Fifteen (*Standards, Routing, and Forum Cases*);
 - retain supervision over implementation except for compliance milestones necessary to effectuate its freeze, remand, vacatur, correction, or restoration order; or
 - use manifest-error review to bypass **CF-15.425** (*Integrity safeguards, anti-capture operations, and anti-self-judging support*) where the real issue is capture, recusal failure, retaliation, evidence-control dependency, or self-judging.
 

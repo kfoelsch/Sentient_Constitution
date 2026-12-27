@@ -36,7 +36,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
 
 - **What it does:**
   - **One office, two registries:** holding both the Expressive Works Registry (§4 *Expressive Works Registry*) and the Functional Works Registry (§5 *Functional Works Examination, Prior Art, and Disclosure Registry*) inside one Independent Body stops claimants from gaming the boundary between creative works and functional works.
-  - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen forums.
+  - **Registers and examines, never adjudicates:** it examines functional claims, verifies disclosure and novelty, maintains public expiry schedules, and publishes open-licensing fee schedules. Infringement disputes, injunctions, remedies, and misconduct proceedings belong to independent Chapter Sixteen (*Forum Families, Escalation, and Timeliness*) forums.
 - **What it requires:**
   - **Voluntary for expressive works, disclosure-first for functional works:**
     - **Expressive works:** creators hold copyright-like rights and attribution under **Article XXIII-E** (*Creative and Expressive Works*) without having to register. Voluntary registration gives them an open provenance and timestamp record.
@@ -45,7 +45,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
   - **No fee-funded capture:** its protected budget never depends on application, examination, or renewal fees, so the office has no financial reason to approve weak or overbroad claims.
   - **Kept apart from funding and buyouts:** prizes, grants, pooled-access funds, and public buyouts sit with the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) or adopting public bodies, not this office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - keeps a voluntary, open Expressive Works Registry for provenance, timestamps, and expiry tracking (§4 *Expressive Works Registry*);
@@ -106,7 +106,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
     - [Accountability](definitions/apex_accountability_leg.md#accountability): disclosures, expiry calendars, fee schedules, and reclassifications stay on the public record, and the office tracks its own reversal rate on challenge;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient or community may submit prior art, inspect disclosures, or challenge a classification or fee schedule;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because fair reward sustains creation while anti-enclosure keeps shared knowledge, repair, and interoperability alive across generations;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
@@ -197,22 +197,31 @@ To support [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creati
 
 *In plain terms: before anyone gets temporary exclusivity over an invention, process, or software code, this office checks that it is genuinely new, not obvious, not already in public or traditional knowledge, and explained well enough for others to rebuild. It also lets anyone submit prior art before or after grant.*
 
-To administer [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) and [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), the office examines functional claims and maintains the open Functional Works Registry:
+To administer [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) and [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), the office examines functional claims and maintains the open Functional Works Registry under the two subsections below.
 
-- **Examining a claim:**
-  - **Disclosure-sufficiency check:** no functional exclusion right is granted unless the public disclosure is clear and complete enough for an independent qualified practitioner to understand, audit, and reproduce the work. Undisclosed secrets earn no exclusion right.
-  - **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art):
-    - **Where it searches:** technical literature, public repositories, open standards, and traditional, Indigenous, and community-held knowledge records.
-    - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred to a forum, as §1 (*Purpose, Role, and Scope*) states.
-  - **Categorical exclusions enforced upfront:** the office rejects any claim that seeks exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or foundational scientific knowledge.
-- **After grant:**
-  - **Open prior-art submission and re-examination:** any sentient or community may submit prior art, before grant or at any time after grant, through a free, accessible public channel.
-    - **Re-examination:** where submitted prior art is verified, the office opens a published re-examination and narrows or cancels the claim accordingly, without forcing challengers into costly litigation.
-  - **Two-phase calendar and reclassification:** every granted functional claim is published with:
-    - its disclosure date;
-    - its exclusive-phase and open-licensing-phase expiry dates under the two-phase exclusivity term of **Article XXIII-F** (*Inventions, Processes, and Functional Systems*); and
-    - any Class A, Class B, or Class C tightening or domain carve-out.
-    - **Later reassessment:** where a work later becomes a dependency-critical coordination layer, the office initiates or records reassessment under **CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*)**.
+<a id="51-examining-a-claim"></a>
+#### 5.1 Examining a Claim
+
+Each functional claim is examined on these terms:
+
+- **Disclosure-sufficiency check:** no functional exclusion right is granted unless the public disclosure is clear and complete enough for an independent qualified practitioner to understand, audit, and reproduce the work. Undisclosed secrets earn no exclusion right.
+- **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art):
+  - **Where it searches:** technical literature, public repositories, open standards, and traditional, Indigenous, and community-held knowledge records.
+  - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred to a forum, as §1 (*Purpose, Role, and Scope*) states.
+- **Categorical exclusions enforced upfront:** the office rejects any claim that seeks exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or foundational scientific knowledge.
+
+<a id="52-after-grant"></a>
+#### 5.2 After Grant
+
+Once a claim is granted, it remains open to prior-art challenge and reassessment:
+
+- **Open prior-art submission and re-examination:** any sentient or community may submit prior art, before grant or at any time after grant, through a free, accessible public channel.
+  - **Re-examination:** where submitted prior art is verified, the office opens a published re-examination and narrows or cancels the claim accordingly, without forcing challengers into costly litigation.
+- **Two-phase calendar and reclassification:** every granted functional claim is published with:
+  - its disclosure date;
+  - its exclusive-phase and open-licensing-phase expiry dates under the two-phase exclusivity term of **Article XXIII-F** (*Inventions, Processes, and Functional Systems*); and
+  - any Class A, Class B, or Class C tightening or domain carve-out.
+  - **Later reassessment:** where a work later becomes a dependency-critical coordination layer, the office initiates or records reassessment under **CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*)**.
 
 <a id="6-open-licensing-fee-schedules"></a>
 ### 6. Open-Licensing Fee Schedules
@@ -266,7 +275,7 @@ The office works with these bodies, and with the Independent Bodies among them o
 - **The Public Stewardship Office:** [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) may fund prizes, direct rewards, pooled access, or public buyouts for survival-critical, standards-like, or foundational domains under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*).
   - **Recorded here:** this office records any resulting public-access conversion in the registry.
 - **The Public Research Evaluation Office:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) evaluates scientific and empirical claims. This office may rely on its published confidence ratings and replication registry when verifying technical utility or LEQU contribution claims.
-- **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
+- **System and institutional certification bodies:** where a functional work becomes a **Class A**, **Class B**, or **Class C** dependency-critical system under [Chapter Eight System Alignment Certification](core_08.000_system_alignment_certification_evaluation.md#chapter-eight-system-alignment-certification) or [Chapter Nine Institutional Alignment Certification](core_09.000_institutional_alignment_certification_evaluation.md#chapter-nine-institutional-alignment-certification), this office exchanges classification notices and updates the claim's tightening or reassessment status in the registry.
 - **The Public Audit Office:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) may verify this office's accounts, examination backlogs, and fee-schedule compliance figures where consequences turn on them. It does not direct technical examination decisions.
 
 <a id="8-records-audit-and-challenge"></a>
@@ -320,23 +329,37 @@ For this office:
 
 *In plain terms: the office tracks how long examination takes and how often what it registered or granted turns out to have been a mistake.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Examination time:** time from filing to a decision, by kind of work.
 - **Grant errors:** claims later found invalid over prior art or insufficient disclosure, and rejections later reversed.
 - **Registry accuracy:** registry entries corrected, and fee schedules changed after a successful challenge.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some fields see few new inventions, and which licensing terms lead to more of them.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Registry entries:** timestamps, authorship, and other registry entries changed outside the office's recorded process, under §4 (*Expressive Works Registry*) and §5 (*Functional Works Examination, Prior Art, and Disclosure Registry*);
 - **Filings in another's name:** registrations and claims filed in the name of a sentient who did not file them; and
 - **Unpublished filings:** access to filings before publication outside an assigned task.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some fields see few new inventions, and which licensing terms lead to more of them.
 
 ---
 

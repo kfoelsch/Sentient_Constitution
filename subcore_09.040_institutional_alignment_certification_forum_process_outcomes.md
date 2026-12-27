@@ -41,12 +41,12 @@ An outcome decides what the Institution may say about itself, who is warned, and
 
 **Role:** Institutional certification and System Alignment Certification are two certifications joined by a link, not one inside the other (**Subcore 9-B section 2**):
 
-- It takes the evaluation from [Subcore 9-B](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) as fixed.
-- It runs the same forum process as [Subcore 8-D](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), applied to an Institution.
+- It takes the evaluation from [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) as fixed.
+- It runs the same forum process as [Subcore 8-D System Alignment Certification — Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes), applied to an Institution.
 - It cites System Certification Records by link and does not redo them.
-- [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) takes over from here, with the Institutional Certification Record, recertification, challenge, and the standing bridge.
+- [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) takes over from here, with the Institutional Certification Record, recertification, challenge, and the standing bridge.
 
-**Scope:** The file covers:
+**Subcore scope:** The file covers:
 
 - the forum process (**section 3**); and
 - the outcomes (**section 4**).
@@ -86,7 +86,7 @@ Subcore 9-B sets what an institution is evaluated on. The institution has every 
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): sentients can trust a certified institution;
     - [Continuity](core_00.000_preamble.md#continuity): independent review keeps captured institutions from holding shared power;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§7.2 Assembly, Collective Organization, and Institutional Formation](core_02.000_values_principles.md#72-assembly-collective-organization-and-institutional-formation);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
@@ -139,7 +139,7 @@ This section is **Phase III, Review** for an Institution.
 
 An institutional certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), and this subsection is the statement [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires of this process. The seat placements in full are in [Subcore 9-C §3 Four Seats in an Institutional Certification](subcore_09.030_institutional_certification_seats_sequence_readiness.md#3-four-seats-in-an-institutional-certification). Its guarantees are:
 
-- **Four seats, no relaxation:** each certification pass carries all four seats that [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) requires, and this file neither adds a seat nor loosens any Chapter Six rule.
+- **Four seats, no relaxation:** each certification pass carries all four seats that [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) requires, and this file neither adds a seat nor loosens any Chapter Six (*Functional Independence and Separation of Duties*) rule.
 - **Independent verifying authority:** the Institution may not choose, appoint, fund through a channel it controls, or remove its own verifying authority, and no one who works for it, is owned by it, or answers to it may hold that seat.
 - **Record and contest seats outside its control:** the record seat and the contest seat sit outside the Institution's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line). A seat placement inside it is invalid whatever the map says, the work routes to the independent route the Charter Role Map names, and the defective placement is itself a finding.
 - **Merged hosting unchanged:** [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) applies unchanged.
@@ -153,7 +153,7 @@ An institutional certification is a [Materially Binding Act](definitions/governa
 The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) apply, with the changes set out in full in [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence). Its guarantees are:
 
 - **Who leads and who is a party:**
-  - **Integrity leads:** an Integrity Forum leads each certification pass, unless Chapter Fifteen assigns a different lawful lead for the primary stake, and the lead forum never holds the record seat on the same act.
+  - **Integrity leads:** an Integrity Forum leads each certification pass, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lawful lead for the primary stake, and the lead forum never holds the record seat on the same act.
   - **The Institution is always a party:** it is a necessary party to its own certification, and Institutional Forums hold component authority over its mandate, scope, class, duties, and its Rights Floor conduct.
 - **Systems and voices:**
   - **Systems are referred, not decided:** a component question that belongs to one System is decided in that System's own certification pass, never in the Institution's.
@@ -332,7 +332,7 @@ Two points are specific to an Institution:
 
 *In plain terms: a denial or revocation changes what the Institution may say about itself, who is told, how much its status counts in its Systems' reviews, and where the matter goes next. By itself it does not shut the Institution down.*
 
-**Effects:** Because there is no gate ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)), a denial or revocation has only these effects:
+**Effects:** Because there is no formation gate ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)), a denial or revocation has only these effects:
 
 1. **Status:** The Institution is published as Not Certified and may not describe itself as certified.
 2. **Notice:** Those who rely on the Institution are told, and so are the forums of each System in its portfolio. The lead forum that publishes the outcome sees that this is done. Where [Subcore 9-F §4.6 Reopening the Institution's Systems](subcore_09.060_institutional_alignment_certification_records_recertification.md#46-reopening-the-institutions-systems) applies, the same notice carries the request to reopen and runs on the giver, clock, and defaults of Subcore 9-F §4.6 Reopening the Institution's Systems, and the *Systems notified* entry of the Institutional Certification Record covers both.

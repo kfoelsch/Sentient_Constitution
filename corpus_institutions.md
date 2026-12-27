@@ -26,13 +26,13 @@ This page is the non-operative navigation home for the Institutions layer. The s
 **Implements from the core files:**
 
 - **Principles and definitions:**
-  - [Chapter Two](core_02.000_values_principles.md) principles ([Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), aims, material stake) scaled into institutional duties
-  - [Chapter Three](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
+  - [Chapter Two Values and Principles](core_02.000_values_principles.md) principles ([Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad), aims, material stake) scaled into institutional duties
+  - [Chapter Three Foundational Definitions](core_03.000_definitions_home.md) definitions by reference — this layer does not redefine them
 - **Rights and remedy:**
   - [Chapter Four](core_04.000_rights_part_a.md) Rights Floor themes where institutions must deliver accessible challenge and service pathways, remedy, care, health, and related floors
   - [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) where **CI-18.210** (*Remedy systems and institutional redress capacity*) carries institutional redress capacity
 - **Governance:**
-  - [Chapter Nineteen](core_19.000_governance.md) constitutional contract, legitimacy, authorization, and stewardship — institutional mechanics
+  - [Chapter Nineteen Governance and Legitimacy](core_19.000_governance.md) constitutional contract, legitimacy, authorization, and stewardship — institutional mechanics
 
 **Siblings:**
 
@@ -41,7 +41,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 - [Forums](corpus_forum.md) — panels, routing, appeals, and hearing independence
 - [Joint Structure](corpus_joint_structure.md) — when this layer and another both apply to the same facts, or when you need shared operational terms
 
-**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
+**Binding:** When an adopter incorporates this layer under [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md), these rules bind as implementation detail. They must satisfy the Sentient Constitution — they do not override or narrow it.
 
 **Already know your topic?** Open the [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) first, then expand **Institutions index** below. Identifier rules remain in the [institutions registry](corpus_institutions/ci_00.205_registry_and_reading_rules.md).
 
@@ -52,7 +52,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 >
 > **Compatibility entrypoint:** this root file is the stable navigation wrapper for the institutions implementation file. Substantive CI text lives in the `corpus_institutions/` subfiles. Broad references to `corpus_institutions.md` continue to mean the institutions implementation file as a whole.
 >
-> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_institutions.md` is incorporated under Sentient Constitution Chapter Twenty-Three. This wrapper is an index.
+> **Authority note:** the linked subfiles are binding incorporated implementation text where `corpus_institutions.md` is incorporated under Sentient Constitution Chapter Twenty-Three (*Incorporation*). This wrapper is an index.
 
 </details>
 

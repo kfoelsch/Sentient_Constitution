@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
 
-- 上流：[第十八章 §8 特別執行への振分け](core_17.000_enforcement.md#8-routing-to-special-enforcement)。
+- 上流：[第十八章 §8 特別執行への振分け](core_18.000_enforcement.md#8-routing-to-special-enforcement)。
 - 併読：[サブコア18-B §1 目的、役割、範囲](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope)。
 
 </details>
@@ -23,8 +23,8 @@
 
 **役割：**本ファイルの位置。
 
-- [第十八章 §8 特別執行への振分け](core_17.000_enforcement.md#8-routing-to-special-enforcement)が送る措置を扱う。命令の残りは[第十八章 執行](core_17.000_enforcement.md#chapter-eighteen-enforcement)に従う。
-- [第十八章](core_17.000_enforcement.md#chapter-eighteen-enforcement)第3節から第7節に追加し、その基準を下げない。新たな帰結を加えず、命令を再審理しない。
+- [第十八章 §8 特別執行への振分け](core_18.000_enforcement.md#8-routing-to-special-enforcement)が送る措置を扱う。命令の残りは[第十八章 執行](core_18.000_enforcement.md#chapter-eighteen-enforcement)に従う。
+- [第18章 執行](core_18.000_enforcement.md#chapter-eighteen-enforcement)第3節から第7節に追加し、その基準を下げない。新たな帰結を加えず、命令を再審理しない。
 - 規則は**第XXIX条**（*確認された違反後の正義*）と併読し、措置が報復、残酷な行為、二度目の処罰とならないようにする。
 
 本ファイルの各措置は次の原則を適用する。
@@ -35,7 +35,7 @@
 
 本ファイルは金銭、資産、力が関わる場合の原則の適用を定め、原則を再述しない。
 
-**本章の範囲：**本章は次を扱う。
+**サブコアの範囲：**本章は次を扱う。
 
 - **金銭と押収：**金銭、資金その他の資産の凍結、押収、取得、回収。本人の生活に必要なものと扶養される者の保護を含む。
 - **暴力の可能性：**物理的な力の行使または威嚇、および暴力が合理的に予見される命令執行。まず緊張を緩和し、力は最後の手段とする。

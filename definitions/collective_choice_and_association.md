@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **collective choice and association**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **collective choice and association**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -667,7 +667,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether stakeholder status tracks who is materially touched — not unilateral operator lists that shut sentients out without contestability.
 
     **Primary assessment:** Use transparent, reasonable criteria.
-    - Do not let the system itself decide who is not a stakeholder and shut them out with no outside [Contestability](accountability_and_redress.md#defa-s17-contestability), when Chapter Four or governance safeguards require that contest.
+    - Do not let the system itself decide who is not a stakeholder and shut them out with no outside [Contestability](accountability_and_redress.md#defa-s17-contestability), when Chapter Four (*Foundational Rights*) or governance safeguards require that contest.
 <a id="stakeholder-c"></a>
 - **What must hold**
   - **Primary failure:** denying stakeholder standing or associated protections to an entity that satisfies the ontological scope, where:
@@ -766,7 +766,7 @@ The right is for a sentient who is authentically aligned with the stated purpose
   - **Primary failure:** allocating participation rights or influence in a manner that materially negates:
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency); or
     - [Freedom (Bounded Agency)](agency_consent_expression.md#defp-i4-freedom-bounded-agency)
-    for affected stakeholders, where Chapter Four or binding governance norms require voice — including a seat at the table that is only symbolic.
+    for affected stakeholders, where Chapter Four (*Foundational Rights*) or binding governance norms require voice — including a seat at the table that is only symbolic.
 
 ---
 
@@ -1044,7 +1044,7 @@ Read together with [Chapter Two §14.1.1 Anti-Segmentation Principle](../core_02
       - review or reversal triggers → review triggers.
   - **Out of scope:** this entry does not govern:
     - ordinary meeting minutes; or
-    - the Chapter Two rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
+    - the Chapter Two (*Values and Principles*) rights-collision procedure itself when no binding stakeholder choice turns on the conflict.
 - **How to measure and assess**
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether binding rights-affecting stakeholder choices carry a usable rights-collision record — not silent or opaque trade-offs.
 

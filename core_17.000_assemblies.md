@@ -3,11 +3,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seventeen**, *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), the limits on every assembly (§9), members' pay (§10), and foreign affairs, treaties, and diplomatic service (§11). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core and the subcore, read as one text. It contains **Chapter Seventeen** (*Assemblies*), *Assemblies*: its purpose (§1), why it exists (§2), what assemblies decide (§3), how work is divided between tiers (§4), how assemblies decide (§5), executives (§6), community referendums (§7), emergencies (§8), the limits on every assembly (§9), members' pay (§10), and foreign affairs, treaties, and diplomatic service (§11). The chapter was added on 2026-11-23, and the chapters that were Twenty-Four to Thirty became Twenty-Five to Thirty-One.
 >
 > - **Attached subcore file:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) holds the standard detail of the tax power in §3: the tests every tax must pass, preferred and barred tax designs, ease-of-use duties, enforcement, taxpayer rights, how tax rules are made, and outcome review.
 >
-> **Upstream:** [core_16.000_forum_families_escalation_timeliness_support.md](core_16.000_forum_families_escalation_timeliness_support.md) (Chapter Sixteen)
+> **Upstream:** [core_16.000_forum_families_escalation_timeliness_support.md](core_16.000_forum_families_escalation_timeliness_support.md) (Chapter Sixteen (*Forum Families, Escalation, and Timeliness*))
 > **Next:** [core_18.000_enforcement.md](core_18.000_enforcement.md)
 
 </details>
@@ -34,14 +34,14 @@
 
 <br>
 
-Chapter Seventeen is the constitutional owner of **what an assembly of a polity decides, how it decides, and what limits it**, including the executive it chooses, community referendums, and typed emergencies.
+Chapter Seventeen (*Assemblies*) is the constitutional owner of **what an assembly of a polity decides, how it decides, and what limits it**, including the executive it chooses, community referendums, and typed emergencies.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: this chapter says what a polity's assemblies are for: making general rules, setting tax policy and budgets, choosing and checking the executive, and handling emergencies, and what they may never do.*
 
-**Purpose:** Chapter Seventeen sets the role, powers, procedure, and limits of the assemblies through which a polity adopter exercises governing authority.
+**Purpose:** Chapter Seventeen (*Assemblies*) sets the role, powers, procedure, and limits of the assemblies through which a polity adopter exercises governing authority.
 
 **Role:** [Chapter Nineteen Constitutional Contract, Legitimacy, Authorization, and Stewardship](core_19.000_governance.md#chapter-nineteen-constitutional-contract-legitimacy-authorization-and-stewardship) says how governing authority is authorized and how members are selected. This chapter says what an assembly does with that authority once it sits.
 
@@ -74,7 +74,7 @@ General rules and budgets bind everyone, so they must be made in the open by a b
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this chapter serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): general rules and budgets are made close to the communities that live under them;
     - [Continuity](core_00.000_preamble.md#continuity): typed emergencies end on time and elections resume, so self-government survives a crisis;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§17.1 Governance as Authorized Structure](core_02.050_governance_incentive_application.md#171-governance-as-authorized-structure);
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
@@ -97,7 +97,7 @@ Within the matters assigned to its tier under section 4, an assembly:
 
 An assembly does **not**:
 
-- decide individual disputes, which belong to the forums under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
+- decide individual disputes, which belong to the forums under [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases);
 - appoint, confirm, veto, or remove the decision-makers of an Independent Body, or set its funding outside its published formula, under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent); or
 - change how its own members are selected or drawn while they sit.
 
@@ -145,7 +145,7 @@ Each tier has an executive, under these rules:
 - **Answerable to it:** the executive answers the assembly's questions, appears before its inquiries, and carries out its rules and budget.
 - **Removable by it:** the assembly may remove the executive by a vote of no confidence. The vote need not name a replacement. The assembly chooses the replacement within one week, and until then the outgoing executive acts only as caretaker for routine business.
 - **Term:** an executive serves for up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
-- **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
 <a id="7-community-referendums"></a>
 ### 7. Community Referendums
@@ -230,44 +230,77 @@ When a health emergency starts automatically, these measures protect sentients a
 <a id="85-emergency-production-orders"></a>
 #### 8.5 Emergency Production Orders
 
-Where an emergency leaves sentients short of goods they need for survival, health, safety, or lawful defense, the executive of the declaring tier may order production on these terms:
+Where an emergency leaves sentients short of goods they need for survival, health, safety, or lawful defense, the executive of the declaring tier may order production under the four subsections below.
 
-- **When an order may issue:**
-  - **Only for listed types:** the type's powers in §8.1 (*Emergency Types and Their Powers*) must include production orders;
-  - **Shortage shown:** the shortage is certified by the Public Health Office for medicines and medical supplies, and shown by figures the Public Audit Office verifies for other goods; and
-  - **Willing makers first:** the tier has offered contracts at a fair price, and willing makers cannot meet the need in time. Where waiting for answers would cost lives, the offer and the order may go out together.
-- **What an order may do:**
-  - **Put the need first:** require a maker or supplier to fill the tier's order before its other orders;
-  - **Turn capacity to the need:** require a maker to use existing lines, equipment, or stock for the needed goods, where it can do so safely; and
-  - **Open the design:** let other makers use a functional work needed for the goods while the order lasts, at the fee set under [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*), and require its holder to share what others need to make the goods safely.
-- **Fair terms for the maker:**
-  - **Paid fairly:** the tier pays the cost of the goods, the cost of changing over and back, and an ordinary return, but no scarcity price;
-  - **Shielded from blame:** a maker does not violate another contract by delaying it to fill the order; and
-  - **Kept in its hands:** the order takes no ownership of the maker or its works.
-- **Limits on every order:**
-  - **Named and bounded:** it names the maker, the goods, the quantity, the reason, and an end date, is entered in the Act Record, and asks for no more than the shortage needs;
-  - **Confirmed:** the assembly confirms each order within the tier's window in §8.2 (*Declaring and Confirming*) or it lapses, even where the emergency itself started automatically, and may revoke it at any time;
-  - **No compelled work:** it binds a business, never a sentient. No one may be made to work under it, and its goods meet the ordinary safety and quality rules; and
-  - **Ends with the need:** it ends when the shortage or the emergency ends, whichever comes first, and the maker may challenge it at any time under §8.8 (*Ending, Challenge, and Afterward*).
+<a id="851-when-an-order-may-issue"></a>
+##### 8.5.1 When an Order May Issue
+
+An emergency production order requires all three conditions:
+
+- **Only for listed types:** the type's powers in §8.1 (*Emergency Types and Their Powers*) must include production orders;
+- **Shortage shown:** the shortage is certified by the Public Health Office for medicines and medical supplies, and shown by figures the Public Audit Office verifies for other goods; and
+- **Willing makers first:** the tier has offered contracts at a fair price, and willing makers cannot meet the need in time. Where waiting for answers would cost lives, the offer and the order may go out together.
+
+<a id="852-what-an-order-may-do"></a>
+##### 8.5.2 What an Order May Do
+
+Within those bounds, an order may direct production as follows:
+
+- **Put the need first:** require a maker or supplier to fill the tier's order before its other orders;
+- **Turn capacity to the need:** require a maker to use existing lines, equipment, or stock for the needed goods, where it can do so safely; and
+- **Open the design:** let other makers use a functional work needed for the goods while the order lasts, at the fee set under [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*), and require its holder to share what others need to make the goods safely.
+
+<a id="853-fair-terms-for-the-maker"></a>
+##### 8.5.3 Fair Terms for the Maker
+
+Makers receive fair compensation and legal protection:
+
+- **Paid fairly:** the tier pays the cost of the goods, the cost of changing over and back, and an ordinary return, but no scarcity price;
+- **Shielded from blame:** a maker does not violate another contract by delaying it to fill the order; and
+- **Kept in its hands:** the order takes no ownership of the maker or its works.
+
+<a id="854-limits-on-every-order"></a>
+##### 8.5.4 Limits on Every Order
+
+Every production order stays bounded, confirmed, and non-coercive:
+
+- **Named and bounded:** it names the maker, the goods, the quantity, the reason, and an end date, is entered in the Act Record, and asks for no more than the shortage needs;
+- **Confirmed:** the assembly confirms each order within the tier's window in §8.2 (*Declaring and Confirming*) or it lapses, even where the emergency itself started automatically, and may revoke it at any time;
+- **No compelled work:** it binds a business, never a sentient. No one may be made to work under it, and its goods meet the ordinary safety and quality rules; and
+- **Ends with the need:** it ends when the shortage or the emergency ends, whichever comes first, and the maker may challenge it at any time under §8.8 (*Ending, Challenge, and Afterward*).
 
 <a id="86-unlocking-reserve-funding"></a>
 #### 8.6 Unlocking Reserve Funding
 
-Every tier that may declare an emergency keeps an **emergency response reserve**, so that help never waits for a budget vote:
+Every tier that may declare an emergency keeps an **emergency response reserve**, so that help never waits for a budget vote, under the three subsections below.
 
-- **Building the reserve:**
-  - **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Outside an emergency it is not lent, pledged, or spent;
-  - **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
-  - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-  - **Built month by month:** it reaches the minimum by equal monthly contributions, on the schedule *Building up* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) sets for a body's reserve.
-- **Unlocking it:**
-  - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
-  - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
-  - **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
-- **Spending it:**
-  - **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
-  - **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward; and
-  - **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to the minimum by monthly contributions on a published schedule.
+<a id="861-building-the-reserve"></a>
+##### 8.6.1 Building the Reserve
+
+Each tier builds and protects its emergency response reserve as follows:
+
+- **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Outside an emergency it is not lent, pledged, or spent;
+- **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
+- **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
+- **Built month by month:** it reaches the minimum by equal monthly contributions, on the schedule *Building up* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) sets for a body's reserve.
+
+<a id="862-unlocking-it"></a>
+##### 8.6.2 Unlocking It
+
+Access to the reserve follows the type of emergency while leaving other bodies' reserves untouched:
+
+- **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
+- **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
+- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
+
+<a id="863-spending-it-and-when-it-runs-out"></a>
+##### 8.6.3 Spending It and When It Runs Out
+
+Draws stay open, bounded to the response, and backed by refill and higher-tier support:
+
+- **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
+- **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward;
+- **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to the minimum by monthly contributions on a published schedule; and
 - **When it runs out:** the response continues. The tier funds the rest at once, and may borrow under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession). A higher tier helps from its own reserve where the lower tier cannot pay.
 
 <a id="87-what-is-never-allowed"></a>
@@ -304,7 +337,7 @@ Every emergency can be ended, challenged, and answered for:
 
 Every assembly is bound by these limits:
 
-- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four and by [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity).
+- **Rights Floor and non-regression:** every act is bound by the Rights Floor of Chapter Four (*Foundational Rights*) and by [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity).
 - **No self-extension:** an assembly may not extend its own term or the terms of its members.
 - **No pay rise for itself:** members' pay follows section 10. A change to it takes effect only for the next term of the seats it covers.
 - **Reviewable:** any assembly act may be challenged in a forum for inconsistency with this Constitution.
@@ -355,7 +388,7 @@ The outcome part is paid when the member leaves office, according to real median
 
 A member who holds the polity's debt could favor creditors over everyone else: high interest, low spending, or resisting borrowing in a real emergency. These rules hold that stake in balance:
 
-- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four, or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.6 (*What the Brake Never Does*).
+- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four (*Foundational Rights*), or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.6 (*What the Brake Never Does*).
 - **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Subcore 7-H §8 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
 - **Ordinary lives:** the outcome part rewards members only when median income holds up.
 
@@ -396,8 +429,8 @@ No treaty or binding international agreement binds the polity unless it meets al
 
 - **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) for independent review.
 - **Pre-ratification evaluation:** before the national assembly votes, the Public Policy Office ([Subcore 7-B](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
-- **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
-- **Public registration:** every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the Public Consular and Treaty Office ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)).
+- **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four (*Foundational Rights*) rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
+- **Public registration** ([Subcore 7-O](subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)): every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the Public Consular and Treaty Office.
 - **Rights Floor preserved:** no treaty or executive agreement may narrow the Chapter Four Rights Floor or bypass [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity). Where an external obligation conflicts with this Constitution, [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) governs.
 
 <a id="113-consular-protection-abroad"></a>
@@ -422,7 +455,12 @@ A polity adopter owes covered sentients abroad neutral, non-discriminatory consu
 
 *In plain terms: each assembly tracks over time whether it does what this Constitution requires of it on time, without ranking its members.*
 
-Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="121-processes-it-watches"></a>
+#### 12.1 Processes It Watches
+
+Each assembly watches at least these processes:
 
 - **Duties on time:** duties with a deadline that this Constitution gives an assembly, met late or missed;
 - **Emergencies:** how often emergencies are declared and renewed, and how long they last, under §8 (*Emergencies*); and
@@ -430,15 +468,21 @@ Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Proces
 
 **Not a ranking of members:** no measure under this section ranks, rewards, or blames an individual member, and how members vote is never a measure.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For assemblies, questions worth asking include why some duties are met late, and which ways of preparing a decision lead to laws that work as intended.
+<a id="122-security-incidents"></a>
+#### 12.2 Security Incidents
 
-**Security incidents:** each assembly also watches these incidents, counting near misses beside incidents:
+Each assembly also watches these incidents, counting near misses beside incidents:
 
 - **Recorded votes:** recorded votes that differ from the votes members cast, and votes recorded for a member who did not cast them, under §5 (*How Assemblies Decide*);
 - **Members and sittings:** threats, intimidation, and attacks against members or sittings, and sittings disrupted or prevented; and
 - **Enacted texts:** enacted texts and Act Records changed after enactment outside a recorded correction.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="123-learning-from-patterns"></a>
+#### 12.3 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For assemblies, questions worth asking include why some duties are met late, and which ways of preparing a decision lead to laws that work as intended.
 
 ---
 

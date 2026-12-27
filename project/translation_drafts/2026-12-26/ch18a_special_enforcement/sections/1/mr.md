@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- पूर्वसंदर्भ: [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- पूर्वसंदर्भ: [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - सोबत वाचा: [Subcore 17-B §1 Purpose, Role, and Scope](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **भूमिका:** या फाइलचे स्थान:
 
-- [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement) येथे पाठवते ती पावले हा उपखंड घेतो. उर्वरित आदेश [Chapter Eighteen Enforcement](core_17.000_enforcement.md#chapter-eighteen-enforcement) अंतर्गत राहतो.
-- हा [Chapter Eighteen](core_17.000_enforcement.md#chapter-eighteen-enforcement) मधील विभाग 3 ते 7 मध्ये भर घालतो व त्यांना कमी करत नाही. नवा परिणाम जोडत नाही किंवा आदेश पुन्हा उघडत नाही.
+- [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement) येथे पाठवते ती पावले हा उपखंड घेतो. उर्वरित आदेश [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) अंतर्गत राहतो.
+- हा [प्रकरण अठरा: अंमलबजावणी](core_18.000_enforcement.md#chapter-eighteen-enforcement) मधील विभाग 3 ते 7 मध्ये भर घालतो व त्यांना कमी करत नाही. नवा परिणाम जोडत नाही किंवा आदेश पुन्हा उघडत नाही.
 - याचे नियम **अनुच्छेद XXIX** (*पडताळलेल्या उल्लंघनानंतर न्याय*) सोबत वाचावेत, जेणेकरून कोणतेही पाऊल सूड, क्रौर्य किंवा दुसरी शिक्षा ठरणार नाही.
 
 या फाइलमधील प्रत्येक पाऊल ही तत्त्वे लागू करते:
@@ -35,7 +35,7 @@
 
 पैसा, मालमत्ता किंवा बळ यांचा संबंध असताना ती तत्त्वे कशी लागू होतात हे ही फाइल सांगते, ती पुन्हा मांडत नाही.
 
-**अध्यायाची व्याप्ती:** यात समाविष्ट आहेत:
+**उपखंडाची व्याप्ती:** यात समाविष्ट आहेत:
 
 - **पैसा व जप्ती:** पैसा, निधी किंवा इतर मालमत्ता गोठवणे, जप्त करणे, घेणे किंवा वसूल करणे, यात संवेदनशील जीवाच्या जगण्याच्या गरजा व पक्षावर अवलंबितांचे संरक्षण समाविष्ट आहे.
 - **संभाव्य हिंसा:** शारीरिक बळाचा कोणताही वापर वा धमकी आणि हिंसा वाजवीपणे अपेक्षित असताना आदेश राबवणे, प्रथम तणाव कमी करणे व बळ केवळ शेवटचा उपाय म्हणून वापरणे.

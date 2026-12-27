@@ -40,7 +40,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
   - **What it covers:** the approach to covered bodies from outside, under **Article XVI** (*Influence and Anti-Corruption Safeguards*).
   - **What it leaves alone:** the disclosures that members and panelists make of their own ties under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*). These stay with their bodies and the disclosure audits of the Public Audit Office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Gathering and publishing:**
   - collects filings from covered bodies and their funders and declarations from interested parties (§4 *What It Collects*);
@@ -106,7 +106,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
     - [Participation](definitions/apex_participation_leg.md#participation): affected sentients can see the pressure on a matter and answer it on the open Forum Case Record;
     - [Accountability](definitions/apex_accountability_leg.md#accountability): what a party declares is checked against what bodies recorded;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because capture through quiet influence is seen early, and [Flourishing](core_00.000_preamble.md#flourishing), because a voice without money or staff is not drowned out unseen;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§19 Incentive Alignment and System Capture](core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture);
 - Chapter Four Articles:
@@ -129,7 +129,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
 
 The Public Disclosure Office is an Independent Body and meets [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) in full. In addition:
 
-- **Competency gate:** the gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
+- **Competency gate:** this competency gate covers records management, data protection, financial disclosure, and the rules of **Article XVI** (*Influence and Anti-Corruption Safeguards*).
 - **No paid influence contact:** no decision-maker or senior staff member may be an interested party that files with the office or make influence contact for pay.
 - **Held as a covered body:** though it decides nothing, the office is held to every floor of [Article XV](core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) and **Article XVI** (*Influence and Anti-Corruption Safeguards*) as a [covered body](definitions/governance_architecture.md#defa-s41-covered-body) is, and its members and staff are bound as a covered body's members and staff.
 - **Contact with the office:** any approach to the office about a filing, a flag, or a listing, made outside its published channels, is itself recorded in the register.
@@ -204,15 +204,24 @@ An adopter may set lower thresholds, and never higher ones. An institution below
 
 *In plain terms: one public, searchable register shows, for each party, every body and matter it approached, and how much money, staff, and volume it used.*
 
-The office keeps the **influence register** and publishes it, open to everyone, searchable, and free of charge:
+The office keeps the **influence register** and publishes it, open to everyone, searchable, and free of charge, under the two subsections below.
 
-- **How it is organized:**
-  - **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
-  - **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
-- **What it shows, and when:**
-  - **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-  - **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
-  - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
+<a id="51-how-it-is-organized"></a>
+#### 5.1 How It Is Organized
+
+The register is indexed so readers can look up any party, body, or matter:
+
+- **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
+- **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
+
+<a id="52-what-it-shows-and-when"></a>
+#### 5.2 What It Shows, and When
+
+Each entry shows effort, publishes in time for response, and labels flags clearly:
+
+- **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
+- **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
+- **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
 
 <a id="6-reconciliation-and-pattern-flags"></a>
 ### 6. Reconciliation and Pattern Flags
@@ -229,25 +238,34 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 
 *In plain terms: the office compares what each party said with what each body recorded. When they do not match, or when the influence records show a pattern of hidden or coordinated influence, the office sends it to the integrity process, which decides what it means.*
 
-**Reconciliation:** The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
+<a id="61-reconciliation"></a>
+#### 6.1 Reconciliation
+
+The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
 
 - a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed, and a funding change that a body reported and its funder did not file;
 - a declaration or filing that differs from the other in who, when, what was asked or offered, or how much;
 - a filing or declaration not made within the gift-register entry window, or within the final-period window for a contact made in the final decision period; and
 - a contact made in the seven-day closing window before a decision.
 
-**Pattern flags:** The office also flags these patterns across bodies, matters, and tiers:
+<a id="62-pattern-flags"></a>
+#### 6.2 Pattern Flags
+
+The office also flags these patterns across bodies, matters, and tiers:
 
 - **Concealment:** contacts, gifts, or later roles that appear in only one side's records, more than once;
 - **Coordinated campaigns:** similar approaches to several bodies by parties acting together or through intermediaries, or a campaign split up to stay below the "in volume" default of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*) or the thresholds of §7 (*Major Influencers*);
 - **Revolving door:** later roles going to former members, panelists, officers, or staff who handled the party's matters; and
 - **Money after a decision:** gifts, funding changes, or selection funding that follow decisions favorable or adverse to the party.
 
-**Referral:** Each mismatch and each pattern flag is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+<a id="63-referral-notice-and-safeguards"></a>
+#### 6.3 Referral, Notice, and Safeguards
 
-**Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-F §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
+Flags and mismatches are referred under these safeguards:
 
-**No reward from flags:** No decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
+- **Referral:** Each mismatch and each pattern flag is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+- **Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-F §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
+- **No reward from flags:** No decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
 
 <a id="7-major-influencers"></a>
 ### 7. Major Influencers
@@ -310,16 +328,28 @@ For each major influencer the office keeps a **major-influencer record**, which 
 
 *In plain terms: the register shows who is pushing, for whom, and with how much. It never shows home addresses or private contact details, and it does not profile sentients who only spoke for themselves, unless they are public figures, such as anyone who holds or has held public office.*
 
-The office keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), and in addition:
+The office keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), and adds the rules in the three subsections below.
 
-- **Published or not:**
-  - **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
-  - **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
-- **Whose entries:**
-  - **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
-  - **Public figures are named:** a [public figure](definitions/governance_architecture.md#defa-s49-public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
-- **How long:**
-  - **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
+<a id="81-published-or-not"></a>
+#### 8.1 Published or Not
+
+Publication covers influence activity while shielding private contact details:
+
+- **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
+- **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
+
+<a id="82-whose-entries"></a>
+#### 8.2 Whose Entries
+
+Own-stake voices stay unprofiled while public figures remain named:
+
+- **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
+- **Public figures are named:** a [public figure](definitions/governance_architecture.md#defa-s49-public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
+
+<a id="83-how-long"></a>
+#### 8.3 How Long
+
+The office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
 
 <a id="9-working-with-the-other-offices"></a>
 ### 9. Working with the Other Offices
@@ -386,23 +416,37 @@ For this office:
 
 *In plain terms: the office watches how complete and timely the influence register is, and how often its parts fail to match.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="111-processes-it-watches"></a>
+#### 11.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Filing timeliness:** influence records received late from each body.
 - **Reconciliation:** mismatches found between the records of different bodies, and time to resolve them.
 - **Publication:** time from receipt to publication, and privacy incidents.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why the records of different bodies fail to match, and which patterns of influence come before a body is captured.
+<a id="112-capacity"></a>
+#### 11.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="113-security-incidents"></a>
+#### 11.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Private details:** publication of, or access outside an assigned task to, a sentient's private contact details or anything a protected-identity route shields, under §8 (*Privacy and What It Keeps*);
 - **Register altered:** register entries and flags changed outside the office's recorded process, under §5 (*The Influence Register*); and
 - **Essential Records:** physical backups of the major-influencer record that are missing, lost, seized, or do not match the register, under §7.2 (*The Major-Influencer Record*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="114-learning-from-patterns"></a>
+#### 11.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why the records of different bodies fail to match, and which patterns of influence come before a body is captured.
 
 ---
 

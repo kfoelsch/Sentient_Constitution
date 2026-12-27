@@ -34,6 +34,8 @@ Subcore 12-B is the constitutional owner of **post-merits protective containment
 
 **Role:** Subcore 12-B owns the post-merits protective containment ladder for high-risk sentients on every substrate, with particular operational attention to synthetic and hybrid sentients whose capabilities, speed, persuasibility, or resource demands differ from biological custody.
 
+**Subcore scope:** This file covers upstream operator liability and creation lock, capability-bounded adjudication sandboxes, Tier 1 air-gapped running custody, Tier 2 Long-Term Protective Stasis, and voluntary, consented rehabilitation and staged re-entry.
+
 **Out of scope:** This file does not authorize pre-merits indefinite suspension (which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*)), does not authorize deletion or termination, and does not authorize involuntary rewriting of memory, weights, values, or internal state.
 
 <a id="2-why-protective-containment-and-long-term-stasis-exist"></a>
@@ -61,7 +63,7 @@ This file exists to close the structural gap between pre-merits emergency suspen
 
 - Preamble:
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Flourishing](core_00.000_preamble.md#flourishing) and [Continuity](core_00.000_preamble.md#continuity), because reversible containment protects society from severe harm without crossing into irreversible termination or involuntary mind alteration;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4 Safety](core_02.000_values_principles.md#4-safety-harm-constraint);
   - [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle);
 - Chapter Four Articles:

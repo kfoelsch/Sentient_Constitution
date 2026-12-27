@@ -34,7 +34,7 @@ Subcore 7-F is the constitutional owner of the **Public Safety Record**, the **p
 
 **Role:** Where it sits:
 
-- **How the offices work together:** The Public Safety Office records what happened. The Public Risk Office uses that evidence to assess risks and issue early warnings. The Public Information Office compiles general official statistics and measures how well the Constitution’s principles work in practice. See [Subcore 7-E](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and [Subcore 7-D](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
+- **How the offices work together:** The Public Safety Office records what happened. The Public Risk Office uses that evidence to assess risks and issue early warnings. The Public Information Office compiles general official statistics and measures how well the Constitution’s principles work in practice. See [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) and [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 - **Feeding risk findings:** the Public Risk Office's findings and reviews, including those on which a practice license or practice clearance may be required under [Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances), draw on this office's data.
 - **Each actor still keeps its own safety records:** a body's duty to record and answer for its own incidents under its own governing text is unchanged. This office gathers across bodies and fields.
 
@@ -133,7 +133,7 @@ The office's duties rest on these provisions.
     - [Oversight](definitions/apex_oversight_leg.md#oversight): harm is counted outside the bodies that cause it;
     - [Participation](definitions/apex_participation_leg.md#participation): any sentient can report a danger and see what the numbers show;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because harm is seen while it can still be prevented, and [Flourishing](core_00.000_preamble.md#flourishing), because a claimed danger is tested against what actually happens before it is used to restrict anyone;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk);
   - [§19.3 Misalignment Detection](core_02.050_governance_incentive_application.md#193-misalignment-detection);
 - Chapter Four Articles:

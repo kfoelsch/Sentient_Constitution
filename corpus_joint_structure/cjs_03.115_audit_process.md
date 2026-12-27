@@ -3,11 +3,11 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.115 §3** (*Audit process home*) / **oDef.3**; the related **CJS-3.110 §3** auditability and reconstructability annex is in [cjs_03.110_oversight_operations.md](cjs_03.110_oversight_operations.md#cjs-3110-3-oversight-auditability-and-reconstructability-terms-annex).
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-3.115 §3** (*Audit process home*) / **oDef.3**; the related **CJS-3.110 §3** auditability and reconstructability annex is in [cjs_03.110_oversight_operations.md](cjs_03.110_oversight_operations.md#cjs-3110-3-oversight-auditability-and-reconstructability-terms-annex).
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Most readers reach this file from a citation rather than reading the folder front to back.
 >
-> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XVIII** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three [Auditability](../definitions/transparency_and_audit.md#defo11-auditability). Three-layer picture: [Article XVIII](../core_04.030_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight and the OP annexes use these layers; they are not additional audit-rule homes.
+> **Steward door (non-operative):** This file is layer 3 (how/when). Layer 1 is **Article XVIII** (*Audit, Transparency, and Independent Verification*); layer 2 is Chapter Three (*Foundational Definitions*) [Auditability](../definitions/transparency_and_audit.md#defo11-auditability). Three-layer picture: [Article XVIII](../core_04.030_rights_part_d.md#audit-three-layers) (*Audit, Transparency, and Independent Verification*). Chapter Eight (*System Alignment Certification*) and the OP annexes use these layers; they are not additional audit-rule homes.
 
 </details>
 
@@ -25,7 +25,7 @@
     - **Article VII-B** (*Self-Ownership of Mind*)
     - **Article XVIII** (*Audit, Transparency, and Independent Verification*) and **Article XVIII-A** (*Auditability and Observable Evidence*) — Rights Floor; this file owns cross-implementation *how* / *when*
     - **[Subcore 4-A — Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (**Type O**, **Type G**, access-posture bands)
-    - [Subcore 8-B](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
+    - [Subcore 8-B System Alignment Certification — Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#subcore-8-b-system-alignment-certification--evaluation) (S8-B) (*System Alignment Certification* — one especially large sibling audit mode; not the sole auditing home)
   - **Joint Structure:**
     - **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*); **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*); **CJS-3.120 §10** (*Participation: Disclosure Sufficiency and Observability Terms*).
     - **[CJS-3.110 §4](cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure) (*Oversight: Transparency Levels and Audit-Access Terms*)** (*transparency levels and audit-access terms* — annex for access levels and audit-output disclosure)
@@ -33,7 +33,7 @@
     - **CJS-3.120 §10 — Participation: disclosure sufficiency and observability terms**
 - Constitutional basis:
   - Constitutional frame: **Oversight** leg; **Flourishing** aim (primary); scales with [material stake](../core_00.000_preamble.md#material-stake) via [Materiality](../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
-  - Chapter Two basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
+  - Chapter Two (*Values and Principles*) basis: §14.2, §6, §19.1, §19.2 (see [cluster map](cjs_03.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map)).
 </details>
 
 <details>
@@ -68,7 +68,7 @@ This file is the joint-structure implementation home for **CJS-3.115 §3** (*Aud
 
 Use this file whenever someone needs to understand or run auditing across **CS**, **CI**, and **CF** — or whenever records, access pathways, or verification design depend on standalone or combined system, institution, forum, dependency, or implementation-layer behavior.
 
-**Oversight frame:** Under the Constitutional Tetrad **oversight** leg, oversight requires auditing. [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) (Chapter Eight) is one especially large, high-stakes audit process among others. This file is the cross-implementation process home; it does not relocate **Article XVIII** (*Audit, Transparency, and Independent Verification*) floors into Chapter Eight or into any single CS / CI / CF file.
+**Oversight frame:** Under the Constitutional Tetrad **oversight** leg, oversight requires auditing. [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) (Chapter Eight (*System Alignment Certification*)) is one especially large, high-stakes audit process among others. This file is the cross-implementation process home; it does not relocate **Article XVIII** (*Audit, Transparency, and Independent Verification*) floors into Chapter Eight (*System Alignment Certification*) or into any single CS / CI / CF file.
 
 ## CJS-3.115 §3 Audit Process Home (oDef.3)
 
@@ -91,7 +91,7 @@ Auditing **is not**:
   - a rubber stamp, marketing packet, or forever pass
   - the same thing as [System Alignment Certification](../definitions/system_certification.md#defc-s81-system-alignment-certification) alone — SAC is one large sibling mode
 - **Not a monopoly or a substitute:**
-  - a single auditor, operator, or gatekeeper monopolizing review (**Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*))
+  - **Article XVIII-B** (*Distributed Oversight and Anti-Monopoly Review*): a single auditor, operator, or gatekeeper monopolizing review
   - a substitute for challenge and remedy under **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Article XVII-B** (*Right to Redress and Remedy*)
 - **Not satisfied by assertion:**
   - satisfied by saying "audit happened" when outputs are missing, unreachable, or typed more restrictively than justified
@@ -160,7 +160,7 @@ Audit when any of the following applies (often more than one):
 | Mode | Owner (do not restate doctrine here) |
 |---|---|
 | Rights Floor — audit, transparency, independent verification | **Article XVIII** (*Audit, Transparency, and Independent Verification*) (XVIII-A / XVIII-B / XVIII-C) |
-| System Alignment Certification (large, forum-supervised, status-granting) | **Chapter Eight** |
+| System Alignment Certification (large, forum-supervised, status-granting) | **Chapter Eight** (*System Alignment Certification*) |
 | System Data Types Record audit | **CS-4.305 §8.3** (*Audit the System Data Types Record*) |
 | Data typing and access-posture for audit outputs | **Subcore 4-A** (*Data Types*) (Type O / Type G / bands); output-level preference in **CJS-3.110 §4** |
 | System Classification Record audit | **CS-8.305 §7.3** (*Auditability and Verification*) |

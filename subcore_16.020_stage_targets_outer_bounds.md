@@ -23,6 +23,8 @@ Subcore 16-B is the constitutional owner of **tier-default stage targets and out
 
 **Role:** These clocks are the same for every adopter, and an adopter may only shorten them. How a forum family measures, reports, and remedies its performance against them stays in **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*).
 
+**Subcore scope:** This file covers tier-default stage targets and outer bounds, restricted-evidence timing, and statistical process control in forums.
+
 **Out of scope:** This file does not assign a matter's tier, which follows [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 ### 2. Why Fixed Clocks Exist
@@ -33,7 +35,7 @@ Delay can defeat a remedy as surely as a wrong decision. Fixed stage targets and
 
 **Grounded in:**
 
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§15.4 Document at Action](core_02.040_stewardship_capacity_principles.md#154-document-at-action).
 - Chapter Four Articles:
   - [Article XXX-C: Timely Resolution and Anti-Delay Floor](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor).
@@ -76,7 +78,7 @@ If a system cannot yet justify its own calibrated numbers, the interim default s
 
 **Outer-bound rule.** The stage targets run in order, and evidence preservation runs inside the intake target and adds no time. The targets are targets: a forum that runs one stage past its target is still compliant if the matter's integrated resolution finishes within the outer bound for its tier, and a forum that finishes a stage early may use the time later. The outer bound is the compliance line. Those outer bounds implement [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (7 / 14 / 30 / 60 / 90 days). In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of the days left. Going past any outer bound requires documented extension under **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) (*Continuation discipline*) with continuing necessity, proportionality, and absence of less-restrictive feasible alternatives.
 
-**Complexity-extended later stages.** Where a classified **Tier A** or **Tier B** matter requires multi-party, cross-border, or consolidated fact-development, later-stage windows (**Question 1** through integrated resolution) may use the next slower column’s numbers (**Setting 2, Coordinated**) under documented **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) continuation discipline. Where the matter needs two or more of those, or specialist forensics, the later stages may use the column two steps slower (**Setting 3, Heavy**) on a renewed showing. Intake, evidence preservation, and interim protection stay at the classified tier. The matter's outer bound is then the bound of the slower column used. That use is a time-scale extension, not a reclassification. Complexity made by the party seeking more time, or by the forum’s own delay, earns no extension, and the setting goes back down when the need ends. Restricted evidence is not a ground for either setting ([§4 Restricted-Evidence Timing](#4-restricted-evidence-timing)). Final Subcore 10-D **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** designation is typically **Tier A**, not a reason to apply **Tier C** clocks.
+**Complexity-extended later stages.** Where a classified **Tier A** or **Tier B** matter requires multi-party, cross-border, or consolidated fact-development, later-stage windows (**Question 1** through integrated resolution) may use the next slower column’s numbers (**Setting 2, Coordinated**) under documented **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*) continuation discipline. Where the matter needs two or more of those, or specialist forensics, the later stages may use the column two steps slower (**Setting 3, Heavy**) on a renewed showing. Intake, evidence preservation, and interim protection stay at the classified tier. The matter's outer bound is then the bound of the slower column used. That use is a time-scale extension, not a reclassification. Complexity made by the party seeking more time, or by the forum’s own delay, earns no extension, and the setting goes back down when the need ends. Restricted evidence is not a ground for either setting ([§4 Restricted-Evidence Timing](#4-restricted-evidence-timing)). Final Subcore 10-D **Violation Axis slot 7, 8, or 9** review or corresponding **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) designation is typically **Tier A**, not a reason to apply **Tier C** clocks.
 
 | **Setting** | **Tier A** later stages (Q1 / Q2 / Q3 / remedy) | **Tier A** outer bound | **Tier B** later stages (Q1 / Q2 / Q3 / remedy) | **Tier B** outer bound |
 | --- | --- | --- | --- | --- |
@@ -152,26 +154,41 @@ For such matters, systems must separately track:
 
 *In plain terms: each forum family tracks over time how long matters take against these clocks and how often its decisions hold up, and a problem in a forum family is heard outside it.*
 
-Each forum family applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+Each forum family applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="51-processes-it-watches"></a>
+#### 5.1 Processes It Watches
+
+Each forum family watches at least these processes:
 
 - **Time against the clocks:** stage times and whole-matter times against the stage targets and outer bounds of §3 (*Stage Targets and Outer Bounds*), by tier;
 - **Decisions that hold:** decisions reversed or sent back on appeal or secondary review;
 - **Backlog and access:** matters waiting, by tier and age, and sentients who could not file or were wrongly turned away; and
 - **Integrity:** missed disclosures and recusals found after a decision.
 
-**Heard outside the family:** where [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) sends a forum family's results to a forum, that forum is outside the family, under Chapter Fifteen §6.3 (*Cross-Forum Anti-Self-Judging Rule*).
+<a id="52-oversight-and-reporting"></a>
+#### 5.2 Oversight and Reporting
 
-**Reporting:** how results are reported stays in **CF-15.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
+External review and reporting follow these rules:
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For forums, questions worth asking include why some kinds of matter take longer or are reversed more often, and which procedures lead to decisions that hold. None of this touches a pending case.
+- **Heard outside the family:** where [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) sends a forum family's results to a forum, that forum is outside the family, under Chapter Fifteen §6.3 (*Cross-Forum Anti-Self-Judging Rule*).
+- **Reporting:** how results are reported stays in **CF-15.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
 
-**Security incidents:** each forum family also watches these incidents, counting near misses beside incidents:
+<a id="53-security-incidents"></a>
+#### 5.3 Security Incidents
+
+Each forum family also watches these incidents, counting near misses beside incidents:
 
 - **Case records:** access to sealed or restricted case records outside an assigned task, and case records altered or lost, under §4 (*Restricted-Evidence Timing*);
 - **Draws:** panel draws that were altered, predicted in advance, or not published, under [CF-15.410](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*); and
 - **Panels, parties, and witnesses:** threats to or improper contact with panel members, and exposure of the identity or location of a protected party or witness.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="54-learning-from-patterns"></a>
+#### 5.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For forums, questions worth asking include why some kinds of matter take longer or are reversed more often, and which procedures lead to decisions that hold. None of this touches a pending case.
 
 ---
 

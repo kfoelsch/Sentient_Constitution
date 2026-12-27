@@ -10,7 +10,7 @@
 
 <br>
 
-Chapter Ten is the constitutional owner of **standing assessment**: verified event records, contribution and violation measurement, and integration of those violation findings for the next decision.
+Chapter Ten (*Standing Assessment*) is the constitutional owner of **standing assessment**: verified event records, contribution and violation measurement, and integration of those violation findings for the next decision.
 
 ### 1. Purpose, Role, and Scope
 
@@ -27,15 +27,18 @@ Chapter Ten is the constitutional owner of **standing assessment**: verified eve
 - Allegations remain distinct from verified violation findings.
 - Only evidence admitted under the verification rules may enter measurement.
 
-Event types and fields are organized in [Subcore 10-A](subcore_10.010_standing_record_event_types_fields_custody.md); verification and Standing Record rules are in [Subcore 10-B](subcore_10.020_standing_assessment.md).
+Event types and fields are organized in [Subcore 10-A Standing Record Event Types, Fields, and Custody Gaps](subcore_10.010_standing_record_event_types_fields_custody.md); verification and Standing Record rules are in [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md).
 
 ### 3. How Good or Bad Was It?
 
-Contribution and violation are measured on separate axes; neither offsets the other. A verified-input gate controls what may be measured. Facts or measurements must not be changed to reach a preferred result. The dimensions, descriptors, route inputs, and tables are in [Subcore 10-C](subcore_10.030_route_descriptor_constitutional_input_tables.md) and [Subcore 10-D](subcore_10.040_standing_measurement.md). Measurement by itself does not authorize a liberty restriction, and applicable locks control blocked routes.
+Contribution and violation are measured on separate axes; neither offsets the other. A verified-input gate controls what may be measured. Facts or measurements must not be changed to reach a preferred result. The dimensions, descriptors, route inputs, and tables are in [Subcore 10-C Route Descriptor and Constitutional Input Tables](subcore_10.030_route_descriptor_constitutional_input_tables.md) and [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md). Measurement by itself does not authorize a liberty restriction, and applicable locks control blocked routes.
 
 ### 4. What Follows?
 
-Integration begins Question 3; it does not answer every downstream consequence question. The integration record, processing order, and handoff rules are in [Subcore 10-E](subcore_10.050_integration_record_processing_order.md) and [Subcore 10-F](subcore_10.060_standing_integration.md). Consequence rules remain in their own chapters, including [Chapter Twelve](core_12.000_violation_consequences.md) and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md).
+Integration begins Question 3; it does not answer every downstream consequence question:
+
+- **Integration mechanics:** [Subcore 10-E Integration Record and Processing Order](subcore_10.050_integration_record_processing_order.md) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md) own the integration record, processing order, and handoff rules; and
+- **Consequence rules:** [Chapter Twelve Violation Consequences — Remedy, Correction, and Locks](core_12.000_violation_consequences.md) and [Chapter Thirteen Final Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md) own the downstream consequences.
 
 ### 5. Continuity and Review
 

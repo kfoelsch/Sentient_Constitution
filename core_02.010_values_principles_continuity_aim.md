@@ -60,7 +60,7 @@ Chapter Two, Part B is the constitutional owner of the **Continuity Aim** (share
 
 *In plain terms: Continuity is the second of the two aims: making sure the good outcome lasts — across failures, across generations, and without a few powerful actors locking it up. It opens with Shared-System Capacity, which serves Flourishing and is also the substance of Continuity.*
 
-[**Continuity**](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) is **long-horizon stability, sustainability, resilience, and ecological wellbeing** ([Preamble §1 The Model](core_00.000_preamble.md#continuity)). Chapter Two develops it through four principles, and the first is the bridge from [Flourishing](core_02.000_values_principles.md#2-flourishing-aim-introduction).
+[**Continuity**](definitions/apex_continuity_aim.md#subcore-3-e-continuity-constitutional-aim) is **long-horizon stability, sustainability, resilience, and ecological wellbeing** ([Preamble §1 The Model](core_00.000_preamble.md#continuity)). Chapter Two (*Values and Principles*) develops it through four principles, and the first is the bridge from [Flourishing](core_02.000_values_principles.md#2-flourishing-aim-introduction).
 
 | Principle | The question it answers |
 |---|---|
@@ -69,19 +69,28 @@ Chapter Two, Part B is the constitutional owner of the **Continuity Aim** (share
 | [§11 Market Structure](#11-market-structure) | Can sentients still enter markets, compete, challenge powerful actors, and switch away from them, or has concentration by a few actors closed those doors and drained the system's capacity? |
 | [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) | Before anyone claims a system is compliant, safe, or well governed, has the whole system been checked, including what it depends on and what incentives drive it, and not just one part at one moment? |
 
-**How the Continuity principles work together:**
-- **Continuity starts from an honest picture:**
-  - Every Continuity claim, whether about capacity, resilience, or market structure, rests on what the whole system actually does over time, not on a slogan or a snapshot.
-  - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) states that standard, and it applies to every claim in [§§9–11 Shared-System Capacity through Market Structure](#9-shared-system-capacity).
-  - It builds on the Truth constraint in [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) and [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- **Capacity straddles the two aims:** [§9 Shared-System Capacity](#9-shared-system-capacity) is a means toward Flourishing and the substance of Continuity, and it is not a trump card over safety, truth, rights, or ecology.
-- **Resilience and market structure protect capacity:** Resilience keeps it durable; market structure keeps it contestable.
-- **Systemic evaluation checks the whole:**
-  - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) verifies scope, dependency, and incentive alignment before compliance claims stand.
-  - It verifies what §9 Shared-System Capacity, §10 Resilience and Self-Healing Design, and §11 Market Structure describe, and it governs how every Continuity claim is made.
-- **Continuity must not quietly defeat Flourishing:** Where the two collide, they are weighed under [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
+<a id="81-how-the-continuity-principles-work-together"></a>
+#### 8.1 How the Continuity Principles Work Together
 
-**Diagram: Continuity and its principles**
+The four Continuity principles reinforce one another and remain bounded by Flourishing:
+
+- **Evidence and whole-system verification:**
+  - **Continuity starts from an honest picture:**
+    - Every Continuity claim, whether about capacity, resilience, or market structure, rests on what the whole system actually does over time, not on a slogan or a snapshot.
+    - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) states that standard, and it applies to every claim in [§§9–11 Shared-System Capacity through Market Structure](#9-shared-system-capacity).
+    - It builds on the Truth constraint in [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) and [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
+  - **Systemic evaluation checks the whole:**
+    - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) verifies scope, dependency, and incentive alignment before compliance claims stand.
+    - It verifies what §9 Shared-System Capacity, §10 Resilience and Self-Healing Design, and §11 Market Structure describe, and it governs how every Continuity claim is made.
+- **Capacity, protection, and balance with Flourishing:**
+  - **Capacity straddles the two aims:** [§9 Shared-System Capacity](#9-shared-system-capacity) is a means toward Flourishing and the substance of Continuity, and it is not a trump card over safety, truth, rights, or ecology.
+  - **Resilience and market structure protect capacity:** Resilience keeps it durable; market structure keeps it contestable.
+  - **Continuity must not quietly defeat Flourishing:** Where the two collide, they are weighed under [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
+
+<a id="82-diagram-continuity-and-its-principles"></a>
+#### 8.2 Diagram: Continuity and Its Principles
+
+The diagram below shows how the four Continuity principles connect to each other and to Flourishing.
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
@@ -182,9 +191,9 @@ flowchart TB
 Flourishing means sentient lives going well. To sustain that over time, sentients and their shared systems need to keep doing what this Constitution requires while remaining open to challenge. This lasting ability is **[Shared-System Capacity](definitions/efficiency_capacity_dependency.md#defc-s25-shared-system-capacity)**. Good [Stewardship](definitions/stewardship_and_trust.md#defc36-stewardship) and [Governance](definitions/governance_architecture.md#defa-s43-governance) should build it. It supports Flourishing and is at the heart of Continuity, but it never justifies overriding safety, truth, rights, or ecology. Claims about it must be honest and checked against what the whole system actually does over time, as [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) requires.
 
 That capacity has several aspects working together:
-- **[Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)** — can sentients participate, contribute, and get real results? ([§9.1 Productive Capacity (Instrumental Good)](#91-productive-capacity-instrumental-good))
-- **[Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)** — are those results achieved without wasting sentient time, attention, materials, infrastructure, and energy? ([§9.2 Constitutional Efficiency](#92-constitutional-efficiency))
-- **Anti-concentration discipline** — can sentients still challenge, compete, and leave? ([§11 Market Structure](#11-market-structure))
+- **[Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity)** ([§9.1 Productive Capacity (Instrumental Good)](#91-productive-capacity-instrumental-good)): can sentients participate, contribute, and get real results?
+- **[Constitutional Efficiency](definitions/efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency)** ([§9.2 Constitutional Efficiency](#92-constitutional-efficiency)): are those results achieved without wasting sentient time, attention, materials, infrastructure, and energy?
+- **Anti-concentration discipline** ([§11 Market Structure](#11-market-structure)): can sentients still challenge, compete, and leave?
 - **Fair stakeholder representation, exit, contestability, and ecological preconditions** — are affected stakeholders represented fairly, and do the background conditions keep capacity real instead of hollow?
 
 **How that capacity is judged:**
@@ -289,7 +298,7 @@ Systems must preserve productive capacity and, where feasible, expand it when do
     - [Ecological Integrity](definitions/ecology_and_sustainability.md#defc-s42-ecological-integrity);
     - [Environmental Preconditions](definitions/safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
     - [Intergenerational Responsibility](definitions/ecology_and_sustainability.md#defc-s45-intergenerational-responsibility).
-- **How it is judged:** traced outcomes under **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions)**.
+- **How it is judged:** traced outcomes under **[Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification) and [Chapter Three Foundational Definitions](core_03.000_definitions_home.md#chapter-three-foundational-definitions)**.
 - **How it is shown:** evidence, not slogans.
 
 Productive capacity does not count — and must not be used to justify:
@@ -430,11 +439,11 @@ Systems that sentients depend on should be built to:
 - fail along paths that were planned and disclosed, not hidden ones;
 - recover in ways consistent with [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility) and the Chapter Four Rights Floor.
 
-This is what Chapter Three calls [**Self-Healing**](definitions/safety_resilience_emergency.md#defc-s68-self-healing) — and it is only legitimate when it makes a system more honest about its own condition, not less. Automatic recovery that masks the root cause, suppresses evidence, or substitutes for governance is not self-healing. It is a [Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) violation and an [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) defect.
+This is what Chapter Three (*Foundational Definitions*) calls [**Self-Healing**](definitions/safety_resilience_emergency.md#defc-s68-self-healing) — and it is only legitimate when it makes a system more honest about its own condition, not less. Automatic recovery that masks the root cause, suppresses evidence, or substitutes for governance is not self-healing. It is a [Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) violation and an [Incentive Alignment](definitions/markets_incentives_innovation.md#defi-s11-incentive-alignment) defect.
 
 The more sentients depend on a system and the greater its impact, the less that system should rely on emergency intervention. It should instead invest in tested, audited, bounded self-recovery — reducing [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and supporting long-term [**Continuity**](core_02.000_values_principles.md#continuity).
 
-Operative detail — recovery detection, containment, safe-failure preference, root-cause closure, and Rights-Floor continuity — lives in [Article XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) in Chapter Four, with recovery-architecture requirements in incorporated implementation text.
+Operative detail — recovery detection, containment, safe-failure preference, root-cause closure, and Rights-Floor continuity — lives in [Article XVII](core_04.030_rights_part_d.md#article-xvii-right-to-reliable-and-trustworthy-systems) (*Right to Reliable and Trustworthy Systems*) in Chapter Four (*Foundational Rights*), with recovery-architecture requirements in incorporated implementation text.
 
 <a id="11-market-structure"></a>
 ### 11. Market Structure
@@ -554,7 +563,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 
 <br>
 
-*In plain terms: this section sets the requirements against harmful pile-ups of wealth, power, or control. It does not itself decide how bad the harm was, and it does not itself brand someone as a misconduct case. When concentration is used to undermine this Constitution, Chapter Fourteen judges that — and only after Subcore 10-D has already scored the verified harm as one of the three most serious. Adopters may tune the exact numerical triggers to their context, but they may not set them so high they never bite, pair them with unusable enforcement, or paper over concentration through federated or shell structures. How those triggers are set is [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).*
+*In plain terms: this section sets the requirements against harmful pile-ups of wealth, power, or control. It does not itself decide how bad the harm was, and it does not itself brand someone as a misconduct case. When concentration is used to undermine this Constitution, Chapter Fourteen (Anti-Constitutional Misconduct Designation) judges that — and only after Subcore 10-D has already scored the verified harm as one of the three most serious. Adopters may tune the exact numerical triggers to their context, but they may not set them so high they never bite, pair them with unusable enforcement, or paper over concentration through federated or shell structures. How those triggers are set is [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).*
 
 **Constitutional requirements:**
 
@@ -580,7 +589,7 @@ Operative detail — recovery detection, containment, safe-failure preference, r
 
 - **Does:** state principle-layer threshold direction for the [§11 Market Structure](#11-market-structure) requirements.
 - **Does not:** decide how serious the verified harm was, or issue a misconduct designation.
-- **Concentration and misconduct review:** Creating, maintaining, or exploiting concentration that violates the requirements can be reviewed for misconduct designation under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation). [Subcore 14-A §7.1 Concentration-based subversion](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) explains how the criteria apply to concentration.
+- **Concentration and misconduct review:** Creating, maintaining, or exploiting concentration that violates the requirements can be reviewed for misconduct designation under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation). [Subcore 14-A §7.1 Concentration-based subversion](subcore_14.010_misconduct_pattern_applications.md#71-concentration-based-subversion-criteria-interaction) explains how the criteria apply to concentration.
 
 <a id="1111-concentration-threshold-triggers-adopter-tunable"></a>
 ##### 11.1.1 Concentration Threshold Triggers (Adopter-Tunable)
@@ -606,7 +615,7 @@ Adopters may set different thresholds by:
 
 This provision does not impose one global number. Different constitutional federations may set different thresholds without that alone constituting non-compliance, provided the requirements hold. See [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) for the definitional anchor.
 
-Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and high-scrutiny triggers — lives in the Chapter Three definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), with working terms in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
+Operative threshold-setting discipline — requirement preservation, substance-over-form review, anti-nullification, and high-scrutiny triggers — lives in the Chapter Three (*Foundational Definitions*) definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold), with working terms in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
 
 <a id="112-pro-competition-and-anti-domination"></a>
 #### 11.2 Pro-Competition and Anti-Domination
@@ -678,7 +687,7 @@ Where sentients depend on markets, platforms, infrastructure, labor arrangements
 - fair entry and re-entry, meaning newcomers can get in, and those who left can come back, on fair terms;
 - interoperability and portability where material to exit or competition, meaning systems can connect to alternatives and sentients can take their data and identity with them;
 - non-coercive bargaining for workers, suppliers, users, dependent participants, and affected stakeholders;
-- reviewable access to essential or high-dependency infrastructure where denial would defeat Chapter Four protections, audit, redress, or meaningful agency.
+- reviewable access to essential or high-dependency infrastructure where denial would defeat Chapter Four (*Foundational Rights*) protections, audit, redress, or meaningful agency.
 
 The following is not prohibited by itself:
 - scale;
@@ -853,7 +862,7 @@ It advances the following under the [Two Constitutional Aims](core_00.000_preamb
 
 Operative ceiling-setting rules live in:
 - [§11.3.2 Ceiling Discipline (Adopter Requirements)](#1132-consolidation-ceiling-mechanism-adopter-tunable);
-- the Chapter Three definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling); and
+- the Chapter Three (*Foundational Definitions*) definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling); and
 - **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)** for the trigger lists.
 
 <a id="1131-consolidation-risk-pre-lock-in-impairment"></a>
@@ -938,7 +947,7 @@ where consolidation can materially affect:
 - ecological integrity;
 - constitutional accountability.
 
-Operative ceiling-setting discipline — crossing presumption, rebuttal, anti-nullification, and remedy routing — lives in the Chapter Three definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling), with the horizontal and vertical trigger lists in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
+Operative ceiling-setting discipline — crossing presumption, rebuttal, anti-nullification, and remedy routing — lives in the Chapter Three (*Foundational Definitions*) definition [Consolidation Ceiling](definitions/markets_incentives_innovation.md#defa-s51-consolidation-ceiling), with the horizontal and vertical trigger lists in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
 
 <a id="114-resource-and-dependency-concentration-adopter-tunable"></a>
 #### 11.4 Resource and Dependency Concentration (Adopter-Tunable)
@@ -1003,10 +1012,11 @@ Operative ceiling-setting discipline — crossing presumption, rebuttal, anti-nu
 Concentration is easy to miss in shared infrastructure. A few systems can come to control how resources are allocated, how many others rely on them with no real alternative, and who pays to keep the infrastructure going. [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*) sets the Rights Floor for sharing resources.
 
 - This subsection applies the [§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable) concentration thresholds to that Rights Floor.
-- Operative threshold-setting rules live in the Chapter Three definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
+- Operative threshold-setting rules live in the Chapter Three (*Foundational Definitions*) definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 - The detail on resource maps, flows, allocation, and ecosystem funding is in the implementation text listed for this subsection.
 
-**What adopters must set:**
+<a id="1141-what-adopters-must-set"></a>
+##### 11.4.1 What Adopters Must Set
 
 Adopters must define [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) indicators for resource allocation, dependencies, and ecosystem funding, and act when a threshold is crossed or credibly approached. The indicators must cover:
 - lasting control over how shared resources are allocated;
@@ -1014,19 +1024,24 @@ Adopters must define [Market Concentration Threshold](definitions/markets_incent
 - gatekeeping of the interfaces and access points to shared infrastructure; and
 - concentrated control over how ecosystems are funded and who benefits.
 
-**How adopters must set them:**
+<a id="1142-how-adopters-must-set-them"></a>
+##### 11.4.2 How Adopters Must Set Them
+
+Thresholds must be grounded in actual resource flows and remain open to scrutiny:
 
 - **From real flows:** base the thresholds on the dependency maps and resource-flow records that [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) requires, not on operator labels or one-off transfers.
 - **By context:** thresholds may differ by domain, population size, and dependency density, as in [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).
 - **Under the same discipline:** the requirement-preservation, substance-over-form, anti-nullification, and high-scrutiny rules of [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) apply in full. No threshold may be set so high that it never bites, and concentration hidden behind shell, federated, or split-up structures still counts.
 - **In the open:** the thresholds, and the reasons for them, must be written down and open to challenge, in line with [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*), which requires resource flows to be visible, checkable, and open to challenge.
 
-**When a threshold is crossed:**
+<a id="1143-when-a-threshold-is-crossed"></a>
+##### 11.4.3 When a Threshold Is Crossed
+
+Crossing a resource or dependency threshold triggers scrutiny alongside existing **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) protections:
 
 - Crossing a threshold calls for high scrutiny and mitigation under [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable). It is not, by itself, a finding of misconduct ([§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable)).
 - Where the same arrangement also falls short of [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) or [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*Cross-System Fairness and Sustainability*), both apply: concentration scrutiny is added on top of **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) and does not replace it.
 - In system alignment certification, a system that becomes a choke point for dependents who cannot realistically switch is stepped up on those facts under [Subcore 8-B §6.3.5 System Class Scaling and Escalation](subcore_08.020_system_alignment_certification_evaluation.md#635-system-class-scaling-and-escalation) and [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation). A crossed threshold there is further evidence, and a threshold that is unset or set too high does not delay the step-up.
-
 
 Whole-system evaluation of these claims follows [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
 

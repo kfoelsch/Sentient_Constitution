@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **reopening and review**; the [Chapter Three compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
+> This file is **part of the Sentient Constitution**: a subcore file attached to [Chapter Three Foundational Definitions](../core_03.000_definitions_home.md#chapter-three-foundational-definitions), with the same force as that chapter. It holds the definitions on **reopening and review**; the [Chapter Three (*Foundational Definitions*) compass](../core_03.000_definitions_home.md#6-compass-and-definition-map) lists every definition and its ID.
 
 </details>
 
@@ -111,14 +111,14 @@ This file is the constitutional owner of definitions on **reopening and review**
     - **Not a defense:** A cause finding does not assign institutional responsibility without the stated basis.
   - **Out of scope:**
     - the finding that a System is misaligned, which rests on its results and not on its cause;
-    - a violation finding for standing, which Chapter Ten owns; or
+    - a violation finding for standing, which Chapter Ten (*Standing Assessment*) owns; or
     - a defense that the design looks sound, offered against results that are in fact misaligned —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [Certification Pass](system_certification.md#defc-i8-certification-pass)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
-  - The three causes, their limits, and their effect on the count of clean recertifications are stated in [Subcore 8-F §4.3.3 Cause of Misalignment](../subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment); the effect on an Institution is stated in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three meaning only.
+  - The three causes, their limits, and their effect on the count of clean recertifications are stated in [Subcore 8-F §4.3.3 Cause of Misalignment](../subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment); the effect on an Institution is stated in [Subcore 9-F §4.5 Cascade from System Certifications](../subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="cause-finding-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -169,7 +169,7 @@ This file is the constitutional owner of definitions on **reopening and review**
     - [Certification Pass](system_certification.md#defc-i8-certification-pass)
     - [Reopened Review](reopening_and_review.md#defc-i38-reopened-review)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The choice among these responses is stated in [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction), and the new System Certification Record in [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three meaning only.
+  - The choice among these responses is stated in [Subcore 8-D §4.2 Certification Defects and Correction](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#42-certification-defects-and-correction), and the new System Certification Record in [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="fresh-review-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -314,13 +314,13 @@ This file is the constitutional owner of definitions on **reopening and review**
     - **Not a defense:** A routine scheduled renewal does not constitute a reopened review.
   - **Out of scope:**
     - a [Recertification](system_certification.md#defc-i36-recertification), which runs on the schedule; or
-    - a [Fresh Review](reopening_and_review.md#defc-i15-fresh-review), which the forum orders in answer to a certification defect and which Chapter Eight lists beside reopening —
+    - a [Fresh Review](reopening_and_review.md#defc-i15-fresh-review), which the forum orders in answer to a certification defect and which Chapter Eight (*System Alignment Certification*) lists beside reopening —
     those sit under their own homes, not under this entry.
   - **Depends on:**
     - [Certification Pass](system_certification.md#defc-i8-certification-pass)
     - [Reopening Trigger](reopening_and_review.md#defc-i39-reopening-trigger)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The triggers and the new System Certification Record are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three meaning only.
+  - The triggers and the new System Certification Record are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers) and [Subcore 8-F §4 Recertification and Reopening](../subcore_08.060_system_alignment_certification_records_recertification.md#4-recertification-and-reopening); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="reopened-review-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -367,7 +367,7 @@ This file is the constitutional owner of definitions on **reopening and review**
   - **Depends on:**
     - [Reopened Review](reopening_and_review.md#defc-i38-reopened-review)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
-  - The triggers are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers); this entry is the Chapter Three meaning only.
+  - The triggers are stated in [Subcore 8-F §4.2 Reopening Triggers](../subcore_08.060_system_alignment_certification_records_recertification.md#42-reopening-triggers); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
 <a id="reopening-trigger-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

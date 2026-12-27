@@ -43,7 +43,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 - **Figures it uses:** it may use the published safety statistics of the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
 - **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies).
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Measuring:**
   - measures constitutional results and maps them to the principles and measurement categories (§4.1 *Measuring Constitutional Results*);
@@ -166,7 +166,7 @@ The office produces and publishes its statistics under these rules:
 The office maintains and publishes a constitutional measurement program. It measures actual conditions and outcomes, not merely whether a policy or institution claims to comply. It:
 
 - **What it measures:**
-  - **Maps the Constitution to evidence:** for each measure, identifies the relevant [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) category and subcategory, its Chapter Three measurement-family home, and the Chapter Two principle or principles it informs.
+  - **Maps the Constitution to evidence:** for each measure, identifies the relevant [Preamble §2 Measurements Overview](core_00.000_preamble.md#2-measurements-overview) category and subcategory, its Chapter Three (*Foundational Definitions*) measurement-family home, and the Chapter Two (*Values and Principles*) principle or principles it informs.
       - **The connection:** it explains the connection between the evidence and the outcome the principle seeks.
   - **Covers the full framework:** addresses Flourishing, Continuity, Participation, Oversight, Accountability, Timeliness, and Constitutional Performance. It states which outcomes are not yet measured or cannot reliably be measured, and why. Material stake guides the depth and priority of measurement.
   - **Traces the results:** publishes the indicator or other evidence, source, population and period covered, method, uncertainty, and limitations alongside each mapping.
@@ -359,7 +359,12 @@ For this office:
 
 *In plain terms: the office that publishes official statistics watches its own figures over time, including how often and how much they have to be corrected.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Revisions:** how often published figures are corrected, and by how much.
 - **Release timeliness:** figures published late against their published calendar.
@@ -367,17 +372,26 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Methods kept apart:** the office applies to its own figures the same statistical methods it publishes for others, and does not certify its own monitoring.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some groups are undercounted, and which ways of asking bring the most accurate answers.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Identifiable data:** access to or release of identifiable data collected for statistics or the census outside an assigned task, under §6 (*Information Handling and Privacy*);
 - **Published figures:** published figures, and the data behind them, changed outside the office's recorded revision process; and
 - **Figures seen early:** figures seen or released before their scheduled release.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why some groups are undercounted, and which ways of asking bring the most accurate answers.
 
 ---
 

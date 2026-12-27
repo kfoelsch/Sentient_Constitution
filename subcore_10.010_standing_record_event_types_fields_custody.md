@@ -3,10 +3,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 10-B](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-A**. Until 2026-11-21 its text was in the former Chapter Fourteen, now Subcore 10-B: the event-type tables of §§5.1–5.2, the field lists of §§6.1.1, 6.1.4, and 6.1.5, the Standing Record rules of §7.7 (*When a System Charter or Institutional Charter Leaves a Seat Unnamed*), and the rules and examples of §7.9 (*Informal and Small-Scope Records*); here they are §§3–6. Subcore 10-B keeps every heading and anchor, the two qualification rules, the custody chart, and one line for each guarantee.
+> This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened), with the same force as that file, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 10-A**. Until 2026-11-21 its text was in the former Chapter Fourteen (*Anti-Constitutional Misconduct Designation*), now Subcore 10-B: the event-type tables of §§5.1–5.2, the field lists of §§6.1.1, 6.1.4, and 6.1.5, the Standing Record rules of §7.7 (*When a System Charter or Institutional Charter Leaves a Seat Unnamed*), and the rules and examples of §7.9 (*Informal and Small-Scope Records*); here they are §§3–6. Subcore 10-B keeps every heading and anchor, the two qualification rules, the custody chart, and one line for each guarantee.
 >
 > **Upstream:** [Subcore 10-B §4 Question 1 — What Happened?](subcore_10.020_standing_assessment.md#4-question-1--what-happened) and [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority); [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records).
-> **Downstream:** [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it), which measures what these Standing Records hold; [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which draws effects on standing from them.
+> **Downstream:** [Subcore 10-D §3 Question 2 — How Good or Bad Was It?](subcore_10.040_standing_measurement.md#3-question-2--how-good-or-bad-was-it), which measures what these Standing Records hold; [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows), which draws effects on standing from them.
 
 </details>
 
@@ -30,7 +30,11 @@ Subcore 10-A is the constitutional owner of four pieces of Standing Record detai
 
 *In plain terms: Subcore 10-B says what happened must be verified and written down by sentients who did not do it. This file holds the tables, the field lists, and the step-by-step rules that make that work the same everywhere, from a large operator with a gap in its System Charter to a neighbor who fixes pipes for free.*
 
-[Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 10-A provides the standardized event-type tables, required fields, and custody fallbacks that keep Standing Records uniform across adopters.
+
+**Role:** [Subcore 10-B Standing Records](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) states what a Standing Record is, the qualification rules, the separation of duties, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers event-type tables, Standing Record fields, unnamed seats in a System Charter or Institutional Charter, and informal and small-scope records.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 
@@ -46,7 +50,7 @@ Subcore 10-A is the constitutional owner of four pieces of Standing Record detai
 
 *In plain terms: a Standing Record follows a sentient wherever they go, so it has to mean the same thing everywhere.*
 
-Standing Records move between adopters, forums, and systems, and effects on standing are drawn from them in [Subcore 10-F](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). If each adopter chose its own fields, its own event types, or its own answer to a missing seat, the same Standing Record could be complete in one place and void in another, and a Chartered Party could leave a seat empty to keep its own Standing Records in its own hands. One set of fields, one guide to event types, and one route for gaps and informal work, the same for every adopter, keep Standing Records portable, comparable, and out of the subject's control.
+Standing Records move between adopters, forums, and systems, and effects on standing are drawn from them in [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows). If each adopter chose its own fields, its own event types, or its own answer to a missing seat, the same Standing Record could be complete in one place and void in another, and a Chartered Party could leave a seat empty to keep its own Standing Records in its own hands. One set of fields, one guide to event types, and one route for gaps and informal work, the same for every adopter, keep Standing Records portable, comparable, and out of the subject's control.
 
 **Grounded in:**
 
@@ -58,7 +62,7 @@ Standing Records move between adopters, forums, and systems, and effects on stan
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): care, teaching, repair, and mutual aid are recognized on equal standards;
     - [Continuity](core_00.000_preamble.md#continuity): ecological and infrastructure help and harm are named among the event types;
-- Chapter Two principles:
+- Chapter Two (*Values and Principles*) principles:
   - [§17.3 Separation of Duties](core_02.050_governance_incentive_application.md#173-separation-of-duties);
 - Chapter Four Articles:
   - [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*).
@@ -211,7 +215,7 @@ Every Standing Record must include, at minimum:
     - slot `s` where assigned (see [Subcore 10-D §6 Slot Grammar and Shared Scaling](subcore_10.040_standing_measurement.md#6-slot-grammar-and-shared-scaling));
   - **Process character and misconduct designation:**
     - process / response character where applicable; and
-    - any [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) misconduct designation status;
+    - any [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) misconduct designation status;
 - where several actors share or divide responsibility for a violation, the verified reasons for any adverse standing recorded against one particular actor, including:
   - **Role and duty:**
     - causal role;
@@ -262,7 +266,7 @@ The chart of every custody route is in [Subcore 10-B §7.7 When a System Charter
 A System Charter or Institutional Charter that leaves a required record seat or the independent route unnamed:
 
 - **Consequence:** The System Charter or Institutional Charter is invalid, and a change that would do so is not allowed ([Chapter Five §6.7.1 When a Gap Exists and How It Is Logged](core_05.000_charters.md#671-when-a-gap-exists-and-how-it-is-logged)).
-- **Chapter Five owns the gap process:** [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) also owns:
+- **Chapter Five (*System and Institutional Charters*) owns the gap process:** [Chapter Five §6.7 Gaps in the Map for Operator Standing Records](core_05.000_charters.md#67-gaps-in-the-map-for-operator-standing-records) also owns:
   - how a gap is logged;
   - the response and resolution windows (including emergency substitution); and
   - when custody goes back to the named holders.
