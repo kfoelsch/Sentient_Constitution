@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: e2949f28aeae14c4301ea2b705a8a20dd7860da4f6c9dd9feefd175215a71c92 -->
 <!-- source-title: 10.5 Review of Results -->
 <!-- source-anchor: #105-review-of-results -->

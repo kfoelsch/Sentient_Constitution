@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: ea5e4cb2b9f9f4012ed87beb9490721c392fa100cf0ec676bd46ad43c389e8ed -->
 <!-- source-title: 8.1 The Rating -->
 <!-- source-anchor: #81-the-rating -->

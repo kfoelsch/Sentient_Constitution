@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: c884273c1224884299419b0ff145ccbd7d8b0c038eef04110ea7d06fe3f3b001 -->
 <!-- source-title: 7.3.3 Starting and Adjusting -->
 <!-- source-anchor: #733-starting-and-adjusting -->

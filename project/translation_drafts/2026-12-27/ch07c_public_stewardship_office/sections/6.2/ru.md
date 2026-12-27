@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: 804fe0310932d77dd3a3de2559a92aeb6d3d8d5e9449e3ef12b7741aa6cefffb -->
 <!-- source-title: 6.2 Strategic-Development List -->
 <!-- source-anchor: #62-strategic-development-list -->

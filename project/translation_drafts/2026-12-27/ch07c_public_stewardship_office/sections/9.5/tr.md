@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: ca4f8480994a119e72a3063c1d6da191293b8ba2ead5472969ea3711885eb0bf -->
 <!-- source-title: 9.5 Limits -->
 <!-- source-anchor: #95-limits -->

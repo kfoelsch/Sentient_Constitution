@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2716
+# Archived doc_architecture move history: moves 2626–2717
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -192,3 +192,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and fifteenth move (Tier 3 section_split: clear 5 Core chapters — Core 5, 6, 11, 16, and 17 — to 0, 168 → 162, custodian, asked in session, 2026-12-27, layout only).** Split 6 `####` Core sections into numbered `#####` subsections with lead-in prose (`core_05.000_charters.md` §9.3 → §§9.3.1–9.3.3; `core_06.000_functional_independence_separation_of_duties.md` §7.3 → §§7.3.1–7.3.3; `core_11.000_contribution_consequences.md` §3.2 → §§3.2.1–3.2.3; `core_16.000_forum_families_escalation_timeliness_support.md` §7.3 → §§7.3.1–7.3.3; and `core_17.000_assemblies.md` §§8.5–8.6 → §§8.5.1–8.5.4 and §§8.6.1–8.6.3), clearing all 5 chapters to 0 in `SECTION-SPLIT-01` (only 20 `core_*` entries remain corpus-wide) and resolving all touched `structure_density` items cleanly. Shrank `tools/architecture/baselines/section_split.json` (168 → 162) and `tools/architecture/baselines/structure_density.json` (1700 → 1692), and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, and `make audit-report` pass (193/193). Committed.
 
 **Two thousand seven hundred and sixteenth move (Continue Subcore 8-A classification parent sections, custodian, asked in session, 2026-12-27).** Added §§2, 3 and 4 in all 19 languages, preserving source links, numeric bands and anchors. Updated coverage hashes and the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand seven hundred and seventeenth move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 7 and 8 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.

@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: e3d31f3376d27a9032d27b226c6dc7cfdc7f3663630cdd893256dac4a9534388 -->
 <!-- source-title: 4.2 Outlook Horizons -->
 <!-- source-anchor: #42-outlook-horizons -->

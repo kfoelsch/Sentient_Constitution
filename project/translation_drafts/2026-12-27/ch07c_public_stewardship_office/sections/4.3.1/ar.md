@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: eccf4b9f5f462f6abcf4088ce4bab2ed77e979af09cf0cffc1eae3a42bf1f71b -->
 <!-- source-title: 4.3.1 Population and the Economy -->
 <!-- source-anchor: #431-population-and-the-economy -->

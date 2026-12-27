@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: 4ca299c2d843ad364dd78891007bedfc7f8d2cc0edb208a9cff2ce86de94ef1b -->
 <!-- source-title: 9.2 Improvement Incentives -->
 <!-- source-anchor: #92-improvement-incentives -->

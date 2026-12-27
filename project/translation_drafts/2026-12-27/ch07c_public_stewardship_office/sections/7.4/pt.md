@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: 437346f32abd957f0df51b271ea80d03997bf219297580c8b2a5897856a8fda3 -->
 <!-- source-title: 7.4 Review and Limits -->
 <!-- source-anchor: #74-review-and-limits -->

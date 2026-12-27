@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: 3d7259c59d3528010769c7a65f8d03c5e39a5e584c5500f0a58f152183a385e2 -->
 <!-- source-title: 10.6 How Ratings Shape Future Funding -->
 <!-- source-anchor: #106-how-ratings-shape-future-funding -->

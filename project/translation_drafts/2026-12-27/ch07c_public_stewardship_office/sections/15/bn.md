@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: a17cf1e9cd2216ca5c5734440c5ada93be2aeca11721b33557e98740d4d45506 -->
 <!-- source-title: 15. Proportional Scaling -->
 <!-- source-anchor: #15-proportional-scaling -->

@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
+<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
 <!-- canonical-section-sha256: 3d8fd3369e19cc611bde54f846ab2fd87fbbf20f5bf2d21eabcbca15ab4c4462 -->
 <!-- source-title: 10.3 New Teams and Institutions -->
 <!-- source-anchor: #103-new-teams-and-institutions -->
