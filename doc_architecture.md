@@ -1759,8 +1759,6 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2670:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2670_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2670_ARCHIVED_2026-12-27.md) (base commit `ea7aa1ca7f`). Entries retain their original wording.
 
-**Two thousand six hundred and seventy-first move (Draft Chapter Twenty-Three incorporation, custodian, asked in session, 2026-12-26).** Drafted all 14 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
-
 **Two thousand six hundred and seventy-second move (Continue Subcore 18-A translation drafts, custodian, asked in session, 2026-12-26).** Drafted §§3.1.5 and 3.1.6 in all 19 languages against the signed-off source. Updated the coverage tracker and corrected the stale tracker link. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and seventy-third move (Harassment and bullying named in education harm, custodian, asked in session, 2026-12-26, changes meaning).** Subcore 7-F §4.6.3 now says that abuse, *including harassment and bullying*, is never treated as a normal part of learning, whatever it is called, and links the definition. §4.6.1 now counts harassment beside bullying, so that the two lists match. Committed.
@@ -1873,5 +1871,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and nineteenth move (Subcore 4-G section 11.3.1 Declaration bound item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Declaration bound** item now has sub-bullets for when the declaration is due, the plan's own bound, and withholding past the bound. No duty or bound changed. Committed.
 
 **Two thousand seven hundred and twentieth move (Tier 3 section_split: clear Core 7, Core 13, and Core 19 to 0, 161 → 153, custodian, asked in session, 2026-12-27, layout only).** Split all 8 remaining non-Chapter-Two `core_*` `SECTION-SPLIT-01` entries into numbered subsections with lead-in prose (`core_07.000_independent_bodies.md` §3.3 → §§3.3.1–3.3.3, §4.2 → §§4.2.1–4.2.5, §5.1 → §§5.1.1–5.1.3; `core_13.000_final_effect_restoration_enforcement.md` §3.1 → §§3.1.1–3.1.3, §3.3 → §§3.3.1–3.3.3, §3.4 → §§3.4.1–3.4.3, §4.1 → §§4.1.1–4.1.4; and `core_19.000_governance.md` §8 → §§8.1–8.7), clearing Chapters Seven, Thirteen, and Nineteen to 0 (only 12 `core_02.*` entries remain across all `core_*` files) and resolving all 7 touched `structure_density` items cleanly. Shrank `tools/architecture/baselines/section_split.json` (161 → 153) and `tools/architecture/baselines/structure_density.json` (1690 → 1683), and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, and `make audit-report` pass (193/193). Committed.
+
+**Two thousand seven hundred and twenty-first move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 and 8.1–8.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
 
 **Next file:** [README.md](README.md)
