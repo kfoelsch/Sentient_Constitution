@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2689
+# Archived doc_architecture move history: moves 2626–2690
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -138,3 +138,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and eighty-eighth move (Draft Subcore 18-E administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and eighty-ninth move (Tier 2 gate_qualified baseline cleared: 100 → 0, custodian, asked in session, 2026-12-27, no change of meaning).** Qualified all 100 bare "gate" references across 40 core, subcore, definition, and implementation files (naming authority gates, phase gates, go-live gates, certification gates, competency gates, verified-input gates, filing-integrity gates, sign-off gates, binding-effect gates, formation/operational gates, and replacing verb-form `that gate(s)` with `gating`/`controlling`). Resolved the two touched-line ripples (`core_05.000` §4.1 and `subcore_12.010` §3.9), shrinking `reference_density` (472 → 471) and `structure_density` (1723 → 1722), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
+**Two thousand six hundred and ninetieth move (Tier 2 desk check of electorate-growth defaults and CI-7.205 / CI-7.210 pending forms, custodian, asked in session, 2026-12-27, working review note only).** Added `project/reviews/electorate_growth_and_pending_forms_desk_check_2026-12-27.md` testing the default electorate-growth figures in Article VIII-D (1% / 10 sentients) and Subcore 19-C §7.2 (10% / 100 sentients) across community sizes from 20 to 100,000,000, and desk-testing all 13 forms tracked under `PENDING-TESTS-01` (`CI-7.205` §§1–6 and `CI-7.210` §§1–7). No binding text changed and no pending-test status was closed without custodian review. Committed.
