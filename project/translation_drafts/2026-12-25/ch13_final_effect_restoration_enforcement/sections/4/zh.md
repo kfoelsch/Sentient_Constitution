@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
 <!-- canonical-section-sha256: 3df5fcafcb629c6ab6ffc1e60528b2c8927a0826cc78fa63c81c0e0d18d0c73a -->
 <!-- source-title: 4. Restoration and Reassessment -->
 <!-- source-anchor: #4-restoration-and-reassessment -->

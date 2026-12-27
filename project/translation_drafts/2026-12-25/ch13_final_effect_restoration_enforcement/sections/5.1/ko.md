@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
 <!-- canonical-section-sha256: 90232ac287b01c3bd002e52d3fba8cceee5f867a046067f32f837778e84d55a8 -->
 <!-- source-title: 5.1 Remediation Capacity and Funding -->
 <!-- source-anchor: #51-remediation-capacity-and-funding -->

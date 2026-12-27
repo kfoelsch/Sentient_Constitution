@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
-- Current complete draft units: 14554/66614 (21.8%; heading × language); partial 304, stale 11248, invalid 0, missing 40508, other/duplicate 0
+- Current complete draft units: 14630/66614 (22.0%; heading × language); partial 304, stale 11248, invalid 0, missing 40432, other/duplicate 0
 - Files with source or draft reconciliation flags: 63
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -33,7 +33,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 76/779 | 2 |
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 893/2508 | 4 |
-| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 171/684 | 2 |
+| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 247/684 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 760/1672 | 5 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 766 | 16 | 592 | 2132 | 0 |
-| Bengali (bn) | 766 | 16 | 592 | 2132 | 0 |
-| Spanish (es) | 766 | 16 | 592 | 2132 | 0 |
-| Persian (fa) | 766 | 16 | 592 | 2132 | 0 |
-| French (fr) | 766 | 16 | 592 | 2132 | 0 |
-| Hindi (hi) | 766 | 16 | 592 | 2132 | 0 |
-| Indonesian (id) | 766 | 16 | 592 | 2132 | 0 |
-| Japanese (ja) | 766 | 16 | 592 | 2132 | 0 |
-| Korean (ko) | 766 | 16 | 592 | 2132 | 0 |
-| Marathi (mr) | 766 | 16 | 592 | 2132 | 0 |
-| Portuguese (pt) | 766 | 16 | 592 | 2132 | 0 |
-| Russian (ru) | 766 | 16 | 592 | 2132 | 0 |
-| Tamil (ta) | 766 | 16 | 592 | 2132 | 0 |
-| Telugu (te) | 766 | 16 | 592 | 2132 | 0 |
-| Thai (th) | 766 | 16 | 592 | 2132 | 0 |
-| Turkish (tr) | 766 | 16 | 592 | 2132 | 0 |
-| Urdu (ur) | 766 | 16 | 592 | 2132 | 0 |
-| Vietnamese (vi) | 766 | 16 | 592 | 2132 | 0 |
-| Chinese (zh) | 766 | 16 | 592 | 2132 | 0 |
+| Arabic (ar) | 770 | 16 | 592 | 2128 | 0 |
+| Bengali (bn) | 770 | 16 | 592 | 2128 | 0 |
+| Spanish (es) | 770 | 16 | 592 | 2128 | 0 |
+| Persian (fa) | 770 | 16 | 592 | 2128 | 0 |
+| French (fr) | 770 | 16 | 592 | 2128 | 0 |
+| Hindi (hi) | 770 | 16 | 592 | 2128 | 0 |
+| Indonesian (id) | 770 | 16 | 592 | 2128 | 0 |
+| Japanese (ja) | 770 | 16 | 592 | 2128 | 0 |
+| Korean (ko) | 770 | 16 | 592 | 2128 | 0 |
+| Marathi (mr) | 770 | 16 | 592 | 2128 | 0 |
+| Portuguese (pt) | 770 | 16 | 592 | 2128 | 0 |
+| Russian (ru) | 770 | 16 | 592 | 2128 | 0 |
+| Tamil (ta) | 770 | 16 | 592 | 2128 | 0 |
+| Telugu (te) | 770 | 16 | 592 | 2128 | 0 |
+| Thai (th) | 770 | 16 | 592 | 2128 | 0 |
+| Turkish (tr) | 770 | 16 | 592 | 2128 | 0 |
+| Urdu (ur) | 770 | 16 | 592 | 2128 | 0 |
+| Vietnamese (vi) | 770 | 16 | 592 | 2128 | 0 |
+| Chinese (zh) | 770 | 16 | 592 | 2128 | 0 |
 
 ## Published translations and review
 
@@ -276,7 +276,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](../../core_13.000_final_effect_restoration_enforcement.md) | partial · pin changed | 152/589 | [coverage](2026-12-25/ch13_final_effect_restoration_enforcement/coverage.json) |
+| [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](../../core_13.000_final_effect_restoration_enforcement.md) | partial · pin changed | 228/589 | [coverage](2026-12-25/ch13_final_effect_restoration_enforcement/coverage.json) |
 | [SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | partial · pin changed | 19/95 | [coverage](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/coverage.json) |
 
 </details>
