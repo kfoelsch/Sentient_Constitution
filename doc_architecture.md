@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2672:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2672_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2672_ARCHIVED_2026-12-27.md) (base commit `fb7daabe`). Entries retain their original wording.
-
-**Two thousand six hundred and seventy-third move (Harassment and bullying named in education harm, custodian, asked in session, 2026-12-26, changes meaning).** Subcore 7-F §4.6.3 now says that abuse, *including harassment and bullying*, is never treated as a normal part of learning, whatever it is called, and links the definition. §4.6.1 now counts harassment beside bullying, so that the two lists match. Committed.
+**Historical moves 2626–2673:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2673_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2673_ARCHIVED_2026-12-27.md) (base commit `34bea5a45e`). Entries retain their original wording.
 
 **Two thousand six hundred and seventy-fourth move (Custodian sign-off renewed for Subcore 7-F, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off again on `subcore_07.060_public_safety_office.md`. The renewed sign-off covers the whole file as of move 2673. Recorded in `tools/architecture/custodian_signoff.json` and the subcore consistency tracker. Committed.
 
@@ -1873,5 +1871,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and twenty-first move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 and 8.1–8.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
 
 **Two thousand seven hundred and twenty-second move (Restraint Record created: Def.C-I45 and Subcore 4-G section 11.4, custodian, asked in session, 2026-12-27, changes meaning).** New Chapter Three entry [Def.C-I45 Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record), registered in its contents table, the Chapter Three compass, and the measurement seeds. Subcore 4-G section 11.4 is now 11.4.1 *Interim Channels*, 11.4.2 *Restraint Records*, and 11.4.3 *Until the Forum Is Ready*. New: each complaint has its own Restraint Record, whoever the plan names to receive complaints opens it on arrival, it also names the restraint duty and enforceability scope, and it is not a violation finding or a Standing Record. Kept: date, subject, interim steps, outcome, the ledger count, no closing for lack of a forum, and referral once a forum is ready. The referral pointer moved from Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) to Chapter Fifteen section 5.1 *Intakes*, where forum cases start. Committed.
+
+**Two thousand seven hundred and twenty-third move (Draft Subcore 8-A Class A–C tests, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.2, 5 and 5.1–5.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
 
 **Next file:** [README.md](README.md)
