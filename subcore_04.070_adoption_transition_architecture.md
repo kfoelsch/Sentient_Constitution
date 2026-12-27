@@ -123,39 +123,60 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 
 *In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopter actually has, checks progress through verified gates, uses lawful off-ramps if a gate stalls, and ends when the Adoption Charter takes over.*
 
+The arrows show what each push depends on. They do not mean that one push finishes before the next begins: all five run in parallel. Circle A marks where the off-ramp returns to Push 1.
+
 ```mermaid
 flowchart TB
-    Start["Day 1 · Adopting Document Takes Effect<br/>Restraint duties bind · Adoption Transition Record opens · Starting measures taken"]
+    A2((A))
+    Start(["Day 1: the adopting document takes effect<br/><br/>Restraint duties bind, the Adoption Transition Record opens, and starting measures are taken"])
+    S0["&nbsp;"]
 
-    subgraph Parallel["Five Core Transition Pushes (gate-driven, ledger-verified)"]
-        direction LR
-        P1["1 · Map Legacy Landscape<br/>Inventory existing institutions, systems,<br/>power centers, gaps & external interfaces"]
-        P2["2 · Map & Bridge Qualifications<br/>Map legacy credentials to constitutional roles,<br/>provisional clearances, bridging & non-legacy routes"]
-        P3["3 · Build Public Institutions<br/>Stand up enabling Chapter Seven offices,<br/>forums, oversight, audit & remedy"]
-        P4["4 · Transition Legacy Entities<br/>Re-charter & migrate existing institutions<br/>and systems in priority order (no gap year)<br/>+ Asset Remediation for unfixable assets"]
-        P5["5 · Born-Compliant New Entities<br/>Align all new institutions, systems,<br/>and material expansions from Day 1"]
-    end
+    P1["§4 Push 1: Map the Legacy Landscape<br/><br/>Inventory existing institutions, systems, power centers, gaps, and external interfaces"]
+    P2["§5 Push 2: Map and Bridge Qualifications<br/><br/>Map legacy credentials to constitutional roles, with provisional clearances, bridging, and non-legacy routes"]
+    S1["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    P3["§6 Push 3: Build Public Institutions<br/><br/>Stand up enabling Chapter Seven offices, forums, oversight, audit, and remedy"]
+    P5["§8 Push 5: Align New Institutions and Systems<br/><br/>Align all new institutions, systems, and material expansions from Day 1"]
+    P4["§7 Push 4: Transition Legacy Institutions and Systems<br/><br/>Re-charter and migrate them in priority order (no gap year), with Asset Remediation for unfixable assets"]
 
-    Culture["Cross-Cutting · Capability, Training & Civic Readiness<br/>Steward training · public literacy · working challenge & reporting habits"]
-    Gate{"Verified Gate &<br/>Enforcement-Readiness Check"}
-    Offramp["Off-Ramp / Re-Baseline (Art. XXXIII-F)<br/>Fix broken verification · adjust dates/owners<br/>(never lower floor or starting measure)"]
-    End["Steady State · Publish Adoption Charter<br/>Interim powers sunset · Adoption Transition Record archived"]
+    Culture["§9 Capability, Workforce, and Civic Readiness<br/><br/>Steward training, public literacy, and working challenge and reporting habits"]
+    Gate{"§10 Verified gate and enforcement-readiness check"}
+    Offramp["Article XXXIII-F: Off-Ramp or Re-Baseline<br/><br/>Fix broken verification; adjust dates or owners (never lower the floor or change the starting measure)"]
+    End(["Steady state: publish the Adoption Charter<br/><br/>Interim powers sunset, and the Adoption Transition Record is archived"])
+    A1((A))
 
+    A2 --> P1
     Start --> P1
     Start --> P2
-    Start --> P3
     Start --> P5
+    S0 ~~~ S1
     P1 --> P3
-    P1 --> P4
     P2 --> P3
-    P2 --> P4
     P2 --> P5
+    S1 ~~~ P5
+    S1 ~~~ P5
+    S1 ~~~ P5
     P3 --> P4
-    P3 & P4 & P5 --> Culture
+    P4 --> Culture
+    P5 --> Culture
     Culture --> Gate
+    Gate -- "Stalled or failed" --> Offramp
     Gate -- "Criteria met" --> End
-    Gate -- "Stalled / failed" --> Offramp
-    Offramp --> P1
+    Offramp --> A1
+
+    style Start fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style P1 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P2 fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style P3 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P4 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style P5 fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style Culture fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style Gate fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style Offramp fill:#1e293b,stroke:#9333ea,color:#ffffff
+    style End fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style A2 fill:#1e293b,stroke:#64748b,color:#ffffff
+    style S0 fill:none,stroke:none,color:#111111
+    style S1 fill:none,stroke:none,color:#111111
 ```
 
 **Scaling across adopter types:** The five pushes are not a one-size-fits-all sequence; their weight scales to the adopter's starting reality:
