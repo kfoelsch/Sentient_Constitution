@@ -542,7 +542,7 @@ These two provisions replace the go-live timing in Subcore 8-F §5.1 When the Pa
 
 *In plain terms: an Institutional Certification Record has to say where to push back. There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalation. Where waiting would do harm, a challenger can go straight to a forum.*
 
-An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)—routes into Chapter Fifteen's forums under its [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) and authority rules, ordered by [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). In short:
+An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)—routes into Chapter Fifteen (*Standards, Routing, and Forum Cases*) forums under its [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) and authority rules, ordered by [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). In short:
 
 - **Published record challenge path** — the default entry point for routine disputes over the Institutional Certification Record:
   - the Institutional Certification Record names the contest seat ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)) outside the Institution's control line, who receives the challenge, how to file it, and that windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt;
@@ -579,7 +579,7 @@ Two points are specific to an Institution:
 
 <br>
 
-*In plain terms: an institution's certification outcome is evidence about that institution's alignment. It neither creates nor changes a Standing Record; only verified facts accepted under Chapter Ten's input rules can enter standing assessment.*
+*In plain terms: an institution's certification outcome is evidence about that institution's alignment. It neither creates nor changes a Standing Record; only verified facts accepted under Chapter Ten (*Standing Assessment*) input rules can enter standing assessment.*
 
 This section is **Phase VI, Operate** for an Institution. It is the standing bridge. [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) applies to an Institutional Certification Record, with the Institution as the actor to whom facts are attributed. This section keeps what is specific to an Institution and summarizes the rest.
 
@@ -609,7 +609,7 @@ This bridge covers only what the Institutional Certification Record can pass on.
 
 #### 6.3 Verified-Input Gate
 
-An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct; the meaning and handling of data it handles under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md); disclosure and auditability; forum review; Subcores 3-A to 3-C; and whichever Chapter Fifteen process applies:
+An Institutional Certification Record may feed Chapter Ten (*Standing Assessment*) standing only when it is bounded, traceable, contestable (through the challenge paths in [§5 Challenging a Certification](#5-challenging-a-certification)), and verified through whole-institution class evaluation and each domain evaluation whose trigger is met by the Institution's own conduct, the meaning and handling of data it handles under [Subcore 8-B System Alignment Certification — Evaluation](subcore_08.020_system_alignment_certification_evaluation.md), disclosure and auditability, forum review, Subcores 3-A to 3-C, and whichever Chapter Fifteen (*Standards, Routing, and Forum Cases*) process applies:
 
 - Apply [Subcore 9-B §§3–4](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) to classify and evaluate the Institution as a whole. Separately, [Subcore 8-B §4.4](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation) tests the data it handles and how those data are treated;
 - Include each [Subcore 9-B §5 or §6 evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) whose stated trigger applies to the Institution's conduct;

@@ -247,10 +247,6 @@
       "snippet": "Within that limited binding effect, [§5.1](#51-internal-hierarchy-for-adopters) (*Internal Hierarchy for Adopters*), [§5.2](#52-stricter-external-protections) ("
     },
     {
-      "key": "corpus_forum.md::b99caffbad2d",
-      "snippet": "- [Chapter Four](core_04.030_rights_part_d.md) hearing-facing Rights Floor themes — especially [Article XVII-A](core_04.030_rights_part_d.md#article-xvii-a-reli"
-    },
-    {
       "key": "corpus_forum.md::c9bd717e256c",
       "snippet": "- Section families **CF-0.410** (*Scope, authority, and boundary rules*) and **CF-15.405** (*Forum formation, forum-structure mapping, and chamber structure*)–*"
     },
@@ -659,10 +655,6 @@
       "snippet": "Cross-institution procedural terms are in **CJS-23.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) and **CJS-3.125 §13** (*pr"
     },
     {
-      "key": "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::4edb2f42a85a",
-      "snippet": "External-order interactions must remain consistent with constitutional change and supremacy rules in [Chapter Twenty](../core_20.000_non_regression.md), [Chapte"
-    },
-    {
       "key": "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::91da99962e06",
       "snippet": "Shared coordination minimums live in **CJS-3.110 §6** (*integrity assurance and resilience operations*); forum routing and transfer detail lives in **CF-15.415*"
     },
@@ -697,10 +689,6 @@
     {
       "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::bc5122aa5d45",
       "snippet": "Three shared rulebooks govern what gets stricter for higher-impact systems — apply them locally, do not reinvent them: **CJS-23.110 §4** (*Class-Scaled Seat Sta"
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::c2e41e346c63",
-      "snippet": "Granted [Chapter Eleven §3.2 Competency Bars and Clearances](../core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) clearance cannot ope"
     },
     {
       "key": "corpus_joint_structure.md::1460345c8713",
@@ -1031,20 +1019,12 @@
       "snippet": "- **CJS-3.125 §11** (*distributed and proportional authority terms*), **CJS-3.110 §2** (*reflexive transparency and accountability terms*), and **CJS-3.125 §13*"
     },
     {
-      "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::37c39c8d81de",
-      "snippet": "Detection, containment, safe-failure preference, non-masking, Rights-Floor continuity, autonomy scaling, and root-cause closure remain governed by Sentient Cons"
-    },
-    {
       "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::7c0937788fd2",
       "snippet": "- **CJS-3.130 §19** (*graceful degradation and failure-mode integrity terms*), **CJS-3.130 §20** (*reversibility and containment terms*), and **CJS-3.130 §18** "
     },
     {
       "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::b948feda22b6",
       "snippet": "Targets must be auditable and periodically reviewed, and must scale with the **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Class"
-    },
-    {
-      "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::e11ce5a3ac29",
-      "snippet": "Where this section is silent, **CS-4.345** (*System lifecycle*) **§9** (*Self-Healing and Recovery-Path Integrity*), [Chapter Two §10 Resilience and Self-Healin"
     },
     {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::065ffa0638e7",
@@ -1239,10 +1219,6 @@
       "snippet": "*In plain terms: [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-application-by-system-class) through [§6 Illust"
     },
     {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::80cfb19dfef2",
-      "snippet": "A **Class C** scheduling platform must not keep a token accessibility paragraph while shift, booking, or vendor UI materially excludes participants; when coordi"
-    },
-    {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::89dacbe00553",
       "snippet": "*In plain terms: [§4 Illustrative Whole-System Application by System Class](#cs-8320-4-illustrative-whole-system-application-by-system-class) through [§10 Illus"
     },
@@ -1419,18 +1395,6 @@
       "snippet": "- **Data types:** Logs, measurements, and monitoring information are [**Type I**](../subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-persona"
     },
     {
-      "key": "definitions/reopening_and_review.md::a3e39154d45b",
-      "snippet": "- The operative rules and safeguards are stated in [Article XXXIII-G](../core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-volunt"
-    },
-    {
-      "key": "definitions/reopening_and_review.md::df2f3d333779",
-      "snippet": "- The System Certification Record entry is stated in [Subcore 8-E §3.8 Outcome and Reliance Limits](../subcore_08.050_system_certification_record_contents.md#38"
-    },
-    {
-      "key": "definitions/reopening_and_review.md::e73ab2ca8a2e",
-      "snippet": "- What counts, the notice, and the blockers to clearing it are stated in [Subcore 9-F §4.2.1 What Counts as New Material Authority](../subcore_09.060_institutio"
-    },
-    {
       "key": "definitions/sentience_and_personhood.md::7024a36559b4",
       "snippet": "- **Primary failure:** Denial of equal standing or degradation of dignity where **Articles VI-A** (*Dignity and Equal Moral Standing*), **I-B** (*Ecological Foo"
     },
@@ -1461,10 +1425,6 @@
     {
       "key": "definitions/system_certification.md::9b6062394676",
       "snippet": "It must incorporate the [System Classification Record](system_certification.md#defc-s83-system-classification-record) required under CS-8.305 (*System classific"
-    },
-    {
-      "key": "definitions/systems_institutions_charters.md::4ac824e666e0",
-      "snippet": "Adopt, amend, and supervise mechanics route to [CI-6.205](../corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-de"
     },
     {
       "key": "subcore_03.020_definition_integrity.md::106f34b4e8e6",
@@ -1565,10 +1525,6 @@
     {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::ccc19719c94b",
       "snippet": "Each family's role is bounded as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.m"
-    },
-    {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::b5545bf8dffb",
-      "snippet": "Full forum definitions and routing detail stay in [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [CF-15.405](corp"
     },
     {
       "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::f60399f352ef",
@@ -1703,20 +1659,12 @@
       "snippet": "Dissent or peaceful protest — including [protected nonviolent civil disobedience](core_04.020_rights_part_c.md#xi-d-nonviolent-civil-disobedience) — under **Art"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::a0d2f6b3786d",
-      "snippet": "Forum families under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the "
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::a5682ad5911c",
       "snippet": "It stays outside the intake triage body (**CF-15.415 §4** (*Intake Triage Body*)), the registrars ([§9.1 Institutional and Local Registrars](#91-institutional-a"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::acf79aeb13c6",
       "snippet": "- **Unavailable:** If the Backup Record Authority cannot be reached or is in capacity failure under **CF-15.415 §6** (*Capacity-Failure Routing*), the Standing "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::c1b1813e4c9a",
-      "snippet": "- **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a required seat unnamed, [§7.7 When a System Ch"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::cc74fe2fc2d1",

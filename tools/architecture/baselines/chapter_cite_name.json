@@ -435,18 +435,6 @@
       "snippet": "Chapters Twenty | - [Chapters Twenty through Twenty-Two](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amend"
     },
     {
-      "key": "corpus_forum.md::16bfd6fb64a1",
-      "snippet": "Chapters Eight | - [The certification and standing tracks](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): Chapte"
-    },
-    {
-      "key": "corpus_forum.md::608fcc8e4816",
-      "snippet": "Chapter Four | - [Chapter Four](core_04.030_rights_part_d.md) hearing-facing Rights Floor themes — especially [Article XVII-A](core_04."
-    },
-    {
-      "key": "corpus_forum.md::8bbe80223c32",
-      "snippet": "Chapters Ten | - [The certification and standing tracks](core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): Chapte"
-    },
-    {
       "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::376660ec99de",
       "snippet": "Chapter Fifteen | - which forum family decides which primary question, and why — that remains in Chapter Fifteen;"
     },
@@ -495,60 +483,12 @@
       "snippet": "Chapter Two | - **Chapter Two** (*Truth*, epistemic disclosure constraints); [**Article XIX-A**](../core_04.030_rights_part_d.md#artic"
     },
     {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::20457bc47ef3",
-      "snippet": "Chapter Five | - **CI-6.205 §6.1** (*Owner boundary*) — what Chapter Five holds and what this section adds."
-    },
-    {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::e3d091092e31",
-      "snippet": "Chapter Five | - **What Chapter Five holds:** The constitutional requirement — which systems must publish a System Charter and which in"
-    },
-    {
-      "key": "corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md::e3d091092e31#2",
-      "snippet": "Chapter Five | - **What Chapter Five holds:** The constitutional requirement — which systems must publish a System Charter and which in"
-    },
-    {
       "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::2675d18319c7",
       "snippet": "Chapter Three | Apply **CJS-3.110 §6** (*Oversight: Integrity Assurance and Resilience Operations*) **Control-failure declaration chain*"
     },
     {
       "key": "corpus_institutions/ci_12.210_institutional_failure_dissolution.md::ef0ee8a29465",
       "snippet": "Chapter Fifteen | - a duty to **open or join** dissolution review or alignment-supervision review within the **intake target** of the matc"
-    },
-    {
-      "key": "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::ac29291b5621",
-      "snippet": "Chapter Twenty-Two | External-order interactions must remain consistent with constitutional change and supremacy rules in [Chapter Twenty](.."
-    },
-    {
-      "key": "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::e0aaa69b93c9",
-      "snippet": "Chapter Twenty | External-order interactions must remain consistent with constitutional change and supremacy rules in [Chapter Twenty](.."
-    },
-    {
-      "key": "corpus_institutions/ci_15.210_cross_institution_coordination_escalation.md::e745a506daa5",
-      "snippet": "Chapter Twenty-One | External-order interactions must remain consistent with constitutional change and supremacy rules in [Chapter Twenty](.."
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::0b8c4bd1a9ec",
-      "snippet": "Chapter Twelve | Role maps must record applicable Chapter Eleven competency-clearance results and Chapter Twelve standing-lock status. Gr"
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::0b8c4bd1a9ec#2",
-      "snippet": "Chapter Twelve | Role maps must record applicable Chapter Eleven competency-clearance results and Chapter Twelve standing-lock status. Gr"
-    },
-    {
-      "key": "corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md::e4a1d1312b41",
-      "snippet": "Chapter Eleven | Role maps must record applicable Chapter Eleven competency-clearance results and Chapter Twelve standing-lock status. Gr"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::065dab289303",
-      "snippet": "Chapter Three | | **CJS-R24** | Materiality tiers, tier windows, intake targets, and outer bounds | [**CF-15.445**](../corpus_forum/cf_1"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::7fefd78b5f86",
-      "snippet": "Chapter Three | | **CJS-R19** | integrity assurance and resilience operations | **CJS-3.110 §6** (*Oversight: Integrity Assurance and Re"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::bd2d205da473",
-      "snippet": "Chapter Fifteen | | **CJS-R16** | Cross-institution coordination, deadlock, and escalation | [**CI-15.210**](../corpus_institutions/ci_15."
     },
     {
       "key": "corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md::5617083b5cdb",
@@ -663,18 +603,6 @@
       "snippet": "Chapter Three | Apply **Article XVIII-A** (*Auditability and Observable Evidence*), **Article XXVIII-A** (*Standing Distinction*), **Art"
     },
     {
-      "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::0c453484747b",
-      "snippet": "Chapter Four | Detection, containment, safe-failure preference, non-masking, Rights-Floor continuity, autonomy scaling, and root-cause "
-    },
-    {
-      "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::0fa3baea99d0",
-      "snippet": "Chapter Three | Detection, containment, safe-failure preference, non-masking, Rights-Floor continuity, autonomy scaling, and root-cause "
-    },
-    {
-      "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::6895011a0884",
-      "snippet": "Chapter Three | Where this section is silent, **CS-4.345** (*System lifecycle*) **§9** (*Self-Healing and Recovery-Path Integrity*), [Ch"
-    },
-    {
       "key": "corpus_systems/cs_04.340_system_requirements.md::96c456d251dc",
       "snippet": "Chapters Eight | - Standing Records, forum dockets, collective choice, and remedy offices — those remain in Chapters Eight through Ninete"
     },
@@ -691,18 +619,6 @@
       "snippet": "Chapters Eight | Where this file is silent, the governing sources are **Chapters Eight and Nine** with Subcores 8-A to 8-F and 9-A to 9-F"
     },
     {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::4608668d3da6",
-      "snippet": "Chapter Eleven | **Reading across the Institutions.** The same Chapter Eleven text applies to each. What changes is the depth and the rou"
-    },
-    {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::73baa3286d66",
-      "snippet": "Chapters Eleven | *In plain terms: three invented Institutions, each shown at one point in the process in Chapters Eleven through Thirteen"
-    },
-    {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::93b0d2eaea6c",
-      "snippet": "Chapter Three | **Reading across system classes.** The same **Article VI-D** (*Accessibility*) and Chapter Three accessibility disciplin"
-    },
-    {
       "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::1538fe937adc",
       "snippet": "Chapter Nineteen | - Keep clear roles, backup authority, and communications that preserve epistemic integrity and auditability. They must n"
     },
@@ -715,64 +631,12 @@
       "snippet": "Chapter Fourteen | - Subcore 10-D impact slots or Chapter Fourteen designation (\"final slot 8 / slot 9\" predicates);"
     },
     {
-      "key": "definitions/forums_and_routing.md::0316e1eb285a",
-      "snippet": "Chapter Fifteen | **Primary assessment:** Apply Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) and Chapter Fifteen (*Stan"
-    },
-    {
-      "key": "definitions/forums_and_routing.md::5fd89b6dd30f",
-      "snippet": "Chapter Fifteen | - A case must go to the forum family that Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns based on what "
-    },
-    {
-      "key": "definitions/forums_and_routing.md::868dbd9f3bff",
-      "snippet": "Chapter Fifteen | - A forum may hear and decide only the matters Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns it, and o"
-    },
-    {
-      "key": "definitions/forums_and_routing.md::fa5273afa51a",
-      "snippet": "Chapter Fifteen | **Primary assessment:** Verify the necessary-party and mandate conditions under Chapter Fifteen §4 (*Default Venue and P"
-    },
-    {
-      "key": "definitions/governance_architecture.md::530ab93ff5ae",
-      "snippet": "Chapters Eight | - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-t"
-    },
-    {
-      "key": "definitions/governance_architecture.md::d79c189f4cb9",
-      "snippet": "Chapters Eight | - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-record"
-    },
-    {
-      "key": "definitions/governance_architecture.md::de2a1ec9d503",
-      "snippet": "Chapter Fifteen | - **Covers:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV]("
-    },
-    {
       "key": "definitions/institutional_certification.md::e4d603d70535",
       "snippet": "Chapter Three | - The institutional evaluation, recording, and reevaluation requirements are stated in [Subcore 9-B §4 Whole-Institution"
     },
     {
       "key": "definitions/living_conditions_and_belonging.md::c15c41478b58",
       "snippet": "Chapter Twenty | - **Secondary failure:** adopter narrowing below the adopter's own prior recognition floor ([Chapter Twenty non-regressi"
-    },
-    {
-      "key": "definitions/reopening_and_review.md::6d7e889d5c90",
-      "snippet": "Chapter Three | - What counts, the notice, and the blockers to clearing it are stated in [Subcore 9-F §4.2.1 What Counts as New Material"
-    },
-    {
-      "key": "definitions/reopening_and_review.md::bb3a1f610cb3",
-      "snippet": "Chapter Three | - The System Certification Record entry is stated in [Subcore 8-E §3.8 Outcome and Reliance Limits](../subcore_08.050_sy"
-    },
-    {
-      "key": "definitions/reopening_and_review.md::c9ee0171839f",
-      "snippet": "Chapter Three | - The operative rules and safeguards are stated in [Article XXXIII-G](../core_04.060_rights_part_g.md#article-xxxiii-g-n"
-    },
-    {
-      "key": "definitions/systems_institutions_charters.md::0e98ba24cf97",
-      "snippet": "Chapter Twenty-Three | Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that Sys"
-    },
-    {
-      "key": "definitions/systems_institutions_charters.md::49322bc846ee",
-      "snippet": "Chapter Eight | - **Covers:** The party that operates, stewards, or materially controls a [System](systems_institutions_charters.md#defc"
-    },
-    {
-      "key": "definitions/systems_institutions_charters.md::5eb68268e241",
-      "snippet": "Chapter Five | Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that Sys"
     },
     {
       "key": "subcore_03.010_definition_structure.md::5cba7b4f4f05",
@@ -827,30 +691,6 @@
       "snippet": "Chapter Nine | > Three invented Institutions, walked through Chapter Nine's process, are in [CS-8.320 §12 Illustrative Institution Walk"
     },
     {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::5a10a5534a31",
-      "snippet": "Chapter Six | This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](cor"
-    },
-    {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::5a10a5534a31#2",
-      "snippet": "Chapter Six | This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](cor"
-    },
-    {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::5a10a5534a31#3",
-      "snippet": "Chapter Six | This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](cor"
-    },
-    {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::2241f7b53646",
-      "snippet": "Chapter Fifteen | This section gives each forum family its **component role** in system alignment certification. That covers every pass of"
-    },
-    {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::31fef3046715",
-      "snippet": "Chapters Eight | > - **Constitutional owner (joint with Chapters Eight and Ten):** forum-supervised **system alignment certification and "
-    },
-    {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::a8f246dbe5d0",
-      "snippet": "Chapter Fifteen | When the challenge is about the lead forum's own bias, capture, conflict, or process abuse, Chapter Fifteen's backup rou"
-    },
-    {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::9dc2d50e4a23",
       "snippet": "Chapters Eleven | *In plain terms: certification can inform standing, but it does not decide standing. A System Certification Record may p"
     },
@@ -861,34 +701,6 @@
     {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::1a48f5462f04",
       "snippet": "Chapters Eight | > - **Constitutional owner (joint with Chapters Eight and Nine):** forum-supervised alignment certification and related "
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::7ba9756fd1c0",
-      "snippet": "Chapter Ten | An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (thr"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::b7c768168a74",
-      "snippet": "Chapter Ten | *In plain terms: an institution's certification outcome is evidence about that institution's alignment. It neither creat"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::e74a8aa76585",
-      "snippet": "Chapter Fifteen | An Institutional Certification Record may feed Chapter Ten standing only when it is bounded, traceable, contestable (thr"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::f5fc95591c75",
-      "snippet": "Chapter Fifteen | An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subc"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::469b033ee7d5",
-      "snippet": "Chapter Fifteen | Forum families under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) **supervi"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::52615c73d2fa",
-      "snippet": "Chapter Twenty-One | - **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Record but leaves a requi"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::b9fe63130f61",
-      "snippet": "Chapters Eight | - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) "
     },
     {
       "key": "subcore_10.040_standing_measurement.md::012ac08e0428",

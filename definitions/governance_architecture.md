@@ -190,7 +190,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - [Chapter One §7 System and Institutional Charters, Functional Independence, and Separation of Duties](../core_01.000_constitutional_map.md#7-system-and-institutional-charters-functional-independence-and-separation-of-duties);
   - [Chapter Two §17.3 Separation of Duties](../core_02.050_governance_incentive_application.md#173-separation-of-duties) (2.050 §17.3);
   - [Chapter Six §1 Purpose, Role, and Scope](../core_06.000_functional_independence_separation_of_duties.md#1-purpose-role-and-scope) (6.000 §1) (*application list*) through
-  - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight through Nineteen process-specific acts; and
+  - [§10 Relationship to Later Processes](../core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes); Chapters Eight (*System Alignment, Certification, and Evaluation*) through Nineteen (*Governance*) process-specific acts; and
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Read with:
@@ -247,7 +247,7 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - Downstream:
   - [Chapter Six §3 Four-Seat Constitutional Requirement](../core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) (6.000 §3) and
   - [§5 Wrong-Seat Routing](../core_06.000_functional_independence_separation_of_duties.md#5-wrong-seat-routing) and
-  - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight through Nineteen process-specific records;
+  - [§9 Act Records and Attributable Handoffs](../core_06.000_functional_independence_separation_of_duties.md#9-act-records-and-attributable-handoffs) (*universal minimum contents and routing requirements*); Chapters Eight (*System Alignment, Certification, and Evaluation*) through Nineteen (*Governance*) process-specific records;
   - [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](../subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries); and
   - [`materially_binding_act_record.schema.json`](../implementation/schemas/materially_binding_act_record.schema.json) (*base machine-checkable form; process support, not a second definition*).
 - Cluster component: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
@@ -630,7 +630,10 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers: every forum family under **Chapter Fifteen**; every **Stakeholder System Participation** body; and the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies. Its members, panelists, officers, and staff are bound as that body's members, panelists, officers, and staff.
+    - **Covers:** A body that exercises decision, adjudicative, or interpretive authority over others and that [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) covers, together with its members, panelists, officers, and staff:
+      - every forum family under **Chapter Fifteen** (*Standards, Routing, and Forum Cases*);
+      - every **Stakeholder System Participation** body; and
+      - the **appointing authorities** and **adopting institutions** that design, seat, rotate, and remove the members of those bodies.
     - **Rule:** Apply [Article XV](../core_04.020_rights_part_c.md#article-xv-non-capture-and-integrity-of-office) (*Non-Capture and Integrity of Office*) to bodies exercising the covered decision, adjudicative, or interpretive authority.
     - **Not a defense:** A public office outside such a body remains subject to the applicable separate duties.
   - **Out of scope:** A sentient who holds a public office or enforcement power outside a covered body is reached by [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) and Chapter Two (*Values and Principles*), not by this term.

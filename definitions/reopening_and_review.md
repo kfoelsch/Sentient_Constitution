@@ -63,7 +63,9 @@ This file is the constitutional owner of definitions on **reopening and review**
     - any deprivation or restriction whose primary effect exceeds Asset Remediation, restitution, preservation, or forward protection, which triggers **Article XXIX-B** (*Restriction Floors*); and
     - pretextual, retaliatory, discriminatory, or unreviewed seizure of property.
   - **Depends on:** [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition).
-  - The operative rules and safeguards are stated in [Article XXXIII-G](../core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) and implemented in **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*); this entry gives the Chapter Three meaning only and creates no new duty.
+  - This entry gives the Chapter Three (*Foundational Definitions*) meaning only and creates no new duty. Operative rules and safeguards are stated in:
+    - [Article XXXIII-G](../core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
+    - **CI-4.275 §1** (*non-compliant property, seizure, voluntary incentives*) through **CI-4.275 §3** (*operative Adoption Transition-scoped remediation requirements*).
 <a id="asset-remediation-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -220,7 +222,9 @@ This file is the constitutional owner of definitions on **reopening and review**
     - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter)
     - [Institutional Certification Record](institutional_certification.md#defc-i22-institutional-certification-record)
     - [Domain-Specific Materiality](materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
-  - What counts, the notice, and the blockers to clearing it are stated in [Subcore 9-F §4.2.1 What Counts as New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) and [Subcore 9-F §4.2.2 Recertification for New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority); the wait is stated in **Article XIII-C** (*Recertification for New Material Authority*); this entry is the Chapter Three meaning only.
+  - This entry is the Chapter Three (*Foundational Definitions*) meaning only. Operative rules are stated in:
+    - [Subcore 9-F §4.2.1 What Counts as New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#421-what-counts-as-new-material-authority) and [Subcore 9-F §4.2.2 Recertification for New Material Authority](../subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) (what counts, notice, and blockers); and
+    - **Article XIII-C** (*Recertification for New Material Authority*) (the wait).
 <a id="new-material-authority-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -270,7 +274,10 @@ This file is the constitutional owner of definitions on **reopening and review**
     - [Provisional Certification](system_certification.md#defc-i35-provisional-certification)
     - [System Certification Record](system_certification.md#defc-s82-system-certification-record)
     - [Certification Condition](system_certification.md#defc-i6-certification-condition)
-  - The System Certification Record entry is stated in [Subcore 8-E §3.8 Outcome and Reliance Limits](../subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits), the limits during a contest in [Subcore 8-D §3.3 Contestability Chain](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain), and the bar on go-live in [Subcore 8-D §4.1 Go-Live Gate](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate); this entry is the Chapter Three meaning only.
+  - This entry is the Chapter Three (*Foundational Definitions*) meaning only. Operative rules are stated in:
+    - [Subcore 8-E §3.8 Outcome and Reliance Limits](../subcore_08.050_system_certification_record_contents.md#38-outcome-and-reliance-limits) (System Certification Record entry);
+    - [Subcore 8-D §3.3 Contestability Chain](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) (limits during a contest); and
+    - [Subcore 8-D §4.1 Go-Live Gate](../subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate) (bar on go-live).
 <a id="reliance-limits-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

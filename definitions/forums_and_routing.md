@@ -388,7 +388,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Apply Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) and Chapter Fifteen (*Standards, Routing, and Forum Cases*) enforcement hooks together with Chapter Fifteen's primary-stakes tests. Preserve certification to **Constitutional** forums when validity or structural remedy merges under Chapter Sixteen §4 (*Escalation and Questions for Ruling*).
+    **Primary assessment:** Apply Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) and Chapter Fifteen (*Standards, Routing, and Forum Cases*) enforcement hooks together with the primary-stakes tests of Chapter Fifteen (*Standards, Routing, and Forum Cases*). Preserve certification to **Constitutional** forums when validity or structural remedy merges under Chapter Sixteen §4 (*Escalation and Questions for Ruling*).
 <a id="forum-family-environment-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to treat ecological merits as a purely private dispute when Chapter Fifteen §4 (*Default Venue and Primary Stakes*) makes the primary stake environmental, or to split restoration from preconditions analysis to defeat joint ecological-merits review.
@@ -421,7 +421,7 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) and [Timeliness measurement family](apex_timeliness_leg.md#measuring-timeliness) — *Do reward structures, market power, and answerability keep duties real?* / *Are disputes, corrections, and repairs resolved in time for the remedy to help?*
 
-    **Primary assessment:** Verify the necessary-party and mandate conditions under Chapter Fifteen §4 (*Default Venue and Primary Stakes*). Coordinate with **Integrity** lead defaults for Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) classification only when Chapter Fifteen's collision rules allow it.
+    **Primary assessment:** Verify the necessary-party and mandate conditions under Chapter Fifteen §4 (*Default Venue and Primary Stakes*). Coordinate with **Integrity** lead defaults for Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) classification only when the collision rules of Chapter Fifteen (*Standards, Routing, and Forum Cases*) allow it.
 <a id="forum-family-institutional-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to deny **Institutional** routing when the primary-stake row in Chapter Fifteen §4 (*Default Venue and Primary Stakes*) requires it. It is also non-compliant to use internal process labels to avoid independent merits review when material capture or conflict allegations require **Integrity** or backup routing under [Dispute sequencing](../core_15.000_forum.md#dispute-sequencing).
@@ -595,7 +595,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** For any matter, check that the forum can point to the Chapter Fifteen (*Standards, Routing, and Forum Cases*) assignment that gave it the matter: a default venue or primary-stakes route, a transfer or consolidation, a certification, or backup routing. Compare the scope of that assignment with what the forum actually decided or ordered, including interim relief and any question reserved to another owner.
 <a id="jurisdiction-c"></a>
 - **What must hold**
-  - A forum may hear and decide only the matters Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns it, and only to the extent of that assignment. Chapter Fifteen's independent backup review applies when a forum would otherwise judge its own authority.
+  - A forum may hear and decide only the matters Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns it, and only to the extent of that assignment. The independent backup review of Chapter Fifteen (*Standards, Routing, and Forum Cases*) applies when a forum would otherwise judge its own authority.
   - **Primary failure:** any of these conditions applies
     - a forum deciding or ordering beyond its assignment
     - claiming a matter by caption, party consent, funding incentive, or administrative convenience
@@ -674,7 +674,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Read the claim or defense as a whole to identify its primary stake. Include the requested relief, necessary parties, coercive safeguards, constitutional floor, practical effect, and any component question that Chapter Fifteen (*Standards, Routing, and Forum Cases*) requires to be referred, sent for ruling, stayed, or coordinated.
 <a id="primary-stakes-routing-c"></a>
 - **What must hold**
-  - A case must go to the forum family that Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns based on what is mainly at stake. Its caption, intake or specialty-panel label, funding incentives, or administrative convenience cannot send it elsewhere. Chapter Fifteen's rules for primary stakes, transfers, certifications, and independent backup review when a forum would otherwise judge its own authority still apply.
+  - A case must go to the forum family that Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns based on what is mainly at stake. Its caption, intake or specialty-panel label, funding incentives, or administrative convenience cannot send it elsewhere. The rules of Chapter Fifteen (*Standards, Routing, and Forum Cases*) for primary stakes, transfers, certifications, and independent backup review when a forum would otherwise judge its own authority still apply.
   - **Primary failure:** routing a case by caption, intake or specialty-panel label, funding incentive, administrative convenience, or any consideration other than the stakes-based assignment required by Chapter Fifteen (*Standards, Routing, and Forum Cases*); or bypassing required transfer, certification, or independent backup-review rules.
 
 ---
