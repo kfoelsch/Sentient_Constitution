@@ -685,4 +685,4 @@ SPC changes from move 1881, terminology, links and fluent review.
 
 Subcore 8-A system classification is fully drafted in [Subcore 8-A system classification](2026-12-27/ch08a_system_classification/README.md). All 34 headings have unreviewed drafts in all 19 languages.
 
-Subcore 7-F public safety office is partially drafted in [Subcore 7-F public safety office](2026-12-27/ch07f_public_safety_office/README.md). The subcore introduction and sections 2, 2.1–2.3, 3, 6.1, 7, 7.1, 9, 9.1, 9.3 and 10 have unreviewed drafts in all 19 languages. Section 1 has a partial draft. Other headings remain pending.
+Subcore 7-F public safety office is partially drafted in [Subcore 7-F public safety office](2026-12-27/ch07f_public_safety_office/README.md). The introduction and sections 2–3, 4, 4.1, 4.3, 4.4, 4.5, 4.6, 6.1, 7, 7.1, 9, 9.1, 9.2, 9.3, 10, 11, 11.2 and 11.6 have unreviewed drafts in all 19 languages. Section 1 has a partial draft. Other headings remain pending.

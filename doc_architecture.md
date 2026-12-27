@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2686:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2686_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2686_ARCHIVED_2026-12-27.md) (base commit `360721e8ac`). Entries retain their original wording.
-
-**Two thousand six hundred and eighty-seventh move (Draft Subcore 18-C, 18-D administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2626–2687:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2687_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2687_ARCHIVED_2026-12-27.md) (base commit `f44246b4b3`). Entries retain their original wording.
 
 **Two thousand six hundred and eighty-eighth move (Draft Subcore 18-E administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and thirty-fifth move (Extend Subcore 7-F translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 2.1, 6.1, 7, 7.1, 9, 9.1 and 9.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
 **Two thousand seven hundred and thirty-sixth move (Extend Subcore 7-F translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of the subcore introduction and selected passages of §1 in all 19 languages. Updated coverage hashes and the translation tracker. Section 1 remains partial. Other headings remain pending. Committed.
+
+**Two thousand seven hundred and thirty-seventh move (Extend Subcore 7-F administrative translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4, 4.1, 4.3, 4.4, 4.5, 4.6, 9.2, 11, 11.2 and 11.6 in all 19 languages. Updated coverage hashes and the translation tracker. Section 1 remains partial and other headings remain pending. Committed.
 
 **Next file:** [README.md](README.md)

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2686
+# Archived doc_architecture move history: moves 2626–2687
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -132,3 +132,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
   - **`subcore_cite_title` (347 → 0):** added canonical subcore H1 titles to 360 bare `[Subcore N-X](../…)` links across 85 files (`SUBCORE-CITE-02`).
   - **Touched-line ripple cleanup and bonus shrinkage:** resolved touched-line findings in `article-cite-gloss-audit` (1), `corpus-ref-name-audit` (1), `article-list-order-audit` (2), `ch10-duplication-audit` (2), `chapter-cite-name-audit` (**2563 → 2536**), `reference-density-audit` (**493 → 472**), `structure-density-audit` (**1738 → 1723**), and `section-split-audit` (split `core_21.000` §9 into §§9.1–9.2 and `subcore_07.160` §7 into §§7.1–7.2).
   - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
+**Two thousand six hundred and eighty-seventh move (Draft Subcore 18-C, 18-D administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
