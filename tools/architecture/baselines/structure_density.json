@@ -5755,14 +5755,6 @@
       "snippet": "overlong | 3. System Certification Record | - **Two kinds of versions:** the System Version is the one listed above. The System Certification Re"
     },
     {
-      "key": "subcore_09.010_institution_class_evaluation_items.md::7d8fbf8e70d4",
-      "snippet": "ungrouped | 5. Rights-Floor and Domain Triggers | - **Environment and durable products:**"
-    },
-    {
-      "key": "subcore_09.010_institution_class_evaluation_items.md::8b9513c503f9",
-      "snippet": "ungrouped | 4. The Eight Evaluation Items | 1. **Institutional Charter against practice:**"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::5abfb6c7b38d",
       "snippet": "overlong | 2.3 Window for the First Certification | - **A missed window:** An Institution that lets the window run out without a first pass, and is not "
     },
@@ -5775,10 +5767,6 @@
       "snippet": "ungrouped | 4. Whole-Institution Certification Evaluation | 1. **Institutional Charter against practice:** the Institutional Charter is tested against observed "
     },
     {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::c747c53af4a9",
-      "snippet": "overlong | 2.2 No Permission and No Gate on Forming or Running | - **Starting and operating:** An Institution forms, publishes its Institutional Charter, begins"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::c94d8a14ea25",
       "snippet": "overlong | 2.1 Who Is Certified | - **Reclassification for new material authority:** A Class P Institution that decides to take on new"
     },
@@ -5787,20 +5775,12 @@
       "snippet": "inline-list | 4. Whole-Institution Certification Evaluation | 7. **Office-holder standing and authenticity:** the formation check statement is tested against ob"
     },
     {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::e6d1f9e4b521",
-      "snippet": "overlong | 2.2 No Permission and No Gate on Forming or Running | - **Waiting for new material authority:** An Institution that decides to take on new material a"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::fd9de41cef05",
       "snippet": "overlong-prose | 6. Rights-Floor and Domain Evaluations | The protections covered are **Article I-B** (*Ecological Footprint and Transparency*), **Article II*"
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::8f9a7127dfa3",
       "snippet": "ungrouped | 6. Denial and Revocation Grounds and the One-System Rule | - **Grounds and process:** Subcore 8-D §4.4 Denial and Revocation supplies these, unchang"
-    },
-    {
-      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::a18313ea1497",
-      "snippet": "ungrouped | 4. Forum Roles and Sequence | - **Lead:** An **Integrity** forum leads each certification pass."
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::b7e8d3dc6d6f",
@@ -5839,50 +5819,6 @@
       "snippet": "overlong-prose | 3.3 Blockers to Clearing New Material Authority | The lead forum may decline to clear new material authority only for one of these blockers. Bl"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::2d62c33099b3",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Notice first:** The Institution gives the notice of the Institutional Charter amendment that [Ch"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::2eef0acfeb51",
-      "snippet": "overlong | 3.5 Readiness Before an Institution Begins Operations | - **Dissolution only by a forum, after a hearing:** The matter runs with the pre-order findin"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::45bac285e477",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Same Institutional Certification Record and same clocks:** The Institutional Certification Recor"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::4c0055c2c526",
-      "snippet": "overlong | 4. Reopening the Institution's Systems | - **A reopened review of each System:** The lead forum of each System's certification pass opens it "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::4c9566b96c26",
-      "snippet": "overlong | 3.5 Readiness Before an Institution Begins Operations | - **Silence never approves on a first miss:** If the forum misses its clock, the review goes "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::6520413365a1",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Automated where it can be:** The notice, the comparison of the new authority with the Institutio"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::a260ebfbf772",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **No Institutional Certification Record yet:** An Institution with no Institutional Certification "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::b280db40101e",
-      "snippet": "overlong | 4. Reopening the Institution's Systems | - **Once per determination:** Each determination reopens each System once. A cause finding or defect"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::bb4c3d84d2aa",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Classes A, B, and C:** A sentient reviewer in the lead forum confirms every clearance before it "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::c19c582c8afe",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Clears, does not refuse:** An automated screen may clear the new authority, either outright or w"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::dbe5ca4c9b0c",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **If it is not cleared:** The Institution does not exercise the authority and may apply again on t"
-    },
-    {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::e4bbb6eac8b5",
       "snippet": "overlong | 3.1 What Counts as New Material Authority | - a pilot or trial of any of the above that is itself material, judged under [Domain-Specific Materi"
     },
@@ -5895,20 +5831,12 @@
       "snippet": "overlong-prose | 2. Why the Procedure Is the Same for Every Adopter | New authority over others is where an Institution can do the most harm before anyone looks"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::fba1b1240eda",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Exceptional circumstances:** A sentient reviewer takes the matter instead, in any class when the"
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::205c3ae578a8",
       "snippet": "ungrouped | 4.2 Reopening Triggers | - **System, Institutional Charter, and portfolio triggers:**"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::2ffeb6330519",
       "snippet": "inline-list | 4.2.3 Blockers to Clearing New Material Authority | - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Insti"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::324651846f88",
-      "snippet": "ungrouped | 3.1 Minimum Record Contents | - **Who and what is certified:**"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::5a0cb88cb82e",
@@ -5943,16 +5871,8 @@
       "snippet": "overlong | 4.3.1 The Two Statuses | - **Provisional certification** is the status of an Institution's first certification, including a n"
     },
     {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::d184cde327ca",
-      "snippet": "overlong | 6.5 Violation Standing Record | - a material defect found under an evaluation that was required of the Institution's own conduct und"
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::e1a33b87a950",
       "snippet": "overlong-prose | 3. Institutional Certification Record | An **Institutional Certification Record** is bounded and reviewable, and is about one Institution, o"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::eb374f6e1cad",
-      "snippet": "overlong | 3.1 Minimum Record Contents | - **Data types and handling:** for data the Institution handles outside any System, the data types m"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::fea4efef92e7",

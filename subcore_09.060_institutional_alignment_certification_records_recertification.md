@@ -136,31 +136,56 @@ An **Institutional Certification Record** is bounded and reviewable, and is abou
 
 #### 3.1 Minimum Record Contents
 
-The Institutional Certification Record must identify, at minimum:
+The Institutional Certification Record must identify the identity, findings, review history, and outcome elements below.
 
-- **Who and what is certified:**
-  - **Institution identity, scope, and status:** the Institution, its governing authority, its Institutional Charter version (or the System Charter that serves as one), and its review status;
-  - **Prior Institutional Certification Record:** the completed Institutional Certification Record this certification pass follows, if any;
-  - **Institution classification:** the class under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), with reasons;
-  - **Portfolio and cited System records:** each System in the portfolio, its System Charter version, and the System Certification Record cited, with its version, status, expiry, and the regression-testing results it carries. A System with no System Certification Record in force is listed with the reason;
-- **Findings and seats:**
-  - **Data types and handling:** for data the Institution handles outside any System, the data types materially in scope and how each is handled under the most restrictive applicable classification, which stands in the Institutional Certification Record in place of a System Data Types Record. It is re-evaluated on the schedule of [Subcore 8-B §4.4.4 Scheduled data-type re-evaluation](subcore_08.020_system_alignment_certification_evaluation.md#444-scheduled-data-type-re-evaluation). Data handled inside a System is found once, in that System's record, and cited;
-  - **Institutional findings,** each with its evidence, on:
-    - the eight items in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation);
-    - the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) that apply to the Institution (systemic risk, and data types and handling); and
-    - any evaluation made under [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
-  - **Charter Role Map version in force** and the placement of each of the four seats for this certification pass, with the independent route;
-  - **Forum supervision and functional-independence record:** the lead forum and each component authority, and how the seats were kept apart;
-- **Challenge, review, and cause:**
-  - **Challenge paths:** the published record challenge path, its receiver, how to file, and its clocks, as [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) provides;
-  - **Concerns raised in review and decision;**
-  - **Review submissions log:** the log kept by the record seat holder under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the Institutional Certification Record;
-  - **Cause finding** for any misalignment, as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) states, including whether the cause lies in the Institution or in a System;
-- **Outcome and follow-up:**
-  - **Remediation readiness:** where misalignment was found, the findings and evidence required by [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents), stated for the Institution as [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) provides;
-  - **Outcome, status, and reliance limits** (in a one-System evaluation, a line for the System and a line for the Institution);
-  - **Systems notified:** each System notified under [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) and the date of the notice; and
-  - **Operating plan:** owners, clocks, monitoring and indicators, certification conditions, and verification criteria.
+<a id="311-who-and-what-is-certified"></a>
+
+##### 3.1.1 Who and What Is Certified
+
+The Institutional Certification Record must identify the Institution, its prior Institutional Certification Record, its class, and its System portfolio:
+
+- **Institution identity, scope, and status:** the Institution, its governing authority, its Institutional Charter version (or the System Charter that serves as one), and its review status;
+- **Prior Institutional Certification Record:** the completed Institutional Certification Record this certification pass follows, if any;
+- **Institution classification:** the class under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), with reasons; and
+- **Portfolio and cited System records:** each System in the portfolio, its System Charter version, and the System Certification Record cited, with its version, status, expiry, and the regression-testing results it carries. A System with no System Certification Record in force is listed with the reason.
+
+<a id="312-findings-and-seats"></a>
+
+##### 3.1.2 Findings and Seats
+
+The Institutional Certification Record must record non-System data handling, institutional findings, seat placements, and forum supervision:
+
+- **Data types and handling:**
+  - for data the Institution handles outside any System, the data types materially in scope and how each is handled under the most restrictive applicable classification, which stands in the Institutional Certification Record in place of a System Data Types Record;
+  - it is re-evaluated on the schedule of [Subcore 8-B §4.4.4 Scheduled data-type re-evaluation](subcore_08.020_system_alignment_certification_evaluation.md#444-scheduled-data-type-re-evaluation), while data handled inside a System is found once, in that System's record, and cited;
+- **Institutional findings,** each with its evidence, on:
+  - the eight items in [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation);
+  - the two further parts of [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) that apply to the Institution (systemic risk, and data types and handling); and
+  - any evaluation made under [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
+- **Charter Role Map version in force** and the placement of each of the four seats for this certification pass, with the independent route; and
+- **Forum supervision and functional-independence record:** the lead forum and each component authority, and how the seats were kept apart.
+
+<a id="313-challenge-review-and-cause"></a>
+
+##### 3.1.3 Challenge, Review, and Cause
+
+The Institutional Certification Record must include challenge paths, review concerns, submissions, and cause findings:
+
+- **Challenge paths:** the published record challenge path, its receiver, how to file, and its clocks, as [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) provides;
+- **Concerns raised in review and decision;**
+- **Review submissions log:** the log kept by the record seat holder under [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review), published with the Institutional Certification Record; and
+- **Cause finding** for any misalignment, as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) states, including whether the cause lies in the Institution or in a System.
+
+<a id="314-outcome-and-follow-up"></a>
+
+##### 3.1.4 Outcome and Follow-Up
+
+The Institutional Certification Record must state remediation readiness, the outcome, notified Systems, and the operating plan:
+
+- **Remediation readiness:** where misalignment was found, the findings and evidence required by [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents), stated for the Institution as [Subcore 9-D §4.4 Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation-for-an-institution) provides;
+- **Outcome, status, and reliance limits** (in a one-System evaluation, a line for the System and a line for the Institution);
+- **Systems notified:** each System notified under [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) and the date of the notice; and
+- **Operating plan:** owners, clocks, monitoring and indicators, certification conditions, and verification criteria.
 
 An Institutional Certification Record is incomplete if it omits the findings of any evaluation that applied, or any concern, objection, or dissent raised in review or in reaching the outcome, as [Subcore 8-F §3.1.10 Completeness](subcore_08.060_system_alignment_certification_records_recertification.md#3110-completeness) states.
 
@@ -601,20 +626,40 @@ On the terms of [Subcore 8-F §6.4 Contribution Standing Record](subcore_08.060_
 
 #### 6.5 Violation Standing Record
 
-When facts support adverse classification and attribution to the Institution, these Institutional Certification Record entries may supply verified input for a **violation Standing Record**:
+When facts support adverse classification and attribution to the Institution, these Institutional Certification Record entries may supply verified input for a **violation Standing Record**.
 
-- **Withdrawal, concealment, and failure:**
-  - withdrawal of certification;
-  - concealed misclassification;
-  - failed recertification;
-  - failed or missing regression testing of a cited System on recertification, where required and where [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications), rule 2, places the cause in the Institution;
-- **False evidence and broken conditions:**
-  - fraudulent certification evidence, including a formation check statement that hides who controls a covered office;
-  - material violation of a certification condition;
-- **Operating outside what was certified:**
-  - verified operation outside certified scope;
-  - infrastructure fragility inappropriate for the institution class; and
-  - a material defect found under an evaluation that was required of the Institution's own conduct under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated), or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations), including each kind of defect that [Subcore 8-F §6.5 Violation Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) lists: data handling, risk evaluation or risk disclosure where systemic risk was in scope, ecological-footprint misrepresentation where disclosure was required, nondiscrimination or proxy discrimination, accessibility or substantive participation, educational capability, and trustworthiness.
+<a id="651-withdrawal-concealment-and-failure"></a>
+
+##### 6.5.1 Withdrawal, Concealment, and Failure
+
+Withdrawal, concealed misclassification, and recertification or regression-testing failures may supply violation standing input:
+
+- withdrawal of certification;
+- concealed misclassification;
+- failed recertification; and
+- failed or missing regression testing of a cited System on recertification, where required and where [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications), rule 2, places the cause in the Institution.
+
+<a id="652-false-evidence-and-certification-condition-violations"></a>
+
+##### 6.5.2 False Evidence and Certification-Condition Violations
+
+Fraudulent evidence and material certification-condition violations may supply violation standing input:
+
+- fraudulent certification evidence, including a formation check statement that hides who controls a covered office; and
+- material violation of a certification condition.
+
+<a id="653-operating-outside-certified-scope-and-defects"></a>
+
+##### 6.5.3 Operating Outside Certified Scope and Defects
+
+Out-of-scope operation, inappropriate fragility, and material defects in required evaluations may supply violation standing input:
+
+- verified operation outside certified scope;
+- infrastructure fragility inappropriate for the institution class; and
+- a material defect found under an evaluation that was required of the Institution's own conduct:
+  - under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation);
+  - under [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_alignment_certification_evaluation.md#5-evaluations-where-implicated) or [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations);
+  - including each kind of defect that [Subcore 8-F §6.5 Violation Standing Record](subcore_08.060_system_alignment_certification_records_recertification.md#65-violation-standing-record) lists: data handling, risk evaluation or risk disclosure where systemic risk was in scope, ecological-footprint misrepresentation where disclosure was required, nondiscrimination or proxy discrimination, accessibility or substantive participation, educational capability, and trustworthiness.
 
 ---
 
