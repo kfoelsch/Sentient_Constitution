@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2717
+# Archived doc_architecture move history: moves 2626–2718
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -194,3 +194,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and sixteenth move (Continue Subcore 8-A classification parent sections, custodian, asked in session, 2026-12-27).** Added §§2, 3 and 4 in all 19 languages, preserving source links, numeric bands and anchors. Updated coverage hashes and the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand seven hundred and seventeenth move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 7 and 8 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
+
+**Two thousand seven hundred and eighteenth move (Subcore 4-G section 11.3 Clock item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Clock** item now has sub-bullets for when the clock starts, no delay by the ledger owner, and when verification is due. The two bold labels in 11.3 are now numbered 11.3.1 and 11.3.2, and the readiness evidence for institutions, capability, and culture is now in sub-bullets. One SECTION-SPLIT-01 and two STRUCTURE-DENSITY-01 baseline entries were cleared. No duty or clock changed. Committed.

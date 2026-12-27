@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2717:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2717_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2717_ARCHIVED_2026-12-27.md) (base commit `dfcd9eeab1`). Entries retain their original wording.
-
-**Two thousand seven hundred and eighteenth move (Subcore 4-G section 11.3 Clock item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Clock** item now has sub-bullets for when the clock starts, no delay by the ledger owner, and when verification is due. The two bold labels in 11.3 are now numbered 11.3.1 and 11.3.2, and the readiness evidence for institutions, capability, and culture is now in sub-bullets. One SECTION-SPLIT-01 and two STRUCTURE-DENSITY-01 baseline entries were cleared. No duty or clock changed. Committed.
+**Historical moves 2626–2718:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2718_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2718_ARCHIVED_2026-12-27.md) (base commit `75739e4e82`). Entries retain their original wording.
 
 **Two thousand seven hundred and nineteenth move (Subcore 4-G section 11.3.1 Declaration bound item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Declaration bound** item now has sub-bullets for when the declaration is due, the plan's own bound, and withholding past the bound. No duty or bound changed. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and sixty-sixth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 5.1, 5.3 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and sixty-seventh move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6.3.4 in all 19 languages. Drafted the new §6.3.4 from move 2761 and refreshed source pins for the current file. The previously drafted §9.2.3 includes the bullet added in move 2754. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and sixty-eighth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.2.1, 5.2.2, 5.2.3 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
