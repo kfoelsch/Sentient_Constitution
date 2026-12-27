@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 5cd72cc5ad58fb28fb01fd984fec9c67d56216833b1a24f6755b61f674b5f584 -->
+<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
 <!-- canonical-section-sha256: cfd1806df8c73ed531e6b03e97d09f4bffe15cfbddb6e01b2d571546844ec0ab -->
 <!-- source-title: 6.3.1 What It Measures -->
 <!-- source-anchor: #631-what-it-measures -->

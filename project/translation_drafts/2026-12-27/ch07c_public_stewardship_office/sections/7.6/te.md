@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 5cd72cc5ad58fb28fb01fd984fec9c67d56216833b1a24f6755b61f674b5f584 -->
+<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
 <!-- canonical-section-sha256: e93bfb2e67abd8fd0295e49e725c562c3c635827229ecc761aefd5465a7b8a3f -->
 <!-- source-title: 7.6 Carried in the System Charter or Institutional Charter -->
 <!-- source-anchor: #76-carried-in-the-system-charter-or-institutional-charter -->

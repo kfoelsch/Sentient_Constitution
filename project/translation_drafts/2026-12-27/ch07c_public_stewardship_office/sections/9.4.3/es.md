@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 5cd72cc5ad58fb28fb01fd984fec9c67d56216833b1a24f6755b61f674b5f584 -->
+<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
 <!-- canonical-section-sha256: 2aaa378e6607d6d10c76f667b1b85de02f78cb7f40a98202af825953d5ebe176 -->
 <!-- source-title: 9.4.3 Cap per Recipient -->
 <!-- source-anchor: #943-cap-per-recipient -->

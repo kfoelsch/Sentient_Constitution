@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 5cd72cc5ad58fb28fb01fd984fec9c67d56216833b1a24f6755b61f674b5f584 -->
+<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
 <!-- canonical-section-sha256: c1c890312770bc86499bc478d8d043f4899083db54f1593aa5d52d7b74ee429f -->
 <!-- source-title: 9.3 Public Education and Advocacy for the Long Term -->
 <!-- source-anchor: #93-public-education-and-advocacy-for-the-long-term -->

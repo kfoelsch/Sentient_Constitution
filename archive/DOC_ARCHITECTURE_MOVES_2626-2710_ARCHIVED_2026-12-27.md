@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2709
+# Archived doc_architecture move history: moves 2626–2710
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -178,3 +178,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and eighth move (Subcore 4-G sections 9 and 10 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Section 9 now holds 9.1 to 9.3 and section 10 holds 10.1 to 10.3, one for each former list item, and the longer items are now lists. Section headings and anchors are unchanged. No duty changed. Committed.
 
 **Two thousand seven hundred and ninth move (Add Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-A §3 shared floors statement and 18-B §3 financial remediation scope in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand seven hundred and tenth move (Subcore 4-G section 5.3 plain wording, custodian, asked in session, 2026-12-27, wording only).** In the **No guild capture** item, "restrict supply for incumbent benefit" now reads "keep newcomers out to protect those already in the field." No duty changed. Committed.

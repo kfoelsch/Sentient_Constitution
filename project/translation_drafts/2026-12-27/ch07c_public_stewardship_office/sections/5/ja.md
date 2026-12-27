@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 5cd72cc5ad58fb28fb01fd984fec9c67d56216833b1a24f6755b61f674b5f584 -->
+<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
 <!-- canonical-section-sha256: d3bf677c9eb64890298ecaf21310086074337d7037b671f265d86daf3c13a45e -->
 <!-- source-title: 5. Long-Term Risk Register -->
 <!-- source-anchor: #5-long-term-risk-register -->

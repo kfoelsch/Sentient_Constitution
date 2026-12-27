@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 5cd72cc5ad58fb28fb01fd984fec9c67d56216833b1a24f6755b61f674b5f584 -->
+<!-- source-file-sha256: bc886a163ca52769cb361063f2b7ee1db4386294318ab5c90abe07481693c381 -->
 <!-- canonical-section-sha256: 8ca4911c0eb443e1979570856b3de6b9b67a89fb863dbe880d9801ebaffc6ebe -->
 <!-- source-title: 6.3.3 Who Applies It -->
 <!-- source-anchor: #633-who-applies-it -->

@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2709:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2709_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2709_ARCHIVED_2026-12-27.md) (base commit `60d8349c15`). Entries retain their original wording.
-
-**Two thousand seven hundred and tenth move (Subcore 4-G section 5.3 plain wording, custodian, asked in session, 2026-12-27, wording only).** In the **No guild capture** item, "restrict supply for incumbent benefit" now reads "keep newcomers out to protect those already in the field." No duty changed. Committed.
+**Historical moves 2626–2710:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2710_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2710_ARCHIVED_2026-12-27.md) (base commit `ce3a66bea2`). Entries retain their original wording.
 
 **Two thousand seven hundred and eleventh move (Subcore 4-G section 11.2 grouped, custodian, asked in session, 2026-12-27, layout only).** The six measurement rules now sit in three groups: what is measured, when it is measured, and how results are judged and published. The steps for changing a denominator are now sub-bullets. No duty changed. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and fifty-eighth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 4.3.1, 4.3.2, 4.3.3, 6.3, 6.3.1, 6.3.2, 6.3.3, 9.4, 9.4.1, 9.4.2, 9.4.3, 9.4.4 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and fifty-ninth move (Draft Subcore 7-B public policy office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 4.3, 4.4, 4.4.1, 4.4.2, 4.4.3, 4.5, 4.5.1, 4.5.2, 4.5.3, 4.7, 4.7.1, 4.7.2, 4.7.3 in all 19 languages. Compared these sections with the signed baseline at move 2007; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and sixtieth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.4, 6.2, 7.5, 8, 8.1, 8.3, 8.4, 11, 12, 15 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Refreshed the source pins and added the new §9.2.3 bullet from move 2754 across all 19 languages.
 
 **Next file:** [README.md](README.md)
