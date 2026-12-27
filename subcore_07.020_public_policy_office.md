@@ -703,7 +703,12 @@ The *Scaling* rule in [Chapter Seven §3 What Makes a Body Independent](core_07.
 
 *In plain terms: the office checks over time how close its forecasts came to what policies actually did, so that its stated confidence can be trusted.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="131-processes-it-watches"></a>
+#### 13.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Forecast accuracy:** the gap between what each evaluation forecast and what the policy measurably did once reviewed.
 - **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
@@ -711,17 +716,26 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Bias watched:** forecast errors are also charted by kind of policy and by who is affected, so that errors that always lean one way are found and corrected.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why forecasts for some kinds of policy miss more often, and why the same policy works better in one place than in another.
+<a id="132-capacity"></a>
+#### 13.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="133-security-incidents"></a>
+#### 13.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Models and data:** changes to an open decision-making model, its code, or its data made outside the office's published process, and published versions that differ from the version an evaluation names, under §10 (*Open Decision-Making Models*);
 - **Results seen early:** platform costings and evaluations seen or released before their publication date, under §9 (*Even-Handedness and No Steering*); and
 - **Information held:** access, outside an assigned task, to a sponsor's confidential drafting request or to protected data received for an evaluation.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="134-learning-from-patterns"></a>
+#### 13.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why forecasts for some kinds of policy miss more often, and why the same policy works better in one place than in another.
 
 ---
 

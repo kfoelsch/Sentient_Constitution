@@ -506,24 +506,38 @@ For this office:
 
 *In plain terms: the office scores its own warnings against what actually happened, so that its stated confidence can be trusted and its blind spots found.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Warnings scored:** its findings and warnings compared, over time, with the published outcome data of the Public Information Office and the Public Safety Office, as [§7 Working with the Other Offices](#7-working-with-the-other-offices) provides.
 - **Calibration:** whether findings stated at a given confidence prove right about as often as that confidence says.
 - **Environmental stress:** how closely its past estimates of the total and its trend match what was later measured.
 - **Timeliness:** time from a report or referral to a published finding, and findings overturned on challenge.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which early signs come before harm, and why some risks rise together.
+<a id="92-capacity"></a>
+#### 9.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Register and warnings:** entries in the Public Risk Register and published warnings changed outside the office's recorded process, under [§5 The Public Risk Register and Warnings](#5-the-public-risk-register-and-warnings);
 - **Warnings seen early:** warnings seen by any recipient before their release to everyone, under [§5.2 Warnings and Naming](#52-warnings-and-naming); and
 - **Those who report:** exposure of the identity of a sentient who reported a risk.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include which early signs come before harm, and why some risks rise together.
 
 ---
 

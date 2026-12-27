@@ -48,7 +48,7 @@ class RoundTripTests(unittest.TestCase):
         text = dumps_payload(payload)
         self.assertEqual(json.loads(text), payload)
         self.assertEqual(expand_edges(json.loads(text)), EDGES)
-        self.assertEqual(sum(1 for ln in text.splitlines() if ln.startswith("    [")),
+        self.assertEqual(sum(1 for ln in text.splitlines() if ln.startswith("[")),
                          len(payload["sources"]) + len(payload["targets"]) + len(payload["edges"]))
 
     def test_legacy_format_passes_through(self) -> None:

@@ -404,7 +404,12 @@ For this office:
 
 *In plain terms: the tax office tracks its own errors and delays over time, and how far its forecasts miss.*
 
-The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+The office applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="111-processes-it-watches"></a>
+#### 11.1 Processes It Watches
+
+The office watches at least these processes:
 
 - **Assessment accuracy:** assessments corrected on review or challenge, in each direction, per thousand assessments.
 - **Refunds and corrections:** time to pay refunds and to correct errors.
@@ -413,17 +418,26 @@ The office applies [Subcore 2-A — Process Monitoring and Statistical Process C
 
 **Errors that lean one way:** assessment errors are also charted by kind of taxpayer, so that errors that always fall on the same sentients are found and corrected.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why errors fall more often on some taxpayers, and which forms and guidance prevent honest mistakes.
+<a id="112-capacity"></a>
+#### 11.2 Capacity
 
-**Capacity:** the office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
+The office publishes its capacity figures, its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), and its lower alert threshold under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds). It charts those figures under *Capacity of public institutions* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires), at Class B or higher whatever the class of its other processes.
 
-**Security incidents:** the office also watches these incidents, counting near misses beside incidents:
+<a id="113-security-incidents"></a>
+#### 11.3 Security Incidents
+
+The office also watches these incidents, counting near misses beside incidents:
 
 - **Taxpayer records:** access to a taxpayer's records outside an assigned task, and release of them outside a published rule;
 - **Payments and refunds:** refunds and protected payments sent to the wrong account, false refund claims paid, and payments made on altered records; and
 - **Records altered:** assessments and ledgers changed outside the office's recorded process, under §10 (*Records, Audit, and Challenge*).
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="114-learning-from-patterns"></a>
+#### 11.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For this office, questions worth asking include why errors fall more often on some taxpayers, and which forms and guidance prevent honest mistakes.
 
 ---
 

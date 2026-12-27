@@ -215,10 +215,6 @@
       "snippet": "§11.2 Security Incidents That Could Compromise the Vote: 5 groups, 3 run-in"
     },
     {
-      "key": "subcore_07.020_public_policy_office.md::1a239341ae54",
-      "snippet": "§13 Statistical Process Control: 4 groups, 4 run-in"
-    },
-    {
       "key": "subcore_07.020_public_policy_office.md::2fca763d60b2",
       "snippet": "§4.5 Constitutional Alignment Screen: 4 groups"
     },
@@ -243,10 +239,6 @@
       "snippet": "§6.3 Recession Test: 3 groups"
     },
     {
-      "key": "subcore_07.030_public_stewardship_office.md::53f32d1127d7",
-      "snippet": "§16 Statistical Process Control: 3 groups, 3 run-in"
-    },
-    {
       "key": "subcore_07.030_public_stewardship_office.md::7ba60d82704e",
       "snippet": "§4.3 What the Outlook Covers: 3 groups"
     },
@@ -261,14 +253,6 @@
     {
       "key": "subcore_07.030_public_stewardship_office.md::d0e7df913939",
       "snippet": "§9.4 Fair Awards and Accountability: 4 groups"
-    },
-    {
-      "key": "subcore_07.040_public_information_office.md::6982e8b46783",
-      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
-    },
-    {
-      "key": "subcore_07.050_public_risk_office.md::5fe750a8c252",
-      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
     },
     {
       "key": "subcore_07.050_public_risk_office.md::dfb623b83fba",
@@ -287,16 +271,8 @@
       "snippet": "§4.1 Figures It Verifies: 4 groups"
     },
     {
-      "key": "subcore_07.070_public_audit_office.md::df36836cf4d2",
-      "snippet": "§10 Statistical Process Control: 4 groups, 4 run-in"
-    },
-    {
       "key": "subcore_07.080_public_tax_office.md::129226bfa435",
       "snippet": "§7.4 The Standby Tax Schedule: 3 groups"
-    },
-    {
-      "key": "subcore_07.080_public_tax_office.md::45bb6eab4dcf",
-      "snippet": "§11 Statistical Process Control: 4 groups, 4 run-in"
     },
     {
       "key": "subcore_07.080_public_tax_office.md::5be75e1baada",
@@ -315,10 +291,6 @@
       "snippet": "§4 What It Collects: 9 groups, 9 run-in"
     },
     {
-      "key": "subcore_07.090_public_disclosure_office.md::78eceff679ab",
-      "snippet": "§11 Statistical Process Control: 3 groups, 3 run-in"
-    },
-    {
       "key": "subcore_07.090_public_disclosure_office.md::9742c6daa94d",
       "snippet": "§6 Reconciliation and Pattern Flags: 5 groups, 5 run-in"
     },
@@ -329,10 +301,6 @@
     {
       "key": "subcore_07.090_public_disclosure_office.md::ea461ddeeea6",
       "snippet": "§2 Why the Public Disclosure Office Exists: 3 groups"
-    },
-    {
-      "key": "subcore_07.100_public_research_evaluation_office.md::5fe750a8c252",
-      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
     },
     {
       "key": "subcore_07.100_public_research_evaluation_office.md::c8705381cf76",
@@ -347,10 +315,6 @@
       "snippet": "§5 Functional Works Examination, Prior Art, and Disclosure Registry: 2 groups"
     },
     {
-      "key": "subcore_07.110_public_creation_and_invention_office.md::5fe750a8c252",
-      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
-    },
-    {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::626e0db6e792",
       "snippet": "§4 Post-Order Remedy Execution and Restitution Administration: 2 groups"
     },
@@ -359,48 +323,16 @@
       "snippet": "§5 Restoration, Reassessment Intake, and Staged Re-Entry Administration: 2 groups"
     },
     {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::6982e8b46783",
-      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
-    },
-    {
       "key": "subcore_07.120_public_remedy_and_restoration_office.md::6e0522b8b870",
       "snippet": "§6 Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination: 2 groups"
-    },
-    {
-      "key": "subcore_07.130_public_backup_office.md::6982e8b46783",
-      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
     },
     {
       "key": "subcore_07.130_public_backup_office.md::d8c30c9b9239",
       "snippet": "§4 General Reserve Capacity: 3 groups, 2 run-in"
     },
     {
-      "key": "subcore_07.140_public_compensation_office.md::6982e8b46783",
-      "snippet": "§9 Statistical Process Control: 4 groups, 4 run-in"
-    },
-    {
-      "key": "subcore_07.150_public_consular_and_treaty_office.md::5fe750a8c252",
-      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
-    },
-    {
-      "key": "subcore_07.160_public_infrastructure_office.md::40ea643b31d4",
-      "snippet": "§9 Statistical Process Control: 5 groups, 5 run-in"
-    },
-    {
-      "key": "subcore_07.170_public_ecology_office.md::5fe750a8c252",
-      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
-    },
-    {
-      "key": "subcore_07.180_public_contracting_office.md::5fe750a8c252",
-      "snippet": "§9 Statistical Process Control: 3 groups, 3 run-in"
-    },
-    {
       "key": "subcore_07.250_public_health_office.md::414b0e2a9bd0",
       "snippet": "§8.3 Community Programs: 3 groups"
-    },
-    {
-      "key": "subcore_07.250_public_health_office.md::5fa01efc036a",
-      "snippet": "§12 Statistical Process Control: 3 groups, 3 run-in"
     },
     {
       "key": "subcore_07.250_public_health_office.md::7f1590d8cb4a",

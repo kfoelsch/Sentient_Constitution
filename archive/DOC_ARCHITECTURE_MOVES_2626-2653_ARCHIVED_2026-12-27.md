@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2652
+# Archived doc_architecture move history: moves 2626–2653
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -51,3 +51,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and fifty-first move (Remove a self-referring bullet from Corpus and Authority Stack, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1 Corpus and Authority Stack](../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack), removed the *Where to find related rules* bullet pointing to Authority Stack and Internal Hierarchy: that entry is a cluster member and the topic itself, not a related rule. It stays listed under *Cluster members*, and the cluster's coverage list still states owner non-relocation and supremacy effect. Committed.
 
 **Two thousand six hundred and fifty-second move (Name the definition files in the Authority Stack, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.1 Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), the first source layer (*binding constitutional sources*) now names the definition files and is split into a short list. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
+
+**Two thousand six hundred and fifty-third move (Correct Chapter Twenty-One Hindi drafts, custodian, asked in session, 2026-12-26).** Corrected the Hindi drafts across all eight headings after a language check identified Marathi wording. Refreshed draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
