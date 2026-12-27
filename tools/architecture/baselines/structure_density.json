@@ -3271,24 +3271,8 @@
       "snippet": "overlong-prose | CS-4.320 §11 Lived-Condition Minimums, Continuity, and Re-Entry Alignment | **Minimum lived-condition expectations (class- and context-scaled):"
     },
     {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::8c5528f15d6e",
-      "snippet": "overlong-prose | CS-4.325 §10 Regenerative Alignment, Circular Material Flows, and Bioregional Stewardship (Implementation Profile) | Adaptive allocation and ec"
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::9fb0b223ce1b",
-      "snippet": "overlong-prose | CS-4.325: Adaptive Sustainability and Ecosystem Resilience | **Purpose and role:** This file sets systems-layer expectations for adaptive alloc"
-    },
-    {
       "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::a715fbe97d6c",
       "snippet": "ungrouped | 6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards | - **Emergency trust-state changes require threshold approval from independen"
-    },
-    {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::618bda962281",
-      "snippet": "overlong-prose | CS-4.335 §19 Steward, Operator, and Governance Remuneration (Incentive Governance) | Compensation, equity, bonuses, performance metrics, and de"
-    },
-    {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::7a4e643bb1fb",
-      "snippet": "overlong-prose | CS-4.335 §21 Observability of Alignment | To support **Article XVIII-A** (*Auditability and Observable Evidence*) and participatory review und"
     },
     {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::82409a3c655c",
@@ -3313,10 +3297,6 @@
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::73cfe17dea48",
       "snippet": "inline-list | CS-4.345 §6 Experimental Substrate Features and Systems | - **Boundary and presentation integrity:** do not route production activity through non-"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::7c294bee41dc",
-      "snippet": "inline-list | CS-4.345: System Lifecycle | - Chapter Three meanings (*Reversibility*; *Self-Healing*; *Emergency and Contingency*; *Force Majeu"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::859a64f13891",

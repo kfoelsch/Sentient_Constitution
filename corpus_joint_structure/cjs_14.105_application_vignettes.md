@@ -3,7 +3,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-14.105** (*Application vignettes*), the illustrative domain walkthroughs for the [standing and forum supervision pipeline](../core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): how standing measurement, integration, forum supervision, and [Chapter Sixteen §5](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier windows apply in concrete domains. The vignettes **illustrate** operative rules in Chapters Fourteen through Twenty and adopted layers, and add no duty.
+> This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structure.md) is incorporated under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md#chapter-twenty-three-incorporation-bridge). It must satisfy the Sentient Constitution and does not override or narrow it. It holds **CJS-14.105** (*Application vignettes*), the illustrative domain walkthroughs for the [standing and forum supervision pipeline](../core_01.000_constitutional_map.md#82-how-the-full-chain-fits-together): how standing measurement, integration, forum supervision, and [Chapter Sixteen §5](../core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier windows apply in concrete domains. The vignettes **illustrate** operative rules in Chapters Fourteen (*Anti-Constitutional Misconduct Designation*) through Twenty (*Non-Regression*) and adopted layers, and add no duty.
 >
 > Start at the [Joint structure landing page](../corpus_joint_structure.md) for reading order, or the [joint-structure registry](cjs_00.105_registry_and_reading_rules.md) for identifier rules and the family map. Reading order, the binding/support split, and corpus edition metadata are maintained in [README.md](../README.md). Most readers reach this file from a citation rather than reading the folder front to back.
 
@@ -50,7 +50,7 @@ Core home: 14
 
 This file is the joint-structure implementation home for **CJS-14.105** (*Application vignettes*).
 
-*In plain terms: these are worked examples of the standing pipeline in named situations. They illustrate Chapters Ten through Sixteen.*
+*In plain terms: these are worked examples of the standing pipeline in named situations. They illustrate Chapters Ten (*Standing Assessment*) through Sixteen (*Forum Families, Escalation, Timeliness, and Support*).*
 
 ## Purpose, Role, and Scope
 
@@ -63,8 +63,8 @@ These vignettes are illustrative and own no rule. They add no duty and change no
 - **Subcore 10-B** (the verified factual record);
 - **Subcore 10-D** (standing measurement);
 - **Subcore 10-F** (standing integration and standing effects);
-- **Chapter Fourteen** (anti-constitutional-misconduct designation, ACMD); and
-- **Chapter Fifteen** (forums and adjudicative routing).
+- **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) (ACMD); and
+- **Chapter Fifteen** (*Standards, Routing, and Forum Cases*).
 
 ## CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)
 

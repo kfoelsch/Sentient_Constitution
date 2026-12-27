@@ -1003,20 +1003,8 @@
       "snippet": "**Where such conditions are identified**, affected systems and participants may **initiate challenge and review processes** (**Article XVII-A** (*Reliability an"
     },
     {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::55aed488d18b",
-      "snippet": "It implements Sentient Constitution Chapter Four, **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article XXI** (*Root Cause Analysi"
-    },
-    {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::6b409b0d02b7",
       "snippet": "Sustained failure to respond to ecosystem-level risk may trigger review and intervention under **Article XVIII-A** (*Auditability and Observable Evidence*), **A"
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::76e9e865ae90",
-      "snippet": "Adaptive allocation and ecosystem interdependence under **§2** (*System Health and Degradation Awareness*) through **§7** (*Transparency and Feedback*) must be "
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::8e6a4a506a05",
-      "snippet": "This subsection ties this file's adaptive-allocation and root-cause architecture to Sentient Constitution Chapter Four, **Article XVII-F** (*Resilience and Self"
     },
     {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::93fff2b10c1c",
@@ -1029,10 +1017,6 @@
     {
       "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::dfb37f66da2d",
       "snippet": "Adaptive allocation, cause-aligned mitigation, and ecosystem risk response under **§2** (*System Health and Degradation Awareness*) through **§7** (*Transparenc"
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::ed1eb055cc88",
-      "snippet": "Where this subsection is silent, **CS-4.345** (*System lifecycle*) **§9** (*Self-Healing and Recovery-Path Integrity*), Chapter Two §10 (*Resilience and Self-He"
     },
     {
       "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::018353aef874",
@@ -1075,10 +1059,6 @@
       "snippet": "Opacity or unverifiable flows are subject to review under **Article XVIII-A** (*Auditability and Observable Evidence*), **Article XVII-A** (*Reliability and Tru"
     },
     {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::34e06907f7ce",
-      "snippet": "It implements Sentient Constitution Chapter Four, **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairn"
-    },
-    {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::3f6fd8d64d91",
       "snippet": "- be resolved through participatory processes (**Article XIV** (*Stakeholder System Participation, Representation, and Due Process*); [Chapter Nineteen §6 Votin"
     },
@@ -1103,14 +1083,6 @@
       "snippet": "Funding-related decisions apply **Article XIV** (*Stakeholder System Participation, Representation, and Due Process*), **Article XVIII-A** (*Auditability and Ob"
     },
     {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::b02017e5e215",
-      "snippet": "That documentation is subject to **privacy** and **security** limits under **Sentient Constitution Chapter Four** (including **Articles II-B** (*Repair, Mainten"
-    },
-    {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::c77f30a72db8",
-      "snippet": "That alignment includes ecosystem-aware stewardship under **Sentient Constitution Chapter Four**, **Articles I-B** (*Ecological Footprint and Transparency*) and"
-    },
-    {
       "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::e17461dd8dcc",
       "snippet": "Interconnected systems must meet **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainab"
     },
@@ -1121,10 +1093,6 @@
     {
       "key": "corpus_systems/cs_04.340_system_requirements.md::d00d9394a0ba",
       "snippet": "Class scaling stays in **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) and **CS-19.305 — Critical system stewards"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::2a563cace93e",
-      "snippet": "It does not create rights and must not be read to narrow **Article XVII-F** (*Resilience and Self-Healing Baseline*), **Chapter Two §10** (*Resilience and Self-"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::401171d8708b",
@@ -1151,24 +1119,12 @@
       "snippet": "For **Class A** and **Class B** systems, recovery-path testing must include at least one scenario under each of **CJS-3.130 §19** (*Continuity: Graceful Degrada"
     },
     {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::7a2d5e2c22e6",
-      "snippet": "Continuation past default expiry requires documented reauthorization under **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*). That official "
-    },
-    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::7e00053e25b2",
       "snippet": "- Step-ups must be documented, completed within the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 9"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::851d45da1b46",
       "snippet": "Recovery authority must not be used to bypass [Contestability](../definitions/accountability_and_redress.md#defa-s17-contestability), challenge under **Article "
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::89440d2222c0",
-      "snippet": "Normative recovery floors — detection, containment, safe-failure preference, non-masking, Rights-Floor continuity, autonomy scaling, and root-cause closure — ar"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::8a64c29b0e59",
-      "snippet": "Sentient Constitution Chapter Four, **[Article XIX](../core_04.030_rights_part_d.md#article-xix-system-lifecycle-environments-and-reversibility) (*System Lifecy"
     },
     {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::9604954b1c3f",

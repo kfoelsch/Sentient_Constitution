@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2787
+# Archived doc_architecture move history: moves 2626–2788
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -334,3 +334,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and eighty-sixth move (Draft Subcore 7-Y public health office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 in all 19 languages. Compared these sections with the signed baseline at move 2469; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and eighty-seventh move (Draft Subcore 7-Q public ecology office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 in all 19 languages. Compared these sections with the signed baseline at move 1746; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and eighty-eighth move (Move the countercyclical default into the cycle gauge section, custodian decision, 2026-12-27, wording only).** Subcore 17-B §4.3 (*Moving Against the Economy Is the Default*) is now §5.4, beside the gauge it refers to. No rule changes. Committed.

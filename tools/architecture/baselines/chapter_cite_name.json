@@ -647,22 +647,6 @@
       "snippet": "Chapter Two | - Chapter Two basis: §14.1, §17.1, §17, §19.1, §15 (see [cluster map](cjs_03.105_cross_implementation_operational_terms."
     },
     {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::498987a82fff",
-      "snippet": "Chapters Ten | *In plain terms: these are worked examples of the standing pipeline in named situations. They illustrate Chapters Ten th"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::4d536caefcf4",
-      "snippet": "Chapter Fifteen | - **Chapter Fifteen** (forums and adjudicative routing)."
-    },
-    {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::74134fded54b",
-      "snippet": "Chapter Fourteen | - **Chapter Fourteen** (anti-constitutional-misconduct designation, ACMD); and"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::c4754879abb2",
-      "snippet": "Chapters Fourteen | > This file is **binding incorporated implementation text** where [`corpus_joint_structure.md`](../corpus_joint_structur"
-    },
-    {
       "key": "corpus_joint_structure/cjs_reader_guide.md::151deac1ec16",
       "snippet": "Chapter Three | | Look up what a constitutional word means | **Chapter Three** (with Subcores 3-A to 3-C for O/M/A/C mechanics). Binding"
     },
@@ -679,34 +663,6 @@
       "snippet": "Chapter Three | Apply **Article XVIII-A** (*Auditability and Observable Evidence*), **Article XXVIII-A** (*Standing Distinction*), **Art"
     },
     {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::109651080990",
-      "snippet": "Chapter Three | Adaptive allocation and ecosystem interdependence under **§2** (*System Health and Degradation Awareness*) through **§7*"
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::4a904a89ba46",
-      "snippet": "Chapter Three | **Purpose and role:** This file sets systems-layer expectations for adaptive allocation, sustainability monitoring, and "
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::4a904a89ba46#2",
-      "snippet": "Chapter Three | **Purpose and role:** This file sets systems-layer expectations for adaptive allocation, sustainability monitoring, and "
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::772a2f9de451",
-      "snippet": "Chapter Four | This subsection ties this file's adaptive-allocation and root-cause architecture to Sentient Constitution Chapter Four, "
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::7927419ff1d2",
-      "snippet": "Chapter Four | **Purpose and role:** This file sets systems-layer expectations for adaptive allocation, sustainability monitoring, and "
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::d666eeb9e599",
-      "snippet": "Chapter Three | This subsection ties this file's adaptive-allocation and root-cause architecture to Sentient Constitution Chapter Four, "
-    },
-    {
-      "key": "corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md::e51064d0a71b",
-      "snippet": "Chapter Three | Where this subsection is silent, **CS-4.345** (*System lifecycle*) **§9** (*Self-Healing and Recovery-Path Integrity*), "
-    },
-    {
       "key": "corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md::0c453484747b",
       "snippet": "Chapter Four | Detection, containment, safe-failure preference, non-masking, Rights-Floor continuity, autonomy scaling, and root-cause "
     },
@@ -719,64 +675,12 @@
       "snippet": "Chapter Three | Where this section is silent, **CS-4.345** (*System lifecycle*) **§9** (*Self-Healing and Recovery-Path Integrity*), [Ch"
     },
     {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::3c08f712a1d2",
-      "snippet": "Chapter Three | To support **Article XVIII-A** (*Auditability and Observable Evidence*) and participatory review under **Article XIV** ("
-    },
-    {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::b42932a51757",
-      "snippet": "Chapter Three | **Purpose and role:** This file sets systems-layer funding stewardship, dependent-systems mapping, and cross-system reso"
-    },
-    {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::b5b3fc225d87",
-      "snippet": "Chapter Four | To support **Article XVIII-A** (*Auditability and Observable Evidence*) and participatory review under **Article XIV** ("
-    },
-    {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::c9b1cffc91c7",
-      "snippet": "Chapter Four | Compensation, equity, bonuses, performance metrics, and deferred incentives for **builders, operators, maintainers, and "
-    },
-    {
-      "key": "corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md::eaa7220b7827",
-      "snippet": "Chapter Four | **Purpose and role:** This file sets systems-layer funding stewardship, dependent-systems mapping, and cross-system reso"
-    },
-    {
       "key": "corpus_systems/cs_04.340_system_requirements.md::96c456d251dc",
       "snippet": "Chapters Eight | - Standing Records, forum dockets, collective choice, and remedy offices — those remain in Chapters Eight through Ninete"
     },
     {
       "key": "corpus_systems/cs_04.340_system_requirements.md::9d447e4d09a3",
       "snippet": "Chapters Eight | **Constitutional-operating surfaces** — Standing Records, forum intake and standard records, collective choice, seat cat"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::14398e2c1a5f",
-      "snippet": "Chapter Four | **Implements.** Sentient Constitution Chapter Four, **[Article XIX](../core_04.030_rights_part_d.md#article-xix-system-l"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::1869a8e5e562",
-      "snippet": "Chapter Three | This subsection is an operational profile. It does not create rights and must not be read to narrow **Article XVII-F** ("
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::54492994b2e3",
-      "snippet": "Chapter Three | Crisis and emergency definitional homes remain in **Sentient Constitution Chapter Three** (*Emergency and Contingency*; "
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::6005cc7887a7",
-      "snippet": "Chapter Three | **Implements.** Sentient Constitution Chapter Four, **[Article XIX](../core_04.030_rights_part_d.md#article-xix-system-l"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::8f14ed71fbfb",
-      "snippet": "Chapter Three | Continuation past default expiry requires documented reauthorization under **Chapter Sixteen §6** (*Emergency Measures a"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::af65176fbaa7",
-      "snippet": "Chapter Two | Continuation past default expiry requires documented reauthorization under **Chapter Sixteen §6** (*Emergency Measures a"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::bc49d052d520",
-      "snippet": "Chapter Three | This subsection specifies **test, verify, and deploy** expectations for self-healing behavior. Normative recovery floors"
-    },
-    {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::c14e57bd5222",
-      "snippet": "Chapter Three | - Chapter Three meanings (*Reversibility*; *Self-Healing*; *Emergency and Contingency*; *Force Majeure*);"
     },
     {
       "key": "corpus_systems/cs_08.305_system_classification_machinery.md::bd44910747ff",
@@ -857,54 +761,6 @@
     {
       "key": "definitions/reopening_and_review.md::c9ee0171839f",
       "snippet": "Chapter Three | - The operative rules and safeguards are stated in [Article XXXIII-G](../core_04.060_rights_part_g.md#article-xxxiii-g-n"
-    },
-    {
-      "key": "definitions/standing.md::322c50ae44d5",
-      "snippet": "Chapter Fourteen | - Apply Chapter Fourteen's no-offset rule and keep Violation Axis inputs separate from [Contribution Nature](standing.md"
-    },
-    {
-      "key": "definitions/standing.md::323672bee646",
-      "snippet": "Chapter Fourteen | - Apply Chapter Fourteen's no-offset rule."
-    },
-    {
-      "key": "definitions/standing.md::35a36689c6a6",
-      "snippet": "Chapters Fourteen | - Downstream: [Chapter One §8.2 How the Full Chain Fits Together](../core_01.000_constitutional_map.md#82-how-the-full-c"
-    },
-    {
-      "key": "definitions/standing.md::6eb4b0cda7d8",
-      "snippet": "Chapter Fourteen | - Preserve axis purity, currentness, audit trail, and Chapter Fourteen's no-offset rule."
-    },
-    {
-      "key": "definitions/standing.md::7d3846752c66",
-      "snippet": "Chapter Eighteen | - [Subcore 10-F §3 Records Do Not Change](../subcore_10.060_standing_integration.md#3-chapter-ten-records-do-not-change)"
-    },
-    {
-      "key": "definitions/standing.md::99f93e8a04af",
-      "snippet": "Chapter Fourteen | - The combined evidence and reasoning used to assess a unified incident under Chapter Fourteen's designation criteria an"
-    },
-    {
-      "key": "definitions/standing.md::a9f14a903b11",
-      "snippet": "Chapter Fourteen | - If the resulting slot is 7, 8, or 9, then apply Chapter Fourteen's designation criteria and due-process safeguards."
-    },
-    {
-      "key": "definitions/standing.md::b4de5ba915ff",
-      "snippet": "Chapter Fourteen | - **Rule:** Assess materially connected conduct together under Chapter Fourteen’s designation review."
-    },
-    {
-      "key": "definitions/standing.md::bc45cfb6c765",
-      "snippet": "Chapters Fourteen | **Anti-bypass.** Compartments: narrative, procedural, evidentiary, standing-effect, and incident-gravity. Separating the"
-    },
-    {
-      "key": "definitions/standing.md::d9156bf87ebc",
-      "snippet": "Chapters Ten | Where admission scope is met, this cluster is the shared home for the Chapter Three (*Foundational Definitions*) definit"
-    },
-    {
-      "key": "definitions/standing.md::e16856452cb5",
-      "snippet": "Chapter Fourteen | - Apply Chapter Fourteen's no-offset rule and keep Contribution Axis inputs separate from [Violation Nature](standing.md"
-    },
-    {
-      "key": "definitions/standing.md::eb76e4b302dd",
-      "snippet": "Chapters Eleven | - It is the unit Subcore 10-F and Chapters Eleven through Thirteen work in. A [Competency Bar](standing.md#defa32-compet"
     },
     {
       "key": "definitions/systems_institutions_charters.md::0e98ba24cf97",
@@ -1073,30 +929,6 @@
     {
       "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::fdb181435c92",
       "snippet": "Chapter Thirteen | Two adopters that trust each other are tempted to share more than they should, and an adopter short of money is tempted "
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::30998836784b",
-      "snippet": "Chapter Fourteen | Capture, manipulation of evidence, and domination of markets or information recur across settings. Without named pattern"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::5d36ba705741",
-      "snippet": "Chapter Fourteen | This does not itself make a final ACMD. That is decided only under Chapter Fourteen ([§6 Violation Axis Slot 7–9 Anti-Co"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::83918291b899",
-      "snippet": "Chapters Twenty | - **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen se"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::a654c9f7b1e6",
-      "snippet": "Chapter Fourteen | **Purpose:** Subcore 14-A answers a practical question that follows from [Chapter Fourteen](core_14.000_misconduct_desig"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::a654c9f7b1e6#2",
-      "snippet": "Chapter Fourteen | **Purpose:** Subcore 14-A answers a practical question that follows from [Chapter Fourteen](core_14.000_misconduct_desig"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::a654c9f7b1e6#3",
-      "snippet": "Chapter Fourteen | **Purpose:** Subcore 14-A answers a practical question that follows from [Chapter Fourteen](core_14.000_misconduct_desig"
     },
     {
       "key": "subcore_15.020_forum_case_seats_contest_routing.md::c5c0fe7c252a",
