@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2642
+# Archived doc_architecture move history: moves 2626–2643
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -31,3 +31,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and forty-first move (Create the Public Registry and Licensing Office, Subcore 7-AK, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AK Public Registry and Licensing Office](../subcore_07.370_public_registry_and_licensing_office.md#subcore-7-ak-public-registry-and-licensing-office) under Articles XIII-B and XIII-D to provide neutral entity and business registration, maintain a universal verified Beneficial-Ownership Register across all registered entities, and administer practice licenses strictly within risk outer bounds and anti-gatekeeping rules without incumbent guild control. Registered Subcore 7-AK in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AJ and Chapter Eight. Committed.
 
 **Two thousand six hundred and forty-second move (Draft Subcore 20-D sortition integrity, custodian, asked in session, 2026-12-26).** Drafted all seven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and forty-third move (Create the Public Archives Office, Subcore 7-AL, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AL Public Archives Office](../subcore_07.380_public_archives_office.md#subcore-7-al-public-archives-office) under Article XVIII-A and Chapter Six §9 to permanently preserve official public acts, enacted laws, forum rulings, transcripts, and audits in open, tamper-evident, geographically replicated storage, run scheduled release of delayed transcripts, and flag missing or destroyed records while strictly excluding Type N data. Registered Subcore 7-AL in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AK and Chapter Eight. Committed.

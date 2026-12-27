@@ -164,8 +164,10 @@ flowchart TB
     P3 --> P4
     P3 --> Culture
     P3 --> P5
+    P4 --> Gate
     P4 --> Culture
     P5 --> Culture
+    P5 --> Gate
     Culture --> Gate
     Gate -- "Stalled or failed" --> Offramp
     Gate -- "Criteria met" --> End
