@@ -5,8 +5,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 84 · Recheck 6 · No tracked draft 46
-- Current complete draft units: 15314/67298 (22.8%; heading × language); partial 304, stale 10754, invalid 0, missing 40926, other/duplicate 0
-- Files with source or draft reconciliation flags: 63
+- Current complete draft units: 15124/68343 (22.1%; heading × language); partial 285, stale 10963, invalid 0, missing 41971, other/duplicate 0
+- Files with source or draft reconciliation flags: 64
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -37,8 +37,8 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 589/1729 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 494/1102 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 779/1672 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 3 | 0 | 0 | 741/1843 | 2 |
-| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 399/2964 | 1 |
+| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 3 | 0 | 0 | 551/2755 | 2 |
+| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 399/3097 | 2 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 1121/1919 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 114/323 | 2 |
 | 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 513/684 | 1 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 806 | 16 | 566 | 2154 | 0 |
-| Bengali (bn) | 806 | 16 | 566 | 2154 | 0 |
-| Spanish (es) | 806 | 16 | 566 | 2154 | 0 |
-| Persian (fa) | 806 | 16 | 566 | 2154 | 0 |
-| French (fr) | 806 | 16 | 566 | 2154 | 0 |
-| Hindi (hi) | 806 | 16 | 566 | 2154 | 0 |
-| Indonesian (id) | 806 | 16 | 566 | 2154 | 0 |
-| Japanese (ja) | 806 | 16 | 566 | 2154 | 0 |
-| Korean (ko) | 806 | 16 | 566 | 2154 | 0 |
-| Marathi (mr) | 806 | 16 | 566 | 2154 | 0 |
-| Portuguese (pt) | 806 | 16 | 566 | 2154 | 0 |
-| Russian (ru) | 806 | 16 | 566 | 2154 | 0 |
-| Tamil (ta) | 806 | 16 | 566 | 2154 | 0 |
-| Telugu (te) | 806 | 16 | 566 | 2154 | 0 |
-| Thai (th) | 806 | 16 | 566 | 2154 | 0 |
-| Turkish (tr) | 806 | 16 | 566 | 2154 | 0 |
-| Urdu (ur) | 806 | 16 | 566 | 2154 | 0 |
-| Vietnamese (vi) | 806 | 16 | 566 | 2154 | 0 |
-| Chinese (zh) | 806 | 16 | 566 | 2154 | 0 |
+| Arabic (ar) | 796 | 15 | 577 | 2209 | 0 |
+| Bengali (bn) | 796 | 15 | 577 | 2209 | 0 |
+| Spanish (es) | 796 | 15 | 577 | 2209 | 0 |
+| Persian (fa) | 796 | 15 | 577 | 2209 | 0 |
+| French (fr) | 796 | 15 | 577 | 2209 | 0 |
+| Hindi (hi) | 796 | 15 | 577 | 2209 | 0 |
+| Indonesian (id) | 796 | 15 | 577 | 2209 | 0 |
+| Japanese (ja) | 796 | 15 | 577 | 2209 | 0 |
+| Korean (ko) | 796 | 15 | 577 | 2209 | 0 |
+| Marathi (mr) | 796 | 15 | 577 | 2209 | 0 |
+| Portuguese (pt) | 796 | 15 | 577 | 2209 | 0 |
+| Russian (ru) | 796 | 15 | 577 | 2209 | 0 |
+| Tamil (ta) | 796 | 15 | 577 | 2209 | 0 |
+| Telugu (te) | 796 | 15 | 577 | 2209 | 0 |
+| Thai (th) | 796 | 15 | 577 | 2209 | 0 |
+| Turkish (tr) | 796 | 15 | 577 | 2209 | 0 |
+| Urdu (ur) | 796 | 15 | 577 | 2209 | 0 |
+| Vietnamese (vi) | 796 | 15 | 577 | 2209 | 0 |
+| Chinese (zh) | 796 | 15 | 577 | 2209 | 0 |
 
 ## Published translations and review
 
@@ -75,7 +75,7 @@ The [published review manifest](../../translations/review_status.json) records 0
 
 ## Definitions
 
-The separate [definition tracker](definitions/progress.md) records 667 definition-language entries (2 awaiting review, 665 partial). Definition IDs use a different unit and are excluded from chapter totals.
+The separate [definition tracker](definitions/progress.md) records 724 definition-language entries (59 awaiting review, 665 partial). Definition IDs use a different unit and are excluded from chapter totals.
 
 ## Source details
 
@@ -317,7 +317,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 342/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
-| [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 342/532 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
+| [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 152/1444 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
 | [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | partial | 57/589 | [coverage](2026-12-27/ch17b_public_spending_and_economic_cycle/coverage.json) |
 
 </details>
@@ -327,12 +327,12 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER EIGHTEEN: ENFORCEMENT](../../core_18.000_enforcement.md) | partial · pin changed | 114/418 | [coverage](2026-12-26/ch18_enforcement/coverage.json) |
-| [SUBCORE 18-A: SPECIAL ENFORCEMENT](../../subcore_18.010_special_enforcement.md) | partial | 171/437 | [coverage](2026-12-26/ch18a_special_enforcement/coverage.json) |
+| [SUBCORE 18-A: SPECIAL ENFORCEMENT](../../subcore_18.010_special_enforcement.md) | partial · pin changed | 171/494 | [coverage](2026-12-26/ch18a_special_enforcement/coverage.json) |
 | [SUBCORE 18-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_18.020_special_enforcement_procedure.md) | partial | 57/399 | [coverage](2026-12-26/ch18b_special_enforcement_procedure/coverage.json) |
 | [SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_18.030_domestic_violence_and_coercive_control.md) | partial | 19/342 | [coverage](2026-12-27/ch18c_domestic_violence_coercive_control/coverage.json) |
 | [SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS](../../subcore_18.040_violence_risk_and_survivor_safeguards.md) | partial | 19/323 | [coverage](2026-12-27/ch18d_violence_risk_survivor_safeguards/coverage.json) |
 | [SUBCORE 18-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION](../../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md) | partial | 19/285 | [coverage](2026-12-27/ch18e_trauma_informed_participation_safe_contact_data_protection/coverage.json) |
-| [SUBCORE 18-F: EXCEPTIONAL POWERS OVERSIGHT](../../subcore_18.060_exceptional_powers_oversight.md) | untracked | 0/513 | — |
+| [SUBCORE 18-F: EXCEPTIONAL POWERS OVERSIGHT](../../subcore_18.060_exceptional_powers_oversight.md) | untracked | 0/589 | — |
 | [SUBCORE 18-G: DEFENSE](../../subcore_18.070_defense.md) | untracked | 0/247 | — |
 
 </details>
