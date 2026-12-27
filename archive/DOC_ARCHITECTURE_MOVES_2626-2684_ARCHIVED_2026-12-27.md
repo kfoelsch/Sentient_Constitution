@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2683
+# Archived doc_architecture move history: moves 2626–2684
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -114,3 +114,13 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and eighty-second move (Continue Subcore 18-A and 18-B administrative drafts, custodian, asked in session, 2026-12-27).** Added partial financial-administration drafts for Subcore 18-A §4 and Subcore 18-B §§3.2 and 3.3, plus the Subcore 18-B introduction, in all 19 languages. Updated coverage and progress records. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and eighty-third move (Continue Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of Subcore 18-A §3.1.1 and Subcore 18-B §1 in all 19 languages. Updated coverage and progress records. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and eighty-fourth move (Tier 1 audit-baseline cleanup and CI-6.205 / CF-15.460 consistency checks, custodian, asked in session, 2026-12-26, no change of meaning).** Cleared five shrink-only audit baselines and finished the last two unchecked implementation corpus files in `project/reviews/corpus_consistency_tracker.md`:
+  - **`chapter_trace` (7 → 0):** split the seven Trace lines with four or more inline references into sub-bullets across `core_04.050`, `cf_15.405`, `cf_15.470`, `ci_06.215`, `ci_08.210`, and `cjs_03.140`.
+  - **`system_class_term` (10 → 0):** qualified the ten bare "class" uses across Subcores `8-A`, `8-B`, `8-D`, `8-E`, and `8-F` (using `system class`, `system's class`, `institution class`, and `routine intake class`) and added `intake` to `QUALIFIERS` in `tools/apply_system_class_term.py`.
+  - **`owner_parity` (19 → 0):** added visible opening owner lines to Subcores `12-B`, `12-C`, `16-A`, `16-B`, `16-C`, and `16-D`, and replaced the thirteen "this chapter" self-references in Subcore `8-B` with "this subcore" or named chapter links.
+  - **`heading_format` (33 → 0):** promoted all thirty-three bold-numbered subsections in `subcore_04.020`, `cs_04.305`, and `cs_08.305` to Markdown headings, updated the ten drifted `<a id>` anchors in `cs_08.305` and their live references (including `tools/architecture/regression_scenarios.json` and `project/CONSTITUTIONAL_REGRESSION_SCENARIOS.md`), and split `subcore_04.020` §7.3 into §§7.3.1–7.3.3.
+  - **`ch10_duplication` (41 → 9):** replaced all thirty-two operative near-verbatim copies of Chapter Eight in Subcores `9-B`, `9-D`, and `9-F` with concise pointers and Institution-specific summaries, keeping only the nine intentional `*In plain terms:*` parallel glosses.
+  - **Additional baseline shrinkage from touched lines:** `section_split` (216 → 214), `reference_density` (501 → 493), `structure_density` (1752 → 1738), `subcore_cite_title` (348 → 347), and `chapter_cite_name` (2565 → 2563).
+  - **Implementation consistency tracker (80/80 checked):** applied cleanup to `corpus_forum/cf_15.460_emergency_adjudication.md` (marked Done) and `corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md` (marked Checked; two subcore-migration candidates noted for custodian review: §1 non-delegable governing duties and §6.5 Tier A Emergency 3-day substitution check bound).
+  - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
