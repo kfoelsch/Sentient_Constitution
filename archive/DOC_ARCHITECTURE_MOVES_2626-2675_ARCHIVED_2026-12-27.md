@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2674
+# Archived doc_architecture move history: moves 2626–2675
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -93,3 +93,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and seventy-third move (Harassment and bullying named in education harm, custodian, asked in session, 2026-12-26, changes meaning).** Subcore 7-F §4.6.3 now says that abuse, *including harassment and bullying*, is never treated as a normal part of learning, whatever it is called, and links the definition. §4.6.1 now counts harassment beside bullying, so that the two lists match. Committed.
 
 **Two thousand six hundred and seventy-fourth move (Custodian sign-off renewed for Subcore 7-F, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off again on `subcore_07.060_public_safety_office.md`. The renewed sign-off covers the whole file as of move 2673. Recorded in `tools/architecture/custodian_signoff.json` and the subcore consistency tracker. Committed.
+
+**Two thousand six hundred and seventy-fifth move (Subcore 7-F restored to the signed-off list, custodian, asked in session, 2026-12-26, sign-off record only).** Move 2646 took Subcore 7-F off the signed-off list because its text had changed. Move 2674 recorded the custodian's renewed sign-off in the ledger note and the tracker but left the file off that list, so the progress report still counted it as unsigned. It is now listed. Committed.
