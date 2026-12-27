@@ -1,7 +1,7 @@
 # Subcore 4-G adoption transition architecture translation drafts
 
-All 56 headings have unreviewed drafts in all 19 languages.
+55 of 56 headings match current text in all 19 languages. Section 12.2.2 retains its earlier draft and requires renewed sign-off and translation review after a substantive change. Section 12.3.2 was reconciled for a navigation-only change.
 
-Source: `subcore_04.070_adoption_transition_architecture.md`, SHA-256 `76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf`. The current source matches the custodian sign-off in move 2734. The English source controls. Drafts remain unpublished.
+Source: `subcore_04.070_adoption_transition_architecture.md`, SHA-256 `973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e`. The custodian signed the earlier baseline in move 2734. Drafts remain unreviewed and unpublished.
 
 See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

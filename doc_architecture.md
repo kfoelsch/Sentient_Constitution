@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2758:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2758_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2758_ARCHIVED_2026-12-27.md) (base commit `6ab885dc3`). Entries retain their original wording.
-
-**Two thousand seven hundred and fifty-ninth move (Draft Subcore 7-B public policy office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 4.3, 4.4, 4.4.1, 4.4.2, 4.4.3, 4.5, 4.5.1, 4.5.2, 4.5.3, 4.7, 4.7.1, 4.7.2, 4.7.3 in all 19 languages. Compared these sections with the signed baseline at move 2007; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2759:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2759_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2759_ARCHIVED_2026-12-27.md) (base commit `01f9cb0308`). Entries retain their original wording.
 
 **Two thousand seven hundred and sixtieth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.4, 6.2, 7.5, 8, 8.1, 8.3, 8.4, 11, 12, 15 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Refreshed the source pins and added the new §9.2.3 bullet from move 2754 across all 19 languages.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and seventh move (Refresh Subcore 7-P and 7-Q translation source pins, custodian, asked in session, 2026-12-27).** Updated source-file hashes and draft headers after unrelated English edits in moves 2798–2799 and 2805. Verified the drafted sections still match their pinned section hashes. No translated text changed. Regenerated the translation status. Committed.
 
 **Two thousand eight hundred and eighth move (Name the National and Regional Economic Gauges, custodian decision, 2026-12-27, changes meaning).** Changes move 2770. The cycle gauge of Subcore 17-B §5 is now the National Economic Gauge, and each region has a Regional Economic Gauge with the same formula and marks. The national gauge sets how much a national tier spends and saves and the strength of the debt brake. The regional gauges set where adjustable spending goes, and a region's own adjustable spending and reserve (new §5.4). *Moving Against the Economy Is the Default* is now §5.5. Added Def.C-I46 and Def.C-I47 to Chapter Three. Updated Chapter Seventeen §3, Subcores 7-C, 7-H, 7-P, 7-Q, and 7-U, and CI-7.210. Committed.
+
+**Two thousand eight hundred and ninth move (Reconcile Subcore 4-G translation pins, custodian, asked in session, 2026-12-27).** Reconciled 55 headings across 19 languages against the signed baseline and the navigation-only change to §12.3.2. Section 12.2.2 changed substantively and retains its earlier pin for review. Updated the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

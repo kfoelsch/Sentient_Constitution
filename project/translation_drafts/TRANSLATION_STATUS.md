@@ -5,8 +5,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
-- Current complete draft units: 14497/65854 (22.0%; heading × language); partial 304, stale 11229, invalid 0, missing 39824, other/duplicate 0
-- Files with source or draft reconciliation flags: 60
+- Current complete draft units: 14497/65873 (22.0%; heading × language); partial 304, stale 11229, invalid 0, missing 39843, other/duplicate 0
+- Files with source or draft reconciliation flags: 63
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -24,10 +24,10 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 133/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 171/1520 | 0 |
-| 04 · Chapter Four: Foundational Rights | 15 | 0 | 12 | 2 | 1 | 1862/8892 | 8 |
+| 04 · Chapter Four: Foundational Rights | 15 | 0 | 12 | 2 | 1 | 1881/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3363/20178 | 2 |
+| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3344/20178 | 5 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 570/5206 | 2 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 399/2774 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
@@ -37,7 +37,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 760/1672 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 684/1767 | 2 |
+| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 684/1786 | 2 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 988/1919 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 95/323 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 763 | 16 | 591 | 2096 | 0 |
-| Bengali (bn) | 763 | 16 | 591 | 2096 | 0 |
-| Spanish (es) | 763 | 16 | 591 | 2096 | 0 |
-| Persian (fa) | 763 | 16 | 591 | 2096 | 0 |
-| French (fr) | 763 | 16 | 591 | 2096 | 0 |
-| Hindi (hi) | 763 | 16 | 591 | 2096 | 0 |
-| Indonesian (id) | 763 | 16 | 591 | 2096 | 0 |
-| Japanese (ja) | 763 | 16 | 591 | 2096 | 0 |
-| Korean (ko) | 763 | 16 | 591 | 2096 | 0 |
-| Marathi (mr) | 763 | 16 | 591 | 2096 | 0 |
-| Portuguese (pt) | 763 | 16 | 591 | 2096 | 0 |
-| Russian (ru) | 763 | 16 | 591 | 2096 | 0 |
-| Tamil (ta) | 763 | 16 | 591 | 2096 | 0 |
-| Telugu (te) | 763 | 16 | 591 | 2096 | 0 |
-| Thai (th) | 763 | 16 | 591 | 2096 | 0 |
-| Turkish (tr) | 763 | 16 | 591 | 2096 | 0 |
-| Urdu (ur) | 763 | 16 | 591 | 2096 | 0 |
-| Vietnamese (vi) | 763 | 16 | 591 | 2096 | 0 |
-| Chinese (zh) | 763 | 16 | 591 | 2096 | 0 |
+| Arabic (ar) | 763 | 16 | 591 | 2097 | 0 |
+| Bengali (bn) | 763 | 16 | 591 | 2097 | 0 |
+| Spanish (es) | 763 | 16 | 591 | 2097 | 0 |
+| Persian (fa) | 763 | 16 | 591 | 2097 | 0 |
+| French (fr) | 763 | 16 | 591 | 2097 | 0 |
+| Hindi (hi) | 763 | 16 | 591 | 2097 | 0 |
+| Indonesian (id) | 763 | 16 | 591 | 2097 | 0 |
+| Japanese (ja) | 763 | 16 | 591 | 2097 | 0 |
+| Korean (ko) | 763 | 16 | 591 | 2097 | 0 |
+| Marathi (mr) | 763 | 16 | 591 | 2097 | 0 |
+| Portuguese (pt) | 763 | 16 | 591 | 2097 | 0 |
+| Russian (ru) | 763 | 16 | 591 | 2097 | 0 |
+| Tamil (ta) | 763 | 16 | 591 | 2097 | 0 |
+| Telugu (te) | 763 | 16 | 591 | 2097 | 0 |
+| Thai (th) | 763 | 16 | 591 | 2097 | 0 |
+| Turkish (tr) | 763 | 16 | 591 | 2097 | 0 |
+| Urdu (ur) | 763 | 16 | 591 | 2097 | 0 |
+| Vietnamese (vi) | 763 | 16 | 591 | 2097 | 0 |
+| Chinese (zh) | 763 | 16 | 591 | 2097 | 0 |
 
 ## Published translations and review
 
@@ -140,7 +140,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | partial | 76/342 | [coverage](2026-12-27/ch04d_data_types_restricted_and_non_accessible/coverage.json) |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | partial | 114/779 | [coverage](2026-12-27/ch04e_data_types_creative_works_and_grants/coverage.json) |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | partial | 285/779 | [coverage](2026-12-27/ch04f_integrity_triggers_enforcement/coverage.json) |
-| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | partial · pin changed | 1026/1064 | [coverage](2026-12-27/ch04g_adoption_transition_architecture/coverage.json) |
+| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | partial · pin changed | 1045/1064 | [coverage](2026-12-27/ch04g_adoption_transition_architecture/coverage.json) |
 | [SUBCORE 4-H: SECURING ESSENTIALS](../../subcore_04.080_securing_essentials.md) | untracked | 0/323 | — |
 
 </details>
@@ -169,7 +169,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [CHAPTER SEVEN: INDEPENDENT BODIES](../../core_07.000_independent_bodies.md) | partial · pin changed · 1 unmatched headings | 437/1159 | [coverage](2026-12-25/ch07_independent_bodies/coverage.json) |
 | [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | partial | 152/494 | [coverage](2026-12-27/ch07a_electoral_office/coverage.json) |
 | [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | partial | 323/1045 | [coverage](2026-12-27/ch07b_public_policy_office/coverage.json) |
-| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | partial | 1121/1406 | [coverage](2026-12-27/ch07c_public_stewardship_office/coverage.json) |
+| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | partial · pin changed | 1102/1406 | [coverage](2026-12-27/ch07c_public_stewardship_office/coverage.json) |
 | [SUBCORE 7-D: PUBLIC INFORMATION OFFICE](../../subcore_07.040_public_information_office.md) | partial | 228/380 | [coverage](2026-12-27/ch07d_public_information_office/coverage.json) |
 | [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | partial | 285/722 | [coverage](2026-12-27/ch07e_public_risk_office/coverage.json) |
 | [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 532/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |
@@ -182,8 +182,8 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-M: PUBLIC BACKUP OFFICE](../../subcore_07.130_public_backup_office.md) | untracked | 0/456 | — |
 | [SUBCORE 7-N: PUBLIC COMPENSATION OFFICE](../../subcore_07.140_public_compensation_office.md) | partial | 19/304 | [coverage](2026-12-27/ch07n_public_compensation_office/coverage.json) |
 | [SUBCORE 7-O: PUBLIC CONSULAR AND TREATY OFFICE](../../subcore_07.150_public_consular_and_treaty_office.md) | untracked | 0/266 | — |
-| [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | partial | 19/361 | [coverage](2026-12-27/ch07p_public_infrastructure_office/coverage.json) |
-| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial | 19/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
+| [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | partial · pin changed | 19/361 | [coverage](2026-12-27/ch07p_public_infrastructure_office/coverage.json) |
+| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial · pin changed | 19/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
 | [SUBCORE 7-R: PUBLIC CONTRACTING OFFICE](../../subcore_07.180_public_contracting_office.md) | untracked | 0/285 | — |
 | [SUBCORE 7-S: PUBLIC STANDARDS OFFICE](../../subcore_07.190_public_standards_office.md) | untracked | 0/399 | — |
 | [SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE](../../subcore_07.200_public_root_cause_evaluation_office.md) | untracked | 0/380 | — |
@@ -318,7 +318,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 323/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
 | [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 361/475 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
-| [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | untracked | 0/570 | — |
+| [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | untracked | 0/589 | — |
 
 </details>
 

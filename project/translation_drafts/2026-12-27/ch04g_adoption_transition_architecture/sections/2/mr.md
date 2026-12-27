@@ -1,5 +1,5 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 92706e59c86c3a2c30c3db4551cb0eca7248b799a1dcacc5d8ea79f8baca72cc -->
 <!-- source-title: 2. Why an Adoption Transition Runs as Five Parallel Pushes -->
 <!-- source-anchor: #2-why-an-adoption-transition-runs-as-five-parallel-pushes -->

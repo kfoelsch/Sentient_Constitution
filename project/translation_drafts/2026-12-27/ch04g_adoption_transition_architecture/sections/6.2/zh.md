@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 58d3f29dfc4eed16aadeb6837815d995569c3ccc361dabf6867215d2217d519a -->
 <!-- source-title: 6.2 Constitutional Design from Inception -->
 <!-- source-anchor: #62-constitutional-design-from-inception -->

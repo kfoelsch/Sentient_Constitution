@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 3976b32a776b3b55a5c593ccd8dac9dd9a7e05daa245097c15c8dbc2cb45c0da -->
 <!-- source-title: 10. Verified Gates, Off-Ramps, and Steady-State Handoff -->
 <!-- source-anchor: #10-verified-gates-off-ramps-and-steady-state-handoff -->

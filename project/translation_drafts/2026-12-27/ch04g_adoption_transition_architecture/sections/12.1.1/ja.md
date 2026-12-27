@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: c4c140f2f4d34c84b79ae0ffdbec3b5e36d3457b5437708160e918c3cc7458f0 -->
 <!-- source-title: 12.1.1 Declaring and Timing -->
 <!-- source-anchor: #1211-declaring-and-timing -->

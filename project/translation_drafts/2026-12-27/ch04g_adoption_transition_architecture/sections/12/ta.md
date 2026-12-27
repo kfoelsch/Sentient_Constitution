@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: c9910083005c1430b282dbaf96dbcc7f51d87c543a10af9a79891902fb5c4ad8 -->
 <!-- source-title: 12. Enforcement Readiness and Interim Protection -->
 <!-- source-anchor: #12-enforcement-readiness-and-interim-protection -->

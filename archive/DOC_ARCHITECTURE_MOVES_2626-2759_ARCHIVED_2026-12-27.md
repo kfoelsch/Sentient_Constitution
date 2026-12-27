@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2758
+# Archived doc_architecture move history: moves 2626–2759
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -276,3 +276,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and fifty-seventh move (Essential treatment and basic education in the payment order, proposed to the custodian, 2026-12-27, changes meaning).** Subcore 7-H section 6 did not say where treatment under Article III-B or basic education under Article IV-B stood when money runs short. Essential treatment is now paid in line 1 with survival, and basic education in line 2 with the protected floors. The custodian was told of this change before drafting and did not object, but has not yet confirmed it. Committed.
 
 **Two thousand seven hundred and fifty-eighth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 4.3.1, 4.3.2, 4.3.3, 6.3, 6.3.1, 6.3.2, 6.3.3, 9.4, 9.4.1, 9.4.2, 9.4.3, 9.4.4 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and fifty-ninth move (Draft Subcore 7-B public policy office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 4.3, 4.4, 4.4.1, 4.4.2, 4.4.3, 4.5, 4.5.1, 4.5.2, 4.5.3, 4.7, 4.7.1, 4.7.2, 4.7.3 in all 19 languages. Compared these sections with the signed baseline at move 2007; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.

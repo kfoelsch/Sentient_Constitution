@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 3fea550d900a9926979149ec1f4e0ad66a5c7d62b5f249063bdeaaf59cf624d9 -->
 <!-- source-title: 11.7 Use in Gates, Reauthorization, and Re-Baselining -->
 <!-- source-anchor: #117-use-in-gates-reauthorization-and-re-baselining -->

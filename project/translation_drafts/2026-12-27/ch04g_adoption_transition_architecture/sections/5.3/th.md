@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 29bdb3f01feabfaa929f0e5a99379160505424cacc5251292c65e3344d2b1366 -->
 <!-- source-title: 5.3 Guarding Against Capture and Exclusion -->
 <!-- source-anchor: #53-guarding-against-capture-and-exclusion -->

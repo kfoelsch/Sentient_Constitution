@@ -687,7 +687,7 @@ Subcore 8-A system classification is fully drafted in [Subcore 8-A system classi
 
 Subcore 7-F public safety office is partially drafted in [Subcore 7-F public safety office](2026-12-27/ch07f_public_safety_office/README.md). The introduction and sections 2–3, 4, 4.1, 4.3.2, 4.4, 4.5, 4.6, 4.6.3, 5.1, 6.1–6.3, 7, 7.1, 9, 9.1, 9.2, 9.3, 10, 11, 11.2 and 11.6 have unreviewed drafts in all 19 languages. Section 1 has a partial draft. Other headings remain pending.
 
-Subcore 4-G adoption transition architecture is fully drafted in [Subcore 4-G adoption transition architecture](2026-12-27/ch04g_adoption_transition_architecture/README.md). All 56 headings have unreviewed drafts in all 19 languages.
+Subcore 4-G adoption transition architecture is partially drafted in [Subcore 4-G adoption transition architecture](2026-12-27/ch04g_adoption_transition_architecture/README.md). 55 of 56 headings match current text in unreviewed drafts in all 19 languages. Section 12.2.2 retains an earlier draft pending renewed sign-off.
 
 Subcore 6-A seats and functional separation is partially drafted in [Subcore 6-A seats and functional separation](2026-12-27/ch06a_seats_and_functional_separation/README.md). Sections 3.1, 3.2, 3.4, 3.5, 4.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 

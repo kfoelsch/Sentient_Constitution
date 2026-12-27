@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 9a9bdfa21bc90c7fd7dbd83e8a5a0a0e8a1dd6640d728d90e77d60bf57342a59 -->
 <!-- source-title: 8.1 Born-Compliant Design -->
 <!-- source-anchor: #81-born-compliant-design -->
