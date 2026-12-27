@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: 5a495612bf398c5512c39d3b41e337cce320949f5abaaf6669f100852b7a7298 -->
 <!-- source-title: 8. Alignment Rating and Forum Contest -->
 <!-- source-anchor: #8-alignment-rating-and-forum-contest -->

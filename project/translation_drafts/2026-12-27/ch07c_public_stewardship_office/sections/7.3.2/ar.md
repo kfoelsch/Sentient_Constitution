@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: 3703fcfacd56693ee9b753134c91a1ddec2acd5c68b76b4d1a68992c1f1adb11 -->
 <!-- source-title: 7.3.2 Proportional by Class -->
 <!-- source-anchor: #732-proportional-by-class -->

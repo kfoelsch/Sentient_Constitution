@@ -1,18 +1,18 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
-<!-- canonical-section-sha256: 26af9db0a9e9975cd2fd7eddfd2d48f734860f8c3d54015a0865213e1872001d -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
+<!-- canonical-section-sha256: 95b851c03c41a814906eec31dd825cb7785d15b083ae0d6ec683b51ff75984df -->
 <!-- source-title: 6.3.4 The Boom Test -->
 <!-- source-anchor: #634-the-boom-test -->
 <!-- translation-status: AI-assisted, unreviewed -->
 
 <a id="634-the-boom-test"></a>
-##### 6.3.4 Test d’expansion
+##### 6.3.4 Le test de plein essor
 
-Le bureau fixe aussi le **test d’expansion**, qui détermine quand l’économie est en plein essor selon [le Sous-noyau 17-B §5 Trois bandes économiques](subcore_17.020_public_spending.md#5-three-economic-bands) :
+Le bureau établit aussi le **test de plein essor**. Avec le test de récession, il fixe les repères de l’indicateur du cycle de [Sous-core 17-B §5 L’indicateur du cycle](subcore_17.020_public_spending.md#5-the-cycle-gauge) :
 
 - **Trois signes réunis :** le test n’est satisfait que si les trois sont présents :
-  - **Production :** l’économie produit plus que sa tendance ;
-  - **Travail :** les emplois sont abondants et peu d’êtres sensibles souhaitant travailler, ou travailler davantage, sont sans travail, et
-  - **Revenu :** le revenu médian réel dépasse son précédent sommet, de sorte que les gains au sommet seuls ne constituent jamais une expansion.
-- **Seuils publiés :** le bureau publie aussi ce qui constitue une chute brutale déclenchant immédiatement une récession et ce qui constitue une inflation élevée selon [le Sous-noyau 17-B §6 Évolution des dépenses](subcore_17.020_public_spending.md#6-how-spending-moves).
-- **Même rythme, mêmes responsables :** le test d’expansion et ces seuils changent et s’appliquent comme les §6.3.2 (*Quand il change*) et §6.3.3 (*Qui l’applique*) le prévoient pour le test de récession.
+  - **Production :** l’économie produit au-dessus de sa tendance ;
+  - **Travail :** les emplois sont nombreux et peu d’êtres sensibles qui veulent travailler, ou travailler davantage, en sont privés ; et
+  - **Revenu :** le revenu médian réel dépasse son sommet précédent, de sorte que les seuls gains au sommet ne constituent jamais un plein essor.
+- **Publié avec lui :** le bureau publie aussi la formule de l’indicateur, son repère normal, ce qui constitue une chute brutale et ce qui constitue une inflation élevée selon [Sous-core 17-B §6 Comment évoluent les dépenses](subcore_17.020_public_spending.md#6-how-spending-moves).
+- **Même rythme, mêmes responsables :** tous ces éléments changent et sont appliqués comme le prévoient le §6.3.2 (*Quand il change*) et le §6.3.3 (*Qui l’applique*) pour le test de récession.

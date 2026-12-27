@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: 39d4e7af1d2a1867184cc27934ede5d84a2c1d23c28f52e5952d4c036bb9da51 -->
 <!-- source-title: 10.5.2 How It Is Reviewed -->
 <!-- source-anchor: #1052-how-it-is-reviewed -->

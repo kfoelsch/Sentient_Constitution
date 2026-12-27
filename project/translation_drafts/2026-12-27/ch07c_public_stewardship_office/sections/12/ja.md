@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: 066405a78b3254ab4b6fb246bde3a8dc9e41ebfec7031af769179bf677b74510 -->
 <!-- source-title: 12. Speaking for Future Generations -->
 <!-- source-anchor: #12-speaking-for-future-generations -->

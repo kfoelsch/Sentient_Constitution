@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: 614562564f6dc28ce31a21d402ca7fac942b6e030a6015f4e48d9b576c74f7b0 -->
 <!-- source-title: 4.3.3 What Is at Stake -->
 <!-- source-anchor: #433-what-is-at-stake -->

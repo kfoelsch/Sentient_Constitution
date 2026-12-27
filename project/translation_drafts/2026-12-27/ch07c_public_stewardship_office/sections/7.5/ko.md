@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: 6cc7152fcd2647ef0eb56b6d90f7f16f077959123e9410d63a90a0afa3260734 -->
 <!-- source-title: 7.5 Failure to Submit -->
 <!-- source-anchor: #75-failure-to-submit -->

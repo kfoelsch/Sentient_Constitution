@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: c7e929609e7dac87a8ff2b82e0a2997e06231d9d6c994b3efd42ac8f9ee23289 -->
 <!-- source-title: 10.5.1 What Is Rated and the Scale -->
 <!-- source-anchor: #1051-what-is-rated-and-the-scale -->

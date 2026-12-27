@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: cc6df13492118f5f089f6af80b8c93ac1d9005a7ac5471606b2ddd4cb2b5d4b1 -->
 <!-- source-title: 10.2 Unconventional Research -->
 <!-- source-anchor: #102-unconventional-research -->

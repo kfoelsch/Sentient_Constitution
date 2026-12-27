@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: f760b580cb157646e1da0aa75439a2010cdb8196a150811b8f61a927dc12e239 -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
 <!-- canonical-section-sha256: a39e95a05ece115ad3f5eba85e65235f7cc6d571429deb97a88b7817dce05f72 -->
 <!-- source-title: 7.3.1 The Schedule -->
 <!-- source-anchor: #731-the-schedule -->
