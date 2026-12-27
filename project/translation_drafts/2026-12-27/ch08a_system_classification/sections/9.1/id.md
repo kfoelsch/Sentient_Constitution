@@ -1,0 +1,16 @@
+<!-- locale: id -->
+<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- canonical-section-sha256: 718084e895774c14d4a5fea8d6cebd2981ae0d6c676b28f7fe3edd3be1d60bd6 -->
+<!-- source-title: 9.1 Where a Challenge Goes -->
+<!-- source-anchor: #91-where-a-challenge-goes -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="91-where-a-challenge-goes"></a>
+#### 9.1 Ke Mana Gugatan Diajukan
+
+Temuan klasifikasi yang didasarkan pada [Materialitas Spesifik Ranah](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) digugat melalui jalur yang sudah ada untuknya, tanpa menambah kantor, forum, atau biaya:
+
+- **Untuk Sistem:** [CS-8.305 §7.4 Gugat Catatan Klasifikasi Sistem](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record);
+- **Untuk Institusi:**
+  - [Subcore 9-F §4.2 Pemicu Pembukaan Kembali](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers); dan
+  - [Subcore 9-F §5 Menggugat Sertifikasi](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).
