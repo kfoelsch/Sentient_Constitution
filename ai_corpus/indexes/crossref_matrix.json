@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/crossref_matrix.schema.json",
-  "generated_at": "2026-12-27T09:00:05+00:00",
+  "generated_at": "2026-12-27T09:07:31+00:00",
   "description": "Source-derived file-to-file Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"nodes": "[id, type]", "anchors": "distinct anchor strings", "edges": "[source_index, [[target_index, count, [anchor_index, ...]], ...]]"},
@@ -2026,7 +2026,7 @@
 "#44-shared-consent-integrity",
 "#462-disclosure-consent-and-sharing",
 "#464-biography-and-historical-use",
-"#privacy-link",
+"#74-privacy-link",
 "#3-type-e-environmental-emergency-and-survival-coordination-data",
 "#4-type-g-governance-and-operational-source-data",
 "#84-the-grant-record",

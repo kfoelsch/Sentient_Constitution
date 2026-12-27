@@ -1599,12 +1599,12 @@
       "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.m"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
-      "snippet": "- **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certificat"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::bb294f59ced1",
+      "snippet": "This factor does not narrow the handling of any **[Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::cf01c0b77345",
-      "snippet": "This factor does not narrow the handling of any **[Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs"
+      "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
+      "snippet": "- **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certificat"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::e34366dd0e58",
