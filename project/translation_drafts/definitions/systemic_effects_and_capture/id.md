@@ -1,0 +1,25 @@
+# Def.C-S10 - id
+
+<!-- AI-assisted draft, unreviewed. Source: definitions/capture_and_resistance.md, definition SHA-256 dd0375f86cd3619329881df513363a965463e2398c68781fb31a288fec687a7e. -->
+
+<a id="systemic-effects-and-capture"></a>
+<a id="systemic-effects-and-capture-semi-independent"></a>
+
+### Def.C-S10 Dampak Sistemik dan Penangkapan
+
+**Konteks semi-independen (definisi komponen dapat berlaku di luar lingkup penerapan bersama)**
+
+- Penerapan bersama: ketika dampak interaksi, materialitas yang diperkuat, atau risiko penangkapan bersifat material.
+- Lingkup: ketika penerapan bersama terpenuhi, bagaimana sistem berinteraksi, kapan interaksi meningkatkan taruhan, dan kapan kekuasaan terpusat membelokkan aturan. Ini adalah ranah Kontinuitas bagi dampak interaksi, materialitas yang diperkuat, dan risiko penangkapan.
+- Batas kelompok: baca bersama [Batas, Integritas, dan Keluar dari Sistem](../../../../definitions/systems_institutions_charters.md#defc-s9-system-boundaries-integrity-and-exit) untuk lingkup dan keluar, serta [Bab Dua §19 Penyelarasan Insentif dan Penangkapan Sistem](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) bila desain insentif terlibat.
+
+**Anggota kelompok topik. Kelompok ini mencakup.**
+
+- [Sistemik](../../../../definitions/capture_and_resistance.md#defc-s103-systemic): dampak dari interaksi dan [Ketergantungan](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency), bukan dari satu komponen saja;
+- [Materialitas Sistemik](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality): ambang ketika interaksi membuat total [Dampak Material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) melebihi jumlah bagian yang terpisah;
+- [Penangkapan Sistem](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture): sisi integritas, yakni insentif atau kekuasaan terpusat yang merusak [Tata Kelola](../../../../definitions/governance_architecture.md#defa-s43-governance), [Pengawasan](../../../../definitions/apex_oversight_leg.md#oversight-constitutional), atau [Dapat Digugat](../../../../definitions/accountability_and_redress.md#defa-s17-contestability);
+- [Anti-Penangkapan](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture): sisi pencegahan, perlindungan yang dapat diperkirakan dan disesuaikan dengan [kepentingan material](../../../../core_00.000_preamble.md#material-stake) agar distorsi tidak mengakar.
+
+*Pengukuran: diukur dalam keluarga pengukuran Kontinuitas. Ukuran konkret terdapat pada definisi anggota di bawah.*
+
+---

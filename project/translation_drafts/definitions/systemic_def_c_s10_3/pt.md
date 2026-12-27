@@ -1,0 +1,65 @@
+# Def.C-S10.3 - pt
+
+<!-- AI-assisted draft, unreviewed. Source: definitions/capture_and_resistance.md, definition SHA-256 2a9452d828fa47ea831ce3c1c1170c5d7eb1d4db1d9824892d9344c6d4c7389f. -->
+
+<a id="systemic"></a>
+
+#### Def.C-S10.3 Sistêmico
+
+<details>
+<summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
+
+- Componente do grupo: [Efeitos sistêmicos e captura](../../../../definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- Ler com:
+  - [Materialidade sistêmica](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
+  - [Dependência](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [Risco](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk),
+  - [Falha em cascata](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [Materialidade](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+
+</details>
+
+<br>
+
+*Em termos simples, efeitos que surgem de como os sistemas interagem e dependem uns dos outros, não de uma parte isolada.*
+
+- **O que é**
+  - **Dentro do escopo:**
+    - **Abrange efeitos de interações de sistemas e relações de Dependência, inclusive os decorrentes de [Dependência](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
+      - interação entre dois ou mais componentes;
+      - propagação entre sistemas ligada à dependência;
+      - retroalimentação entre componentes e dependências;
+      - acúmulo de efeitos individuais abaixo do limiar.
+    - Regra: avaliar efeitos das interações e relações de dependência dos sistemas.
+    - Não é defesa: um efeito isolado não estabelece interação sistêmica.
+  - **Fora do escopo:**
+    - efeitos de um componente sem interação;
+    - efeitos sem propagação entre sistemas ligada à dependência.
+<a id="systemic-a"></a>
+- **Como medir e avaliar**
+  - **Medida primária:** [Família de medição da Continuidade](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Seres sencientes e sistemas podem durar, ecologicamente, com confiabilidade e através de falhas?*
+
+    **Avaliação primária: rastrear efeitos de interação entre**
+    - componentes;
+    - relações de Dependência [Dependência](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - ciclos de retroalimentação entre eles.
+
+    Aplicar o rastreio quando a análise isolada subestimar vias de interação materiais para:
+    - [Materialidade](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality);
+    - [Risco](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk);
+    - [Materialidade sistêmica](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
+  - Medida secundária: comedidas que revelam interações ignoradas pela análise de um componente:
+    - [Materialidade sistêmica](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
+    - [Dependência](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - [Falha em cascata](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+    - [Materialidade](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+
+    Avaliação secundária: ao verificar os achados primários, usar cada medida relevante e incorporar os achados de interação e propagação à revisão de materialidade e risco. Não parar quando cada parte parecer boa isoladamente.
+<a id="systemic-c"></a>
+- **O que deve valer**
+  - Falha primária: excluir padrões sistêmicos apenas porque nenhum elemento cruza o limiar, incluindo:
+    - avaliação por componente sem avaliar interação;
+    - propagação ligada à dependência não avaliada;
+    - efeitos individuais abaixo do limiar avaliados isoladamente quando o acúmulo é material.
+  - Falha secundária: encerrar a avaliação em elementos isolados quando [Materialidade sistêmica](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality) ou a disciplina do grupo conjunto exige avaliar interação e propagação.
+
+---

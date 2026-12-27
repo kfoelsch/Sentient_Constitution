@@ -1,0 +1,25 @@
+# Def.C-S10 - mr
+
+<!-- AI-assisted draft, unreviewed. Source: definitions/capture_and_resistance.md, definition SHA-256 dd0375f86cd3619329881df513363a965463e2398c68781fb31a288fec687a7e. -->
+
+<a id="systemic-effects-and-capture"></a>
+<a id="systemic-effects-and-capture-semi-independent"></a>
+
+### Def.C-S10 प्रणालीगत परिणाम आणि ताबा
+
+**अर्ध-स्वतंत्र संदर्भ (घटक व्याख्या संयुक्त वापराच्या कक्षेबाहेरही लागू होऊ शकतात)**
+
+- संयुक्त वापर: परस्परक्रियेचे परिणाम, वाढलेली भौतिक महत्ता किंवा ताब्याचा धोका महत्त्वाचा असतो तेव्हा.
+- व्याप्ती: संयुक्त वापर लागू असताना प्रणाली कशा परस्परक्रिया करतात, त्या केव्हा जोखीम वाढवतात आणि एकवटलेली सत्ता केव्हा नियम वाकवते. परस्परक्रिया, वाढलेली महत्ता व ताब्याचा धोका यांचे हे सातत्य क्षेत्र आहे.
+- गटाची सीमा: व्याप्ती व निर्गमनासाठी [प्रणालीच्या सीमा, सचोटी आणि निर्गमन](../../../../definitions/systems_institutions_charters.md#defc-s9-system-boundaries-integrity-and-exit) आणि प्रोत्साहन रचना संबंधित असेल तेव्हा [अध्याय दोन §19 प्रोत्साहन सुसंगती व प्रणाली ताबा](../../../../core_02.050_governance_incentive_application.md#19-incentive-alignment-and-system-capture) सोबत वाचा.
+
+**विषयगटाचे सदस्य. यात समाविष्ट.**
+
+- [प्रणालीगत](../../../../definitions/capture_and_resistance.md#defc-s103-systemic): एका घटकातून नव्हे तर परस्परक्रिया आणि [अवलंबित्व](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) मधून उद्भवणारे परिणाम;
+- [प्रणालीगत महत्ता](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality): ज्या मर्यादेवर परस्परक्रियेमुळे एकूण [महत्त्वपूर्ण परिणाम](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) वेगळ्या भागांच्या बेरजेपेक्षा जास्त होतो;
+- [प्रणाली ताबा](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture): सचोटीची बाजू, म्हणजे [शासन](../../../../definitions/governance_architecture.md#defa-s43-governance), [देखरेख](../../../../definitions/apex_oversight_leg.md#oversight-constitutional) किंवा [आव्हानक्षमता](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) विकृत करणारी एकवटलेली प्रोत्साहने किंवा सत्ता;
+- [ताबा प्रतिबंध](../../../../definitions/capture_and_resistance.md#defc-s101-anti-capture): प्रतिबंधाची बाजू, [महत्त्वपूर्ण हित](../../../../core_00.000_preamble.md#material-stake) प्रमाणे मोजलेली पूर्वानुमेय संरक्षणे जी विकृती स्थिर होऊ देत नाहीत.
+
+*मोजमाप: सातत्य मापन कुटुंबात मोजले जाते. ठोस मापे खालील घटक व्याख्यांत आहेत.*
+
+---

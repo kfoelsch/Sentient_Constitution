@@ -744,3 +744,5 @@ Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](def
 Subcore 17-B public spending and the economic cycle is fully drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). 31 of 31 headings have unreviewed drafts in all 19 languages.
 
 Def.A-S2 and its separate member definitions Def.A-S2.1 and Def.A-S2.2 have [protected-reporting drafts](definitions/protected_reporting/) in all 19 languages. The drafts match the signed English baseline and await independent review.
+
+Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
