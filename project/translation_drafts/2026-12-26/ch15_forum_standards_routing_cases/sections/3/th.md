@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: c67ddd7e15fa37c8658282b5c25877337009e6735bb27b52b1d87f50eaf8bbd5 -->
+<!-- source-file-sha256: 3ca93385c98973ad0937b9f3687c546ba3b1fc7f99528dd5be9e2054ba65b239 -->
 <!-- canonical-section-sha256: 179c6584dc973c91eab20e7724602b5d5883cd4aa84b9fbfd784f7031376fca3 -->
 <!-- source-title: 3. Forum Family Supervision and Standards -->
 <!-- source-anchor: #3-forum-family-supervision-and-standards -->

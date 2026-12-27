@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: 3e2b364afcc77b8dbbb49474913b95732c66c4081bf547bb27864ac078dc8dd4 -->
 <!-- source-title: 5.3 Windows for Particular Steps -->
 <!-- source-anchor: #53-windows-for-particular-steps -->

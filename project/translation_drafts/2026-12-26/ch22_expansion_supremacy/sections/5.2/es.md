@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 757f8262a81cecd7ae6208d6ec4644ba3a6d8cb9fdee431c25ccf9790efcf73d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: b2ebe65c153887b82a486156a83f45f3a885e03667f45a6b271bf122b3bdc46a -->
 <!-- source-title: 5.2 Stricter External Protections -->
 <!-- source-anchor: #52-stricter-external-protections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 
 *En términos sencillos: si la ley local o un tratado es más exigente que esta **Constitución** en protección de seres sintientes, seguridad o rendición de cuentas, siga la regla más estricta. Si obligara a violar la Seguridad o la Verdad, interprete para maximizar la protección dentro de esos dos límites firmes.*
 
-Cuando el derecho externo válido, un reglamento o una obligación de tratado aplicable al adoptante impone protecciones más estrictas, rige el requisito más estricto. Las protecciones pueden referirse a los seres sintientes, la seguridad, la integridad epistémica, la transparencia o la rendición de cuentas. La regla se aplica cuando el requisito puede respetarse sin forzar la violación de los principios no negociables del Capítulo Dos (Seguridad y Verdad). Si hay varias interpretaciones razonables, debe favorecerse la máxima protección compatible con esas restricciones.
+Cuando el derecho externo válido, un reglamento o una obligación de tratado aplicable al adoptante impone protecciones más estrictas, rige el requisito más estricto. Las protecciones pueden referirse a los seres sintientes, la seguridad, la integridad epistémica, la transparencia o la rendición de cuentas. La regla se aplica cuando el requisito puede respetarse sin forzar la violación de los principios no negociables del Capítulo Dos (*Valores y principios*) (Seguridad y Verdad). Si hay varias interpretaciones razonables, debe favorecerse la máxima protección compatible con esas restricciones.

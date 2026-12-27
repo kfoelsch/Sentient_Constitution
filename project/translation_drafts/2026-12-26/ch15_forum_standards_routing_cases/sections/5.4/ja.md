@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: c67ddd7e15fa37c8658282b5c25877337009e6735bb27b52b1d87f50eaf8bbd5 -->
+<!-- source-file-sha256: 3ca93385c98973ad0937b9f3687c546ba3b1fc7f99528dd5be9e2054ba65b239 -->
 <!-- canonical-section-sha256: 960ac3ec2fa545ab49b0557007a059c03f6ade3bc91326a81eeea0391e86e0f4 -->
 <!-- source-title: 5.4 Contests of Certification Records -->
 <!-- source-anchor: #54-contests-of-certification-records -->

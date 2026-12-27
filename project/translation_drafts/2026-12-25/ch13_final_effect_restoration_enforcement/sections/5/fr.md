@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
+<!-- canonical-section-sha256: 8a06e92d8ee759516055f6268335c46fd87043102643e1ecce471aebb362f0f9 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@ Les conséquences de ce chapitre ne comptent que si des institutions réelles pe
   - surveiller les suites ;
   - faire respecter les garanties ; et
   - réexaminer les verrous.
-- **À lire avec :** **Article XVII-B** (*Droit au recours et à la réparation*), et [Chapitre Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) pour la supervision des forums.
+- **À lire avec :** **Article XVII-B** (*Droit au recours et à la réparation*), et [Chapitre Quinze — normes, orientation et affaires de forum](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) pour la supervision des forums.
 
 L’intégration du statut échoue si les conséquences restent sur papier. Les adoptants doivent conserver la capacité pratique et rapide de :
 

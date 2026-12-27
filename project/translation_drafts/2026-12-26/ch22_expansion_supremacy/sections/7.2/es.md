@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@ Cuando esta Constitución se usa, invoca o aplica dentro de un marco jurídico e
 La alineación con un marco jurídico externo:
 
 - no convierte el uso como guía operativa, la cita o la práctica de «seguirla» en adopción;
-- no autoriza reducir los mínimos de no regresión del **Capítulo Veinte**, los mínimos de derechos del **Capítulo Cuatro** o las restricciones de Seguridad y Verdad del **Capítulo Dos** señalando normas externas más débiles, como ya prohíben [§5.2 Protecciones externas más estrictas](#52-stricter-external-protections) y [§5.3 Divulgación y mitigación de conflictos](#53-conflict-disclosure-and-mitigation);
+- no autoriza reducir los mínimos de no regresión del **Capítulo Veinte** (*No regresión*), los mínimos de derechos del **Capítulo Cuatro** (*Derechos fundamentales*) o las restricciones de Seguridad y Verdad del **Capítulo Dos** (*Valores y principios*) señalando normas externas más débiles, como ya prohíben [§5.2 Protecciones externas más estrictas](#52-stricter-external-protections) y [§5.3 Divulgación y mitigación de conflictos](#53-conflict-disclosure-and-mitigation);
 - no exime de los deberes de [§6.1 Cooperación de buena fe](#61-good-faith-cooperation) cuando se invoque legalmente una jurisdicción externa competente; y
 - no permite usar un conflicto alegado como pretexto para el cumplimiento selectivo, la búsqueda del foro más favorable o la evasión de obligaciones relativas a los mínimos de derechos.
 

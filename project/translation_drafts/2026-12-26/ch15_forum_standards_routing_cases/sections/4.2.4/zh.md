@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: c67ddd7e15fa37c8658282b5c25877337009e6735bb27b52b1d87f50eaf8bbd5 -->
+<!-- source-file-sha256: 3ca93385c98973ad0937b9f3687c546ba3b1fc7f99528dd5be9e2054ba65b239 -->
 <!-- canonical-section-sha256: 7531b2489ae3b4a25cb7a01aeb83f036391cf6166ae1bdc8083e7c0769ccfe8c -->
 <!-- source-title: 4.2.4 Initial Access and Timing -->
 <!-- source-anchor: #424-initial-access-and-timing -->

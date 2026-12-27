@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17 -->
-<!-- canonical-section-sha256: bed979312d528d5ed1982e3ef94d89b5eb229406f2193f18ae2c738690c513a7 -->
+<!-- source-file-sha256: 9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21 -->
+<!-- canonical-section-sha256: 78e16b699f314a4f02416d9f3a66c98d597d52f05ee3387ba0e67e16b8bed716 -->
 <!-- source-title: 2. Why Incorporation Exists -->
 <!-- source-anchor: #2-why-incorporation-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@ El texto de implementación sigue mejorando y los adoptantes lo adoptan en disti
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los seres sintientes conocen las protecciones que les corresponden;
     - [Continuidad](core_00.000_preamble.md#continuity): un registro claro de adopción mantiene estable el texto a lo largo del tiempo;
-- Principios del Capítulo Dos:
+- Principios del Capítulo Dos (*Valores y principios*):
   - [§14.4 Resolución de conflictos de significado constitucional](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
   - [§14.4.3 Capa de incorporación](core_02.030_constitutional_interpretation.md#1443-incorporation-layer);
   - [§15.4 Documento en el momento de la acción](core_02.040_stewardship_capacity_principles.md#154-document-at-action);

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17 -->
-<!-- canonical-section-sha256: bed979312d528d5ed1982e3ef94d89b5eb229406f2193f18ae2c738690c513a7 -->
+<!-- source-file-sha256: 9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21 -->
+<!-- canonical-section-sha256: 78e16b699f314a4f02416d9f3a66c98d597d52f05ee3387ba0e67e16b8bed716 -->
 <!-- source-title: 2. Why Incorporation Exists -->
 <!-- source-anchor: #2-why-incorporation-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims): இவ்வத்தியாயம் சேவையாற்றும் இரு நோக்கங்களும்:
     - [செழிப்பு](core_00.000_preamble.md#flourishing): உணர்வுள்ள உயிர்கள் தங்களுக்குப் பொருந்தும் பாதுகாப்புகளை அறிகின்றன;
     - [தொடர்ச்சி](core_00.000_preamble.md#continuity): தெளிவான ஏற்புப் பதிவு காலப்போக்கில் உரையை நிலையாக வைத்திருக்கிறது;
-- இரண்டாம் அத்தியாயக் கொள்கைகள்:
+- இரண்டாம் அத்தியாயக் (*மதிப்புகளும் கோட்பாடுகளும்*) கொள்கைகள்:
   - [§14.4 அரசியலமைப்புப் பொருள் முரண்பாட்டுத் தீர்வு](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
   - [§14.4.3 இணைப்பு அடுக்கு](core_02.030_constitutional_interpretation.md#1443-incorporation-layer);
   - [§15.4 செயலின் போதுள்ள ஆவணம்](core_02.040_stewardship_capacity_principles.md#154-document-at-action);

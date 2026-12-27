@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: d03cba20b5d87b2a444a82568f2784567ec1814173e81673650c7cdf6948d03d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 4157b6346c4f006bc8becb2e5f6c31069b56294165b9a866fcc5ca2bf2dab2e0 -->
 <!-- source-title: 2. Why Expansion and Supremacy Rules Exist -->
 <!-- source-anchor: #2-why-expansion-and-supremacy-rules-exist -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@ Los nuevos derechos y las salvaguardias más fuertes necesitan una vía sencilla
   - [Dos fines constitucionales](core_00.000_preamble.md#two-constitutional-aims): ambos fines a los que sirve este capítulo:
     - [Prosperidad](core_00.000_preamble.md#flourishing): los seres sintientes conservan sus protecciones donde se aplica la Constitución;
     - [Continuidad](core_00.000_preamble.md#continuity): la Constitución puede crecer manteniéndose íntegra;
-- Principios del Capítulo Dos:
+- Principios del Capítulo Dos (*Valores y principios*):
   - [§2.1 Restricciones de principios no negociables: seguridad y verdad](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§13 Prohibición de anulación absoluta](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§14.4 Resolución de conflictos de significado constitucional](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);

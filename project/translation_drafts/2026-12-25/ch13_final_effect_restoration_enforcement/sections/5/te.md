@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
+<!-- canonical-section-sha256: 8a06e92d8ee759516055f6268335c46fd87043102643e1ecce471aebb362f0f9 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - అమలును పర్యవేక్షించడం;
   - రక్షణలను అమలు చేయడం; మరియు
   - లాక్‌లను సమీక్షించడం.
-- **కలిపి చదవండి:** **అధికరణం XVII-B** (*నివారణ, పరిహార హక్కు*), వేదిక పర్యవేక్షణకు [అధ్యాయం పదిహేను](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
+- **కలిపి చదవండి:** **అధికరణం XVII-B** (*నివారణ, పరిహార హక్కు*), వేదిక పర్యవేక్షణకు [అధ్యాయం పదిహేను — ప్రమాణాలు, మార్గ నిర్ధారణ, వేదిక కేసులు](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
 
 పరిణామాలు కాగితంపైనే ఉంటే స్థితి సమీకరణ విఫలమవుతుంది. స్వీకర్తలు వీటికి సమయానుకూల ఆచరణాత్మక సామర్థ్యం ఉంచాలి:
 

@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: fdcc4f0c393b85e5198c3402a04ae6fdf17c5ecf5130f0df73b815d508a06e58 -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 907135c5c0a6a1762bd30dfd93671ea9d2b867d48adb4cf70c659c29a0c6ba6c -->
 <!-- source-title: 2. Why Amendment Procedure Exists -->
 <!-- source-anchor: #2-why-amendment-procedure-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): উভয় লক্ষ্যই এই অধ্যায় পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সেন্টিয়েন্টদের আস্থা না হারিয়ে সংবিধান তাদের জন্য উন্নত হতে পারে;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): পরিবর্তনের ন্যায্য পদ্ধতি পাঠ অক্ষুণ্ণ রেখে তাকে সজীব রাখে;
-- দ্বিতীয় অধ্যায়ের নীতিসমূহ:
+- দ্বিতীয় অধ্যায়ের (*মূল্যবোধ ও নীতি*) নীতিসমূহ:
   - [§5 Truth (জ্ঞানগত সততা Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§16.7 অংশীজনের স্বার্থ প্রতিনিধিত্বের কর্তব্য](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
   - [§17.4 Ongoing Justification](core_02.050_governance_incentive_application.md#174-ongoing-justification);

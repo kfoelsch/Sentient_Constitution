@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 5740b4548b34e81adc8df827ac17297be8aed96403c78162ddc706934f8735e5 -->
 <!-- source-title: 5. How Assemblies Decide -->
 <!-- source-anchor: #5-how-assemblies-decide -->

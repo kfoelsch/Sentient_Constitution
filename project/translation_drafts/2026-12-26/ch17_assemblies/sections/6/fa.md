@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: 34f75e913c47bf3a26f977fc82d4ab691fcb16f6fce1c74bc57aa3646b79b52d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
+<!-- canonical-section-sha256: f7bdb8266e54ad7dfacbdbce1e6a3e69eebc70c3e0045aa4ceb03747cf0bcbed -->
 <!-- source-title: 6. Executives -->
 <!-- source-anchor: #6-executives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@
 - **پاسخگویی به مجلس:** قوه اجرایی به پرسش‌های مجلس پاسخ می‌دهد، در تحقیقات آن حاضر می‌شود و قواعد و بودجه آن را اجرا می‌کند.
 - **قابل برکناری:** مجلس می‌تواند با رأی عدم اعتماد قوه اجرایی را برکنار کند. لازم نیست رأی جانشینی را نام ببرد. مجلس ظرف یک هفته جانشین را برمی‌گزیند و تا آن زمان قوه اجرایی پیشین فقط امور عادی را به‌صورت سرپرستی انجام می‌دهد.
 - **مدت:** قوه اجرایی از زمان گزینش حداکثر 5 سال خدمت می‌کند، چه در آغاز انتخاب شده باشد چه پس از رأی عدم اعتماد جانشین شده باشد.
-- **کرسی‌های جداگانه:** قوه اجرایی عمل را آغاز و اجرا می‌کند؛ ثبت و اعتراض طبق [فصل ششم](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) در کرسی‌های جداگانه می‌مانند.
+- **کرسی‌های جداگانه:** قوه اجرایی عمل را آغاز و اجرا می‌کند؛ ثبت و اعتراض طبق [فصل ششم — استقلال کارکردی و تفکیک وظایف](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) در کرسی‌های جداگانه می‌مانند.

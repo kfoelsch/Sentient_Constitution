@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: 5e9a3bba45dd52b661263f62b284a32315427b2f2f66687998b2a31beaa088eb -->
 <!-- source-title: 8. Forum Support Before, during, and After Review — Oversight Architecture -->
 <!-- source-anchor: #8-forum-support-before-during-and-after-review--oversight-architecture -->

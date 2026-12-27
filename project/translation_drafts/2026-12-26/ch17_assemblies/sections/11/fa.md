@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 0540c0ded906623b92faa18af8eec83c32892bb4aad6aa7ef6646e5c28453261 -->
 <!-- source-title: 11. Foreign Affairs, Treaties, and Diplomatic Service -->
 <!-- source-anchor: #11-foreign-affairs-treaties-and-diplomatic-service -->

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
+<!-- canonical-section-sha256: 8a06e92d8ee759516055f6268335c46fd87043102643e1ecce471aebb362f0f9 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - தொடர் நிறைவேற்றத்தைக் கண்காணித்தல்,
   - பாதுகாப்புகளை அமல்படுத்துதல், மற்றும்
   - பூட்டுகளை மறுஆய்வு செய்தல்.
-- **இவற்றுடன் வாசிக்கவும்.** **உறுப்பு XVII-B** (*தீர்வும் நிவாரணமும் பெறும் உரிமை*), மன்ற மேற்பார்வைக்கு [பதினைந்தாம் அத்தியாயம்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
+- **இவற்றுடன் வாசிக்கவும்.** **உறுப்பு XVII-B** (*தீர்வும் நிவாரணமும் பெறும் உரிமை*), மன்ற மேற்பார்வைக்கு [பதினைந்தாம் அத்தியாயம் — தரநிலைகள், வழிநடத்தல் மற்றும் மன்ற வழக்குகள்](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases).
 
 விளைவுகள் காகிதத்தில் மட்டுமிருந்தால் நிலை ஒருங்கிணைப்பு தோல்வியடைகிறது. ஏற்பாளர்கள் பின்வருவனவற்றிற்கான நடைமுறைத் திறனை உரிய நேரத்தில் பேண வேண்டும்
 

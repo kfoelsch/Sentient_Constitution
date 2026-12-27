@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">Definition:</span></strong> [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*به زبان ساده، ارزیابان نخست جایگاه اثر فصل دهم را می‌پذیرند، سپس تصویری منسجم از آنچه رخ داده می‌سازند، یک واقعه، یک کارزار پایدار یا رویداد یکپارچه دیگری. برای تصمیم درباره اعمال تعیین ضد قانون اساسی شش بررسی را به کار می‌برند: قصد، سوابق، عقب‌گرد، انسداد عملی، تصرف قهری و بی‌اثر کردن عملی جبران. خطای واقعی نگارش که بی‌درنگ اصلاح شود می‌تواند در برخی موارد تغییر یا سابقه مانع تعیین شود، اما مسیر واقعی کودتا را توجیه نمی‌کند. اگر فقط بررسی عقب‌گرد یا انسداد عملی محقق باشد، شکست صادقانه کافی نیست. سابقه جایگاه باید هدف، آگاهی، بی‌اعتنایی بی‌پروا یا امتناع از اصلاح در صورت امکان را نیز نشان دهد. مخالفت، اعتراض، روزنامه‌نگاری و افشاگری سوءرفتار ضد قانون اساسی نیستند. یک طرح را نباید برای دست‌کاری تعیین به بخش‌های جدا تقسیم کرد.*
+*به زبان ساده، ارزیابان نخست جایگاه اثر فصل دهم (ارزیابی جایگاه) را می‌پذیرند، سپس تصویری منسجم از آنچه رخ داده می‌سازند، یک واقعه، یک کارزار پایدار یا رویداد یکپارچه دیگری. برای تصمیم درباره اعمال تعیین ضد قانون اساسی شش بررسی را به کار می‌برند: قصد، سوابق، عقب‌گرد، انسداد عملی، تصرف قهری و بی‌اثر کردن عملی جبران. خطای واقعی نگارش که بی‌درنگ اصلاح شود می‌تواند در برخی موارد تغییر یا سابقه مانع تعیین شود، اما مسیر واقعی کودتا را توجیه نمی‌کند. اگر فقط بررسی عقب‌گرد یا انسداد عملی محقق باشد، شکست صادقانه کافی نیست. سابقه جایگاه باید هدف، آگاهی، بی‌اعتنایی بی‌پروا یا امتناع از اصلاح در صورت امکان را نیز نشان دهد. مخالفت، اعتراض، روزنامه‌نگاری و افشاگری سوءرفتار ضد قانون اساسی نیستند. یک طرح را نباید برای دست‌کاری تعیین به بخش‌های جدا تقسیم کرد.*

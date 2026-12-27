@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@ Bu Anayasa dış bir hukuk çerçevesinde kullanıldığında, ileri sürüldü�
 Dış hukuk çerçevesiyle uyum:
 
 - rehber kullanımını, alıntıyı veya «izliyoruz» uygulamasını kabule dönüştürmez;
-- [§5.2 Daha Sıkı Dış Korumalar](#52-stricter-external-protections) ve [§5.3 Çatışmanın Açıklanması ve Etkilerin Azaltılması](#53-conflict-disclosure-and-mitigation) tarafından zaten yasaklandığı üzere, daha zayıf dış normlara işaret ederek **Yirminci Bölümün** gerilememe tabanlarını, **Dördüncü Bölümün** Hak Tabanlarını veya **İkinci Bölümün** Güvenlik ve Hakikat kısıtlarını azaltmaya izin vermez;
+- [§5.2 Daha Sıkı Dış Korumalar](#52-stricter-external-protections) ve [§5.3 Çatışmanın Açıklanması ve Etkilerin Azaltılması](#53-conflict-disclosure-and-mitigation) tarafından zaten yasaklandığı üzere, daha zayıf dış normlara işaret ederek **Yirminci Bölümün** (*Gerileme Yasağı*) gerilememe tabanlarını, **Dördüncü Bölümün** (*Temel Haklar*) Hak Tabanlarını veya **İkinci Bölümün** (*Değerler ve İlkeler*) Güvenlik ve Hakikat kısıtlarını azaltmaya izin vermez;
 - yetkin dış yargı yetkisi hukuka uygun ileri sürüldüğünde [§6.1 İyi Niyetli İş Birliği](#61-good-faith-cooperation) görevlerini mazur görmez; ve
 - ileri sürülen çatışmayı seçici uyum, merci seçmeciliği veya Hak Tabanı yükümlülüklerinden kaçınma bahanesi olarak kullanmaya izin vermez.
 

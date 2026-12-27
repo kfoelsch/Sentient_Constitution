@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@ Lorsque cette Constitution est utilisée, invoquée ou appliquée dans un cadre 
 L’alignement sur un cadre juridique externe :
 
 - ne transforme pas l’usage comme guide, la citation ou la pratique consistant à « la suivre » en adoption ;
-- n’autorise pas à réduire les planchers de non-régression du **Chapitre vingt**, les planchers de droits du **Chapitre quatre** ou les contraintes de Sécurité et de Vérité du **Chapitre deux** en invoquant des normes externes plus faibles, comme l’interdisent déjà [§5.2 Protections externes plus strictes](#52-stricter-external-protections) et [§5.3 Divulgation et atténuation des conflits](#53-conflict-disclosure-and-mitigation) ;
+- n’autorise pas à réduire les planchers de non-régression du **Chapitre vingt** (*Non-régression*), les planchers de droits du **Chapitre quatre** (*Droits fondamentaux*) ou les contraintes de Sécurité et de Vérité du **Chapitre deux** (*Valeurs et principes*) en invoquant des normes externes plus faibles, comme l’interdisent déjà [§5.2 Protections externes plus strictes](#52-stricter-external-protections) et [§5.3 Divulgation et atténuation des conflits](#53-conflict-disclosure-and-mitigation) ;
 - n’excuse pas les devoirs de [§6.1 Coopération de bonne foi](#61-good-faith-cooperation) lorsqu’une juridiction externe compétente est légalement invoquée ; et
 - ne permet pas d’invoquer un conflit allégué comme prétexte à une conformité sélective, au choix opportuniste du forum ou à l’évitement des obligations relatives aux planchers de droits.
 

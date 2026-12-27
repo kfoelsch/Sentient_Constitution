@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: d03cba20b5d87b2a444a82568f2784567ec1814173e81673650c7cdf6948d03d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 4157b6346c4f006bc8becb2e5f6c31069b56294165b9a866fcc5ca2bf2dab2e0 -->
 <!-- source-title: 2. Why Expansion and Supremacy Rules Exist -->
 <!-- source-anchor: #2-why-expansion-and-supremacy-rules-exist -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本章服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing)：凡宪法适用之处，有感知能力者均保有保护；
     - [延续性](core_00.000_preamble.md#continuity)：宪法可在保持完整的同时发展；
-- 第二章原则：
+- 第二章 (*价值与原则*)原则：
   - [§2.1 不可商议的原则约束：安全与真实](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth)；
   - [第13节 禁止绝对凌驾](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override)；
   - [第14.4节 宪法含义冲突的解决](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution)；

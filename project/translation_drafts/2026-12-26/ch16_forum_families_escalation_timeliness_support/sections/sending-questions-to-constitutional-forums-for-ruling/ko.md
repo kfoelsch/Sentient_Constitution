@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: 62f8c73b0c420881bf135268caf168b47be09654cc973a955822905c94d1d554 -->
 <!-- source-title: Sending Questions to **Constitutional** Forums for Ruling -->
 <!-- source-anchor: #sending-questions-to-constitutional-forums-for-ruling -->

@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17 -->
+<!-- source-file-sha256: 9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21 -->
 <!-- canonical-section-sha256: e8fd55b6977ddea7a7a8dbc09a0ebe9c2f9639018ee76644bc850fa611933b81 -->
 <!-- source-title: 3.1 Edition Pinning -->
 <!-- source-anchor: #31-edition-pinning -->

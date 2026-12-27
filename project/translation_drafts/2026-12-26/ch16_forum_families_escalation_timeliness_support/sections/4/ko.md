@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
-<!-- canonical-section-sha256: 023b348acfa9137a83aa3b9c681d5be68519dbfa3cdcb5eb0621bb8d3b3c57a1 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
+<!-- canonical-section-sha256: c5cf3d1c913947c63602fe3fadf1b2c01011a68fc9afdb35a8fb9df4823819b6 -->
 <!-- source-title: 4. Escalation and Questions for Ruling -->
 <!-- source-anchor: #4-escalation-and-questions-for-ruling -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
   - [제VI-B조: 감응 지위 판단의 최저선](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [제3장 — 감응 지위 판단](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [제XVII-B조](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy)(*판단 요청 — 정합성 판단과 일반 원칙*), 및
-  - [제XXIX-A조](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)(*정의의 목적과 범위*)부터 [제XXIX-B조](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)(*제14장 지정과 관련된 검토 안전장치*)까지.
+  - [제XXIX-A조](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope)(*정의의 목적과 범위*)부터 [제XXIX-B조](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors)(*제14장 (반헌법적 위법행위 지정) 지정과 관련된 검토 안전장치*)까지.
 </details>
 
 <details>

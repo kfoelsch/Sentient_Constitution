@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2766:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2766_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2766_ARCHIVED_2026-12-27.md) (base commit `78f33c8aba`). Entries retain their original wording.
-
-**Two thousand seven hundred and sixty-seventh move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6.3.4 in all 19 languages. Drafted the new §6.3.4 from move 2761 and refreshed source pins for the current file. The previously drafted §9.2.3 includes the bullet added in move 2754. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2767:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2767_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2767_ARCHIVED_2026-12-27.md) (base commit `6b8ba5f574`). Entries retain their original wording.
 
 **Two thousand seven hundred and sixty-eighth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.2.1, 5.2.2, 5.2.3 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and fifteenth move (Split Chapter Thirteen disclosure translations, custodian, asked in session, 2026-12-27).** Reused the earlier §3.1 translations in separate drafts for §§3.1.1–3.1.2 across 19 languages. Checked the signed baseline and updated citation titles and the tracker. The changed §3.1.3 remains pending. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand eight hundred and sixteenth move (Draft consular and contracting office translations, custodian, asked in session, 2026-12-27).** Added Subcore 7-O §2 and 7-R §§2 and 6 in all 19 languages. Checked the historical signed administrative text and citation or layout changes. Other changed text remains pending. Updated coverage and the tracker. Drafts are unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and seventeenth move (Reconcile citation titles in translation drafts, custodian, asked in session, 2026-12-27).** Updated verified citation-title changes across Chapters 13–17 and 21–23 in all 19 languages. Chapter 22 §5.2 also replaces an Urdu paragraph in the Arabic draft. Preserved older pins for substantive changes, refreshed coverage hashes, and updated the tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

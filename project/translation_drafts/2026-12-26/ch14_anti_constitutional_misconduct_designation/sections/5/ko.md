@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">정의:</span></strong> [필요성](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*쉽게 말해 평가자는 먼저 제10장의 영향 단계를 받아들이고 하나의 사건, 지속된 활동 또는 다른 통합 사건으로 일어난 일을 일관되게 파악한다. 의도, 기록, 후퇴, 현실의 차단, 무력 장악, 구제의 실질적 무효화라는 여섯 검토로 지정 적용 여부를 판단한다. 일부 변경 또는 기록 사례에서 신속히 수정한 진정한 초안 오류는 지정을 막을 수 있으나 실제 정변을 면책하지 않는다. 후퇴나 현실 차단만 충족하면 정직한 실패로는 부족하다. 지위 기록에는 목적, 인식, 위험의 무모한 무시 또는 가능했던 시정의 거부도 나타나야 한다. 이견, 시위, 언론 활동, 내부 고발은 반헌법적 위법행위가 아니다. 지정을 조작하려고 하나의 계획을 나눌 수 없다.*
+*쉽게 말해 평가자는 먼저 제10장 (지위 평가)의 영향 단계를 받아들이고 하나의 사건, 지속된 활동 또는 다른 통합 사건으로 일어난 일을 일관되게 파악한다. 의도, 기록, 후퇴, 현실의 차단, 무력 장악, 구제의 실질적 무효화라는 여섯 검토로 지정 적용 여부를 판단한다. 일부 변경 또는 기록 사례에서 신속히 수정한 진정한 초안 오류는 지정을 막을 수 있으나 실제 정변을 면책하지 않는다. 후퇴나 현실 차단만 충족하면 정직한 실패로는 부족하다. 지위 기록에는 목적, 인식, 위험의 무모한 무시 또는 가능했던 시정의 거부도 나타나야 한다. 이견, 시위, 언론 활동, 내부 고발은 반헌법적 위법행위가 아니다. 지정을 조작하려고 하나의 계획을 나눌 수 없다.*

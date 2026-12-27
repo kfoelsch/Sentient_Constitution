@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 04a3eaaecf92b8cd1b446d1056497fe259967a02be54f112ed72b6059072d0a6 -->
 <!-- source-title: 7. Community Referendums -->
 <!-- source-anchor: #7-community-referendums -->

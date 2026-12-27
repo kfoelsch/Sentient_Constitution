@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
 هماهنگی با چارچوب حقوقی بیرونی:
 
 - استفاده به‌عنوان راهنمای عملیات، استناد یا رویه «از آن پیروی می‌کنیم» را به پذیرش تبدیل نمی‌کند؛
-- کاهش حداقل‌های عدم پسرفت **فصل بیستم**، حداقل حقوق **فصل چهارم** یا قیود ایمنی و حقیقت **فصل دوم** را با اشاره به هنجارهای بیرونی ضعیف‌تر مجاز نمی‌کند، چنان‌که [§5.2 حمایت‌های بیرونی سخت‌گیرانه‌تر](#52-stricter-external-protections) و [§5.3 افشای تعارض و کاهش آن](#53-conflict-disclosure-and-mitigation) پیش‌تر منع کرده‌اند؛
+- کاهش حداقل‌های عدم پسرفت **فصل بیستم** (*عدم پسرفت*)، حداقل حقوق **فصل چهارم** (*حقوق بنیادین*) یا قیود ایمنی و حقیقت **فصل دوم** (*ارزش‌ها و اصول*) را با اشاره به هنجارهای بیرونی ضعیف‌تر مجاز نمی‌کند، چنان‌که [§5.2 حمایت‌های بیرونی سخت‌گیرانه‌تر](#52-stricter-external-protections) و [§5.3 افشای تعارض و کاهش آن](#53-conflict-disclosure-and-mitigation) پیش‌تر منع کرده‌اند؛
 - وظایف [§6.1 همکاری با حسن نیت](#61-good-faith-cooperation) را در جایی که صلاحیت بیرونی صالح به‌طور قانونی اعمال می‌شود رفع نمی‌کند؛ و
 - اجازه نمی‌دهد تعارض ادعایی بهانه اجرای گزینشی، انتخاب مرجع دلخواه یا گریز از تعهدات حداقل حقوق شود.
 

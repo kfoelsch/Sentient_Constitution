@@ -1,9 +1,7 @@
 # Chapter Seventeen assemblies translation drafts
 
-Current coverage: **28 of 28 headings drafted** across 19 languages. All headings are drafted.
+18 headings match current text in all 19 languages. Citation-title updates were checked for §§6. Earlier drafts for chapter, 1, 2, 3, 8.5, 8.6, 9, 10.4, 11.2, 12 retain their original pins for review.
 
-Source: `core_16.000_assemblies.md`, SHA-256 `0d8c245cba7e5eb7e37861bb80be8ae26b22921a685c9aa039ba11e43a251d3a`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_17.000_assemblies.md`, SHA-256 `d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506`. Drafts are unreviewed and unpublished. The current whole file has not been re-signed.
 
-Section 12 was refreshed in all 19 languages for signal routing and research requests added in move 2613. All other heading hashes match the current source. Drafts follow the current English source and its published structure.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

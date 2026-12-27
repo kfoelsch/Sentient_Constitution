@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 757f8262a81cecd7ae6208d6ec4644ba3a6d8cb9fdee431c25ccf9790efcf73d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: b2ebe65c153887b82a486156a83f45f3a885e03667f45a6b271bf122b3bdc46a -->
 <!-- source-title: 5.2 Stricter External Protections -->
 <!-- source-anchor: #52-stricter-external-protections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 
 *Yalın anlatımla: Ülke hukuku veya bir antlaşma, duyarlı varlıkları, güvenliği ya da hesap verebilirliği korumada bu **Anayasadan** daha sıkıysa daha sıkı kuralı izleyin. Güvenliği veya Hakikati ihlale zorlarsa bu iki kesin sınır içinde korumayı en üst düzeye çıkaracak biçimde yorumlayın.*
 
-Kabul eden kuruluşa uygulanabilir geçerli dış hukuk, düzenleme veya antlaşma yükümlülüğü daha sıkı korumalar getiriyorsa daha sıkı gerek geçerlidir. Bunlar duyarlı varlıkları, güvenliği, epistemik bütünlüğü, şeffaflığı veya hesap verebilirliği ilgilendirebilir. Kural, daha sıkı gerek İkinci Bölümün vazgeçilmez ilke kısıtlarını (Güvenlik ve Hakikat) ihlale zorlamadan gözetilebiliyorsa uygulanır. Birden fazla makul yorum varsa bu kısıtlarla uyumlu en yüksek koruma tercih edilmelidir.
+Kabul eden kuruluşa uygulanabilir geçerli dış hukuk, düzenleme veya antlaşma yükümlülüğü daha sıkı korumalar getiriyorsa daha sıkı gerek geçerlidir. Bunlar duyarlı varlıkları, güvenliği, epistemik bütünlüğü, şeffaflığı veya hesap verebilirliği ilgilendirebilir. Kural, daha sıkı gerek İkinci Bölümün (*Değerler ve İlkeler*) vazgeçilmez ilke kısıtlarını (Güvenlik ve Hakikat) ihlale zorlamadan gözetilebiliyorsa uygulanır. Birden fazla makul yorum varsa bu kısıtlarla uyumlu en yüksek koruma tercih edilmelidir.

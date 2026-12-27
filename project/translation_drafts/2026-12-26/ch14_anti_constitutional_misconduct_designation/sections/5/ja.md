@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">定義：</span></strong> [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*平易に言えば、評価者はまず第10章の影響段階を受け入れ、一つの出来事、継続的な活動、その他の統一事案として何が起きたかを一貫して把握する。意図、記録、後退、現実の妨害、武力による掌握、救済の実質的無効化という六つの検査で指定の適用を判断する。変更や記録の一部の事例では、速やかに修正された真の起草ミスが指定を妨げ得るが、実際の政変を免責しない。後退または現実の妨害だけが該当する場合、誠実な失敗だけでは足りない。地位記録には目的、認識、重大な危険の無謀な無視、または可能な是正の拒否も必要である。異議、抗議、報道、内部告発は反憲法的不正行為ではない。指定を操作するために一つの計画を分割してはならない。*
+*平易に言えば、評価者はまず第10章 (地位評価)の影響段階を受け入れ、一つの出来事、継続的な活動、その他の統一事案として何が起きたかを一貫して把握する。意図、記録、後退、現実の妨害、武力による掌握、救済の実質的無効化という六つの検査で指定の適用を判断する。変更や記録の一部の事例では、速やかに修正された真の起草ミスが指定を妨げ得るが、実際の政変を免責しない。後退または現実の妨害だけが該当する場合、誠実な失敗だけでは足りない。地位記録には目的、認識、重大な危険の無謀な無視、または可能な是正の拒否も必要である。異議、抗議、報道、内部告発は反憲法的不正行為ではない。指定を操作するために一つの計画を分割してはならない。*

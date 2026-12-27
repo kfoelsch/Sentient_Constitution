@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 85cf0858e593a266713889494a3a945789d3fce9224b6846780199b0b8b2e91a -->
 <!-- source-title: 11.1 Conduct of Foreign Policy and Diplomatic Service -->
 <!-- source-anchor: #111-conduct-of-foreign-policy-and-diplomatic-service -->

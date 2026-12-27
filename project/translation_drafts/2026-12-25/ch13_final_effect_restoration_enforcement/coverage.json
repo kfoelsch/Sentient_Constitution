@@ -4,7 +4,7 @@
   "source_file": "core_13.000_final_effect_restoration_enforcement.md",
   "source_file_sha256": "ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267",
   "comparison_source": {
-    "note": "The signed baseline at 3e5ca2f195 (move 1746) was checked. The reassessment bullets were split into §§4.1.1–4.1.3 in move 2720. Equivalent existing translations were reused. Stale parent drafts retain their original pins. The current whole file has not been re-signed."
+    "note": "Scoped citation-title reconciliations were checked against the historical source and current text. Changed operative headings retain their original pins for review. The current whole file has not been re-signed."
   },
   "supported_locales": [
     "ar",
@@ -1276,106 +1276,105 @@
     "5": {
       "source_title": "5. Enforcement Realism and Remedy Systems",
       "source_anchor": "5-enforcement-realism-and-remedy-systems",
-      "source_section_sha256": "8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6",
-      "status": "drafted_unreviewed",
+      "source_section_sha256": "8a06e92d8ee759516055f6268335c46fd87043102643e1ecce471aebb362f0f9",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/ar.md",
-          "draft_sha256": "0d68c69722cc83dac36e30b158a6786ddf675a50dc5f3089ceeaa87ae8e90eef"
+          "draft_sha256": "5a168f29cab183e2a9863230f0f9f570e33acc25c1249771a6efe20aabf33f55"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/bn.md",
-          "draft_sha256": "c6c3598051139562aec99052c3f8567448b7252f43363509fb22d86f2ad41000"
+          "draft_sha256": "fe0d6c372a07a05a617de39c9234fe597fb4218a6aa0a2fc41c872ce145d17e8"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/es.md",
-          "draft_sha256": "5333dcbfcf7afa2a1891fa3652f2df25edfe2789f8c368c13668074be05c9122"
+          "draft_sha256": "118d547a2594f04e14f21e49207d33169c1e147abbc80294889365e0e4a1e407"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/fa.md",
-          "draft_sha256": "5bfff2b6fdfc38265b3337d86554370125ddfe939bc868740417970431442f3c"
+          "draft_sha256": "af5d953982c617a9f6e8480e013a572e9b92ac67e261af6756a6c8994e16ca6d"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/fr.md",
-          "draft_sha256": "a892ad42d3bb257a688f7f36c9bac781e7d1c5762453ef2f0642e9e7e15f33a4"
+          "draft_sha256": "dcf36e62ffc215e1517e52ac357433e81a8b8690f17fb71b2b7ddf3e460945b3"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/hi.md",
-          "draft_sha256": "6e351f35038533eac9096cf0fed4f1e9d05ce2011ddad648c247ae60acda4d75"
+          "draft_sha256": "768899215abddae9173ce9dbbe92140de32ee57a49fdc532c120b2c0dff9d0db"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/id.md",
-          "draft_sha256": "7c06e319d84cab4621e54420c9cab98f4779c1179e7a0fd246871af6635b96a9"
+          "draft_sha256": "1a147cc7c1d95d0a363a07ef19d65f3b14fb3259f7cda12d45088d372dfed229"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/ja.md",
-          "draft_sha256": "32d4d8f1f330293aed3d24fb2c67e4e24959ec8fa75ce65e6b03c512756f304f"
+          "draft_sha256": "5c573f59d639a8c053248c1f8f514de51db3e6b1692f576c6a9056aafa15470b"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/ko.md",
-          "draft_sha256": "a2122e8ea0e142409b3340ae8af7863af74acf46cdc8a19eb42578ada83bdb2a"
+          "draft_sha256": "415b8683ad2c278bf3db2b44739216707dbdf9bcf66c5e8cdac56ec9d233ee95"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/mr.md",
-          "draft_sha256": "3aa6d844d92e658a734bf2a1da3a1b9999617c7fffec3b9dacf79d5ddfb3be37"
+          "draft_sha256": "6e997bec05c84cac120fdc3ea8013b893c9a41c3ef22448e400141a002c339fc"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/pt.md",
-          "draft_sha256": "b646da3544fad0b807ddef8f98a0478b6b77c3dd671e726674863a36671f7230"
+          "draft_sha256": "2acfe18d417f147a4c80fd067c32ada3b1643bbf5b195a2dcebbad9698d4df47"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/ru.md",
-          "draft_sha256": "7a50833d06e39d6ee72197912bfaa5c7746d88cc832a684f08a546c3e1e5bcc6"
+          "draft_sha256": "8ee71daf39aea0d2ebc1b4ddbb22f2dd970995575b5a0e1cdd25d7c02eb019d2"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/ta.md",
-          "draft_sha256": "d2c1ed0adef160e0bc8cec1b9cd7d2b548e5a82927445428fb3448ed32eca309"
+          "draft_sha256": "84dab7205974022e44210a617e9f0454e06faf0082160b2378e81c34d16ca4ce"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/te.md",
-          "draft_sha256": "9c419b7fb70536e73900e2b0476c72d8ee1db996e4025cad0309d219386dd42a"
+          "draft_sha256": "dce4b01224233e18d961e1acfe0c206f61a8a67897aa41bb3e4438f83d53b753"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/th.md",
-          "draft_sha256": "0f070aeaee28afdda70af436e7a08bb6e65506399a51b5334fb871aaceea8018"
+          "draft_sha256": "b8558b5f80dca049351fe544121a0a865f94fd977d6a89547cf535fd0875c5ba"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/tr.md",
-          "draft_sha256": "507ec97662136d2182ba37e45ab7022a73708fcfc12edcc62ff1cd980980fae2"
+          "draft_sha256": "9f9fc99befcafb0bbae1c4d815bcdb5932a4eb6d047e7deb5cdb526f7b281d70"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/ur.md",
-          "draft_sha256": "0d7a8ee149fa89a90575be59dc8e5db89a29eac02ea5f018270d837690ec251d"
+          "draft_sha256": "045957c8b3506038a825e6a2fbbd55985da464d952fb635f1bb05fd2a1f8afb8"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/vi.md",
-          "draft_sha256": "a850d1b73392fc1f95ea25b7c153975c19d6131d1e9726653055d7b133264ce9"
+          "draft_sha256": "bc8466d800a1a026183ec451e632c12a9715e674b90df95add20d238f932e56e"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/5/zh.md",
-          "draft_sha256": "d0f723c01a96dcad211df82096bcbb8dbaa6743e57b3607f1cd027a5fc4fa069"
+          "draft_sha256": "c9444159157e0fc7e67b5209457a86d9bd5a55520af83540c2ec2c405f32fa89"
         }
       },
-      "source_file_sha256": "4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef"
+      "status": "drafted_unreviewed"
     },
     "5.1": {
       "source_title": "5.1 Remediation Capacity and Funding",

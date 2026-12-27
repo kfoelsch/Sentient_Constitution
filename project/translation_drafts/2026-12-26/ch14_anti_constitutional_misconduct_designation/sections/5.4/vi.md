@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
 <!-- canonical-section-sha256: 9f7597db2ce479d2280f071fd806bf5471732bc207c8b547d1de6987991681ee -->
 <!-- source-title: 5.4 Good-Faith Drafting Carve-Out -->
 <!-- source-anchor: #54-good-faith-drafting-carve-out -->

@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17 -->
+<!-- source-file-sha256: 9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21 -->
 <!-- canonical-section-sha256: b342a3422714ee0233bd97fdb35f748fb8e6c06de2d75d34e6856c039b0dc187 -->
 <!-- source-title: 5.3 Adoption and Applicable Law -->
 <!-- source-anchor: #53-adoption-and-applicable-law -->

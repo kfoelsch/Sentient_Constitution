@@ -40,11 +40,11 @@ Subcore 18-E trauma-informed participation, safe contact, and data protection is
 
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 
-Chapter Twenty-Three incorporation is fully drafted in [Chapter Twenty-Three incorporation](2026-12-26/ch23_incorporation/README.md). Drafts remain unreviewed and unpublished.
+Chapter Twenty-Three incorporation is partially drafted in [Chapter Twenty-Three incorporation](2026-12-26/ch23_incorporation/README.md). Drafts remain unreviewed and unpublished. 11 headings match current text. Earlier changed headings need review.
 
-Chapter Twenty-Two expansion and supremacy is fully drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished.
+Chapter Twenty-Two expansion and supremacy is partially drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished. 10 headings match current text. Earlier changed headings need review.
 
-Chapter Twenty-One amendment and ratification is partially drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). 24 headings match current text. Older changed headings need review. Drafts remain unreviewed and unpublished.
+Chapter Twenty-One amendment and ratification is partially drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). 26 headings match current text. Earlier changed headings need review.
 
 Chapter Twenty non-regression is fully drafted in [Chapter Twenty non-regression](2026-12-26/ch20_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
 
@@ -70,7 +70,7 @@ Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](20
 
 Subcore 18-A taxation is fully drafted in [Subcore 18-A taxation](2026-12-26/ch18a_taxation/README.md).
 
-Chapter Seventeen forum families, escalation, timely resolution, and support is fully drafted in [Chapter Seventeen forum families, escalation, timely resolution, and support](2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md).
+Chapter Sixteen forum families, escalation, timely resolution, and support is partially drafted in [Chapter Sixteen forum families, escalation, timely resolution, and support](2026-12-26/ch16_forum_families_escalation_timeliness_support/README.md). 25 headings match current text. Earlier changed headings need review.
 
 Subcore 17-A shared technical standards is fully drafted in [Subcore 17-A shared technical standards](2026-12-26/ch17a_shared_technical_standards/README.md).
 
@@ -84,13 +84,13 @@ Subcore 16-B forum case seats and contest routing is fully drafted in [Subcore 1
 
 Subcore 16-A forum intake and default venue is fully drafted in [Subcore 16-A forum intake and default venue](2026-12-26/ch16a_forum_intake_default_venue/README.md).
 
-Chapter Sixteen forum standards, routing, and cases is fully drafted in [Chapter Sixteen forum standards, routing, and cases](2026-12-26/ch16_forum_standards_routing_cases/README.md).
+Chapter Fifteen forum standards, routing, and cases is partially drafted in [Chapter Fifteen forum standards, routing, and cases](2026-12-26/ch15_forum_standards_routing_cases/README.md). 23 headings match current text. Earlier changed headings need review.
 
-Chapter Fourteen anti-constitutional misconduct designation is fully drafted in [Chapter Fourteen anti-constitutional misconduct designation](2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md).
+Chapter Fourteen anti-constitutional misconduct designation is partially drafted in [Chapter Fourteen anti-constitutional misconduct designation](2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md). 6 headings match current text. Earlier changed headings need review.
 
 Subcore 14-A misconduct pattern applications is fully drafted in [Subcore 14-A misconduct pattern applications](2026-12-26/ch14a_misconduct_pattern_applications/README.md).
 
-Chapter Thirteen final effect restoration and enforcement is partially drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md). 14 headings match current text. Earlier drafts for chapter, 1, 2, 3.1, 3.3, 3.4, 4.1, 4.2, 4.3, 5 need review.
+Chapter Thirteen final effect restoration and enforcement is partially drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md). 15 headings match current text. Earlier changed headings need review.
 
 Subcore 13-A cross-adopter checks and remedy durability is fully drafted in [Subcore 13-A cross-adopter checks and remedy durability](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md).
 
@@ -736,3 +736,5 @@ Subcore 4-A data types is partially drafted in [Subcore 4-A data types](2026-12-
 Subcore 7-O public consular and treaty office is partially drafted in [Subcore 7-O public consular and treaty office](2026-12-27/ch07o_public_consular_and_treaty_office/README.md). Sections 2 have unreviewed drafts in all 19 languages.
 
 Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Sections 2, 6 have unreviewed drafts in all 19 languages.
+
+Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assemblies](2026-12-26/ch17_assemblies/README.md). 18 headings match current text. Earlier changed headings need review.

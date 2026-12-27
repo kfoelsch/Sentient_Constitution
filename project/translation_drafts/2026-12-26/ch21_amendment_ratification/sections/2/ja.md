@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: fdcc4f0c393b85e5198c3402a04ae6fdf17c5ecf5130f0df73b815d508a06e58 -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 907135c5c0a6a1762bd30dfd93671ea9d2b867d48adb4cf70c659c29a0c6ba6c -->
 <!-- source-title: 2. Why Amendment Procedure Exists -->
 <!-- source-anchor: #2-why-amendment-procedure-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本章が仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：センティエントの信頼を失わずに憲法を改善できる。
     - [継続性](core_00.000_preamble.md#continuity)：公正な変更方法は本文を壊さず存続させる。
-- 第二章の原則：
+- 第二章 (*価値と原則*)の原則：
   - [§5 真実（認識的完全性の制約）](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint)。
   - [§16.7 利害関係者の利益を代表する義務](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests)。
   - [§17.4 継続的な正当化](core_02.050_governance_incentive_application.md#174-ongoing-justification)。

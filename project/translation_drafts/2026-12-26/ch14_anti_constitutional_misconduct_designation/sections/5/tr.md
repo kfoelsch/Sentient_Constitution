@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">Tanım:</span></strong> [Gereklilik](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*Yalın ifadeyle değerlendiriciler önce Onuncu Bölümün etki konumunu kabul eder, ardından tek bir olayın, süren bir kampanyanın veya başka bir birleşik olayın tutarlı resmini kurar. Nitelendirmenin uygulanıp uygulanmadığına niyet, kayıtlar, geri alma, gerçek engelleme, zorla ele geçirme ve giderimlerin fiilen hükümsüz kılınması olmak üzere altı denetimle karar verirler. Hızla düzeltilen gerçek bir taslak hatası bazı değişiklik veya kayıt vakalarında nitelendirmeyi önleyebilir, gerçek bir darbe yolunu mazur göstermez. Yalnızca geri alma veya gerçek engelleme ölçütü karşılanırsa dürüst başarısızlık yetmez. Statü Kaydı ayrıca amacı, bilgiyi, pervasızca umursamamayı veya mümkünken düzeltmeyi reddetmeyi göstermelidir. Muhalefet, protesto, gazetecilik ve ihbar anayasa karşıtı kusurlu davranış değildir. Nitelendirmeyi yönlendirmek için tek bir düzenek bölünemez.*
+*Yalın ifadeyle değerlendiriciler önce Onuncu Bölüm (statü değerlendi̇rmesi̇)ün etki konumunu kabul eder, ardından tek bir olayın, süren bir kampanyanın veya başka bir birleşik olayın tutarlı resmini kurar. Nitelendirmenin uygulanıp uygulanmadığına niyet, kayıtlar, geri alma, gerçek engelleme, zorla ele geçirme ve giderimlerin fiilen hükümsüz kılınması olmak üzere altı denetimle karar verirler. Hızla düzeltilen gerçek bir taslak hatası bazı değişiklik veya kayıt vakalarında nitelendirmeyi önleyebilir, gerçek bir darbe yolunu mazur göstermez. Yalnızca geri alma veya gerçek engelleme ölçütü karşılanırsa dürüst başarısızlık yetmez. Statü Kaydı ayrıca amacı, bilgiyi, pervasızca umursamamayı veya mümkünken düzeltmeyi reddetmeyi göstermelidir. Muhalefet, protesto, gazetecilik ve ihbar anayasa karşıtı kusurlu davranış değildir. Nitelendirmeyi yönlendirmek için tek bir düzenek bölünemez.*

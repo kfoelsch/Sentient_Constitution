@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: 949b14b98c619c10a93c2cee1fc3c8c1ad318fafce0fb687e9b58f38bbeff6a4 -->
 <!-- source-title: 6. Emergency Measures and Continuation Burden -->
 <!-- source-anchor: #6-emergency-measures-and-continuation-burden -->

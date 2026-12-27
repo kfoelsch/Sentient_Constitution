@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 84 · Recheck 5 · No tracked draft 47
-- Current complete draft units: 14763/66671 (22.1%; heading × language); partial 304, stale 11248, invalid 0, missing 40356, other/duplicate 0
+- Current complete draft units: 15029/66671 (22.5%; heading × language); partial 304, stale 10982, invalid 0, missing 40356, other/duplicate 0
 - Files with source or draft reconciliation flags: 63
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -33,41 +33,41 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 76/779 | 2 |
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 893/2508 | 4 |
-| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 285/684 | 2 |
-| 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
-| 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
-| 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 760/1672 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 665/1843 | 2 |
+| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 304/684 | 2 |
+| 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 589/1311 | 2 |
+| 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 494/1007 | 3 |
+| 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 779/1672 | 5 |
+| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 684/1843 | 2 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 988/1919 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 95/323 | 2 |
-| 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 456/684 | 1 |
-| 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 1 | 0 | 0 | 133/285 | 1 |
-| 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 0 | 1 | 0 | 0 | 133/266 | 1 |
+| 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 494/684 | 1 |
+| 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 1 | 0 | 0 | 190/285 | 1 |
+| 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 0 | 1 | 0 | 0 | 209/266 | 1 |
 
 ## Languages
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 777 | 16 | 592 | 2124 | 0 |
-| Bengali (bn) | 777 | 16 | 592 | 2124 | 0 |
-| Spanish (es) | 777 | 16 | 592 | 2124 | 0 |
-| Persian (fa) | 777 | 16 | 592 | 2124 | 0 |
-| French (fr) | 777 | 16 | 592 | 2124 | 0 |
-| Hindi (hi) | 777 | 16 | 592 | 2124 | 0 |
-| Indonesian (id) | 777 | 16 | 592 | 2124 | 0 |
-| Japanese (ja) | 777 | 16 | 592 | 2124 | 0 |
-| Korean (ko) | 777 | 16 | 592 | 2124 | 0 |
-| Marathi (mr) | 777 | 16 | 592 | 2124 | 0 |
-| Portuguese (pt) | 777 | 16 | 592 | 2124 | 0 |
-| Russian (ru) | 777 | 16 | 592 | 2124 | 0 |
-| Tamil (ta) | 777 | 16 | 592 | 2124 | 0 |
-| Telugu (te) | 777 | 16 | 592 | 2124 | 0 |
-| Thai (th) | 777 | 16 | 592 | 2124 | 0 |
-| Turkish (tr) | 777 | 16 | 592 | 2124 | 0 |
-| Urdu (ur) | 777 | 16 | 592 | 2124 | 0 |
-| Vietnamese (vi) | 777 | 16 | 592 | 2124 | 0 |
-| Chinese (zh) | 777 | 16 | 592 | 2124 | 0 |
+| Arabic (ar) | 791 | 16 | 578 | 2124 | 0 |
+| Bengali (bn) | 791 | 16 | 578 | 2124 | 0 |
+| Spanish (es) | 791 | 16 | 578 | 2124 | 0 |
+| Persian (fa) | 791 | 16 | 578 | 2124 | 0 |
+| French (fr) | 791 | 16 | 578 | 2124 | 0 |
+| Hindi (hi) | 791 | 16 | 578 | 2124 | 0 |
+| Indonesian (id) | 791 | 16 | 578 | 2124 | 0 |
+| Japanese (ja) | 791 | 16 | 578 | 2124 | 0 |
+| Korean (ko) | 791 | 16 | 578 | 2124 | 0 |
+| Marathi (mr) | 791 | 16 | 578 | 2124 | 0 |
+| Portuguese (pt) | 791 | 16 | 578 | 2124 | 0 |
+| Russian (ru) | 791 | 16 | 578 | 2124 | 0 |
+| Tamil (ta) | 791 | 16 | 578 | 2124 | 0 |
+| Telugu (te) | 791 | 16 | 578 | 2124 | 0 |
+| Thai (th) | 791 | 16 | 578 | 2124 | 0 |
+| Turkish (tr) | 791 | 16 | 578 | 2124 | 0 |
+| Urdu (ur) | 791 | 16 | 578 | 2124 | 0 |
+| Vietnamese (vi) | 791 | 16 | 578 | 2124 | 0 |
+| Chinese (zh) | 791 | 16 | 578 | 2124 | 0 |
 
 ## Published translations and review
 
@@ -276,7 +276,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](../../core_13.000_final_effect_restoration_enforcement.md) | partial · pin changed | 266/589 | [coverage](2026-12-25/ch13_final_effect_restoration_enforcement/coverage.json) |
+| [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](../../core_13.000_final_effect_restoration_enforcement.md) | partial · pin changed | 285/589 | [coverage](2026-12-25/ch13_final_effect_restoration_enforcement/coverage.json) |
 | [SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | partial · pin changed | 19/95 | [coverage](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/coverage.json) |
 
 </details>
@@ -285,7 +285,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](../../core_14.000_misconduct_designation.md) | partial · pin changed | 95/342 | [coverage](2026-12-26/ch14_anti_constitutional_misconduct_designation/coverage.json) |
+| [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](../../core_14.000_misconduct_designation.md) | partial · pin changed | 114/342 | [coverage](2026-12-26/ch14_anti_constitutional_misconduct_designation/coverage.json) |
 | [SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING](../../subcore_14.010_misconduct_pattern_applications.md) | partial · pin changed | 475/969 | [coverage](2026-12-26/ch14a_misconduct_pattern_applications/coverage.json) |
 
 </details>
@@ -294,7 +294,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md) | partial · pin changed | 418/646 | [coverage](2026-12-26/ch15_forum_standards_routing_cases/coverage.json) |
+| [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md) | partial · pin changed | 437/646 | [coverage](2026-12-26/ch15_forum_standards_routing_cases/coverage.json) |
 | [SUBCORE 15-A: FORUM INTAKE AND DEFAULT VENUE](../../subcore_15.010_forum_intake_default_venue.md) | partial · pin changed | 38/171 | [coverage](2026-12-26/ch15a_forum_intake_default_venue/coverage.json) |
 | [SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING](../../subcore_15.020_forum_case_seats_contest_routing.md) | partial · pin changed | 19/190 | [coverage](2026-12-26/ch15b_forum_case_seats_contest_routing/coverage.json) |
 
@@ -304,7 +304,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_16.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 456/969 | [coverage](2026-12-26/ch16_forum_families_escalation_timeliness_support/coverage.json) |
+| [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_16.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 475/969 | [coverage](2026-12-26/ch16_forum_families_escalation_timeliness_support/coverage.json) |
 | [SUBCORE 16-A: SHARED TECHNICAL STANDARDS](../../subcore_16.010_shared_technical_standards.md) | partial · pin changed | 57/133 | [coverage](2026-12-26/ch16a_shared_technical_standards/coverage.json) |
 | [SUBCORE 16-B: STAGE TARGETS AND OUTER BOUNDS](../../subcore_16.020_stage_targets_outer_bounds.md) | partial · pin changed | 19/190 | [coverage](2026-12-26/ch16b_stage_targets_outer_bounds/coverage.json) |
 | [SUBCORE 16-C: FORUM CONTINUITY](../../subcore_16.030_forum_continuity.md) | partial · pin changed | 171/266 | [coverage](2026-12-26/ch16c_forum_continuity/coverage.json) |
@@ -316,7 +316,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 323/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
+| [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 342/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
 | [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 342/532 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
 | [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | untracked | 0/589 | — |
 
@@ -365,7 +365,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_21.000_amendment_ratification.md) | partial · pin changed | 456/684 | [coverage](2026-12-26/ch21_amendment_ratification/coverage.json) |
+| [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_21.000_amendment_ratification.md) | partial · pin changed | 494/684 | [coverage](2026-12-26/ch21_amendment_ratification/coverage.json) |
 
 </details>
 
@@ -373,7 +373,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-TWO: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](../../core_22.000_expansion_supremacy.md) | partial · pin changed | 133/285 | [coverage](2026-12-26/ch22_expansion_supremacy/coverage.json) |
+| [CHAPTER TWENTY-TWO: EXPANSION, SUPREMACY, AND EXTERNAL LEGAL ORDERS](../../core_22.000_expansion_supremacy.md) | partial · pin changed | 190/285 | [coverage](2026-12-26/ch22_expansion_supremacy/coverage.json) |
 
 </details>
 
@@ -381,6 +381,6 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-THREE: INCORPORATION BRIDGE](../../core_23.000_incorporation.md) | partial · pin changed | 133/266 | [coverage](2026-12-26/ch23_incorporation/coverage.json) |
+| [CHAPTER TWENTY-THREE: INCORPORATION BRIDGE](../../core_23.000_incorporation.md) | partial · pin changed | 209/266 | [coverage](2026-12-26/ch23_incorporation/coverage.json) |
 
 </details>

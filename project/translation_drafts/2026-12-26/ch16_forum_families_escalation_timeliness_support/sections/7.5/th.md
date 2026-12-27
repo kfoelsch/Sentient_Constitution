@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: af6224436af0fa9d86244e626310492bdf9aa8fd84ed0821ed1f7c0b4f83f65c -->
 <!-- source-title: 7.5 What an Institutional Emergency Also Unlocks -->
 <!-- source-anchor: #75-what-an-institutional-emergency-also-unlocks -->

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
 外部法枠組みとの整合は、
 
 - 運用指針としての利用、引用、「従っている」という実践を採択に変えるものではない。
-- [第5.2節 より厳格な外部の保護](#52-stricter-external-protections)と[第5.3節 抵触の開示と軽減](#53-conflict-disclosure-and-mitigation)が既に禁じるとおり、弱い外部規範を指して**第20章**の非後退最低基準、**第4章**の権利最低基準、または**第2章**の安全と真実の制約を縮小することを認めない。
+- [第5.2節 より厳格な外部の保護](#52-stricter-external-protections)と[第5.3節 抵触の開示と軽減](#53-conflict-disclosure-and-mitigation)が既に禁じるとおり、弱い外部規範を指して**第20章** (*後退の禁止*)の非後退最低基準、**第4章** (*基本的権利*)の権利最低基準、または**第2章** (*価値と原則*)の安全と真実の制約を縮小することを認めない。
 - 権限ある外部の管轄権が適法に主張される場合、[第6.1節 誠実な協力](#61-good-faith-cooperation)の義務を免除しない。さらに、
 - 主張された抵触を、選択的遵守、機関の選り好み、権利最低基準の義務回避の口実にすることを認めない。
 

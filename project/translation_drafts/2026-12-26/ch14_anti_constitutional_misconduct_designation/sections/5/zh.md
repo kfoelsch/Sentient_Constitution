@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">定义：</span></strong> [必要性](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*简言之，评估者先接受第十章的影响级别，再将所发生之事作为一次事件、持续行动或其他统一事件形成连贯认识。通过意图、记录、倒退、现实阻碍、武力夺取和救济的实际无效化六项检查，决定是否适用认定。在某些变更或记录案件中，真正的起草错误若及时纠正，可能排除认定，但不能为真实政变开脱。仅满足倒退或现实阻碍检查时，诚实失败不足以认定，地位记录还须显示目的、明知、鲁莽漠视或在可纠正时拒绝纠正。异议、抗议、新闻报道和举报不属于反宪法不当行为。不得拆分同一方案以操纵认定。*
+*简言之，评估者先接受第十章 (地位评估)的影响级别，再将所发生之事作为一次事件、持续行动或其他统一事件形成连贯认识。通过意图、记录、倒退、现实阻碍、武力夺取和救济的实际无效化六项检查，决定是否适用认定。在某些变更或记录案件中，真正的起草错误若及时纠正，可能排除认定，但不能为真实政变开脱。仅满足倒退或现实阻碍检查时，诚实失败不足以认定，地位记录还须显示目的、明知、鲁莽漠视或在可纠正时拒绝纠正。异议、抗议、新闻报道和举报不属于反宪法不当行为。不得拆分同一方案以操纵认定。*

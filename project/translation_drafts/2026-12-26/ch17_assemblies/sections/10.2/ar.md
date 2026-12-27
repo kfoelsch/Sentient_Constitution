@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: a6319a89346b33fe90e5bf871df0a174b68352bb2647848310543831ed4cd1ae -->
 <!-- source-title: 10.2 The Bond Part -->
 <!-- source-anchor: #102-the-bond-part -->

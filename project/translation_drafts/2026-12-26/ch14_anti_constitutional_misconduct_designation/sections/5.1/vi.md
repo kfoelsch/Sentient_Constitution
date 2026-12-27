@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
 <!-- canonical-section-sha256: a746848464dc27c282ceff64191a7c2f732409307b98995e001e518f82d02fbe -->
 <!-- source-title: 5.1 Unified Incident -->
 <!-- source-anchor: #51-unified-incident -->

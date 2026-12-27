@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
 외부 법 체계와의 정합성은 다음과 같다.
 
 - 운영 지침 사용, 인용 또는 “따른다”는 관행을 채택으로 바꾸지 않는다.
-- [제5.2절 더 엄격한 외부 보호](#52-stricter-external-protections)와 [제5.3절 충돌 공개와 완화](#53-conflict-disclosure-and-mitigation)이 이미 금지하듯이 더 약한 외부 규범을 들어 **제20장**의 후퇴 금지 최저기준, **제4장**의 권리 최저기준 또는 **제2장**의 안전과 진실 제약을 줄일 권한을 주지 않는다.
+- [제5.2절 더 엄격한 외부 보호](#52-stricter-external-protections)와 [제5.3절 충돌 공개와 완화](#53-conflict-disclosure-and-mitigation)이 이미 금지하듯이 더 약한 외부 규범을 들어 **제20장** (*비후퇴*)의 후퇴 금지 최저기준, **제4장** (*기본권*)의 권리 최저기준 또는 **제2장** (*가치와 원칙*)의 안전과 진실 제약을 줄일 권한을 주지 않는다.
 - 권한 있는 외부 관할권이 적법하게 주장되면 [제6.1절 성실한 협력](#61-good-faith-cooperation) 의무를 면제하지 않으며,
 - 주장된 충돌을 선택적 준수, 유리한 기관 선택 또는 권리 최저기준 의무 회피의 구실로 삼도록 허용하지 않는다.
 

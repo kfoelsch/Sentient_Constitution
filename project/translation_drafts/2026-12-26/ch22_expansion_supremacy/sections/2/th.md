@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: d03cba20b5d87b2a444a82568f2784567ec1814173e81673650c7cdf6948d03d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 4157b6346c4f006bc8becb2e5f6c31069b56294165b9a866fcc5ca2bf2dab2e0 -->
 <!-- source-title: 2. Why Expansion and Supremacy Rules Exist -->
 <!-- source-anchor: #2-why-expansion-and-supremacy-rules-exist -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing): สิ่งมีความรู้สึกยังได้รับการคุ้มครองทุกแห่งที่รัฐธรรมนูญใช้บังคับ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity): รัฐธรรมนูญเติบโตได้โดยคงความสมบูรณ์;
-- หลักในบทที่สอง:
+- หลักในบทที่สอง (*คุณค่าและหลักการ*):
   - [§2.1 ข้อจำกัดหลักการที่ต่อรองไม่ได้: ความปลอดภัยและความจริง](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth)
   - [มาตรา 13 ข้อห้ามการลบล้างอย่างเด็ดขาด](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [มาตรา 14.4 การระงับข้อขัดแย้งด้านความหมายรัฐธรรมนูญ](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);

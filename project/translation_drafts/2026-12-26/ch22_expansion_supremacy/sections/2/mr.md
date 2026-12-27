@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: d03cba20b5d87b2a444a82568f2784567ec1814173e81673650c7cdf6948d03d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 4157b6346c4f006bc8becb2e5f6c31069b56294165b9a866fcc5ca2bf2dab2e0 -->
 <!-- source-title: 2. Why Expansion and Supremacy Rules Exist -->
 <!-- source-anchor: #2-why-expansion-and-supremacy-rules-exist -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@
   - [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims): या प्रकरणाने साधलेली दोन्ही उद्दिष्टे:
     - [भरभराट](core_00.000_preamble.md#flourishing): संविधान लागू असेल तेथे संवेदनक्षम जीवांचे संरक्षण टिकते;
     - [सातत्य](core_00.000_preamble.md#continuity): संविधान अखंड राहून वाढू शकते;
-- प्रकरण दोनमधील तत्त्वे:
+- प्रकरण दोनमधील (*मूल्ये आणि तत्त्वे*) तत्त्वे:
   - [§2.1 अपरिवर्तनीय तत्त्वमर्यादा: सुरक्षितता आणि सत्य](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§13 निरपेक्ष अधिलेखनास मनाई](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§14.4 घटनात्मक अर्थाच्या संघर्षाचे निराकरण](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);

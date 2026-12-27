@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
-<!-- canonical-section-sha256: 023b348acfa9137a83aa3b9c681d5be68519dbfa3cdcb5eb0621bb8d3b3c57a1 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
+<!-- canonical-section-sha256: c5cf3d1c913947c63602fe3fadf1b2c01011a68fc9afdb35a8fb9df4823819b6 -->
 <!-- source-title: 4. Escalation and Questions for Ruling -->
 <!-- source-anchor: #4-escalation-and-questions-for-ruling -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
   - [অনুচ্ছেদ VI-B: সংবেদনশীলতার অবস্থা নির্ধারণের ন্যূনতম বিধান](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [তৃতীয় অধ্যায় — সংবেদনশীলতার অবস্থা নির্ধারণ](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [অনুচ্ছেদ XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*সিদ্ধান্তের প্রশ্ন, সামঞ্জস্য সিদ্ধান্ত ও সাধারণ নীতি*); এবং
-  - [অনুচ্ছেদ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ন্যায়ের লক্ষ্য ও পরিসর*) থেকে [অনুচ্ছেদ XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*চতুর্দশ অধ্যায়ের চিহ্নিতকরণের সঙ্গে উল্লিখিত পর্যালোচনা সুরক্ষা*) পর্যন্ত।
+  - [অনুচ্ছেদ XXIX-A](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*ন্যায়ের লক্ষ্য ও পরিসর*) থেকে [অনুচ্ছেদ XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*চতুর্দশ অধ্যায়ের (সংবিধানবিরোধী অসদাচরণ নির্ধারণ) চিহ্নিতকরণের সঙ্গে উল্লিখিত পর্যালোচনা সুরক্ষা*) পর্যন্ত।
 </details>
 
 <details>
