@@ -735,7 +735,7 @@ Subcore 4-A data types is partially drafted in [Subcore 4-A data types](2026-12-
 
 Subcore 7-O public consular and treaty office is partially drafted in [Subcore 7-O public consular and treaty office](2026-12-27/ch07o_public_consular_and_treaty_office/README.md). Sections 2 have unreviewed drafts in all 19 languages.
 
-Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Sections 2, 6 have unreviewed drafts in all 19 languages.
+Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Headings 2, 6, 5 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assemblies](2026-12-26/ch17_assemblies/README.md). 18 headings match current text. Earlier changed headings need review.
 
