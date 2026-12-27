@@ -84,36 +84,54 @@ A binding vote is only as fair as its rules. If adopters could each decide what 
 
 *In plain terms: rules must be clear before the fact, records must be open to verification, high-stakes choices need legitimacy gates, and many voting methods are allowed if participants can understand them and push back.*
 
-This section sets out the official record, gate, and method-neutrality requirements for governance mechanisms:
+This section sets out the official record, gate, and method-neutrality requirements for governance mechanisms in the subsections below.
 
-- **Before the vote:**
-  - **Publication and ex ante clarity:** Published rules must identify:
-    - scope;
-    - electorate or weighting model; and
-    - quorum or threshold logic.
-    They should identify the method for recording assent before the decision event where feasible.
-  - **Voting areas:** Where a vote is counted by area, the area lines are set by a published rule before the vote is called. The Electoral Office draws them under [Subcore 7-A §5 Running and Counting Votes](subcore_07.010_electoral_office.md#5-running-and-counting-votes); no candidate, party, assembly, or executive that competes in the vote draws them.
-- **Checks and gates:**
-  - **Integrity and verifiability requirement:** Outcome records must support independent verification proportionate to impact. Material integrity defects must trigger review under Chapter Four (*Foundational Rights*) and owner-layer procedures. Those defects include:
-    - eligibility;
-    - custody;
-    - tally; and
-    - coercion resistance.
-  - **Binding-effect gate:** No materially high-impact collective choice is binding unless:
-    - **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates are satisfied;
-    - **dissent** and **alternative** recording duties are satisfied; and
-    - **contest** pathways are satisfied.
-- **Methods:**
-  - **Method neutrality with comprehensibility:** The following methods are all constitutionally compatible when they satisfy core constraints:
-    - single-mark;
-    - ordinal;
-    - approval; and
-    - score/range.
-    Those constraints are:
-    - proportionality;
-    - meaningful agency;
-    - transparency; and
-    - challenge rights.
+<a id="31-before-the-vote"></a>
+
+#### 3.1 Before the Vote
+
+Rules and area boundaries must be published in advance and set independently of competitors:
+
+- **Publication and ex ante clarity:** Published rules must identify:
+  - scope;
+  - electorate or weighting model; and
+  - quorum or threshold logic.
+  They should identify the method for recording assent before the decision event where feasible.
+- **Voting areas:** Where a vote is counted by area, the area lines are set by a published rule before the vote is called. The Electoral Office draws them under [Subcore 7-A §5 Running and Counting Votes](subcore_07.010_electoral_office.md#5-running-and-counting-votes); no candidate, party, assembly, or executive that competes in the vote draws them.
+
+<a id="32-checks-and-gates"></a>
+
+#### 3.2 Checks and Gates
+
+Outcome verification and legitimacy preconditions must be satisfied before high-impact choices bind:
+
+- **Integrity and verifiability requirement:** Outcome records must support independent verification proportionate to impact. Material integrity defects must trigger review under Chapter Four (*Foundational Rights*) and owner-layer procedures. Those defects include:
+  - eligibility;
+  - custody;
+  - tally; and
+  - coercion resistance.
+- **Binding-effect gate:** No materially high-impact collective choice is binding unless:
+  - **Article XIV-A** (*Stakeholder System Participation and Representation*) legitimacy gates are satisfied;
+  - **dissent** and **alternative** recording duties are satisfied; and
+  - **contest** pathways are satisfied.
+
+<a id="33-methods"></a>
+
+#### 3.3 Methods
+
+Multiple voting methods are constitutionally compatible when participants can understand them and satisfy core constraints. Compatible methods include:
+
+- single-mark;
+- ordinal;
+- approval; and
+- score/range.
+
+Every method must satisfy four core constraints:
+
+- proportionality;
+- meaningful agency;
+- transparency; and
+- challenge rights.
 
 <a id="4-decision-resolution-requirements-for-binding-stakeholder-choice"></a>
 
@@ -186,14 +204,22 @@ A governing System Charter or Institutional Charter points to the rules of [§4 
 
 *In plain terms: where the voting rules meet other parts of the Constitution.*
 
-Binding collective choice is read with rules held elsewhere:
+Binding collective choice is read with the related rules held elsewhere in the subsections below.
 
-**Within Chapter Nineteen §6 Voting and Binding Collective Choice Protocols:** voting rules are read with these sources:
+<a id="61-within-chapter-nineteen-voting-protocols"></a>
+
+#### 6.1 Within Chapter Nineteen Voting Protocols
+
+Within [Chapter Nineteen §6 Voting and Binding Collective Choice Protocols](core_19.000_governance.md#6-voting-and-binding-collective-choice-protocols), voting rules are read with these sources:
 
 - **Voting requirements:** [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) and [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) state voting requirements together with **Chapter Four**, **Article X-B** (*Governance Participation and Voting Entitlement*).
 - **Technical implementation:** adopted governance, systems, and institutional implementation text provides applicable rules where **technical** implementation of voting touches classified systems, data handling, steward obligations, or designated institutional procedure.
 
-**Other chapters:** related matters are settled elsewhere:
+<a id="62-other-chapters"></a>
+
+#### 6.2 Other Chapters
+
+Related constitutional matters are settled in the chapters below:
 
 - **Adoption and amendment:** documents of **constitutional adoption** and amendment validity appear in [Chapter Twenty-One Amendment, Ratification, and Procedural Validity](core_21.000_amendment_ratification.md#chapter-twenty-one-amendment-ratification-and-procedural-validity).
 - **External law:** **supremacy relative to external law**, **stricter external protections**, and disputes involving external tribunals appear in [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).

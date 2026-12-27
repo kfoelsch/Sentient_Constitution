@@ -209,9 +209,12 @@ The floor applies as follows:
 <a id="72-second-vote-after-fast-growth-adopter-tunable"></a>
 #### 7.2 Second Vote after Fast Growth (Adopter-Tunable)
 
-By default, when the electorate has grown very fast, a lasting change to how a community is governed needs the same equal vote twice. How well this works is not yet known, so each adopter may tune it to its own experience.
+By default, when the electorate has grown very fast, a lasting change to how a community is governed needs the same equal vote twice. How well this works is not yet known, so each adopter may tune it to its own experience under the rules in the subsections below.
 
-**When a second vote is needed:**
+<a id="721-when-a-second-vote-is-needed"></a>
+##### 7.2.1 When a Second Vote Is Needed
+
+A second vote is triggered by fast electorate growth on specified foundational questions:
 
 - **Fast growth:** by default, the electorate grew by more than 10%, and by more than one hundred sentients, over the year before the roll closed. Growth is counted net and from every cause alike.
 - **Which votes:** a **Foundational Constitutional Choice** that would change the legitimacy mechanism, or the reach or lasting terms of governing authority. The rule never applies to:
@@ -220,13 +223,19 @@ By default, when the electorate has grown very fast, a lasting change to how a c
   - a change that restores a protection of the Rights Floor; and
   - the first adoption of this Constitution.
 
-**How the second vote works:**
+<a id="722-how-the-second-vote-works"></a>
+##### 7.2.2 How the Second Vote Works
+
+When triggered, the confirmation vote follows the same equal-vote rules at the end of the confirmation period:
 
 - **Same question, same rules:** if the change passes, the same question is put again at the end of the **confirmation period**, which is one year by default, under the same voting rules and threshold. Everyone on the roll at that time votes, and every vote counts the same. The change takes effect only if it passes again.
 - **In the meantime:** the existing lawful arrangement continues. The confirmation period extends no one's term of office and delays no other vote.
 - **Only once:** growth between the two votes does not call for a third. If the second vote fails, the question may be proposed again.
 
-**What an adopter may tune:**
+<a id="723-what-an-adopter-may-tune"></a>
+##### 7.2.3 What an Adopter May Tune
+
+Adopters may adjust the growth trigger or confirmation interval within published bounds, but never equal weight:
 
 - **The settings:** an adopter may raise or lower either growth figure, shorten the confirmation period, or choose not to use a second vote at all. It may not lengthen the confirmation period past the default, or widen the rule to the votes that never need a second one.
 - **How it decides:** the adopter publishes its settings and its reasons. The defaults apply until it does. After adoption, a change to the settings is itself decided by equal vote under [§7.1 Equal Weight in Foundational Choice](#71-equal-weight-in-foundational-choice).
@@ -248,36 +257,54 @@ By default, when the electorate has grown very fast, a lasting change to how a c
 
 *In plain terms: after the gravest misconduct, foundational voice can be withheld until restitution is made, but never because someone is poor, disabled, or unable to pay in full despite trying, and never as open-ended punishment.*
 
-This floor guards against disenfranchisement. A standing lock on the **governance-voting** pathway may suspend ordinary governance-voting entitlement. It must not be used as a **durable-political-voice** disqualification vector. The rules are:
+This floor guards against disenfranchisement. A standing lock on the **governance-voting** pathway may suspend ordinary governance-voting entitlement. It must not be used as a **durable-political-voice** disqualification vector. The rules are set out in the subsections below.
 
-- **Restitution precondition:**
-  - **Anti-constitutional misconduct — restitution precondition:** A **final designation** of **anti-constitutional misconduct** for a **Violation Axis slot 7, 8, or 9** finding under **Chapter Fourteen** (*Anti-Constitutional Misconduct*) withholds **durable political voice** — including participation in **Foundational Constitutional Choice** — until **full restitution** is satisfied: proportionate [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) (Chapter Three (*Foundational Definitions*)), including **restitution** for material harm from the offense where owed, is **fully discharged** as finally determined under **Chapter Twenty** (*Non-Regression*) and applicable incorporated procedure, consistent with **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) due-process safeguards and **Article XXIX-A** (*Justice Objective and Scope*).
-  - **Good-faith inability, obstruction, and valuation uncertainty:** Withholding **durable political voice** must not rest on any of the following alone where **good-faith restoration** is documented and **partial** satisfaction is ongoing:
-    - **Hardship:**
-      - poverty;
-      - disability;
-      - exile;
-    - **Substrate and valuation:**
-      - loss of substrate; or
-      - valuation uncertainty.
+<a id="81-restitution-precondition"></a>
 
-    Governing institutions must separate **willful non-restoration or obstruction** from **good-faith inability** to complete every restitution element on an accelerated schedule. Willful non-restoration or obstruction includes:
-    - bad-faith delay by the governing side;
-    - structured impossibility used as pretext; or
-    - refusal to agree a **contestable** valuation method.
+#### 8.1 Restitution Precondition
 
-    **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) and applicable incorporated procedure must provide a **reviewable official record** when **full discharge** is delayed for reasons outside the sentenced party’s sole control.
-- **Restoration:**
-  - **Partial and conditional restoration:** Where **full** discharge is **impossible** after **good-faith effort** (for example, certain harms are not reversibly compensable, or no party can locate necessary counterparties), **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) and applicable incorporated procedure may adopt **partial** or **conditional** restoration milestones that **materially satisfy** [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for what can feasibly be done; upon satisfaction of those milestones, **durable political voice** must be **restored** unless **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) safeguards and **Article XXIX-A** (*Justice Objective and Scope*) still require further specific duties that remain **feasible** and **not pretextual**. These routes remain **fully contestable**; they do **not** authorize token gestures in place of genuine restoration where restoration remains practicable.
-  - **Preservation of the grave-misconduct rule:** The **final** **Violation Axis slot 7, 8, or 9** withholding rule above remains **fully operative**: **bad-faith delay or evasion by the sentenced party** does **not** compel early restoration, and **grave** misconduct may **withhold** foundational voice until **real** restoration duties aligned with **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) and **Article XXIX-A** (*Justice Objective and Scope*) are satisfied where satisfaction remains **feasible**.
-- **Limits on restriction:**
-  - Where a standing lock or restitution withholding is invoked to restrict participation in foundational constitutional choice (authorization of governing authority, or reauthorization pathways), the restriction must satisfy:
-    - (a) an individualized predicate under [**Procedural Fairness**](definitions/community_and_fairness.md#defp-s31-procedural-fairness);
-    - (b) [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) and [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) under Chapter Two (*Values and Principles*);
-    - (c) narrow tailoring to the specific misconduct category; and
-    - (d) restoration pathways that are real rather than merely formal, consistent with **Article XXVIII-F** (*Violations and Standing Locks*) restoration-or-requalification discipline.
-  - Broad-misconduct categories swept into disqualification scope, or lock patterns that track [**Protected Characteristics**](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or their material proxies, are non-compliant.
-  - Cross-reference: Chapter Four (*Foundational Rights*), **Article XXVIII** (*Standing and Participation Status*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*) for **final ACMD** on qualifying **Violation Axis slot 7, 8, or 9** findings and safeguards tied to the **anti-constitutional misconduct — restitution precondition** clause.
+Withholding durable political voice after the gravest misconduct turns on restitution, while separating willful obstruction from good-faith inability:
+
+- **Anti-constitutional misconduct — restitution precondition:** A **final designation** of **anti-constitutional misconduct** for a **Violation Axis slot 7, 8, or 9** finding under **Chapter Fourteen** (*Anti-Constitutional Misconduct*) withholds **durable political voice** — including participation in **Foundational Constitutional Choice** — until **full restitution** is satisfied:
+  - proportionate [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) (Chapter Three (*Foundational Definitions*)), including **restitution** for material harm from the offense where owed, must be **fully discharged** as finally determined under **Chapter Twenty** (*Non-Regression*) and applicable incorporated procedure; and
+  - discharge must remain consistent with **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) due-process safeguards and **Article XXIX-A** (*Justice Objective and Scope*).
+- **Good-faith inability, obstruction, and valuation uncertainty:** Withholding **durable political voice** must not rest on any of the following alone where **good-faith restoration** is documented and **partial** satisfaction is ongoing:
+  - **Hardship:** poverty, disability, or exile; or
+  - **Substrate and valuation:** loss of substrate or valuation uncertainty.
+
+Governing institutions must separate **willful non-restoration or obstruction** from **good-faith inability** to complete every restitution element on an accelerated schedule. Willful non-restoration or obstruction includes:
+
+- bad-faith delay by the governing side;
+- structured impossibility used as pretext; or
+- refusal to agree a **contestable** valuation method.
+
+**Chapter Fifteen** (*Standards, Routing, and Forum Cases*) and applicable incorporated procedure must provide a **reviewable official record** when **full discharge** is delayed for reasons outside the sentenced party’s sole control.
+
+<a id="82-restoration"></a>
+
+#### 8.2 Restoration
+
+Partial or conditional milestones allow restoration where full discharge is impossible after good-faith effort, without weakening the grave-misconduct rule:
+
+- **Partial and conditional restoration:** Where **full** discharge is **impossible** after **good-faith effort** (for example, certain harms are not reversibly compensable, or no party can locate necessary counterparties):
+  - **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) and applicable incorporated procedure may adopt **partial** or **conditional** restoration milestones that **materially satisfy** [**Redress and Remediation**](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for what can feasibly be done;
+  - upon satisfaction of those milestones, **durable political voice** must be **restored** unless **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) safeguards and **Article XXIX-A** (*Justice Objective and Scope*) still require further specific duties that remain **feasible** and **not pretextual**; and
+  - these routes remain **fully contestable** and do **not** authorize token gestures in place of genuine restoration where restoration remains practicable.
+- **Preservation of the grave-misconduct rule:** The **final** **Violation Axis slot 7, 8, or 9** withholding rule above remains **fully operative**: **bad-faith delay or evasion by the sentenced party** does **not** compel early restoration, and **grave** misconduct may **withhold** foundational voice until **real** restoration duties aligned with **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) and **Article XXIX-A** (*Justice Objective and Scope*) are satisfied where satisfaction remains **feasible**.
+
+<a id="83-limits-on-restriction"></a>
+
+#### 8.3 Limits on Restriction
+
+Any restriction invoked against foundational constitutional choice must satisfy individualized procedural fairness, narrow tailoring, and real restoration routes:
+
+- Where a standing lock or restitution withholding is invoked to restrict participation in foundational constitutional choice (authorization of governing authority, or reauthorization pathways), the restriction must satisfy:
+  - (a) an individualized predicate under [**Procedural Fairness**](definitions/community_and_fairness.md#defp-s31-procedural-fairness);
+  - (b) [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity) and [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality) under Chapter Two (*Values and Principles*);
+  - (c) narrow tailoring to the specific misconduct category; and
+  - (d) restoration pathways that are real rather than merely formal, consistent with **Article XXVIII-F** (*Violations and Standing Locks*) restoration-or-requalification discipline.
+- Broad-misconduct categories swept into disqualification scope, or lock patterns that track [**Protected Characteristics**](definitions/community_and_fairness.md#defp-s33-protected-characteristics) or their material proxies, are non-compliant.
+- Cross-reference: Chapter Four (*Foundational Rights*), **Article XXVIII** (*Standing and Participation Status*); **Chapter Fourteen** (*Anti-Constitutional Misconduct*) for **final ACMD** on qualifying **Violation Axis slot 7, 8, or 9** findings and safeguards tied to the **anti-constitutional misconduct — restitution precondition** clause.
 
 ---
 

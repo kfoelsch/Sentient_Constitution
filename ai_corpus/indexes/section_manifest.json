@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T20:16:05+00:00",
+  "generated_at": "2026-12-27T20:27:47+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4195,88 +4195,132 @@
       ]
     },
     "subcore_19.030_voting_entitlement.md": {
-      "total_lines": 286,
+      "total_lines": 313,
       "sections": [
-        {"header":"SUBCORE 19-C: VOTING ENTITLEMENT","level":1,"line_start":2,"line_end":286,"anchor":"#subcore-19-c-voting-entitlement"},
+        {"header":"SUBCORE 19-C: VOTING ENTITLEMENT","level":1,"line_start":2,"line_end":313,"anchor":"#subcore-19-c-voting-entitlement"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":29,"line_end":47,"anchor":null},
         {"header":"2. Why Voting Entitlement Is the Same for Every Adopter","level":3,"line_start":48,"line_end":80,"anchor":null},
         {"header":"3. Governance-Voting Entitlement","level":3,"line_start":81,"line_end":102,"anchor":"#3-governance-voting-entitlement"},
         {"header":"4. Stakeholder Voice Is Separate","level":3,"line_start":103,"line_end":124,"anchor":"#4-stakeholder-voice-is-separate"},
         {"header":"5. No Age Disqualification","level":3,"line_start":125,"line_end":146,"anchor":"#5-no-age-disqualification"},
         {"header":"6. Joining the Electorate","level":3,"line_start":147,"line_end":175,"anchor":"#6-joining-the-electorate"},
-        {"header":"7. Political-Equality Floor","level":3,"line_start":176,"line_end":237,"anchor":"#7-political-equality-floor"},
+        {"header":"7. Political-Equality Floor","level":3,"line_start":176,"line_end":246,"anchor":"#7-political-equality-floor"},
         {"header":"7.1 Equal Weight in Foundational Choice","level":4,"line_start":195,"line_end":209,"anchor":"#71-equal-weight-in-foundational-choice"},
-        {"header":"7.2 Second Vote after Fast Growth (Adopter-Tunable)","level":4,"line_start":210,"line_end":237,"anchor":"#72-second-vote-after-fast-growth-adopter-tunable"},
-        {"header":"8. Durable Political-Voice Floor and Restoration","level":3,"line_start":238,"line_end":286,"anchor":"#8-durable-political-voice-floor-and-restoration"}
+        {"header":"7.2 Second Vote after Fast Growth (Adopter-Tunable)","level":4,"line_start":210,"line_end":246,"anchor":"#72-second-vote-after-fast-growth-adopter-tunable"},
+        {"header":"7.2.1 When a Second Vote Is Needed","level":5,"line_start":215,"line_end":226,"anchor":"#721-when-a-second-vote-is-needed"},
+        {"header":"7.2.2 How the Second Vote Works","level":5,"line_start":227,"line_end":235,"anchor":"#722-how-the-second-vote-works"},
+        {"header":"7.2.3 What an Adopter May Tune","level":5,"line_start":236,"line_end":246,"anchor":"#723-what-an-adopter-may-tune"},
+        {"header":"8. Durable Political-Voice Floor and Restoration","level":3,"line_start":247,"line_end":313,"anchor":"#8-durable-political-voice-floor-and-restoration"},
+        {"header":"8.1 Restitution Precondition","level":4,"line_start":264,"line_end":284,"anchor":"#81-restitution-precondition"},
+        {"header":"8.2 Restoration","level":4,"line_start":285,"line_end":296,"anchor":"#82-restoration"},
+        {"header":"8.3 Limits on Restriction","level":4,"line_start":297,"line_end":313,"anchor":"#83-limits-on-restriction"}
       ]
     },
     "subcore_19.040_sortition_integrity.md": {
-      "total_lines": 191,
+      "total_lines": 263,
       "sections": [
-        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":191,"anchor":"#subcore-19-d-sortition-integrity"},
+        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":263,"anchor":"#subcore-19-d-sortition-integrity"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":37,"anchor":null},
         {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":38,"line_end":67,"anchor":null},
-        {"header":"3. Anti-Capture Uses","level":3,"line_start":68,"line_end":92,"anchor":"#3-anti-capture-uses"},
-        {"header":"4. Published Integrity Rules","level":3,"line_start":93,"line_end":131,"anchor":"#4-published-integrity-rules"},
-        {"header":"5. Operational Safeguards","level":3,"line_start":132,"line_end":158,"anchor":"#5-operational-safeguards"},
-        {"header":"6. Lot Drawn from an Elected Pool","level":3,"line_start":159,"line_end":191,"anchor":"#6-lot-drawn-from-an-elected-pool"}
+        {"header":"3. Anti-Capture Uses","level":3,"line_start":68,"line_end":103,"anchor":"#3-anti-capture-uses"},
+        {"header":"3.1 Money and Favors","level":4,"line_start":85,"line_end":94,"anchor":"#31-money-and-favors"},
+        {"header":"3.2 Gatekeeping and Bribery","level":4,"line_start":95,"line_end":103,"anchor":"#32-gatekeeping-and-bribery"},
+        {"header":"4. Published Integrity Rules","level":3,"line_start":104,"line_end":169,"anchor":"#4-published-integrity-rules"},
+        {"header":"4.1 Selection","level":4,"line_start":121,"line_end":130,"anchor":"#41-selection"},
+        {"header":"4.2 Service Terms","level":4,"line_start":131,"line_end":140,"anchor":"#42-service-terms"},
+        {"header":"4.3 Conflicts and Briefing","level":4,"line_start":141,"line_end":150,"anchor":"#43-conflicts-and-briefing"},
+        {"header":"4.4 Lobbying and Contest","level":4,"line_start":151,"line_end":163,"anchor":"#44-lobbying-and-contest"},
+        {"header":"4.5 Youth Seat in Constitutional Deliberation","level":4,"line_start":164,"line_end":169,"anchor":"#45-youth-seat-in-constitutional-deliberation"},
+        {"header":"5. Operational Safeguards","level":3,"line_start":170,"line_end":213,"anchor":"#5-operational-safeguards"},
+        {"header":"5.1 Draw and Screening","level":4,"line_start":187,"line_end":195,"anchor":"#51-draw-and-screening"},
+        {"header":"5.2 Separation and Disclosure","level":4,"line_start":196,"line_end":204,"anchor":"#52-separation-and-disclosure"},
+        {"header":"5.3 Escalation and Response","level":4,"line_start":205,"line_end":213,"anchor":"#53-escalation-and-response"},
+        {"header":"6. Lot Drawn from an Elected Pool","level":3,"line_start":214,"line_end":263,"anchor":"#6-lot-drawn-from-an-elected-pool"},
+        {"header":"6.1 Pool and Draw","level":4,"line_start":237,"line_end":247,"anchor":"#61-pool-and-draw"},
+        {"header":"6.2 Accountability and Representation","level":4,"line_start":248,"line_end":263,"anchor":"#62-accountability-and-representation"}
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {
-      "total_lines": 162,
+      "total_lines": 173,
       "sections": [
-        {"header":"SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":162,"anchor":"#subcore-19-e-role-holders-and-interpretive-bodies"},
+        {"header":"SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":173,"anchor":"#subcore-19-e-role-holders-and-interpretive-bodies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":42,"anchor":null},
         {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":43,"line_end":73,"anchor":null},
         {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":74,"line_end":105,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
-        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":106,"line_end":129,"anchor":"#4-interpretive-body-composition-controls"},
-        {"header":"5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":3,"line_start":130,"line_end":162,"anchor":"#5-private-primary-roles-registers-thresholds-and-vacating-a-seat"}
+        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":106,"line_end":140,"anchor":"#4-interpretive-body-composition-controls"},
+        {"header":"4.1 Terms and Appointment","level":4,"line_start":123,"line_end":131,"anchor":"#41-terms-and-appointment"},
+        {"header":"4.2 Conflicts and Challenge","level":4,"line_start":132,"line_end":140,"anchor":"#42-conflicts-and-challenge"},
+        {"header":"5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":3,"line_start":141,"line_end":173,"anchor":"#5-private-primary-roles-registers-thresholds-and-vacating-a-seat"}
       ]
     },
     "subcore_19.060_binding_collective_choice.md": {
-      "total_lines": 206,
+      "total_lines": 232,
       "sections": [
-        {"header":"SUBCORE 19-F: BINDING COLLECTIVE CHOICE","level":1,"line_start":2,"line_end":206,"anchor":"#subcore-19-f-binding-collective-choice"},
+        {"header":"SUBCORE 19-F: BINDING COLLECTIVE CHOICE","level":1,"line_start":2,"line_end":232,"anchor":"#subcore-19-f-binding-collective-choice"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":42,"anchor":null},
         {"header":"2. Why Binding Collective Choice Is the Same for Every Adopter","level":3,"line_start":43,"line_end":73,"anchor":null},
-        {"header":"3. Records, Gates, and Method Neutrality","level":3,"line_start":74,"line_end":119,"anchor":"#3-records-gates-and-method-neutrality"},
-        {"header":"4. Decision-Resolution Requirements for Binding Stakeholder Choice","level":3,"line_start":120,"line_end":145,"anchor":"#4-decision-resolution-requirements-for-binding-stakeholder-choice"},
-        {"header":"5. Charter Pointer Rule","level":3,"line_start":146,"line_end":175,"anchor":"#5-charter-pointer-rule"},
-        {"header":"6. Related Rules Elsewhere","level":3,"line_start":176,"line_end":206,"anchor":"#6-related-rules-elsewhere"}
+        {"header":"3. Records, Gates, and Method Neutrality","level":3,"line_start":74,"line_end":137,"anchor":"#3-records-gates-and-method-neutrality"},
+        {"header":"3.1 Before the Vote","level":4,"line_start":91,"line_end":103,"anchor":"#31-before-the-vote"},
+        {"header":"3.2 Checks and Gates","level":4,"line_start":104,"line_end":119,"anchor":"#32-checks-and-gates"},
+        {"header":"3.3 Methods","level":4,"line_start":120,"line_end":137,"anchor":"#33-methods"},
+        {"header":"4. Decision-Resolution Requirements for Binding Stakeholder Choice","level":3,"line_start":138,"line_end":163,"anchor":"#4-decision-resolution-requirements-for-binding-stakeholder-choice"},
+        {"header":"5. Charter Pointer Rule","level":3,"line_start":164,"line_end":193,"anchor":"#5-charter-pointer-rule"},
+        {"header":"6. Related Rules Elsewhere","level":3,"line_start":194,"line_end":232,"anchor":"#6-related-rules-elsewhere"},
+        {"header":"6.1 Within Chapter Nineteen Voting Protocols","level":4,"line_start":211,"line_end":219,"anchor":"#61-within-chapter-nineteen-voting-protocols"},
+        {"header":"6.2 Other Chapters","level":4,"line_start":220,"line_end":232,"anchor":"#62-other-chapters"}
       ]
     },
     "subcore_19.070_public_function_handover.md": {
-      "total_lines": 399,
+      "total_lines": 456,
       "sections": [
-        {"header":"SUBCORE 19-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":399,"anchor":"#subcore-19-g-public-function-handover"},
+        {"header":"SUBCORE 19-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":456,"anchor":"#subcore-19-g-public-function-handover"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":63,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Public Function Handover Exists","level":3,"line_start":64,"line_end":93,"anchor":"#2-why-public-function-handover-exists"},
-        {"header":"3. The Handover Line","level":3,"line_start":94,"line_end":127,"anchor":"#3-the-handover-line"},
-        {"header":"4. Starting a Handover","level":3,"line_start":128,"line_end":175,"anchor":"#4-starting-a-handover"},
-        {"header":"5. The Handover Package","level":3,"line_start":176,"line_end":204,"anchor":"#5-the-handover-package"},
-        {"header":"6. Sentients and Clocks","level":3,"line_start":205,"line_end":225,"anchor":"#6-sentients-and-clocks"},
-        {"header":"7. Resources Follow the Work","level":3,"line_start":226,"line_end":263,"anchor":"#7-resources-follow-the-work"},
-        {"header":"8. The Receiving Body","level":3,"line_start":264,"line_end":284,"anchor":"#8-the-receiving-body"},
-        {"header":"9. Ending a Handover","level":3,"line_start":285,"line_end":306,"anchor":"#9-ending-a-handover"},
-        {"header":"10. Watching Handover Patterns","level":3,"line_start":307,"line_end":375,"anchor":"#10-watching-handover-patterns"},
-        {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":326,"line_end":340,"anchor":"#101-handover-measures-and-tolerances"},
-        {"header":"10.2 Reading the Measures","level":4,"line_start":341,"line_end":355,"anchor":"#102-reading-the-measures"},
-        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":356,"line_end":375,"anchor":"#103-when-handovers-are-chronic"},
-        {"header":"11. Records and Publication","level":3,"line_start":376,"line_end":399,"anchor":"#11-records-and-publication"}
+        {"header":"3. The Handover Line","level":3,"line_start":94,"line_end":138,"anchor":"#3-the-handover-line"},
+        {"header":"3.1 Order of Receivers","level":4,"line_start":110,"line_end":119,"anchor":"#31-order-of-receivers"},
+        {"header":"3.2 Standing Handover Agreements","level":4,"line_start":120,"line_end":129,"anchor":"#32-standing-handover-agreements"},
+        {"header":"3.3 Keeping the Line Ready","level":4,"line_start":130,"line_end":138,"anchor":"#33-keeping-the-line-ready"},
+        {"header":"4. Starting a Handover","level":3,"line_start":139,"line_end":205,"anchor":"#4-starting-a-handover"},
+        {"header":"4.1 Capacity Publication and Triggers","level":4,"line_start":155,"line_end":166,"anchor":"#41-capacity-publication-and-triggers"},
+        {"header":"4.2 Backup Office Help First","level":4,"line_start":167,"line_end":173,"anchor":"#42-backup-office-help-first"},
+        {"header":"4.3 Automatic Transfer and Receiver Selection","level":4,"line_start":174,"line_end":185,"anchor":"#43-automatic-transfer-and-receiver-selection"},
+        {"header":"4.4 Overflow","level":4,"line_start":186,"line_end":195,"anchor":"#44-overflow"},
+        {"header":"4.5 When No Receiver Has Capacity","level":4,"line_start":196,"line_end":205,"anchor":"#45-when-no-receiver-has-capacity"},
+        {"header":"5. The Handover Package","level":3,"line_start":206,"line_end":242,"anchor":"#5-the-handover-package"},
+        {"header":"5.1 What Moves and When","level":4,"line_start":222,"line_end":233,"anchor":"#51-what-moves-and-when"},
+        {"header":"5.2 How Data Moves","level":4,"line_start":234,"line_end":242,"anchor":"#52-how-data-moves"},
+        {"header":"6. Sentients and Clocks","level":3,"line_start":243,"line_end":263,"anchor":"#6-sentients-and-clocks"},
+        {"header":"7. Resources Follow the Work","level":3,"line_start":264,"line_end":312,"anchor":"#7-resources-follow-the-work"},
+        {"header":"7.1 Who Pays and What It Pays","level":4,"line_start":280,"line_end":294,"anchor":"#71-who-pays-and-what-it-pays"},
+        {"header":"7.2 Protecting the Receiving Body","level":4,"line_start":295,"line_end":303,"anchor":"#72-protecting-the-receiving-body"},
+        {"header":"7.3 When the Money Does Not Come","level":4,"line_start":304,"line_end":312,"anchor":"#73-when-the-money-does-not-come"},
+        {"header":"8. The Receiving Body","level":3,"line_start":313,"line_end":333,"anchor":"#8-the-receiving-body"},
+        {"header":"9. Ending a Handover","level":3,"line_start":334,"line_end":363,"anchor":"#9-ending-a-handover"},
+        {"header":"9.1 When the Work Returns","level":4,"line_start":350,"line_end":358,"anchor":"#91-when-the-work-returns"},
+        {"header":"9.2 How It Returns","level":4,"line_start":359,"line_end":363,"anchor":"#92-how-it-returns"},
+        {"header":"10. Watching Handover Patterns","level":3,"line_start":364,"line_end":432,"anchor":"#10-watching-handover-patterns"},
+        {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":383,"line_end":397,"anchor":"#101-handover-measures-and-tolerances"},
+        {"header":"10.2 Reading the Measures","level":4,"line_start":398,"line_end":412,"anchor":"#102-reading-the-measures"},
+        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":413,"line_end":432,"anchor":"#103-when-handovers-are-chronic"},
+        {"header":"11. Records and Publication","level":3,"line_start":433,"line_end":456,"anchor":"#11-records-and-publication"}
       ]
     },
     "subcore_20.010_non_regression_determinations.md": {
-      "total_lines": 240,
+      "total_lines": 261,
       "sections": [
-        {"header":"SUBCORE 20-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":240,"anchor":"#subcore-20-a-non-regression-determinations"},
+        {"header":"SUBCORE 20-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":261,"anchor":"#subcore-20-a-non-regression-determinations"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":43,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Non-Regression Is Decided in Public","level":3,"line_start":44,"line_end":74,"anchor":"#2-why-non-regression-is-decided-in-public"},
         {"header":"3. Trade-Offs Between Classes","level":3,"line_start":75,"line_end":96,"anchor":"#3-trade-offs-between-classes"},
         {"header":"4. Who Decides","level":3,"line_start":97,"line_end":118,"anchor":"#4-who-decides"},
         {"header":"5. Replacing a Mechanism","level":3,"line_start":119,"line_end":135,"anchor":"#5-replacing-a-mechanism"},
-        {"header":"6. Corrections","level":3,"line_start":136,"line_end":162,"anchor":"#6-corrections"},
-        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":163,"line_end":184,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
-        {"header":"8. Work Chapter Twenty Leaves to Other Chapters","level":3,"line_start":185,"line_end":240,"anchor":"#8-work-chapter-twenty-leaves-to-other-chapters"}
+        {"header":"6. Corrections","level":3,"line_start":136,"line_end":173,"anchor":"#6-corrections"},
+        {"header":"6.1 Error and Independent Review","level":4,"line_start":153,"line_end":161,"anchor":"#61-error-and-independent-review"},
+        {"header":"6.2 Limits on the Change","level":4,"line_start":162,"line_end":173,"anchor":"#62-limits-on-the-change"},
+        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":174,"line_end":195,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
+        {"header":"8. Work Chapter Twenty Leaves to Other Chapters","level":3,"line_start":196,"line_end":261,"anchor":"#8-work-chapter-twenty-leaves-to-other-chapters"},
+        {"header":"8.1 Obligations Owned Elsewhere","level":4,"line_start":213,"line_end":228,"anchor":"#81-obligations-owned-elsewhere"},
+        {"header":"8.2 Non-Canonical Heuristics and Layer Boundaries","level":4,"line_start":229,"line_end":261,"anchor":"#82-non-canonical-heuristics-and-layer-boundaries"}
       ]
     },
     "definitions/accountability_and_redress.md": {

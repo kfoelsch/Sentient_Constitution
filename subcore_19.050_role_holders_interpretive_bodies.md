@@ -116,15 +116,26 @@ These rules implement the post-service conflicts in [**Article XVI-B**](core_04.
 
 *In plain terms: bodies that interpret the constitution face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
 
-These composition controls apply to bodies that interpret the Constitution under **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*):
+The composition controls in the subsections below apply to bodies that interpret the Constitution under **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
-- **Terms and appointment:**
-  - Membership terms, role pathways, and renewal limits must be fixed, transparent, and rotation-based.
-  - No single appointing authority, institution, or stakeholder bloc may control appointment outcomes across consecutive cycles.
-- **Conflicts and challenge:**
-  - Members must disclose material conflicts and recuse where impartiality is reasonably contested.
-  - Members remain subject to challenge for non-disclosure, bias, capture risk, or dependency-linked influence.
-  - Repeated or strategic recusal abuse is non-compliant and triggers corrective or removal review.
+<a id="41-terms-and-appointment"></a>
+
+#### 4.1 Terms and Appointment
+
+Fixed terms, rotation, and anti-monopoly appointment limits protect interpretive bodies from capture:
+
+- Membership terms, role pathways, and renewal limits must be fixed, transparent, and rotation-based.
+- No single appointing authority, institution, or stakeholder bloc may control appointment outcomes across consecutive cycles.
+
+<a id="42-conflicts-and-challenge"></a>
+
+#### 4.2 Conflicts and Challenge
+
+Disclosure, recusal, and challenge duties preserve impartiality on interpretive benches:
+
+- Members must disclose material conflicts and recuse where impartiality is reasonably contested.
+- Members remain subject to challenge for non-disclosure, bias, capture risk, or dependency-linked influence.
+- Repeated or strategic recusal abuse is non-compliant and triggers corrective or removal review.
 
 <a id="5-private-primary-roles-registers-thresholds-and-vacating-a-seat"></a>
 ### 5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat
