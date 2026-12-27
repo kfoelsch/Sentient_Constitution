@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 0 · Partial 58 · Recheck 5 · No tracked draft 70
-- Current complete draft units: 9481/56240 (16.9%; heading × language); partial 285, stale 10697, invalid 0, missing 35777, other/duplicate 0
+- Current complete draft units: 9462/56658 (16.7%; heading × language); partial 285, stale 10773, invalid 0, missing 36138, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,20 +24,20 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/3154 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1330 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 5 | 2 | 7 | 190/7790 | 7 |
-| 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 912/1235 | 1 |
-| 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1330 | 1 |
+| 04 · Chapter Four: Foundational Rights | 14 | 0 | 5 | 2 | 7 | 190/7847 | 7 |
+| 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 893/1292 | 1 |
+| 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1387 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 456/18202 | 1 |
-| 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 133/4123 | 1 |
+| 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 190/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
-| 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 152/323 | 2 |
+| 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 152/380 | 2 |
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 912/1767 | 4 |
 | 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 209/437 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
-| 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 779/1615 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 2 | 0 | 2 | 0 | 0 | 741/1064 | 2 |
+| 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 760/1672 | 5 |
+| 17 · Chapter Seventeen: Assemblies | 2 | 0 | 2 | 0 | 0 | 703/1197 | 2 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 1007/1786 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 95/323 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 499 | 15 | 563 | 1883 | 0 |
-| Bengali (bn) | 499 | 15 | 563 | 1883 | 0 |
-| Spanish (es) | 499 | 15 | 563 | 1883 | 0 |
-| Persian (fa) | 499 | 15 | 563 | 1883 | 0 |
-| French (fr) | 499 | 15 | 563 | 1883 | 0 |
-| Hindi (hi) | 499 | 15 | 563 | 1883 | 0 |
-| Indonesian (id) | 499 | 15 | 563 | 1883 | 0 |
-| Japanese (ja) | 499 | 15 | 563 | 1883 | 0 |
-| Korean (ko) | 499 | 15 | 563 | 1883 | 0 |
-| Marathi (mr) | 499 | 15 | 563 | 1883 | 0 |
-| Portuguese (pt) | 499 | 15 | 563 | 1883 | 0 |
-| Russian (ru) | 499 | 15 | 563 | 1883 | 0 |
-| Tamil (ta) | 499 | 15 | 563 | 1883 | 0 |
-| Telugu (te) | 499 | 15 | 563 | 1883 | 0 |
-| Thai (th) | 499 | 15 | 563 | 1883 | 0 |
-| Turkish (tr) | 499 | 15 | 563 | 1883 | 0 |
-| Urdu (ur) | 499 | 15 | 563 | 1883 | 0 |
-| Vietnamese (vi) | 499 | 15 | 563 | 1883 | 0 |
-| Chinese (zh) | 499 | 15 | 563 | 1883 | 0 |
+| Arabic (ar) | 498 | 15 | 567 | 1902 | 0 |
+| Bengali (bn) | 498 | 15 | 567 | 1902 | 0 |
+| Spanish (es) | 498 | 15 | 567 | 1902 | 0 |
+| Persian (fa) | 498 | 15 | 567 | 1902 | 0 |
+| French (fr) | 498 | 15 | 567 | 1902 | 0 |
+| Hindi (hi) | 498 | 15 | 567 | 1902 | 0 |
+| Indonesian (id) | 498 | 15 | 567 | 1902 | 0 |
+| Japanese (ja) | 498 | 15 | 567 | 1902 | 0 |
+| Korean (ko) | 498 | 15 | 567 | 1902 | 0 |
+| Marathi (mr) | 498 | 15 | 567 | 1902 | 0 |
+| Portuguese (pt) | 498 | 15 | 567 | 1902 | 0 |
+| Russian (ru) | 498 | 15 | 567 | 1902 | 0 |
+| Tamil (ta) | 498 | 15 | 567 | 1902 | 0 |
+| Telugu (te) | 498 | 15 | 567 | 1902 | 0 |
+| Thai (th) | 498 | 15 | 567 | 1902 | 0 |
+| Turkish (tr) | 498 | 15 | 567 | 1902 | 0 |
+| Urdu (ur) | 498 | 15 | 567 | 1902 | 0 |
+| Vietnamese (vi) | 498 | 15 | 567 | 1902 | 0 |
+| Chinese (zh) | 498 | 15 | 567 | 1902 | 0 |
 
 ## Published translations and review
 
@@ -140,7 +140,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | untracked | 0/285 | — |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | untracked | 0/456 | — |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
-| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/855 | — |
+| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/912 | — |
 
 </details>
 
@@ -148,7 +148,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](../../core_05.000_charters.md) | partial · pin changed | 912/1235 | [coverage](2026-12-25/ch05_charters/coverage.json) |
+| [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](../../core_05.000_charters.md) | partial · pin changed | 893/1292 | [coverage](2026-12-25/ch05_charters/coverage.json) |
 
 </details>
 
@@ -156,7 +156,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](../../core_06.000_functional_independence_separation_of_duties.md) | partial · pin changed | 228/418 | [coverage](2026-12-25/ch06_independence/coverage.json) |
+| [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](../../core_06.000_functional_independence_separation_of_duties.md) | partial · pin changed | 228/475 | [coverage](2026-12-25/ch06_independence/coverage.json) |
 | [SUBCORE 6-A: SEATS AND FUNCTIONAL SEPARATION](../../subcore_06.010_constitutional_lanes.md) | untracked | 0/912 | — |
 
 </details>
@@ -212,7 +212,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](../../core_08.000_system_alignment_certification_evaluation.md) | recheck · pin changed | 0/114 | [coverage](2026-12-25/ch08_system_alignment/coverage.json) |
-| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | partial | 133/646 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
+| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | partial | 190/646 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
 | [SUBCORE 8-B: SYSTEM ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_08.020_system_alignment_certification_evaluation.md) | untracked | 0/1216 | — |
 | [SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | untracked | 0/190 | — |
 | [SUBCORE 8-D: SYSTEM ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | untracked | 0/703 | — |
@@ -254,7 +254,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](../../core_11.000_contribution_consequences.md) | recheck · pin changed | 0/114 | [coverage](2026-12-25/ch11_contribution_consequences/coverage.json) |
+| [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](../../core_11.000_contribution_consequences.md) | recheck · pin changed | 0/171 | [coverage](2026-12-25/ch11_contribution_consequences/coverage.json) |
 | [SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE](../../subcore_11.010_recency_competency_clearance.md) | partial · pin changed | 152/209 | [coverage](2026-12-25/ch11a_recency_competency_clearance/coverage.json) |
 
 </details>
@@ -302,7 +302,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_16.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 475/912 | [coverage](2026-12-26/ch16_forum_families_escalation_timeliness_support/coverage.json) |
+| [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_16.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 456/969 | [coverage](2026-12-26/ch16_forum_families_escalation_timeliness_support/coverage.json) |
 | [SUBCORE 16-A: SHARED TECHNICAL STANDARDS](../../subcore_16.010_shared_technical_standards.md) | partial · pin changed | 57/133 | [coverage](2026-12-26/ch16a_shared_technical_standards/coverage.json) |
 | [SUBCORE 16-B: STAGE TARGETS AND OUTER BOUNDS](../../subcore_16.020_stage_targets_outer_bounds.md) | partial · pin changed | 19/190 | [coverage](2026-12-26/ch16b_stage_targets_outer_bounds/coverage.json) |
 | [SUBCORE 16-C: FORUM CONTINUITY](../../subcore_16.030_forum_continuity.md) | partial · pin changed | 171/266 | [coverage](2026-12-26/ch16c_forum_continuity/coverage.json) |
@@ -314,7 +314,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 361/589 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
+| [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 323/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
 | [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 380/475 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
 
 </details>
