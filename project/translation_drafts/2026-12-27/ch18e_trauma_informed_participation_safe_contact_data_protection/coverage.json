@@ -336,6 +336,109 @@
           "draft_sha256": "b9d1fb71f0fa3300562c299329203add159121c74071e2b1fd36773adb7dfac8"
         }
       }
+    },
+    "11": {
+      "source_title": "11. Training, Evaluation, and Accountability",
+      "source_anchor": "11-training-evaluation-and-accountability",
+      "source_section_sha256": "54c190740df9dbcbee915cf9bb336f2bb15cfe64293e7f1423f4e21d70b305b8",
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/ar.md",
+          "draft_sha256": "b3189a4f11ab8f18ea4b19ad1254b6909f00a9ff2864b6d9b573af1514ba0286"
+        },
+        "bn": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/bn.md",
+          "draft_sha256": "29502e79417d5a49144bc3332789f6c35e18cbdf8028777b949c4dfea4f026c1"
+        },
+        "es": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/es.md",
+          "draft_sha256": "35442ba580c49aca9834fa1af161ea0193b6247754436030480f20cee3b675af"
+        },
+        "fa": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/fa.md",
+          "draft_sha256": "d535f39efb28b2c424d39ca67fbb6fb078bafa84f168bda2700441042cf3f01d"
+        },
+        "fr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/fr.md",
+          "draft_sha256": "f1712f637c892587c5970e30aa3618d8c6085204f7ca7317ba213259d87afa85"
+        },
+        "hi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/hi.md",
+          "draft_sha256": "c03a273e3a80641aeaaeeff0d333aeb1bce38a4c137b34ff25e4fe8baa3e4196"
+        },
+        "id": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/id.md",
+          "draft_sha256": "fd13dd9c162d10fee409f0096933d0678d325be04dfa04d83338659a2606cb57"
+        },
+        "ja": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/ja.md",
+          "draft_sha256": "29ad057b254abcdafddd2a200c3d031937c709c61f1173b96b59b961436ef1e7"
+        },
+        "ko": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/ko.md",
+          "draft_sha256": "df7a587d99fc852041f1a0f521484d12b21efb59cd9fb13492f7d3c9d8b71788"
+        },
+        "mr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/mr.md",
+          "draft_sha256": "52518395bca4b8c88b554a58a460854a943d33082553eff2782516e7c9014529"
+        },
+        "pt": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/pt.md",
+          "draft_sha256": "839f1adf6bb476308a2cd28e8c6e95cd2d52802b3f2d2b63b87b975317290b41"
+        },
+        "ru": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/ru.md",
+          "draft_sha256": "6c9d29040f4327e0a76b5e246fc34c00214f0d83c1b1fdfe454397fcbbdaca2b"
+        },
+        "ta": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/ta.md",
+          "draft_sha256": "e1879524bffbca12716ede56fcb3dffb0ff83cdb38accf60ee944e4dab974c48"
+        },
+        "te": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/te.md",
+          "draft_sha256": "2773ce76d04a5a57b23aaac529da0feb8804dfd9ebf71424420a9edc48ae0310"
+        },
+        "th": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/th.md",
+          "draft_sha256": "065bb4827ebf78345c4e19c079b7b4b0da39ef8b90d9107d42c191a4856e7a63"
+        },
+        "tr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/tr.md",
+          "draft_sha256": "8afd1a9c5057acac1300fa81198340f561faf86fb49c65aaa69a41370e96e513"
+        },
+        "ur": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/ur.md",
+          "draft_sha256": "85c0057bba546ad6e03dd6559677077ba0db5239af68508bb44b473d58cc1ad9"
+        },
+        "vi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/vi.md",
+          "draft_sha256": "e0a5cbdb16c58c1dd22dd9223e23e4cdb9d648857f466367e5f0cc4e3725976e"
+        },
+        "zh": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/11/zh.md",
+          "draft_sha256": "4303e08e5d0c45059c2a180f3145403cf55b416d9ed3a1ea32d483b001ac71a9"
+        }
+      }
     }
   }
 }

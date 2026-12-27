@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 1 · Partial 61 · Recheck 0 · No tracked draft 71
-- Current complete draft units: 14896/52839 (28.2%; heading × language); partial 209, stale 5149, invalid 0, missing 32585, other/duplicate 0
+- Current complete draft units: 14896/53922 (27.6%; heading × language); partial 247, stale 5149, invalid 0, missing 33630, other/duplicate 0
 - Files with source or draft reconciliation flags: 58
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,10 +24,10 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/3154 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1330 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 7 | 0 | 7 | 2299/7353 | 7 |
+| 04 · Chapter Four: Foundational Rights | 14 | 0 | 7 | 0 | 7 | 2299/7676 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 1026/1235 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 304/1330 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 551/15618 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 551/16378 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 0 | 7 | 19/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 608/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1501/2755 | 7 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 784 | 11 | 271 | 1715 | 0 |
-| Bengali (bn) | 784 | 11 | 271 | 1715 | 0 |
-| Spanish (es) | 784 | 11 | 271 | 1715 | 0 |
-| Persian (fa) | 784 | 11 | 271 | 1715 | 0 |
-| French (fr) | 784 | 11 | 271 | 1715 | 0 |
-| Hindi (hi) | 784 | 11 | 271 | 1715 | 0 |
-| Indonesian (id) | 784 | 11 | 271 | 1715 | 0 |
-| Japanese (ja) | 784 | 11 | 271 | 1715 | 0 |
-| Korean (ko) | 784 | 11 | 271 | 1715 | 0 |
-| Marathi (mr) | 784 | 11 | 271 | 1715 | 0 |
-| Portuguese (pt) | 784 | 11 | 271 | 1715 | 0 |
-| Russian (ru) | 784 | 11 | 271 | 1715 | 0 |
-| Tamil (ta) | 784 | 11 | 271 | 1715 | 0 |
-| Telugu (te) | 784 | 11 | 271 | 1715 | 0 |
-| Thai (th) | 784 | 11 | 271 | 1715 | 0 |
-| Turkish (tr) | 784 | 11 | 271 | 1715 | 0 |
-| Urdu (ur) | 784 | 11 | 271 | 1715 | 0 |
-| Vietnamese (vi) | 784 | 11 | 271 | 1715 | 0 |
-| Chinese (zh) | 784 | 11 | 271 | 1715 | 0 |
+| Arabic (ar) | 784 | 13 | 271 | 1770 | 0 |
+| Bengali (bn) | 784 | 13 | 271 | 1770 | 0 |
+| Spanish (es) | 784 | 13 | 271 | 1770 | 0 |
+| Persian (fa) | 784 | 13 | 271 | 1770 | 0 |
+| French (fr) | 784 | 13 | 271 | 1770 | 0 |
+| Hindi (hi) | 784 | 13 | 271 | 1770 | 0 |
+| Indonesian (id) | 784 | 13 | 271 | 1770 | 0 |
+| Japanese (ja) | 784 | 13 | 271 | 1770 | 0 |
+| Korean (ko) | 784 | 13 | 271 | 1770 | 0 |
+| Marathi (mr) | 784 | 13 | 271 | 1770 | 0 |
+| Portuguese (pt) | 784 | 13 | 271 | 1770 | 0 |
+| Russian (ru) | 784 | 13 | 271 | 1770 | 0 |
+| Tamil (ta) | 784 | 13 | 271 | 1770 | 0 |
+| Telugu (te) | 784 | 13 | 271 | 1770 | 0 |
+| Thai (th) | 784 | 13 | 271 | 1770 | 0 |
+| Turkish (tr) | 784 | 13 | 271 | 1770 | 0 |
+| Urdu (ur) | 784 | 13 | 271 | 1770 | 0 |
+| Vietnamese (vi) | 784 | 13 | 271 | 1770 | 0 |
+| Chinese (zh) | 784 | 13 | 271 | 1770 | 0 |
 
 ## Published translations and review
 
@@ -140,7 +140,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | untracked | 0/285 | — |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | untracked | 0/456 | — |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
-| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/418 | — |
+| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/741 | — |
 
 </details>
 
@@ -184,12 +184,12 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | untracked | 0/285 | — |
 | [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | untracked | 0/285 | — |
 | [SUBCORE 7-R: PUBLIC CONTRACTING OFFICE](../../subcore_07.180_public_contracting_office.md) | untracked | 0/209 | — |
-| [SUBCORE 7-S: PUBLIC STANDARDS OFFICE](../../subcore_07.190_public_standards_office.md) | untracked | 0/285 | — |
-| [SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE](../../subcore_07.200_public_root_cause_evaluation_office.md) | untracked | 0/228 | — |
-| [SUBCORE 7-U: PUBLIC RESERVE OFFICE](../../subcore_07.210_public_reserve_office.md) | untracked | 0/323 | — |
-| [SUBCORE 7-V: PUBLIC EDUCATION OFFICE](../../subcore_07.220_public_education_office.md) | untracked | 0/342 | — |
-| [SUBCORE 7-W: EXCEPTIONAL POWERS REVIEW OFFICE](../../subcore_07.230_exceptional_powers_review_office.md) | untracked | 0/285 | — |
-| [SUBCORE 7-X: PUBLIC INTELLIGENCE OFFICE](../../subcore_07.240_public_intelligence_office.md) | untracked | 0/285 | — |
+| [SUBCORE 7-S: PUBLIC STANDARDS OFFICE](../../subcore_07.190_public_standards_office.md) | untracked | 0/399 | — |
+| [SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE](../../subcore_07.200_public_root_cause_evaluation_office.md) | untracked | 0/380 | — |
+| [SUBCORE 7-U: PUBLIC RESERVE OFFICE](../../subcore_07.210_public_reserve_office.md) | untracked | 0/437 | — |
+| [SUBCORE 7-V: PUBLIC EDUCATION OFFICE](../../subcore_07.220_public_education_office.md) | untracked | 0/456 | — |
+| [SUBCORE 7-W: EXCEPTIONAL POWERS REVIEW OFFICE](../../subcore_07.230_exceptional_powers_review_office.md) | untracked | 0/399 | — |
+| [SUBCORE 7-X: PUBLIC INTELLIGENCE OFFICE](../../subcore_07.240_public_intelligence_office.md) | untracked | 0/437 | — |
 | [SUBCORE 7-Y: PUBLIC HEALTH OFFICE](../../subcore_07.250_public_health_office.md) | untracked | 0/798 | — |
 | [SUBCORE 7-Z: PUBLIC HOUSING OFFICE](../../subcore_07.260_public_housing_office.md) | untracked | 0/798 | — |
 | [SUBCORE 7-AA: PUBLIC INSPECTION OFFICE](../../subcore_07.270_public_inspection_office.md) | untracked | 0/589 | — |
