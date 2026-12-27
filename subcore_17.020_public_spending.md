@@ -179,14 +179,6 @@ The groups are assigned in the open:
 - **Judged by what it does:** a line is sorted by what would happen if it waited, never by its name or by who receives it.
 - **Checked:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) checks the sorting once in every [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and publishes each line it finds in the wrong group. The assembly moves the line or answers in public.
 
-<a id="43-moving-against-the-economy-is-the-default"></a>
-#### 4.3 Moving Against the Economy Is the Default
-
-Adjustable spending follows section 5 unless the assembly decides otherwise for a named line:
-
-- **By open vote:** the assembly decides by a published vote that gives its reasons, the cost, and an end date no later than the close of the [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
-- **Never the essentials:** no vote under this subsection moves an essential into another group.
-
 <a id="5-the-cycle-gauge"></a>
 ### 5. The Cycle Gauge
 
@@ -244,6 +236,14 @@ Three things follow the gauge setting. The table shows them at the marks, and ea
 Beyond the outer marks, each stays at the level shown for that mark. The debt brake is the fiscal brake of [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake), and [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) says how its strength is set.
 
 **What does not follow it:** essentials follow need at every point on the gauge, and steady work grows with trend output.
+
+<a id="54-moving-against-the-economy-is-the-default"></a>
+#### 5.4 Moving Against the Economy Is the Default
+
+Adjustable spending follows the gauge unless the assembly decides otherwise for a named line:
+
+- **By open vote:** the assembly decides by a published vote that gives its reasons, the cost, and an end date no later than the close of the [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+- **Never the essentials:** no vote under this subsection moves an essential into another group.
 
 <a id="6-how-spending-moves"></a>
 ### 6. How Spending Moves

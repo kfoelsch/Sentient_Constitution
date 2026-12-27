@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T16:41:54+00:00",
+  "generated_at": "2026-12-27T16:58:55+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3773,14 +3773,14 @@
         {"header":"3.1 A Quarter to a Half","level":4,"line_start":112,"line_end":120,"anchor":"#31-a-quarter-to-a-half"},
         {"header":"3.2 What Counts","level":4,"line_start":121,"line_end":133,"anchor":"#32-what-counts"},
         {"header":"3.3 When Spending Leaves the Range","level":4,"line_start":134,"line_end":146,"anchor":"#33-when-spending-leaves-the-range"},
-        {"header":"4. Three Spending Groups","level":3,"line_start":147,"line_end":190,"anchor":"#4-three-spending-groups"},
+        {"header":"4. Three Spending Groups","level":3,"line_start":147,"line_end":182,"anchor":"#4-three-spending-groups"},
         {"header":"4.1 The Groups","level":4,"line_start":162,"line_end":173,"anchor":"#41-the-groups"},
         {"header":"4.2 Sorting the Budget","level":4,"line_start":174,"line_end":182,"anchor":"#42-sorting-the-budget"},
-        {"header":"4.3 Moving Against the Economy Is the Default","level":4,"line_start":183,"line_end":190,"anchor":"#43-moving-against-the-economy-is-the-default"},
-        {"header":"5. The Cycle Gauge","level":3,"line_start":191,"line_end":248,"anchor":"#5-the-cycle-gauge"},
-        {"header":"5.1 Three Marks on One Gauge","level":4,"line_start":206,"line_end":216,"anchor":"#51-three-marks-on-one-gauge"},
-        {"header":"5.2 How It Is Read","level":4,"line_start":217,"line_end":233,"anchor":"#52-how-it-is-read"},
-        {"header":"5.3 What Follows the Gauge","level":4,"line_start":234,"line_end":248,"anchor":"#53-what-follows-the-gauge"},
+        {"header":"5. The Cycle Gauge","level":3,"line_start":183,"line_end":248,"anchor":"#5-the-cycle-gauge"},
+        {"header":"5.1 Three Marks on One Gauge","level":4,"line_start":198,"line_end":208,"anchor":"#51-three-marks-on-one-gauge"},
+        {"header":"5.2 How It Is Read","level":4,"line_start":209,"line_end":225,"anchor":"#52-how-it-is-read"},
+        {"header":"5.3 What Follows the Gauge","level":4,"line_start":226,"line_end":240,"anchor":"#53-what-follows-the-gauge"},
+        {"header":"5.4 Moving Against the Economy Is the Default","level":4,"line_start":241,"line_end":248,"anchor":"#54-moving-against-the-economy-is-the-default"},
         {"header":"6. How Spending Moves","level":3,"line_start":249,"line_end":292,"anchor":"#6-how-spending-moves"},
         {"header":"6.1 Gradual and Ready","level":4,"line_start":264,"line_end":273,"anchor":"#61-gradual-and-ready"},
         {"header":"6.2 Work for Those Who Lose It","level":4,"line_start":274,"line_end":281,"anchor":"#62-work-for-those-who-lose-it"},
