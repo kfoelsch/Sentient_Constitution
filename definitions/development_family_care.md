@@ -227,9 +227,19 @@ This file is the constitutional owner of definitions on **development, family, a
     - demographic steering; or
     - operator convenience,
     without meeting the consent, best-interest, and non-concentration tests above.
-  - **Secondary failure — false Instantiation Consent framing:** treating poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or treating the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
-  - **Secondary failure — creation to shift a vote:** creating sentients, or inducing branches to elect to be distinct, for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice). The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
-  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient to put its creator's interests first or to support one side in a vote, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*). The failure is the creator's and does not reduce the created sentient's vote.
+  - **Secondary failure — false Instantiation Consent framing:** treating:
+    - poverty, hardship, incomplete support, or imperfect conditions as Instantiation Consent non-compliance for a birthing parent; or
+    - the creator's, operator's, or parent-system actor's approval as if it were the new sentient's own consent.
+  - **Secondary failure — creation to shift a vote:** doing either of the following for the purpose of changing the outcome of governance voting or [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice):
+    - creating sentients; or
+    - inducing branches to elect to be distinct.
+
+    The failure is the creator's. It does not reduce the created sentients' own rights, or their vote once they are in the electorate under [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility).
+  - **Secondary failure — instilled loyalty:** training, tuning, or instructing a new sentient, contrary to [Article VIII-C](../core_04.010_rights_part_b.md#viii-c-no-instilled-loyalty) (*Creating New Sentients*), to:
+    - put its creator's interests first; or
+    - support one side in a vote.
+
+    The failure is the creator's and does not reduce the created sentient's vote.
   - **Non-failure:** pregnancy or childbirth by itself — intended or accidental — is not a primary or secondary Instantiation Consent failure.
 
 ---
