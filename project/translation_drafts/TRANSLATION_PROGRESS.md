@@ -698,3 +698,5 @@ Subcore 7-C public stewardship office is partially drafted in [Subcore 7-C publi
 Subcore 7-B public policy office is partially drafted in [Subcore 7-B public policy office](2026-12-27/ch07b_public_policy_office/README.md). Sections 2, 4, 4.1, 4.2, 4.3, 4.4, 4.4.1, 4.4.2, 4.4.3, 4.5, 4.5.1, 4.5.2, 4.5.3, 4.7, 4.7.1, 4.7.2, 4.7.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 7-D public information office is partially drafted in [Subcore 7-D public information office](2026-12-27/ch07d_public_information_office/README.md). Sections 2, 4, 4.1, 5, 5.1, 5.2, 5.2.1, 5.2.2, 5.2.3, 6, 7, 8 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-E public risk office is partially drafted in [Subcore 7-E public risk office](2026-12-27/ch07e_public_risk_office/README.md). Sections 3, 3.3, 4.4, 5, 5.1, 5.3, 6, 6.1, 6.2, 6.3, 7.3, 8 have unreviewed drafts in all 19 languages. Other headings remain pending.
