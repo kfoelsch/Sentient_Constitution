@@ -1,0 +1,54 @@
+<!-- locale: tr -->
+<!-- source-file-sha256: ced19a00d5ad56b35f812cc3aee3dfbc34a2abc5b8b50053afc7b54fe718bbc1 -->
+<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
+<!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="subcore-18-c-domestic-violence-and-coercive-control"></a>
+# ALT ÇEKİRDEK 18-C: AİLE İÇİ ŞİDDET VE ZORLAYICI KONTROL
+
+<details>
+<summary><strong><span style="color: #2563eb;">Korpustaki yeri (bağlayıcı olmayan): dosya yapısı ve okuma kuralları</span></strong></summary>
+
+> Bu dosya **Duyarlı Varlıklar Anayasasının bir parçasıdır** ve çekirdeğin ve alt çekirdeğin geri kalanıyla tek metin olarak okunduğunda **yalnızca birlikte bağlayıcıdır**. [On Sekizinci Bölüm](core_18.000_enforcement.md#chapter-eighteen-enforcement) altında **Alt Çekirdek 18-C** yer alır. Aile içi şiddet, yakın partner istismarı, ev içi istismar ve ilişkisel zorlayıcı kontrol için bağlayıcı anayasal güvenceleri içerir. Okuma sırası, bağlayıcı ve destekleyici metin ayrımı ve korpus sürümünün üst verileri [README.md](README.md) dosyasında tutulur.
+>
+> **Üst kaynaklar:** [On Sekizinci Bölüm: Uygulama](core_18.000_enforcement.md#chapter-eighteen-enforcement) ve [Madde VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Aile, bakım ve gelişmekte olan duyarlı varlıklar*).
+> **Alt kaynaklar:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*İlişkisel zorlayıcı kontrol, yakın ilişkilerde güç ve tahakküm karşıtı yönlendirme*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Kaynaklar</span></strong></summary>
+
+- Üst kaynaklar:
+  - [Madde VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Aile, bakım ve gelişmekte olan duyarlı varlıklar*);
+  - [Madde X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Özerklik ve manipülasyondan özgürlük*);
+  - [Madde XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*Bütünleştirme kayıtları, açıklama sınırları ve birleştirmeyi önleme*);
+  - [Madde XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Kısıtlama alt sınırları*).
+- Birlikte okuyun:
+  - **Kilitler ve kısıtlı yollar:**
+    - [On İkinci Bölüm §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (12.000 §4.1) (*Tanım ve bağlantı*, ayırma sınırları dahil);
+    - [On Üçüncü Bölüm §3.1 Kısıtlı Yolların Etkilerinin Birleştirilmesini Önleme](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1);
+  - **Uygulama:**
+    - [On Sekizinci Bölüm: Uygulama](core_18.000_enforcement.md#chapter-eighteen-enforcement) (18.000) ve [Alt Çekirdek 18-D Şiddet Riski Altındakiler ve Hayatta Kalanlar İçin Güvenceler](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors);
+    - [Alt Çekirdek 18-A Özel Uygulama](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement);
+  - **Veriler:**
+    - [Alt Çekirdek 4-A Veri Türleri](subcore_04.010_data_types.md#subcore-4-a-data-types).
+- Alt kaynaklar: [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*İlişkisel zorlayıcı kontrol, yakın ilişkilerde güç ve tahakküm karşıtı yönlendirme*) ve [CJS-3.130 §17](corpus_joint_structure/cjs_03.130_continuity_operations.md#dependency-based-coercion-and-reputation-lock-pathway-integrity) (*Bağımlılığa dayalı zorlama ve itibar kilidi yolunun bütünlüğü*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">Tanımlar (O · M · A · C)</span></strong></summary>
+
+- [Zorlama ve Manipülasyon](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [Anlamlı Özerklik](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [Dava Ehliyeti Kilidi](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
+- [Usuli Adalet](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+
+</details>
+
+<br>
+
+**Alt Çekirdek 18-C**, **aile içi şiddet, yakın partner istismarı, ev içi istismar ve ilişkisel zorlayıcı kontrol için bağlayıcı uygulama ve koruma güvencelerinin** anayasal sahibidir.

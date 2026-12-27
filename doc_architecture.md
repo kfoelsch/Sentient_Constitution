@@ -1756,11 +1756,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2635:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2635_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2635_ARCHIVED_2026-12-27.md) (base commit `55f5990f`). Entries retain their original wording.
-
-**Two thousand six hundred and thirty-sixth move (Draft Subcore 20-B selection funding, custodian, asked in session, 2026-12-26).** Drafted all nine headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
-
-**Two thousand six hundred and thirty-seventh move (Create the Public Emergency Management Office, Subcore 7-AI, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AI Public Emergency Management Office](subcore_07.350_public_emergency_management_office.md#subcore-7-ai-public-emergency-management-office) for strictly civilian disaster preparedness, accessible offline-resilient public hazard alerts, decentralized emergency stockpiles and accessible shelters, and multi-office civilian disaster coordination without suspending rights or commanding armed forces. Registered Subcore 7-AI in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AH and Chapter Eight. Committed.
+**Historical moves 2626–2637:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2637_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2637_ARCHIVED_2026-12-27.md) (base commit `fc5f2ba5f`). Entries retain their original wording.
 
 **Two thousand six hundred and thirty-eighth move (Draft Subcore 20-C voting entitlement, custodian, asked in session, 2026-12-26).** Drafted all eleven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1874,5 +1870,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
   - **`subcore_cite_title` (347 → 0):** added canonical subcore H1 titles to 360 bare `[Subcore N-X](…)` links across 85 files (`SUBCORE-CITE-02`).
   - **Touched-line ripple cleanup and bonus shrinkage:** resolved touched-line findings in `article-cite-gloss-audit` (1), `corpus-ref-name-audit` (1), `article-list-order-audit` (2), `ch10-duplication-audit` (2), `chapter-cite-name-audit` (**2563 → 2536**), `reference-density-audit` (**493 → 472**), `structure-density-audit` (**1738 → 1723**), and `section-split-audit` (split `core_21.000` §9 into §§9.1–9.2 and `subcore_07.160` §7 into §§7.1–7.2).
   - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
+**Two thousand six hundred and eighty-seventh move (Draft Subcore 18-C, 18-D administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

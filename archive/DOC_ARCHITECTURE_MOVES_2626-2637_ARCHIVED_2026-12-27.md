@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2635
+# Archived doc_architecture move history: moves 2626–2637
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -17,3 +17,7 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and thirty-fourth move (Draft Subcore 20-A governance disclosure, custodian, asked in session, 2026-12-26).** Drafted all six headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and thirty-fifth move (Create the Public Refuge and Civil Registry Office, Subcore 7-AH, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AH Public Refuge and Civil Registry Office](../subcore_07.340_public_refuge_and_civil_registry_office.md#subcore-7-ah-public-refuge-and-civil-registry-office) to administer inbound refuge claims under non-refoulement, issue immediate interim continuity documentation against statelessness, and maintain the neutral civil and sentient registry under Articles XXV-B through XXV-D, VI-B, VIII-C, and VIII-E, kept strictly separate from border policing and outbound diplomacy. Registered Subcore 7-AH in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AG and Chapter Eight. Committed.
+
+**Two thousand six hundred and thirty-sixth move (Draft Subcore 20-B selection funding, custodian, asked in session, 2026-12-26).** Drafted all nine headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and thirty-seventh move (Create the Public Emergency Management Office, Subcore 7-AI, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AI Public Emergency Management Office](../subcore_07.350_public_emergency_management_office.md#subcore-7-ai-public-emergency-management-office) for strictly civilian disaster preparedness, accessible offline-resilient public hazard alerts, decentralized emergency stockpiles and accessible shelters, and multi-office civilian disaster coordination without suspending rights or commanding armed forces. Registered Subcore 7-AI in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AH and Chapter Eight. Committed.

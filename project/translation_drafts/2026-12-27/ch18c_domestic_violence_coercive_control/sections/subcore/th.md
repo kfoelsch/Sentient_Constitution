@@ -1,0 +1,54 @@
+<!-- locale: th -->
+<!-- source-file-sha256: ced19a00d5ad56b35f812cc3aee3dfbc34a2abc5b8b50053afc7b54fe718bbc1 -->
+<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
+<!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="subcore-18-c-domestic-violence-and-coercive-control"></a>
+# อนุบท 18-C: ความรุนแรงในครอบครัวและการควบคุมด้วยการบีบบังคับ
+
+<details>
+<summary><strong><span style="color: #2563eb;">ตำแหน่งในคลังข้อความ (ไม่ใช่บทบัญญัติ): โครงสร้างไฟล์และกฎการอ่าน</span></strong></summary>
+
+> ไฟล์นี้เป็น**ส่วนหนึ่งของรัฐธรรมนูญแห่งสิ่งมีความรู้สึก** และ**มีผลผูกพันเมื่ออ่านร่วมกันเท่านั้น**กับส่วนหลักและส่วนย่อยที่เหลือเป็นข้อความเดียวกัน ไฟล์นี้มี**อนุบท 18-C** ภายใต้ [บทที่สิบแปด](core_18.000_enforcement.md#chapter-eighteen-enforcement) — หลักประกันตามรัฐธรรมนูญที่มีผลผูกพันสำหรับความรุนแรงในครอบครัว การทารุณกรรมโดยคู่รัก การทารุณกรรมในครัวเรือน และการควบคุมด้วยการบีบบังคับในความสัมพันธ์ ลำดับการอ่าน การแยกส่วนที่ผูกพันกับส่วนสนับสนุน และข้อมูลรุ่นของคลังข้อความอยู่ใน [README.md](README.md).
+>
+> **ต้นทาง:** [บทที่สิบแปด การบังคับใช้](core_18.000_enforcement.md#chapter-eighteen-enforcement) และ [มาตรา VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*ครอบครัว การดูแล และสิ่งมีความรู้สึกที่กำลังพัฒนา*).
+> **ปลายทาง:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*การควบคุมด้วยการบีบบังคับในความสัมพันธ์ อำนาจในความสัมพันธ์ใกล้ชิด และการส่งต่อเพื่อป้องกันการครอบงำ*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">ที่มา</span></strong></summary>
+
+- ต้นทาง:
+  - [มาตรา VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*ครอบครัว การดูแล และสิ่งมีความรู้สึกที่กำลังพัฒนา*);
+  - [มาตรา X-A](core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*ความเป็นผู้กระทำและเสรีภาพจากการชักใย*);
+  - [มาตรา XXVIII-H](core_04.050_rights_part_f.md#article-xxviii-h-integration-records-disclosure-boundaries-and-anti-aggregation) (*บันทึกการบูรณาการ ขอบเขตการเปิดเผย และการไม่รวมข้อมูล*);
+  - [มาตรา XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*เกณฑ์ขั้นต่ำของข้อจำกัด*).
+- อ่านร่วมกับ:
+  - **การล็อกและช่องทางที่มีเงื่อนไข:**
+    - [บทที่สิบสอง §4.1](core_12.000_violation_consequences.md#41-definition-and-attachment) (12.000 §4.1) (*คำนิยามและการเชื่อมโยง* รวมถึงขอบเขตการแยก);
+    - [บทที่สิบสาม §3.1 การไม่รวมผลของช่องทางที่มีเงื่อนไข](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1);
+  - **การบังคับใช้:**
+    - [บทที่สิบแปด การบังคับใช้](core_18.000_enforcement.md#chapter-eighteen-enforcement) (18.000) และ [อนุบท 18-D การคุ้มครองผู้เสี่ยงต่อความรุนแรงและผู้รอดชีวิต](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors);
+    - [อนุบท 18-A การบังคับใช้พิเศษ](subcore_18.010_special_enforcement.md#subcore-18-a-special-enforcement);
+  - **ข้อมูล:**
+    - [อนุบท 4-A ประเภทข้อมูล](subcore_04.010_data_types.md#subcore-4-a-data-types).
+- ปลายทาง: [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*การควบคุมด้วยการบีบบังคับในความสัมพันธ์ อำนาจในความสัมพันธ์ใกล้ชิด และการส่งต่อเพื่อป้องกันการครอบงำ*) และ [CJS-3.130 §17](corpus_joint_structure/cjs_03.130_continuity_operations.md#dependency-based-coercion-and-reputation-lock-pathway-integrity) (*ความสมบูรณ์ของช่องทางการบีบบังคับโดยอาศัยการพึ่งพาและการล็อกชื่อเสียง*).
+
+</details>
+
+<details>
+<summary><strong><span style="color: #2563eb;">คำนิยาม (O · M · A · C)</span></strong></summary>
+
+- [การบีบบังคับและการชักจูงโดยมิชอบ](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [O](definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) · [M](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [A](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-a) · [C](definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional-c)
+- [ความเป็นผู้กระทำที่มีความหมาย](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [O](definitions/agency_consent_expression.md#defp-s14-meaningful-agency) · [M](definitions/agency_consent_expression.md#meaningful-agency-a) · [A](definitions/agency_consent_expression.md#meaningful-agency-a) · [C](definitions/agency_consent_expression.md#meaningful-agency-c)
+- [การล็อกสถานะ](definitions/standing.md#defa311-standing-lock) · [O](definitions/standing.md#defa311-standing-lock) · [M](definitions/standing.md#standing-lock-a) · [A](definitions/standing.md#standing-lock-a) · [C](definitions/standing.md#standing-lock-c)
+- [ความเป็นธรรมเชิงกระบวนการ](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [O](definitions/community_and_fairness.md#defp-s31-procedural-fairness) · [M](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [A](definitions/community_and_fairness.md#procedural-fairness-constitutional-a) · [C](definitions/community_and_fairness.md#procedural-fairness-constitutional-c)
+
+</details>
+
+<br>
+
+**อนุบท 18-C** เป็นบทบัญญัติรัฐธรรมนูญที่รับผิดชอบ**การบังคับใช้และหลักประกันคุ้มครองที่มีผลผูกพันสำหรับความรุนแรงในครอบครัว การทารุณกรรมโดยคู่รัก การทารุณกรรมในครัวเรือน และการควบคุมด้วยการบีบบังคับในความสัมพันธ์**.

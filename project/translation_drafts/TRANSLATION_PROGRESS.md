@@ -32,6 +32,10 @@ Subcore 18-A special enforcement is partially drafted in [Subcore 18-A special e
 
 Subcore 18-B special enforcement procedure is partially drafted in [Subcore 18-B special enforcement procedure](2026-12-26/ch18b_special_enforcement_procedure/README.md). The introduction and §§3.1 and 3.4 have unreviewed drafts in all 19 languages. Sections 1, 3.2, and 3.3 have partial drafts.
 
+Subcore 18-C domestic violence and coercive control is partially drafted in [Subcore 18-C domestic violence and coercive control](2026-12-27/ch18c_domestic_violence_coercive_control/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
+
+Subcore 18-D violence risk and survivor safeguards is partially drafted in [Subcore 18-D violence risk and survivor safeguards](2026-12-27/ch18d_violence_risk_survivor_safeguards/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
+
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 
 Chapter Twenty-Three incorporation is fully drafted in [Chapter Twenty-Three incorporation](2026-12-26/ch23_incorporation/README.md). Drafts remain unreviewed and unpublished.
@@ -304,6 +308,38 @@ separate source and its drafts were checked independently. Sections 3.1 and
 3.4 and the introduction were drafted against the current text in all 19 locales.
 Sections 1, 3.2, and 3.3 have partial drafts. Other material remains pending. Drafts
 are unreviewed and unpublished.
+
+### Subcore 18-C domestic violence and coercive control current-source pass (2026-12-27)
+
+Current `subcore_18.030_domestic_violence_and_coercive_control.md` has SHA-256 `ced19a00d5ad56b35f812cc3aee3dfbc34a2abc5b8b50053afc7b54fe718bbc1`.
+The pre-renumbering `subcore_19.030_domestic_violence_and_coercive_control.md` at `f7581ef16^` has SHA-256
+`419df6f2dc900a53c92d099436a7cf9bf70ac69a4a1d379cad0d432fd92f54bf`. The line comparison matches 233/272 current
+lines, or 233 after normalizing link destinations. Remaining
+differences include changed wording and references. No coverage record or
+published translation under these filenames was found for either revision.
+
+Choose fresh drafting of the opening and selected §1 passages. Reuse would
+require locating a pinned translation, checking alignment and repairing links
+in each locale. Full fresh drafting would involve about
+3077 English words per locale, or 58463 across
+19 locales, plus link and fidelity review. These are source-word estimates.
+The remaining passages are pending and drafts are unreviewed and unpublished.
+
+### Subcore 18-D violence risk and survivor safeguards current-source pass (2026-12-27)
+
+Current `subcore_18.040_violence_risk_and_survivor_safeguards.md` has SHA-256 `57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e`.
+The pre-renumbering `subcore_19.040_violence_risk_and_survivor_safeguards.md` at `f7581ef16^` has SHA-256
+`de46da85f9926de2065e6568091716fc99b9a0091174f6fd286834cad6ed2737`. The line comparison matches 196/226 current
+lines, or 196 after normalizing link destinations. Remaining
+differences include changed wording and references. No coverage record or
+published translation under these filenames was found for either revision.
+
+Choose fresh drafting of the opening and selected §1 passages. Reuse would
+require locating a pinned translation, checking alignment and repairing links
+in each locale. Full fresh drafting would involve about
+2237 English words per locale, or 42503 across
+19 locales, plus link and fidelity review. These are source-word estimates.
+The remaining passages are pending and drafts are unreviewed and unpublished.
 
 ## Required evaluation for each source
 
