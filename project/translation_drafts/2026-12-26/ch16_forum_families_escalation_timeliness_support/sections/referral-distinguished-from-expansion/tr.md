@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: 33b250995e08aaf993a6a274e87c2cf3755306a14d3f8a95bc6089a575e914c6 -->
 <!-- source-title: Referral Distinguished from Expansion -->
 <!-- source-anchor: #referral-distinguished-from-expansion -->

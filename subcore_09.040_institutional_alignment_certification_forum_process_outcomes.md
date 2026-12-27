@@ -150,16 +150,33 @@ An institutional certification is a [Materially Binding Act](definitions/governa
 
 *In plain terms: an Integrity Forum leads, the Institutional Forums judge the core parts, a System's own questions stay in the System's own review, and the sentients the Institution affects can speak, anonymously if they need to.*
 
-The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) apply, with the changes set out in full in [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence). Its guarantees are:
+The supervisory sequence of [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) and [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) apply, with the changes set out in full in [Subcore 9-C §4 Forum Roles and Sequence](subcore_09.030_institutional_certification_seats_sequence_readiness.md#4-forum-roles-and-sequence).
 
-- **Who leads and who is a party:**
-  - **Integrity leads:** an Integrity Forum leads each certification pass, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lawful lead for the primary stake, and the lead forum never holds the record seat on the same act.
-  - **The Institution is always a party:** it is a necessary party to its own certification, and Institutional Forums hold component authority over its mandate, scope, class, duties, and its Rights Floor conduct.
-- **Systems and voices:**
-  - **Systems are referred, not decided:** a component question that belongs to one System is decided in that System's own certification pass, never in the Institution's.
-  - **Affected sentients are heard:** the Institution's affected members, workers, users, and communities have an accessible way to submit evidence, and a submitter, staff included, may stay anonymous until the lead forum decides.
-- **Protection:**
-  - **Protection, contest, and anti-bypass apply in full:** urgent protection, the contestability chain, and the anti-bypass rule of Subcore 8-D apply to an Institution's certification pass.
+<a id="321-who-leads-and-who-is-a-party"></a>
+
+##### 3.2.1 Who Leads and Who Is a Party
+
+Forum leadership and party status follow these guarantees:
+
+- **Integrity leads:** an Integrity Forum leads each certification pass, unless Chapter Fifteen (*Standards, Routing, and Forum Cases*) assigns a different lawful lead for the primary stake, and the lead forum never holds the record seat on the same act.
+- **The Institution is always a party:** it is a necessary party to its own certification, and Institutional Forums hold component authority over its mandate, scope, class, duties, and its Rights Floor conduct.
+
+<a id="322-systems-and-voices"></a>
+
+##### 3.2.2 Systems and Voices
+
+System questions stay separate and affected sentients can participate safely:
+
+- **Systems are referred, not decided:** a component question that belongs to one System is decided in that System's own certification pass, never in the Institution's.
+- **Affected sentients are heard:** the Institution's affected members, workers, users, and communities have an accessible way to submit evidence, and a submitter, staff included, may stay anonymous until the lead forum decides.
+
+<a id="323-protection"></a>
+
+##### 3.2.3 Protection
+
+Urgent safeguards, contestability, and anti-bypass rules apply throughout:
+
+- **Protection, contest, and anti-bypass apply in full:** urgent protection, the contestability chain, and the anti-bypass rule of Subcore 8-D apply to an Institution's certification pass.
 
 <a id="33-forums-certifiers-and-record-offices-as-institutions"></a>
 
@@ -314,17 +331,34 @@ Two points are specific to an Institution:
 
 *In plain terms: denial means certification is refused, and revocation means a certification already held is taken back. Both are real consequences. Neither shuts the Institution down.*
 
-[Subcore 8-D §4.4 Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation) applies to an Institution, with the changes and the one-System rule set out in full in [Subcore 9-C §6 Denial and Revocation Grounds and the One-System Rule](subcore_09.030_institutional_certification_seats_sequence_readiness.md#6-denial-and-revocation-grounds-and-the-one-system-rule). Its guarantees are:
+[Subcore 8-D §4.4 Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#44-denial-and-revocation) applies to an Institution, with the changes and the one-System rule set out in full in [Subcore 9-C §6 Denial and Revocation Grounds and the One-System Rule](subcore_09.030_institutional_certification_seats_sequence_readiness.md#6-denial-and-revocation-grounds-and-the-one-system-rule).
 
-- **Grounds and protection:**
-  - **Grounds bind:** Subcore 8-D's grounds apply unchanged, and when one is met the forum must deny or revoke. It may not grant or continue certification with certification conditions in place of that outcome.
-  - **Protection first, status only:** the forum states interim protection and reliance limits before either takes effect, and denial or revocation acts on certification status, not on the Institution's existence.
-- **Process and reapplication:**
-  - **Fair process:** the Institution gets notice of the finding and the evidence, a window to answer, the contestability chain, and reasons on the Institutional Certification Record; urgent protection may be ordered at once and the process runs afterward.
-  - **Not a permanent bar:** after a denial or revocation, the Institution may seek certification again.
-- **One System and effects:**
-  - **One System treated no worse:** where an Institution runs exactly one System, each outcome follows only the denial or revocation ground that supports it, and the Institutional Certification Record states which denial or revocation ground supports which outcome.
-  - **Effects:** the effects are those in [§4.5 Effects of Denial and Revocation for an Institution](#45-effects-of-denial-and-revocation-for-an-institution).
+<a id="441-grounds-and-protection"></a>
+
+##### 4.4.1 Grounds and Protection
+
+Denial and revocation grounds bind the forum, and protection comes before status changes take effect:
+
+- **Grounds bind:** Subcore 8-D's grounds apply unchanged, and when one is met the forum must deny or revoke. It may not grant or continue certification with certification conditions in place of that outcome.
+- **Protection first, status only:** the forum states interim protection and reliance limits before either takes effect, and denial or revocation acts on certification status, not on the Institution's existence.
+
+<a id="442-process-and-reapplication"></a>
+
+##### 4.4.2 Process and Reapplication
+
+Fair process applies before an outcome is final, and an Institution may reapply afterward:
+
+- **Fair process:** the Institution gets notice of the finding and the evidence, a window to answer, the contestability chain, and reasons on the Institutional Certification Record; urgent protection may be ordered at once and the process runs afterward.
+- **Not a permanent bar:** after a denial or revocation, the Institution may seek certification again.
+
+<a id="443-one-system-and-effects"></a>
+
+##### 4.4.3 One System and Effects
+
+Single-System Institutions are evaluated on separate denial or revocation grounds, and outcomes carry only their stated effects:
+
+- **One System treated no worse:** where an Institution runs exactly one System, each outcome follows only the denial or revocation ground that supports it, and the Institutional Certification Record states which denial or revocation ground supports which outcome.
+- **Effects:** the effects are those in [§4.5 Effects of Denial and Revocation for an Institution](#45-effects-of-denial-and-revocation-for-an-institution).
 
 <a id="45-effects-of-denial-and-revocation-for-an-institution"></a>
 

@@ -122,9 +122,13 @@ This section is how institutional certification applies the [Chapter Six §3 Fou
 
 *In plain terms: which forum leads, which forums judge which parts, how a System's own questions are handled, and how affected sentients take part.*
 
-The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) applies, from the challenge path first through the hand-off to Phases IV and V, with these changes. [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) applies as well, except where this section changes it:
+The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) applies, from the challenge path first through the hand-off to Phases IV and V, with these changes. [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) applies as well, except where this section changes it.
 
-**Who decides each part:**
+<a id="41-lead-forum-and-institutional-forums"></a>
+
+#### 4.1 Lead Forum and Institutional Forums
+
+An Integrity Forum leads each certification pass, and Institutional Forums hold component authority over the core institutional parts:
 
 - **Lead:** An **Integrity** forum leads each certification pass.
   - **Exception:** Chapter Fifteen (*Standards, Routing, and Forum Cases*) may assign a different lawful lead for the primary stake.
@@ -133,33 +137,48 @@ The supervisory sequence in [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.
   - **Necessary party:** an Institution is always a necessary party to its own certification.
   - **What a component is:** a component is one part of the certification, and a forum that holds **component authority** over it checks the evidence and authority on that part against the governing standard and issues its own finding, within that authority. That forum's part of the certification pass is a **component evaluation** ([Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles)).
   - **Held by Institutional Forums:** Institutional Forums hold component authority for institutional mandate, supervised scope, institution class, institutional-duty compliance ([Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), item 8), and the Rights Floor component for the Institution's own conduct ([Chapter Sixteen §3.3 Institutional Forums](core_16.000_forum_families_escalation_timeliness_support.md#33-institutional-forums), [Subcore 8-D §3.1.6 Institutional Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#316-institutional-forums)).
-- **Other components:**
-  - **Evidence and environment:**
-    - **Technical Forums:** supply evidence standards and any measurement the incentive or aggregate findings need.
-    - **Environment Forums:** supply a component finding where the Institution's aggregate ecological exposure across its Systems is material.
-  - **Community and constitutional:**
-    - **Sentient Forums:** supply the community-governance finding where the Institution's own conduct materially affects how a community governs itself.
-    - **Affected members and communities:** submit evidence through the assigned forums.
-    - **Constitutional Forums:** keep the meaning, validity, and structural-remedy questions.
-- **Systems are referred, not decided:**
-  - **Where it goes:** a component question that belongs to one System goes to that System's own certification pass, and not to the Institution's.
-  - **What the lead forum may do:** it may refer the question, send it for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) it, as [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) provides.
-    - **Refer:** hand the question to the forum family it belongs to.
-    - **Send for ruling:** send it to another forum as a question for ruling and wait for the answer. The matter stays with the lead forum.
-    - **Stay:** pause it.
-  - **What it may not do:** decide a System's component question in the Institution's certification pass. That question is decided in the System's own certification pass.
 
-**Participation and contest:**
+<a id="42-other-components"></a>
 
-- **Participation, urgent protection, and contest:** Subcore 8-D applies in full to an Institution's certification pass, with the System Certification Record read as the Institutional Certification Record.
-  - **Taking part:**
-    - **Participation during review** ([Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review)): the assigned forums give affected sentients practicable, accessible ways to submit evidence and concerns during evaluation and forum review. Every submission goes into the review submissions log kept by the record seat holder.
-    - **Who can submit:** the Institution's affected members, workers, users, and communities, current and reasonably foreseeable, are among the affected sentients who must have an accessible way to submit evidence. Subcore 8-B identifies them by actual and reasonably foreseeable effects and dependency, including before deployment.
-    - **Staff and confidentiality:** Staff are the likeliest to know of a problem in an Institution. A submitter, staff included, may ask to stay anonymous or confidential. Until the lead forum decides, the submitter's identity is withheld from everyone, the Institution included, as [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review) provides.
-  - **Protection and challenge:**
-    - **Urgent protection** ([Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection)): a stay, interim protection, or reliance limit may be ordered before the sequence finishes. The sequence still runs, and the measure is entered on the Institutional Certification Record.
-    - **Contest** ([Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain)): affected parties can challenge the Institutional Certification Record, and a challenge goes to the level where the dispute actually lives.
-    - **Anti-bypass** ([Subcore 8-D §3.4 Anti-Bypass](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#34-anti-bypass)): the supervisory sequence and the contestability chain may not be defeated by hidden sub-records, by routing challenges only to captured internal bodies, by letting a challenge end at the lowest administrative layer, or by treating a component's silence as approval.
+#### 4.2 Other Components
+
+Other forum families supply specialist findings where the Institution's conduct triggers them:
+
+- **Evidence and environment:**
+  - **Technical Forums:** supply evidence standards and any measurement the incentive or aggregate findings need.
+  - **Environment Forums:** supply a component finding where the Institution's aggregate ecological exposure across its Systems is material.
+- **Community and constitutional:**
+  - **Sentient Forums:** supply the community-governance finding where the Institution's own conduct materially affects how a community governs itself.
+  - **Affected members and communities:** submit evidence through the assigned forums.
+  - **Constitutional Forums:** keep the meaning, validity, and structural-remedy questions.
+
+<a id="43-systems-are-referred-not-decided"></a>
+
+#### 4.3 Systems Are Referred, Not Decided
+
+Component questions belonging to an individual System stay in that System's own certification pass:
+
+- **Where it goes:** a component question that belongs to one System goes to that System's own certification pass, and not to the Institution's.
+- **What the lead forum may do:** it may refer the question, send it for ruling, or [freeze](definitions/accountability_and_redress.md#defa-s112-freeze) it, as [Subcore 8-D §3.2 Supervisory Sequence](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#32-supervisory-sequence) provides.
+  - **Refer:** hand the question to the forum family it belongs to.
+  - **Send for ruling:** send it to another forum as a question for ruling and wait for the answer. The matter stays with the lead forum.
+  - **Stay:** pause it.
+- **What it may not do:** decide a System's component question in the Institution's certification pass. That question is decided in the System's own certification pass.
+
+<a id="44-participation-urgent-protection-and-contest"></a>
+
+#### 4.4 Participation, Urgent Protection, and Contest
+
+Subcore 8-D applies in full to an Institution's certification pass, with the System Certification Record read as the Institutional Certification Record:
+
+- **Taking part:**
+  - **Participation during review** ([Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review)): the assigned forums give affected sentients practicable, accessible ways to submit evidence and concerns during evaluation and forum review. Every submission goes into the review submissions log kept by the record seat holder.
+  - **Who can submit:** the Institution's affected members, workers, users, and communities, current and reasonably foreseeable, are among the affected sentients who must have an accessible way to submit evidence. Subcore 8-B identifies them by actual and reasonably foreseeable effects and dependency, including before deployment.
+  - **Staff and confidentiality:** Staff are the likeliest to know of a problem in an Institution. A submitter, staff included, may ask to stay anonymous or confidential. Until the lead forum decides, the submitter's identity is withheld from everyone, the Institution included, as [Subcore 8-D §3.2.4 Participation during Review](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#324-participation-during-review) provides.
+- **Protection and challenge:**
+  - **Urgent protection** ([Subcore 8-D §3.2.3 Urgent Protection](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#323-urgent-protection)): a stay, interim protection, or reliance limit may be ordered before the sequence finishes. The sequence still runs, and the measure is entered on the Institutional Certification Record.
+  - **Contest** ([Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain)): affected parties can challenge the Institutional Certification Record, and a challenge goes to the level where the dispute actually lives.
+  - **Anti-bypass** ([Subcore 8-D §3.4 Anti-Bypass](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#34-anti-bypass)): the supervisory sequence and the contestability chain may not be defeated by hidden sub-records, by routing challenges only to captured internal bodies, by letting a challenge end at the lowest administrative layer, or by treating a component's silence as approval.
 
 <a id="5-remediation-readiness-factors"></a>
 ### 5. Remediation Readiness Factors

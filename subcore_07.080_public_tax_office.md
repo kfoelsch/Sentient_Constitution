@@ -61,7 +61,7 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 **Guarantees to every sentient:** The office guarantees every sentient that:
 
 - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no pay by results;
-- payments that keep sentients at the survival floor, the protected funding floors, and the emergency capacity reserves are paid before other spending;
+- payments that keep sentients at the survival floor, essential treatment, basic education, the protected funding floors, and the emergency capacity reserves are paid before other spending;
 - public debt stays below a ceiling of twenty-five percent of trend output, or a lower one the adopter sets, so that room to borrow is kept for a crisis;
 - the office warns well before debt reaches the ceiling, and the moment debt passes it, taxes the assembly enacted in advance switch on, step by step, only on those most able to pay and never below the survival floor, until the assembly replaces them with measures of its own; and
 - the office sets no tax, adopts no budget, and borrows nothing, and its figures are verified by the Public Audit Office.
@@ -81,7 +81,12 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 
 *In plain terms: debt that runs high in good times leaves nothing for bad times. Once a crisis starts, high debt can spiral quickly. An assembly that knows the brake switches on the moment debt passes the ceiling has every reason to act early.*
 
-An assembly decides taxes and spending, and that does not change. Without an independent revenue office and a brake on debt:
+An assembly decides taxes and spending, and that does not change. Without an independent revenue office and a brake on debt, both revenue administration and long-term fiscal capacity break down.
+
+<a id="21-risks-without-an-independent-office-and-fiscal-brake"></a>
+#### 2.1 Risks Without an Independent Office and Fiscal Brake
+
+Political control over tax administration and unchecked borrowing create recurring failures inside the office and across the budget:
 
 - **Inside the office:**
   - **Collection bends to politics:** a revenue office under the executive can favor friends and pursue opponents;
@@ -91,7 +96,13 @@ An assembly decides taxes and spending, and that does not change. Without an ind
   - **Debt leaves no room for a crisis:** debt that grows in ordinary times leaves too little room to borrow when a crisis comes, and high debt can spiral out of control once one starts; and
   - **The bill passes to those not yet here:** debt left unchecked is carried by later generations, who had no say in it.
 
-**Why a low ceiling:** the ceiling is not set where debt becomes dangerous. It is set far below that point, so that the room between the ceiling and real danger is there to borrow in an emergency.
+<a id="22-why-a-low-ceiling"></a>
+#### 2.2 Why a Low Ceiling
+
+The ceiling is not set where debt becomes dangerous. It is set far below that point, so that the room between the ceiling and real danger is there to borrow in an emergency.
+
+<a id="23-constitutional-grounding"></a>
+#### 2.3 Constitutional Grounding
 
 **Grounded in:**
 
@@ -180,14 +191,27 @@ Taxpayer protections and multi-tier collection follow these rules:
 
 *In plain terms: before each budget, the office says how much revenue to expect and where debt is heading, and certifies the figures the brake turns on.*
 
-The office publishes these, each with its method and how sure it is:
+The office publishes forecasts and certified figures under the two subsections below, each with its method and how sure it is.
+
+<a id="51-looking-ahead"></a>
+#### 5.1 Looking Ahead
+
+The office forecasts these:
 
 - **Revenue forecast:** before each budget is adopted, a forecast of revenue under the rules in force and under the draft budget.
 - **Debt path:** the forecast path of public debt against output, and of the cyclically adjusted balance, over at least the next budget and the medium term.
 - **Costing:** on request of any member of the assembly, the expected revenue of a draft tax rule under Subcore 17-A §8 (*Statements with the draft*).
-- **Certified figures:** at the close of each fiscal year, the certified figures of §7.2 (*How debt is measured*): public debt, trend output, and the cyclically adjusted balance.
 
-**Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. A figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
+<a id="52-certified-figures"></a>
+#### 5.2 Certified Figures
+
+The office certifies these:
+
+- **Debt and output:** at the close of each fiscal year, the certified figures of §7.2 (*How debt is measured*): public debt, trend output, and the cyclically adjusted balance.
+- **Spending against the range:** at the close of each fiscal year, total public spending against trend output, counted as [Subcore 17-B §3 The Spending Range](subcore_17.020_public_spending.md#3-the-spending-range) says.
+- **The economic gauges:** each quarter, the reading and the setting of the [National Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) and of each [Regional Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), under [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges).
+
+**Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. For the economic gauges, [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges) says what happens when a figure cannot be verified. Any other figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
 
 <a id="6-protected-commitments-paid-first"></a>
 ### 6. Protected Commitments Paid First
@@ -195,7 +219,7 @@ The office publishes these, each with its method and how sure it is:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
+- Upstream: [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*); [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*); [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*).
 - Read with: [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
 
 </details>
@@ -206,8 +230,8 @@ The office publishes these, each with its method and how sure it is:
 
 The office pays revenue into the governing authority's accounts under the enacted budget. Where revenue falls short of what the budget commits, it pays in this order:
 
-1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor.
-2. **Protected floors:** the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
+1. **Survival and essential treatment:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and payments for the essential treatment that [Article III-B](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*) guarantees. <!-- structure-density: keep -->
+2. **Protected floors and basic education:** payments that keep basic education under [Article IV-B](core_04.000_rights_part_a.md#article-iv-b-capability-building-education-right) (*Capability-Building Education Right*) open and free to every learner, the protected funding floors of Independent Bodies, and the scheduled contributions and refills of their reserves, under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding), and the funding of forums.
 3. **Emergency capacity:** these three commitments:
    - the surge funding that [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) calls for once a body's reserve is at its minimum;
    - the reserves of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), including the funding a spent reserve calls for (*Reserve spent*); and
@@ -226,7 +250,7 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 
 - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
 - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls).
-- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not.
+- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
 - **No more than needed:** the office collects for a body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
 - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
@@ -280,18 +304,32 @@ The warning names the year in which debt is forecast to pass the ceiling, the st
 <a id="74-the-standby-tax-schedule"></a>
 #### 7.4 The Standby Tax Schedule
 
-Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 17-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide. It must meet these terms:
+Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 17-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide.
 
-- **Who pays:**
-  - **Most able to pay:** each step raises revenue only from sources in the first four groups of Subcore 17-A §4.1 (*Revenue Priorities*), drawn in that order as far as practicable.
-      - **The fourth group:** an increase in the fourth group falls only on income or spending above a published threshold, set so that sentients with lower incomes pay no more.
-      - **The last group:** no step uses a source in the last group.
-  - **No one pushed below survival:** no step may leave a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and the offset of Subcore 17-A §4.3 (*Taxes on Harm*) applies to every harm tax raised.
-- **Rules every step meets:**
-  - **Every test met:** each step passes the tests of Subcore 17-A §3 (*Tests Every Tax Must Pass*) and uses no design barred by Subcore 17-A §5 (*Barred Tax Policies*).
-- **Always ready:**
-  - **Enough steps:** the schedule as a whole must be able to bring the cyclically adjusted balance into surplus from any deficit the office has forecast in the last five fiscal years.
-  - **Never none:** an adopter's implementation text includes a first standby schedule from incorporation. An assembly may replace its schedule, but never leave itself without one.
+<a id="741-who-pays"></a>
+##### 7.4.1 Who Pays
+
+Standby steps draw from higher-priority revenue sources and protect every sentient's survival floor:
+
+- **Most able to pay:** each step raises revenue only from sources in the first four groups of Subcore 17-A §4.1 (*Revenue Priorities*), drawn in that order as far as practicable.
+    - **The fourth group:** an increase in the fourth group falls only on income or spending above a published threshold, set so that sentients with lower incomes pay no more.
+    - **The last group:** no step uses a source in the last group.
+- **No one pushed below survival:** no step may leave a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and the offset of Subcore 17-A §4.3 (*Taxes on Harm*) applies to every harm tax raised.
+
+<a id="742-rules-every-step-meets"></a>
+##### 7.4.2 Rules Every Step Meets
+
+Every standby step satisfies the same constitutional tax rules as ordinary legislation:
+
+- **Every test met:** each step passes the tests of Subcore 17-A §3 (*Tests Every Tax Must Pass*) and uses no design barred by Subcore 17-A §5 (*Barred Tax Policies*).
+
+<a id="743-always-ready"></a>
+##### 7.4.3 Always Ready
+
+A sufficient standby schedule must remain enacted at all times:
+
+- **Enough steps:** the schedule as a whole must be able to bring the cyclically adjusted balance into surplus from any deficit the office has forecast in the last five fiscal years.
+- **Never none:** an adopter's implementation text includes a first standby schedule from incorporation. An assembly may replace its schedule, but never leave itself without one.
 
 <a id="75-switching-on-and-off"></a>
 #### 7.5 Switching On and Off
@@ -299,6 +337,7 @@ Every assembly that sets taxes keeps a **standby tax schedule** enacted at all t
 The office applies the schedule as written, without discretion:
 
 - **On at once:** when certified public debt passes the ceiling, the office publishes a **ceiling notice** and, with it, switches on the steps needed to bring the forecast cyclically adjusted balance into surplus, lowest-numbered first. No window for the assembly comes first.
+    - **How much of each step:** a step that is on is collected at the brake strength of §8.1 (*Brake Strength*). Whether more steps are needed is judged as if every step were at full strength.
     - **With early notice:** where the early warning served notice of those steps at least a full tax notice period before, they take effect on the day of the ceiling notice.
     - **Without it:** otherwise they take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends, counted from the first notice of them.
 - **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
@@ -332,18 +371,39 @@ To meet the ceiling or the surplus, no assembly, executive, or office may:
 
 <br>
 
-*In plain terms: a community may borrow to get through a disaster or a slump without automatic cuts and tax rises making it worse. When the trouble passes, the plan to bring debt down starts again.*
+*In plain terms: a community may borrow to get through a disaster or a slump without automatic cuts and tax rises making it worse. As things improve, the plan to bring debt down returns smoothly.*
 
-The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses, and no step switches on, while either of these holds:
+The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses in a declared emergency or a recession, and eases as a recession comes near.
 
-- **Declared emergency:** an emergency declared under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
-- **Recession:** the economy is in recession under the **recession test** that the Public Stewardship Office sets under [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test). The test looks at how the median sentient is faring, not at output alone, and gains at the top count only after the rest of the population. This office certifies whether it is met, and the Public Audit Office verifies it.
+<a id="81-brake-strength"></a>
+#### 8.1 Brake Strength
 
-During a pause:
+The **brake strength** is the part of each switched-on step that is collected. It follows the setting of the [National Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) under [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges), and never a regional one:
 
-- **Reserve before borrowing:** in a declared emergency, the costs of the response are paid first from the emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding), and borrowing covers what is left.
-- **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
-- **Path back:** at the first certification after the pause ends, if debt is still above the ceiling, the steps switch on under §7.5 (*Switching On and Off*), unless the assembly has already enacted measures that replace them.
+- **Off in a recession:** at or below the recession mark, the brake is paused. No step switches on and nothing is collected under one. The recession mark comes from the **recession test** of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test), which looks at how the median sentient is faring, not at output alone.
+- **Full at normal:** at or above the normal mark, every step that is needed is collected in full.
+- **In proportion between them:** halfway between the two marks, half of each step is collected, so that tax falls smoothly in a slowdown and returns smoothly as the economy mends.
+- **Off in a declared emergency:** the brake is paused for as long as an emergency declared under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) lasts. Afterward it returns in equal yearly parts over three fiscal years, never above the strength the gauge sets.
+
+<a id="82-when-the-strength-changes"></a>
+#### 8.2 When the Strength Changes
+
+Taxpayers can plan for each change:
+
+- **Slow to rise:** the strength rises only at the start of a fiscal year, after the notice that Subcore 17-A §8 (*Notice before effect*) requires.
+- **Down without waiting:** it falls in any quarter in which that setting falls.
+- **Certified by two offices:** this office certifies the strength, and the Public Audit Office verifies it.
+- **Replaced by the assembly:** no step is collected where the assembly has already enacted measures that replace it.
+
+<a id="83-while-the-brake-is-eased"></a>
+#### 8.3 While the Brake Is Eased
+
+While the brake is paused or below full strength:
+
+- **Reserves before borrowing:** borrowing covers only what these reserves cannot:
+    - **In a declared emergency:** the emergency response reserve pays the costs of the response first, under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding); and
+    - **In a slowdown or recession:** the stabilization reserve pays first, under [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve).
+- **Borrowing published:** the office publishes the debt taken on and its purpose.
 - **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
 
 <a id="9-working-with-the-other-offices"></a>
@@ -422,7 +482,7 @@ The office watches at least these processes:
 
 - **Assessment accuracy:** assessments corrected on review or challenge, in each direction, per thousand assessments.
 - **Refunds and corrections:** time to pay refunds and to correct errors.
-- **Forecast error:** the gap between forecast and actual revenue and debt.
+- **Forecast error:** the gap between forecast and actual revenue and debt, and how late the National Economic Gauge showed each turn in the economy.
 - **Protected commitments:** payments of protected commitments made late or short.
 
 **Errors that lean one way:** assessment errors are also charted by kind of taxpayer, so that errors that always fall on the same sentients are found and corrected.

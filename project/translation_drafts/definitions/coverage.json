@@ -4058,5 +4058,21 @@
       "draft": "adoption_transition_record/zh.md",
       "draft_sha256": "74bcbe346163377d2d931474cae67a41975ab17b691052f4a61c83b10540f275"
     }
+  },
+  "Def.P-S1": {
+    "es": {
+      "status": "awaiting review",
+      "source_sha256": "55d0bed330510d6d6ce517b812dca9785ac875f3bbeec51e15e871546983bbca",
+      "draft": "agency_consent_and_anti_coercion/es.md",
+      "draft_sha256": "cedf09ea997ada61fcad62cfad8b6ff15b3e23587d99fb253788bde6eeb2debc"
+    }
+  },
+  "Def.P-S6": {
+    "es": {
+      "status": "awaiting review",
+      "source_sha256": "f296ecd8f51e4219b0d78e44f46643aa48d8a88c941515b5af439f9e2943a82d",
+      "draft": "stakeholder_status_and_weight/es.md",
+      "draft_sha256": "b32d9ceb7b8ce4e779ab4c8e54adf63627c14acac452a65ba27e5d9467ef99af"
+    }
   }
 }

@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
-<!-- canonical-section-sha256: 023b348acfa9137a83aa3b9c681d5be68519dbfa3cdcb5eb0621bb8d3b3c57a1 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
+<!-- canonical-section-sha256: c5cf3d1c913947c63602fe3fadf1b2c01011a68fc9afdb35a8fb9df4823819b6 -->
 <!-- source-title: 4. Escalation and Questions for Ruling -->
 <!-- source-anchor: #4-escalation-and-questions-for-ruling -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -25,7 +25,7 @@
   - [VI-B అధికరణం: స్పృహగల జీవి స్థితి నిర్ణయ కనీస ప్రమాణం](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor);
   - [3వ అధ్యాయం — స్పృహగల జీవి స్థితి నిర్ణయం](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication);
   - [XVII-B అధికరణం](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*నిర్ణయ ప్రశ్నలు — అనుగుణత తీర్పులు, సాధారణ సిద్ధాంతం*); మరియు
-  - [XXIX-A అధికరణం](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*న్యాయ ఉద్దేశం, పరిధి*) నుంచి [XXIX-B అధికరణం](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*14వ అధ్యాయం నిర్దేశాలతో ముడిపడిన సమీక్ష రక్షణలు*) వరకు.
+  - [XXIX-A అధికరణం](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*న్యాయ ఉద్దేశం, పరిధి*) నుంచి [XXIX-B అధికరణం](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*14వ అధ్యాయం (రాజ్యాంగవిరుద్ధ దుష్ప్రవర్తన నిర్ధారణ) నిర్దేశాలతో ముడిపడిన సమీక్ష రక్షణలు*) వరకు.
 </details>
 
 <details>

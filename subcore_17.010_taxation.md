@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 17-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the safeguards for environmental permit markets, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
+Subcore 17-A is the constitutional owner of the **standard detail of taxation**: the tests every tax must pass, the preferred and barred tax designs, the profits-tax floor and the limits on tax incentives, the safeguards for environmental permit markets, the order in which taxes are lowered, the ease-of-use duties, the enforcement rules, the rights of those who owe tax, how tax rules are made and changed, and the outcome-review measures.
 
 ---
 
@@ -332,6 +332,44 @@ A **tax incentive** is a tax break whose purpose is to attract, keep, or expand 
 - **Going over:** a release without a permit is not settled by paying for it. The holder gives up permits for the same amount from its next holding, and the violation is decided and remedied like any other.
 - **Backstop:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#45-environmental-stress) checks whether harm is still moving toward particular places or communities despite the concentration charge. Where it is, the assembly raises the charge, and narrows or stops the trading that causes it until the charge works.
 
+<a id="48-how-taxes-are-lowered"></a>
+#### 4.8 How Taxes Are Lowered
+
+*In plain terms: when there is money to spare, taxes on work come down first. Taxes on harm, and on gains no one earned, stay where they are.*
+
+When an assembly lowers taxes with the spare money of [Subcore 17-B §8.2 Its Target](subcore_17.020_public_spending.md#82-its-target), it follows the order of [§4.1 Revenue Priorities](#41-revenue-priorities) in reverse. It may always pay down more debt instead.
+
+<a id="481-the-order"></a>
+##### 4.8.1 The Order
+
+Each group is lowered as far as is practicable before the next one is touched:
+
+1. **Standby steps:** any step of the standby tax schedule still on, highest-numbered first, once [Subcore 7-H §7.5 Switching On and Off](subcore_07.080_public_tax_office.md#75-switching-on-and-off) allows it to switch off.
+2. **The last group:** taxes on hiring, on trade, and on turnover.
+3. **The fourth group:** taxes on income and on consumption, with those who have less helped first. The tax-free allowance and the consumption offset are raised before any rate is lowered.
+
+**Never lowered this way:** taxes in the first three groups keep their rates, whatever money is to spare:
+
+- **Taxes on harm:** the first and second groups follow the cost of the harm, or the need to discourage it. This includes the border charge on imports, what permits sell for, and the concentration charge.
+- **Taxes on unearned gains:** the third group covers land value, natural resources, public licenses, excess returns from dominance, and large inheritances and gifts. Lowering these would mostly reward owning what is scarce.
+
+If money is still left, it pays down debt or stays in the reserve.
+
+<a id="482-the-terms"></a>
+##### 4.8.2 The Terms
+
+Every reduction under this subsection meets these terms:
+
+- **When:**
+  - **Not in a busy economy:** it takes effect only while the gauge that the tier follows is at or below the normal mark.
+  - **Essentials funded first:** every supply plan adopted under [Subcore 4-H §5.3 Money and Decisions](subcore_04.080_securing_essentials.md#53-money-and-decisions) is fully funded before it.
+- **For how long:**
+  - **Temporary by default:** it is a credit with an end date, stated in the rule that enacts it. The end date is public for at least a full tax notice period, so that no one is surprised when the usual tax returns.
+  - **Lasting only if it can last:** a lasting reduction needs a certified forecast of a cyclically adjusted surplus that continues without the money it gives up. [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies it, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies it.
+- **Within the other limits:**
+  - **The same for all:** it goes to every taxpayer in the same position, and is never a break for a few.
+  - **The profits-tax floor:** it takes no business below the floor of [§4.5 The Profits Tax Floor](#45-the-profits-tax-floor).
+
 <a id="5-barred-tax-policies"></a>
 
 ### 5. Barred Tax Policies
@@ -594,4 +632,4 @@ At each periodic revalidation under [Article XXXII-A](core_04.060_rights_part_g.
 
 **Previous file:** [core_17.000_assemblies.md](core_17.000_assemblies.md)
 
-**Next file:** [core_18.000_enforcement.md](core_18.000_enforcement.md)
+**Next file:** [subcore_17.020_public_spending.md](subcore_17.020_public_spending.md)

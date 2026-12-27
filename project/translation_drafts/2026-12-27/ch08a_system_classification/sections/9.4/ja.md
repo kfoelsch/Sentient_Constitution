@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 7466131275ab7d66bbb69c598417b95f42d7442d45a99ba4b7a024e114a4985b -->
 <!-- source-title: 9.4 Operation Continues During a Challenge -->
 <!-- source-anchor: #94-operation-continues-during-a-challenge -->

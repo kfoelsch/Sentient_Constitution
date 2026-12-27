@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
 与外部法律框架协调：
 
 - 不得将作为运作指南使用、引用或“我们遵循它”的做法转化为采纳；
-- 不得借较弱的外部规范缩减**第二十章**禁止倒退底线、**第四章**权利底线或**第二章**安全与真相约束，[第5.2节 更严格的外部保护](#52-stricter-external-protections)和[第5.3节 冲突披露与缓解](#53-conflict-disclosure-and-mitigation)已禁止此举；
+- 不得借较弱的外部规范缩减**第二十章** (*禁止倒退*)禁止倒退底线、**第四章** (*基本权利*)权利底线或**第二章** (*价值与原则*)安全与真相约束，[第5.2节 更严格的外部保护](#52-stricter-external-protections)和[第5.3节 冲突披露与缓解](#53-conflict-disclosure-and-mitigation)已禁止此举；
 - 在有权的外部管辖权被依法主张时，不免除[第6.1节 善意合作](#61-good-faith-cooperation)的义务；并且
 - 不允许以声称存在冲突为借口，选择性遵守、挑选审理机构或规避权利底线义务。
 

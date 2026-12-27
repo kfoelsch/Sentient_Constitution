@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
+<!-- canonical-section-sha256: 8a06e92d8ee759516055f6268335c46fd87043102643e1ecce471aebb362f0f9 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - 履行を監視する。
   - 保護措置を執行する。
   - ロックを審査する。
-- **併読：** **第XVII-B条**（*救済と是正を受ける権利*）、およびフォーラム監督について[第15章](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)。
+- **併読：** **第XVII-B条**（*救済と是正を受ける権利*）、およびフォーラム監督について[第15章 — 基準、振り分け、審理の場の事件](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases)。
 
 帰結が紙上だけなら地位統合は失敗する。採用者は適時に次を行う実務能力を維持しなければならない。
 

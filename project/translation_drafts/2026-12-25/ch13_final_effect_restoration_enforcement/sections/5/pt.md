@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
-<!-- canonical-section-sha256: 8e3c7a199633cc3cc929ade56d40a7c2f005f576bdcc35f3eca6014ebd00cbf6 -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
+<!-- canonical-section-sha256: 8a06e92d8ee759516055f6268335c46fd87043102643e1ecce471aebb362f0f9 -->
 <!-- source-title: 5. Enforcement Realism and Remedy Systems -->
 <!-- source-anchor: #5-enforcement-realism-and-remedy-systems -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@ As consequências deste capítulo só contam se instituições reais puderem exe
   - monitorar o cumprimento;
   - fazer cumprir salvaguardas; e
   - revisar bloqueios.
-- **Ler com:** **Artigo XVII-B** (*Direito à Reparação e ao Remédio*), e [Capítulo Quinze](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) para supervisão de foros.
+- **Ler com:** **Artigo XVII-B** (*Direito à Reparação e ao Remédio*), e [Capítulo Quinze — padrões, encaminhamento e casos de foro](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) para supervisão de foros.
 
 A integração de situação falha se as consequências existirem apenas no papel. Os adotantes devem manter capacidade prática e tempestiva para:
 

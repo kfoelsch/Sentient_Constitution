@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: f54c44e7d6967631369d41853f4e75efb2ec29fa2c2e46460431b1d33d952bec -->
 <!-- source-title: 6.1 Enablers First -->
 <!-- source-anchor: #61-enablers-first -->

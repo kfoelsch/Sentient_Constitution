@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: c67ddd7e15fa37c8658282b5c25877337009e6735bb27b52b1d87f50eaf8bbd5 -->
-<!-- canonical-section-sha256: ec08b72673ae187ea6a355f6543a279a661b6753a1830b1635fb257a4f65038a -->
+<!-- source-file-sha256: 3ca93385c98973ad0937b9f3687c546ba3b1fc7f99528dd5be9e2054ba65b239 -->
+<!-- canonical-section-sha256: c3539bd1e066e41cacc8a090e8bcfdee0e5fd01c35fad8aa3ebaf4004149d639 -->
 <!-- source-title: 4. Default Venue and Primary Stakes -->
 <!-- source-anchor: #4-default-venue-and-primary-stakes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -33,7 +33,7 @@
   - **[CF-15.415](corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*振り分け運用、移送、裁定事項、代表的取扱い*）と
   - **CF-15.425 §4** (*憲法適合認証と審査*);
   - **[CS-8.305](corpus_systems/cs_08.305_system_classification_machinery.md#cs-8305-system-classification-machinery) (*制度分類の仕組み*）と [サブコア8-A — 制度分類](subcore_08.010_system_classification.md#subcore-8-a-system-classification)**, **[CS-4.345](corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle)** (*制度のライフサイクル*）、 **[CS-8.315](corpus_systems/cs_08.315_system_alignment_certification_run_sheet.md#cs-8315-system-alignment-certification-run-sheet)** (*System alignment certification run sheet*) (*system classification, deployment, と recertification duties*);
-  - [第14章§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6)(*第10章の該当する7～9段階への反憲法的非行の指定*);
+  - [第14章§6](core_14.000_misconduct_designation.md#6-violation-axis-slot-79-anti-constitutional-designation) (14.000 §6)(*第10章 (地位評価)の該当する7～9段階への反憲法的非行の指定*);
   - [第14章§7](core_14.000_misconduct_designation.md#7-due-process-safeguards-remedy-and-prevention) (14.000 §7)(*反憲法的不正行為の指定に関する適正手続。本章および**第XXIX条**（*検証済み違反後の正義*）と併読*);
   - [第XXIX-A条](core_04.050_rights_part_f.md#article-xxix-a-justice-objective-and-scope) (*正義の目的と範囲*).
 </details>

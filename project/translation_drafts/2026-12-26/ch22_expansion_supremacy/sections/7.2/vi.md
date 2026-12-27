@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@ Khi Hiến pháp này được dùng, viện dẫn hay áp dụng trong khuôn k
 Hài hòa với khuôn khổ pháp lý bên ngoài:
 
 - không biến việc dùng làm hướng dẫn, trích dẫn hay thực hành “chúng tôi tuân theo” thành thông qua,
-- không cho phép thu hẹp mức sàn không thụt lùi của **Chương Hai Mươi**, Mức sàn Quyền của **Chương Bốn** hay ràng buộc An toàn và Sự thật của **Chương Hai** bằng cách viện dẫn chuẩn mực ngoài yếu hơn, như [Mục 5.2 Bảo vệ Bên ngoài Nghiêm ngặt hơn](#52-stricter-external-protections) và [Mục 5.3 Công khai và Giảm thiểu Xung đột](#53-conflict-disclosure-and-mitigation) đã cấm,
+- không cho phép thu hẹp mức sàn không thụt lùi của **Chương Hai Mươi** (*Không Thụt lùi*), Mức sàn Quyền của **Chương Bốn** (*Quyền Cơ bản*) hay ràng buộc An toàn và Sự thật của **Chương Hai** (*Giá trị và Nguyên tắc*) bằng cách viện dẫn chuẩn mực ngoài yếu hơn, như [Mục 5.2 Bảo vệ Bên ngoài Nghiêm ngặt hơn](#52-stricter-external-protections) và [Mục 5.3 Công khai và Giảm thiểu Xung đột](#53-conflict-disclosure-and-mitigation) đã cấm,
 - không miễn nghĩa vụ [Mục 6.1 Hợp tác Thiện chí](#61-good-faith-cooperation) khi thẩm quyền bên ngoài có năng lực được xác lập hợp pháp, và
 - không cho phép lấy xung đột được nêu làm cớ cho tuân thủ có chọn lọc, chọn cơ quan có lợi hay né nghĩa vụ Mức sàn Quyền.
 

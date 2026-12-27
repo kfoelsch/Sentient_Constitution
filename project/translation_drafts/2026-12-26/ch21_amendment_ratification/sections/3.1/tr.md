@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: 828a0644c0b1ca8d7c20b410664db5f9ed7471a82fe18b8f84422aaa1ef2bfe6 -->
 <!-- source-title: 3.1 Scope of the Procedure -->
 <!-- source-anchor: #31-scope-of-the-procedure -->

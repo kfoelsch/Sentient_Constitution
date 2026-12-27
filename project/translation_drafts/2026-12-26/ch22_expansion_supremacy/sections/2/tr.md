@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: d03cba20b5d87b2a444a82568f2784567ec1814173e81673650c7cdf6948d03d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 4157b6346c4f006bc8becb2e5f6c31069b56294165b9a866fcc5ca2bf2dab2e0 -->
 <!-- source-title: 2. Why Expansion and Supremacy Rules Exist -->
 <!-- source-anchor: #2-why-expansion-and-supremacy-rules-exist -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -21,7 +21,7 @@ Yeni haklar ve daha güçlü güvenceler, anlayış geliştikçe metnin iyileşe
   - [İki Anayasal Amaç](core_00.000_preamble.md#two-constitutional-aims): bölümün hizmet ettiği iki amaç:
     - [Gelişip Serpilme](core_00.000_preamble.md#flourishing): Anayasanın uygulandığı her yerde duyarlı varlıklar korumalarını sürdürür;
     - [Süreklilik](core_00.000_preamble.md#continuity): Anayasa bütünlüğünü koruyarak büyüyebilir;
-- İkinci Bölüm ilkeleri:
+- İkinci Bölüm (*Değerler ve İlkeler*) ilkeleri:
   - [§2.1 Pazarlık konusu olmayan ilke kısıtları: güvenlik ve doğruluk](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth);
   - [§13 Mutlak geçersiz kılma yasağı](core_02.020_interaction_interpretation.md#13-prohibition-on-absolute-override);
   - [§14.4 Anayasal anlam çatışmalarının çözümü](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);

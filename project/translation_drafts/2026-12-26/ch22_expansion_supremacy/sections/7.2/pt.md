@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@ Quando esta Constituição for usada, invocada ou aplicada dentro de uma estrutu
 O alinhamento com uma estrutura jurídica externa:
 
 - não converte uso como guia, citação ou prática de «seguimos» em adoção;
-- não autoriza reduzir os pisos de não regressão do **Capítulo Vinte**, os Pisos de Direitos do **Capítulo Quatro** ou as restrições de Segurança e Verdade do **Capítulo Dois** apontando normas externas mais fracas, como já vedam [§5.2 Proteções Externas Mais Estritas](#52-stricter-external-protections) e [§5.3 Divulgação de Conflitos e Mitigação](#53-conflict-disclosure-and-mitigation);
+- não autoriza reduzir os pisos de não regressão do **Capítulo Vinte** (*Não regressão*), os Pisos de Direitos do **Capítulo Quatro** (*Direitos fundamentais*) ou as restrições de Segurança e Verdade do **Capítulo Dois** (*Valores e princípios*) apontando normas externas mais fracas, como já vedam [§5.2 Proteções Externas Mais Estritas](#52-stricter-external-protections) e [§5.3 Divulgação de Conflitos e Mitigação](#53-conflict-disclosure-and-mitigation);
 - não dispensa os deveres de [§6.1 Cooperação de Boa-fé](#61-good-faith-cooperation) quando a jurisdição externa competente for legalmente afirmada; e
 - não permite usar conflito alegado como pretexto para cumprimento seletivo, escolha oportunista de fóruns ou evasão de obrigações dos Pisos de Direitos.
 

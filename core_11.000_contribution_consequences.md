@@ -2,7 +2,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus placement (non-operative): file structure and reading rules</span></strong></summary>
 
-> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eleven** (*Contribution Consequences*) — contribution consequences (§3): recency and currentness, then competency bars and clearances for gated pathways that are not locked. The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4); and [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Thirteen §§3–5). Each chapter numbers its own sections.
+> This file is **part of the Sentient Constitution** and is **binding only together** with the rest of the core, read as one text. It contains **Chapter Eleven** (*Contribution Consequences*) — contribution consequences (§3): recency and currentness, then competency bars and clearances for gated pathways that are not locked — and contribution benefits (§4): what verified work brings to the one who did it. The other three chapters are [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) — purpose and role, fixed inputs, the integration record and decision order, and descriptor and attachment normalization (§§1–5); [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) — violation consequences: remedy and correction, general standing locks, and lock design and enforcement (Chapter Twelve §§3–4); and [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) — final standing effect, restoration and reassessment, and enforcement realism (Chapter Thirteen §§3–5). Each chapter numbers its own sections.
 >
 > - **Constitutional owner (joint with Chapters Ten, Twelve, and Thirteen):** the effect, if any, of verified contribution at Question 3. Chapter Eleven (*Contribution Consequences*) decides it from the contribution Standing Record; it never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.
 > - **Anti-relocation rule:** Chapter Eleven (*Contribution Consequences*) does not restate the decision order in Chapter Ten (*Standing Assessment*), the remedy, correction, and lock rules in Chapter Twelve (*Violation Consequences*), or the final standing effect in Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*). It points to them.
@@ -13,19 +13,19 @@
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) (*inputs and decision order*); [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) contribution Standing Records (*Question 1*); [Subcore 10-D Standing Measurement — Question 2, How Good or Bad Was It?](subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it) measurement (*Question 2*).
-- This file: Question 3 contribution consequences: recency and currentness, and competency bars and clearances.
+- This file: Question 3 contribution consequences: recency and currentness, and competency bars and clearances; and contribution benefits (§4), read with [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list).
 - Downstream: [Chapter Twelve](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks) (12.000) (*violation consequences; a lock controls the gated pathway it attaches to*); [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) (13.000) (*final standing effect*).
 - Worked examples (they add no rule): [CJS-14.105 Application vignettes](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): the Question 3 continuation of [CJS-14.105 §8 Riparian cooperative restoration](corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement).
 </details>
 
 <br>
 
-Chapter Eleven (*Contribution Consequences*) is the constitutional owner of **contribution consequences**: the effect, if any, of verified contribution at Question 3. Its rules start from verified contribution Standing Records and end at the gated pathway outcomes that Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) states.
+Chapter Eleven (*Contribution Consequences*) is the constitutional owner of **contribution consequences**: the effect, if any, of verified contribution at Question 3. Its rules for Question 3 start from verified contribution Standing Records and end at the gated pathway outcomes that Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*) states. It is also the constitutional owner of **contribution benefits**: what a piece of verified work brings to the one who did it.
 ### 1. Purpose, Role, and Scope
 
-*In plain terms: this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.*
+*In plain terms: this chapter asks what verified contribution may do. It may support recognition and readiness for gated pathways that are not locked. It never offsets a verified harm, cancels a lock, or opens a blocked gated pathway. It also says what good work brings: pay, a share of lasting gains, training, and help to start.*
 
-**Purpose:** Chapter Eleven (*Contribution Consequences*) decides the effect, if any, of verified contribution at Question 3. It does so in two steps: recency and currentness, then competency bars and clearances for gated pathways that are not locked (**section 3**).
+**Purpose:** Chapter Eleven (*Contribution Consequences*) decides the effect, if any, of verified contribution at Question 3. It does so in two steps: recency and currentness, then competency bars and clearances for gated pathways that are not locked (**section 3**). It also sets what verified work brings to the one who did it (**section 4**).
 
 **Role:** The chapter is one of four that together own Question 3. The other three are:
 
@@ -35,14 +35,15 @@ Chapter Eleven (*Contribution Consequences*) is the constitutional owner of **co
 
 Within that group, this chapter works as follows:
 
-- It decides from the contribution Standing Record only.
+- It decides Question 3 from the contribution Standing Record only. Contribution benefits rest on the work itself and need no Standing Record.
 - It takes the decision order from **Chapter Ten section 4.4** (*Processing Order*). The contribution track and the violation track do not wait for each other.
 - Its result meets the violation track only at the final standing effect in Chapter Thirteen (*Final Standing Effect, Restoration, and Enforcement*), where a lock controls.
 
 **Chapter scope:** The chapter covers:
 
-- recency and currentness (**section 3.1**); and
-- competency bars and clearances (**section 3.2**).
+- recency and currentness (**section 3.1**);
+- competency bars and clearances (**section 3.2**); and
+- contribution benefits (**section 4**).
 
 The chapter leaves:
 
@@ -60,6 +61,8 @@ It points to them and does not restate them.
 
 A system that never recognizes contribution teaches that effort does not matter. A system that lets contribution cancel harm teaches that harm can be paid for. This chapter lets verified contribution support recognition and readiness for gated pathways that are not locked, and says plainly that it never offsets a verified harm, cancels a lock, or opens a blocked gated pathway.
 
+Recognition alone is thin. Work that ends a shortage should also leave the one who did it better off, so section 4 ties real benefits to the work this Constitution most needs done, and keeps the essentials everyone is owed out of the bargain.
+
 **Grounded in:**
 
 - Preamble:
@@ -74,6 +77,7 @@ A system that never recognizes contribution teaches that effort does not matter.
   - [§3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration);
   - [§3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct);
 - Chapter Four Articles:
+  - [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*);
   - [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*);
   - [Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*).
 
@@ -159,6 +163,81 @@ Clearance continuity, verification, and records follow these rules:
   - **Practice licenses and clearances** ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)): a practice license or practice clearance for a named act is earned by open, equal routes with no single issuer, an essential service always has a public issuer of last resort, a sub-license covers emergencies and shortages, and the requirement ends at each review unless it is shown again to be needed.
 
 Gated pathway outcomes after bars and clearances are stated under [§3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect).
+
+<a id="4-what-contribution-brings"></a>
+### 4. What Contribution Brings
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Two §19.1.1 What Incentives Must Do](core_02.050_governance_incentive_application.md#1911-what-incentives-must-do) (2.050 §19.1.1); [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration) (2.000 §3.2); [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+- Read with: [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list); [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office).
+
+</details>
+
+<br>
+
+*In plain terms: good work should make a real difference to the sentient who did it: fair pay, a share of what it saves, training, help to start, and proof they can carry anywhere. What no one ever has to earn is food, a home, treatment, schooling, a vote, or a fair hearing.*
+
+Section 3 says what a contribution Standing Record may do at Question 3. This section says what the work itself brings. These **contribution benefits** come from a piece of verified work, not from a Standing Record or from a total, so they are not standing effects.
+
+<a id="41-which-work-brings-benefits"></a>
+#### 4.1 Which Work Brings Benefits
+
+Contribution benefits attach to work on these terms:
+
+- **Listed work:** verified work on a needed-work list under [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) brings the benefits in this section. An adopter may extend them to other published programs of public benefit.
+- **Any kind of contributor:** they are offered on equal terms to sentients of every substrate and to firms, cooperatives, and informal groups, for paid work, care, repair, teaching, and mutual aid alike.
+- **The work, not the sentient:** a program looks only at the work it is for. A portfolio, references, or a trial is accepted as proof of skill. No program may ask for a Standing Record, or add up a sentient's contributions into a score, under [Chapter Thirteen §3.1.2 What No One May Do](core_13.000_final_effect_restoration_enforcement.md#312-what-no-one-may-do).
+- **Free choice:** taking up, declining, or stopping work is voluntary, and declining is never held against anyone.
+
+<a id="42-the-benefits"></a>
+#### 4.2 The Benefits
+
+Each needed-work list says which of these it offers for each entry, and always offers the first:
+
+1. **Fair pay:** money for the work, at a rate that meets [Fair Compensation](definitions/labor_and_economic_floor.md#defc13-fair-compensation) and is published before the work starts. This includes care, repair, and upkeep of shared places that have often gone unpaid. A contributor may choose to volunteer, and is never asked to. <!-- structure-density: keep -->
+2. **A gain share:** where the work saves or improves more than was asked, part of that gain under section 4.3.
+3. **Paid learning:** training for listed work is free, with living costs paid while it lasts. Work done under a sub-license counts toward the full license or clearance under [Subcore 11-A §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances).
+4. **Help to start:** grants, tools, premises, or a lease of public land for those who will supply what is missing, and a fair chance at a first contract under [Subcore 7-R §5 Past-Performance Ledger and New-Entrant Fairness](subcore_07.180_public_contracting_office.md#5-past-performance-ledger-and-new-entrant-fairness).
+5. **Proof that travels:** a verified account of the work that the contributor holds, may show or withhold, and may use toward a competency bar under section 3.2.
+6. **Recognition:** thanks in the form the contributor prefers, or none if they prefer that, under [Chapter Two §3.2 Recognition, Reinforcement, and Aspiration](core_02.000_values_principles.md#32-recognition-reinforcement-and-aspiration).
+
+<a id="43-a-share-of-a-lasting-gain"></a>
+#### 4.3 A Share of a Lasting Gain
+
+A gain share rewards work that leaves more behind than it was paid for, on these terms:
+
+- **How much:**
+  - **How large:** by default, the gain share is one-fifth of the verified gain. An adopter may set another figure, never above one-half, and publishes it before the work starts.
+  - **Wider benefit, smaller fraction:** the gain share is a smaller fraction as more sentients benefit, but never so fast that the total reward shrinks as the benefit spreads, as in [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*). Where a fee under that Article already pays for the same gain, only the difference is paid.
+- **How it is paid and checked:**
+  - **Paid when it lasts:** by default, half is paid when the gain is verified. The other half is paid once the gain has lasted a full [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and is held until then as [Subcore 7-N §6 Deferred Rewards](subcore_07.140_public_compensation_office.md#6-deferred-rewards) holds deferred rewards. It is reduced if the gain fades.
+  - **Shared by all who made it:** a team agrees in advance how to divide the gain share, and those who did support, care, or upkeep work are counted.
+  - **Measured by others:** neither the contributor nor the program that pays verifies the gain. Where it is measured in LEQU, [Subcore 10-D §3.2 Limits on Using LEQU](subcore_10.040_standing_measurement.md#32-limits-on-using-lequ) applies.
+  - **Nothing for harm or hiding:** a gain made by cutting safety, pay, or supply, or by hiding a problem, earns nothing, under [Chapter Two §3.2.7 Anti-Reward for Anti-Constitutional Conduct](core_02.000_values_principles.md#327-anti-reward-for-anti-constitutional-conduct).
+
+<a id="44-what-contribution-never-brings"></a>
+#### 4.4 What Contribution Never Brings
+
+These limits hold for every program, whoever pays for it:
+
+- **What everyone has already:**
+  - **Essentials:** contribution never brings more, better, or faster food, shelter, treatment, or schooling than [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*) and [Article IV](core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*) owe to everyone. No one is asked about their contribution before they are helped.
+  - **Votes and voice:** it brings no extra vote and no quicker or friendlier hearing.
+- **What it cannot buy:**
+  - **Lighter consequences:** it never offsets a violation, lightens a remedy, or opens a gated pathway that a lock blocks. An unresolved violation does not cancel fair pay for work already done, and any recovery follows [Chapter Twelve Violation Consequences](core_12.000_violation_consequences.md#chapter-twelve-violation-consequences--remedy-correction-and-locks).
+  - **Credits:** no benefit is paid in points or credits that can be traded, spent, or added up. Pay is in exchangeable money under [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
+- **What it cannot cost others:** a sentient who contributes nothing, or cannot, loses nothing. Their essentials, vote, rights, and standing are the same as anyone's.
+
+<a id="45-openness-and-challenge"></a>
+#### 4.5 Openness and Challenge
+
+Each program that pays contribution benefits stays open to view:
+
+- **Published:** its terms, awards in totals by kind of work, and results, with **Type I** (*Personal Data*) under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) kept private;
+- **Spread fairly:** the program checks whether some groups or places are left out, and corrects it; and
+- **Open to challenge:** a contributor may challenge a refusal, a rate, or a measured gain before an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums). Pay that is not in dispute is not held back meanwhile.
 
 ---
 

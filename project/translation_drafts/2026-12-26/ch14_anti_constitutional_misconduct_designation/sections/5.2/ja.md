@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
 <!-- canonical-section-sha256: cee1ed7df72f6075c1618c0f0bb7d622c432f2f32d233e008fdcaea5f69547fa -->
 <!-- source-title: 5.2 Single Catastrophic Incident and Sustained High-Gravity Pattern -->
 <!-- source-anchor: #52-single-catastrophic-incident-and-sustained-high-gravity-pattern -->

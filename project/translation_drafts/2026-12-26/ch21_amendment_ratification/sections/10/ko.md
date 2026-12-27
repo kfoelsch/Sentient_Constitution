@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: a89e75e47061b338402be5c42420589aea4685486727779fe3b03fa6c29a2255 -->
 <!-- source-title: 10. Provisional Effect Rule -->
 <!-- source-anchor: #10-provisional-effect-rule -->

@@ -223,22 +223,43 @@ An Institution of Class L or higher is within this file, with the class decided 
 
 Institutional alignment certification is an independent check on how an Institution actually uses its authority. Forums independent of the Institution make it, and it ends in an Institutional Certification Record of what they found.
 
-- **Starting and outcomes:**
-  - **Starting and operating:** An Institution forms, publishes its Institutional Charter, begins to exercise authority, and keeps operating without first holding it, and no outcome grants or withholds that right. The one exception on starting is readiness: an Institution of Class A, B, or C begins to exercise material authority over others only once it is found ready for its risks under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). Forming and getting ready are never held up.
-  - **Effect of an outcome:** An outcome has only the effects in [Subcore 9-D §4.1 Go-Live for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#41-go-live-for-an-institution).
-- **Gates and waits:**
-  - **The only authority gates in this area:** There are three narrow gates, all in **Article XIII-A** (*Locks and Holds on Institutional Authority*):
-    - an outstanding lock on a named sentient, which attaches to that sentient's authority and to that sentient forming a successor;
-    - an Interim Hold on specific verified facts of misalignment, which also attaches to a named sentient's authority;
-    - a lock on an Operating Party itself, which attaches to an Institution only where a lock sits on that Institution, as one does on a dissolved Institution under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution).
+<a id="221-starting-and-outcomes"></a>
 
-    A certification finding can be referred to the forum that decides one of these authority gates, as evidence under [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution). A certification outcome is not itself an authority gate and does not open or close one.
-  - **Waiting for new material authority:** An Institution that decides to take on new material authority waits for its recertification to clear that authority before it exercises it, on the terms of [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority). **Article XIII-C** (*Recertification for New Material Authority*) states this wait. It is not one of the three narrow gates, and it is not a gate on forming or running. It attaches only to the new authority, and everything else the Institution does continues. The figure in [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) summarizes the steps.
-- **No back door:**
-  - **No back door:** Nothing in this file may be used, by a forum, an adopter, or an incumbent, as an authorization threshold that shuts out founders or protects incumbents. That would defeat [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
-    - [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) applies to the cost of the process.
-    - [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) applies to its depth.
-    - The wait for new material authority applies on the same terms to every Institution of its class, and only to authority that is already material to others.
+##### 2.2.1 Starting and Outcomes
+
+Forming and operating do not wait on certification, and an outcome has only its stated effects:
+
+- **Starting and operating:**
+  - An Institution forms, publishes its Institutional Charter, begins to exercise authority, and keeps operating without first holding certification, and no outcome grants or withholds that right.
+  - The one exception on starting is readiness: an Institution of Class A, B, or C begins to exercise material authority over others only once it is found ready for its risks under [Subcore 9-E §3.5 Readiness Before an Institution Begins Operations](subcore_09.050_new_material_authority_system_reopening.md#35-readiness-before-an-institution-begins-operations). Forming and getting ready are never held up.
+- **Effect of an outcome:** An outcome has only the effects in [Subcore 9-D §4.1 Go-Live for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#41-go-live-for-an-institution).
+
+<a id="222-gates-and-waits"></a>
+
+##### 2.2.2 Gates and Waits
+
+Authority gates are strictly narrow, and waiting applies only to new material authority:
+
+- **The only authority gates in this area:** There are three narrow gates, all in **Article XIII-A** (*Locks and Holds on Institutional Authority*):
+  - an outstanding lock on a named sentient, which attaches to that sentient's authority and to that sentient forming a successor;
+  - an Interim Hold on specific verified facts of misalignment, which also attaches to a named sentient's authority;
+  - a lock on an Operating Party itself, which attaches to an Institution only where a lock sits on that Institution, as one does on a dissolved Institution under [Subcore 12-C §9 Dissolution](subcore_12.030_consequence_orders_dissolution.md#9-dissolution).
+
+  A certification finding can be referred to the forum that decides one of these authority gates, as evidence under [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution). A certification outcome is not itself an authority gate and does not open or close one.
+- **Waiting for new material authority:**
+  - An Institution that decides to take on new material authority waits for its recertification to clear that authority before it exercises it, on the terms of [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority). **Article XIII-C** (*Recertification for New Material Authority*) states this wait.
+  - It is not one of the three narrow gates, and it is not a gate on forming or running. It attaches only to the new authority, and everything else the Institution does continues. The figure in [Subcore 9-F §4.2.2 Recertification for New Material Authority](subcore_09.060_institutional_alignment_certification_records_recertification.md#422-recertification-for-new-material-authority) summarizes the steps.
+
+<a id="223-no-back-door"></a>
+
+##### 2.2.3 No Back Door
+
+Certification rules may never be turned into a formation barrier or incumbent protection:
+
+- **No back door:** Nothing in this file may be used, by a forum, an adopter, or an incumbent, as an authorization threshold that shuts out founders or protects incumbents. That would defeat [Article XIII-B](core_04.020_rights_part_c.md#article-xiii-b-institutional-formation-and-business-creation) (*Institutional Formation and Business Creation*).
+  - [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) applies to the cost of the process.
+  - [Classification-Scaled Governance](definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) applies to its depth.
+  - The wait for new material authority applies on the same terms to every Institution of its class, and only to authority that is already material to others.
 
 The go-live gate for Systems is separate and stays with them. Under [Subcore 8-D §4.1 Go-Live Gate](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#41-go-live-gate), a new System, or a material expansion of one, goes live only through its own certification, whatever the Institution's status.
 

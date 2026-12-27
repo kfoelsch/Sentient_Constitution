@@ -1595,20 +1595,12 @@
       "snippet": "It also covers saying plainly when something is unknown or untested, instead of leaving a gap that reads as \"safe\" (**Article III-F** (*Safe Products and Health"
     },
     {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::986d40165a03",
-      "snippet": "- **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.m"
-    },
-    {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::bb294f59ced1",
       "snippet": "This factor does not narrow the handling of any **[Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::ccd952a75ca3",
       "snippet": "- **Class A, Class B, and Class C:** these systems carry the highest impact, dependency, and risk, and whole-system evaluation under [§4 Whole-System Certificat"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::e34366dd0e58",
-      "snippet": "- **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neur"
     },
     {
       "key": "subcore_08.020_system_alignment_certification_evaluation.md::efea9e5fde23",
@@ -1731,20 +1723,8 @@
       "snippet": "It also covers a defect in the Institution's own conduct under an evaluation in [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_institutional_align"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::b6412059bb0b",
-      "snippet": "The notice opens a first certification limited to the new authority, judged against the Institutional Charter and the evaluations in [Subcore 9-B §4 Whole-Insti"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::f7c865a77021",
-      "snippet": "- **Dissolution only by a forum, after a hearing:** The matter runs with the pre-order findings, notice, response, and resolution window of [Subcore 12-C §4 Fin"
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::7cd6e93fa2f9",
       "snippet": "Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::ce282e5e46d7",
-      "snippet": "- a material defect found under an evaluation that was required of the Institution's own conduct under [Subcore 9-B §4 Whole-Institution Certification Evaluatio"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::0431fece969c",
@@ -1775,10 +1755,6 @@
       "snippet": "Forum families under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) **supervise** how concrete disputes traverse the "
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::a48d1ae67bd7",
-      "snippet": "**What the Integrity registrar receives:** Results of a financial audit or a resource audit that the review cadence in [Chapter Sixteen §5 Timely Resolution, Ma"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::a5682ad5911c",
       "snippet": "It stays outside the intake triage body (**CF-15.415 §4** (*Intake Triage Body*)), the registrars ([§9.1 Institutional and Local Registrars](#91-institutional-a"
     },
@@ -1793,14 +1769,6 @@
     {
       "key": "subcore_10.020_standing_assessment.md::cc74fe2fc2d1",
       "snippet": "This subsection implements, and must not narrow, [Chapter Five §3.5 When a System Charter or Institutional Charter Is Due](core_05.000_charters.md#35-when-a-sys"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::d4f180a983a5",
-      "snippet": "- It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup Record Custodian under [§9.4 Backup Record Custodian](#94-b"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::eacd5b84bde6",
-      "snippet": "- **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for operator Standing Records in the affected scope, until the Chart"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::f6639584685a",

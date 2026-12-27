@@ -460,17 +460,34 @@ Two other texts complete this duty:
 | **Class L** | Failures are visible and contained, and they are **prevented** from growing into broader systemic harm. |
 | **Class P** | Failures **stay within** the private boundary and **must not** cause material harm outside it. |
 
-At every system class, resilience scales in these ways:
+At every system class, resilience scales across the three areas below.
 
-- **Matching the system class:**
-  - Build toughness that matches the system class under stress, disruption, partial failure, or attack
-  - Match the measures to how bad failure would be
-- **Holding up under stress:**
-  - Keep the system working well enough under stress and partial failure
-  - Stop failure from cascading through systems that depend on it
-- **Backups and limits:**
-  - Include backup, fallback, or replacement options scaled to how much others depend on it and how risky failure is
-  - Passing a checklist is not enough if the system is brittle, can fail without bound, or cannot stay safe under conditions that should have been expected
+<a id="911-matching-the-system-class"></a>
+
+##### 9.1.1 Matching the System Class
+
+Resilience measures must fit the system class and the severity of potential failure:
+
+- Build toughness that matches the system class under stress, disruption, partial failure, or attack
+- Match the measures to how bad failure would be
+
+<a id="912-holding-up-under-stress"></a>
+
+##### 9.1.2 Holding Up Under Stress
+
+Systems must keep operating under strain and prevent failures from spreading:
+
+- Keep the system working well enough under stress and partial failure
+- Stop failure from cascading through systems that depend on it
+
+<a id="913-backups-and-limits"></a>
+
+##### 9.1.3 Backups and Limits
+
+Redundancy must scale with dependency, and formal checklists cannot substitute for real robustness:
+
+- Include backup, fallback, or replacement options scaled to how much others depend on it and how risky failure is
+- Passing a checklist is not enough if the system is brittle, can fail without bound, or cannot stay safe under conditions that should have been expected
 
 <a id="92-continuity"></a>
 #### 9.2 Continuity

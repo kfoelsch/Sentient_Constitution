@@ -2,10 +2,10 @@
 
 Auto-generated. Do not edit by hand.
 
-Generated: 2026-12-27T09:27:48+00:00
+Generated: 2026-12-27T19:31:13+00:00
 
 Grouped by Preamble measurement category. **Approved** terms must carry guidepost O/M/A/C measurement and assessment tiers per [doc_architecture.md](../../doc_architecture.md) MEAS-DEF-01.
-Approved progress: **350/350** terms pass tier audit.
+Approved progress: **352/352** terms pass tier audit.
 
 
 ## 3.2 Flourishing
@@ -100,6 +100,7 @@ Approved progress: **350/350** terms pass tier audit.
 | Lead Forum | approved | primary_only | independent | `definitions/forums_and_routing.md` | yes | pass |
 | Level of Trust | approved | primary_only | cluster_member | `definitions/inter_adopter_relations.md` | yes | pass |
 | Materiality Tier | approved | primary_only | independent | `definitions/materiality_and_scrutiny.md` | yes | pass |
+| National Economic Gauge | approved | primary_only | independent | `definitions/efficiency_capacity_dependency.md` | yes | pass |
 | New Material Authority | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Notification Urgency | approved | primary_only | independent | `definitions/timing_and_urgency.md` | yes | pass |
 | One-System Evaluation | approved | primary_only | independent | `definitions/system_certification.md` | yes | pass |
@@ -112,6 +113,7 @@ Approved progress: **350/350** terms pass tier audit.
 | Proportionate Cross-System Support | approved | primary_secondary | cluster_member | `definitions/efficiency_capacity_dependency.md` | yes | pass |
 | Provisional Certification | approved | primary_only | independent | `definitions/system_certification.md` | yes | pass |
 | Recertification | approved | primary_only | independent | `definitions/system_certification.md` | yes | pass |
+| Regional Economic Gauge | approved | primary_only | independent | `definitions/efficiency_capacity_dependency.md` | yes | pass |
 | Reliance Limits | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Reopened Review | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |
 | Reopening Trigger | approved | primary_only | independent | `definitions/reopening_and_review.md` | yes | pass |

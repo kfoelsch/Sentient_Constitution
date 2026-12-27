@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: d94886052f3573bd2580649c846b335efc9eea9c11233e38ede7411749952766 -->
 <!-- source-title: 4. Push 1: Map the Legacy Landscape -->
 <!-- source-anchor: #4-push-1-map-the-legacy-landscape -->

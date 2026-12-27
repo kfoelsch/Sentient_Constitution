@@ -177,11 +177,11 @@ Beyond that steady maintenance and planning baseline, how fast the office starts
 - **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators (unemployment and underemployment, real median-income gap, and output gap):
   - [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office): published by the Public Information Office;
   - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office): verified by the Public Audit Office; and
-  - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
-- **Boom restraint:** when the economy runs at or above trend with tight labor markets, the office limits outlays to the steady baseline floor and finishes already-started projects; surplus formula inflows accumulate automatically in the reserve under §5.3 (*Countercyclical Infrastructure Reserve and Borrowing*).
+  - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) and the National Economic Gauge of [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges). New construction is adjustable spending that follows the gauge, and the steady baseline floor is not.
+- **Boom restraint:** as slack closes, and in full at the boom mark of the National Economic Gauge, the office limits outlays to the steady baseline floor and finishes already-started projects; surplus formula inflows accumulate automatically in the reserve under §5.3 (*Countercyclical Infrastructure Reserve and Borrowing*).
 - **Slowdown and recession release:** as verified slack widens, the office automatically releases projects from the shovel-ready shelf in the ranked order assemblies approved, scaling disbursements up smoothly with slack depth and dialing new starts back down smoothly as slack closes.
-- **No mid-build abandonment:** an economic recovery never halts an already-started project mid-construction. Projects underway are funded through completion; the throttle governs the rate of *new starts*.
-- **Regional slack:** where a verified downturn hits one region harder than others, the formula weights shelf releases toward affected regions within their approved pipelines.
+- **No mid-build abandonment:** an economic recovery never halts an already-started project mid-construction. Projects underway are funded through completion. The throttle governs the rate of *new starts*, and the pace of projects underway only where [Subcore 17-B §6 How Spending Moves](subcore_17.020_public_spending.md#6-how-spending-moves) allows.
+- **Regional slack:** where a verified downturn hits one region harder than others, as each [Regional Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) shows, the formula weights shelf releases toward affected regions within their approved pipelines.
 
 <a id="53-countercyclical-infrastructure-reserve-and-borrowing"></a>
 #### 5.3 Countercyclical Infrastructure Reserve and Borrowing
@@ -190,7 +190,9 @@ The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept se
 
 - **Steady formula inflow:** assemblies enact a published baseline funding formula (such as a fixed share of public capital revenue or trend output) that flows into the office's program account each funding cycle.
 - **Unraidable in booms:** unspent capital inflows during booms accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept back into general spending.
-- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only when the reserve is exhausted while a verified recession continues under the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) may pre-authorized countercyclical borrowing proceed, strictly within the polity's debt ceiling and debt-path rules and published with its purpose.
+- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first.
+  - **Then the stabilization reserve:** next comes what the budget gives it under [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve).
+  - **Borrowing last:** only when both are exhausted while a verified recession continues under the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) may pre-authorized countercyclical borrowing proceed, strictly within the polity's debt ceiling and debt-path rules and published with its purpose.
 - **Restored in recovery:** once verified slack closes, surplus inflows refill the reserve before any discretionary capital expansion above the baseline floor.
 
 <a id="6-assembly-priorities-and-anti-capture-procurement"></a>
@@ -247,10 +249,11 @@ For economic data, audit verification, fiscal headroom, and project evaluation, 
 
 #### 7.2 Contracting, Housing, and Standards
 
-For procurement, residential viability, and engineering benchmarks, the office coordinates with:
+For procurement, residential viability, supply needs, and engineering benchmarks, the office coordinates with:
 
 - **The Public Contracting Office:** material construction and engineering contracts are competed, scored, and tracked through [Subcore 7-R Public Contracting Office](subcore_07.180_public_contracting_office.md#subcore-7-r-public-contracting-office). Repeated and urgent work may use [Subcore 7-R §4.1 Standing Contracts](subcore_07.180_public_contracting_office.md#41-standing-contracts).
 - **The Public Housing Office:** the office plans water, power, and transport works with the housing needs that [Subcore 7-Z Public Housing Office](subcore_07.260_public_housing_office.md#subcore-7-z-public-housing-office) publishes in view. It plans no new works for homes where a ruling under [Subcore 7-Z §7.2 Ruling on Long-Term Viability](subcore_07.260_public_housing_office.md#72-ruling-on-long-term-viability) finds the place not viable.
+- **The Public Essentials Supply Office:** [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) shows which places lack water, power, or connection, and the office brings those needs to the assemblies that rank its pipeline.
 - **The Public Standards Office:** shelf project designs are verified against open civil-engineering standards and reference designs maintained by [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office).
 
 <a id="8-records-audit-and-challenge"></a>

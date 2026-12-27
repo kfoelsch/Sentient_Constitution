@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 6e46fcf5191b530c976f643f647a0b231dfe67a2f8dc69a50a151967055074d8 -->
 <!-- source-title: 6. Push 3: Build Constitutional Public Institutions -->
 <!-- source-anchor: #6-push-3-build-constitutional-public-institutions -->

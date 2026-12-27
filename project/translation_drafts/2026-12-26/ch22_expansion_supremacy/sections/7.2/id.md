@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@ Jika Konstitusi ini digunakan, dijadikan dasar, atau diterapkan dalam kerangka h
 Penyelarasan dengan kerangka hukum eksternal:
 
 - tidak mengubah penggunaan sebagai panduan operasi, pengutipan, atau praktik “kami mengikutinya” menjadi adopsi,
-- tidak mengizinkan pengurangan batas minimum nonregresi **Bab Dua Puluh**, Batas Minimum Hak **Bab Empat**, atau batas Keselamatan dan Kebenaran **Bab Dua** dengan merujuk norma eksternal yang lebih lemah, sebagaimana sudah dilarang oleh [§5.2 Perlindungan Eksternal yang Lebih Ketat](#52-stricter-external-protections) dan [§5.3 Pengungkapan dan Mitigasi Konflik](#53-conflict-disclosure-and-mitigation),
+- tidak mengizinkan pengurangan batas minimum nonregresi **Bab Dua Puluh** (*Nonregresi*), Batas Minimum Hak **Bab Empat** (*Hak Dasar*), atau batas Keselamatan dan Kebenaran **Bab Dua** (*Nilai dan Prinsip*) dengan merujuk norma eksternal yang lebih lemah, sebagaimana sudah dilarang oleh [§5.2 Perlindungan Eksternal yang Lebih Ketat](#52-stricter-external-protections) dan [§5.3 Pengungkapan dan Mitigasi Konflik](#53-conflict-disclosure-and-mitigation),
 - tidak membebaskan kewajiban [§6.1 Kerja Sama dengan Itikad Baik](#61-good-faith-cooperation) ketika yurisdiksi eksternal yang kompeten dinyatakan secara sah, dan
 - tidak mengizinkan konflik yang dinyatakan dijadikan dalih untuk kepatuhan selektif, memilih forum demi keuntungan, atau menghindari kewajiban Batas Minimum Hak.
 

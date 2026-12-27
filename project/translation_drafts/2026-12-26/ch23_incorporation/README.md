@@ -1,9 +1,7 @@
 # Chapter Twenty-Three incorporation translation drafts
 
-Current coverage: **14 of 14 headings drafted** across 19 languages. All headings are drafted.
+11 headings match current text in all 19 languages. Citation-title updates were checked for §§2, 3.3, 5.2, 5.4. Earlier drafts for chapter, 1, 4 retain their original pins for review.
 
-Source: `core_23.000_incorporation.md`, SHA-256 `ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_23.000_incorporation.md`, SHA-256 `9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21`. Drafts are unreviewed and unpublished. The current whole file has not been re-signed.
 
-Drafts follow the current English source and its published structure.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

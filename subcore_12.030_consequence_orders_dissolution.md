@@ -130,33 +130,48 @@ Each rung carries a duration limit, a review cadence, restoration conditions, st
 
 *In plain terms: if a Chartered Party is Class L or higher and keeps putting others at risk, the forum can order it to stop, hand off, or shrink the activities that cross the line, until an independent check shows it is below every line. The Chartered Party may keep existing and may keep doing everything that is below the line.*
 
-**Order contents:** A contraction order:
+<a id="71-order-contents-and-safe-handoff-rule"></a>
 
-1. lists each area of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) the Chartered Party crosses, and the activity, asset, or authority behind each crossing;
-2. says for each: **stop**, **hand off** to a named independent receiver, **reduce** to a stated bound, or **convert** to a form that no longer reaches others;
-3. sets a deadline for each, scaled to dependents, with the longest runway for survival, custody, and dependence and exit;
-4. names the receiver or substitute for every service others rely on, and allows no stop before a receiver is in place;
-5. names who keeps custody of records, funds, and challenge pathways while the order runs; and
-6. states the target: the Operating Party, counted with Operating Parties that are one operation with it, answers no to all nine questions.
+#### 7.1 Order Contents and Safe-Handoff Rule
 
-**Safe-handoff rule:** If no receiver can be named for something dependents rely on, the order does not issue as a stop. The forum moves to rung 4 so the service continues under an interim steward while a receiver is sought ([Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) essential-access guardrail).
+A contraction order specifies the crossings to reduce, the runway and receivers, and the target state:
 
-**Completion and verification:**
+- **Crossings, actions, and deadlines:**
+  1. lists each area of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) the Chartered Party crosses, and the activity, asset, or authority behind each crossing;
+  2. says for each: **stop**, **hand off** to a named independent receiver, **reduce** to a stated bound, or **convert** to a form that no longer reaches others;
+  3. sets a deadline for each, scaled to dependents, with the longest runway for survival, custody, and dependence and exit;
+- **Receivers, custody, and target:**
+  4. names the receiver or substitute for every service others rely on, and allows no stop before a receiver is in place;
+  5. names who keeps custody of records, funds, and challenge pathways while the order runs; and
+  6. states the target: the Operating Party, counted with Operating Parties that are one operation with it, answers no to all nine questions.
 
-- The Chartered Party files a short written statement, with reasons, that it is below every line, as the primary assessment in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) provides. The statement is a showing, and it carries the burden the Chartered Party has under that entry.
-- An independent verifying authority outside the Chartered Party's control line checks the statement against what the Chartered Party actually does, decides, holds, and affects, and runs the secondary check for splitting, common control, and shared-system load. The lead forum accepts the result, rejects it, or sends it back.
-- An Operating Party that passes is recorded as Class P for the activities in the order. Safety, Truth, and the Rights Floor bind it in full.
+Under the safe-handoff rule, if no receiver can be named for something dependents rely on, the order does not issue as a stop. The forum moves to rung 4 so the service continues under an interim steward while a receiver is sought ([Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*) essential-access guardrail).
 
-**Anti-evasion:**
+<a id="72-completion-verification-and-anti-evasion"></a>
 
-- The order follows the activity and not the legal form. It binds the Chartered Party, its successors, and Operating Parties that are one operation with it under the common-control test in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), with look-through under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A new Operating Party run from the same center of power that takes up the activity takes the order with it.
-- An Operating Party is not below the line because the activity was split across Operating Parties, moved to a shell or nominee, or put on a shared system it still controls. That is a boundary game under the [Materiality Integrity Constraint](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) and a new fact under [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1.
-- Operating Parties that only share funding, premises, vendors, or members are not one operation, and the order does not reach them.
+#### 7.2 Completion, Verification, and Anti-Evasion
 
-**Term, review, and re-expansion:**
+Independent verification confirms contraction below every materiality line, and look-through rules prevent evasion:
+
+- **Completion and verification:**
+  - The Chartered Party files a short written statement, with reasons, that it is below every line, as the primary assessment in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) provides. The statement is a showing, and it carries the burden the Chartered Party has under that entry.
+  - An independent verifying authority outside the Chartered Party's control line checks the statement against what the Chartered Party actually does, decides, holds, and affects, and runs the secondary check for splitting, common control, and shared-system load. The lead forum accepts the result, rejects it, or sends it back.
+  - An Operating Party that passes is recorded as Class P for the activities in the order. Safety, Truth, and the Rights Floor bind it in full.
+- **Anti-evasion:**
+  - The order follows the activity and not the legal form. It binds the Chartered Party, its successors, and Operating Parties that are one operation with it under the common-control test in [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), with look-through under [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority). A new Operating Party run from the same center of power that takes up the activity takes the order with it.
+  - An Operating Party is not below the line because the activity was split across Operating Parties, moved to a shell or nominee, or put on a shared system it still controls. That is a boundary game under the [Materiality Integrity Constraint](definitions/materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) and a new fact under [§3 Opening a Consequence Matter](#3-opening-a-consequence-matter) item 1.
+  - Operating Parties that only share funding, premises, vendors, or members are not one operation, and the order does not reach them.
+
+<a id="73-term-review-and-re-expansion"></a>
+
+#### 7.3 Term, Review, and Re-Expansion
+
+A contraction order runs on a fixed review term and allows re-expansion once independent verification confirms the cause is resolved:
 
 - The order has a default **order term** of 24 months and is reviewed at least every 6 months. It ends early on a verified resolution of the cause, and not merely on completing the contraction. A renewal needs a fresh finding and runs for no longer than one order term, with the same review.
-- The Operating Party may take up the activity again at any time. That is not a license. Re-expansion needs a forum finding, on independent verification, that the cause is resolved, and Class L duties apply from the day the Operating Party re-expands. The forum decides a request for the finding inside the tier outer bound for the matter. If it misses that bound, interim protection continues and the Operating Party may take the request to the backup forum under [Chapter Sixteen §4 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). Re-expansion without that finding is defiance of the order under [§12 Review, Fairness, and Enforcement](#12-review-fairness-and-enforcement).
+- The Operating Party may take up the activity again at any time. That is not a license. Re-expansion needs a forum finding, on independent verification, that the cause is resolved, and Class L duties apply from the day the Operating Party re-expands.
+  - The forum decides a request for the finding inside the tier outer bound for the matter. If it misses that bound, interim protection continues and the Operating Party may take the request to the backup forum under [Chapter Sixteen §4 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule).
+  - Re-expansion without that finding is defiance of the order under [§12 Review, Fairness, and Enforcement](#12-review-fairness-and-enforcement).
 
 <a id="8-supervised-operation-and-receivership"></a>
 ### 8. Supervised Operation and Receivership
@@ -275,22 +290,44 @@ The respondent for a System is its steward, meaning the operator or Institution 
 
 *In plain terms: every order can be challenged before someone independent, nobody gets punished for what they believe or for speaking up, a wrong order is put right, and the forum has real levers when a Chartered Party defies it.*
 
-**Holding each order to account:**
+<a id="121-holding-each-order-to-account"></a>
 
-- **Independent review:** a forum outside the Chartered Party's control line and outside the issuing panel begins review of each order inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), as the Interim Hold does.
-- **Notice, reasons, record** ([Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), escalation and review): the Chartered Party and affected stakeholders see the basis for the action, the evidence, and the reasons, subject only to narrow lawful limits.
-- **Viewpoint neutrality:** no rung rests on belief, ideology, membership of a faith, party, or group, protected dissent, protected reporting, or organizing. A pattern of orders that tracks a viewpoint or a political target is evidence for **Integrity** review.
-- **If the order was wrong:** an order set aside, or one that lapses without a pre-order finding, is recorded as such, carries no adverse inference, and entitles the Chartered Party and affected sentients to [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for loss during it. Setting aside a dissolution order also lifts the Dissolution Reformation Lock that it set. A pattern of wrongful orders opens **Integrity** review.
-- **Forum independence:** backup routing under [Chapter Sixteen §4 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule) applies whenever the lead forum is itself a subject, a funder, or a competitor of the Chartered Party.
+#### 12.1 Holding Each Order to Account
 
-**Enforcement:**
+Every consequence order is subject to prompt independent review, viewpoint neutrality, and redress if wrongful:
 
-1. **Binding order, binding successors:** A final order is one that has been reviewed and decided, or whose time to ask for review has passed. It binds the Chartered Party, its successors, and Operating Parties that are one operation with it, but not a good-faith purchaser, a successor created by a rung 5 order, a workers' cooperative formed by the workers, a receiver, or a liquidator. The party that says an Operating Party is a bound successor or other related entity carries the burden, on verified facts, as in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). Relabeling, reincorporation, shell holders, and record fragmentation do not defeat it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
+- **Review and fairness:**
+  - **Independent review:** a forum outside the Chartered Party's control line and outside the issuing panel begins review of each order inside the **prompt-review window** ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*)), as the Interim Hold does.
+  - **Notice, reasons, record** ([Article XXIX-B](core_04.050_rights_part_f.md#article-xxix-b-restriction-floors) (*Restriction Floors*), escalation and review): the Chartered Party and affected stakeholders see the basis for the action, the evidence, and the reasons, subject only to narrow lawful limits.
+  - **Viewpoint neutrality:** no rung rests on belief, ideology, membership of a faith, party, or group, protected dissent, protected reporting, or organizing. A pattern of orders that tracks a viewpoint or a political target is evidence for **Integrity** review.
+- **Wrongful orders and independence:**
+  - **If the order was wrong:** an order set aside, or one that lapses without a pre-order finding, is recorded as such, carries no adverse inference, and entitles the Chartered Party and affected sentients to [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation) for loss during it. Setting aside a dissolution order also lifts the Dissolution Reformation Lock that it set. A pattern of wrongful orders opens **Integrity** review.
+  - **Forum independence:** backup routing under [Chapter Sixteen §4 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule) applies whenever the lead forum is itself a subject, a funder, or a competitor of the Chartered Party.
+
+<a id="122-binding-scope-status-and-control-levers"></a>
+
+#### 12.2 Binding Scope, Status, and Control Levers
+
+Final orders bind covered successors, trigger status and reliance effects, and operate through independent control levers:
+
+1. **Binding order, binding successors:**
+   - A final order is one that has been reviewed and decided, or whose time to ask for review has passed. It binds the Chartered Party, its successors, and Operating Parties that are one operation with it, but not a good-faith purchaser, a successor created by a rung 5 order, a workers' cooperative formed by the workers, a receiver, or a liquidator.
+   - The party that says an Operating Party is a bound successor or other related entity carries the burden, on verified facts, as in [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks). Relabeling, reincorporation, shell holders, and record fragmentation do not defeat it ([Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority)).
 2. **Status effects:** Not Certified status, notice to relying bodies, adverse weight in the certification of each System the Chartered Party runs, and loss of the verify-or-authorize, record, and contest seats in others' certifications follow from [Subcore 9-D §4.5 Effects of Denial and Revocation for an Institution](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation-for-an-institution). A Chartered Party under rung 3 or above is also published as such for the term of the order.
 3. **Control levers:** Rungs 2, 4, and 5 put keys, funds, publication, and countersign power in independent hands. That is the part of the procedure that works without the Chartered Party's cooperation.
 4. **Relying bodies:** A body that routes dependents to, or relies on, a Chartered Party under rung 3 or above must not deepen that reliance and must support the handoff (**CI-15.210** (*Cross-institution coordination and escalation*)).
+
+<a id="123-recognition-defiance-and-costs"></a>
+
+#### 12.3 Recognition, Defiance, and Costs
+
+Cross-jurisdiction recognition, willful defiance, and receiver cost recovery follow these rules:
+
 5. **Recognition:** Verified orders stay actionable wherever applicable law permits recognition, cooperation, or fallback review ([Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity)). Where law does not, the order binds as a constitutional consequence and the adopter's own enforcement carries it.
-6. **Defiance:** Willful defiance by those with authority to decide of a final order, which a good-faith contest and a protected refusal are not, including re-expansion without the re-expansion finding in [§7 Contraction Order](#7-contraction-order), is a new verified fact. It supports a higher rung for the Chartered Party. For the sentients who carried it out, it supports review under **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) and the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks), and the forum may refer it under **CF-15.435** (*Independent investigative service and prosecution interface*). Defiance that makes a remedy or process unusable in practice is assessed under **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) criteria 4 and 6 (*Causally significant conduct* and *Operative nullification*); this item adds no criterion.
+6. **Defiance:**
+   - Willful defiance by those with authority to decide of a final order, which a good-faith contest and a protected refusal are not, including re-expansion without the re-expansion finding in [§7 Contraction Order](#7-contraction-order), is a new verified fact. It supports a higher rung for the Chartered Party.
+   - For the sentients who carried it out, it supports review under **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) and the Institutional Authority Standing Lock under [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks), and the forum may refer it under **CF-15.435** (*Independent investigative service and prosecution interface*).
+   - Defiance that makes a remedy or process unusable in practice is assessed under **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) criteria 4 and 6 (*Causally significant conduct* and *Operative nullification*); this item adds no criterion.
 7. **Money:** The costs of the steward, receiver, liquidator, and verifying authority are met in this order, so that a receiver is not left unpaid:
    - the Chartered Party's own assets, after remedy to those harmed and wages owed to workers and ahead of every later step in the order of payment ([§9 Dissolution](#9-dissolution) item 4);
    - the sentients found responsible, through the malus and clawback routes in **CI-4.215 §4** (*Local Alignment Duties*), so far as the findings support it, after an individualized finding on the standard of **Article XXIX-B** (*Restriction Floors*) with notice and a hearing; and

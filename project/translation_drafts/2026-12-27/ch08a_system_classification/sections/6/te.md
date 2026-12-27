@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: cd5004d6eeced6eb0529e0d9eab0dc032b31411090b71645e3626f161081f0e9 -->
 <!-- source-title: 6. Dependency Types (Dep-A–P) -->
 <!-- source-anchor: #6-dependency-types-dep-ap -->

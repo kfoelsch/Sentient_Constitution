@@ -1,9 +1,7 @@
 # Chapter Thirteen final effect restoration and enforcement translation drafts
 
-Current coverage: **18 of 18 headings drafted** across 19 languages. All headings are drafted.
+15 headings match current text in all 19 languages. Citation-title updates were checked for §§5. Earlier drafts for chapter, 1, 2, 3.1, 3.3, 3.4, 4.1, 4.2, 4.3 retain their original pins for review.
 
-Source: `core_13.000_final_effect_restoration_enforcement.md`, SHA-256 `4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_13.000_final_effect_restoration_enforcement.md`, SHA-256 `ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267`. Drafts are unreviewed and unpublished. The current whole file has not been re-signed.
 
-No aligned historical Chapter Thirteen final effect restoration and enforcement translation was located. Drafts use the current source and prior terminology where applicable.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

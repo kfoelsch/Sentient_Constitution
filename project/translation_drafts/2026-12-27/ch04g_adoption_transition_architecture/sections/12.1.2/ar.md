@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: e86983893494d8e31fd2676f65f4649baa2062ff83d9e5f054563cdb41cfe127 -->
 <!-- source-title: 12.1.2 Contest, Staging, and Evidence -->
 <!-- source-anchor: #1212-contest-staging-and-evidence -->

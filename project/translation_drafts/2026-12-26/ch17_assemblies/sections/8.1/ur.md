@@ -1,5 +1,5 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: fc3cb19c0b20f3288554bab8c54ac9ad7fd55f9ecf8c7cf1cb0c9bfbbb643041 -->
 <!-- source-title: 8.1 Emergency Types and Their Powers -->
 <!-- source-anchor: #81-emergency-types-and-their-powers -->

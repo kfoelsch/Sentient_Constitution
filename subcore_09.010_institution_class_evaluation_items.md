@@ -124,7 +124,17 @@ Institution class is decided by the greatest material impact the Institution has
 
 *In plain terms: the full test for each of the eight things every Institution's certification looks at, and for systemic risk and data handling where they apply.*
 
+<a id="41-the-eight-core-items"></a>
+
+#### 4.1 The Eight Core Items
+
 Every certification pass evaluates these eight items, under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation). Each finding states its evidence and the Institutional Charter text or observed operation it rests on.
+
+<a id="411-institutional-charter-portfolio-authority-and-rewards"></a>
+
+##### 4.1.1 Institutional Charter, Portfolio, Authority, and Rewards
+
+The first four items test the Institutional Charter, System portfolio, authority chain, and reward structure:
 
 1. **Institutional Charter against practice:**
    - The Institutional Charter is tested against observed operation, using the review list in [Chapter Five §9 Amendment and Review](core_05.000_charters.md#9-amendment-review-and-scope-misalignment).
@@ -144,6 +154,13 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
    - A reward structure that pays for misalignment, or for hiding it, is a finding even where every System is individually certified.
    - The [Subcore 8-B §4.3 Time-Consistency Constraint](subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint) applies. Near-term metrics, local compliance, and short-horizon efficiency are not enough where foreseeable medium- or long-horizon damage to Safety, Truth, or wellbeing remains unaddressed, and a reward structure that pays for short-horizon results at that cost is a finding.
    - The institutional duties on incentive integrity stay with **CI-4.215** (*Resource stewardship and incentive integrity*) and are cited, not restated.
+
+<a id="412-role-map-and-system-currency"></a>
+
+##### 4.1.2 Role Map and System Currency
+
+Items 5 and 6 test seat custody and the currency of cited System certifications:
+
 5. **Role Map and custody:**
    - The [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) names offices that exist, are filled or substituted as it says, and are [independent](definitions/governance_architecture.md#independence) of the Institution for any Institutional Certification Record in which the Institution is the subject.
    - The independent route can be used in fact.
@@ -151,6 +168,13 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
 6. **Currency of each cited System certification:**
    - For each System the Institution runs, the evaluation checks that a System Certification Record is in force or inside its Adoption Transition window, and that the Institution has done what that System Certification Record's certification conditions require of the Institution.
    - An expired, withdrawn, failed, or missing certification with no recorded reason is a finding that [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications) then carries to the Institution.
+
+<a id="413-office-holder-standing-and-authenticity"></a>
+
+##### 4.1.3 Office-Holder Standing and Authenticity
+
+Item 7 tests the formation check statement and staff safeguards against observed operation:
+
 7. **Office-holder standing and authenticity:**
    - **The test:**
      - The formation check statement published under [Chapter Five §7 Formation Check: Office-Holder Standing and Authenticity](core_05.000_charters.md#7-formation-check-office-holder-standing-and-authenticity) is tested against observed operation and is not taken on attestation.
@@ -173,6 +197,13 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
    - **Limits:**
      - The formation check is not a test of belief, although a verified statement that others deserve harm or discriminatory treatment is conduct and counts against the holder, as [Chapter Two §7.5 Expression and the Harm Line](core_02.000_values_principles.md#75-expression-and-the-harm-line) sets out.
      - Items 3, 4, and 5 are read with this one, and a fact found under one of them is not found again under another.
+
+<a id="414-the-institutions-own-institutional-duties"></a>
+
+##### 4.1.4 The Institution's Own Institutional Duties
+
+Item 8 tests adopted institutional duties, non-System process monitoring, audit feeds, and steward duties:
+
 8. **The Institution's own institutional duties:**
    - **What is tested,** against observed operation and not on attestation:
      - **Duties from institutional text:** the institutional duties that adopted institutional text places on the Institution. It must:
@@ -189,7 +220,11 @@ Every certification pass evaluates these eight items, under [Subcore 9-B §4 Who
      - A route that exists only on paper, one that cannot be reached, and one that is not answered in time are each a finding.
    - The duties stay with those texts and are cited, not restated. A fact found under items 3 to 5 is not found again under this one.
 
-**Two more parts of Subcore 8-B §4 Whole-System Certification Evaluation.** [Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) also asks two things of a System that apply to an Institution's own conduct. They are part of the Institution's evaluation, each only where its own trigger is met:
+<a id="42-systemic-risk-and-data-handling"></a>
+
+#### 4.2 Systemic Risk and Data Handling
+
+[Subcore 8-B §4 Whole-System Certification Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation) also asks two things of a System that apply to an Institution's own conduct. They are part of the Institution's evaluation, each only where its own trigger is met:
 
 - **Systemic scope and risk factors:**
   - **Applies when:** the Institution's own conduct puts systemic Risk in scope under the factors of [Subcore 8-B §4.2 Systemic Scope and Risk Factors](subcore_08.020_system_alignment_certification_evaluation.md#42-systemic-scope-and-risk-factors): harms at the largest scales, how effects spread and build up (including what fails downstream when the Institution's own service fails), and how the Institution's activity could be misused or mis-scoped.
@@ -216,45 +251,68 @@ The rule in [Subcore 9-B §5 Evaluations Where Implicated](subcore_09.020_instit
 
 *In plain terms: for each protection, what the Institution must be doing for the evaluation to run, and which evaluation then applies.*
 
-Each evaluation below runs on the Institution's own conduct only where its trigger is met, under [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations):
+Each evaluation below runs on the Institution's own conduct only where its trigger is met, under [Subcore 9-B §6 Rights-Floor and Domain Evaluations](subcore_09.020_institutional_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations).
 
-- **Environment and durable products:**
-  - **Article I-B** (*Ecological Footprint and Transparency*):
-    - **Applies when:** the Institution carries material attributable environmental burdens.
-    - **Evaluated under:** [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation).
-  - **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**:
-    - **Applies when:** the Institution designs, makes, sells, updates, licenses, services, or runs the services behind durable or network-dependent products that sentients own or rely on, or ends those services.
-    - **Evaluated under:** [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation).
-- **Survival, safety, and education:**
-  - **Article III-A** (*Survival*):
-    - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to survival essentials.
-    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
-  - **Article III-F** (*Safe Products and Health Information*):
-    - **Applies when:** the Institution supplies, lists, recommends, or advises on products or services that can affect body, health, or safety, or carries the information about them.
-    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
-  - **Article IV** (*Right to Sentient-Centered Education*):
-    - **Applies when:** the Institution ranks, assesses, recommends, places, or credential-gates sentients in educational or training contexts, or gates retraining and lifelong-learning pathways.
-    - **Evaluated under:** [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation).
-  - **Article IV-A** (*Equal Educational Access*):
-    - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to education.
-    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation) and [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation) where their triggers apply.
-- **Resources, fairness, and access:**
-  - **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), including **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*):
-    - **Applies when:** the Institution allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies on which other systems or sentients rely.
-    - **Evaluated under:** [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation).
-  - **Article VI-C** (*Nondiscrimination*):
-    - **Applies when:** the Institution classifies, ranks, prices, gates, excludes, or allocates burdens and benefits among sentients.
-    - **Evaluated under:** [Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation).
-  - **Article VI-D** (*Accessibility*):
-    - **Applies when:** the Institution gates substantive participation in constitutionally relevant domains.
-    - **Evaluated under:** [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation).
-- **Reliability:**
-  - **Article XVII** (*Right to Reliable and Trustworthy Systems*):
-    - **Applies when:** the Institution shapes sentient reliance on represented behavior, limits, risks, challenge paths, or remediation.
-    - **Evaluated under:** [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation).
-  - **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Safe Conditions**:
-    - **Applies when:** the Institution supplies or gates productive activity, or supplies, allocates, prices, hosts, or terminates access to Safe Conditions.
-    - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
+<a id="51-environment-and-durable-products"></a>
+
+#### 5.1 Environment and Durable Products
+
+Environmental burdens and durable or network-dependent products trigger the following evaluations:
+
+- **Article I-B** (*Ecological Footprint and Transparency*):
+  - **Applies when:** the Institution carries material attributable environmental burdens.
+  - **Evaluated under:** [Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#61-ecological-footprint-evaluation).
+- **Article II** (*Material Stewardship and Durable-Use Integrity*), **Articles II-A** to **II-F**:
+  - **Applies when:** the Institution designs, makes, sells, updates, licenses, services, or runs the services behind durable or network-dependent products that sentients own or rely on, or ends those services.
+  - **Evaluated under:** [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation).
+
+<a id="52-survival-safety-and-education"></a>
+
+#### 5.2 Survival, Safety, and Education
+
+Survival essentials, product safety, and education trigger the following evaluations:
+
+- **Article III-A** (*Survival*):
+  - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to survival essentials.
+  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation).
+- **Article III-F** (*Safe Products and Health Information*):
+  - **Applies when:** the Institution supplies, lists, recommends, or advises on products or services that can affect body, health, or safety, or carries the information about them.
+  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
+- **Article IV** (*Right to Sentient-Centered Education*):
+  - **Applies when:** the Institution ranks, assesses, recommends, places, or credential-gates sentients in educational or training contexts, or gates retraining and lifelong-learning pathways.
+  - **Evaluated under:** [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation).
+- **Article IV-A** (*Equal Educational Access*):
+  - **Applies when:** the Institution supplies, allocates, prices, hosts, or terminates access to education.
+  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.2 Educational Capability and Learning-System Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#62-educational-capability-and-learning-system-integrity-evaluation) and [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation) where their triggers apply.
+
+<a id="53-resources-fairness-and-access"></a>
+
+#### 5.3 Resources, Fairness, and Access
+
+Shared-infrastructure allocation, nondiscrimination, and accessibility trigger the following evaluations:
+
+- **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*), including **Article V-A** (*Dependency Mapping and Resource-Flow Transparency*) and **Article V-B** (*Cross-System Fairness and Sustainability*):
+  - **Applies when:** the Institution allocates, routes, funds, or extracts from shared infrastructure or foundational dependencies on which other systems or sentients rely.
+  - **Evaluated under:** [Subcore 8-B §6.3 Proportionate Cross-System Support Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#63-proportionate-cross-system-support-evaluation).
+- **Article VI-C** (*Nondiscrimination*):
+  - **Applies when:** the Institution classifies, ranks, prices, gates, excludes, or allocates burdens and benefits among sentients.
+  - **Evaluated under:** [Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#64-nondiscrimination-evaluation).
+- **Article VI-D** (*Accessibility*):
+  - **Applies when:** the Institution gates substantive participation in constitutionally relevant domains.
+  - **Evaluated under:** [Subcore 8-B §6.5 Accessibility Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#65-accessibility-evaluation).
+
+<a id="54-reliability"></a>
+
+#### 5.4 Reliability
+
+Reliance integrity and Safe Conditions trigger the following evaluations:
+
+- **Article XVII** (*Right to Reliable and Trustworthy Systems*):
+  - **Applies when:** the Institution shapes sentient reliance on represented behavior, limits, risks, challenge paths, or remediation.
+  - **Evaluated under:** [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation).
+- **Article XVII-A** (*Reliability and Trustworthiness Baseline*) and **Safe Conditions**:
+  - **Applies when:** the Institution supplies or gates productive activity, or supplies, allocates, prices, hosts, or terminates access to Safe Conditions.
+  - **Evaluated under:** [Subcore 9-B §3 Institution Class Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#3-institution-class-evaluation) and [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation), and under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) where its trigger applies.
 
 <a id="6-classification-as-steward"></a>
 ### 6. Classification as Steward
@@ -391,22 +449,46 @@ Adopters and governed institutions should keep a published crosswalk that places
 <a id="92-entries-to-publish"></a>
 #### 9.2 Entries to Publish
 
-At minimum, publish entries for:
-- **Land, resources, and building:**
-  - **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
-  - **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
-  - **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
-- **Energy, transport, and industry:**
-  - **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
-  - **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
-  - **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
-- **Health, information, and money:**
-  - **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
-  - **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
-  - **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
-- **Learning and services:**
-  - **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
-  - **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
+At minimum, the adopter must publish domain entries across the four groups below.
+
+<a id="921-land-resources-and-building"></a>
+
+##### 9.2.1 Land, Resources, and Building
+
+Publish entries for these land, extraction, and construction domains:
+
+- **Agriculture and food** — growing, livestock, fisheries, processing, seeds, fertilizers, pesticides, irrigation, storage, and distribution
+- **Mining and extraction** — mining, quarrying, drilling, tailings, waste handling, refining interfaces, and site restoration
+- **Built environment** — architecture, construction, structural engineering, building operations, urban systems, building-code integrity, fire safety, and accessibility
+
+<a id="922-energy-transport-and-industry"></a>
+
+##### 9.2.2 Energy, Transport, and Industry
+
+Publish entries for these utility, logistics, and industrial domains:
+
+- **Energy and utilities** — electricity, fuels, heat, grids, water delivery, wastewater, and comparable utilities
+- **Transportation and logistics** — roads, rail, shipping, aviation, ports, warehouses, dispatch, and freight coordination
+- **Manufacturing and industry** — production, fabrication, assembly, process safety, and industrial control
+
+<a id="923-health-information-and-money"></a>
+
+##### 9.2.3 Health, Information, and Money
+
+Publish entries for these health, communications, and financial domains:
+
+- **Medicine and public health** — clinical care, laboratories, trials, drugs, devices, epidemiology, and public-health administration
+- **Information, computation, and communications** — software, AI, networks, platforms, telecom, info-sphere infrastructure, media distribution, and coordination infrastructure
+- **Finance and insurance** — banking, payments, clearing, credit, underwriting, risk transfer, market infrastructure, and contingent-claim / event-contract markets
+
+<a id="924-learning-and-services"></a>
+
+##### 9.2.4 Learning and Services
+
+Publish entries for these education and personal-service domains:
+
+- **Education and knowledge** — schools, universities, credentialing, libraries, archives, textbooks, and research institutions
+- **Personal-service platforms and intermediaries** — systems that match, dispatch, schedule, settle payment for, or reputation-score in-person personal services, including high-vulnerability contexts
 
 Add more domains where local economies, ecosystems, or dependency make them constitutionally material. Do **not** use a domain label to under-classify a system whose real risk, impact, or dependency is higher than that domain’s usual pattern.
 

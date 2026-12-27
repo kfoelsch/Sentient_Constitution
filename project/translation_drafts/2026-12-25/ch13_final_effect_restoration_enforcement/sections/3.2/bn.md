@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
 <!-- canonical-section-sha256: ede7ee7df1f1a968b9a187f7fcb377d23de23bf3ecd67c99494cd9dba82a29a6 -->
 <!-- source-title: 3.2 Plain Statement of Effect and Burden -->
 <!-- source-anchor: #32-plain-statement-of-effect-and-burden -->

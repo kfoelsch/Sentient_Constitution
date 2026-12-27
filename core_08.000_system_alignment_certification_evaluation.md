@@ -80,6 +80,6 @@ Certification findings and system operation may supply facts to Standing Records
 
 ---
 
-**Previous file:** [subcore_07.380_public_archives_office.md](subcore_07.380_public_archives_office.md)
+**Previous file:** [subcore_07.390_public_essentials_supply_office.md](subcore_07.390_public_essentials_supply_office.md)
 
 **Next file:** [subcore_08.010_system_classification.md](subcore_08.010_system_classification.md)

@@ -348,7 +348,11 @@ Besides these routes, Class A takes in the following:
 
 Class B systems are typically infrastructure, control or routing, or access-gateway layers that others depend on across a society, a nation, or several domains. They may gate access to critical infrastructure or essential services, but do not independently determine whether survival-critical resources are available. Their failures may cascade and still be contained or recovered from within survival-relevant timeframes, though unmitigated or combined failures may escalate toward survival-critical impact. A system can also be Class B by its risk alone, even if no one depends on it.
 
-**Class B — threshold** (at least Class B by any one route)
+<a id="521-class-b-threshold"></a>
+##### 5.2.1 Class B Threshold
+
+A system reaches at least Class B by any one of the following three routes:
+
 - **Risk route:** the yearly LEQU at risk reaches the Class B band of the [§4.1 Risk Line](#41-risk-line)
 - **Existential-risk route:** the system materially contributes to **credible** [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk), however unlikely the outcome is (for environmental stress, see [§4.1 Risk Line](#41-risk-line)). It stays in Class B, and out of Class A, only while all of these hold for every such causal pathway:
   - **Another failure is needed:** the outcome also requires at least one failure that is independent of the system and would not follow from the system's own failure
@@ -361,7 +365,10 @@ Class B systems are typically infrastructure, control or routing, or access-gate
   - Mitigable, bypassable, recoverable, or substitutable within survival-relevant timeframes under contingency, even at significant disruption, degradation, or cost
   - Dependents **cannot** maintain **core functionality** (even degraded) without it
 
-Typical patterns of Class B systems:
+<a id="522-typical-patterns"></a>
+##### 5.2.2 Typical Patterns
+
+Typical patterns of Class B systems cover their operational role and how failures propagate:
 
 - **Its role:**
   - enable, mediate, or support survival-critical or other infrastructure-level systems without constituting a time-critical path whose failure independently causes immediate loss of sentient life
@@ -370,7 +377,10 @@ Typical patterns of Class B systems:
   - failures **propagate indirectly** through dependency chains
   - dependents **cannot** maintain core functionality, even in degraded or less-efficient modes; this includes system-wide operational degradation across dependents that disrupts coordination, functionality, or reliability across multiple systems or domains
 
-**Not Class B when:**
+<a id="523-not-class-b-when"></a>
+##### 5.2.3 Not Class B When
+
+A system falls into Class C or Class A instead of Class B under these conditions:
 
 - the risk result is below Class B, dependents can continue in degraded/alternative configurations, and the system does not materially contribute to credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) → **C**
 - survival-critical path with no substitute, or credible [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) that meets the existential-risk route of [§5.1 Class A](#51-class-a-survival-critical-foundational-and-irreplaceable-systems) → **A**
@@ -422,7 +432,11 @@ How to apply each route:
 
 Class L systems typically provide modest local goods, building work, services, coordination, or participation. They may create meaningful but bounded obligations, but not irreversible external effects beyond local scope. Their failures cause disruption, inconvenience, or bounded harm within local boundaries.
 
-**Class L — threshold** (at least Class L by either route)
+<a id="541-class-l-threshold"></a>
+##### 5.4.1 Class L Threshold
+
+A system reaches at least Class L by either the risk route or the external-effects route:
+
 - **Risk route:** the yearly LEQU at risk reaches the Class L band of the [§4.1 Risk Line](#41-risk-line)
 - **External-effects route** (all must hold):
   - External effects extend beyond a single private unit (as [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#domain-specific-materiality-private-unit) defines it) and are material, meaning either:
@@ -431,7 +445,10 @@ Class L systems typically provide modest local goods, building work, services, c
   - Effects remain localized, bounded, non-systemic, and reasonably containable
   - No high-dependency reliance for large populations, critical functions, or foundational systems
 
-**Class L includes** systems that:
+<a id="542-what-class-l-includes"></a>
+##### 5.4.2 What Class L Includes
+
+Class L covers local, non-critical systems where participants retain real exit options:
 
 - **What it covers:**
   - **operate beyond** a single sentient, household, or tightly bounded private unit with multiple participants, and are not ordinary community activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)
@@ -439,16 +456,25 @@ Class L systems typically provide modest local goods, building work, services, c
 - **What it is not:**
   - are **not operational prerequisites** for critical infrastructure, essential services, large-scale coordination, or societal stability
   - involve participants who can **opt out, disengage, or transition** without disproportionate harm or loss
-- **Staying bounded:** effects count as bounded only if they pass both checks:
+
+<a id="543-staying-bounded-and-reclassification"></a>
+##### 5.4.3 Staying Bounded and Reclassification
+
+Class L status holds only while effects remain bounded in area, scale, and cumulative reliance:
+
+- **Staying bounded:** effects count as bounded only if they pass both tests:
   - **Now:** they reach a limited area and a limited number of sentients
   - **Over time:** they stay limited as they add up, and as more sentients come to depend on the system
 - **When it grows:**
   - **Evaluate it again:** when growth in its users, or in how much they rely on or need it, makes leaving **materially difficult**
   - **Reclassify it:** when it becomes large enough for its effects to be **cumulative or systemic**
 
-**Class L classification reminders:** **Local or regional scope alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance**, or material effects that reach many communities → evaluate as **Class C**.
+**Local or regional reach alone** does not govern classification. **Non-local coordination**, **cross-domain dependencies**, or **persistent population-wide reliance**, or material effects that reach many communities → evaluate as **Class C**.
 
-**Not Class L when:**
+<a id="544-not-class-l-when"></a>
+##### 5.4.4 Not Class L When
+
+A system moves to Class C or higher, or remains Class P, under these conditions:
 
 - it materially shapes coordination beyond a bounded replaceable context, its material effects reach many communities, or larger populations, organizations, or systems depend on it in a way that is broad, durable, and hard to replace → **C** or higher
 - it gates access to critical infrastructure, essential services, or foundational systems, or its failure or misuse could materially disrupt them → **C** or higher. Connecting to them or using them is not enough by itself
@@ -461,12 +487,19 @@ Class L systems typically provide modest local goods, building work, services, c
 
 Class P systems typically support personal use, experimentation, learning, creativity, or private coordination, with consequences borne mostly within the private unit.
 
-**Class P — retention** (all must hold)
+<a id="551-class-p-retention"></a>
+##### 5.5.1 Class P Retention
+
+A system stays in Class P only while both risk and external effects remain below Class L thresholds:
+
 - **Risk:** the yearly LEQU at risk stays below the Class L band of the [§4.1 Risk Line](#41-risk-line)
 - **External effects** (all must hold):
   - External effects are incidental or, where recurring, stay below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), and create no material expectations, coordination, or reliance beyond the private unit
   - Effects are substantially contained in a single sentient, household, or tightly bounded private unit, or the Operating Party is ordinary community activity that stays below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) (see [§5.6 Class P Ordinary Community Activity](#56-class-p-ordinary-community-activity))
   - No material externalization of harm, risk, dependency, or constitutional burden
+
+<a id="552-typical-patterns-and-containment"></a>
+##### 5.5.2 Typical Patterns and Containment
 
 Class P has two typical patterns, a private unit and ordinary community activity:
 
@@ -488,7 +521,10 @@ How far containment goes depends on the pattern:
 - **Private unit:** containment includes informational and behavioral dimensions, so that outputs, data, or effects do not indirectly propagate into broader systems
 - **Ordinary community activity:** activity below every line of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) is not held to that containment test
 
-**Not Class P when:**
+<a id="553-not-class-p-when"></a>
+##### 5.5.3 Not Class P When
+
+A system leaves Class P whenever risk, externalized harm, or domain-material activity crosses the Class L boundary:
 
 - the yearly LEQU at risk reaches the Class L band or higher → at least the system class of that band
 - material externalization of harm, risk, dependency, or constitutional burden, or cumulative effects that are no longer meaningfully private → at least **L**. This includes:
@@ -502,14 +538,17 @@ How far containment goes depends on the pattern:
 - recurring/structured engagement, shared expectations, or measurable shared-infrastructure impact beyond the private unit that is material in a domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) → at least **L** (without such a crossing these are indicators that prompt a domain check)
 - its own activity is material in any domain of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) beyond the private unit (for example, it takes [Materially Binding Acts](definitions/governance_architecture.md#defa-s33-materially-binding-act) that others must follow or may rely on as settled) → at least **L**
 
-**Reasons to check, not answers:** these signs call for a domain check under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). They move the system to Class L only if the domain check finds a line crossed:
+<a id="554-domain-review-indicators-and-what-does-not-end-class-p"></a>
+##### 5.5.4 Domain-Review Indicators and What Does Not End Class P
+
+These signs call for a domain check under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality). They move the system to Class L only if the domain check finds a line crossed:
 
 - several independent participants from beyond a private unit
 - recurring or structured interaction among participants
 - nonparticipants who rely on the system, coordinate around it, or share expectations about it
 - so many users, stakeholders, or integrations that the system is no longer meaningfully private, isolated, or a risk only to those who run it
 
-**What does not end Class P by itself:**
+The following do not end Class P by themselves:
 
 - **Sensitive information:** processing sensitive or high-value information, unless it brings material risk beyond the private unit, external impact, or external dependency.
 - **Private decisions:** a materially binding act taken wholly inside the private unit, such as a household assistant approving the household's own spending.
@@ -605,18 +644,28 @@ Classification reassessment under this section must be:
 
 *In plain terms: when something important about a system changes, look at its system class again. Do not wait for the next certification.*
 
-**System classification** must be **reassessed** whenever material changes alter risk, impact, or dependency. Reclassification must reflect the **highest applicable** classification under updated conditions, including the following:
+**System classification** must be **reassessed** whenever material changes alter risk, impact, or dependency. Reclassification must reflect the **highest applicable** classification under updated conditions, and a prior classification may **not** be retained where underlying conditions no longer support it.
 
-- **Keep it current:**
-  - **Do** **not** retain a prior classification where underlying conditions no longer support it
-- **Reassess for new risk:**
-  - **Reassess** where **adversarial** dynamics, misuse potential, or threat exposure changes materially
-  - **Reassess** where **resilience, redundancy, or fallback** is degraded or removed
-  - **Reassess** where **failure modes** (including delayed or cascading effects) are newly identified or materially revised
-- **Reassess for growth:**
-  - **Reassess** where **scale, reach, or adoption** materially increases
-  - **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
-  - **Reassess** where **new couplings, interactions, or aggregation** introduce emergent or cross-domain effects
+<a id="811-risk-and-resilience-triggers"></a>
+##### 8.1.1 Risk and Resilience Triggers
+
+Changes in threat exposure, fallback capacity, or failure modes require prompt reassessment:
+
+- **Reassess** where **adversarial** dynamics, misuse potential, or threat exposure changes materially
+- **Reassess** where **resilience, redundancy, or fallback** is degraded or removed
+- **Reassess** where **failure modes** (including delayed or cascading effects) are newly identified or materially revised
+
+<a id="812-growth-and-dependency-triggers"></a>
+##### 8.1.2 Growth and Dependency Triggers
+
+Expansion in scale, reliance, or cross-domain coupling also triggers reassessment:
+
+- **Reassess** where **scale, reach, or adoption** materially increases
+- **Reassess** where **dependency** strengthens, expands, or becomes less substitutable
+- **Reassess** where **new couplings, interactions, or aggregation** introduce emergent or cross-domain effects
+
+<a id="813-timing-and-non-compliance"></a>
+##### 8.1.3 Timing and Non-Compliance
 
 [CS-8.305 §7.5 Update the System Classification Record](corpus_systems/cs_08.305_system_classification_machinery.md#75-update-the-system-classification-record) sets the timing for acting on these triggers, including:
 

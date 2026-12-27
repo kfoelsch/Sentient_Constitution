@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: fdcc4f0c393b85e5198c3402a04ae6fdf17c5ecf5130f0df73b815d508a06e58 -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 907135c5c0a6a1762bd30dfd93671ea9d2b867d48adb4cf70c659c29a0c6ba6c -->
 <!-- source-title: 2. Why Amendment Procedure Exists -->
 <!-- source-anchor: #2-why-amendment-procedure-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - [เป้าหมายสองประการตามรัฐธรรมนูญ](core_00.000_preamble.md#two-constitutional-aims) ที่บทนี้รับใช้:
     - [ความรุ่งเรือง](core_00.000_preamble.md#flourishing) รัฐธรรมนูญพัฒนาเพื่อสิ่งมีความรู้สึกได้โดยไม่เสียความไว้วางใจ;
     - [ความต่อเนื่อง](core_00.000_preamble.md#continuity) วิธีเปลี่ยนแปลงที่เป็นธรรมรักษาข้อความให้ดำรงอยู่โดยไม่ทำลาย;
-- หลักในบทที่สอง:
+- หลักในบทที่สอง (*คุณค่าและหลักการ*):
   - [§5 ความจริง (ข้อจำกัดความสมบูรณ์ทางญาณวิทยา)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§16.7 หน้าที่เป็นตัวแทนผลประโยชน์ผู้มีส่วนได้เสีย](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
   - [§17.4 การชี้แจงเหตุผลอย่างต่อเนื่อง](core_02.050_governance_incentive_application.md#174-ongoing-justification);

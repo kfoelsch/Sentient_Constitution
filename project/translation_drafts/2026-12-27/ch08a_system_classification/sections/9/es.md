@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 154b5e62ea1693cc0b07fe40ac591cc648143a1195a5974853fad01617c25af6 -->
 <!-- source-title: 9. Light Classification Challenge Procedure -->
 <!-- source-anchor: #9-light-classification-challenge-procedure -->

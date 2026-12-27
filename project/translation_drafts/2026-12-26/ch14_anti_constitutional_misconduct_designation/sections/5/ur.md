@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">Definition:</span></strong> [ضرورت](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*سادہ الفاظ میں، جائزہ لینے والے پہلے باب دہم کا اثر کا درجہ قبول کرتے ہیں، پھر جو کچھ ہوا اس کی ایک مربوط تصویر بناتے ہیں، ایک واردات، ایک مسلسل مہم یا دوسرا متحد واقعہ۔ آئین مخالف تعین کے اطلاق کا فیصلہ کرنے کے لیے چھ جانچیں ہیں: ارادہ، ریکارڈ، پسپائی، عملی رکاوٹ، جبری قبضہ اور تلافی کو عملاً بے اثر کرنا۔ حقیقی مسودہ نویسی کی غلطی فوری درست ہونے پر بعض تبدیلی یا ریکارڈ کے معاملات میں تعین روک سکتی ہے مگر حقیقی تختہ الٹنے کے راستے کو معاف نہیں کرتی۔ صرف پسپائی یا عملی رکاوٹ کی جانچ پوری ہو تو دیانت دار ناکامی کافی نہیں۔ حیثیت کے ریکارڈ میں مقصد، علم، لاپرواہی یا ممکن ہونے پر اصلاح سے انکار بھی ظاہر ہونا چاہیے۔ اختلاف، احتجاج، صحافت اور مخبری آئین مخالف بدعملی نہیں۔ تعین میں ہیر پھیر کے لیے ایک منصوبہ تقسیم نہیں کیا جا سکتا۔*
+*سادہ الفاظ میں، جائزہ لینے والے پہلے باب دہم (حیثیت کی جانچ) کا اثر کا درجہ قبول کرتے ہیں، پھر جو کچھ ہوا اس کی ایک مربوط تصویر بناتے ہیں، ایک واردات، ایک مسلسل مہم یا دوسرا متحد واقعہ۔ آئین مخالف تعین کے اطلاق کا فیصلہ کرنے کے لیے چھ جانچیں ہیں: ارادہ، ریکارڈ، پسپائی، عملی رکاوٹ، جبری قبضہ اور تلافی کو عملاً بے اثر کرنا۔ حقیقی مسودہ نویسی کی غلطی فوری درست ہونے پر بعض تبدیلی یا ریکارڈ کے معاملات میں تعین روک سکتی ہے مگر حقیقی تختہ الٹنے کے راستے کو معاف نہیں کرتی۔ صرف پسپائی یا عملی رکاوٹ کی جانچ پوری ہو تو دیانت دار ناکامی کافی نہیں۔ حیثیت کے ریکارڈ میں مقصد، علم، لاپرواہی یا ممکن ہونے پر اصلاح سے انکار بھی ظاہر ہونا چاہیے۔ اختلاف، احتجاج، صحافت اور مخبری آئین مخالف بدعملی نہیں۔ تعین میں ہیر پھیر کے لیے ایک منصوبہ تقسیم نہیں کیا جا سکتا۔*

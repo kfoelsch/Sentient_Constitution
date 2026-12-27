@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: 34f75e913c47bf3a26f977fc82d4ab691fcb16f6fce1c74bc57aa3646b79b52d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
+<!-- canonical-section-sha256: f7bdb8266e54ad7dfacbdbce1e6a3e69eebc70c3e0045aa4ceb03747cf0bcbed -->
 <!-- source-title: 6. Executives -->
 <!-- source-anchor: #6-executives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@
 - **সভায় জবাবদিহি:** নির্বাহী সভার প্রশ্নের উত্তর দেন, তদন্তে উপস্থিত হন এবং বিধি ও বাজেট বাস্তবায়ন করেন।
 - **অপসারণ করতে পারে:** অনাস্থা ভোটে সভা নির্বাহীকে অপসারণ করতে পারে। ভোটে বিকল্পের নাম দেওয়া আবশ্যক নয়। সভা এক সপ্তাহের মধ্যে বিকল্প বেছে নেয় এবং ততদিন বিদায়ী নির্বাহী কেবল তত্ত্বাবধায়ক হিসেবে নিয়মিত কাজ করেন।
 - **মেয়াদ:** শুরুতে বা অনাস্থার পর বিকল্প হিসেবে নির্বাচিত হলে নির্বাচনের দিন থেকে সর্বোচ্চ 5 বছর নির্বাহী দায়িত্ব পালন করেন।
-- **পৃথক ভূমিকা:** নির্বাহী কাজ শুরু ও সম্পাদন করেন, আর নথিভুক্তি ও চ্যালেঞ্জ [ষষ্ঠ অধ্যায়](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) অনুসারে পৃথক ভূমিকায় থাকে।
+- **পৃথক ভূমিকা:** নির্বাহী কাজ শুরু ও সম্পাদন করেন, আর নথিভুক্তি ও চ্যালেঞ্জ [ষষ্ঠ অধ্যায় — কার্যগত স্বাধীনতা ও কর্তব্যের পৃথকীকরণ](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties) অনুসারে পৃথক ভূমিকায় থাকে।

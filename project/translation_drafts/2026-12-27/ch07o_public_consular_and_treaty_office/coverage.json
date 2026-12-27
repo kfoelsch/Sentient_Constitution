@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-27",
+  "source_file": "subcore_07.150_public_consular_and_treaty_office.md",
+  "source_file_sha256": "cf161459d6270a7dc1767baa259cbf082b9c60bfa890d953112dcc798facd866",
+  "comparison_source": {
+    "note": "Historical signed baseline eceb55d8e3 (move 1792) was checked. Only unchanged administrative body text with citation or layout remaps is included. The current whole file has not been re-signed."
+  },
+  "supported_locales": [
+    "ar",
+    "bn",
+    "es",
+    "fa",
+    "fr",
+    "hi",
+    "id",
+    "ja",
+    "ko",
+    "mr",
+    "pt",
+    "ru",
+    "ta",
+    "te",
+    "th",
+    "tr",
+    "ur",
+    "vi",
+    "zh"
+  ],
+  "sections": {
+    "2": {
+      "source_title": "2. Why the Public Consular and Treaty Office Exists",
+      "source_anchor": "2-why-the-public-consular-and-treaty-office-exists",
+      "source_section_sha256": "53cbb19b5764cae37a0f1e8502e833cfd5ec8083c65e2ad38f372c45e21580ab",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/es.md",
+          "draft_sha256": "28d4612ad7dea27a348b7e1ebfb303076dd0f14d58b8581b65f901b98d0c74f7"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/fr.md",
+          "draft_sha256": "4d5097ec550c90508be83d4b5e35827607a64185ac41de9032437dce7a6da29f"
+        },
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ar.md",
+          "draft_sha256": "75ddbb0dee3b04eb9aed651cea2836df3eaae3742c65c20285d8770bc2bf026d"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/bn.md",
+          "draft_sha256": "c37556c64dd2716fca25c1547d3721657ae694b07f735063bbe4d83828f005b7"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/fa.md",
+          "draft_sha256": "53a3235f7ebff6dbd6e7a288c8c83bafab4a19c3cb864479b368827eb1c42e23"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/hi.md",
+          "draft_sha256": "ac7d1f1c2dc75948973fa6182154017a9dc243f76359da2643dec89d952d7cf2"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/id.md",
+          "draft_sha256": "245a152912adb4af53c788b7673a17eb9855d21d7f9eeb35f9beeb9f016c7c32"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ja.md",
+          "draft_sha256": "078bcdf1ea31da36af6d60f29a7eefe17d637a692624df1ed082471daf6594db"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ko.md",
+          "draft_sha256": "2bf979befb40ccda3ba852c99f49764a2b3511af610792dcd8dbff7cac029e52"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/mr.md",
+          "draft_sha256": "e0710e5c77a8c8fae4567dd5995b38b004f17452ebd5ba44d2c9a34c196994bd"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/pt.md",
+          "draft_sha256": "c0c6eb90db8e804d928f5eb55642a1936cd7296e16509083b9efce441ff051bb"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ru.md",
+          "draft_sha256": "fd0fe14d45673b5afa949c130a8d15188145b88fc51b181bd0848d603a0ff545"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ta.md",
+          "draft_sha256": "5b7dc8542ec9f1717dcc0f91426f34bdbc1fdf98d38fe9656f8aceafd6567581"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/te.md",
+          "draft_sha256": "b2de7624625ab3942ae4dbb123c4cb66c76673133f3b1b0d75fba7af88761561"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/th.md",
+          "draft_sha256": "d5358d3b6fc878886a3ddd993f02beb240b07986450b0442b23a11c036520f8c"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/tr.md",
+          "draft_sha256": "d918e32add3e411547031c830e02418cc295c1c65f02d3e9ea3b16811aa198bd"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/ur.md",
+          "draft_sha256": "33224273dfacce8df3670f07aa21e75b98e97ab66d9d0086cc75aa22b1ad6476"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/vi.md",
+          "draft_sha256": "22bbe33cecee2339f623230606d4638287fae2f0e6026e0aea2b11426ae0a670"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/2/zh.md",
+          "draft_sha256": "ff23ecc73c8b566f3b19ae413af7255fa1fc09265a5636690a510be423bfff99"
+        }
+      }
+    }
+  }
+}

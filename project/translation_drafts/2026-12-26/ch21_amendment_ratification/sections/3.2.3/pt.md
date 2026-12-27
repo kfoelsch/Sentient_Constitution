@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: c80cf0b0a7db477d9136cbf5d20daeea3f5350580a875eb84dddc0f547f17c85 -->
 <!-- source-title: 3.2.3 Counting Sign-Off -->
 <!-- source-anchor: #323-counting-sign-off -->

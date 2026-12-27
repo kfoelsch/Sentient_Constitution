@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 5dae52339a41d3e50284440d8e807e3c6f837fe8f09694965674daae7e6c6b2d -->
 <!-- source-title: 11.2.1 What Is Measured -->
 <!-- source-anchor: #1121-what-is-measured -->

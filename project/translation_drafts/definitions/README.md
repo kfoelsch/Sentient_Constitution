@@ -22,6 +22,9 @@ candidates. The table is a saved snapshot. Run again after English edits.
 
 The migration hashes in `migration.json` come from 7b122f948. They establish
 when migrated entries changed in English. They do not establish fidelity.
+The snapshot lists unmapped migrated IDs and retired migration pins separately
+for manual reconciliation. Neither counts as coverage of a current English ID.
+Retired IDs with recorded drafts still require explicit reconciliation.
 Each hash covers the heading, its preceding anchors and text up to the next
 definition. The first entry includes the file introduction. Formatting and
 link edits can trigger a comparison. Historical searches use locale paths

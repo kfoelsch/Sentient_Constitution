@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: f77f325bce48a1820dc266b6b414dab1dcbfe60633b69c14f5ed962ddf6d6e00 -->
 <!-- source-title: 5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems -->
 <!-- source-anchor: #51-class-a-survival-critical-foundational-and-irreplaceable-systems -->

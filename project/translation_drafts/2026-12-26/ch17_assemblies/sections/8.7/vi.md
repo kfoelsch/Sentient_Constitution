@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 94275f2304f448f5f5bc435bcddfee057071f668dae4d4f19ea9614c9f067913 -->
 <!-- source-title: 8.7 What Is Never Allowed -->
 <!-- source-anchor: #87-what-is-never-allowed -->

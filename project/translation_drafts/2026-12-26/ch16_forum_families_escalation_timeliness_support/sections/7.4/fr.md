@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: da02787d4fd12f8ba8a2cef2fa7e24d80f26f3d238a25f6641f7b78ce9bfd97a -->
 <!-- source-title: 7.4 Emergency Panels -->
 <!-- source-anchor: #74-emergency-panels -->

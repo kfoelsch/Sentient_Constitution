@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: fdcc4f0c393b85e5198c3402a04ae6fdf17c5ecf5130f0df73b815d508a06e58 -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: 907135c5c0a6a1762bd30dfd93671ea9d2b867d48adb4cf70c659c29a0c6ba6c -->
 <!-- source-title: 2. Why Amendment Procedure Exists -->
 <!-- source-anchor: #2-why-amendment-procedure-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@ Une Constitution immuable échouera, et une Constitution modifiable en silence r
   - [Deux fins constitutionnelles](core_00.000_preamble.md#two-constitutional-aims) : les deux fins servies par ce chapitre :
     - [Épanouissement](core_00.000_preamble.md#flourishing) : la Constitution peut s’améliorer pour les êtres sensibles sans perdre leur confiance ;
     - [Continuité](core_00.000_preamble.md#continuity) : une voie équitable de changement maintient le texte vivant sans le briser ;
-- Principes du chapitre deux :
+- Principes du chapitre deux (*Valeurs et principes*) :
   - [§5 Vérité (contrainte d’intégrité épistémique)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint);
   - [§16.7 Devoir de représenter les intérêts des parties prenantes](core_02.040_stewardship_capacity_principles.md#167-duty-to-represent-stakeholder-interests);
   - [§17.4 Justification continue](core_02.050_governance_incentive_application.md#174-ongoing-justification);

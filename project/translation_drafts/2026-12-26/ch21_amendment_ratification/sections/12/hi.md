@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: 0fce36f6c1b832fe1f62f6b98a9e04640dddf9ab0f281c6d7a0afb537a442792 -->
 <!-- source-title: 12. Ratification and Adoption -->
 <!-- source-anchor: #12-ratification-and-adoption -->

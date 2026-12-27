@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 4e120e5edeb7b649670d5bc430d1f0e1dc62af8192c4016d0b348dcbf63a5bc7 -->
+<!-- source-file-sha256: c72e28d08c76ab2ac06a26964d49af16a720ac009cd5d56c9a17893cda26c5f2 -->
 <!-- canonical-section-sha256: 0a7f41238fedd7cf0db1190055ed79781506c125c54fab84db0b2c0d27262f20 -->
 <!-- source-title: 8.2 During Review -->
 <!-- source-anchor: #82-during-review -->

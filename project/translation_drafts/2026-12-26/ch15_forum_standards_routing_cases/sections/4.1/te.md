@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: c67ddd7e15fa37c8658282b5c25877337009e6735bb27b52b1d87f50eaf8bbd5 -->
+<!-- source-file-sha256: 3ca93385c98973ad0937b9f3687c546ba3b1fc7f99528dd5be9e2054ba65b239 -->
 <!-- canonical-section-sha256: 3d9323847c78b6c8bcccffded4d11b5b4930408983dd7d2f0c859621f415249a -->
 <!-- source-title: 4.1 Dispute Sequencing -->
 <!-- source-anchor: #41-dispute-sequencing -->

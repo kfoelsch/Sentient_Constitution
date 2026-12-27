@@ -1,5 +1,5 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
 <!-- canonical-section-sha256: fc3001c18953a8dd4e50bd2b4b47d9f74f65bccbda353c3450b962e501c64b33 -->
 <!-- source-title: 5.2 Remedy-System Durability -->
 <!-- source-anchor: #52-remedy-system-durability -->

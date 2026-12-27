@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 150169d4b6882a9b330da7e23ade886f11161ed5ef236edfe63278e9f5bedc72 -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: 37b1e94fccb70f0e6b2a65b6fa0165b7e7766b76fccf5d6a6e4017bfd7a7608c -->
 <!-- source-title: 7.2 Alignment When Used within External Legal Frameworks -->
 <!-- source-anchor: #72-alignment-when-used-within-external-legal-frameworks -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -24,7 +24,7 @@
 المواءمة مع إطار قانوني خارجي:
 
 - لا تحول استخدامه دليل تشغيل أو الاستشهاد به أو ممارسة «نتبعه» إلى اعتماد؛
-- لا تجيز إنقاص حدود عدم التراجع في **الفصل العشرين** أو حدود الحقوق في **الفصل الرابع** أو قيود السلامة والحقيقة في **الفصل الثاني** بالإشارة إلى معايير خارجية أضعف، وهو محظور أصلًا بموجب [§5.2 الحماية الخارجية الأشد](#52-stricter-external-protections) و[§5.3 الإفصاح عن التعارض وتخفيفه](#53-conflict-disclosure-and-mitigation)؛
+- لا تجيز إنقاص حدود عدم التراجع في **الفصل العشرين** (*عدم التراجع*) أو حدود الحقوق في **الفصل الرابع** (*الحقوق الأساسية*) أو قيود السلامة والحقيقة في **الفصل الثاني** (*القيم والمبادئ*) بالإشارة إلى معايير خارجية أضعف، وهو محظور أصلًا بموجب [§5.2 الحماية الخارجية الأشد](#52-stricter-external-protections) و[§5.3 الإفصاح عن التعارض وتخفيفه](#53-conflict-disclosure-and-mitigation)؛
 - لا تعفي من واجبات [§6.1 التعاون بحسن نية](#61-good-faith-cooperation) حيث تُدعى الولاية الخارجية المختصة قانونًا؛ و
 - لا تسمح باتخاذ تعارض مزعوم ذريعة للامتثال الانتقائي أو انتقاء المنتدى أو التهرب من واجبات الحدود الدنيا للحقوق.
 

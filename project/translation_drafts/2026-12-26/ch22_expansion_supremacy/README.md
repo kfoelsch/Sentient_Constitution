@@ -1,9 +1,7 @@
 # Chapter Twenty-Two expansion and supremacy translation drafts
 
-Current coverage: **15 of 15 headings drafted** across 19 languages. All headings are drafted.
+10 headings match current text in all 19 languages. Citation-title updates were checked for §§2, 5.2, 7.2. Earlier drafts for chapter, 1, 3, 5.1, 7 retain their original pins for review.
 
-Source: `core_22.000_expansion_supremacy.md`, SHA-256 `7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_22.000_expansion_supremacy.md`, SHA-256 `5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17`. Drafts are unreviewed and unpublished. The current whole file has not been re-signed.
 
-Drafts follow the current English source and its published structure.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 4a3e6f7c8aaa6fca7f25228f78a1c47eae1da4619e7437e114749a367da0d0ef -->
+<!-- source-file-sha256: ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267 -->
 <!-- canonical-section-sha256: 664965f3a1437cbd4f8531a0dda82eef5786f9ae0ddcb1e1d1988840f388bf80 -->
 <!-- source-title: 3. Final Standing Effect -->
 <!-- source-anchor: #3-final-standing-effect -->

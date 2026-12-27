@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 4a5a8f4cdca7c290ceaa0984c7619339f913358e4fc3cd106788dbf2290738a3 -->
 <!-- source-title: 8.2 Declaring and Confirming -->
 <!-- source-anchor: #82-declaring-and-confirming -->

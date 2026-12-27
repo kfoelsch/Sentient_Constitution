@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: 34f75e913c47bf3a26f977fc82d4ab691fcb16f6fce1c74bc57aa3646b79b52d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
+<!-- canonical-section-sha256: f7bdb8266e54ad7dfacbdbce1e6a3e69eebc70c3e0045aa4ceb03747cf0bcbed -->
 <!-- source-title: 6. Executives -->
 <!-- source-anchor: #6-executives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@
 - **รับผิดต่อสภา:** ฝ่ายบริหารตอบคำถาม เข้าร่วมการไต่สวน และปฏิบัติตามกฎและงบประมาณของสภา
 - **สภาถอดถอนได้:** สภาถอดถอนฝ่ายบริหารด้วยมติไม่ไว้วางใจได้ มติไม่จำเป็นต้องระบุผู้แทน สภาเลือกผู้แทนภายในหนึ่งสัปดาห์ ระหว่างนั้นฝ่ายบริหารที่ออกทำหน้าที่รักษาการเฉพาะงานประจำ
 - **วาระ:** ฝ่ายบริหารดำรงตำแหน่งได้ไม่เกิน 5 ปีนับแต่ได้รับเลือก ไม่ว่าจะเป็นการเลือกครั้งแรกหรือแทนหลังมติไม่ไว้วางใจ
-- **แยกหน้าที่:** ฝ่ายบริหารเริ่มและดำเนินการ การบันทึกและการคัดค้านอยู่ในหน้าที่แยกตาม [บทที่หก](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)
+- **แยกหน้าที่:** ฝ่ายบริหารเริ่มและดำเนินการ การบันทึกและการคัดค้านอยู่ในหน้าที่แยกตาม [บทที่หก — ความเป็นอิสระในการปฏิบัติหน้าที่และการแยกหน้าที่](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)

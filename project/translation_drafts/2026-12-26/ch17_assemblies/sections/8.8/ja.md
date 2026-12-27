@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: be45a3d24a7d78fc8c56d00c6646edc494c4a11d032adb9688e67489dfc7b694 -->
 <!-- source-title: 8.8 Ending, Challenge, and Afterward -->
 <!-- source-anchor: #88-ending-challenge-and-afterward -->

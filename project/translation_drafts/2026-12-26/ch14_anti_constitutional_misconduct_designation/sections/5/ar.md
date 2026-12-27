@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">التعريف:</span></strong> [الضرورة](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*بعبارة بسيطة، يقبل المقيمون أولاً خانة الأثر في الفصل العاشر، ثم يبنون صورة متماسكة واحدة لما حدث، كحلقة أو حملة مستمرة أو واقعة موحدة أخرى. يستخدمون ستة فحوص للقصد والسجلات والتراجع والعرقلة الفعلية والاستيلاء بالقوة والإبطال العملي للإنصاف لتقرير انطباق التوصيف. قد يمنع خطأ صياغة حقيقي يُصحح سريعاً التوصيف في بعض قضايا التغيير أو السجل، لكنه لا يعذر مسار انقلاب حقيقي. إذا تحقق فحص التراجع أو العرقلة الفعلية وحده، فلا يكفي الإخفاق الصادق، بل يجب أن يبين سجل المكانة أيضاً الغرض أو العلم أو التجاهل المتهور أو رفض التصحيح حين كان ممكناً. المعارضة والاحتجاج والصحافة والإبلاغ عن المخالفات ليست سوء سلوك مضاداً للدستور. ولا يجوز تجزئة مخطط واحد للتلاعب بالتوصيف.*
+*بعبارة بسيطة، يقبل المقيمون أولاً خانة الأثر في الفصل العاشر (تقييم الوضعية)، ثم يبنون صورة متماسكة واحدة لما حدث، كحلقة أو حملة مستمرة أو واقعة موحدة أخرى. يستخدمون ستة فحوص للقصد والسجلات والتراجع والعرقلة الفعلية والاستيلاء بالقوة والإبطال العملي للإنصاف لتقرير انطباق التوصيف. قد يمنع خطأ صياغة حقيقي يُصحح سريعاً التوصيف في بعض قضايا التغيير أو السجل، لكنه لا يعذر مسار انقلاب حقيقي. إذا تحقق فحص التراجع أو العرقلة الفعلية وحده، فلا يكفي الإخفاق الصادق، بل يجب أن يبين سجل المكانة أيضاً الغرض أو العلم أو التجاهل المتهور أو رفض التصحيح حين كان ممكناً. المعارضة والاحتجاج والصحافة والإبلاغ عن المخالفات ليست سوء سلوك مضاداً للدستور. ولا يجوز تجزئة مخطط واحد للتلاعب بالتوصيف.*

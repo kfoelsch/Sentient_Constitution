@@ -1,5 +1,5 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 3b83a9603ea1c99aa05c8d20fe3550ada060c89177b12f414bff7a939d5ed2e7 -->
 <!-- source-title: 8.2 Evaluation Depth for Each System Class -->
 <!-- source-anchor: #82-evaluation-depth-for-each-system-class -->

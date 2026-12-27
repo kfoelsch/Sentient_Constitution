@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 0f83e6d4dea998342f079d03e6746c41fdba0da0dc5cfec601bf9112d8c7d46b -->
 <!-- source-title: 8.4 Automatic Health Measures -->
 <!-- source-anchor: #84-automatic-health-measures -->

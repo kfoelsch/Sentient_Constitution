@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: c67ddd7e15fa37c8658282b5c25877337009e6735bb27b52b1d87f50eaf8bbd5 -->
+<!-- source-file-sha256: 3ca93385c98973ad0937b9f3687c546ba3b1fc7f99528dd5be9e2054ba65b239 -->
 <!-- canonical-section-sha256: 2450a832f02534834aa7754a53743945f2a70356008b436841ecefbf23c39478 -->
 <!-- source-title: 5.7 Keeping Forum Case Records -->
 <!-- source-anchor: #57-keeping-forum-case-records -->

@@ -1,0 +1,11 @@
+<!-- locale: bn -->
+<!-- source-file-sha256: 63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e -->
+<!-- canonical-section-sha256: 4255c8d3b335c02a612dd8e5045a6ba76f02e23adb48783ab04ef1db69d47a38 -->
+<!-- source-title: 4.3 What the Outlook Covers -->
+<!-- source-anchor: #43-what-the-outlook-covers -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="43-what-the-outlook-covers"></a>
+#### 4.3 দূরদৃষ্টির আওতা
+
+এই দিগন্তগুলো জুড়ে প্রতিটি দূরদৃষ্টি জনসংখ্যা ও অর্থনীতি, প্রকৃতি ও গুরুত্বপূর্ণ ব্যবস্থা এবং দীর্ঘমেয়াদি দায় ও সুযোগকে অন্তর্ভুক্ত করে।

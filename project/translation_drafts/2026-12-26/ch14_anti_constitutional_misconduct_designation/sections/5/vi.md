@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">Định nghĩa:</span></strong> [Tính cần thiết](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*Nói đơn giản, người đánh giá trước hết chấp nhận vị trí tác động của Chương Mười, rồi dựng bức tranh nhất quán về điều xảy ra, dù là một vụ, một chiến dịch kéo dài hay sự việc thống nhất khác. Họ dùng sáu kiểm tra — ý định, hồ sơ, thoái lui, ngăn chặn thực tế, chiếm đoạt bằng vũ lực và vô hiệu hóa khắc phục trên thực tế — để quyết định việc xác định có áp dụng không. Lỗi soạn thảo thật sự được sửa kịp thời có thể ngăn xác định trong một số trường hợp thay đổi hoặc hồ sơ, nhưng không bào chữa cho lộ trình đảo chính thật sự. Khi chỉ đạt tiêu chí thoái lui hoặc ngăn chặn thực tế, thất bại trung thực chưa đủ. Hồ sơ Địa vị còn phải cho thấy mục đích, sự biết rõ, coi thường rủi ro một cách liều lĩnh hoặc từ chối sửa khi có thể. Bất đồng, biểu tình, báo chí và tố giác không phải hành vi sai trái phản hiến pháp. Không được chia một kế hoạch để thao túng việc xác định.*
+*Nói đơn giản, người đánh giá trước hết chấp nhận vị trí tác động của Chương Mười (đánh giá địa vị), rồi dựng bức tranh nhất quán về điều xảy ra, dù là một vụ, một chiến dịch kéo dài hay sự việc thống nhất khác. Họ dùng sáu kiểm tra — ý định, hồ sơ, thoái lui, ngăn chặn thực tế, chiếm đoạt bằng vũ lực và vô hiệu hóa khắc phục trên thực tế — để quyết định việc xác định có áp dụng không. Lỗi soạn thảo thật sự được sửa kịp thời có thể ngăn xác định trong một số trường hợp thay đổi hoặc hồ sơ, nhưng không bào chữa cho lộ trình đảo chính thật sự. Khi chỉ đạt tiêu chí thoái lui hoặc ngăn chặn thực tế, thất bại trung thực chưa đủ. Hồ sơ Địa vị còn phải cho thấy mục đích, sự biết rõ, coi thường rủi ro một cách liều lĩnh hoặc từ chối sửa khi có thể. Bất đồng, biểu tình, báo chí và tố giác không phải hành vi sai trái phản hiến pháp. Không được chia một kế hoạch để thao túng việc xác định.*

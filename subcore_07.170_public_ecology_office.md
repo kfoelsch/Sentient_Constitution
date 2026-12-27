@@ -179,9 +179,10 @@ Beyond that steady ecological baseline, how fast the office launches large-scale
 - **Shared verified slack triggers:** the throttle uses the same verified economic-slack indicators (unemployment and underemployment, real median-income gap, and output gap) as [Subcore 7-P §5.2 Graduated Countercyclical Throttle](subcore_07.160_public_infrastructure_office.md#52-graduated-countercyclical-throttle):
   - [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office): published by the Public Information Office;
   - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office): verified by the Public Audit Office; and
-  - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
-- **Boom restraint and downturn surge:** when labor markets are tight, the office focuses on the steady ecological baseline floor and banks surplus inflows into its reserve; as verified slack widens, it automatically releases shelf projects and ramps up rapid-training conservation work, weighting releases toward regions with deeper verified slack.
-- **No mid-project abandonment:** an economic recovery never cuts off an active restoration site or its locked-in multi-year upkeep; the throttle governs the rate of *new* surge launches.
+  - read together with the median-sentient recession test of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) and the National Economic Gauge of [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges). New restoration launches are adjustable spending that follows the gauge, and the steady ecological baseline floor is not.
+- **Boom restraint and downturn surge:** as slack closes, and in full at the boom mark of the National Economic Gauge, the office focuses on the steady ecological baseline floor and banks surplus inflows into its reserve; as verified slack widens, it automatically releases shelf projects and ramps up rapid-training conservation work, weighting releases toward regions whose [Regional Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) is lower.
+- **Balance between regions:** over each funding cycle, releases across regions follow [Subcore 17-B §7 Balancing Spending Between Regions](subcore_17.020_public_spending.md#7-balancing-spending-between-regions).
+- **No mid-project abandonment:** an economic recovery never cuts off an active restoration site or its locked-in multi-year upkeep; the throttle governs the rate of *new* surge launches, and the pace of active sites only where [Subcore 17-B §6 How Spending Moves](subcore_17.020_public_spending.md#6-how-spending-moves) allows.
 
 <a id="53-countercyclical-ecology-reserve-and-harm-tax-link"></a>
 #### 5.3 Countercyclical Ecology Reserve and Harm-Tax Link
@@ -190,7 +191,9 @@ The office holds a dedicated **Countercyclical Ecology Reserve**, kept separate 
 
 - **Pro-cyclical harm-tax feed:** assemblies fund the office through a published baseline formula plus a dedicated share of revenue from ecological harm taxes enacted under [Subcore 17-A §4.3 Taxes on Harm](subcore_17.010_taxation.md#43-taxes-on-harm) (after the low-income offset required by that subsection). Because harm-tax receipts naturally rise during booms, booms automatically fill the reserve.
 - **Unraidable in booms:** unspent inflows accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept into general spending.
-- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first. Only if the reserve is exhausted during a verified recession while the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) is active may pre-authorized borrowing proceed within the polity's debt ceiling, published with its purpose.
+- **Draw order:** during a verified slowdown or recession, the office draws on its reserve first.
+  - **Then the stabilization reserve:** next comes what the budget gives it under [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve).
+  - **Borrowing last:** only if both are exhausted during a verified recession while the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) is active may pre-authorized borrowing proceed within the polity's debt ceiling, published with its purpose.
 
 <a id="6-ecological-integrity-local-consultation-and-fair-work"></a>
 ### 6. Ecological Integrity, Local Consultation, and Fair Work

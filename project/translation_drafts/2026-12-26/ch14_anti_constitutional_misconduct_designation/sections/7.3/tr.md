@@ -1,5 +1,5 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
 <!-- canonical-section-sha256: 95a9f30925c36e56585af76ebdece2b87c4fd0e4f52809d725899a1fc8b19fc7 -->
 <!-- source-title: 7.3 Voluntary Public Accountability Expression (Anti-Constitutional) -->
 <!-- source-anchor: #73-voluntary-public-accountability-expression-anti-constitutional -->

@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: edf5691c8c60cadf245c3054ea30cebb6dddf9931cd4647d01b7f4c085f37d38 -->
 <!-- source-title: 8.3 Emergencies That Start Automatically -->
 <!-- source-anchor: #83-emergencies-that-start-automatically -->

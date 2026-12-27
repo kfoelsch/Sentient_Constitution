@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: 73f345b7ac02806c5852c341b20375ecdb1371f18e3622ea1754e66052e6ee5e -->
 <!-- source-title: 10. Members' Pay -->
 <!-- source-anchor: #10-members-pay -->

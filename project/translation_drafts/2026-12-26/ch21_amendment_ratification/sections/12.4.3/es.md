@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: ceec2e1b66404d95003dcfe5974dff2eaf4fcf55f5be24a9f489c84365573045 -->
 <!-- source-title: 12.4.3 Changes, Vacancies, and Review -->
 <!-- source-anchor: #1243-changes-vacancies-and-review -->

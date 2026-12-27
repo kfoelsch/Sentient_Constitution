@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17 -->
-<!-- canonical-section-sha256: bed979312d528d5ed1982e3ef94d89b5eb229406f2193f18ae2c738690c513a7 -->
+<!-- source-file-sha256: 9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21 -->
+<!-- canonical-section-sha256: 78e16b699f314a4f02416d9f3a66c98d597d52f05ee3387ba0e67e16b8bed716 -->
 <!-- source-title: 2. Why Incorporation Exists -->
 <!-- source-anchor: #2-why-incorporation-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - [헌법의 두 목적](core_00.000_preamble.md#two-constitutional-aims): 이 장이 기여하는 두 목적:
     - [번영](core_00.000_preamble.md#flourishing): 감각 존재는 자신에게 적용되는 보호를 안다;
     - [연속성](core_00.000_preamble.md#continuity): 명확한 채택 기록은 시간이 지나도 텍스트를 안정적으로 유지한다;
-- 제2장 원칙:
+- 제2장 (*가치와 원칙*) 원칙:
   - [제14.4절 헌법 의미 충돌 해결](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
   - [§14.4.3 편입 계층](core_02.030_constitutional_interpretation.md#1443-incorporation-layer);
   - [§15.4 행위 시 문서](core_02.040_stewardship_capacity_principles.md#154-document-at-action);

@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: b8c247fee368ff8ace8ed0e807392d05750ba3d43925ffc33d51a8e3330a860a -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: a926caebaacdedd9d2fd056bbc9347454ee6c64ee495e65190b8094586bc7d5c -->
 <!-- source-title: 5. Burden of Justification and Public Traceability -->
 <!-- source-anchor: #5-burden-of-justification-and-public-traceability -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,10 +19,10 @@
 
 *简言之，提案须说明谁受影响、可能出现什么问题，以及变更为何仍符合非倒退标准。含糊声称“必要”并不足够。对于任何重大修正，独立的公共政策办公室均须在决定前公开核查。*
 
-修正提案须提供可公开审计的论证，包括预期影响、受影响群体、可预见风险及与**第二十章**非倒退约束的相容性。缺乏依据的必要性或可行性主张并不足够。
+修正提案须提供可公开审计的论证，包括预期影响、受影响群体、可预见风险及与**第二十章** (*禁止倒退*)非倒退约束的相容性。缺乏依据的必要性或可行性主张并不足够。
 
 提案者的主张须经独立检验，不得径行采信。
 
 - **独立评估：**达到[子核心7-B第4.1节 重要性阈值](subcore_07.020_public_policy_office.md#41-the-materiality-threshold)重大性门槛或依子核心7-B第4.2节（*按请求评估*）要求评估的修正提案，须由**公共政策办公室**依[子核心7-B第4.6节 修正提案](subcore_07.020_public_policy_office.md#46-proposed-amendments)在采纳决定前评估。提案者的论证即为子核心7-B第6.2节（*发起方影响陈述*）所指的发起方影响陈述。
 - **公布记录的一部分：**评估、办公室对提案者论证的评级及采纳机构对每项重大结论的理由充分的回应，须与论证一同公布，并构成[第6节 程序检验2](#6-procedural-test-2--procedural-validity-and-proposal-publication-integrity)规定的公布记录。
-- **证据而非裁决：**评估为论证及其任何审查提供依据。评估不裁定修正案是否符合**第二十章**或本章的有效性要求。
+- **证据而非裁决：**评估为论证及其任何审查提供依据。评估不裁定修正案是否符合**第二十章** (*禁止倒退*)或本章的有效性要求。

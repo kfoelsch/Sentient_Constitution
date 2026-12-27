@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 6afafc8ea8d93ae39b6afcba920228a5664097c76cf404b5a6c6abdf000521f1 -->
 <!-- source-title: 11.2.3 How Results Are Judged and Published -->
 <!-- source-anchor: #1123-how-results-are-judged-and-published -->

@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
-<!-- canonical-section-sha256: c42a4f6887c3f92cfee3415c3954776a70d6dc152d78d039687c044feb90cb3a -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
+<!-- canonical-section-sha256: ed3f0c22b09a0537f15e5ee06c497bd6ce0e95ecc1ab4d1f1bc9cf52e807b5dd -->
 <!-- source-title: 5. Criteria Set (for Anti-Constitutional-Misconduct Designation) — Accountability at Constitutional Scale -->
 <!-- source-anchor: #5-criteria-set-for-anti-constitutional-misconduct-designation--accountability-at-constitutional-scale -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -36,4 +36,4 @@
 
 <strong><span style="color: #2563eb;">Definição:</span></strong> [Necessidade](definitions/harm_and_proportionality.md#defa-i6-necessity) · [O](definitions/harm_and_proportionality.md#defa-i6-necessity) · [M](definitions/harm_and_proportionality.md#necessity-a) · [A](definitions/harm_and_proportionality.md#necessity-a) · [C](definitions/harm_and_proportionality.md#necessity-c)
 
-*Em termos simples: os avaliadores aceitam primeiro a posição de impacto do Capítulo Dez e constroem uma imagem coerente do ocorrido, seja um episódio, uma campanha sustentada ou outro incidente unificado. Usam seis verificações — intenção, registros, retrocesso, bloqueio real, tomada pela força e anulação prática dos remédios — para decidir se cabe a designação. Um erro genuíno de redação corrigido prontamente pode impedir a designação em certos casos de mudança ou registro, sem desculpar uma via real de golpe. Se apenas o critério de retrocesso ou bloqueio real for satisfeito, a falha honesta não basta. O Registro de Situação também deve mostrar propósito, conhecimento, desconsideração temerária ou recusa de corrigir quando possível. Dissenso, protesto, jornalismo e denúncia não são conduta indevida anticonstitucional. Não se pode dividir um esquema para manipular a designação.*
+*Em termos simples: os avaliadores aceitam primeiro a posição de impacto do Capítulo Dez (avaliação do status) e constroem uma imagem coerente do ocorrido, seja um episódio, uma campanha sustentada ou outro incidente unificado. Usam seis verificações — intenção, registros, retrocesso, bloqueio real, tomada pela força e anulação prática dos remédios — para decidir se cabe a designação. Um erro genuíno de redação corrigido prontamente pode impedir a designação em certos casos de mudança ou registro, sem desculpar uma via real de golpe. Se apenas o critério de retrocesso ou bloqueio real for satisfeito, a falha honesta não basta. O Registro de Situação também deve mostrar propósito, conhecimento, desconsideração temerária ou recusa de corrigir quando possível. Dissenso, protesto, jornalismo e denúncia não são conduta indevida anticonstitucional. Não se pode dividir um esquema para manipular a designação.*

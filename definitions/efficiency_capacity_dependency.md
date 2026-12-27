@@ -18,6 +18,8 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 | Def.C-I17 | Funding Cycle |
 | Def.C-I33 | Portfolio |
 | Def.C-I44 | Capacity Threshold |
+| Def.C-I46 | National Economic Gauge |
+| Def.C-I47 | Regional Economic Gauge |
 | Def.C-S2 | Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty |
 | Def.C-S3 | Dependency and Cross-System Support |
 
@@ -153,6 +155,106 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **Primary failure:** an institution declared over capacity, or kept from being declared so, by a threshold that is unpublished, unverified, or changed for the occasion, so that surge funding or a handover starts, lasts, or is withheld on a claim rather than by rule.
 
 ---
+
+
+<a id="national-economic-gauge"></a>
+
+### Def.C-I46 National Economic Gauge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges).
+- Upstream: [Subcore 7-C §6.3 Recession Test](../subcore_07.030_public_stewardship_office.md#63-recession-test).
+- Cluster component: none. This entry stands alone in the Continuity band.
+- Read with:
+  - [Regional Economic Gauge](efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), and
+  - [Funding Cycle](efficiency_capacity_dependency.md#defc-i17-funding-cycle).
+
+</details>
+
+<br>
+
+*In plain terms: the **National Economic Gauge** shows how the whole economy is doing, on one scale with marks for recession, normal, and boom. It looks at how the typical sentient is faring, not only at how much is produced. Public spending, saving, and the debt brake follow it.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The one continuous, published measure of how far an adopter's whole economy is from its normal state, read each quarter on a scale set by the recession mark, the normal mark, and the boom mark. It covers the whole adopter, whether or not the adopter calls itself a nation.
+    - **Rule:** Use the certified and verified setting of this gauge wherever this Constitution asks whether the economy is in a recession or a boom, or how far it is from normal.
+    - **Not a defense:** Growing output does not show that the economy is above normal while work or median income is below it.
+  - **Out of scope:**
+    - the state of one region, which its [Regional Economic Gauge](efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) shows; and
+    - what a sentient is owed, which never depends on a gauge.
+  - **Depends on:** none.
+  - The rules for setting, reading, and following it are stated in [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges); this entry gives only the meaning of the term.
+<a id="national-economic-gauge-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. each quarterly reading follows the published formula and marks;
+    2. each reading is certified by one office and verified by another; and
+    3. the readings, looked at later, matched how the median sentient was in fact faring.
+<a id="national-economic-gauge-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a reading chosen or changed by an assembly or an executive;
+    - a reading above normal that rests on gains at the top alone; or
+    - use of an unverified reading to change spending, saving, or the debt brake.
+  - **Secondary failure:** a formula or a mark changed without notice, or a turn in the economy that the gauge shows only long after it began.
+
+---
+
+
+<a id="regional-economic-gauge"></a>
+
+### Def.C-I47 Regional Economic Gauge
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Subcore 17-B §5.4 What Follows a Regional Gauge](../subcore_17.020_public_spending.md#54-what-follows-a-regional-gauge).
+- Upstream: [Subcore 7-C §6.3 Recession Test](../subcore_07.030_public_stewardship_office.md#63-recession-test).
+- Cluster component: none. This entry stands alone in the Continuity band.
+- Read with:
+  - [National Economic Gauge](efficiency_capacity_dependency.md#defc-i46-national-economic-gauge), and
+  - [Subcore 17-B §7 Balancing Spending Between Regions](../subcore_17.020_public_spending.md#7-balancing-spending-between-regions).
+- Distinguish: a Regional Economic Gauge compares a region with that region's own normal state. It does not show whether the region is richer or poorer than others, which the regional formula measures.
+
+</details>
+
+<br>
+
+*In plain terms: one part of a country can be in a slump while the rest is doing well. A **Regional Economic Gauge** shows how one region is doing compared with its own normal, so that help goes where the slump is.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The same measure as the [National Economic Gauge](efficiency_capacity_dependency.md#defc-i46-national-economic-gauge), with the same formula and marks, read for one region against that region's own normal state.
+    - **Rule:** Keep one for each region, and use it to decide where adjustable spending goes and how the region times its own.
+    - **Not a defense:** A good national reading does not show that a region is doing well.
+  - **Out of scope:**
+    - the debt brake, which follows only the National Economic Gauge; and
+    - lasting differences in income between regions, which belong to the regional formula.
+  - **Depends on:** [National Economic Gauge](efficiency_capacity_dependency.md#defc-i46-national-economic-gauge).
+  - The rules for reading and following it are stated in [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges); this entry gives only the meaning of the term.
+<a id="regional-economic-gauge-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. every region has a gauge, alone or joined with neighbors where its figures are too few;
+    2. each one uses the national formula and marks, read against the region's own normal; and
+    3. more adjustable work reached the regions whose gauges were lowest.
+<a id="regional-economic-gauge-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a slump in one region hidden behind a good national reading;
+    - a region measured by a different formula, so that it looks better or worse than it is; or
+    - a region joined with others so that its slump does not show.
+  - **Secondary failure:** a region whose gauge rests on figures too few to be reliable, with no notice of that.
+
+---
+
 
 <a id="constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty"></a>
 

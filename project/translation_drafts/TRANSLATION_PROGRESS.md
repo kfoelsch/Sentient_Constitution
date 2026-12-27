@@ -40,11 +40,11 @@ Subcore 18-E trauma-informed participation, safe contact, and data protection is
 
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 
-Chapter Twenty-Three incorporation is fully drafted in [Chapter Twenty-Three incorporation](2026-12-26/ch23_incorporation/README.md). Drafts remain unreviewed and unpublished.
+Chapter Twenty-Three incorporation is partially drafted in [Chapter Twenty-Three incorporation](2026-12-26/ch23_incorporation/README.md). Drafts remain unreviewed and unpublished. 11 headings match current text. Earlier changed headings need review.
 
-Chapter Twenty-Two expansion and supremacy is fully drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished.
+Chapter Twenty-Two expansion and supremacy is partially drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished. 10 headings match current text. Earlier changed headings need review.
 
-Chapter Twenty-One amendment and ratification is fully drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). Drafts remain unreviewed and unpublished.
+Chapter Twenty-One amendment and ratification is partially drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). 26 headings match current text. Earlier changed headings need review.
 
 Chapter Twenty non-regression is fully drafted in [Chapter Twenty non-regression](2026-12-26/ch20_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
 
@@ -70,7 +70,7 @@ Chapter Eighteen assemblies is fully drafted in [Chapter Eighteen assemblies](20
 
 Subcore 18-A taxation is fully drafted in [Subcore 18-A taxation](2026-12-26/ch18a_taxation/README.md).
 
-Chapter Seventeen forum families, escalation, timely resolution, and support is fully drafted in [Chapter Seventeen forum families, escalation, timely resolution, and support](2026-12-26/ch17_forum_families_escalation_timeliness_support/README.md).
+Chapter Sixteen forum families, escalation, timely resolution, and support is partially drafted in [Chapter Sixteen forum families, escalation, timely resolution, and support](2026-12-26/ch16_forum_families_escalation_timeliness_support/README.md). 25 headings match current text. Earlier changed headings need review.
 
 Subcore 17-A shared technical standards is fully drafted in [Subcore 17-A shared technical standards](2026-12-26/ch17a_shared_technical_standards/README.md).
 
@@ -84,13 +84,13 @@ Subcore 16-B forum case seats and contest routing is fully drafted in [Subcore 1
 
 Subcore 16-A forum intake and default venue is fully drafted in [Subcore 16-A forum intake and default venue](2026-12-26/ch16a_forum_intake_default_venue/README.md).
 
-Chapter Sixteen forum standards, routing, and cases is fully drafted in [Chapter Sixteen forum standards, routing, and cases](2026-12-26/ch16_forum_standards_routing_cases/README.md).
+Chapter Fifteen forum standards, routing, and cases is partially drafted in [Chapter Fifteen forum standards, routing, and cases](2026-12-26/ch15_forum_standards_routing_cases/README.md). 23 headings match current text. Earlier changed headings need review.
 
-Chapter Fourteen anti-constitutional misconduct designation is fully drafted in [Chapter Fourteen anti-constitutional misconduct designation](2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md).
+Chapter Fourteen anti-constitutional misconduct designation is partially drafted in [Chapter Fourteen anti-constitutional misconduct designation](2026-12-26/ch14_anti_constitutional_misconduct_designation/README.md). 6 headings match current text. Earlier changed headings need review.
 
 Subcore 14-A misconduct pattern applications is fully drafted in [Subcore 14-A misconduct pattern applications](2026-12-26/ch14a_misconduct_pattern_applications/README.md).
 
-Chapter Thirteen final effect restoration and enforcement is fully drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md).
+Chapter Thirteen final effect restoration and enforcement is partially drafted in [Chapter Thirteen final effect restoration and enforcement](2026-12-25/ch13_final_effect_restoration_enforcement/README.md). 15 headings match current text. Earlier changed headings need review.
 
 Subcore 13-A cross-adopter checks and remedy durability is fully drafted in [Subcore 13-A cross-adopter checks and remedy durability](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/README.md).
 
@@ -683,12 +683,62 @@ all 19 locales as unreviewed drafts. The source slot is released. Remaining
 work includes alignment of the rest of Def.O1.8, the separate Auditability
 SPC changes from move 1881, terminology, links and fluent review.
 
-Subcore 8-A system classification is fully drafted in [Subcore 8-A system classification](2026-12-27/ch08a_system_classification/README.md). All 34 headings have unreviewed drafts in all 19 languages.
+Subcore 8-A system classification is partially drafted in [Subcore 8-A system classification](2026-12-27/ch08a_system_classification/README.md). 34 headings match the current source in unreviewed drafts in all 19 languages. Earlier parent drafts need review after section splits.
 
-Subcore 7-F public safety office is partially drafted in [Subcore 7-F public safety office](2026-12-27/ch07f_public_safety_office/README.md). The introduction and sections 2–3, 4, 4.1, 4.3.2, 4.4, 4.5, 4.6, 4.6.3, 6.1, 7, 7.1, 9, 9.1, 9.2, 9.3, 10, 11, 11.2 and 11.6 have unreviewed drafts in all 19 languages. Section 1 has a partial draft. Other headings remain pending.
+Subcore 7-F public safety office is partially drafted in [Subcore 7-F public safety office](2026-12-27/ch07f_public_safety_office/README.md). The introduction and sections 2–3, 4, 4.1, 4.3.2, 4.4, 4.5, 4.6, 4.6.3, 5.1, 6.1–6.3, 7, 7.1, 9, 9.1, 9.2, 9.3, 10, 11, 11.2 and 11.6 have unreviewed drafts in all 19 languages. Section 1 has a partial draft. Other headings remain pending.
 
-Subcore 4-G adoption transition architecture is fully drafted in [Subcore 4-G adoption transition architecture](2026-12-27/ch04g_adoption_transition_architecture/README.md). All 56 headings have unreviewed drafts in all 19 languages.
+Subcore 4-G adoption transition architecture is partially drafted in [Subcore 4-G adoption transition architecture](2026-12-27/ch04g_adoption_transition_architecture/README.md). 55 of 56 headings match current text in unreviewed drafts in all 19 languages. Section 12.2.2 retains an earlier draft pending renewed sign-off.
 
 Subcore 6-A seats and functional separation is partially drafted in [Subcore 6-A seats and functional separation](2026-12-27/ch06a_seats_and_functional_separation/README.md). Sections 3.1, 3.2, 3.4, 3.5, 4.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-A electoral office is partially drafted in [Subcore 7-A electoral office](2026-12-27/ch07a_electoral_office/README.md). Sections 4.3, 5.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 7-A electoral office is partially drafted in [Subcore 7-A electoral office](2026-12-27/ch07a_electoral_office/README.md). Sections 4, 4.1, 4.2, 4.3, 5, 5.1, 5.2, 5.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-C public stewardship office is partially drafted in [Subcore 7-C public stewardship office](2026-12-27/ch07c_public_stewardship_office/README.md). Sections 3, 4, 4.1, 4.2, 4.3, 4.3.1, 4.3.2, 4.3.3, 4.4, 5, 6, 6.1, 6.2, 6.3, 6.3.1, 6.3.2, 6.3.3, 6.3.4, 6.4, 7, 7.1, 7.2, 7.3, 7.3.1, 7.3.2, 7.3.3, 7.4, 7.5, 7.6, 8, 8.1, 8.2, 8.3, 8.4, 9, 9.1, 9.2, 9.2.1, 9.2.2, 9.2.3, 9.3, 9.4, 9.4.1, 9.4.2, 9.4.3, 9.4.4, 9.5, 10, 10.2, 10.3, 10.4, 10.5, 10.5.1, 10.5.2, 10.5.3, 10.6, 11, 12, 15 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-B public policy office is partially drafted in [Subcore 7-B public policy office](2026-12-27/ch07b_public_policy_office/README.md). Sections 2, 4, 4.1, 4.2, 4.3, 4.4, 4.4.1, 4.4.2, 4.4.3, 4.5, 4.5.1, 4.5.2, 4.5.3, 4.7, 4.7.1, 4.7.2, 4.7.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-D public information office is partially drafted in [Subcore 7-D public information office](2026-12-27/ch07d_public_information_office/README.md). Sections 2, 4, 4.1, 5, 5.1, 5.2, 5.2.1, 5.2.2, 5.2.3, 6, 7, 8 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-E public risk office is partially drafted in [Subcore 7-E public risk office](2026-12-27/ch07e_public_risk_office/README.md). Sections 3, 3.3, 4.4, 5, 5.1, 5.2, 5.3, 5.4, 6, 6.1, 6.2, 6.3, 7, 7.3, 8 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-G public audit office is partially drafted in [Subcore 7-G public audit office](2026-12-27/ch07g_public_audit_office/README.md). Sections 5, 6, 7 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-H public tax office is partially drafted in [Subcore 7-H public tax office](2026-12-27/ch07h_public_tax_office/README.md). Sections 7.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-N public compensation office is partially drafted in [Subcore 7-N public compensation office](2026-12-27/ch07n_public_compensation_office/README.md). Sections 5.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P public infrastructure office](2026-12-27/ch07p_public_infrastructure_office/README.md). Sections 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-Y public health office is partially drafted in [Subcore 7-Y public health office](2026-12-27/ch07y_public_health_office/README.md). Sections 3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Sections 6 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 2-A process monitoring and statistical process control is partially drafted in [Subcore 2-A process monitoring and statistical process control](2026-12-27/ch02a_process_monitoring_statistical_process_control/README.md). Sections 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 2-B root cause analysis and corrective action is partially drafted in [Subcore 2-B root cause analysis and corrective action](2026-12-27/ch02b_root_cause_analysis_and_corrective_action/README.md). Sections 1, 2, 5, 9, 10, 11 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 4-B data governance, Type O baseline, and sentient control is partially drafted in [Subcore 4-B data governance, Type O baseline, and sentient control](2026-12-27/ch04b_data_governance_and_control/README.md). Sections 1, 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 4-C open and audit-accessible data types is partially drafted in [Subcore 4-C open and audit-accessible data types](2026-12-27/ch04c_data_types_open_and_audit/README.md). Sections 1, 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 4-D restricted and non-accessible data types is partially drafted in [Subcore 4-D restricted and non-accessible data types](2026-12-27/ch04d_data_types_restricted_and_non_accessible/README.md). Sections 1, 2, 5, 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 4-E creative works and commercial grants is partially drafted in [Subcore 4-E creative works and commercial grants](2026-12-27/ch04e_data_types_creative_works_and_grants/README.md). Sections 1, 2, 5.3, 5.4, 8.4, 8.6 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 4-F integrity triggers and enforcement is partially drafted in [Subcore 4-F integrity triggers and enforcement](2026-12-27/ch04f_integrity_triggers_enforcement/README.md). Sections 3.4, 3.5, 6, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 8, 8.1, 8.2, 8.3, 8.4 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 3-A definition structure and component requirements is partially drafted in [Subcore 3-A definition structure and component requirements](2026-12-27/ch03a_definition_structure/README.md). Sections 4.1, 4.2, 4.4 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 3-B definition integrity, evasion, and non-compliance is partially drafted in [Subcore 3-B definition integrity, evasion, and non-compliance](2026-12-27/ch03b_definition_integrity/README.md). Sections 4.1.1, 4.2, 4.3, 4.4, 4.5, 5.5 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 4-A data types is partially drafted in [Subcore 4-A data types](2026-12-27/ch04a_data_types/README.md). Sections 3, 3.1, 3.2, 3.3, 4.1.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-O public consular and treaty office is partially drafted in [Subcore 7-O public consular and treaty office](2026-12-27/ch07o_public_consular_and_treaty_office/README.md). Sections 2 have unreviewed drafts in all 19 languages.
+
+Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Sections 2, 6 have unreviewed drafts in all 19 languages.
+
+Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assemblies](2026-12-26/ch17_assemblies/README.md). 18 headings match current text. Earlier changed headings need review.
+
+Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](definitions/agency_consent_and_anti_coercion/es.md) and [Stakeholder Status and Weight](definitions/stakeholder_status_and_weight/es.md). Compared the English entries with the signed baseline and corrected citation targets and numbering. Both drafts await independent review. Other languages remain pending.
+
+Subcore 17-B public spending and the economic cycle is partially drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). Sections 3.1, 3.2 and 4.2 have unreviewed drafts in all 19 languages.

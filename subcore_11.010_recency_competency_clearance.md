@@ -83,6 +83,10 @@ How fast contribution fades and how a bar is set decide who can reach a role. An
 
 *In plain terms: older contribution counts for less, halving every ten years, and stops counting toward clearance after fifty. The integration record shows how each weight was reached.*
 
+<a id="31-half-life-formula-and-weight-rules"></a>
+
+#### 3.1 Half-Life Formula and Weight Rules
+
 Unless a more role-specific published rule is stricter and constitutionally valid, current standing weight uses a 10-year half-life, calculated by whole days:
 
 `currentness weight = 2^(-days / 3652.5)`
@@ -107,10 +111,14 @@ The system applies the weight to each contribution separately. After 50 years, a
 
 When a contribution or its currentness inputs are contested, the system must still assemble and preserve the automatic calculation, route the contest for authorized review, and keep the result inspectable. Contest does not erase the historical contribution record.
 
+<a id="32-integration-record-display"></a>
+
+#### 3.2 Integration Record Display
+
 The automatically calculated integration record displays, for each contribution used as a currentness input:
 
 - **Source and age:**
-  - which contribution record and version;
+  - which contribution Standing Record and version;
   - the age or continuing-status basis used;
   - the resulting currentness weight;
 - **How it was produced:**
@@ -181,7 +189,11 @@ How hard the bar is must match:
 
 A bar or clearance process must not become arbitrary gatekeeping, opaque credentialism, reputation substitution, social-prestige screening, insider sponsorship, formal-channel monopoly, or exclusion by inaccessible specialization. Equivalent demonstrability standards apply to formal and informal experience.
 
-Every bar and clearance result must be designed so the integration record can identify:
+<a id="421-gated-pathway-bar-and-relevance"></a>
+
+##### 4.2.1 Gated Pathway, Bar, and Relevance
+
+Every bar and clearance result must be designed so the integration record can identify the gated pathway, bar, and role fit:
 
 - **The gated pathway and bar:**
   - the gated pathway and its sensitivity;
@@ -189,18 +201,23 @@ Every bar and clearance result must be designed so the integration record can id
   - skill and experience fit;
 - **Proportion and relevance:**
   - role proportionality;
-  - currentness;
-  - contribution-to-role relevance;
-- **Access and review:**
+  - currentness; and
+  - contribution-to-role relevance.
+
+<a id="422-access-review-and-challenging-trust-sensitivity"></a>
+
+##### 4.2.2 Access, Review, and Challenging Trust-Sensitivity
+
+The integration record must also identify access and review paths, and trust-sensitivity determinations remain contestable:
+
+- **Access and review on the integration record:**
   - inclusive access;
   - the review route; and
   - the reassessment trigger.
-
-The conclusion that a gated pathway is trust-sensitive is itself open to challenge:
-
-- The reason must be published with the bar, in terms of the gated pathway's reach, how much others rely on it, and the foreseeable risk ([§4.1 What a Bar Requires](#41-what-a-bar-requires)). The adopter must also publish the list of gated pathways it treats as trust-sensitive.
-- Any sentient the bar affects may challenge the conclusion that the gated pathway is trust-sensitive, and the bar itself, before an independent reviewer outside the body that set the bar. A conclusion that the published reason does not support is set aside, and the gated pathway is no longer trust-sensitive for the purposes of [Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default).
-- No one may require clearances from several gated pathways as a joint condition of one other role, access, or standing. Doing so assembles effects across gated pathways into a comparable artifact, which [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) bars.
+- **Challenging trust-sensitivity:**
+  - The reason must be published with the bar, in terms of the gated pathway's reach, how much others rely on it, and the foreseeable risk ([§4.1 What a Bar Requires](#41-what-a-bar-requires)). The adopter must also publish the list of gated pathways it treats as trust-sensitive.
+  - Any sentient the bar affects may challenge the conclusion that the gated pathway is trust-sensitive, and the bar itself, before an independent reviewer outside the body that set the bar. A conclusion that the published reason does not support is set aside, and the gated pathway is no longer trust-sensitive for the purposes of [Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default).
+  - No one may require clearances from several gated pathways as a joint condition of one other role, access, or standing. Doing so assembles effects across gated pathways into a comparable artifact, which [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) bars.
 
 <a id="43-continuity-retesting-and-capacity-change"></a>
 #### 4.3 Continuity, Retesting, and Capacity Change
@@ -243,45 +260,64 @@ The integration record must say, in plain view, for each clearance result:
 
 [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) states what a practice license and a practice clearance are, what they attach to, and the floor for when one may be required. This section sets out the full rules.
 
-**When it may be required:** A practice license or practice clearance may be required only where all of the following hold:
+<a id="451-risk-finding-and-practice-level"></a>
 
-- **Who finds the risk and who sets the practice level:**
-  - **Risk finding (Public Risk Office):**
-    - **What the finding rests on:**
-      - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) has published a risk finding for a named family of acts.
-      - The finding applies the shared measurement standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-15.440** (*Technical specialist forums and specialist chambers*).
-      - The finding states the office's confidence on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
-    - **What the finding says and does:**
-      - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it, and states how serious that harm is.
-      - The finding assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.
-      - The finding is an assessment: by itself it requires nothing and restricts no one.
-  - **Competence and practice level (technical forum):**
-    - A technical specialist forum under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) states the competence the acts require and names the practice level.
-    - It names a license only where the finding shows serious or irreversible bodily harm, such as in surgery or electrical work.
-    - It names a clearance where the finding shows harm that is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
-- **The tests and review:**
-  - **Avoidable Burden test (nothing lighter protects them):**
-    - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
-    - The body that adopts the requirement shows, on the Public Risk Office's finding, that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
-    - The test is applied to each listed act and each practice level.
-    - The lesser the harm in the finding, the more likely a lighter measure is enough.
-  - **Decided in the open:**
-    - The adopting document decides, by a published and contestable route, whether the Public Risk Office's finding is enough to require a license or clearance. It may require less than the finding supports, such as a clearance where a license would be allowed or fewer acts than the finding covers, and never more.
-    - The Public Risk Office makes the risk finding, and the technical forum sets the competence criteria and the practice level. Neither issues clearances, decides individual cases, or decides how much risk is tolerable.
-  - **Reviewed regularly:**
-    - **The review:**
-      - Each finding, and each requirement adopted on it, carries a published review date within the **practice review interval**: no more than three years after the finding for a license and no more than five years for a clearance. Implementation text may set shorter cycles, scaled to the harm.
-      - At each review the Public Risk Office renews, changes, or withdraws its finding, and the adopting body renews, lowers, or ends the requirement on it. A withdrawn finding ends the requirement.
-    - **Missed and changed reviews:**
-      - **Missed review:** a missed review never ends or lowers the requirement, and never renews it by default ([Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)):
-        - the requirement stays as it stands, and any sentient bound by it may challenge it meanwhile;
-        - the review moves at once down the office's handover line under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover), with no order needed;
-        - any affected sentient, including one who must hold the license or clearance, may point out the miss, and a dispute about the handover goes to a forum; and
-        - the miss is published, and where neglect or other misconduct is found, standing consequences follow for the office and its responsible role holders.
-      - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
-      - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
+##### 4.5.1 Risk Finding and Practice Level
 
-**How it is earned and used:**
+A practice license or practice clearance may be required only where both the Public Risk Office risk finding and the technical forum practice-level finding hold:
+
+- **Risk finding (Public Risk Office):**
+  - **What the finding rests on:**
+    - The [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) has published a risk finding for a named family of acts.
+    - The finding applies the shared measurement standards that [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) keep under **CF-15.440** (*Technical specialist forums and specialist chambers*).
+    - The finding states the office's confidence on the [Subcore 7-D §5 confidence ladder](subcore_07.040_public_information_office.md#5-the-confidence-ladder).
+  - **What the finding says and does:**
+    - The finding says the acts carry a credible causal pathway (a believable, traceable route from the act to the harm) to harm to a sentient who cannot judge the risk or avoid it, and states how serious that harm is.
+    - The finding assesses, for each listed act and practice level, whether disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, or supervision of learners would protect those at risk.
+    - The finding is an assessment: by itself it requires nothing and restricts no one.
+- **Competence and practice level (technical forum):**
+  - A technical specialist forum under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) states the competence the acts require and names the practice level.
+  - It names a license only where the finding shows serious or irreversible bodily harm, such as in surgery or electrical work.
+  - It names a clearance where the finding shows harm that is real but lesser, such as chemical burns or infection in cosmetology or foodborne illness in food handling.
+
+<a id="452-avoidable-burden-test-and-open-decision"></a>
+
+##### 4.5.2 Avoidable Burden Test and Open Decision
+
+A license or clearance requirement must pass the Avoidable Burden test and be adopted openly:
+
+- **Avoidable Burden test (nothing lighter protects them):**
+  - A license or clearance is a compliance cost on the sentient who must get it, so it stands only if it is not an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+  - The body that adopts the requirement shows, on the Public Risk Office's finding, that it is necessary and proportionate to the harm in the finding, because disclosure, registration, a protected title, a duty on the Operating Party that hosts or hires, and supervision of learners would not protect those at risk.
+  - The test is applied to each listed act and each practice level.
+  - The lesser the harm in the finding, the more likely a lighter measure is enough.
+- **Decided in the open:**
+  - The adopting document decides, by a published and contestable route, whether the Public Risk Office's finding is enough to require a license or clearance. It may require less than the finding supports, such as a clearance where a license would be allowed or fewer acts than the finding covers, and never more.
+  - The Public Risk Office makes the risk finding, and the technical forum sets the competence criteria and the practice level. Neither issues clearances, decides individual cases, or decides how much risk is tolerable.
+
+<a id="453-regular-review-and-reopening"></a>
+
+##### 4.5.3 Regular Review and Reopening
+
+Every finding and requirement is reviewed on a published schedule and reopens early when new evidence shows the risk has changed:
+
+- **The review:**
+  - Each finding, and each requirement adopted on it, carries a published review date within the **practice review interval**: no more than three years after the finding for a license and no more than five years for a clearance. Implementation text may set shorter cycles, scaled to the harm.
+  - At each review the Public Risk Office renews, changes, or withdraws its finding, and the adopting body renews, lowers, or ends the requirement on it. A withdrawn finding ends the requirement.
+- **Missed and changed reviews:**
+  - **Missed review:** a missed review never ends or lowers the requirement, and never renews it by default ([Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate)):
+    - the requirement stays as it stands, and any sentient bound by it may challenge it meanwhile;
+    - the review moves at once down the office's handover line under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover), with no order needed;
+    - any affected sentient, including one who must hold the license or clearance, may point out the miss, and a dispute about the handover goes to a forum; and
+    - the miss is published, and where neglect or other misconduct is found, standing consequences follow for the office and its responsible role holders.
+  - Where the new finding is lower, because the harm is less serious or a lighter measure would now protect those at risk, the requirement is lowered to match, to a clearance or to none. Where it is higher, the adopting body may raise the requirement only by the published route.
+  - The office reopens a finding before its review date when new evidence suggests the risk has changed, such as incident or outcome data from the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office), a protected report, a change in technology, or a new lighter measure. Any sentient may ask it to reopen, and it answers in public.
+
+<a id="454-earning-a-license-or-clearance"></a>
+
+##### 4.5.4 Earning a License or Clearance
+
+Multiple independent issuers and a public issuer of last resort keep pathways open without incumbent control:
 
 - **Open routes and no monopoly:**
   - The criteria meet [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances): published, proportionate, and contestable.
@@ -293,6 +329,13 @@ The integration record must say, in plain view, for each clearance result:
   - *Essential services:* each act listed for an essential service always has one. An essential service is care under [**Article III-B**](core_04.000_rights_part_a.md#article-iii-b-bodily-maintenance-and-healthcare-access) (*Bodily-Maintenance and Healthcare Access*), emergency response, or work that the essentials of [**Article III-A**](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) depend on. Where none is designated or the one designated fails, the forum names an interim issuer at once, and the requirement goes on.
   - *Other listed acts:* these are examined for market tightness. Where the options to earn the license or clearance are limited, an issuer of last resort is designated for the act.
   - It applies the same published criteria as any issuer, no higher and no lower, and it is never the only route.
+
+<a id="455-sub-licenses-and-care-in-use"></a>
+
+##### 4.5.5 Sub-Licenses and Care in Use
+
+Sub-licenses address emergencies and shortages, and ongoing verification keeps active clearances current:
+
 - **Sub-licenses:**
   - In an emergency, or where an essential service has no sentient licensed or cleared to perform the act, a *sub-license* may be granted for specific acts to a sentient who shows the competence those acts require.
   - What the sentient verifiably does under the sub-license counts as credit toward the full license or clearance.
@@ -303,9 +346,13 @@ The integration record must say, in plain view, for each clearance result:
     - An emergency act, or one where no sentient who holds the license or clearance can be reached in time, is not barred.
   - **Timing and renewal:**
     - A decision runs on the [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) clock, and fees and waits may not become a barrier ([Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
-    - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it; a missed review is escalated and does not end it (*Reviewed regularly* above). The review results are published.
+    - At each review the requirement continues only where the office renews its finding and the Avoidable Burden showing is made again on it; a missed review is escalated and does not end it ([§4.5.3 Regular Review and Reopening](#453-regular-review-and-reopening)). The review results are published.
 
-**Safeguards:**
+<a id="456-safeguards"></a>
+
+##### 4.5.6 Safeguards
+
+Burden of proof, at-cost fees, non-retaliation, and present-capacity rules protect every applicant and holder:
 
 - The body that adopts the requirement bears the burden of showing, on the Public Risk Office's finding, that it is justified under the risk finding and the Avoidable Burden test above. The sentient who must hold the license or clearance never has to show that it is unneeded.
 - **Fees at cost:** any issuer's fee for a license or clearance, or for renewing it, may not exceed the cost of deciding and issuing it, and the issuer waives it for any sentient who cannot pay it. Cost never keeps a sentient who has the competence from the license or clearance.
@@ -334,85 +381,122 @@ How the issuers, equivalent routes, fees, and review of a practice license or pr
 
 *In plain terms: the Public Risk Office can find that a kind of work is risky enough to need proof of competence, and a technical forum sets the competence it needs. For work that can cause severe or irreversible injury, such as surgery or electrical work, a practice license may be required before the act, and an Operating Party that does the work is at least Class L. For work with a lower but real risk, such as cosmetology or food handling, a practice clearance may be required, and that alone does not make an Operating Party Class L. A joint professional practice is open for any work. A practitioner of Class L or higher does not have to build four seats alone: a professional association, a cooperative, an employer, or a public registry carries the seats, and the practitioner adopts its published documents, so one host can cover listed and unlisted work together. No one has to join and no one body is the only way in. A public issuer of last resort decides when no other issuer will, always for essential services and elsewhere where the options are limited. In an emergency or a shortage, a sub-license can cover specific acts and later count toward the full license. For work that has a license or clearance listed, a public host of last resort must admit anyone who holds the license or clearance, and technical forums set and maintain the standards a host applies. Disputes about a host's conduct go to the institutional forums.*
 
-**Entries for listed acts.** Where the Public Risk Office has made the risk finding that [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) requires, the adopting document publishes one entry for each listed act. The entry states the act, the practice level (license or clearance), the Public Risk Office finding it rests on, the office's assessment of lighter measures and why they would not protect those at risk (the Avoidable Burden test in [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances)), the competence required, every accepted route to show it, the issuers, the issuer of last resort where there is one, the fee if any, the review date within the practice review interval, and the route to contest a refusal. The rules in **Article XIII-D** (*Practice Licenses and Practice Clearances*) and [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) govern. This section adds:
+<a id="461-entries-for-listed-acts"></a>
 
-- **Two practice levels:** A license is for serious or irreversible harm, and an Operating Party that performs a licensed act for others is at least Class L. A clearance is for real but lesser harm and does not by itself give a class ([Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)). Either attaches to the sentient who performs the act, whatever the class of the Operating Party. A forum may move an act from one practice level to the other on a new finding, with published reasons.
-- **Equal routes:** An exam, a portfolio, an apprenticeship, practice verified by peers, and a license or clearance from another jurisdiction or forum count equally when they meet the same published standard.
-- **Learners:** A learner may perform the act under a supervisor who holds the license or clearance and answers for it.
-- **Hirers and hosts:** An Operating Party that hires or hosts practitioners for a listed act checks, the moment a practitioner claims the license or clearance or first performs an act under it, that it is in force and covers the act, and tells the sentients served so on request. That verification is automated wherever feasible. It does not delay an emergency act. That verification does not bar anyone from forming or running an Operating Party.
-- **Reasons:** A refusal states its reasons and the route to contest it.
+##### 4.6.1 Entries for Listed Acts
 
-**Issuer of last resort.** [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) guarantees an issuer of last resort for each act listed for an essential service and provides for one wherever the options for another listed act are limited. This section sets out how:
+Where the Public Risk Office has made the risk finding that [Article XIII-D](core_04.020_rights_part_c.md#article-xiii-d-practice-licenses-and-practice-clearances) (*Practice Licenses and Practice Clearances*) requires, the adopting document publishes one entry for each listed act.
 
-**Where there is one:**
+The entry states the act, the practice level (license or clearance), the Public Risk Office finding it rests on, the office's assessment of lighter measures and why they would not protect those at risk (the Avoidable Burden test in [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances)), the competence required, every accepted route to show it, the issuers, the issuer of last resort where there is one, the fee if any, the review date within the practice review interval, and the route to contest a refusal.
 
-- **Essential services:** the entry for the act names the issuer of last resort. Where none is designated, or the one designated cannot act, the Institutional Forum family names an interim issuer inside the Tier A intake target. The gap is a defect to log and correct.
-- **Examination for market tightness:** for every other listed act, the Institutional Forum family examines on published evidence whether the options are limited. It does so when the act is listed, at each review of the requirement, and whenever a credible request shows that the options may have become limited.
-  - **What counts:** how many independent issuers can be reached, who controls them, their waits and fees, their refusals, and whether they accept every equal route. Options are limited where these keep sentients who have the competence, or could readily gain it, from the license or clearance, where fewer than two independent issuers can be reached, or where the issuers for the act are past the [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) of [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
-  - **Who may ask:** an applicant, a sentient who needs the service, an auditor, or a forum.
-  - **What follows:** where the options are limited, the adopting document designates an issuer of last resort for the act. Until it does, the forum names an interim issuer. The issuer stands until a later examination finds that the options are no longer limited.
+The rules in **Article XIII-D** (*Practice Licenses and Practice Clearances*) and [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) govern. This section adds:
 
-**What it must do:**
+- **Practice levels and routes:**
+  - **Two practice levels:**
+    - A license is for serious or irreversible harm, and an Operating Party that performs a licensed act for others is at least Class L. A clearance is for real but lesser harm and does not by itself give a class ([Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)).
+    - Either attaches to the sentient who performs the act, whatever the class of the Operating Party. A forum may move an act from one practice level to the other on a new finding, with published reasons.
+  - **Equal routes:** An exam, a portfolio, an apprenticeship, practice verified by peers, and a license or clearance from another jurisdiction or forum count equally when they meet the same published standard.
+- **Supervision, hiring checks, and refusals:**
+  - **Learners:** A learner may perform the act under a supervisor who holds the license or clearance and answers for it.
+  - **Hirers and hosts:**
+    - An Operating Party that hires or hosts practitioners for a listed act checks, the moment a practitioner claims the license or clearance or first performs an act under it, that it is in force and covers the act, and tells the sentients served so on request.
+    - That verification is automated wherever feasible. It does not delay an emergency act, and it does not bar anyone from forming or running an Operating Party.
+  - **Reasons:** A refusal states its reasons and the route to contest it.
 
-- **When it acts:** no other issuer exists or can be reached, the others do not decide inside the tier window, or they refuse to take the application. It does not rehear a refusal on the merits, which goes to the route to contest it.
-- **It must decide:** it may not turn an application away for lack of capacity, to protect incumbents or other issuers, or on criteria of its own. It accepts every equal route.
-- **In time and at cost:** it decides inside the tier window that matches the risk of the act. Its fees are at cost and waived for any sentient who cannot pay, as for every issuer (§4.5 *Safeguards*), and it lowers them further where they would be an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden). Silence grants nothing: where the window is missed, the Institutional Forum family has another issuer decide the application.
-- **Independent:** it is an Institution of Class L or higher with its own Institutional Charter, takes the four seats, and is outside the control of practitioners, of other issuers, and of hosts. It is never also the host of last resort, and neither is in the other's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
-- **A backstop:** it does not close or favor any other route, and the other issuers go on.
+<a id="462-issuer-of-last-resort"></a>
 
-**Sub-licenses.** A sub-license lets a sentient perform specific acts listed for a practice license or practice clearance without holding the full one:
+##### 4.6.2 Issuer of Last Resort
 
-- **When:** in a verified emergency, or where an essential service has no sentient who holds the license or clearance and can be reached for as long as the need lasts. Any issuer may grant one, and the issuer of last resort decides every application that no other issuer decides in time.
-- **What it requires:** the sentient shows the competence that the named acts require, by any equal route. Supervision by a holder, remote supervision included, applies wherever feasible.
-- **What it covers:** only the acts it names, for only the place and need it names. It ends when the emergency or the shortage does, or earlier if the issuer withdraws it with reasons. Those served are told, wherever feasible, that the sentient acts under a sub-license.
-- **Credit:** acts performed under it, and their outcomes, are recorded and independently verified. They count toward the full license or clearance on the same published standard as any other route, and the sentient may apply at any time.
-- **Never a way around:** it opens no gated pathway that a lock or an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) closes. It is not renewed in place of filling a lasting shortage, which the adopting document plans to end.
-- **Emergency acts do not wait:** an act that [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) does not bar in an emergency needs no sub-license. Verified acts of that kind count as credit too.
+[§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) guarantees an issuer of last resort for each act listed for an essential service and provides for one wherever the options for another listed act are limited:
 
-**Joint professional practice.** A joint professional practice is an arrangement in which a sentient or small practice of Class L or higher meets the duties of that class for its acts by adopting, by reference, the published [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) and [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) of a host that carries the seats for those acts, whether or not they are listed for a practice license or practice clearance. A host may be a professional association, a cooperative, an employer, or a public registry. A hospital that employs surgeons is a host for them: its Institutional Charter and Charter Role Map are theirs.
+- **Where there is one:**
+  - **Essential services:** the entry for the act names the issuer of last resort. Where none is designated, or the one designated cannot act, the Institutional Forum family names an interim issuer inside the Tier A intake target. The gap is a defect to log and correct.
+  - **Examination for market tightness:** for every other listed act, the Institutional Forum family examines on published evidence whether the options are limited. It does so when the act is listed, at each review of the requirement, and whenever a credible request shows that the options may have become limited.
+    - **What counts:**
+      - How many independent issuers can be reached, who controls them, their waits and fees, their refusals, and whether they accept every equal route.
+      - Options are limited where these keep sentients who have the competence, or could readily gain it, from the license or clearance, where fewer than two independent issuers can be reached, or where the issuers for the act are past the [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) of [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
+    - **Who may ask:** an applicant, a sentient who needs the service, an auditor, or a forum.
+    - **What follows:** where the options are limited, the adopting document designates an issuer of last resort for the act. Until it does, the forum names an interim issuer. The issuer stands until a later examination finds that the options are no longer limited.
+- **What it must do:**
+  - **Trigger and duty to decide:**
+    - **When it acts:** no other issuer exists or can be reached, the others do not decide inside the tier window, or they refuse to take the application. It does not rehear a refusal on the merits, which goes to the route to contest it.
+    - **It must decide:** it may not turn an application away for lack of capacity, to protect incumbents or other issuers, or on criteria of its own. It accepts every equal route.
+  - **Timing, independence, and backstop:**
+    - **In time and at cost:** it decides inside the tier window that matches the risk of the act. Its fees are at cost and waived for any sentient who cannot pay, as for every issuer ([§4.5.6 Safeguards](#456-safeguards)), and it lowers them further where they would be an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden). Silence grants nothing: where the window is missed, the Institutional Forum family has another issuer decide the application.
+    - **Independent:** it is an Institution of Class L or higher with its own Institutional Charter, takes the four seats, and is outside the control of practitioners, of other issuers, and of hosts. It is never also the host of last resort, and neither is in the other's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line).
+    - **A backstop:** it does not close or favor any other route, and the other issuers go on.
 
-**Adopting a host:**
+<a id="463-sub-licenses"></a>
 
-- **Any work, with more for listed acts:** A practitioner may adopt a host for any acts its documents cover, so a practice with both listed and unlisted work can use one host for all of it.
-  - For an act listed for a practice license or practice clearance, the host's standards come from the technical forum finding, the host check on holders applies, and a host of last resort is designated.
-  - For other work none of those applies.
-  - The host admits and refuses only under the admission limits in [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Admission limits*), it may not write competence criteria that keep a sentient out of work the Constitution does not gate, and the direct route stays open.
-- **Class does not move:** The practice keeps the class its own acts give it. Adopting a host's published documents fills its seats and meets its duties. It does not lower the class or remove a duty.
-- **The adoption notice:** The practitioner publishes a one-page notice that names the acts covered, the host and the version of its documents, who holds each seat, the practitioner's own substitute and independent route, how to leave, and the date. For those acts it satisfies [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) when the adopted documents state the minimum in [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state).
+##### 4.6.3 Sub-Licenses
 
-**What the host and the forums do:**
+A sub-license lets a sentient perform specific acts listed for a practice license or practice clearance without holding the full one:
 
-- **What the host carries:** The host holds the verify-or-authorize, record, and contest seats for the practice's acts, outside the practitioner's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line). The practitioner keeps the initiating seat. When a member leaves, the host gives the member its Act Records and hands off the record seat, as [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Leaving*) sets out.
-- **The host is itself covered:** A host is an Institution of Class L or higher. It publishes its own Institutional Charter, its key office-holders pass the formation check, and it takes the four seats, with an independent route outside itself, when it admits, disciplines, or removes a member ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *The group's own acts*).
-- **Standards are not the host's to set:** For a listed act, competence criteria come from the technical forum finding. A host may also be an issuer of a clearance or certification, but it does not write the criteria, and sitting members may not control the panel that does.
-- **What the technical forum decides:** For a listed act, the competence required, the practice level, and the tests a host applies come from the technical forum under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-15.440 §4** (*Core Functions*). They are shared standards that bind a host in its adopted scope, and a host may depart from one only through a recorded variance ([Subcore 16-A §4 Departure and Variance](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)).
-  - The risk finding comes from the Public Risk Office under [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances), not from the technical forum.
-  - The technical forum maintains them (**CF-15.440 §9** (*Shared Standards and Decentralized Enforcement*)), hears a challenge to whether a standard is valid, answers technical questions a lead forum refers to it about whether a host's requirement matches the standard, and sits on a panel independent of the hosts it concerns (**CF-15.440 §14** (*Independence and Composition*)).
-- **What the institutional forums decide:** A dispute about a host's conduct, such as a refused admission, a discipline or removal, dues, a closed-shop practice, or a host's failure, goes to the Institutional Forum family as lead forum, which applies the technical forum's standard to the facts where one applies (**CF-15.440 §10** (*Institutional-Forum Interface*)). The technical forum does not accredit hosts, admit or remove members, set dues, or hear routine host disputes, and it may not be used as a licensing body ([Subcore 16-A §3 Standard-Setting Constraints](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)).
+- **When, requirements, and scope:**
+  - **When:** in a verified emergency, or where an essential service has no sentient who holds the license or clearance and can be reached for as long as the need lasts. Any issuer may grant one, and the issuer of last resort decides every application that no other issuer decides in time.
+  - **What it requires:** the sentient shows the competence that the named acts require, by any equal route. Supervision by a holder, remote supervision included, applies wherever feasible.
+  - **What it covers:** only the acts it names, for only the place and need it names. It ends when the emergency or the shortage does, or earlier if the issuer withdraws it with reasons. Those served are told, wherever feasible, that the sentient acts under a sub-license.
+- **Credit, limits, and emergencies:**
+  - **Credit:** acts performed under it, and their outcomes, are recorded and independently verified. They count toward the full license or clearance on the same published standard as any other route, and the sentient may apply at any time.
+  - **Never a way around:** it opens no gated pathway that a lock or an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) closes. It is not renewed in place of filling a lasting shortage, which the adopting document plans to end.
+  - **Emergency acts do not wait:** an act that [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances) does not bar in an emergency needs no sub-license. Verified acts of that kind count as credit too.
 
-*Safeguards against capture.* A host's terms and conduct are checked against these:
+<a id="464-joint-professional-practice"></a>
 
-**Open routes:**
+##### 4.6.4 Joint Professional Practice
 
-- **No closed shop:** No practitioner is required to join any host, and no host is the only route.
-- **A direct route:** A practitioner who does not want to join, or whom no host will admit, publishes their own System Charter or Institutional Charter and Charter Role Map, places verify-or-authorize with an independent verifying authority and the record seat with a custodian, both outside their control line, and has a forum for contest. A public registry may serve as the custodian. The verifying authority and custodian may not check one another's acts as a closed pair. The direct route stays open even where a host of last resort exists. A host that refuses admission states its reasons, and the refusal can be contested in a forum.
-- **A host of last resort:** The adopting document designates, funds, and publishes a public host of last resort for each listed act.
-  - **Admission:** The host must admit any sentient who holds the license or clearance for the act, by any accepted route or issuer, on published terms.
-  - **Refusal:** The host may refuse only where one of the narrow gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to that sentient. It may not refuse for lack of capacity, to protect other hosts, or on a view of its own about competence beyond the clearance.
-  - **Dues:** The host sets dues at cost and waives or lowers them where they would be an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
-  - **Seats and class:** The host:
-    - carries the same seats under the same rules as any host;
-    - is itself an Institution of Class L or higher with its own Institutional Charter; and
-    - takes the four seats, with an independent route outside itself, for its own admissions, discipline, and removals.
-  - **Discipline and removal:** The host may discipline or remove a member only for cause and on published process, with contest to the Institutional Forum family.
-  - **If none is designated:** Where no host of last resort is designated, the direct route stays open, and the gap is a defect to log and correct, never a basis for barring a practitioner from the work.
+A joint professional practice is an arrangement in which a sentient or small practice of Class L or higher meets the duties of that class for its acts by adopting, by reference, the published [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter) and [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) of a host that carries the seats for those acts, whether or not they are listed for a practice license or practice clearance. A host may be a professional association, a cooperative, an employer, or a public registry. A hospital that employs surgeons is a host for them: its Institutional Charter and Charter Role Map are theirs.
 
-**Limits, failure, and sampling:**
+- **Adopting a host:**
+  - **Any work, with more for listed acts:** A practitioner may adopt a host for any acts its documents cover, so a practice with both listed and unlisted work can use one host for all of it.
+    - For an act listed for a practice license or practice clearance, the host's standards come from the technical forum finding, the host check on holders applies, and a host of last resort is designated.
+    - For other work none of those applies.
+    - The host admits and refuses only under the admission limits in [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Admission limits*), it may not write competence criteria that keep a sentient out of work the Constitution does not gate, and the direct route stays open.
+  - **Class does not move:** The practice keeps the class its own acts give it. Adopting a host's published documents fills its seats and meets its duties. It does not lower the class or remove a duty.
+  - **The adoption notice:**
+    - The practitioner publishes a one-page notice that names the acts covered, the host and the version of its documents, who holds each seat, the practitioner's own substitute and independent route, how to leave, and the date.
+    - For those acts it satisfies [Chapter Five §3 When System and Institutional Charters Are Required](core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) when the adopted documents state the minimum in [Chapter Five §5 What System and Institutional Charters Must State](core_05.000_charters.md#5-what-system-and-institutional-charters-must-state).
+- **What the host and the forums do:**
+  - **Host duties and limits:**
+    - **What the host carries:** The host holds the verify-or-authorize, record, and contest seats for the practice's acts, outside the practitioner's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line). The practitioner keeps the initiating seat. When a member leaves, the host gives the member its Act Records and hands off the record seat, as [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting) (*Seats held in common*, *Leaving*) sets out.
+    - **The host is itself covered:** A host is an Institution of Class L or higher. It publishes its own Institutional Charter, its key office-holders pass the formation check, and it takes the four seats, with an independent route outside itself, when it admits, disciplines, or removes a member ([Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting), *The group's own acts*).
+    - **Standards are not the host's to set:** For a listed act, competence criteria come from the technical forum finding. A host may also be an issuer of a clearance or certification, but it does not write the criteria, and sitting members may not control the panel that does.
+  - **Forum roles:**
+    - **What the technical forum decides:** For a listed act, the competence required, the practice level, and the tests a host applies come from the technical forum under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and **CF-15.440 §4** (*Core Functions*). They are shared standards that bind a host in its adopted scope, and a host may depart from one only through a recorded variance ([Subcore 16-A §4 Departure and Variance](subcore_16.010_shared_technical_standards.md#4-departure-and-variance)).
+      - The risk finding comes from the Public Risk Office under [§4.5 Practice Licenses and Practice Clearances](#45-practice-licenses-and-practice-clearances), not from the technical forum.
+      - The technical forum maintains them (**CF-15.440 §9** (*Shared Standards and Decentralized Enforcement*)), hears a challenge to whether a standard is valid, answers technical questions a lead forum refers to it about whether a host's requirement matches the standard, and sits on a panel independent of the hosts it concerns (**CF-15.440 §14** (*Independence and Composition*)).
+    - **What the institutional forums decide:**
+      - A dispute about a host's conduct, such as a refused admission, a discipline or removal, dues, a closed-shop practice, or a host's failure, goes to the Institutional Forum family as lead forum, which applies the technical forum's standard to the facts where one applies (**CF-15.440 §10** (*Institutional-Forum Interface*)).
+      - The technical forum does not accredit hosts, admit or remove members, set dues, or hear routine host disputes, and it may not be used as a licensing body ([Subcore 16-A §3 Standard-Setting Constraints](subcore_16.010_shared_technical_standards.md#3-standard-setting-constraints)).
 
-- **No fixing:** A host may not set prices, fees for services, territories, or the number of practitioners. Its dues are published, tied to the cost of the seats it carries, and may not be used to keep sentients out ([Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
-- **Not one operation:** Members who adopt the same host's published documents are not one operation under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) for that reason alone.
-- **If a host fails:** When a host is dissolved, loses its certification, or is placed under a contraction order, its members have a **host replacement window** of ninety days by default to adopt another host or take the direct route without a gap in their standing. The adopting document may publish another period with reasons.
-- **Sampling:** The host's certification under [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) samples members' acts against the seats the host carries.
+<a id="465-safeguards-against-capture"></a>
+
+##### 4.6.5 Safeguards Against Capture
+
+A host's terms and conduct are checked against open-route guarantees, anti-fixing limits, failure continuity, and certification sampling:
+
+- **Open routes:**
+  - **No closed shop:** No practitioner is required to join any host, and no host is the only route.
+  - **A direct route:**
+    - A practitioner who does not want to join, or whom no host will admit, publishes their own System Charter or Institutional Charter and Charter Role Map, places verify-or-authorize with an independent verifying authority and the record seat with a custodian, both outside their control line, and has a forum for contest.
+    - A public registry may serve as the custodian. The verifying authority and custodian may not check one another's acts as a closed pair. The direct route stays open even where a host of last resort exists. A host that refuses admission states its reasons, and the refusal can be contested in a forum.
+  - **A host of last resort:** The adopting document designates, funds, and publishes a public host of last resort for each listed act.
+    - **Admission, refusal, and dues:**
+      - **Admission:** The host must admit any sentient who holds the license or clearance for the act, by any accepted route or issuer, on published terms.
+      - **Refusal:** The host may refuse only where one of the narrow gates in [Article XIII-A](core_04.020_rights_part_c.md#article-xiii-a-locks-and-holds-on-institutional-authority) (*Locks and Holds on Institutional Authority*) applies to that sentient. It may not refuse for lack of capacity, to protect other hosts, or on a view of its own about competence beyond the clearance.
+      - **Dues:** The host sets dues at cost and waives or lowers them where they would be an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden).
+    - **Seats, discipline, and gaps:**
+      - **Seats and class:** The host:
+        - carries the same seats under the same rules as any host;
+        - is itself an Institution of Class L or higher with its own Institutional Charter; and
+        - takes the four seats, with an independent route outside itself, for its own admissions, discipline, and removals.
+      - **Discipline and removal:** The host may discipline or remove a member only for cause and on published process, with contest to the Institutional Forum family.
+      - **If none is designated:** Where no host of last resort is designated, the direct route stays open, and the gap is a defect to log and correct, never a basis for barring a practitioner from the work.
+- **Limits, failure, and sampling:**
+  - **No fixing:** A host may not set prices, fees for services, territories, or the number of practitioners. Its dues are published, tied to the cost of the seats it carries, and may not be used to keep sentients out ([Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden)).
+  - **Not one operation:** Members who adopt the same host's published documents are not one operation under [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) for that reason alone.
+  - **If a host fails:** When a host is dissolved, loses its certification, or is placed under a contraction order, its members have a **host replacement window** of ninety days by default to adopt another host or take the direct route without a gap in their standing. The adopting document may publish another period with reasons.
+  - **Sampling:** The host's certification under [Subcore 9-B §3.2 Scaling by Class](subcore_09.020_institutional_alignment_certification_evaluation.md#32-scaling-by-class) samples members' acts against the seats the host carries.
 
 **Reference instance.** The Standing-Record lifecycle under [Subcore 10-B §7.1 Separation of Duties](subcore_10.020_standing_assessment.md#71-separation-of-duties) — request (seat 1) → verify (seat 2) → enter and hold (seat 3) → contest (seat 4) — is the worked instance of the four core seats, and the [Chapter Sixteen §6 Emergency Measures and Continuation Burden](core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden) containment plan — containment (seat 6) with participation terms (seat 7) and a continuation showing (seat 2) — is the worked instance of the time-boxed seats. Where this catalog and either home differ, the home governs.
 

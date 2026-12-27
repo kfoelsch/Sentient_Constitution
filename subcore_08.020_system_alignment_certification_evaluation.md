@@ -917,7 +917,10 @@ Their consequences are set in [Subcore 8-D §4 Certification Outcomes](subcore_0
 
 Certification must evaluate whether the system meets, in actual operation, every duty that [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets for its system class. The duties stay there. This subsection says how they are tested.
 
-**Duties tested here.** For each duty, the evaluation looks for evidence from operation, at the strictness the system class sets:
+<a id="451-governance-openness-and-auditing"></a>
+##### 4.5.1 Governance, Openness, and Auditing
+
+For each governance, comprehensibility, and auditing duty, the evaluation looks for operational evidence at the strictness the system class sets:
 
 - **Governance and openness:**
   - **Intervention:** those with authority to pause, change, or stop the system can do so within the time its system class requires. For Class A, B, and C, this is shown by a drill or a real event.
@@ -931,7 +934,10 @@ Certification must evaluate whether the system meets, in actual operation, every
     - **Passive, Automated Constitutional Auditing:** it runs as closely as the system class requires, on data the operator did not filter, and what it detected was reviewed by a sentient and acted on.
     - **Active, independent audits:** the audits its system class calls for took place, were as independent as required, and led to correction.
 
-It also looks for evidence on attack, failure, and control:
+<a id="452-security-and-failure-recovery"></a>
+##### 4.5.2 Security and Failure Recovery
+
+The evaluation also examines operational evidence on security safeguards, attack response, failure modeling, and continuity:
 
 - **Security:**
   - **Protection:** the safeguards its system class requires are in place and hold up when tested.
@@ -939,18 +945,29 @@ It also looks for evidence on attack, failure, and control:
 - **Failure and recovery:**
   - **Failure and resilience:** the ways the system can fail are modeled, tested, contained, and disclosed as its system class requires.
   - **Continuity:** fallback and recovery work within times that match the system class, under [Subcore 8-G §9.2 Continuity](subcore_08.070_duties_by_system_class.md#92-continuity). A written plan alone does not show this.
-- **Control and capacity:**
-  - **Concentration:** the indicators, thresholds, and mitigation plans of [Subcore 8-G §5.3 Concentration of Control](subcore_08.070_duties_by_system_class.md#53-concentration-of-control) exist, and a trigger that fired was acted on in time.
-  - **Scarce capacity:** where the system offers it, the priority rules of [Subcore 8-G §10.1 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)](subcore_08.070_duties_by_system_class.md#101-scarce-capacity-apis-and-traffic-priority-class-abc) are published and were followed when capacity ran short.
-  - **Surcharges:** any commercial-use charge meets [Subcore 8-G §10.2 Commercial-Use Surcharges and Reinvestment](subcore_08.070_duties_by_system_class.md#102-commercial-use-surcharges-and-reinvestment).
 
-**Duties tested elsewhere.** These findings are cited here and not made again:
+<a id="453-control-and-capacity"></a>
+##### 4.5.3 Control and Capacity
+
+Where applicable, the evaluation verifies concentration thresholds, scarce-capacity priority, and commercial-use surcharges:
+
+- **Concentration:** the indicators, thresholds, and mitigation plans of [Subcore 8-G §5.3 Concentration of Control](subcore_08.070_duties_by_system_class.md#53-concentration-of-control) exist, and a trigger that fired was acted on in time.
+- **Scarce capacity:** where the system offers it, the priority rules of [Subcore 8-G §10.1 Scarce Capacity, APIs, and Traffic Priority (Class A/B/C)](subcore_08.070_duties_by_system_class.md#101-scarce-capacity-apis-and-traffic-priority-class-abc) are published and were followed when capacity ran short.
+- **Surcharges:** any commercial-use charge meets [Subcore 8-G §10.2 Commercial-Use Surcharges and Reinvestment](subcore_08.070_duties_by_system_class.md#102-commercial-use-surcharges-and-reinvestment).
+
+<a id="454-duties-tested-elsewhere"></a>
+##### 4.5.4 Duties Tested Elsewhere
+
+These findings are cited here and not made again:
 
 - **Authority and accountability:** [§4.1 Governance, Incentive, and Contestability Discipline](#41-governance-incentive-and-contestability-discipline).
 - **Systemic risk and cascading failure:** [§4.2 Systemic Scope and Risk Factors](#42-systemic-scope-and-risk-factors).
 - **Transparency and data recovery:** [§4.4 Data Types and Handling Evaluation](#44-data-types-and-handling-evaluation).
 
-**Rules for this evaluation:**
+<a id="455-rules-for-this-evaluation"></a>
+##### 4.5.5 Rules for This Evaluation
+
+Reuse of current independent audits, first-certification testing, lighter evidence for lower system classes, and defects follow these rules:
 
 - **Other audits are used, not repeated:** a current audit or verification by an independent body counts as evidence for the duty it covers. Certification does not rest on one that is out of date or that the operator made of itself.
 - **First certification:** a system not yet in operation shows each duty by testing, and by a monitoring plan that starts when it goes live. The next recertification tests the duty in operation.
@@ -999,28 +1016,36 @@ This section is sub-phase **IIb** of Phase II (Evaluate). It groups the whole-sy
 
 When a certification matter materially implicates more than one Chapter Four (*Foundational Rights*) privacy locus, certification must address each such locus. Closing the matter under one locus alone is insufficient.
 
-**Principles that apply.** These govern how the loci are read together:
+<a id="511-principles-that-apply"></a>
+##### 5.1.1 Principles That Apply
+
+These principles govern how the privacy loci are read together:
 
 - *Joint assessment.* The matter may not be routed through one locus in a way that lets another be evaded ([§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)).
 - *No relaxation by read-across.* Each cluster member's locally stated standard controls within that member's scope and may not be loosened by importing a laxer standard from another member ([§14.1.1 Anti-Segmentation Principle](core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle)).
 - *Type minimums preserved.* This factor does not narrow the handling of any **[Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) type that applies to data in scope. Each applicable type's access posture and handling duties under [Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications) apply in full, together with the [Subcore 4-A — privacy homes](subcore_04.010_data_types.md#74-privacy-link) that type names.
 - *Most protective type governs.* Where more than one type fits the same data, the most protective applicable handling governs under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification), and meeting one type's handling does not discharge another's.
 
-**Cluster loci.** Distributed privacy coverage lives across the following, each with the data types it reaches:
+<a id="512-cluster-loci"></a>
+##### 5.1.2 Cluster Loci
 
-- **Body and mind:**
+Distributed privacy coverage lives across the following Articles, each with the data types it reaches:
+
+- **Body, mind, and security:**
   - **Article VII-A** (*Self-Ownership of Body*) — [Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) for health, biometric, and substrate-linked records;
   - **Article VII-B** (*Self-Ownership of Mind*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) (Subcore 4-D) for internal states, including their reconstruction or inference;
+  - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends;
 - **Likeness and agency:**
   - **Article IX** (*Likeness, Experiential Data, and Publication Rights*):
     - **Type I** for likeness and voice under [Article IX-A](core_04.010_rights_part_b.md#article-ix-a-self-ownership-of-likeness-and-reputation) (*Self-Ownership of Likeness and Reputation*);
     - [Subcore 4-D — **Type I**](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data) (Subcore 4-D) for identifiable experiential and interaction-derived data under [Article IX-B](core_04.010_rights_part_b.md#article-ix-b-experiential-and-derived-data-rights) (*Experiential and Derived Data Rights*); and
     - [Subcore 4-E — **Type Y**](subcore_04.050_data_types_creative_works_and_grants.md#3-type-y-yours) (Subcore 4-E) for a creator's works under [Article IX-D](core_04.010_rights_part_b.md#article-ix-d-creative-work-training-data-use-and-anti-displacement) (*Creative Work, Training-Data Use, and Anti-Displacement*), whose protections carry into [Subcore 4-E — **Type W**](subcore_04.050_data_types_creative_works_and_grants.md#4-type-w-works-published), [Subcore 4-E — **Type U**](subcore_04.050_data_types_creative_works_and_grants.md#6-type-u-use-licensed), and [Subcore 4-E — **Type T**](subcore_04.050_data_types_creative_works_and_grants.md#7-type-t-transferred) together with the creator's [Subcore 4-E — reserved rights](subcore_04.050_data_types_creative_works_and_grants.md#83-reserved-rights);
-  - **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) (Subcore 4-D) for internal states, including their reconstruction or inference; and
-- **Security:**
-  - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*) — [Subcore 4-D — **Type S**](subcore_04.040_data_types_restricted_and_non_accessible.md#8-type-s-safety-security-and-restricted-investigation-data) (Subcore 4-D) for restricted security and investigation material, whose **H**, **I**, or **N** components keep that type's protection when the restriction ends.
+  - **Article X-A** (*Agency and Freedom from Manipulation*) — [Subcore 4-D — **Type N**](subcore_04.040_data_types_restricted_and_non_accessible.md#7-type-n-neurocognitive-and-internal-data) for internal states, including their reconstruction or inference.
 
-**What certification must show:**
+<a id="513-what-certification-must-show"></a>
+##### 5.1.3 What Certification Must Show
+
+Certification must verify participation enablement, balanced open-type handling, and complete data-types evidence:
 
 - *Participation enablement.* [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) enables substantive [Participation](definitions/apex_participation_leg.md#participation-constitutional). Certification must confirm that privacy protections supporting voice, deliberation, association, and challenge are not defeated through segmentation, read-across, or exposure pressure.
 - *Open and audit-accessible types.* The floors run in both directions:

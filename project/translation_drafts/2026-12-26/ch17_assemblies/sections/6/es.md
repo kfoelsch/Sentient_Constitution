@@ -1,6 +1,6 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: 34f75e913c47bf3a26f977fc82d4ab691fcb16f6fce1c74bc57aa3646b79b52d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
+<!-- canonical-section-sha256: f7bdb8266e54ad7dfacbdbce1e6a3e69eebc70c3e0045aa4ceb03747cf0bcbed -->
 <!-- source-title: 6. Executives -->
 <!-- source-anchor: #6-executives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@ Cada nivel tiene un ejecutivo, conforme a estas reglas:
 - **Le rinde cuentas:** el ejecutivo responde las preguntas de la asamblea, comparece ante sus investigaciones y ejecuta sus reglas y presupuesto.
 - **Puede destituirlo:** la asamblea puede destituir al ejecutivo mediante voto de censura. El voto no necesita nombrar sustituto. La asamblea elige al sustituto en una semana y hasta entonces el ejecutivo saliente solo administra los asuntos rutinarios.
 - **Mandato:** un ejecutivo sirve hasta 5 años desde su elección, sea al inicio o como sustituto tras un voto de censura.
-- **Funciones separadas:** el ejecutivo inicia y ejecuta actos, mientras que el registro y la impugnación permanecen en funciones separadas según [Capítulo Seis](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- **Funciones separadas:** el ejecutivo inicia y ejecuta actos, mientras que el registro y la impugnación permanecen en funciones separadas según [Capítulo Seis — Independencia funcional y separación de deberes](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).

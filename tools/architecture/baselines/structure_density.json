@@ -5567,10 +5567,6 @@
       "snippet": "ungrouped | 9. Working with the Other Offices | - **The Public Audit Office:** verifies the office's certified figures and its payments in order und"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::71d429d3f742",
-      "snippet": "ungrouped | 6. Protected Commitments Paid First | 1. **Survival:** payments that keep sentients at the [Article III-A](core_04.000_rights_part_a.md#ar"
-    },
-    {
       "key": "subcore_07.080_public_tax_office.md::759736cf9c3a",
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no p"
     },
@@ -5703,10 +5699,6 @@
       "snippet": "ungrouped | 4.3 Institutional Forums | - an institution is a necessary party;"
     },
     {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::a9ab96f74e44",
-      "snippet": "overlong | 4.1 Technical Forums | - Supply component findings on health and safety information where the system supplies, lists, recom"
-    },
-    {
       "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::aaf2e3f4853f",
       "snippet": "overlong | 5. Default Sequence | 1. **Lead coordination:** An **Integrity** forum leads each pass of official constitutional alignmen"
     },
@@ -5747,18 +5739,6 @@
       "snippet": "inline-list | 3.5 Technical Evidence and Review Findings | - the regression-testing results for each recertification, as CS-4.345 (*System lifecycle*) requires"
     },
     {
-      "key": "subcore_08.050_system_certification_record_contents.md::43a65465bcf6",
-      "snippet": "inline-list | 3.4 Rights-Floor and Domain Findings | - **ecological footprint** ([Subcore 8-B §6.1 Ecological Footprint Evaluation](subcore_08.020_system"
-    },
-    {
-      "key": "subcore_08.050_system_certification_record_contents.md::888611094d0e",
-      "snippet": "inline-list | 3.4 Rights-Floor and Domain Findings | - **nondiscrimination** ([Subcore 8-B §6.4 Nondiscrimination Evaluation](subcore_08.020_system_align"
-    },
-    {
-      "key": "subcore_08.050_system_certification_record_contents.md::9d380063cf05",
-      "snippet": "inline-list | 3.4 Rights-Floor and Domain Findings | - **educational capability** ([Subcore 8-B §6.2 Educational Capability and Learning-System Integrity"
-    },
-    {
       "key": "subcore_08.060_system_alignment_certification_records_recertification.md::87a36408b8ae",
       "snippet": "overlong-prose | 6.2 Every Certification Outcome | A system supplies standing input from its System Certification Record whatever the outcome of the ce"
     },
@@ -5775,14 +5755,6 @@
       "snippet": "overlong | 3. System Certification Record | - **Two kinds of versions:** the System Version is the one listed above. The System Certification Re"
     },
     {
-      "key": "subcore_09.010_institution_class_evaluation_items.md::7d8fbf8e70d4",
-      "snippet": "ungrouped | 5. Rights-Floor and Domain Triggers | - **Environment and durable products:**"
-    },
-    {
-      "key": "subcore_09.010_institution_class_evaluation_items.md::8b9513c503f9",
-      "snippet": "ungrouped | 4. The Eight Evaluation Items | 1. **Institutional Charter against practice:**"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::5abfb6c7b38d",
       "snippet": "overlong | 2.3 Window for the First Certification | - **A missed window:** An Institution that lets the window run out without a first pass, and is not "
     },
@@ -5795,10 +5767,6 @@
       "snippet": "ungrouped | 4. Whole-Institution Certification Evaluation | 1. **Institutional Charter against practice:** the Institutional Charter is tested against observed "
     },
     {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::c747c53af4a9",
-      "snippet": "overlong | 2.2 No Permission and No Gate on Forming or Running | - **Starting and operating:** An Institution forms, publishes its Institutional Charter, begins"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::c94d8a14ea25",
       "snippet": "overlong | 2.1 Who Is Certified | - **Reclassification for new material authority:** A Class P Institution that decides to take on new"
     },
@@ -5807,20 +5775,12 @@
       "snippet": "inline-list | 4. Whole-Institution Certification Evaluation | 7. **Office-holder standing and authenticity:** the formation check statement is tested against ob"
     },
     {
-      "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::e6d1f9e4b521",
-      "snippet": "overlong | 2.2 No Permission and No Gate on Forming or Running | - **Waiting for new material authority:** An Institution that decides to take on new material a"
-    },
-    {
       "key": "subcore_09.020_institutional_alignment_certification_evaluation.md::fd9de41cef05",
       "snippet": "overlong-prose | 6. Rights-Floor and Domain Evaluations | The protections covered are **Article I-B** (*Ecological Footprint and Transparency*), **Article II*"
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::8f9a7127dfa3",
       "snippet": "ungrouped | 6. Denial and Revocation Grounds and the One-System Rule | - **Grounds and process:** Subcore 8-D §4.4 Denial and Revocation supplies these, unchang"
-    },
-    {
-      "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::a18313ea1497",
-      "snippet": "ungrouped | 4. Forum Roles and Sequence | - **Lead:** An **Integrity** forum leads each certification pass."
     },
     {
       "key": "subcore_09.030_institutional_certification_seats_sequence_readiness.md::b7e8d3dc6d6f",
@@ -5859,50 +5819,6 @@
       "snippet": "overlong-prose | 3.3 Blockers to Clearing New Material Authority | The lead forum may decline to clear new material authority only for one of these blockers. Bl"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::2d62c33099b3",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Notice first:** The Institution gives the notice of the Institutional Charter amendment that [Ch"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::2eef0acfeb51",
-      "snippet": "overlong | 3.5 Readiness Before an Institution Begins Operations | - **Dissolution only by a forum, after a hearing:** The matter runs with the pre-order findin"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::45bac285e477",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Same Institutional Certification Record and same clocks:** The Institutional Certification Recor"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::4c0055c2c526",
-      "snippet": "overlong | 4. Reopening the Institution's Systems | - **A reopened review of each System:** The lead forum of each System's certification pass opens it "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::4c9566b96c26",
-      "snippet": "overlong | 3.5 Readiness Before an Institution Begins Operations | - **Silence never approves on a first miss:** If the forum misses its clock, the review goes "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::6520413365a1",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Automated where it can be:** The notice, the comparison of the new authority with the Institutio"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::a260ebfbf772",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **No Institutional Certification Record yet:** An Institution with no Institutional Certification "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::b280db40101e",
-      "snippet": "overlong | 4. Reopening the Institution's Systems | - **Once per determination:** Each determination reopens each System once. A cause finding or defect"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::bb4c3d84d2aa",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Classes A, B, and C:** A sentient reviewer in the lead forum confirms every clearance before it "
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::c19c582c8afe",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Clears, does not refuse:** An automated screen may clear the new authority, either outright or w"
-    },
-    {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::dbe5ca4c9b0c",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **If it is not cleared:** The Institution does not exercise the authority and may apply again on t"
-    },
-    {
       "key": "subcore_09.050_new_material_authority_system_reopening.md::e4bbb6eac8b5",
       "snippet": "overlong | 3.1 What Counts as New Material Authority | - a pilot or trial of any of the above that is itself material, judged under [Domain-Specific Materi"
     },
@@ -5915,20 +5831,12 @@
       "snippet": "overlong-prose | 2. Why the Procedure Is the Same for Every Adopter | New authority over others is where an Institution can do the most harm before anyone looks"
     },
     {
-      "key": "subcore_09.050_new_material_authority_system_reopening.md::fba1b1240eda",
-      "snippet": "overlong | 3.2 Recertification for New Material Authority | - **Exceptional circumstances:** A sentient reviewer takes the matter instead, in any class when the"
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::205c3ae578a8",
       "snippet": "ungrouped | 4.2 Reopening Triggers | - **System, Institutional Charter, and portfolio triggers:**"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::2ffeb6330519",
       "snippet": "inline-list | 4.2.3 Blockers to Clearing New Material Authority | - **Never a blocker:** the Institution's size, age, or wealth, or that it has no earlier Insti"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::324651846f88",
-      "snippet": "ungrouped | 3.1 Minimum Record Contents | - **Who and what is certified:**"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::5a0cb88cb82e",
@@ -5963,16 +5871,8 @@
       "snippet": "overlong | 4.3.1 The Two Statuses | - **Provisional certification** is the status of an Institution's first certification, including a n"
     },
     {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::d184cde327ca",
-      "snippet": "overlong | 6.5 Violation Standing Record | - a material defect found under an evaluation that was required of the Institution's own conduct und"
-    },
-    {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::e1a33b87a950",
       "snippet": "overlong-prose | 3. Institutional Certification Record | An **Institutional Certification Record** is bounded and reviewable, and is about one Institution, o"
-    },
-    {
-      "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::eb374f6e1cad",
-      "snippet": "overlong | 3.1 Minimum Record Contents | - **Data types and handling:** for data the Institution handles outside any System, the data types m"
     },
     {
       "key": "subcore_09.060_institutional_alignment_certification_records_recertification.md::fea4efef92e7",
@@ -5987,28 +5887,12 @@
       "snippet": "inline-list | 6. Informal and Small-Scope Records | - **What it looks like locally:** Neighbors sharing food and tools (mutual aid); looking after a sic"
     },
     {
-      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::3e4d824a0c08",
-      "snippet": "ungrouped | 6. Informal and Small-Scope Records | - **Who may ask:**"
-    },
-    {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::4afcd44e1f95",
       "snippet": "overlong | 5. Unnamed Seats in a System Charter or Institutional Charter | - **Keeps their other duties:** The duties they already have under [Subcore 10-B §7.4"
     },
     {
       "key": "subcore_10.010_standing_record_event_types_fields_custody.md::9f15ea0396a6",
       "snippet": "overlong-prose | 2. Why the Detail Is the Same for Every Adopter | Standing Records move between adopters, forums, and systems, and effects on standing are draw"
-    },
-    {
-      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::c107685faa87",
-      "snippet": "ungrouped | 4.1 Fields Every Standing Record Must Carry | - **What and who:**"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::03145932def3",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - **Answer:** It accepts custody, or refers the Standing Record, within the **intake target** of the"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::0daeb90fe261",
-      "snippet": "overlong | 6.3 Collective and Actor-Specific Records | - **Honest error:** A mistake made without knowledge, intent, recklessness, or negligence is an hone"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::12dcfe245a95",
@@ -6019,14 +5903,6 @@
       "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)), named b"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::1d899acf5abb",
-      "snippet": "overlong | 6.3 Collective and Actor-Specific Records | - **Inside an institution or system:** The analysis must say whether the conditions the institution "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::27499f2873e5",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - **Answer:** It accepts custody, or refers the Standing Record, within the **intake target** of the"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::36f9c95b5312",
       "snippet": "ungrouped | 4.7 Forum Boundary | 1. A dispute is filed and the forum keeps a **forum case record**, which is not a Standing Record. O"
     },
@@ -6035,28 +5911,8 @@
       "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architect"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::51fee65d6043",
-      "snippet": "ungrouped | 9.1 Institutional and Local Registrars | - It does not grant or withhold permission to form or operate."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::56c33e3980fd",
-      "snippet": "overlong | 9.3 Backup Record Authority | - It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::5bab2419f57e",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any ope"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::65f901ed85fc",
-      "snippet": "overlong | 8.3 Challenge Received on the Standing Record | - **No contest seat named:** If no contest seat (the office that hears challenges) has been named, t"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::6debc4860c2b",
       "snippet": "overlong | 8.1 Recorder Statements Are Inputs | - **Statements explaining an omission:** Where the statement explains *why* the Standing Record was "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::740cdc9d8cff",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - Anyone may log a gap, without standing, by notice to a forum, a registrar, or the Backup Record Au"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::740d44a8d354",
@@ -6071,14 +5927,6 @@
       "snippet": "overlong | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architect"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::7e57efd68336",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - **Answer:** It authorizes, refuses, or refers the Standing Record within the **intake target** of "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::85bc15c78586",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - It does not verify or authorize a Standing Record, and it does not hear a contest of a Standing Re"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::928ab257a1b5",
       "snippet": "overlong-prose | 7.5 Two Kinds of Standing Record by Subject | The conflicts of interest differ with the subject, so the custody rules differ. A Standing Record"
     },
@@ -6087,68 +5935,20 @@
       "snippet": "overlong | 8.5 Physical Backup and Certified Copies | - **How fast:** A copy request is not a System or Institution step and states no window of its own, "
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::9ee1513f786c",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - **Outside the line:** The Chartered Party cannot choose, appoint, or fund it through a channel the"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::b04de1ab578c",
       "snippet": "overlong | 7.4 No Self-Custody | - **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::b93161cff738",
-      "snippet": "overlong | 9.3 Backup Record Authority | - **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for oper"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::bee2e741b61a",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - It logs the request and routes it the day it arrives."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::bfbbcad3d3a7",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - It does not verify or authorize a Standing Record, and it does not hear a contest of a Standing Re"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::c560f7d2e2ec",
       "snippet": "overlong | 7.2 Named Record-Opening Authority | - **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Recor"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::cbdc3d5ddb10",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - **Silence:** If it has not answered by then, the Standing Record goes to a forum under [Subcore 10"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::cd2702fa8211",
-      "snippet": "ungrouped | 9.1 Institutional and Local Registrars | - It receives a System Charter or Institutional Charter with its Charter Role Map and formation chec"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::d0e412113891",
-      "snippet": "ungrouped | 9.2 Integrity Registrar | - It receives the result with the audited party, the period and scope covered, the method, the date,"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::d958b5f0e620",
-      "snippet": "overlong-prose | 9.4 Backup Record Custodian | **Where it sits:** The **Institutional** forum family, or the local forum where the Chartered Party "
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::ddf106845270",
       "snippet": "overlong | 7.10 Who May Hold a Standing-Record Seat | - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::e02d610ae55b",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - It logs the request and routes it the day it arrives."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::e240b2245bc0",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::ef057b575efe",
       "snippet": "overlong | 7.3 Record Custodian | - **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds t"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::f6d18cf25343",
-      "snippet": "overlong | 9.3 Backup Record Authority | - **Answer:** It authorizes, refuses, or refers the Standing Record within the **intake target** of "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::f88751cb8ba4",
-      "snippet": "ungrouped | 9.2 Integrity Registrar | - **A receipt is not an endorsement:** The registrar's check is administrative. A forum is not bound"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::c5484c0afaef",
@@ -6157,86 +5957,6 @@
     {
       "key": "subcore_10.060_standing_integration.md::4dc8aa423047",
       "snippet": "overlong-prose | 3. Chapter Ten Records Do Not Change | The chart shows the same path as [§1 Purpose, Role, and Scope](#1-purpose-role-and-scope), with the "
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::2c30088d86d4",
-      "snippet": "overlong-prose | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | **Entries for listed acts.** Where the Public Risk Office has made "
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::4780ebd80b74",
-      "snippet": "ungrouped | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **Two practice levels:** A license is for serious or irreversible harm"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::63334ba2f479",
-      "snippet": "overlong | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **The adoption notice:** The practitioner publishes a one-page notice t"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::6759ffe99f9c",
-      "snippet": "ungrouped | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **When it acts:** no other issuer exists or can be reached, the others"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::68b3f91389aa",
-      "snippet": "overlong | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **What counts:** how many independent issuers can be reached, who contr"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::7ca2d918d052",
-      "snippet": "overlong | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **What the institutional forums decide:** A dispute about a host's cond"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::8123a7ae6e94",
-      "snippet": "ungrouped | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **Admission:** The host must admit any sentient who holds the license "
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::91676ad74588",
-      "snippet": "overlong | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **A direct route:** A practitioner who does not want to join, or whom n"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::affe66333f43",
-      "snippet": "ungrouped | 4.5 Practice Licenses and Practice Clearances | - **Open routes and no monopoly:**"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::b25847dfbf36",
-      "snippet": "ungrouped | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **What the host carries:** The host holds the verify-or-authorize, rec"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::b764876fc43f",
-      "snippet": "overlong | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **Two practice levels:** A license is for serious or irreversible harm,"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::f8008e136b3a",
-      "snippet": "ungrouped | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **When:** in a verified emergency, or where an essential service has n"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::f8ceab2704d1",
-      "snippet": "overlong | 4.6 Practice License, Practice Clearance, and Joint Professional Practice | - **Hirers and hosts:** An Operating Party that hires or hosts practition"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::010600cf7659",
-      "snippet": "ungrouped | 3.5 Anti-Constitutional Trust Lock | - **Corrective conditions:**"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::012eb8dd2f65",
-      "snippet": "overlong | 3.6 Dissolution Reformation Lock | - **Permanent form:** where the order records pervasive anti-constitutional conduct or unremedied Ir"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::0b02c6ab7af0",
-      "snippet": "overlong | 3.6 Dissolution Reformation Lock | - **Gate effect:** While the lock stands, the Operating Party lock gate in [Article XIII-A](core_04."
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::3348c385a2c2",
-      "snippet": "overlong | 3.6 Dissolution Reformation Lock | - **Systems:** For a System, the lock bars re-launching or operating the retired System, or a succes"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::4886031246a6",
-      "snippet": "ungrouped | 3.9 Risk Authority Standing Lock | - **At scale:** a risk is *at scale* when it is material to others under [Domain-Specific Materialit"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::880e08709def",
-      "snippet": "overlong | 3.8 Financial Authority Standing Lock | - **Gate effect:** While the lock is outstanding, the gated pathway is closed to the subject and no "
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::ccb6b5b89e52",
-      "snippet": "overlong | 3.6 Dissolution Reformation Lock | - **Restorable form:** where the order records neither permanent-lock ground, the lock ends on a pub"
     },
     {
       "key": "subcore_12.020_protective_containment_and_stasis.md::f8380f03ad1f",
@@ -6283,18 +6003,6 @@
       "snippet": "overlong | 5. Notice, Response, and Resolution | 2. **Response:** the Chartered Party has the response window to answer, contest the facts, or propos"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::85782cfdbb2d",
-      "snippet": "overlong | 12. Review, Fairness, and Enforcement | 6. **Defiance:** Willful defiance by those with authority to decide of a final order, which a good-f"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::85de893fba65",
-      "snippet": "overlong | 7. Contraction Order | - The Operating Party may take up the activity again at any time. That is not a license. Re-expansio"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::9305894ac64c",
-      "snippet": "ungrouped | 12. Review, Fairness, and Enforcement | - **Independent review:** a forum outside the Chartered Party's control line and outside the issuing"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::a2057f81a7bb",
       "snippet": "ungrouped | 3. Opening a Consequence Matter | 1. **Realignment resistance** under **CJS-3.125 §15** (*Accountability: Structural Review, Correctio"
     },
@@ -6319,10 +6027,6 @@
       "snippet": "overlong | 9.3 Deciding and Ordering It | 10. sets a **bar on return:** the order carries a Dissolution Reformation Lock under [Chapter Twelve"
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::d2c39bbfd449",
-      "snippet": "ungrouped | 12. Review, Fairness, and Enforcement | 1. **Binding order, binding successors:** A final order is one that has been reviewed and decided, o"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::df3ead3e3aff",
       "snippet": "overlong-prose | 3. Opening a Consequence Matter | The lead Integrity Forum opens a consequence matter against a Chartered Party, or against a Class P "
     },
@@ -6339,32 +6043,8 @@
       "snippet": "ungrouped | 9.3 Deciding and Ordering It | - remedy to those harmed (restitution, remediation, and compensation, [Chapter Fourteen §7.1 Remedy "
     },
     {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::f3a9521338dd",
-      "snippet": "overlong | 12. Review, Fairness, and Enforcement | 1. **Binding order, binding successors:** A final order is one that has been reviewed and decided, o"
-    },
-    {
       "key": "subcore_12.030_consequence_orders_dissolution.md::fb7818b22535",
       "snippet": "overlong | 8. Supervised Operation and Receivership | - **Two keys for rung 5:** A rung 5 order needs the lead Integrity Forum's decision and the concurre"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::fd3846455c78",
-      "snippet": "ungrouped | 7. Contraction Order | 1. lists each area of [Domain-Specific Materiality](definitions/materiality_and_scrutiny.md#defo-s11"
-    },
-    {
-      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::76d95bef5e32",
-      "snippet": "overlong | 3. Gatekeeper Checks Across Adopters | - **Shared forums:** A forum shared with other adopters under [Chapter Seven §3 What Makes a Body In"
-    },
-    {
-      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::928309cd52ca",
-      "snippet": "overlong | 3. Gatekeeper Checks Across Adopters | - **Lowering a level of trust:** An adopter lowers a level of trust on published reasons, for exampl"
-    },
-    {
-      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::b861d10bdaa3",
-      "snippet": "overlong | 3. Gatekeeper Checks Across Adopters | - **Whose decision it is:** A level of trust is the deciding adopter's own decision. The adopter on "
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::431f20a64f3a",
-      "snippet": "ungrouped | 7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct | - **Infrastructure and tools:**"
     },
     {
       "key": "subcore_14.010_misconduct_pattern_applications.md::5891d6b354d7",
@@ -6393,10 +6073,6 @@
     {
       "key": "subcore_15.020_forum_case_seats_contest_routing.md::b11c91633411",
       "snippet": "ungrouped | 8. Review-Body Assignment and the Constitutional Review Panel | - retry ordinary facts, credibility, sanctions, technical standards, ecological meri"
-    },
-    {
-      "key": "subcore_15.020_forum_case_seats_contest_routing.md::ebc78f408d2b",
-      "snippet": "overlong | 6. Standing-Record Contests | - A challenge raised on a Standing Record before any filing — to the custodian, the record-opening a"
     },
     {
       "key": "subcore_16.010_shared_technical_standards.md::e69700e896e0",

@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 42fdeb4e6a724a1aba913c9a280de4e89051bf187599301b10963ccef5e4b964 -->
+<!-- source-file-sha256: 29fae1f48475741fe0b0f4bf67d8d614f5f841272cdcef89ec3dd3103b61afd3 -->
 <!-- canonical-section-sha256: 6c9ed1bc849533b4f9a2b207ed65d158a237729a5c116f97bd2a855f85e8a34d -->
 <!-- source-title: 5.5 Dissent and Peaceful Protest Carve-Out -->
 <!-- source-anchor: #55-dissent-and-peaceful-protest-carve-out -->

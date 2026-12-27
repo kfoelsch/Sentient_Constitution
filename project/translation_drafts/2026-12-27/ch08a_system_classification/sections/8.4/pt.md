@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 5659103e3ff4c4f75a28cac22a97183dec16f5218211497b6378e0b408100375 -->
 <!-- source-title: 8.4 Insider Reporting of a Domain Crossing -->
 <!-- source-anchor: #84-insider-reporting-of-a-domain-crossing -->

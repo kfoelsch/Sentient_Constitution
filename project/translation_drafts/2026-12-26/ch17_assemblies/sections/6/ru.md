@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
-<!-- canonical-section-sha256: 34f75e913c47bf3a26f977fc82d4ab691fcb16f6fce1c74bc57aa3646b79b52d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
+<!-- canonical-section-sha256: f7bdb8266e54ad7dfacbdbce1e6a3e69eebc70c3e0045aa4ceb03747cf0bcbed -->
 <!-- source-title: 6. Executives -->
 <!-- source-anchor: #6-executives -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -16,4 +16,4 @@
 - **Подотчетность:** исполнительный орган отвечает на вопросы собрания, участвует в его расследованиях и выполняет его правила и бюджет.
 - **Отстранение:** собрание может отстранить исполнительный орган голосованием о недоверии. Голосование не требует указания преемника. Собрание выбирает его в течение недели, а до этого уходящий орган ведет лишь текущие дела.
 - **Срок:** исполнительный орган служит до 5 лет со дня выбора, как первоначального, так и после вотума недоверия.
-- **Раздельные функции:** исполнительный орган инициирует и исполняет акты, а запись и оспаривание остаются в отдельных функциях по [Глава шесть](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- **Раздельные функции:** исполнительный орган инициирует и исполняет акты, а запись и оспаривание остаются в отдельных функциях по [Глава шесть — Функциональная независимость и разделение обязанностей](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).

@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 360d4fd99c51c96bf3973cf347be1995627cd4520025d7b7cacc1f31ddbcd35d -->
+<!-- source-file-sha256: d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506 -->
 <!-- canonical-section-sha256: c5ac3a56d11720f4bf0c209152434b0ea22e9df847c252037662715c39e2e342 -->
 <!-- source-title: 4. Dividing Work Between Tiers -->
 <!-- source-anchor: #4-dividing-work-between-tiers -->

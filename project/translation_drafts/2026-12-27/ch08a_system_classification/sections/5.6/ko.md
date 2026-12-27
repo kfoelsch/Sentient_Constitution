@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 20b0c0da342b8bd8c19cfed82e0f9fc1f184a3374e57f40438a810b49d802bfd -->
 <!-- source-title: 5.6 Class P Ordinary Community Activity -->
 <!-- source-anchor: #56-class-p-ordinary-community-activity -->

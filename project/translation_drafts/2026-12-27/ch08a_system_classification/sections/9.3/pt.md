@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 64b2c18021d53570fa7ef93a23bcbe0b2b666069908dd377ac35a19958adf124 -->
 <!-- source-title: 9.3 Incomplete, Related, and Repeat Challenges -->
 <!-- source-anchor: #93-incomplete-related-and-repeat-challenges -->

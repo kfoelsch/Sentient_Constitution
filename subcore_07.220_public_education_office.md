@@ -266,11 +266,12 @@ The office works with other bodies under the two subsections below.
 <a id="71-evidence-health-and-standards"></a>
 #### 7.1 Evidence, Health, and Standards
 
-For methods, health frameworks, and accessibility, the office works with these bodies:
+For methods, health frameworks, accessibility, and school places, the office works with these bodies:
 
 - **Evidence on methods:** [Subcore 7-J Public Research Evaluation Office](subcore_07.100_public_research_evaluation_office.md#subcore-7-j-public-research-evaluation-office) rates the evidence for the teaching and testing methods the office relies on.
 - **Mental health:** [Subcore 7-Y Public Health Office](subcore_07.250_public_health_office.md#subcore-7-y-public-health-office) supplies the health evidence for the mental-health framework and funds its teaching.
 - **Accessibility:** [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office) sets the accessibility standards its materials and tests meet.
+- **School places:** [Subcore 7-AM Public Essentials Supply Office](subcore_07.390_public_essentials_supply_office.md#subcore-7-am-public-essentials-supply-office) makes sure there are enough places and teachers. This office tells it where learners lack them, and neither office takes part in the other's decisions.
 
 <a id="72-statistics-stewardship-training-and-other-adopters"></a>
 #### 7.2 Statistics, Stewardship, Training, and Other Adopters

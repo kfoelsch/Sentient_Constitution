@@ -1,5 +1,5 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: 7e4020f87cdc9d5c040eb0400ff90fabfee14c379f9e525e1ac187c7276d3d75 -->
 <!-- source-title: SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES -->
 <!-- source-anchor: #subcore-4-g-adoption-transition-architecture-and-operational-pushes -->

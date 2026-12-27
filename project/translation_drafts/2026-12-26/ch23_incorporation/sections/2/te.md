@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17 -->
-<!-- canonical-section-sha256: bed979312d528d5ed1982e3ef94d89b5eb229406f2193f18ae2c738690c513a7 -->
+<!-- source-file-sha256: 9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21 -->
+<!-- canonical-section-sha256: 78e16b699f314a4f02416d9f3a66c98d597d52f05ee3387ba0e67e16b8bed716 -->
 <!-- source-title: 2. Why Incorporation Exists -->
 <!-- source-anchor: #2-why-incorporation-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ అధ్యాయం సేవ చేసే రెండు లక్ష్యాలు:
     - [వర్ధిల్లడం](core_00.000_preamble.md#flourishing): సంవేదనగల జీవులకు తమకు వర్తించే రక్షణలు తెలుస్తాయి;
     - [నిరంతరత](core_00.000_preamble.md#continuity): స్పష్టమైన స్వీకరణ రికార్డు కాలక్రమంలో పాఠ్యాన్ని స్థిరంగా ఉంచుతుంది;
-- రెండవ అధ్యాయ సూత్రాలు:
+- రెండవ అధ్యాయ (*విలువలు మరియు సూత్రాలు*) సూత్రాలు:
   - [§14.4 రాజ్యాంగ అర్థ విరోధాల పరిష్కారం](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
   - [§14.4.3 సమీకరణ స్థాయి](core_02.030_constitutional_interpretation.md#1443-incorporation-layer);
   - [§15.4 చర్య సమయంలో పత్రం](core_02.040_stewardship_capacity_principles.md#154-document-at-action);

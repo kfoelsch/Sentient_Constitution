@@ -1,5 +1,5 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: e9659f3e48c8edf04609712e4c4da454b010cedf9993b1ceb7e8ffa2458a9705 -->
 <!-- source-title: 5. Push 2: Map and Bridge Qualifications onto Constitutional Roles -->
 <!-- source-anchor: #5-push-2-map-and-bridge-qualifications-onto-constitutional-roles -->

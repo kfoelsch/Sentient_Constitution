@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: ca4fd02fd01ed5f29e86271463adb732097a7eb32a698dc52150acbc487bec39 -->
 <!-- source-title: 3.2.2 Hearing Gate -->
 <!-- source-anchor: #322-hearing-gate -->

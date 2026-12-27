@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 7bfea6f2ffa795a1b89b13b726076aa73a4ddc1de0790ead4b55e98ee3317fa7 -->
-<!-- canonical-section-sha256: 757f8262a81cecd7ae6208d6ec4644ba3a6d8cb9fdee431c25ccf9790efcf73d -->
+<!-- source-file-sha256: 5c6af599bd39a6290f441cbc4ff054bde2bcf03bbb39b746dfd0c64f91e74a17 -->
+<!-- canonical-section-sha256: b2ebe65c153887b82a486156a83f45f3a885e03667f45a6b271bf122b3bdc46a -->
 <!-- source-title: 5.2 Stricter External Protections -->
 <!-- source-anchor: #52-stricter-external-protections -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -19,4 +19,4 @@
 
 *Em termos simples: se a lei local ou um tratado for mais rigoroso que esta **Constituição** na proteção dos sencientes, da segurança ou da responsabilização, siga a regra mais rigorosa, salvo se ela exigir violar Segurança ou Verdade. Nesse caso, interprete para maximizar a proteção dentro desses dois limites.*
 
-Quando lei, regulamento ou obrigação de tratado externa válida e aplicável ao adotante impuser proteções mais estritas, prevalece o requisito mais estrito. As proteções podem tratar de sencientes, segurança, integridade epistêmica, transparência ou responsabilização. A regra vale quando o requisito puder ser respeitado sem violar as restrições inegociáveis do Capítulo Dois (Segurança e Verdade). Havendo várias interpretações razoáveis, deve-se favorecer a proteção máxima compatível com essas restrições.
+Quando lei, regulamento ou obrigação de tratado externa válida e aplicável ao adotante impuser proteções mais estritas, prevalece o requisito mais estrito. As proteções podem tratar de sencientes, segurança, integridade epistêmica, transparência ou responsabilização. A regra vale quando o requisito puder ser respeitado sem violar as restrições inegociáveis do Capítulo Dois (*Valores e princípios*) (Segurança e Verdade). Havendo várias interpretações razoáveis, deve-se favorecer a proteção máxima compatível com essas restrições.

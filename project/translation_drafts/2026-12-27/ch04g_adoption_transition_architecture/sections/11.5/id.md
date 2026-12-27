@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
 <!-- canonical-section-sha256: e50af257b71b8390dba8fed2e18dbe953dd9fe2a75f318613ae8aae37d5322bf -->
 <!-- source-title: 11.5 Status and Consequences -->
 <!-- source-anchor: #115-status-and-consequences -->

@@ -1,0 +1,26 @@
+<!-- locale: ar -->
+<!-- source-file-sha256: 629b6cd8d007b664e45d7721991e691fda3a0bdbf03b4688d8720f90e1c89589 -->
+<!-- canonical-section-sha256: 4aa63e5a9bd18268ebd0085dfab2b4bb241bc3c4b7d1c314016f9060f0c5f50d -->
+<!-- source-title: 6. Referral -->
+<!-- source-anchor: #6-referral -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="6-referral"></a>
+### 6. الإحالة
+<details>
+<summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
+
+- المصدر:
+  - [الفصل الخامس عشر §4 الاختصاص الافتراضي والمصالح الأساسية](core_15.000_forum.md#4-default-venue-and-primary-stakes) (15.000 §4); and
+  - [الفصل السادس عشر §3.2 مجالات المنتدى التقنية](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) (16.000 §3.2).
+- يُقرأ مع:
+  - [الهيئة الفرعية 9-E §3.4.2 حين لا يجيز الصمت](subcore_09.050_new_material_authority_system_reopening.md#342-when-silence-does-not-clear); and
+  - [الفصل السادس عشر §5 الحسم في الوقت المناسب ودرجات الأهمية وضوابط منع التأخير](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5).
+
+</details>
+
+<br>
+
+*بعبارات بسيطة، لا يستطيع المكتب التصرف بشأن الخطر بنفسه، فيرسل ما يجده إلى الهيئات القادرة على التصرف. وكل إحالة والرد عليها علنيان.*
+
+يحيل المكتب الخطر إلى الهيئة التي يقع عليها واجب التصرف بشأنه.

@@ -1,6 +1,6 @@
 <!-- locale: fa -->
-<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
-<!-- canonical-section-sha256: 415164c493b02206529734fa749377b22584fd5cf3fc715c70356a764d52bf98 -->
+<!-- source-file-sha256: 973c9455109ccbe6530c066ba40b2f33546b8447a9d468422828af3fd30c0a7e -->
+<!-- canonical-section-sha256: acc7ac2c4d7c7cd5b3171bb76067b0e098ba53d4cd608571712fa64e318f9805 -->
 <!-- source-title: 12.3.2 Learning from Earlier Cases -->
 <!-- source-anchor: #1232-learning-from-earlier-cases -->
 <!-- translation-status: AI-assisted, unreviewed -->

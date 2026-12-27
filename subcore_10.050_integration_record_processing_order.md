@@ -157,14 +157,22 @@ Each integration record must identify the following, in four groups:
 
 *In plain terms: every decision, automated or manual, follows the same eight steps. The two tracks are decided separately and meet only at the final standing effect, where a lock controls.*
 
-The following processing order applies to both automated and manual decisions. It has eight numbered steps, grouped under four headings:
+The following processing order applies to both automated and manual decisions. It has eight numbered steps, grouped into four stages below.
 
-**Prepare the inputs:**
+<a id="51-prepare-the-inputs"></a>
+
+#### 5.1 Prepare the Inputs
+
+First validate the input Standing Records and normalize their descriptors without altering slots:
 
 1. validate the Subcore 10-B Standing Records and their current review status; and
 2. normalize shared descriptors and attachments without changing either slot.
 
-**Decide the consequences on each track:**
+<a id="52-decide-the-consequences-on-each-track"></a>
+
+#### 5.2 Decide the Consequences on Each Track
+
+Next decide contribution consequences and violation consequences on their separate tracks:
 
 3. decide contribution consequences:
    - currentness; and
@@ -182,12 +190,20 @@ The following processing order applies to both automated and manual decisions. I
        - special violation rules; and
        - special locks.
 
-**State the outcome:**
+<a id="53-state-the-outcome"></a>
+
+#### 5.3 State the Outcome
+
+Then state the final standing effect for each gated pathway and the restoration conditions:
 
 5. state one final standing effect for each applicable gated pathway; and
 6. state restoration and reassessment conditions.
 
-**Verify and route:**
+<a id="54-verify-route-and-track-independence"></a>
+
+#### 5.4 Verify, Route, and Track Independence
+
+Finally verify practical enforceability, route qualifying severe findings, and preserve track independence:
 
 7. verify practical enforceability; and
 8. route a qualifying Violation Axis slot 7–9 finding to [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) where anti-constitutional-misconduct designation (ACMD) is at issue.

@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: ebe4795d3e60fed7aca82171e45228c7127e4348c9a50b940f0e6eaac78b7d17 -->
-<!-- canonical-section-sha256: bed979312d528d5ed1982e3ef94d89b5eb229406f2193f18ae2c738690c513a7 -->
+<!-- source-file-sha256: 9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21 -->
+<!-- canonical-section-sha256: 78e16b699f314a4f02416d9f3a66c98d597d52f05ee3387ba0e67e16b8bed716 -->
 <!-- source-title: 2. Why Incorporation Exists -->
 <!-- source-anchor: #2-why-incorporation-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
   - [দুটি সাংবিধানিক লক্ষ্য](core_00.000_preamble.md#two-constitutional-aims): এই অধ্যায় যে দুই লক্ষ্য পূরণ করে:
     - [বিকাশ](core_00.000_preamble.md#flourishing): সংবেদী জীবরা জানেন কোন সুরক্ষা তাঁদের জন্য প্রযোজ্য;
     - [ধারাবাহিকতা](core_00.000_preamble.md#continuity): গ্রহণের স্পষ্ট নথি সময়ের সঙ্গে পাঠ স্থিতিশীল রাখে;
-- অধ্যায় দুইয়ের নীতি:
+- অধ্যায় দুইয়ের (*মূল্যবোধ ও নীতি*) নীতি:
   - [§14.4 সাংবিধানিক অর্থের সংঘাত নিরসন](core_02.030_constitutional_interpretation.md#144-constitutional-meaning-conflict-resolution);
   - [§14.4.3 অন্তর্ভুক্তির স্তর](core_02.030_constitutional_interpretation.md#1443-incorporation-layer);
   - [§15.4 পদক্ষেপের সময়কার নথি](core_02.040_stewardship_capacity_principles.md#154-document-at-action);

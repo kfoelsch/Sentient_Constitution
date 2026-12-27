@@ -1,5 +1,5 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 58f863c8f19272c27c602a1cef75ae90b30d7e1e43ce643c67fb24f2c20760ad -->
 <!-- source-title: 2. Why Systems Are Classified -->
 <!-- source-anchor: #2-why-systems-are-classified -->
