@@ -1,5 +1,5 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: ced19a00d5ad56b35f812cc3aee3dfbc34a2abc5b8b50053afc7b54fe718bbc1 -->
+<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
 <!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->

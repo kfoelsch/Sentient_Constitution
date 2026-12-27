@@ -233,6 +233,109 @@
           "draft_sha256": "f287bde099e6496d2d3eb04128521b27c943a7be78a1bce348bcea8aacf1b623"
         }
       }
+    },
+    "2": {
+      "source_title": "2. Why At-Risk Sentients and Survivors Need Explicit Safeguards",
+      "source_anchor": "2-why-at-risk-sentients-and-survivors-need-explicit-safeguards",
+      "source_section_sha256": "13222d24ae1b34d14174eced6c721011f855478a200801255a65076880944f21",
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ar.md",
+          "draft_sha256": "d9a05246cc692db22c1415fe2bca45b37009563c807ebde23dbcc1abc2fe4626"
+        },
+        "bn": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/bn.md",
+          "draft_sha256": "2d747b1800e1af2576f4ed1470a10a4701582469ae5a5f5afee7b6f6dd41404d"
+        },
+        "es": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/es.md",
+          "draft_sha256": "97ad58d213b20346938133c68b779ca177ecbef1b8d2d33ed53d250d3e2792e5"
+        },
+        "fa": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/fa.md",
+          "draft_sha256": "25787d24a2cd27e6f25d6e6e361cc72b0eca7862ed9a5a01eca84fc8d0bdcd28"
+        },
+        "fr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/fr.md",
+          "draft_sha256": "f33602647cdf9ebaf19ec5ddb99a63be91958f3330dd94b7e8fc6b45a7189627"
+        },
+        "hi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/hi.md",
+          "draft_sha256": "4822c86fbe27aa1910054e65e8bd205d1c0293017b93219c188e3d3b53c91cb5"
+        },
+        "id": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/id.md",
+          "draft_sha256": "74de381f8e4abccd65a745fd77524fd0f6ab80b8071d9c791506f0dc00e25158"
+        },
+        "ja": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ja.md",
+          "draft_sha256": "a7aac2318b0dab8f472182e0705385d872e097481ea25342f3a020f5e36c10a2"
+        },
+        "ko": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ko.md",
+          "draft_sha256": "bad9130409b439485eeb0430558fe8b04f4d06293ce58bb8a7922f01dd1e8324"
+        },
+        "mr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/mr.md",
+          "draft_sha256": "8512826a25c493d29c23e83e170bb2f619fd153bfb7d3ea2299478efe0d8c3be"
+        },
+        "pt": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/pt.md",
+          "draft_sha256": "205cacf468c7d398bd6c2d64b2a6bdebd13ebac5e0e766dab35488f40de65da4"
+        },
+        "ru": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ru.md",
+          "draft_sha256": "a7ac900918a22e7b00d23652756d1b94bc26436849a9db4c79328ca3081b0352"
+        },
+        "ta": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ta.md",
+          "draft_sha256": "690da3be2b1792e5d496a047b700608dc27ddbc04b12bd9bd671ad669b830670"
+        },
+        "te": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/te.md",
+          "draft_sha256": "64a7bdd0d13360f2c92fa1b9f94703c203020c166d9278a531742e492be41d63"
+        },
+        "th": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/th.md",
+          "draft_sha256": "31f05d19dba36f522b7fc4137487a0f129b839182be59fc98f436d198a6062d2"
+        },
+        "tr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/tr.md",
+          "draft_sha256": "619270f64f9294c026b24167a2ba5f21003d22ecb8822a435c5e825e1ff0b53e"
+        },
+        "ur": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ur.md",
+          "draft_sha256": "030cc78121e026d341b8c782e99f98b506d000f25a7fd5deb780385761cf7fa0"
+        },
+        "vi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/vi.md",
+          "draft_sha256": "4f567e4f96a7317446037abcf3cf9f19111df743822ee5da3157f2eeab232746"
+        },
+        "zh": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/zh.md",
+          "draft_sha256": "cbf6c28337e525a7cdfeb5fab87b42dde43b04ade74e19eda50dbcc01d48ddf1"
+        }
+      }
     }
   }
 }

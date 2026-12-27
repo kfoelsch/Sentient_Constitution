@@ -5,8 +5,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 1 · Partial 61 · Recheck 0 · No tracked draft 71
-- Current complete draft units: 15542/52839 (29.4%; heading × language); partial 152, stale 4503, invalid 0, missing 32642, other/duplicate 0
-- Files with source or draft reconciliation flags: 59
+- Current complete draft units: 14896/52839 (28.2%; heading × language); partial 190, stale 5149, invalid 0, missing 32604, other/duplicate 0
+- Files with source or draft reconciliation flags: 58
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -24,24 +24,24 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/3154 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1330 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 7 | 0 | 7 | 2394/7353 | 7 |
-| 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 1102/1235 | 1 |
+| 04 · Chapter Four: Foundational Rights | 14 | 0 | 7 | 0 | 7 | 2299/7353 | 7 |
+| 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 1026/1235 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 304/1330 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 551/15618 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 0 | 7 | 19/4123 | 1 |
-| 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 627/1862 | 5 |
-| 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1615/2755 | 7 |
-| 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 2 | 0 | 0 | 247/323 | 2 |
-| 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 4 | 0 | 0 | 1273/1767 | 4 |
+| 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 608/1862 | 5 |
+| 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1501/2755 | 7 |
+| 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 2 | 0 | 0 | 228/323 | 2 |
+| 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 4 | 0 | 0 | 1216/1767 | 4 |
 | 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 285/437 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 1083/1311 | 2 |
-| 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 817/1007 | 3 |
-| 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 1159/1539 | 5 |
+| 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 741/1007 | 3 |
+| 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 1083/1539 | 5 |
 | 17 · Chapter Seventeen: Assemblies | 2 | 0 | 2 | 0 | 0 | 950/1007 | 2 |
-| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 418/2717 | 4 |
-| 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 1368/1786 | 8 |
+| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 399/2717 | 3 |
+| 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 1349/1786 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 228/323 | 2 |
-| 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 589/684 | 1 |
+| 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 513/684 | 1 |
 | 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 1 | 0 | 0 | 0 | 285/285 | 0 |
 | 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 0 | 1 | 0 | 0 | 228/266 | 1 |
 
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 818 | 8 | 237 | 1718 | 0 |
-| Bengali (bn) | 818 | 8 | 237 | 1718 | 0 |
-| Spanish (es) | 818 | 8 | 237 | 1718 | 0 |
-| Persian (fa) | 818 | 8 | 237 | 1718 | 0 |
-| French (fr) | 818 | 8 | 237 | 1718 | 0 |
-| Hindi (hi) | 818 | 8 | 237 | 1718 | 0 |
-| Indonesian (id) | 818 | 8 | 237 | 1718 | 0 |
-| Japanese (ja) | 818 | 8 | 237 | 1718 | 0 |
-| Korean (ko) | 818 | 8 | 237 | 1718 | 0 |
-| Marathi (mr) | 818 | 8 | 237 | 1718 | 0 |
-| Portuguese (pt) | 818 | 8 | 237 | 1718 | 0 |
-| Russian (ru) | 818 | 8 | 237 | 1718 | 0 |
-| Tamil (ta) | 818 | 8 | 237 | 1718 | 0 |
-| Telugu (te) | 818 | 8 | 237 | 1718 | 0 |
-| Thai (th) | 818 | 8 | 237 | 1718 | 0 |
-| Turkish (tr) | 818 | 8 | 237 | 1718 | 0 |
-| Urdu (ur) | 818 | 8 | 237 | 1718 | 0 |
-| Vietnamese (vi) | 818 | 8 | 237 | 1718 | 0 |
-| Chinese (zh) | 818 | 8 | 237 | 1718 | 0 |
+| Arabic (ar) | 784 | 10 | 271 | 1716 | 0 |
+| Bengali (bn) | 784 | 10 | 271 | 1716 | 0 |
+| Spanish (es) | 784 | 10 | 271 | 1716 | 0 |
+| Persian (fa) | 784 | 10 | 271 | 1716 | 0 |
+| French (fr) | 784 | 10 | 271 | 1716 | 0 |
+| Hindi (hi) | 784 | 10 | 271 | 1716 | 0 |
+| Indonesian (id) | 784 | 10 | 271 | 1716 | 0 |
+| Japanese (ja) | 784 | 10 | 271 | 1716 | 0 |
+| Korean (ko) | 784 | 10 | 271 | 1716 | 0 |
+| Marathi (mr) | 784 | 10 | 271 | 1716 | 0 |
+| Portuguese (pt) | 784 | 10 | 271 | 1716 | 0 |
+| Russian (ru) | 784 | 10 | 271 | 1716 | 0 |
+| Tamil (ta) | 784 | 10 | 271 | 1716 | 0 |
+| Telugu (te) | 784 | 10 | 271 | 1716 | 0 |
+| Thai (th) | 784 | 10 | 271 | 1716 | 0 |
+| Turkish (tr) | 784 | 10 | 271 | 1716 | 0 |
+| Urdu (ur) | 784 | 10 | 271 | 1716 | 0 |
+| Vietnamese (vi) | 784 | 10 | 271 | 1716 | 0 |
+| Chinese (zh) | 784 | 10 | 271 | 1716 | 0 |
 
 ## Published translations and review
 
@@ -129,11 +129,11 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.000_rights_part_a.md) | partial · pin changed · 2 unmatched headings | 247/722 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.010_rights_part_b.md) | partial · pin changed | 418/665 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
-| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.020_rights_part_c.md) | partial · pin changed | 399/608 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
+| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.020_rights_part_c.md) | partial · pin changed | 323/608 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.030_rights_part_d.md) | partial · pin changed · 2 unmatched headings | 646/836 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.040_rights_part_e.md) | partial · pin changed | 209/418 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.050_rights_part_f.md) | partial · pin changed · 1 unmatched headings | 209/437 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
-| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.060_rights_part_g.md) | partial · pin changed · 1 unmatched headings | 266/380 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
+| [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.060_rights_part_g.md) | partial · pin changed · 1 unmatched headings | 247/380 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [SUBCORE 4-A: DATA TYPES](../../subcore_04.010_data_types.md) | untracked | 0/722 | — |
 | [SUBCORE 4-B: DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL](../../subcore_04.020_data_governance_and_control.md) | untracked | 0/456 | — |
 | [SUBCORE 4-C: OPEN AND AUDIT-ACCESSIBLE DATA TYPES (E, G, O)](../../subcore_04.030_data_types_open_and_audit.md) | untracked | 0/171 | — |
@@ -148,7 +148,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](../../core_05.000_charters.md) | partial · pin changed | 1102/1235 | [coverage](2026-12-25/ch05_charters/coverage.json) |
+| [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](../../core_05.000_charters.md) | partial · pin changed | 1026/1235 | [coverage](2026-12-25/ch05_charters/coverage.json) |
 
 </details>
 
@@ -228,7 +228,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](../../core_09.000_institutional_alignment_certification_evaluation.md) | partial · pin changed | 57/114 | [coverage](2026-12-25/ch09_institutional_alignment/coverage.json) |
 | [SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS](../../subcore_09.010_institution_class_evaluation_items.md) | partial · pin changed | 190/228 | [coverage](2026-12-25/ch09a_institution_class/coverage.json) |
-| [SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | partial · pin changed | 133/228 | [coverage](2026-12-25/ch09b_institutional_evaluation/coverage.json) |
+| [SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | partial · pin changed | 114/228 | [coverage](2026-12-25/ch09b_institutional_evaluation/coverage.json) |
 | [SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | partial · pin changed | 57/133 | [coverage](2026-12-25/ch09c_seats_sequence_readiness/coverage.json) |
 | [SUBCORE 9-D: INSTITUTIONAL ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | partial · pin changed | 190/285 | [coverage](2026-12-25/ch09d_forum_process_outcomes/coverage.json) |
 | [SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS](../../subcore_09.050_new_material_authority_system_reopening.md) | untracked | 0/266 | — |
@@ -242,7 +242,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER TEN: STANDING ASSESSMENT](../../core_10.000_standing_assessment.md) | partial · pin changed | 57/114 | [coverage](2026-12-25/ch10_standing_assessment/coverage.json) |
 | [SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS](../../subcore_10.010_standing_record_event_types_fields_custody.md) | partial · pin changed | 76/228 | [coverage](2026-12-25/ch10a_standing_record_fields/coverage.json) |
-| [SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED](../../subcore_10.020_standing_assessment.md) | partial · pin changed | 817/988 | [coverage](2026-12-25/ch10b_standing_records/coverage.json) |
+| [SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED](../../subcore_10.020_standing_assessment.md) | partial · pin changed | 703/988 | [coverage](2026-12-25/ch10b_standing_records/coverage.json) |
 | [SUBCORE 10-C: ROUTE DESCRIPTOR AND CONSTITUTIONAL INPUT TABLES](../../subcore_10.030_route_descriptor_constitutional_input_tables.md) | partial · pin changed | 76/361 | [coverage](2026-12-25/ch10c_route_and_constitutional_inputs/coverage.json) |
 | [SUBCORE 10-D: STANDING MEASUREMENT — QUESTION 2, HOW GOOD OR BAD WAS IT?](../../subcore_10.040_standing_measurement.md) | partial · pin changed | 437/532 | [coverage](2026-12-25/ch10d_standing_measurement/coverage.json) |
 | [SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER](../../subcore_10.050_integration_record_processing_order.md) | partial · pin changed | 76/133 | [coverage](2026-12-25/ch10e_integration_record_processing_order/coverage.json) |
@@ -255,7 +255,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](../../core_11.000_contribution_consequences.md) | partial · pin changed | 76/114 | [coverage](2026-12-25/ch11_contribution_consequences/coverage.json) |
-| [SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE](../../subcore_11.010_recency_competency_clearance.md) | partial · pin changed | 171/209 | [coverage](2026-12-25/ch11a_recency_competency_clearance/coverage.json) |
+| [SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE](../../subcore_11.010_recency_competency_clearance.md) | partial · pin changed | 152/209 | [coverage](2026-12-25/ch11a_recency_competency_clearance/coverage.json) |
 
 </details>
 
@@ -263,10 +263,10 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](../../core_12.000_violation_consequences.md) | partial · pin changed | 912/1026 | [coverage](2026-12-25/ch12_violation_consequences/coverage.json) |
+| [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](../../core_12.000_violation_consequences.md) | partial · pin changed | 893/1026 | [coverage](2026-12-25/ch12_violation_consequences/coverage.json) |
 | [SUBCORE 12-A: SPECIAL LOCKS IN DETAIL](../../subcore_12.010_special_locks.md) | partial · pin changed | 76/266 | [coverage](2026-12-25/ch12a_special_locks/coverage.json) |
-| [SUBCORE 12-B: PROTECTIVE CONTAINMENT, ADJUDICATION SANDBOXES, AND LONG-TERM STASIS](../../subcore_12.020_protective_containment_and_stasis.md) | partial · pin changed | 133/152 | [coverage](2026-12-25/ch12b_protective_containment_and_stasis/coverage.json) |
-| [SUBCORE 12-C: CONSEQUENCE ORDERS AND DISSOLUTION](../../subcore_12.030_consequence_orders_dissolution.md) | partial · pin changed | 152/323 | [coverage](2026-12-25/ch12c_consequence_orders_dissolution/coverage.json) |
+| [SUBCORE 12-B: PROTECTIVE CONTAINMENT, ADJUDICATION SANDBOXES, AND LONG-TERM STASIS](../../subcore_12.020_protective_containment_and_stasis.md) | partial · pin changed | 114/152 | [coverage](2026-12-25/ch12b_protective_containment_and_stasis/coverage.json) |
+| [SUBCORE 12-C: CONSEQUENCE ORDERS AND DISSOLUTION](../../subcore_12.030_consequence_orders_dissolution.md) | partial · pin changed | 133/323 | [coverage](2026-12-25/ch12c_consequence_orders_dissolution/coverage.json) |
 
 </details>
 
@@ -292,9 +292,9 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md) | partial · pin changed | 551/646 | [coverage](2026-12-26/ch15_forum_standards_routing_cases/coverage.json) |
+| [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md) | partial · pin changed | 532/646 | [coverage](2026-12-26/ch15_forum_standards_routing_cases/coverage.json) |
 | [SUBCORE 15-A: FORUM INTAKE AND DEFAULT VENUE](../../subcore_15.010_forum_intake_default_venue.md) | partial · pin changed | 114/171 | [coverage](2026-12-26/ch15a_forum_intake_default_venue/coverage.json) |
-| [SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING](../../subcore_15.020_forum_case_seats_contest_routing.md) | partial · pin changed | 152/190 | [coverage](2026-12-26/ch15b_forum_case_seats_contest_routing/coverage.json) |
+| [SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING](../../subcore_15.020_forum_case_seats_contest_routing.md) | partial · pin changed | 95/190 | [coverage](2026-12-26/ch15b_forum_case_seats_contest_routing/coverage.json) |
 
 </details>
 
@@ -302,10 +302,10 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_16.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 665/912 | [coverage](2026-12-26/ch16_forum_families_escalation_timeliness_support/coverage.json) |
-| [SUBCORE 16-A: SHARED TECHNICAL STANDARDS](../../subcore_16.010_shared_technical_standards.md) | partial · pin changed | 114/133 | [coverage](2026-12-26/ch16a_shared_technical_standards/coverage.json) |
-| [SUBCORE 16-B: STAGE TARGETS AND OUTER BOUNDS](../../subcore_16.020_stage_targets_outer_bounds.md) | partial · pin changed | 76/114 | [coverage](2026-12-26/ch16b_stage_targets_outer_bounds/coverage.json) |
-| [SUBCORE 16-C: FORUM CONTINUITY](../../subcore_16.030_forum_continuity.md) | partial · pin changed | 228/266 | [coverage](2026-12-26/ch16c_forum_continuity/coverage.json) |
+| [CHAPTER SIXTEEN: FORUM FAMILIES, ESCALATION, TIMELY RESOLUTION, AND SUPPORT](../../core_16.000_forum_families_escalation_timeliness_support.md) | partial · pin changed | 646/912 | [coverage](2026-12-26/ch16_forum_families_escalation_timeliness_support/coverage.json) |
+| [SUBCORE 16-A: SHARED TECHNICAL STANDARDS](../../subcore_16.010_shared_technical_standards.md) | partial · pin changed | 95/133 | [coverage](2026-12-26/ch16a_shared_technical_standards/coverage.json) |
+| [SUBCORE 16-B: STAGE TARGETS AND OUTER BOUNDS](../../subcore_16.020_stage_targets_outer_bounds.md) | partial · pin changed | 57/114 | [coverage](2026-12-26/ch16b_stage_targets_outer_bounds/coverage.json) |
+| [SUBCORE 16-C: FORUM CONTINUITY](../../subcore_16.030_forum_continuity.md) | partial · pin changed | 209/266 | [coverage](2026-12-26/ch16c_forum_continuity/coverage.json) |
 | [SUBCORE 16-D: FORUM RECORD RETENTION AND CUSTODY](../../subcore_16.040_forum_record_retention_custody.md) | partial · pin changed | 76/114 | [coverage](2026-12-26/ch16d_forum_record_retention_custody/coverage.json) |
 
 </details>
@@ -324,9 +324,9 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER EIGHTEEN: ENFORCEMENT](../../core_18.000_enforcement.md) | partial · pin changed | 171/247 | [coverage](2026-12-26/ch18_enforcement/coverage.json) |
-| [SUBCORE 18-A: SPECIAL ENFORCEMENT](../../subcore_18.010_special_enforcement.md) | partial · pin changed | 152/437 | [coverage](2026-12-26/ch18a_special_enforcement/coverage.json) |
+| [SUBCORE 18-A: SPECIAL ENFORCEMENT](../../subcore_18.010_special_enforcement.md) | partial · pin changed | 133/437 | [coverage](2026-12-26/ch18a_special_enforcement/coverage.json) |
 | [SUBCORE 18-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_18.020_special_enforcement_procedure.md) | partial · pin changed | 38/399 | [coverage](2026-12-26/ch18b_special_enforcement_procedure/coverage.json) |
-| [SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_18.030_domestic_violence_and_coercive_control.md) | partial · pin changed | 19/342 | [coverage](2026-12-27/ch18c_domestic_violence_coercive_control/coverage.json) |
+| [SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_18.030_domestic_violence_and_coercive_control.md) | partial | 19/342 | [coverage](2026-12-27/ch18c_domestic_violence_coercive_control/coverage.json) |
 | [SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS](../../subcore_18.040_violence_risk_and_survivor_safeguards.md) | partial | 19/285 | [coverage](2026-12-27/ch18d_violence_risk_survivor_safeguards/coverage.json) |
 | [SUBCORE 18-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION](../../subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md) | partial | 19/247 | [coverage](2026-12-27/ch18e_trauma_informed_participation_safe_contact_data_protection/coverage.json) |
 | [SUBCORE 18-F: EXCEPTIONAL POWERS OVERSIGHT](../../subcore_18.060_exceptional_powers_oversight.md) | untracked | 0/513 | — |
@@ -343,7 +343,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 19-B: SELECTION FUNDING](../../subcore_19.020_selection_funding.md) | partial · pin changed | 133/171 | [coverage](2026-12-26/ch19b_selection_funding/coverage.json) |
 | [SUBCORE 19-C: VOTING ENTITLEMENT](../../subcore_19.030_voting_entitlement.md) | partial · pin changed | 171/209 | [coverage](2026-12-26/ch19c_voting_entitlement/coverage.json) |
 | [SUBCORE 19-D: SORTITION INTEGRITY](../../subcore_19.040_sortition_integrity.md) | partial · pin changed | 95/133 | [coverage](2026-12-26/ch19d_sortition_integrity/coverage.json) |
-| [SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES](../../subcore_19.050_role_holders_interpretive_bodies.md) | partial · pin changed | 76/114 | [coverage](2026-12-26/ch19e_role_holders_interpretive_bodies/coverage.json) |
+| [SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES](../../subcore_19.050_role_holders_interpretive_bodies.md) | partial · pin changed | 57/114 | [coverage](2026-12-26/ch19e_role_holders_interpretive_bodies/coverage.json) |
 | [SUBCORE 19-F: BINDING COLLECTIVE CHOICE](../../subcore_19.060_binding_collective_choice.md) | partial · pin changed | 76/133 | [coverage](2026-12-26/ch19f_binding_collective_choice/coverage.json) |
 | [SUBCORE 19-G: PUBLIC FUNCTION HANDOVER](../../subcore_19.070_public_function_handover.md) | partial · pin changed | 228/285 | [coverage](2026-12-26/ch19g_public_function_handover/coverage.json) |
 
@@ -362,7 +362,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_21.000_amendment_ratification.md) | partial · pin changed | 589/684 | [coverage](2026-12-26/ch21_amendment_ratification/coverage.json) |
+| [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_21.000_amendment_ratification.md) | partial · pin changed | 513/684 | [coverage](2026-12-26/ch21_amendment_ratification/coverage.json) |
 
 </details>
 

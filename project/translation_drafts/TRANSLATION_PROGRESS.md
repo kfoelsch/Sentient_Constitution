@@ -32,9 +32,9 @@ Subcore 18-A special enforcement is partially drafted in [Subcore 18-A special e
 
 Subcore 18-B special enforcement procedure is partially drafted in [Subcore 18-B special enforcement procedure](2026-12-26/ch18b_special_enforcement_procedure/README.md). The introduction and §§3.1 and 3.4 have unreviewed drafts in all 19 languages. Sections 1, 3.2, and 3.3 have partial drafts.
 
-Subcore 18-C domestic violence and coercive control is partially drafted in [Subcore 18-C domestic violence and coercive control](2026-12-27/ch18c_domestic_violence_coercive_control/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
+Subcore 18-C domestic violence and coercive control is partially drafted in [Subcore 18-C domestic violence and coercive control](2026-12-27/ch18c_domestic_violence_coercive_control/README.md). The introduction is drafted and §§1 and 2 have partial drafts in all 19 languages.
 
-Subcore 18-D violence risk and survivor safeguards is partially drafted in [Subcore 18-D violence risk and survivor safeguards](2026-12-27/ch18d_violence_risk_survivor_safeguards/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
+Subcore 18-D violence risk and survivor safeguards is partially drafted in [Subcore 18-D violence risk and survivor safeguards](2026-12-27/ch18d_violence_risk_survivor_safeguards/README.md). The introduction is drafted and §§1 and 2 have partial drafts in all 19 languages.
 
 Subcore 18-E trauma-informed participation, safe contact, and data protection is partially drafted in [Subcore 18-E trauma-informed participation, safe contact, and data protection](2026-12-27/ch18e_trauma_informed_participation_safe_contact_data_protection/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
 
@@ -313,7 +313,7 @@ are unreviewed and unpublished.
 
 ### Subcore 18-C domestic violence and coercive control current-source pass (2026-12-27)
 
-Current `subcore_18.030_domestic_violence_and_coercive_control.md` has SHA-256 `ced19a00d5ad56b35f812cc3aee3dfbc34a2abc5b8b50053afc7b54fe718bbc1`.
+Current `subcore_18.030_domestic_violence_and_coercive_control.md` has SHA-256 `419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978`. The previous draft pin was `ced19a00d5ad56b35f812cc3aee3dfbc34a2abc5b8b50053afc7b54fe718bbc1`. Move 2686 changed a citation in an undrafted section; the drafted section hashes remain unchanged.
 The pre-renumbering `subcore_19.030_domestic_violence_and_coercive_control.md` at `f7581ef16^` has SHA-256
 `419df6f2dc900a53c92d099436a7cf9bf70ac69a4a1d379cad0d432fd92f54bf`. The line comparison matches 233/272 current
 lines, or 233 after normalizing link destinations. Remaining
