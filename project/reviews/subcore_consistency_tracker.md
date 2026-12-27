@@ -127,6 +127,7 @@ Baseline counts (2026-12-11; heavy bullets, over 350 visible characters per `LON
 | 56c | 17-C | [subcore_16.030_forum_continuity.md](../../subcore_16.030_forum_continuity.md) | Done | Added 2026-12-15 from CF-15.450 |
 | 56d | 17-D | [subcore_16.040_forum_record_retention_custody.md](../../subcore_16.040_forum_record_retention_custody.md) | Done | Added 2026-12-15 from CF-15.465 |
 | 57 | 18-A | [subcore_17.010_taxation.md](../../subcore_17.010_taxation.md) | Done |  |
+| 57a | 17-B (new numbering) | [subcore_17.020_public_spending.md](../../subcore_17.020_public_spending.md) | Done 2026-12-27 (move 2818; custodian signed off) | New 2026-12-27 (move 2761) |
 | 58 | 19-A | [subcore_18.010_special_enforcement.md](../../subcore_18.010_special_enforcement.md) | Done 2026-12-18 (custodian signed off) | former chapter: "this chapter" / "Chapter scope" residue; placement block lacks Upstream/Downstream lines |
 | 59 | 19-B | [subcore_18.020_special_enforcement_procedure.md](../../subcore_18.020_special_enforcement_procedure.md) | Done 2026-12-18 (custodian signed off) |  |
 | 60 | 19-C | [subcore_18.030_domestic_violence_and_coercive_control.md](../../subcore_18.030_domestic_violence_and_coercive_control.md) | Done 2026-12-18 (custodian signed off) | placement block lacks Upstream/Downstream lines |

@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2767:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2767_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2767_ARCHIVED_2026-12-27.md) (base commit `6b8ba5f574`). Entries retain their original wording.
-
-**Two thousand seven hundred and sixty-eighth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.2.1, 5.2.2, 5.2.3 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2768:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2768_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2768_ARCHIVED_2026-12-27.md) (base commit `1e4e35019`). Entries retain their original wording.
 
 **Two thousand seven hundred and sixty-ninth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 4, 4.1, 6, 7, 8 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and sixteenth move (Draft consular and contracting office translations, custodian, asked in session, 2026-12-27).** Added Subcore 7-O §2 and 7-R §§2 and 6 in all 19 languages. Checked the historical signed administrative text and citation or layout changes. Other changed text remains pending. Updated coverage and the tracker. Drafts are unreviewed and unpublished. Committed.
 
 **Two thousand eight hundred and seventeenth move (Reconcile citation titles in translation drafts, custodian, asked in session, 2026-12-27).** Updated verified citation-title changes across Chapters 13–17 and 21–23 in all 19 languages. Chapter 22 §5.2 also replaces an Urdu paragraph in the Arabic draft. Preserved older pins for substantive changes, refreshed coverage hashes, and updated the tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and eighteenth move (Custodian sign-off for Subcore 17-B, custodian decision, 2026-12-27, sign-off only).** The custodian signed off on [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle), covering the whole file as of move 2814. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01 and in the subcore consistency tracker. No rule changed. Committed.
 
 **Next file:** [README.md](README.md)

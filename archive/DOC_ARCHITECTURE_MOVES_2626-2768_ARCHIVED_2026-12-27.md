@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2767
+# Archived doc_architecture move history: moves 2626–2768
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -294,3 +294,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and sixty-sixth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 5.1, 5.3 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and sixty-seventh move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6.3.4 in all 19 languages. Drafted the new §6.3.4 from move 2761 and refreshed source pins for the current file. The previously drafted §9.2.3 includes the bullet added in move 2754. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and sixty-eighth move (Draft Subcore 7-D public information office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.2.1, 5.2.2, 5.2.3 in all 19 languages. Compared these sections with the signed baseline at move 2113; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
