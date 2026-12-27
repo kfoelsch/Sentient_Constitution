@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2692:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2692_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2692_ARCHIVED_2026-12-27.md) (base commit `5033e57ee7`). Entries retain their original wording.
-
-**Two thousand six hundred and ninety-third move (Subcore 4-G chart: Push 4 and Push 5 also lead to section 10, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has direct links from Push 4 and Push 5 to the verified gate in section 10, because section 10 says that each phase gate checks progress across all five pushes. The links through section 9 stay. No operative text changed. Committed.
+**Historical moves 2626–2693:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2693_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2693_ARCHIVED_2026-12-27.md) (base commit `4895805a18`). Entries retain their original wording.
 
 **Two thousand six hundred and ninety-fourth move (Tier 2 chapter_s1_purpose baseline cleared: 97 → 0, custodian, asked in session, 2026-12-27, no change of meaning).** Standardized §1 Purpose, Role, and Subcore scope lead-in labels across 57 subcore files: renamed `**Scope:**` / `**Chapter scope:**` to `**Subcore scope:**` in 30 subcore files, added `**Subcore scope:**` lead-ins in 7 subcore files (`subcore_12.020`, `12.030`, `16.010`–`16.040`, `20.010`), and added `**Purpose:**`, `**Role:**`, and `**Subcore scope:**` lead-ins in 20 subcore files (`subcore_04.010`, `08.030`, `08.050`, `09.010`, `09.030`, `09.050`, `10.010`, `10.030`, `10.050`, `11.010`, `12.010`, `13.010`, `15.010`, `15.020`, `19.010`–`19.060`). Resolved two touched-line `CHAPTER-CITE-NAME-01` ripples (`subcore_04.010`, `subcore_20.010`), cleared `tools/architecture/baselines/chapter_s1_purpose.json` to 0, and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and forty-first move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§11, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.4, 11.5, 11.6, 11.7 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
 **Two thousand seven hundred and forty-second move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§12, 12.1, 12.1.1, 12.1.2, 12.2, 12.2.1, 12.2.2, 12.2.3, 12.3, 12.3.1, 12.3.2 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
+
+**Two thousand seven hundred and forty-third move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§subcore, 3 in all 19 languages. Updated coverage hashes and the translation tracker. All headings are drafted. Committed.
 
 **Next file:** [README.md](README.md)

@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2692
+# Archived doc_architecture move history: moves 2626–2693
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -144,3 +144,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and ninety-first move (Subcore 4-G chart: Push 1 also leads to Push 4, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 1 to Push 4, because section 7 says that Push 4 migrates the legacy landscape mapped in Push 1. The link through Push 3 stays. Invisible spacer links were adjusted to keep the chart centered and free of crossings. No operative text changed. Committed.
 
 **Two thousand six hundred and ninety-second move (Subcore 4-G chart: Push 3 also leads to section 9, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 3 to section 9, because section 9 trains the staff of Push 3 institutions as well as those of Push 4 and Push 5. No operative text changed. Committed.
+
+**Two thousand six hundred and ninety-third move (Subcore 4-G chart: Push 4 and Push 5 also lead to section 10, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has direct links from Push 4 and Push 5 to the verified gate in section 10, because section 10 says that each phase gate checks progress across all five pushes. The links through section 9 stay. No operative text changed. Committed.
