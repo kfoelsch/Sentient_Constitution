@@ -218,6 +218,7 @@ The gauge is read by rule, not chosen:
   - **Above the normal mark:** the gauge follows the weakest of output, work, and median income, so that gains at the top alone never read as a boom.
   - **Below it:** the gauge gives most weight to how the median sentient and those below the median are faring.
 - **Steady but quick to help:**
+  - **Seasons taken out:** each reading is adjusted for the usual pattern of the seasons, by a published method, so that an ordinary slow season never reads as a slump or a busy one as a boom. A season that is worse or better than usual still shows.
   - **Smoothed:** the **gauge setting**, which everything in this file follows, is the average of the last two quarterly readings.
   - **A sharp fall:** where the latest reading is lower than the one before by more than a published amount, the setting is the latest reading alone.
   - **In doubt:** where a figure cannot be verified, the last verified setting stays in force until it can.
@@ -288,6 +289,18 @@ Extra spending can push prices up further when goods are scarce. Where high infl
 - **General spending waits:** other adjustable spending stays at its normal level. It returns to the formula by degrees as prices settle.
 
 The Public Stewardship Office publishes what counts as high inflation with the tests of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test).
+
+<a id="64-through-the-seasons"></a>
+#### 6.4 Through the Seasons
+
+Work and need rise and fall with the seasons, even in a steady economy. The gauge sets how much is spent over a fiscal year, and the seasons help decide when within it:
+
+- **Planning the work:**
+  - **When jobs are scarce:** where a place has a slow season, adjustable work that can be done well then is planned for it, so that sentients with seasonal jobs can find paid work all year.
+  - **When it can be done well:** building, planting, and restoration keep to the season in which they are safe and likely to last.
+- **Ready for seasonal need:** money for essentials that peak in a season, such as heating, cooling, or care during seasonal illness, is in place before the season starts.
+- **Place by place:** each region plans by its own seasons, whether they come from weather, harvests, visitors, or school terms.
+- **Timing only:** moving work within the fiscal year does not change its total for the year, and is never a reason to delay an essential.
 
 <a id="7-the-stabilization-reserve"></a>
 ### 7. The Stabilization Reserve
