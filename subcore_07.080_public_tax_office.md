@@ -209,9 +209,9 @@ The office certifies these:
 
 - **Debt and output:** at the close of each fiscal year, the certified figures of §7.2 (*How debt is measured*): public debt, trend output, and the cyclically adjusted balance.
 - **Spending against the range:** at the close of each fiscal year, total public spending against trend output, counted as [Subcore 17-B §3 The Spending Range](subcore_17.020_public_spending.md#3-the-spending-range) says.
-- **The cycle gauge:** each quarter, the reading and the gauge setting, under [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge).
+- **The economic gauges:** each quarter, the reading and the setting of the [National Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) and of each [Regional Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), under [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges).
 
-**Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. For the cycle gauge, [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge) says what happens when a figure cannot be verified. Any other figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
+**Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. For the economic gauges, [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges) says what happens when a figure cannot be verified. Any other figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
 
 <a id="6-protected-commitments-paid-first"></a>
 ### 6. Protected Commitments Paid First
@@ -250,7 +250,7 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 
 - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
 - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls).
-- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the cycle gauge allows.
+- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the economic gauges allow.
 - **No more than needed:** the office collects for a body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
 - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
@@ -378,7 +378,7 @@ The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses in a de
 <a id="81-brake-strength"></a>
 #### 8.1 Brake Strength
 
-The **brake strength** is the part of each switched-on step that is collected. It follows the gauge setting of [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge):
+The **brake strength** is the part of each switched-on step that is collected. It follows the setting of the [National Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) under [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges), and never a regional one:
 
 - **Off in a recession:** at or below the recession mark, the brake is paused. No step switches on and nothing is collected under one. The recession mark comes from the **recession test** of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test), which looks at how the median sentient is faring, not at output alone.
 - **Full at normal:** at or above the normal mark, every step that is needed is collected in full.
@@ -391,7 +391,7 @@ The **brake strength** is the part of each switched-on step that is collected. I
 Taxpayers can plan for each change:
 
 - **Slow to rise:** the strength rises only at the start of a fiscal year, after the notice that Subcore 17-A §8 (*Notice before effect*) requires.
-- **Down without waiting:** it falls in any quarter in which the gauge setting falls.
+- **Down without waiting:** it falls in any quarter in which that setting falls.
 - **Certified by two offices:** this office certifies the strength, and the Public Audit Office verifies it.
 - **Replaced by the assembly:** no step is collected where the assembly has already enacted measures that replace it.
 
@@ -482,7 +482,7 @@ The office watches at least these processes:
 
 - **Assessment accuracy:** assessments corrected on review or challenge, in each direction, per thousand assessments.
 - **Refunds and corrections:** time to pay refunds and to correct errors.
-- **Forecast error:** the gap between forecast and actual revenue and debt, and how late the cycle gauge showed each turn in the economy.
+- **Forecast error:** the gap between forecast and actual revenue and debt, and how late the National Economic Gauge showed each turn in the economy.
 - **Protected commitments:** payments of protected commitments made late or short.
 
 **Errors that lean one way:** assessment errors are also charted by kind of taxpayer, so that errors that always fall on the same sentients are found and corrected.

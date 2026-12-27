@@ -6,14 +6,14 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-B**, which follows Subcore 17-A. It was added on 2026-12-27.
 >
 > **Upstream:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (*Adopts the budget*); [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-> **Read with:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), for the figures, the debt ceiling, and the order in which money is paid; [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test), for the tests that set the marks on the cycle gauge.
+> **Read with:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), for the figures, the debt ceiling, and the order in which money is paid; [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test), for the tests that set the marks on the economic gauges.
 > **Downstream:** [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 7-Q §5 Countercyclical Restoration Engine and Reserve](subcore_07.170_public_ecology_office.md#5-countercyclical-restoration-engine-and-reserve); [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); and adopted implementation text that divides the figures here among the tiers.
 
 </details>
 
 <br>
 
-Subcore 17-B is the constitutional owner of **how much the public spends, when, and where**: the spending range, the three spending groups, the cycle gauge, the balance between regions, and the stabilization reserve.
+Subcore 17-B is the constitutional owner of **how much the public spends, when, and where**: the spending range, the three spending groups, the economic gauges, the balance between regions, and the stabilization reserve.
 
 ---
 
@@ -37,7 +37,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 **Role:** Where it sits:
 
 - **The assembly decides:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) gives each assembly its budget. This file sets the frame, and the assembly chooses what to fund within it.
-- **The offices measure:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the figures and the gauge, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
+- **The offices measure:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the figures and the gauges, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
 - **The debt ceiling still holds:** [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake) limits debt. This file limits neither debt nor taxes.
 
 **Subcore scope:** This Subcore covers:
@@ -45,8 +45,8 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 - **How much:** the spending range, and what happens when spending leaves it (**section 3**);
 - **When:**
   - the three spending groups (**section 4**);
-  - the cycle gauge (**section 5**); and
-  - how spending moves along it (**section 6**);
+  - the National and Regional Economic Gauges (**section 5**); and
+  - how spending moves with them (**section 6**);
 - **Where, and with what:**
   - the balance between regions (**section 7**); and
   - the stabilization reserve (**section 8**); and
@@ -58,7 +58,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 - **Set taxes:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) governs them; or
 - **Set interest rates or the supply of money:** these stay with [Subcore 7-AL Public Archives Office](subcore_07.380_public_archives_office.md#subcore-7-al-public-archives-office).
 
-**Adopters without an economy of their own:** an adopter with no territory, or whose members earn their living elsewhere, applies the spending groups to its own budget. It may leave out the range, the gauge, and the reserve by a published statement of why they do not fit.
+**Adopters without an economy of their own:** an adopter with no territory, or whose members earn their living elsewhere, applies the spending groups to its own budget. It may leave out the range, the gauges, and the reserve by a published statement of why they do not fit.
 
 <a id="2-why-this-subcore-exists"></a>
 ### 2. Why This Subcore Exists
@@ -78,7 +78,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 This Subcore exists to fix four problems that public budgets run into again and again:
 
 - **Spending at the wrong time:** revenue is high in a boom, so new projects start when workers and materials are scarce and expensive. Revenue falls in a slump, so projects stop just when sentients need the work.
-  - **The fix:** spending that can wait moves against the economy, following the cycle gauge, and the stabilization reserve saves in good years for bad ones.
+  - **The fix:** spending that can wait moves against the economy, following the National Economic Gauge and its regional gauges, and the stabilization reserve saves in good years for bad ones.
 - **Growth or shrinking that no one explains:** the public part of the economy changes through many small choices, and no one ever has to say why.
   - **The fix:** the spending range, which the assembly must answer for in public when spending leaves it.
 - **Help that comes too late:** a budget written after a slump begins often arrives when the slump is nearly over.
@@ -140,7 +140,7 @@ Total public spending is counted on these terms:
 
 The range is judged at the close of each fiscal year:
 
-- **Which years count:** a fiscal year in which the gauge setting reached the recession mark is not judged. The cost of responding to a declared emergency is left out. Spending below the range is not judged where the setting averaged at or above the boom mark.
+- **Which years count:** a fiscal year in which the National Economic Gauge reached the recession mark is not judged. The cost of responding to a declared emergency is left out. Spending below the range is not judged where that gauge averaged at or above the boom mark.
 - **A public review:** when certified spending is outside the range, the assembly publishes, before it adopts its next budget:
   - **The cause:** what moved spending out of the range, and who gained or lost by it;
   - **The plan:** how and by when spending will return, or why staying outside for now serves sentients better; and
@@ -184,8 +184,8 @@ The groups are assigned in the open:
 - **Judged by what it does:** a line is sorted by what would happen if it waited, never by its name or by who receives it.
 - **Checked:** [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) checks the sorting once in every [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and publishes each line it finds in the wrong group. The assembly moves the line or answers in public.
 
-<a id="5-the-cycle-gauge"></a>
-### 5. The Cycle Gauge
+<a id="5-the-economic-gauges"></a>
+### 5. The Economic Gauges
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -197,23 +197,28 @@ The groups are assigned in the open:
 
 <br>
 
-*In plain terms: one published gauge shows how the economy is doing. Recession, normal, and boom are marks on it, like marks on a thermometer. Spending, saving, and the debt brake follow the gauge smoothly, so nothing jumps when a mark is passed.*
+*In plain terms: one national gauge shows how the whole economy is doing, and each region has a gauge of its own. Recession, normal, and boom are marks on them, like marks on a thermometer. Spending, saving, and the debt brake follow the gauges smoothly, so nothing jumps when a mark is passed.*
 
-<a id="51-three-marks-on-one-gauge"></a>
-#### 5.1 Three Marks on One Gauge
+<a id="51-the-gauges-and-their-marks"></a>
+#### 5.1 The Gauges and Their Marks
 
-The **cycle gauge** is one continuous measure of how far the economy is from its normal state. Three marks give it a scale:
+Each gauge is one continuous measure of how far an economy is from its normal state:
+
+- **National:** the [National Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge) covers the whole adopter, whether or not the adopter calls itself a nation.
+- **Regional:** a [Regional Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge) covers one region, compared with that region's own normal state. Every adopter with regions keeps one for each.
+
+The same three marks give every gauge its scale:
 
 - **Recession mark:** the point where the recession test of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test) is just met.
 - **Normal mark:** the point where the economy is at its trend and the median sentient is faring as well as the trend would bring.
 - **Boom mark:** the point where the boom test of [Subcore 7-C §6.3.4 The Boom Test](subcore_07.030_public_stewardship_office.md#634-the-boom-test) is just met.
 
-The marks are names for points, not separate states. Where this Constitution says that the economy is in recession, it means that the gauge is at or below the recession mark.
+The marks are names for points, not separate states. Where this Constitution says that the economy is in recession, it means that the National Economic Gauge is at or below the recession mark. Where that is true only of a Regional Economic Gauge, the region is in recession.
 
 <a id="52-how-it-is-read"></a>
 #### 5.2 How It Is Read
 
-The gauge is read by rule, not chosen:
+Every gauge is read by the same rules, and no reading is chosen:
 
 - **Separate hands:** no assembly or executive decides the reading. Three offices do, each its own part:
   - [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) sets the formula and the marks;
@@ -228,10 +233,10 @@ The gauge is read by rule, not chosen:
   - **A sharp fall:** where the latest reading is lower than the one before by more than a published amount, the setting is the latest reading alone.
   - **In doubt:** where a figure cannot be verified, the last verified setting stays in force until it can.
 
-<a id="53-what-follows-the-gauge"></a>
-#### 5.3 What Follows the Gauge
+<a id="53-what-follows-the-national-gauge"></a>
+#### 5.3 What Follows the National Gauge
 
-Three things follow the gauge setting. The table shows them at the marks, and each moves smoothly between one mark and the next:
+Three things follow the setting of the National Economic Gauge. The table shows them at the marks, and each moves smoothly between one mark and the next:
 
 | | At the recession mark | At the normal mark | At the boom mark |
 |---|---|---|---|
@@ -241,12 +246,24 @@ Three things follow the gauge setting. The table shows them at the marks, and ea
 
 Beyond the outer marks, each stays at the level shown for that mark. The debt brake is the fiscal brake of [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake), and [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) says how its strength is set.
 
-**What does not follow it:** essentials follow need at every point on the gauge, and steady work grows with trend output.
+**What does not follow it:** essentials follow need at every point on any gauge, and steady work grows with trend output.
 
-<a id="54-moving-against-the-economy-is-the-default"></a>
-#### 5.4 Moving Against the Economy Is the Default
+<a id="54-what-follows-a-regional-gauge"></a>
+#### 5.4 What Follows a Regional Gauge
 
-Adjustable spending follows the gauge unless the assembly decides otherwise for a named line:
+One region can be in a slump while the whole economy does well. The gauges divide the work this way:
+
+- **How much, nationally:** the National Economic Gauge sets the total of a national tier's adjustable spending, its reserve flow, and the debt brake for every tier.
+- **Where it goes:** the Regional Economic Gauges decide how that adjustable spending is spread. More goes to regions whose gauges are lower, whatever the national gauge shows.
+- **A region's own budget:** the region's own adjustable spending and stabilization reserve follow its Regional Economic Gauge. Places within a region follow the same one.
+- **Small regions:** where a region's figures are too few to be reliable, it shares a gauge with its neighbors, and the reason is published. Regions are never joined in a way that hides a slump.
+
+A Regional Economic Gauge shows whether a region is above or below its own normal. Whether it is richer or poorer than other regions is a different question, and section 7 deals with it.
+
+<a id="55-moving-against-the-economy-is-the-default"></a>
+#### 5.5 Moving Against the Economy Is the Default
+
+Adjustable spending follows the gauges unless the assembly decides otherwise for a named line:
 
 - **By open vote:** the assembly decides by a published vote that gives its reasons, the cost, and an end date no later than the close of the [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Never the essentials:** no vote under this subsection moves an essential into another group.
@@ -271,19 +288,19 @@ Adjustable spending follows the gauge unless the assembly decides otherwise for 
 
 Adjustable spending moves on these terms:
 
-- **By degrees:** it moves in proportion to the gauge setting, under a formula published with the budget. Passing a mark never brings a sudden stop or a rush.
+- **By degrees:** it moves in proportion to the setting of the gauge it follows, under a formula published with the budget. Passing a mark never brings a sudden stop or a rush.
 - **Ready before it is needed:** each budget holds a ranked list of approved work that can start quickly. The assembly has already chosen it, so that no new vote is needed when the economy slows.
 - **Projects under way:** the pace of a started project is a second lever, beside the number of new starts:
   - **Faster or slower:** when the gauge is low, a project may be brought forward with more crews, more sites at once, or earlier orders. When it is high, a project may be spread over more time, which frees workers and materials that are scarce.
   - **Only where viable:** the pace changes only where the work stays safe and sound, the change is worth its extra cost, and no one is left waiting for an essential. No one is made to work longer hours for it.
   - **Planned for:** contracts for adjustable projects say in advance how far the pace may change, with what notice, and at what price.
-  - **Always finished:** a slower project keeps a published end date, and is never stopped or left half done because of the gauge.
-- **Where the slump is:** where one region is hit harder, more of the work goes there.
+  - **Always finished:** a slower project keeps a published end date, and is never stopped or left half done because of a gauge.
+- **Where the slump is:** where one Regional Economic Gauge is lower than the others, more of the work goes to that region.
 
 <a id="62-work-for-those-who-lose-it"></a>
 #### 6.2 Work for Those Who Lose It
 
-As the gauge falls below the normal mark, the needed-work list of [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) becomes a growing source of paid work:
+As the national gauge or a regional one falls below the normal mark, the needed-work list of [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) becomes a growing source of paid work:
 
 - **Offered first in hard-hit places:** listed work is funded early where many sentients have lost work, with the training to take it up.
 - **Always free to decline:** the list stays an invitation, and refusing it never reduces any help.
@@ -291,7 +308,7 @@ As the gauge falls below the normal mark, the needed-work list of [Subcore 4-H �
 <a id="63-when-prices-rise-in-a-slump"></a>
 #### 6.3 When Prices Rise in a Slump
 
-Extra spending can push prices up further when goods are scarce. Where high inflation is certified while the gauge is below the normal mark:
+Extra spending can push prices up further when goods are scarce. Where high inflation is certified while a gauge is below the normal mark:
 
 - **Help goes to sentients directly:** essentials still rise with need, and payments keep up with the cost of living.
 - **Money goes to the shortage:** adjustable spending speeds up only for work that eases what is scarce, such as growing food, producing energy, or building homes.
@@ -302,7 +319,7 @@ The Public Stewardship Office publishes what counts as high inflation with the t
 <a id="64-through-the-seasons"></a>
 #### 6.4 Through the Seasons
 
-Work and need rise and fall with the seasons, even in a steady economy. The gauge sets how much is spent over a fiscal year, and the seasons help decide when within it:
+Work and need rise and fall with the seasons, even in a steady economy. The gauges set how much is spent over a fiscal year, and the seasons help decide when within it:
 
 - **Planning the work:**
   - **When jobs are scarce:** where a place has a slow season, adjustable work that can be done well then is planned for it, so that sentients with seasonal jobs can find paid work all year.
@@ -384,7 +401,7 @@ The formula is applied on these terms:
   - **To the reason it was given:** money given because of an economic gap is spent on closing it, and reaches the lower-earning half. Money given for the environment is spent on protection and repair. The region shows the results of both.
   - **Added, not swapped:** a region does not cut its own spending on the same purpose because this money arrives.
 - **No favors:** no one may raise, cut, or delay a regional amount because of how a region votes, who governs it, or what it says.
-- **Leaving the formula:** an assembly may depart from it for a named line by open vote, on the terms of section 5.4.
+- **Leaving the formula:** an assembly may depart from it for a named line by open vote, on the terms of section 5.5.
 
 <a id="8-the-stabilization-reserve"></a>
 ### 8. The Stabilization Reserve
@@ -404,7 +421,7 @@ The formula is applied on these terms:
 <a id="81-how-it-fills-and-pays"></a>
 #### 8.1 How It Fills and Pays
 
-Every adopter keeps a **stabilization reserve**. Money flows into it or out of it at one rate, the **reserve flow**, which moves smoothly with the gauge setting:
+Every adopter keeps a **stabilization reserve**. Money flows into it or out of it at one rate, the **reserve flow**, which moves smoothly with the gauge that the tier follows under section 5.4:
 
 - **Filling:**
   - **At the boom mark:** it fills fastest, with all the revenue above what the economy would bring in at trend.
@@ -426,7 +443,7 @@ An adopter may set other default figures with published reasons, as long as the 
 <a id="83-rules-for-using-it"></a>
 #### 8.3 Rules for Using It
 
-The reserve is opened by the gauge, not by a vote:
+The reserve is opened by that gauge, not by a vote:
 
 - **What it pays for, in this order:**
   1. essentials, where need has risen or revenue has fallen;
@@ -452,12 +469,12 @@ The reserve is opened by the gauge, not by a vote:
 
 <br>
 
-*In plain terms: anyone can see how much is spent, where the gauge stands, and what is in the reserve, and anyone affected can challenge it.*
+*In plain terms: anyone can see how much is spent, where the gauges stand, and what is in the reserve, and anyone affected can challenge it.*
 
 These rules are answered for as follows:
 
 - **What is published:**
-  - **Each quarter:** the readings, the gauge setting, and the reserve's balance and draws;
+  - **Each quarter:** the readings and setting of every gauge, and each reserve's balance and draws;
   - **Each fiscal year:** total public spending against the range, by tier and by group, with each regional amount, the formula behind it, and what was spent; and
   - **Each funding cycle:** how well the timing worked, with how late each turn in the economy was seen, whether projects started on time, and who found work.
 - **Learning from it:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates these results, and the assembly answers its findings when it next sets the formula of section 6.

@@ -251,7 +251,7 @@ The letter after `Def.` identifies the band. An apex ID ends in `^`. Within each
 | [Adoption and transition](definitions/adoption_and_transition.md) | Def.C-I1, Def.C-I2, Def.C-I3, Def.C-I45 |
 | [Capture and resistance](definitions/capture_and_resistance.md) | Def.C-S10 |
 | [Ecology and sustainability](definitions/ecology_and_sustainability.md) | Def.C-S4 |
-| [Efficiency capacity dependency](definitions/efficiency_capacity_dependency.md) | Def.C-I17, Def.C-I33, Def.C-I44, Def.C-S2, Def.C-S3 |
+| [Efficiency capacity dependency](definitions/efficiency_capacity_dependency.md) | Def.C-I17, Def.C-I33, Def.C-I44, Def.C-I46, Def.C-I47, Def.C-S2, Def.C-S3 |
 | [Forums and routing](definitions/forums_and_routing.md) | Def.C-I10, Def.C-I26 |
 | [Institutional certification](definitions/institutional_certification.md) | Def.C-I20, Def.C-I21, Def.C-I22, Def.C-I23 |
 | [Inter-adopter relations](definitions/inter_adopter_relations.md) | Def.C-S11 |
@@ -524,6 +524,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Misaligned Reward Correction](definitions/markets_incentives_innovation.md#defi-s15-misaligned-reward-correction)
 - [Misalignment Detection](definitions/markets_incentives_innovation.md#defi-s16-misalignment-detection)
 - [Movement and Relocation](definitions/living_conditions_and_belonging.md#defp-s51-movement-and-relocation)
+- [National Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i46-national-economic-gauge)
 - [Natural Systems Standing](definitions/sentience_and_personhood.md#defp-i8-natural-systems-standing)
 - [Necessity](definitions/harm_and_proportionality.md#defa-i6-necessity)
 - [Negligence](definitions/accountability_and_redress.md#defa-s115-negligence)
@@ -586,6 +587,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Record-Opening Authority](definitions/governance_architecture.md#defa-s38-record-opening-authority)
 - [Redress and Remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation)
 - [Refuge from Non-Compliance](definitions/living_conditions_and_belonging.md#defp-s54-refuge-from-non-compliance)
+- [Regional Economic Gauge](definitions/efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge)
 - [Reliance Limits](definitions/reopening_and_review.md#defc-i37-reliance-limits)
 - [Remediation Readiness](definitions/accountability_and_redress.md#defa-s120-remediation-readiness)
 - [Remedy System](definitions/accountability_and_redress.md#defa-s121-remedy-system)
