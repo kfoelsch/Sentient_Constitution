@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2752:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2752_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2752_ARCHIVED_2026-12-27.md) (base commit `6852e2908f`). Entries retain their original wording.
-
-**Two thousand seven hundred and fifty-third move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7.3, 7.3.1, 7.3.2, 7.3.3, 9.2, 9.2.1, 9.2.2, 9.2.3, 10.5, 10.5.1, 10.5.2, 10.5.3 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Its commit message says move 2750; renumbered because move 2750 had already been pushed.
+**Historical moves 2626–2753:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2753_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2753_ARCHIVED_2026-12-27.md) (base commit `7f1018e70f`). Entries retain their original wording.
 
 **Two thousand seven hundred and fifty-fourth move (Create Subcore 4-H, Securing Essentials, custodian decision, 2026-12-27, changes meaning).** The custodian chose "Full benefits, new supply office" on a decision card. New `subcore_04.080_securing_essentials.md` names the office that answers for the supply of each essential, sets five measures of supply (enough, affordable, reachable, safe and adequate, secure), a six-step supply ladder from leaving a working market alone to emergency production, help for a sentient who is short without waiting for new supply, and a public needed-work list. Articles III, III-A, and IV each gained a short guarantee of enough supply, and Article III-A now names farming. Subcores 7-C, 7-Y, 7-Z, and 7-AF link to it. A default the custodian may change: essentials cost too much where the lower-earning half of a place spends more than half of its income after tax on them. Registered in the README, `chapter_numbers.json`, and the footer chain. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and first move (Draft Subcore 3-A definition structure and component requirements, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 4.4 in all 19 languages. Compared these sections with the signed baseline at move 1747; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand eight hundred and second move (Draft Subcore 3-B definition integrity, evasion, and non-compliance, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1.1, 4.2, 4.3, 4.4, 4.5, 5.5 in all 19 languages. Compared these sections with the signed baseline at move 1747; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand eight hundred and third move (Draft Subcore 4-A data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 3.1, 3.2, 3.3, 4.1.3 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)

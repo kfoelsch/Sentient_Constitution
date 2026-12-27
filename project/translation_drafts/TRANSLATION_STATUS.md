@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 136 · Complete 0 · Partial 81 · Recheck 5 · No tracked draft 50
-- Current complete draft units: 14478/65208 (22.2%; heading × language); partial 304, stale 11134, invalid 0, missing 39292, other/duplicate 0
+- Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
+- Current complete draft units: 14573/65208 (22.3%; heading × language); partial 304, stale 11134, invalid 0, missing 39197, other/duplicate 0
 - Files with source or draft reconciliation flags: 61
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,7 +24,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 114/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 171/1520 | 0 |
-| 04 · Chapter Four: Foundational Rights | 15 | 0 | 11 | 2 | 2 | 1767/8892 | 8 |
+| 04 · Chapter Four: Foundational Rights | 15 | 0 | 12 | 2 | 1 | 1862/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3363/20178 | 3 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 762 | 16 | 586 | 2068 | 0 |
-| Bengali (bn) | 762 | 16 | 586 | 2068 | 0 |
-| Spanish (es) | 762 | 16 | 586 | 2068 | 0 |
-| Persian (fa) | 762 | 16 | 586 | 2068 | 0 |
-| French (fr) | 762 | 16 | 586 | 2068 | 0 |
-| Hindi (hi) | 762 | 16 | 586 | 2068 | 0 |
-| Indonesian (id) | 762 | 16 | 586 | 2068 | 0 |
-| Japanese (ja) | 762 | 16 | 586 | 2068 | 0 |
-| Korean (ko) | 762 | 16 | 586 | 2068 | 0 |
-| Marathi (mr) | 762 | 16 | 586 | 2068 | 0 |
-| Portuguese (pt) | 762 | 16 | 586 | 2068 | 0 |
-| Russian (ru) | 762 | 16 | 586 | 2068 | 0 |
-| Tamil (ta) | 762 | 16 | 586 | 2068 | 0 |
-| Telugu (te) | 762 | 16 | 586 | 2068 | 0 |
-| Thai (th) | 762 | 16 | 586 | 2068 | 0 |
-| Turkish (tr) | 762 | 16 | 586 | 2068 | 0 |
-| Urdu (ur) | 762 | 16 | 586 | 2068 | 0 |
-| Vietnamese (vi) | 762 | 16 | 586 | 2068 | 0 |
-| Chinese (zh) | 762 | 16 | 586 | 2068 | 0 |
+| Arabic (ar) | 767 | 16 | 586 | 2063 | 0 |
+| Bengali (bn) | 767 | 16 | 586 | 2063 | 0 |
+| Spanish (es) | 767 | 16 | 586 | 2063 | 0 |
+| Persian (fa) | 767 | 16 | 586 | 2063 | 0 |
+| French (fr) | 767 | 16 | 586 | 2063 | 0 |
+| Hindi (hi) | 767 | 16 | 586 | 2063 | 0 |
+| Indonesian (id) | 767 | 16 | 586 | 2063 | 0 |
+| Japanese (ja) | 767 | 16 | 586 | 2063 | 0 |
+| Korean (ko) | 767 | 16 | 586 | 2063 | 0 |
+| Marathi (mr) | 767 | 16 | 586 | 2063 | 0 |
+| Portuguese (pt) | 767 | 16 | 586 | 2063 | 0 |
+| Russian (ru) | 767 | 16 | 586 | 2063 | 0 |
+| Tamil (ta) | 767 | 16 | 586 | 2063 | 0 |
+| Telugu (te) | 767 | 16 | 586 | 2063 | 0 |
+| Thai (th) | 767 | 16 | 586 | 2063 | 0 |
+| Turkish (tr) | 767 | 16 | 586 | 2063 | 0 |
+| Urdu (ur) | 767 | 16 | 586 | 2063 | 0 |
+| Vietnamese (vi) | 767 | 16 | 586 | 2063 | 0 |
+| Chinese (zh) | 767 | 16 | 586 | 2063 | 0 |
 
 ## Published translations and review
 
@@ -134,7 +134,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.040_rights_part_e.md) | partial · pin changed | 19/418 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.050_rights_part_f.md) | recheck · pin changed · 1 unmatched headings | 0/437 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
 | [CHAPTER FOUR: FOUNDATIONAL RIGHTS](../../core_04.060_rights_part_g.md) | partial · pin changed · 1 unmatched headings | 38/380 | [coverage](2026-12-17/ch04_rights_floor/coverage.json) |
-| [SUBCORE 4-A: DATA TYPES](../../subcore_04.010_data_types.md) | untracked | 0/798 | — |
+| [SUBCORE 4-A: DATA TYPES](../../subcore_04.010_data_types.md) | partial | 95/798 | [coverage](2026-12-27/ch04a_data_types/coverage.json) |
 | [SUBCORE 4-B: DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL](../../subcore_04.020_data_governance_and_control.md) | partial | 38/570 | [coverage](2026-12-27/ch04b_data_governance_and_control/coverage.json) |
 | [SUBCORE 4-C: OPEN AND AUDIT-ACCESSIBLE DATA TYPES (E, G, O)](../../subcore_04.030_data_types_open_and_audit.md) | partial | 38/171 | [coverage](2026-12-27/ch04c_data_types_open_and_audit/coverage.json) |
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | partial | 76/342 | [coverage](2026-12-27/ch04d_data_types_restricted_and_non_accessible/coverage.json) |
