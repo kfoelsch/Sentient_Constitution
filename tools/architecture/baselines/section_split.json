@@ -3,42 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_08.050_system_certification_record_contents.md::266062c8136a",
-      "snippet": "§3.3 System Data Types Record: 3 groups"
-    },
-    {
-      "key": "subcore_08.050_system_certification_record_contents.md::5bc4bb82e539",
-      "snippet": "§3.4 Rights-Floor and Domain Findings: 3 groups"
-    },
-    {
-      "key": "subcore_08.050_system_certification_record_contents.md::e8a742a233f7",
-      "snippet": "§3.9 Operating Plan: 3 groups"
-    },
-    {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::04a6207c612a",
-      "snippet": "§6.1 What a System Certification Record Can Pass on to Standing: 3 groups"
-    },
-    {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::0f2d01f53302",
-      "snippet": "§3.2 Transparency and Auditability of the System Certification Record: 3 groups"
-    },
-    {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::11025814769d",
-      "snippet": "§4.2 Reopening Triggers: 3 groups"
-    },
-    {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::3e4c4a1fb6be",
-      "snippet": "§6.5 Violation Standing Record: 3 groups"
-    },
-    {
-      "key": "subcore_08.060_system_alignment_certification_records_recertification.md::a94b0d77a540",
-      "snippet": "§5.1 When the Path Opens: 3 groups"
-    },
-    {
-      "key": "subcore_08.070_duties_by_system_class.md::b6b1b83dcae2",
-      "snippet": "§9.1 Failure and Resilience: 3 groups"
-    },
-    {
       "key": "subcore_09.010_institution_class_evaluation_items.md::18f6078af63a",
       "snippet": "§9.2 Entries to Publish: 4 groups"
     },
