@@ -1756,11 +1756,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2631:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2631_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2631_ARCHIVED_2026-12-27.md) (base commit `a96a7f66`). Entries retain their original wording.
-
-**Two thousand six hundred and thirty-fourth move (Draft Subcore 20-A governance disclosure, custodian, asked in session, 2026-12-26).** Drafted all six headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
-
-**Two thousand six hundred and thirty-fifth move (Create the Public Refuge and Civil Registry Office, Subcore 7-AH, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AH Public Refuge and Civil Registry Office](subcore_07.340_public_refuge_and_civil_registry_office.md#subcore-7-ah-public-refuge-and-civil-registry-office) to administer inbound refuge claims under non-refoulement, issue immediate interim continuity documentation against statelessness, and maintain the neutral civil and sentient registry under Articles XXV-B through XXV-D, VI-B, VIII-C, and VIII-E, kept strictly separate from border policing and outbound diplomacy. Registered Subcore 7-AH in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AG and Chapter Eight. Committed.
+**Historical moves 2626–2635:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2635_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2635_ARCHIVED_2026-12-27.md) (base commit `55f5990f`). Entries retain their original wording.
 
 **Two thousand six hundred and thirty-sixth move (Draft Subcore 20-B selection funding, custodian, asked in session, 2026-12-26).** Drafted all nine headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1870,5 +1866,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
   - **Additional baseline shrinkage from touched lines:** `section_split` (216 → 214), `reference_density` (501 → 493), `structure_density` (1752 → 1738), `subcore_cite_title` (348 → 347), and `chapter_cite_name` (2565 → 2563).
   - **Implementation consistency tracker (80/80 checked):** applied cleanup to `corpus_forum/cf_15.460_emergency_adjudication.md` (marked Done) and `corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md` (marked Checked; two subcore-migration candidates noted for custodian review: §1 non-delegable governing duties and §6.5 Tier A Emergency 3-day substitution check bound).
   - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
+**Two thousand six hundred and eighty-fifth move (Subcore 4-G chart: Push 3 leads to Push 5, custodian, asked in session, 2026-12-26, chart only).** In the section 3 chart, the link to Push 5 now comes from Push 3 instead of Push 2, because section 6 says that Push 3 gives every other push its oversight. Push 2 still reaches Push 5 through Push 3, and the direct link from Day 1 stays, because Push 5 runs from the effective date. No operative text changed. Committed.
 
 **Next file:** [README.md](README.md)

@@ -129,11 +129,9 @@ The arrows show what each push depends on. They do not mean that one push finish
 flowchart TB
     A2((A))
     Start(["Day 1: the adopting document takes effect<br/><br/>Restraint duties bind, the Adoption Transition Record opens, and starting measures are taken"])
-    S0["&nbsp;"]
 
     P1["§4 Push 1: Map the Legacy Landscape<br/><br/>Inventory existing institutions, systems, power centers, gaps, and external interfaces"]
     P2["§5 Push 2: Map and Bridge Qualifications<br/><br/>Map legacy credentials to constitutional roles, with provisional clearances, bridging, and non-legacy routes"]
-    S1["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
     P3["§6 Push 3: Build Public Institutions<br/><br/>Stand up enabling Chapter Seven offices, forums, oversight, audit, and remedy"]
     P5["§8 Push 5: Align New Institutions and Systems<br/><br/>Align all new institutions, systems, and material expansions from Day 1"]
     P4["§7 Push 4: Transition Legacy Institutions and Systems<br/><br/>Re-charter and migrate them in priority order (no gap year), with Asset Remediation for unfixable assets"]
@@ -144,18 +142,21 @@ flowchart TB
     End(["Steady state: publish the Adoption Charter<br/><br/>Interim powers sunset, and the Adoption Transition Record is archived"])
     A1((A))
 
+    M["&nbsp;"]
+    L1["&nbsp;"]
+    L2["&nbsp;"]
+    A2 ~~~ L1 ~~~ L2 ~~~ P4
     A2 --> P1
+    Start ~~~ L1
     Start --> P1
+    Start ~~~ M
     Start --> P2
     Start --> P5
-    S0 ~~~ S1
     P1 --> P3
+    M ~~~ P3
     P2 --> P3
-    P2 --> P5
-    S1 ~~~ P5
-    S1 ~~~ P5
-    S1 ~~~ P5
     P3 --> P4
+    P3 --> P5
     P4 --> Culture
     P5 --> Culture
     Culture --> Gate
@@ -175,8 +176,9 @@ flowchart TB
     style End fill:#1e293b,stroke:#2563eb,color:#ffffff
     style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
     style A2 fill:#1e293b,stroke:#64748b,color:#ffffff
-    style S0 fill:none,stroke:none,color:#111111
-    style S1 fill:none,stroke:none,color:#111111
+    style L1 fill:none,stroke:none,color:#111111
+    style L2 fill:none,stroke:none,color:#111111
+    style M fill:none,stroke:none,color:#111111
 ```
 
 **Scaling across adopter types:** The five pushes are not a one-size-fits-all sequence; their weight scales to the adopter's starting reality:
