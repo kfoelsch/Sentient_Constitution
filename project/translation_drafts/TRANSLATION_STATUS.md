@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 69 · Recheck 5 · No tracked draft 62
-- Current complete draft units: 13471/64391 (20.9%; heading × language); partial 304, stale 11058, invalid 0, missing 39558, other/duplicate 0
+- Current complete draft units: 13528/64391 (21.0%; heading × language); partial 304, stale 11058, invalid 0, missing 39501, other/duplicate 0
 - Files with source or draft reconciliation flags: 59
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -27,7 +27,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 04 · Chapter Four: Foundational Rights | 15 | 0 | 6 | 2 | 7 | 1216/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 10 | 0 | 30 | 3116/20178 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 10 | 0 | 30 | 3173/20178 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 570/5206 | 2 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 399/2774 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 709 | 16 | 582 | 2082 | 0 |
-| Bengali (bn) | 709 | 16 | 582 | 2082 | 0 |
-| Spanish (es) | 709 | 16 | 582 | 2082 | 0 |
-| Persian (fa) | 709 | 16 | 582 | 2082 | 0 |
-| French (fr) | 709 | 16 | 582 | 2082 | 0 |
-| Hindi (hi) | 709 | 16 | 582 | 2082 | 0 |
-| Indonesian (id) | 709 | 16 | 582 | 2082 | 0 |
-| Japanese (ja) | 709 | 16 | 582 | 2082 | 0 |
-| Korean (ko) | 709 | 16 | 582 | 2082 | 0 |
-| Marathi (mr) | 709 | 16 | 582 | 2082 | 0 |
-| Portuguese (pt) | 709 | 16 | 582 | 2082 | 0 |
-| Russian (ru) | 709 | 16 | 582 | 2082 | 0 |
-| Tamil (ta) | 709 | 16 | 582 | 2082 | 0 |
-| Telugu (te) | 709 | 16 | 582 | 2082 | 0 |
-| Thai (th) | 709 | 16 | 582 | 2082 | 0 |
-| Turkish (tr) | 709 | 16 | 582 | 2082 | 0 |
-| Urdu (ur) | 709 | 16 | 582 | 2082 | 0 |
-| Vietnamese (vi) | 709 | 16 | 582 | 2082 | 0 |
-| Chinese (zh) | 709 | 16 | 582 | 2082 | 0 |
+| Arabic (ar) | 712 | 16 | 582 | 2079 | 0 |
+| Bengali (bn) | 712 | 16 | 582 | 2079 | 0 |
+| Spanish (es) | 712 | 16 | 582 | 2079 | 0 |
+| Persian (fa) | 712 | 16 | 582 | 2079 | 0 |
+| French (fr) | 712 | 16 | 582 | 2079 | 0 |
+| Hindi (hi) | 712 | 16 | 582 | 2079 | 0 |
+| Indonesian (id) | 712 | 16 | 582 | 2079 | 0 |
+| Japanese (ja) | 712 | 16 | 582 | 2079 | 0 |
+| Korean (ko) | 712 | 16 | 582 | 2079 | 0 |
+| Marathi (mr) | 712 | 16 | 582 | 2079 | 0 |
+| Portuguese (pt) | 712 | 16 | 582 | 2079 | 0 |
+| Russian (ru) | 712 | 16 | 582 | 2079 | 0 |
+| Tamil (ta) | 712 | 16 | 582 | 2079 | 0 |
+| Telugu (te) | 712 | 16 | 582 | 2079 | 0 |
+| Thai (th) | 712 | 16 | 582 | 2079 | 0 |
+| Turkish (tr) | 712 | 16 | 582 | 2079 | 0 |
+| Urdu (ur) | 712 | 16 | 582 | 2079 | 0 |
+| Vietnamese (vi) | 712 | 16 | 582 | 2079 | 0 |
+| Chinese (zh) | 712 | 16 | 582 | 2079 | 0 |
 
 ## Published translations and review
 
@@ -171,7 +171,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | partial | 323/1045 | [coverage](2026-12-27/ch07b_public_policy_office/coverage.json) |
 | [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | partial | 1121/1406 | [coverage](2026-12-27/ch07c_public_stewardship_office/coverage.json) |
 | [SUBCORE 7-D: PUBLIC INFORMATION OFFICE](../../subcore_07.040_public_information_office.md) | partial | 228/380 | [coverage](2026-12-27/ch07d_public_information_office/coverage.json) |
-| [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | partial | 228/722 | [coverage](2026-12-27/ch07e_public_risk_office/coverage.json) |
+| [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | partial | 285/722 | [coverage](2026-12-27/ch07e_public_risk_office/coverage.json) |
 | [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 532/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |
 | [SUBCORE 7-G: PUBLIC AUDIT OFFICE](../../subcore_07.070_public_audit_office.md) | partial | 57/456 | [coverage](2026-12-27/ch07g_public_audit_office/coverage.json) |
 | [SUBCORE 7-H: PUBLIC TAX OFFICE](../../subcore_07.080_public_tax_office.md) | partial | 19/684 | [coverage](2026-12-27/ch07h_public_tax_office/coverage.json) |
