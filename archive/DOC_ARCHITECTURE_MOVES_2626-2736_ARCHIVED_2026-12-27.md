@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2735
+# Archived doc_architecture move history: moves 2626–2736
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -230,3 +230,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and thirty-fourth move (Custodian sign-off for Subcore 4-G, custodian decision, 2026-12-27, sign-off only).** The custodian signed off on [Subcore 4-G Adoption Transition Architecture and Operational Pushes](../subcore_04.070_adoption_transition_architecture.md#subcore-4-g-adoption-transition-architecture-and-operational-pushes), covering the whole file as of move 2732. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01 and in the subcore consistency tracker. No rule changed. Committed.
 
 **Two thousand seven hundred and thirty-fifth move (Extend Subcore 7-F translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 2.1, 6.1, 7, 7.1, 9, 9.1 and 9.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
+
+**Two thousand seven hundred and thirty-sixth move (Extend Subcore 7-F translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of the subcore introduction and selected passages of §1 in all 19 languages. Updated coverage hashes and the translation tracker. Section 1 remains partial. Other headings remain pending. Committed.
