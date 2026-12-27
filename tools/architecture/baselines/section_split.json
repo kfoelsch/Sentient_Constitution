@@ -3,42 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_08.010_system_classification.md::8bd05e489e8f",
-      "snippet": "§8.1 When to Reassess a System's Class: 3 groups"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::db6680d2c4e4",
-      "snippet": "§5.5 Class P: Personal, Private-Use, Isolated, and Experimental Systems: 4 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::e6ac0c19ebf8",
-      "snippet": "§5.2 Class B: Critical, High-Dependency, Systemically Significant Systems: 3 groups"
-    },
-    {
-      "key": "subcore_08.010_system_classification.md::f8661fd3020c",
-      "snippet": "§5.4 Class L: Local, Limited-Impact, and Non-Critical Systems: 5 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::1668dea293a8",
-      "snippet": "§5.1 Privacy (Informational) Joint Invocation: 4 groups"
-    },
-    {
-      "key": "subcore_08.020_system_alignment_certification_evaluation.md::daf6f6700d4b",
-      "snippet": "§4.5 Duties for the System's Class: 6 groups"
-    },
-    {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::85606ac01ee8",
-      "snippet": "§3 Four Seats in a Certification: 4 groups"
-    },
-    {
-      "key": "subcore_08.030_certification_seats_forum_roles_sequence.md::95c460aa5295",
-      "snippet": "§4.1 Technical Forums: 3 groups"
-    },
-    {
-      "key": "subcore_08.040_system_alignment_certification_forum_process_outcomes.md::6ed2e71bd887",
-      "snippet": "§4.5 Effects of Denial and Revocation: 3 groups"
-    },
-    {
       "key": "subcore_08.050_system_certification_record_contents.md::266062c8136a",
       "snippet": "§3.3 System Data Types Record: 3 groups"
     },

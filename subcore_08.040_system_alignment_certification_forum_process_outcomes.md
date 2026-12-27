@@ -803,23 +803,37 @@ A denied or revoked operator may apply again.
 
 *In plain terms: a denial or revocation changes what the operator may say about its system, who is told, how reliance on the system is handled afterwards, and where the matter goes next. It does not by itself shut the system down, and it does not by itself change anyone's standing.*
 
-These are the effects of a denial or revocation under [§4.4 Denial and Revocation](#44-denial-and-revocation). A denial or revocation has these effects:
+These are the effects of a denial or revocation under [§4.4 Denial and Revocation](#44-denial-and-revocation).
 
-- **Status and notice:**
-  - **Status:** the system is Not Certified. It may not go live or materially expand, and it may not describe itself as certified.
-  - **Notice:** those who rely on the system, and each Institution that operates or stewards it, are told.
-- **Operation and Institution:**
-  - **Operation:** continued reliance is decided separately under the survival-essential protection in [Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance).
-  - **Institution:** a revocation of a certification that an Institution cites is a withdrawn certification for the cascade in [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications).
-- **Referral and standing:**
-  - **Referral:** the lead forum refers the matter to the forum that has jurisdiction over the type of certification problem identified. This file decides none of what that forum decides.
-    - **To the forum over a named sentient:** where the certification finding rests on a sentient's use of the system to carry out a violation, the lead forum refers the facts to the forum with jurisdiction over that sentient.
-    - **To a lock or an Interim Hold:** for a verified finding of violation, the matter goes to the standing lock that [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) provides for it. Where only the grounds for an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) are met, it goes to an Interim Hold under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
-  - **Standing:** a denial or revocation does not itself change anyone's standing; [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) alone decide that.
-    - Underlying facts can feed a violation Standing Record only through [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its [Subcore 8-F §6.3 Verified-Input Gate](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate).
-    - Denial or revocation for concealment or fraudulent evidence may supply that input. So may revocation for a material violation of a certification condition or for operation outside certified scope.
-    - A finding of willing and not able supplies none.
-    - A denial of a system that never held certification is treated the same way: the facts behind it may supply input under [Subcore 8-F §6.2 Every Certification Outcome](subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome).
+<a id="451-status-and-notice"></a>
+##### 4.5.1 Status and Notice
+
+A denial or revocation updates certification status and requires notice to dependents and stewarding Institutions:
+
+- **Status:** the system is Not Certified. It may not go live or materially expand, and it may not describe itself as certified.
+- **Notice:** those who rely on the system, and each Institution that operates or stewards it, are told.
+
+<a id="452-operation-and-institution"></a>
+##### 4.5.2 Operation and Institution
+
+Continued reliance and institutional cascades follow their separate protective procedures:
+
+- **Operation:** continued reliance is decided separately under the survival-essential protection in [Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance).
+- **Institution:** a revocation of a certification that an Institution cites is a withdrawn certification for the cascade in [Subcore 9-F §4.5 Cascade from System Certifications](subcore_09.060_institutional_alignment_certification_records_recertification.md#45-cascade-from-system-certifications).
+
+<a id="453-referral-and-standing"></a>
+##### 4.5.3 Referral and Standing
+
+Referrals go to the forum with jurisdiction over the matter, and standing consequences are decided separately through the verified-input gate:
+
+- **Referral:** the lead forum refers the matter to the forum that has jurisdiction over the type of certification problem identified. This file decides none of what that forum decides.
+  - **To the forum over a named sentient:** where the certification finding rests on a sentient's use of the system to carry out a violation, the lead forum refers the facts to the forum with jurisdiction over that sentient.
+  - **To a lock or an Interim Hold:** for a verified finding of violation, the matter goes to the standing lock that [Chapter Twelve §4 Lock Design and Enforcement](core_12.000_violation_consequences.md#4-lock-design-and-enforcement) provides for it. Where only the grounds for an [Interim Hold](definitions/accountability_and_redress.md#defa-s113-interim-hold) are met, it goes to an Interim Hold under [Chapter Sixteen §4 Interim Hold on a Named Sentient's Pathway](core_16.000_forum_families_escalation_timeliness_support.md#interim-hold-on-a-named-sentients-pathway).
+- **Standing:** a denial or revocation does not itself change anyone's standing; [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) alone decide that.
+  - Underlying facts can feed a violation Standing Record only through [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its [Subcore 8-F §6.3 Verified-Input Gate](subcore_08.060_system_alignment_certification_records_recertification.md#63-verified-input-gate).
+  - Denial or revocation for concealment or fraudulent evidence may supply that input. So may revocation for a material violation of a certification condition or for operation outside certified scope.
+  - A finding of willing and not able supplies none.
+  - A denial of a system that never held certification is treated the same way: the facts behind it may supply input under [Subcore 8-F §6.2 Every Certification Outcome](subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome).
 
 ---
 

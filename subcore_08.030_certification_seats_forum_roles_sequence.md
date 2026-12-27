@@ -83,6 +83,9 @@ A certification is trusted only if the sentients who rely on it know that the op
 
 This section is how system alignment certification applies the [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement). [Chapter Six §10 Relationship to Later Processes](core_06.000_functional_independence_separation_of_duties.md#10-relationship-to-later-processes) requires every later process to say how it assigns and uses all four seats, and this section is that statement for certification. A certification is a [Materially Binding Act](definitions/governance_architecture.md#defa-s33-materially-binding-act), so every certification pass has the four seats Chapter Six defines, under the names Chapter Six gives them. This section adds no seat and relaxes no rule of Chapter Six. Other rules in Subcore 8-D and in this file may be stricter, never weaker.
 
+<a id="31-the-four-seats"></a>
+#### 3.1 The Four Seats
+
 For the certification act, the seats are held as follows:
 
 - **[Initiating Seat](definitions/governance_architecture.md#defa-s32-initiating-seat):** the system operator, steward, vendor, or other proponent seeking certification. It requests, operates, or claims alignment.
@@ -90,7 +93,10 @@ For the certification act, the seats are held as follows:
 - **[Record Seat](definitions/governance_architecture.md#defa-s37-record-seat):** the office that opens, enters, amends, preserves, and publishes the coordinated System Certification Record. That System Certification Record is the Act Record for the certification act (see [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)).
 - **[Contest Seat](definitions/governance_architecture.md#defa-s31-contest-seat):** the published record challenge path, together with the competent review or backup forum, for the challenged act (see [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)).
 
-**Where the seats are placed:**
+<a id="32-where-the-seats-are-placed"></a>
+#### 3.2 Where the Seats Are Placed
+
+Seat placement separates the operator from verification, recordkeeping, and contestation:
 
 - **Who places which seat:**
   - The system's [Charter Role Map](definitions/systems_institutions_charters.md#defc-s92-charter-role-map) places the initiating, record, and contest seats for a certification. For each, it lists the eligible offices, the stewards now authorized to hold them, and the substitute.
@@ -100,7 +106,10 @@ For the certification act, the seats are held as follows:
   - The System Certification Record names the Charter Role Map version in force for each certification pass (see [Subcore 8-F §3.1 Minimum Record Contents](subcore_08.060_system_alignment_certification_records_recertification.md#31-minimum-record-contents)).
   - A seat the map leaves unplaced is a System Charter defect to log and correct, and the certification pass routes as [Chapter Six §6 Published Placement, Vacancy, and Substitution](core_06.000_functional_independence_separation_of_duties.md#6-published-placement-vacancy-and-substitution) provides.
 
-**Outside the operator.** Everyone who holds a verify-or-authorize seat in a certification must be outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the operator and the proponent, and must have no interest that the outcome decides. In particular:
+<a id="33-outside-the-operator"></a>
+#### 3.3 Outside the Operator
+
+Everyone who holds a verify-or-authorize seat in a certification must be outside the [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) of the operator and the proponent, and must have no interest that the outcome decides. In particular:
 
 - The operator, steward, vendor, or other proponent cannot choose, appoint, fund through a channel it controls, or remove the forum or component authority that checks it.
 - No one who works for it, is owned by it, or answers to it may hold the seat for its certification.
@@ -109,7 +118,10 @@ For the certification act, the seats are held as follows:
 
 A forum family may hold different seats on different acts. It may not use its family label to merge seats prohibited by [Chapter Six §3 Four-Seat Constitutional Requirement](core_06.000_functional_independence_separation_of_duties.md#3-four-seat-constitutional-requirement) on the same act.
 
-**Lead forum and record holder:**
+<a id="34-lead-forum-and-record-holder"></a>
+#### 3.4 Lead Forum and Record Holder
+
+The lead forum coordinates the certification sequence while the record holder maintains the System Certification Record:
 
 - The lead forum holds the verify-or-authorize seat for the outcome, and each forum or authority that gives a component finding holds it for that finding.
 - The lead forum directs the sequence, but it does not hold the record seat on the same act.
@@ -137,19 +149,28 @@ Each family's role is bounded as [Subcore 8-D §3.1 Forum Supervision and Compon
 
 #### 4.1 Technical Forums
 
-**The technical piece:**
+<a id="411-standards-and-component-findings"></a>
+##### 4.1.1 Standards and Component Findings
 
-- **Standards and findings:**
-  - Maintain and apply technical specifications, measurement methods, testing protocols, expert-evidence standards, methods for reducing uncertainty, and technical adequacy findings, within their lawful scope;
-  - Supply **component findings** for the System Certification Record. These include findings on system-class-scaled assurance and data-handling infrastructure under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
-  - Answer the technical questions the lead forum sends them for ruling, for the System Certification Record, as [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) allows;
-- **Products, health, and sentience status:**
-  - Supply component findings on health and safety information where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety. [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) tests this under **Article III-F** (*Safe Products and Health Information*). The technical finding is whether warnings, health claims, nutrition facts, ingredients, and allergen information are accurate, backed by evidence, and kept current, and whether they say plainly what is unknown or untested;
-  - Supply component findings on durable and network-dependent products where [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation) applies under **Article II** (*Material Stewardship and Durable-Use Integrity*). The technical finding is whether durability, lifespan, and support claims are accurate, whether repair is practicable, what updates and network dependencies do to the product, and whether continuity plans would work; and
-  - Hold the [Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) component role (indicator evaluation, expert evidence, and bounded uncertainty):
-    - This applies where certification materially affects who counts as a **sentient** for rights, standing, or protection purposes, consistent with [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
-    - Technical Forums are the default lead under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook).
-    - Where Chapter Fifteen (*Standards, Routing, and Forum Cases*) so requires, they refer the matter to Integrity, Institutional, or Constitutional special routes under that hook.
+Technical Forums maintain specifications and supply core technical findings for the System Certification Record:
+
+- Maintain and apply technical specifications, measurement methods, testing protocols, expert-evidence standards, methods for reducing uncertainty, and technical adequacy findings, within their lawful scope;
+- Supply **component findings** for the System Certification Record. These include findings on system-class-scaled assurance and data-handling infrastructure under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) and [Subcore 8-B §4.4 Data Types and Handling Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#44-data-types-and-handling-evaluation);
+- Answer the technical questions the lead forum sends them for ruling, for the System Certification Record, as [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) allows;
+
+<a id="412-products-health-and-sentience-status"></a>
+##### 4.1.2 Products, Health, and Sentience Status
+
+Technical Forums also supply specialized findings for health claims, durable products, and sentience status:
+
+- **Health and safety information:** supply component findings where the system supplies, lists, recommends, or advises on products or services that can affect body, health, or safety, tested under [Subcore 8-B §6.6 Trustworthiness and System-Reliance Integrity Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#66-trustworthiness-and-system-reliance-integrity-evaluation) and **Article III-F** (*Safe Products and Health Information*):
+  - The technical finding is whether warnings, health claims, nutrition facts, ingredients, and allergen information are accurate, backed by evidence, and kept current, and whether they say plainly what is unknown or untested;
+- **Durable and network-dependent products:** supply component findings where [Subcore 8-B §6.7 Material Stewardship and Durable-Use Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#67-material-stewardship-and-durable-use-evaluation) applies under **Article II** (*Material Stewardship and Durable-Use Integrity*):
+  - The technical finding is whether durability, lifespan, and support claims are accurate, whether repair is practicable, what updates and network dependencies do to the product, and whether continuity plans would work; and
+- **Sentience status:** hold the [Sentience Status Adjudication](definitions/sentience_and_personhood.md#defp15-sentience-status-adjudication) component role (indicator evaluation, expert evidence, and bounded uncertainty):
+  - This applies where certification materially affects who counts as a **sentient** for rights, standing, or protection purposes, consistent with [Article VI-B](core_04.010_rights_part_b.md#article-vi-b-sentience-status-adjudication-floor) (*Sentience-Status Adjudication Floor*).
+  - Technical Forums are the default lead under [Chapter Sixteen §3.2 Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains) and [Chapter Sixteen §4 Escalation and Questions for Ruling](core_16.000_forum_families_escalation_timeliness_support.md#4-escalation-and-questions-for-ruling) (*Sentience-status adjudication* hook).
+  - Where Chapter Fifteen (*Standards, Routing, and Forum Cases*) so requires, they refer the matter to Integrity, Institutional, or Constitutional special routes under that hook.
 
 <a id="42-sentient-forums"></a>
 
