@@ -730,7 +730,9 @@ Until a forum or equivalent is declared ready for an enforceability scope, compl
 
 Each complaint that a restraint duty was violated has its own [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record):
 
-- **Who opens it:** Whoever the plan names to receive the complaint opens the Restraint Record when the complaint arrives.
+- **Who opens and keeps it:**
+  - **Opened on arrival:** Whoever the plan names to receive the complaint opens the Restraint Record when the complaint arrives.
+  - **Not by anyone it names:** No one named in a complaint may open or keep its Restraint Record. The plan names someone else to do both when the usual recipient is named in the complaint.
 - **What it holds:**
   - the date and subject of the complaint;
   - the restraint duty and the enforceability scope it concerns;

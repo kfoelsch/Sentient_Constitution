@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T14:55:00+00:00",
+  "generated_at": "2026-12-27T14:56:38+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1529,9 +1529,9 @@
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
-      "total_lines": 782,
+      "total_lines": 784,
       "sections": [
-        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":782,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
+        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":784,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":75,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":76,"line_end":119,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
         {"header":"3. Overview: The Five Pushes and the Phase-Gate Loop","level":3,"line_start":120,"line_end":211,"anchor":"#3-overview-the-five-pushes-and-the-phase-gate-loop"},
@@ -1576,17 +1576,17 @@
         {"header":"11.5 Status and Consequences","level":4,"line_start":600,"line_end":620,"anchor":"#115-status-and-consequences"},
         {"header":"11.6 Publication","level":4,"line_start":621,"line_end":641,"anchor":"#116-publication"},
         {"header":"11.7 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":642,"line_end":650,"anchor":"#117-use-in-gates-reauthorization-and-re-baselining"},
-        {"header":"12. Enforcement Readiness and Interim Protection","level":3,"line_start":651,"line_end":782,"anchor":"#12-enforcement-readiness-and-interim-protection"},
+        {"header":"12. Enforcement Readiness and Interim Protection","level":3,"line_start":651,"line_end":784,"anchor":"#12-enforcement-readiness-and-interim-protection"},
         {"header":"12.1 Enforcement-Readiness Declarations","level":4,"line_start":668,"line_end":714,"anchor":"#121-enforcement-readiness-declarations"},
         {"header":"12.1.1 Declaring and Timing","level":5,"line_start":673,"line_end":690,"anchor":"#1211-declaring-and-timing"},
         {"header":"12.1.2 Contest, Staging, and Evidence","level":5,"line_start":691,"line_end":714,"anchor":"#1212-contest-staging-and-evidence"},
-        {"header":"12.2 Interim Enforcement of Restraint Duties","level":4,"line_start":715,"line_end":750,"anchor":"#122-interim-enforcement-of-restraint-duties"},
+        {"header":"12.2 Interim Enforcement of Restraint Duties","level":4,"line_start":715,"line_end":752,"anchor":"#122-interim-enforcement-of-restraint-duties"},
         {"header":"12.2.1 Interim Channels","level":5,"line_start":720,"line_end":728,"anchor":"#1221-interim-channels"},
-        {"header":"12.2.2 Restraint Records","level":5,"line_start":729,"line_end":742,"anchor":"#1222-restraint-records"},
-        {"header":"12.2.3 Until the Forum Is Ready","level":5,"line_start":743,"line_end":750,"anchor":"#1223-until-the-forum-is-ready"},
-        {"header":"12.3 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":751,"line_end":782,"anchor":"#123-interim-safeguards-for-gap-affected-sentients"},
-        {"header":"12.3.1 What Is Provided","level":5,"line_start":756,"line_end":764,"anchor":"#1231-what-is-provided"},
-        {"header":"12.3.2 Learning from Earlier Cases","level":5,"line_start":765,"line_end":782,"anchor":"#1232-learning-from-earlier-cases"}
+        {"header":"12.2.2 Restraint Records","level":5,"line_start":729,"line_end":744,"anchor":"#1222-restraint-records"},
+        {"header":"12.2.3 Until the Forum Is Ready","level":5,"line_start":745,"line_end":752,"anchor":"#1223-until-the-forum-is-ready"},
+        {"header":"12.3 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":753,"line_end":784,"anchor":"#123-interim-safeguards-for-gap-affected-sentients"},
+        {"header":"12.3.1 What Is Provided","level":5,"line_start":758,"line_end":766,"anchor":"#1231-what-is-provided"},
+        {"header":"12.3.2 Learning from Earlier Cases","level":5,"line_start":767,"line_end":784,"anchor":"#1232-learning-from-earlier-cases"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
