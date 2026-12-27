@@ -741,6 +741,6 @@ Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assembli
 
 Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](definitions/agency_consent_and_anti_coercion/es.md) and [Stakeholder Status and Weight](definitions/stakeholder_status_and_weight/es.md). Compared the English entries with the signed baseline and corrected citation targets and numbering. The remaining 18 locales were added from the same signed baseline. All drafts await independent review.
 
-Subcore 17-B public spending and the economic cycle is partially drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). Headings 1, 2, 3, 3.1, 3.2, 4, 4.2, 5, 5.4, 5.5, 6, 6.2, 6.3, 7, 8 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 17-B public spending and the economic cycle is fully drafted in [Subcore 17-B public spending](2026-12-27/ch17b_public_spending_and_economic_cycle/README.md). 31 of 31 headings have unreviewed drafts in all 19 languages.
 
 Def.A-S2 and its separate member definitions Def.A-S2.1 and Def.A-S2.2 have [protected-reporting drafts](definitions/protected_reporting/) in all 19 languages. The drafts match the signed English baseline and await independent review.
