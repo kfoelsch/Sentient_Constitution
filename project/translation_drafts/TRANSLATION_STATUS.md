@@ -5,8 +5,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
-- Current complete draft units: 14592/65208 (22.4%; heading × language); partial 304, stale 11134, invalid 0, missing 39178, other/duplicate 0
-- Files with source or draft reconciliation flags: 61
+- Current complete draft units: 14497/65854 (22.0%; heading × language); partial 304, stale 11229, invalid 0, missing 39824, other/duplicate 0
+- Files with source or draft reconciliation flags: 60
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -27,11 +27,11 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 04 · Chapter Four: Foundational Rights | 15 | 0 | 12 | 2 | 1 | 1862/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3363/20178 | 3 |
+| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3363/20178 | 2 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 570/5206 | 2 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 399/2774 | 5 |
-| 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1045/3458 | 7 |
-| 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 152/494 | 2 |
+| 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
+| 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 76/779 | 2 |
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 912/1767 | 4 |
 | 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 171/684 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 768 | 16 | 586 | 2062 | 0 |
-| Bengali (bn) | 768 | 16 | 586 | 2062 | 0 |
-| Spanish (es) | 768 | 16 | 586 | 2062 | 0 |
-| Persian (fa) | 768 | 16 | 586 | 2062 | 0 |
-| French (fr) | 768 | 16 | 586 | 2062 | 0 |
-| Hindi (hi) | 768 | 16 | 586 | 2062 | 0 |
-| Indonesian (id) | 768 | 16 | 586 | 2062 | 0 |
-| Japanese (ja) | 768 | 16 | 586 | 2062 | 0 |
-| Korean (ko) | 768 | 16 | 586 | 2062 | 0 |
-| Marathi (mr) | 768 | 16 | 586 | 2062 | 0 |
-| Portuguese (pt) | 768 | 16 | 586 | 2062 | 0 |
-| Russian (ru) | 768 | 16 | 586 | 2062 | 0 |
-| Tamil (ta) | 768 | 16 | 586 | 2062 | 0 |
-| Telugu (te) | 768 | 16 | 586 | 2062 | 0 |
-| Thai (th) | 768 | 16 | 586 | 2062 | 0 |
-| Turkish (tr) | 768 | 16 | 586 | 2062 | 0 |
-| Urdu (ur) | 768 | 16 | 586 | 2062 | 0 |
-| Vietnamese (vi) | 768 | 16 | 586 | 2062 | 0 |
-| Chinese (zh) | 768 | 16 | 586 | 2062 | 0 |
+| Arabic (ar) | 763 | 16 | 591 | 2096 | 0 |
+| Bengali (bn) | 763 | 16 | 591 | 2096 | 0 |
+| Spanish (es) | 763 | 16 | 591 | 2096 | 0 |
+| Persian (fa) | 763 | 16 | 591 | 2096 | 0 |
+| French (fr) | 763 | 16 | 591 | 2096 | 0 |
+| Hindi (hi) | 763 | 16 | 591 | 2096 | 0 |
+| Indonesian (id) | 763 | 16 | 591 | 2096 | 0 |
+| Japanese (ja) | 763 | 16 | 591 | 2096 | 0 |
+| Korean (ko) | 763 | 16 | 591 | 2096 | 0 |
+| Marathi (mr) | 763 | 16 | 591 | 2096 | 0 |
+| Portuguese (pt) | 763 | 16 | 591 | 2096 | 0 |
+| Russian (ru) | 763 | 16 | 591 | 2096 | 0 |
+| Tamil (ta) | 763 | 16 | 591 | 2096 | 0 |
+| Telugu (te) | 763 | 16 | 591 | 2096 | 0 |
+| Thai (th) | 763 | 16 | 591 | 2096 | 0 |
+| Turkish (tr) | 763 | 16 | 591 | 2096 | 0 |
+| Urdu (ur) | 763 | 16 | 591 | 2096 | 0 |
+| Vietnamese (vi) | 763 | 16 | 591 | 2096 | 0 |
+| Chinese (zh) | 763 | 16 | 591 | 2096 | 0 |
 
 ## Published translations and review
 
@@ -174,7 +174,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | partial | 285/722 | [coverage](2026-12-27/ch07e_public_risk_office/coverage.json) |
 | [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 532/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |
 | [SUBCORE 7-G: PUBLIC AUDIT OFFICE](../../subcore_07.070_public_audit_office.md) | partial | 57/456 | [coverage](2026-12-27/ch07g_public_audit_office/coverage.json) |
-| [SUBCORE 7-H: PUBLIC TAX OFFICE](../../subcore_07.080_public_tax_office.md) | partial | 19/684 | [coverage](2026-12-27/ch07h_public_tax_office/coverage.json) |
+| [SUBCORE 7-H: PUBLIC TAX OFFICE](../../subcore_07.080_public_tax_office.md) | partial · pin changed | 19/684 | [coverage](2026-12-27/ch07h_public_tax_office/coverage.json) |
 | [SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE](../../subcore_07.090_public_disclosure_office.md) | untracked | 0/608 | — |
 | [SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE](../../subcore_07.100_public_research_evaluation_office.md) | untracked | 0/399 | — |
 | [SUBCORE 7-K: PUBLIC CREATION AND INVENTION OFFICE](../../subcore_07.110_public_creation_and_invention_office.md) | untracked | 0/342 | — |
@@ -182,8 +182,8 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-M: PUBLIC BACKUP OFFICE](../../subcore_07.130_public_backup_office.md) | untracked | 0/456 | — |
 | [SUBCORE 7-N: PUBLIC COMPENSATION OFFICE](../../subcore_07.140_public_compensation_office.md) | partial | 19/304 | [coverage](2026-12-27/ch07n_public_compensation_office/coverage.json) |
 | [SUBCORE 7-O: PUBLIC CONSULAR AND TREATY OFFICE](../../subcore_07.150_public_consular_and_treaty_office.md) | untracked | 0/266 | — |
-| [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | partial · pin changed | 19/361 | [coverage](2026-12-27/ch07p_public_infrastructure_office/coverage.json) |
-| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial · pin changed | 19/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
+| [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | partial | 19/361 | [coverage](2026-12-27/ch07p_public_infrastructure_office/coverage.json) |
+| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial | 19/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
 | [SUBCORE 7-R: PUBLIC CONTRACTING OFFICE](../../subcore_07.180_public_contracting_office.md) | untracked | 0/285 | — |
 | [SUBCORE 7-S: PUBLIC STANDARDS OFFICE](../../subcore_07.190_public_standards_office.md) | untracked | 0/399 | — |
 | [SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE](../../subcore_07.200_public_root_cause_evaluation_office.md) | untracked | 0/380 | — |
@@ -243,11 +243,11 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER TEN: STANDING ASSESSMENT](../../core_10.000_standing_assessment.md) | partial · pin changed | 38/114 | [coverage](2026-12-25/ch10_standing_assessment/coverage.json) |
-| [SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS](../../subcore_10.010_standing_record_event_types_fields_custody.md) | partial · pin changed | 38/228 | [coverage](2026-12-25/ch10a_standing_record_fields/coverage.json) |
+| [SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS](../../subcore_10.010_standing_record_event_types_fields_custody.md) | partial · pin changed | 19/380 | [coverage](2026-12-25/ch10a_standing_record_fields/coverage.json) |
 | [SUBCORE 10-B: STANDING RECORDS — QUESTION 1, WHAT HAPPENED](../../subcore_10.020_standing_assessment.md) | partial · pin changed | 551/1691 | [coverage](2026-12-25/ch10b_standing_records/coverage.json) |
 | [SUBCORE 10-C: ROUTE DESCRIPTOR AND CONSTITUTIONAL INPUT TABLES](../../subcore_10.030_route_descriptor_constitutional_input_tables.md) | partial · pin changed | 57/361 | [coverage](2026-12-25/ch10c_route_and_constitutional_inputs/coverage.json) |
-| [SUBCORE 10-D: STANDING MEASUREMENT — QUESTION 2, HOW GOOD OR BAD WAS IT?](../../subcore_10.040_standing_measurement.md) | partial · pin changed | 285/532 | [coverage](2026-12-25/ch10d_standing_measurement/coverage.json) |
-| [SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER](../../subcore_10.050_integration_record_processing_order.md) | partial · pin changed | 38/133 | [coverage](2026-12-25/ch10e_integration_record_processing_order/coverage.json) |
+| [SUBCORE 10-D: STANDING MEASUREMENT — QUESTION 2, HOW GOOD OR BAD WAS IT?](../../subcore_10.040_standing_measurement.md) | partial · pin changed | 285/665 | [coverage](2026-12-25/ch10d_standing_measurement/coverage.json) |
+| [SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER](../../subcore_10.050_integration_record_processing_order.md) | partial · pin changed | 38/209 | [coverage](2026-12-25/ch10e_integration_record_processing_order/coverage.json) |
 | [SUBCORE 10-F: STANDING INTEGRATION — QUESTION 3, WHAT FOLLOWS?](../../subcore_10.060_standing_integration.md) | partial · pin changed | 38/399 | [coverage](2026-12-25/ch10f_standing_integration/coverage.json) |
 
 </details>
@@ -257,7 +257,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER ELEVEN: CONTRIBUTION CONSEQUENCES](../../core_11.000_contribution_consequences.md) | recheck · pin changed | 0/285 | [coverage](2026-12-25/ch11_contribution_consequences/coverage.json) |
-| [SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE](../../subcore_11.010_recency_competency_clearance.md) | partial · pin changed | 152/209 | [coverage](2026-12-25/ch11a_recency_competency_clearance/coverage.json) |
+| [SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE](../../subcore_11.010_recency_competency_clearance.md) | partial · pin changed | 76/494 | [coverage](2026-12-25/ch11a_recency_competency_clearance/coverage.json) |
 
 </details>
 
