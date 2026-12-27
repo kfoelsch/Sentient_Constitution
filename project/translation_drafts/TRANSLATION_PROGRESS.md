@@ -711,7 +711,7 @@ Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P pu
 
 Subcore 7-Y public health office is partially drafted in [Subcore 7-Y public health office](2026-12-27/ch07y_public_health_office/README.md). Sections 3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
-Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Sections 6 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Headings 6, 2, 4, 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 2-A process monitoring and statistical process control is partially drafted in [Subcore 2-A process monitoring and statistical process control](2026-12-27/ch02a_process_monitoring_statistical_process_control/README.md). Sections 2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 

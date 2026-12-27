@@ -5,8 +5,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 1 · Partial 83 · Recheck 6 · No tracked draft 46
-- Current complete draft units: 15485/69179 (22.4%; heading × language); partial 285, stale 11172, invalid 0, missing 42237, other/duplicate 0
-- Files with source or draft reconciliation flags: 63
+- Current complete draft units: 15542/69179 (22.5%; heading × language); partial 285, stale 11172, invalid 0, missing 42180, other/duplicate 0
+- Files with source or draft reconciliation flags: 62
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -27,7 +27,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 04 · Chapter Four: Foundational Rights | 15 | 0 | 12 | 2 | 1 | 1881/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 912/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 15 | 0 | 25 | 3439/20178 | 4 |
+| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 15 | 0 | 25 | 3496/20178 | 3 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 646/5206 | 2 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 399/2774 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 815 | 15 | 588 | 2223 | 0 |
-| Bengali (bn) | 815 | 15 | 588 | 2223 | 0 |
-| Spanish (es) | 815 | 15 | 588 | 2223 | 0 |
-| Persian (fa) | 815 | 15 | 588 | 2223 | 0 |
-| French (fr) | 815 | 15 | 588 | 2223 | 0 |
-| Hindi (hi) | 815 | 15 | 588 | 2223 | 0 |
-| Indonesian (id) | 815 | 15 | 588 | 2223 | 0 |
-| Japanese (ja) | 815 | 15 | 588 | 2223 | 0 |
-| Korean (ko) | 815 | 15 | 588 | 2223 | 0 |
-| Marathi (mr) | 815 | 15 | 588 | 2223 | 0 |
-| Portuguese (pt) | 815 | 15 | 588 | 2223 | 0 |
-| Russian (ru) | 815 | 15 | 588 | 2223 | 0 |
-| Tamil (ta) | 815 | 15 | 588 | 2223 | 0 |
-| Telugu (te) | 815 | 15 | 588 | 2223 | 0 |
-| Thai (th) | 815 | 15 | 588 | 2223 | 0 |
-| Turkish (tr) | 815 | 15 | 588 | 2223 | 0 |
-| Urdu (ur) | 815 | 15 | 588 | 2223 | 0 |
-| Vietnamese (vi) | 815 | 15 | 588 | 2223 | 0 |
-| Chinese (zh) | 815 | 15 | 588 | 2223 | 0 |
+| Arabic (ar) | 818 | 15 | 588 | 2220 | 0 |
+| Bengali (bn) | 818 | 15 | 588 | 2220 | 0 |
+| Spanish (es) | 818 | 15 | 588 | 2220 | 0 |
+| Persian (fa) | 818 | 15 | 588 | 2220 | 0 |
+| French (fr) | 818 | 15 | 588 | 2220 | 0 |
+| Hindi (hi) | 818 | 15 | 588 | 2220 | 0 |
+| Indonesian (id) | 818 | 15 | 588 | 2220 | 0 |
+| Japanese (ja) | 818 | 15 | 588 | 2220 | 0 |
+| Korean (ko) | 818 | 15 | 588 | 2220 | 0 |
+| Marathi (mr) | 818 | 15 | 588 | 2220 | 0 |
+| Portuguese (pt) | 818 | 15 | 588 | 2220 | 0 |
+| Russian (ru) | 818 | 15 | 588 | 2220 | 0 |
+| Tamil (ta) | 818 | 15 | 588 | 2220 | 0 |
+| Telugu (te) | 818 | 15 | 588 | 2220 | 0 |
+| Thai (th) | 818 | 15 | 588 | 2220 | 0 |
+| Turkish (tr) | 818 | 15 | 588 | 2220 | 0 |
+| Urdu (ur) | 818 | 15 | 588 | 2220 | 0 |
+| Vietnamese (vi) | 818 | 15 | 588 | 2220 | 0 |
+| Chinese (zh) | 818 | 15 | 588 | 2220 | 0 |
 
 ## Published translations and review
 
@@ -183,7 +183,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-N: PUBLIC COMPENSATION OFFICE](../../subcore_07.140_public_compensation_office.md) | partial | 19/304 | [coverage](2026-12-27/ch07n_public_compensation_office/coverage.json) |
 | [SUBCORE 7-O: PUBLIC CONSULAR AND TREATY OFFICE](../../subcore_07.150_public_consular_and_treaty_office.md) | partial | 19/266 | [coverage](2026-12-27/ch07o_public_consular_and_treaty_office/coverage.json) |
 | [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | partial | 57/361 | [coverage](2026-12-27/ch07p_public_infrastructure_office/coverage.json) |
-| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial · pin changed | 19/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
+| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial | 76/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
 | [SUBCORE 7-R: PUBLIC CONTRACTING OFFICE](../../subcore_07.180_public_contracting_office.md) | partial | 38/285 | [coverage](2026-12-27/ch07r_public_contracting_office/coverage.json) |
 | [SUBCORE 7-S: PUBLIC STANDARDS OFFICE](../../subcore_07.190_public_standards_office.md) | untracked | 0/399 | — |
 | [SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE](../../subcore_07.200_public_root_cause_evaluation_office.md) | untracked | 0/380 | — |

@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2783:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2783_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2783_ARCHIVED_2026-12-27.md) (base commit `92c073b1ae`). Entries retain their original wording.
-
-**Two thousand seven hundred and eighty-fourth move (Draft Subcore 7-E public risk office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.2, 5.4, 7 in all 19 languages. Compared these sections with the signed baseline at move 2178; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2784:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2784_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2784_ARCHIVED_2026-12-27.md) (base commit `7e0685299d`). Entries retain their original wording.
 
 **Two thousand seven hundred and eighty-fifth move (Draft Subcore 7-P public infrastructure office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.1 in all 19 languages. Compared these sections with the signed baseline at move 1746; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and thirty-second move (Split three Instantiation Consent secondary failures into sub-bullets, custodian, asked in session, 2026-12-27; layout only).** In [definitions/development_family_care.md](definitions/development_family_care.md), the Def.P-S4.3 secondary failures on false Instantiation Consent framing, creation to shift a vote, and instilled loyalty now list their alternatives as sub-bullets. The purpose test for shifting a vote, and the **Article VIII-C** (*Creating New Sentients*) citation for instilled loyalty, moved into the lead-in so that each still governs both alternatives. No duty or scope changed. Committed.
 
 **Two thousand eight hundred and thirty-third move (Extend signed infrastructure translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-P public infrastructure office headings 2, 4. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and thirty-fourth move (Extend signed ecology translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-Q public ecology office headings 2, 4, 5.1. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)
