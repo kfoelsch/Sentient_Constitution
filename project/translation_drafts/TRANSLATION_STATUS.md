@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 0 · Partial 58 · Recheck 5 · No tracked draft 70
-- Current complete draft units: 9766/59052 (16.5%; heading × language); partial 285, stale 10849, invalid 0, missing 38152, other/duplicate 0
+- Source files: 133 · Complete 1 · Partial 57 · Recheck 5 · No tracked draft 70
+- Current complete draft units: 9842/59071 (16.7%; heading × language); partial 285, stale 10849, invalid 0, missing 38095, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,11 +24,11 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1520 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 5 | 2 | 7 | 190/7942 | 7 |
+| 04 · Chapter Four: Foundational Rights | 14 | 0 | 5 | 2 | 7 | 190/7961 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 893/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1387 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 437/18411 | 1 |
-| 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 570/4123 | 1 |
+| 08 · Chapter Eight: System Alignment Certification | 8 | 1 | 0 | 1 | 6 | 646/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 152/380 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 514 | 15 | 571 | 2008 | 0 |
-| Bengali (bn) | 514 | 15 | 571 | 2008 | 0 |
-| Spanish (es) | 514 | 15 | 571 | 2008 | 0 |
-| Persian (fa) | 514 | 15 | 571 | 2008 | 0 |
-| French (fr) | 514 | 15 | 571 | 2008 | 0 |
-| Hindi (hi) | 514 | 15 | 571 | 2008 | 0 |
-| Indonesian (id) | 514 | 15 | 571 | 2008 | 0 |
-| Japanese (ja) | 514 | 15 | 571 | 2008 | 0 |
-| Korean (ko) | 514 | 15 | 571 | 2008 | 0 |
-| Marathi (mr) | 514 | 15 | 571 | 2008 | 0 |
-| Portuguese (pt) | 514 | 15 | 571 | 2008 | 0 |
-| Russian (ru) | 514 | 15 | 571 | 2008 | 0 |
-| Tamil (ta) | 514 | 15 | 571 | 2008 | 0 |
-| Telugu (te) | 514 | 15 | 571 | 2008 | 0 |
-| Thai (th) | 514 | 15 | 571 | 2008 | 0 |
-| Turkish (tr) | 514 | 15 | 571 | 2008 | 0 |
-| Urdu (ur) | 514 | 15 | 571 | 2008 | 0 |
-| Vietnamese (vi) | 514 | 15 | 571 | 2008 | 0 |
-| Chinese (zh) | 514 | 15 | 571 | 2008 | 0 |
+| Arabic (ar) | 518 | 15 | 571 | 2005 | 0 |
+| Bengali (bn) | 518 | 15 | 571 | 2005 | 0 |
+| Spanish (es) | 518 | 15 | 571 | 2005 | 0 |
+| Persian (fa) | 518 | 15 | 571 | 2005 | 0 |
+| French (fr) | 518 | 15 | 571 | 2005 | 0 |
+| Hindi (hi) | 518 | 15 | 571 | 2005 | 0 |
+| Indonesian (id) | 518 | 15 | 571 | 2005 | 0 |
+| Japanese (ja) | 518 | 15 | 571 | 2005 | 0 |
+| Korean (ko) | 518 | 15 | 571 | 2005 | 0 |
+| Marathi (mr) | 518 | 15 | 571 | 2005 | 0 |
+| Portuguese (pt) | 518 | 15 | 571 | 2005 | 0 |
+| Russian (ru) | 518 | 15 | 571 | 2005 | 0 |
+| Tamil (ta) | 518 | 15 | 571 | 2005 | 0 |
+| Telugu (te) | 518 | 15 | 571 | 2005 | 0 |
+| Thai (th) | 518 | 15 | 571 | 2005 | 0 |
+| Turkish (tr) | 518 | 15 | 571 | 2005 | 0 |
+| Urdu (ur) | 518 | 15 | 571 | 2005 | 0 |
+| Vietnamese (vi) | 518 | 15 | 571 | 2005 | 0 |
+| Chinese (zh) | 518 | 15 | 571 | 2005 | 0 |
 
 ## Published translations and review
 
@@ -140,7 +140,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | untracked | 0/285 | — |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | untracked | 0/456 | — |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
-| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/1007 | — |
+| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/1026 | — |
 
 </details>
 
@@ -212,7 +212,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](../../core_08.000_system_alignment_certification_evaluation.md) | recheck · pin changed | 0/114 | [coverage](2026-12-25/ch08_system_alignment/coverage.json) |
-| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | partial | 570/646 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
+| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | complete | 646/646 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
 | [SUBCORE 8-B: SYSTEM ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_08.020_system_alignment_certification_evaluation.md) | untracked | 0/1216 | — |
 | [SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | untracked | 0/190 | — |
 | [SUBCORE 8-D: SYSTEM ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | untracked | 0/703 | — |

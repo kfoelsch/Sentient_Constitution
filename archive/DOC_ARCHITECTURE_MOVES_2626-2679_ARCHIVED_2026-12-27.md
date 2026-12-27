@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2678
+# Archived doc_architecture move history: moves 2626–2679
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -104,3 +104,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
   - **Text kept:** sentences that followed the owner claim, such as how a file relates to its sibling, stay in section 1.
   - **Small wording changes:** the apex claims name their Subcore instead of "It"; Subcore 10-C says "these tables" for "them"; Subcore 13-A has its two domains in bold; Subcore 17-A, whose Purpose paragraph was the owner claim, has a new one-sentence Purpose drawn from its own Role and section 2 text; bare chapter and subcore cites in the moved text gained their titles; Subcore 8-E says "system class" for "class"; and the pointers in Subcores 19-B and 19-E are now lists. No duty, authority, or scope changed.
   - **Audit:** `make owner-line-audit` had found the subcores, but the `owner_parity` baseline listed them as accepted backlog, and the apex files were not checked for placement. The baseline may now hold only a subcore with no owner line yet and the "this chapter" self-reference; a misplaced or malformed claim always fails, and OWNER-OPENING-03 checks placement in the apex files. The baseline went from 46 entries to 19. Committed.
+
+**Two thousand six hundred and seventy-ninth move (Subcore 4-G scope list moved out of the owner statement, and section 1 brought to house style, custodian, asked in session, 2026-12-26, no change of meaning).** The opening of Subcore 4-G now carries only the owner claim over the five-push operational architecture. The items on scaling across adopter types, qualification bridging, civic and capability readiness, gate convergence, and the attainment ledger moved to **Subcore scope** in section 1, because they describe what the file covers. Section 1 now has the **Purpose**, **Role**, and **Subcore scope** lead-ins of CHAPTER-S1-PURPOSE-01. Purpose and Role restate what the file, Article XXXIII, CI-4.275, and CS-4.350 already say, and the scope list links each section. Committed.
