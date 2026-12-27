@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2649
+# Archived doc_architecture move history: moves 2626–2650
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -45,3 +45,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and forty-eighth move (Draft Subcore 20-G public function handover, custodian, asked in session, 2026-12-26).** Drafted all fifteen headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and forty-ninth move (Plain-language rewrite of the related-rules note in Corpus and Authority Stack, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1 Corpus and Authority Stack](../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack), replaced the dense paragraph after *Cluster members* with a short *Supporting definition* note on Constitutional Constraint and a four-item *Where to find related rules* list. Every link is kept, and no duty, scope, or cluster membership changes. Committed.
+
+**Two thousand six hundred and fiftieth move (Draft Chapter Twenty-One non-regression, custodian, asked in session, 2026-12-26).** Drafted all eight headings of the current English chapter in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.

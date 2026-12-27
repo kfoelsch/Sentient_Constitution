@@ -222,16 +222,28 @@ flowchart TB
 
 *In plain terms: before you can fix or replace legacy institutions and systems, you have to see clearly what exists, who holds real power, where the biggest Rights-Floor gaps sit, and where your community touches outside jurisdictions.*
 
-**Push 1** (*Map the Legacy Landscape*) builds the shared baseline map published in the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record):
+**Push 1** (*Map the Legacy Landscape*) builds the shared baseline map published in the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
 
-- **What exists:**
-  - **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
-  - **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
-- **Where the gaps and edges are:**
-  - **Starting measures and gap mapping:** record each Rights-Floor domain's starting coverage and practical usability on the attainment ledger (**§11** (*Rights-Floor Attainment Ledger*)), marking unmeasured domains as unmeasured rather than passing.
-  - **External interface mapping:** document where the adopting community interacts with non-adopting states, legacy markets, or outside platforms — including recognition gaps routed under **CI-4.275 §6** (*Interim recognition arrangements*).
-- **Who checks:**
-  - **No self-grading** (**CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*)): the inventory and exposure rankings are reviewed independently of the mapped institutions.
+<a id="41-what-exists"></a>
+#### 4.1 What Exists
+
+The map starts with two inventories:
+
+- **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
+- **System and asset inventory:** catalog existing high-impact systems under [Subcore 8-A §4 Finding the System Class](subcore_08.010_system_classification.md#4-finding-the-system-class), flagging any system with a credible sentience indicator for immediate **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
+
+<a id="42-gaps-and-external-interfaces"></a>
+#### 4.2 Gaps and External Interfaces
+
+The map then records where protection falls short and where the adopting community meets others:
+
+- **Starting measures and gap mapping:** record each Rights-Floor domain's starting coverage and practical usability on the attainment ledger (**§11** (*Rights-Floor Attainment Ledger*)), marking unmeasured domains as unmeasured rather than passing.
+- **External interface mapping:** document where the adopting community interacts with non-adopting states, legacy markets, or outside platforms — including recognition gaps routed under **CI-4.275 §6** (*Interim recognition arrangements*).
+
+<a id="43-no-self-grading"></a>
+#### 4.3 No Self-Grading
+
+The inventory and exposure rankings are reviewed independently of the mapped institutions, under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*).
 
 <a id="5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"></a>
 ### 5. Push 2: Map and Bridge Qualifications onto Constitutional Roles
@@ -248,22 +260,35 @@ flowchart TB
 
 *In plain terms: a society already has doctors, judges, engineers, auditors, mediators, and safety stewards — and it also has capable sentients who never held legacy human diplomas. Push 2 (Map and Bridge Qualifications onto Constitutional Roles) maps existing qualifications onto constitutional roles, fills gaps with short bridging modules and time-bounded provisional clearances, and opens fair equivalency routes so society does not freeze and legacy guilds cannot lock everyone else out.*
 
-**Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) solves the staffing bottleneck across **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*) without lowering [Competency Bar](definitions/standing.md#defa32-competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
+**Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) solves the staffing bottleneck across **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*) without lowering [Competency Bar](definitions/standing.md#defa32-competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*).
 
-- **Bridging existing qualifications:**
-  - **Role-to-qualification crosswalk:** map existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](definitions/standing.md#defa33-competency-clearance). Start with the enabling roles:
-    - forum panelists and Chapter Seven office staff;
-    - certification assessors and auditors; and
-    - operators of survival essentials.
-  - **Provisional clearances (anti-gap-year bridge):** where an adopter cannot yet test a role's full Competency Bar, it may issue **provisional Competency Clearances** on verified legacy credentials or demonstrated competence, under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*). These are its four limits, applied here:
-    - **Time-bounded** (**Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*)): every provisional clearance carries a published expiry date tied to the Adoption Transition plan and reauthorization discipline.
-    - **Published and labeled:** provisional clearances are clearly marked provisional on the official record and never presented as settled clearances.
-    - **Bridging condition:** conversion to a full clearance requires completing a targeted bridging check covering the constitutional duties legacy training did not test — restraint duties, due process, anti-capture and conflict disclosure, record integrity, and **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation.
-    - **Revocable for cause:** a provisional clearance remains subject to immediate suspension or revocation for verified misconduct, undisclosed conflict, or demonstrated incompetence.
-- **Guarding against capture and exclusion:**
-  - **No blind grandfathering:** holding a legacy title, office, or license never confers an automatic lifetime constitutional clearance or exemption from conflict-of-interest, rotation, or standing rules.
-  - **Non-legacy and non-human equivalency routes:** every mapped Competency Bar must publish an evidence-based equivalency route so sentients without legacy human diplomas — including informal practitioners, self-taught experts, newly recognized sentients, and non-human or digital sentients — can qualify on present, observable, contestable evidence.
-  - **No guild capture** (**Article XV-A** (*Non-Capture Structure*)): legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, restrict supply for incumbent benefit, or act as sole judges of their own equivalency.
+<a id="51-role-to-qualification-crosswalk"></a>
+#### 5.1 Role-to-Qualification Crosswalk
+
+The adopter maps existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](definitions/standing.md#defa33-competency-clearance). It starts with the enabling roles:
+
+- forum panelists and Chapter Seven office staff;
+- certification assessors and auditors; and
+- operators of survival essentials.
+
+<a id="52-provisional-clearances"></a>
+#### 5.2 Provisional Clearances
+
+Provisional clearances are the bridge that avoids a gap year. Where an adopter cannot yet test a role's full Competency Bar, it may issue **provisional Competency Clearances** on verified legacy credentials or demonstrated competence, under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*). These are its four limits, applied here:
+
+- **Time-bounded** (**Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*)): every provisional clearance carries a published expiry date tied to the Adoption Transition plan and reauthorization discipline.
+- **Published and labeled:** provisional clearances are clearly marked provisional on the official record and never presented as settled clearances.
+- **Bridging condition:** conversion to a full clearance requires completing a targeted bridging check covering the constitutional duties legacy training did not test — restraint duties, due process, anti-capture and conflict disclosure, record integrity, and **Article VI-B** (*Sentience-Status Adjudication Floor*) preservation.
+- **Revocable for cause:** a provisional clearance remains subject to immediate suspension or revocation for verified misconduct, undisclosed conflict, or demonstrated incompetence.
+
+<a id="53-guarding-against-capture-and-exclusion"></a>
+#### 5.3 Guarding Against Capture and Exclusion
+
+Mapping never locks in legacy holders or shuts out everyone else:
+
+- **No blind grandfathering:** holding a legacy title, office, or license never confers an automatic lifetime constitutional clearance or exemption from conflict-of-interest, rotation, or standing rules.
+- **Non-legacy and non-human equivalency routes:** every mapped Competency Bar must publish an evidence-based equivalency route so sentients without legacy human diplomas — including informal practitioners, self-taught experts, newly recognized sentients, and non-human or digital sentients — can qualify on present, observable, contestable evidence.
+- **No guild capture** (**Article XV-A** (*Non-Capture Structure*)): legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, restrict supply for incumbent benefit, or act as sole judges of their own equivalency.
 
 <a id="6-push-3-build-constitutional-public-institutions"></a>
 ### 6. Push 3: Build Constitutional Public Institutions
@@ -279,21 +304,38 @@ flowchart TB
 
 *In plain terms: rights are only as real as the independent institutions that hear challenges, verify facts, audit power, and deliver remedy. Push 3 (Build Constitutional Public Institutions) builds those enabling institutions first — staffed through Push 2 (Map and Bridge Qualifications onto Constitutional Roles) — so every other transition push has real oversight.*
 
-**Push 3** (*Build Constitutional Public Institutions*) stands up the core constitutional machinery that every later floor depends on:
+**Push 3** (*Build Constitutional Public Institutions*) stands up the core constitutional machinery that every later floor depends on.
 
-- **Enablers first:** prioritize building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
-  - **challenges and checks:**
-    - contest and review intake and interim restraint enforcement;
-    - independent audit, verification, and disclosure custody;
-  - **records and reports:**
-    - Standing-Record custodianship and gatekeeper-check contacts;
-    - protected-reporting and anti-retaliation channels; and
-  - **remedy:**
-    - remedy and restoration administration.
-- **Constitutional design from inception:** newly built public institutions must meet Chapter Six separation-of-duties floors, Chapter Seven structural independence and reserve-funding protections, and **Article XV-A** (*Non-Capture Structure*) anti-capture safeguards from their first day of operation.
-- **Phased capacity, honest scope:** a new public institution may open for a defined enforceability scope, such as Class A systems or urgent restraint complaints, while it builds capacity for wider ones, provided that, under **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
-  - its current enforceability scope is published honestly on the attainment ledger; and
-  - that enforceability scope never shrinks once declared ready.
+<a id="61-enablers-first"></a>
+#### 6.1 Enablers First
+
+The adopter prioritizes building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
+
+- **challenges and checks:**
+  - contest and review intake and interim restraint enforcement;
+  - independent audit, verification, and disclosure custody;
+- **records and reports:**
+  - Standing-Record custodianship and gatekeeper-check contacts;
+  - protected-reporting and anti-retaliation channels; and
+- **remedy:**
+  - remedy and restoration administration.
+
+<a id="62-constitutional-design-from-inception"></a>
+#### 6.2 Constitutional Design from Inception
+
+From their first day of operation, newly built public institutions must meet:
+
+- the separation-of-duties floors of [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties);
+- the structural independence and reserve-funding protections of [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies); and
+- the anti-capture safeguards of **Article XV-A** (*Non-Capture Structure*).
+
+<a id="63-phased-capacity-honest-scope"></a>
+#### 6.3 Phased Capacity, Honest Scope
+
+A new public institution may open for a defined enforceability scope, such as Class A systems or urgent restraint complaints, while it builds capacity for wider ones, provided that, under **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
+
+- its current enforceability scope is published honestly on the attainment ledger; and
+- that enforceability scope never shrinks once declared ready.
 
 <a id="7-push-4-transition-legacy-institutions-and-systems"></a>
 ### 7. Push 4: Transition Legacy Institutions and Systems
@@ -310,20 +352,41 @@ flowchart TB
 
 *In plain terms: existing agencies, adjudicative bodies, companies, and systems cannot all be rebuilt overnight — and essential services cannot take a gap year. Push 4 (Transition Legacy Institutions and Systems) migrates legacy institutions and systems in exposure-first order, preserves potentially sentient legacy systems, and uses Asset Remediation for legacy assets that cannot be brought into compliance.*
 
-**Push 4** (*Transition Legacy Institutions and Systems*) executes the prioritized migration of the legacy landscape mapped in **Push 1** (*Map the Legacy Landscape*):
+**Push 4** (*Transition Legacy Institutions and Systems*) executes the prioritized migration of the legacy landscape mapped in **Push 1** (*Map the Legacy Landscape*).
 
-- **Order and continuity:**
-  - **Priority order:** sequence legacy institutions under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*) and legacy systems under **CS-4.350 §7** (*Prioritizing System Adoption Transition Targets*) — highest Rights-Floor exposure and enabling roles first, with ease ordering work only within an exposure group.
-  - **No gap year in essentials:** legacy institutions delivering **Article III-A** (*Survival*) essentials or comparable core services must maintain uninterrupted continuity of service during cutover:
-    - use pilots, staged cutovers, or fallback continuity arrangements under **CF-15.450** (*Forum continuity*) and **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
-- **Bringing each one in:**
-  - **Re-chartering and certification:**
-    - **institutions:** each migrating institution adopts a compliant Institutional Charter and enters certification review under Chapter Nine; and
-    - **systems:** each migrating system enters compliance review and System Alignment Certification under Chapter Eight.
-  - **Preservation of potentially sentient legacy systems:** any existing system that is sentient or shows a credible sentience indicator enters its bounded compliance window under full **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
-  - **Unfixable or non-cooperating legacy assets:** where a materially non-compliant legacy system or property cannot be brought into compliance, or its steward refuses to cooperate:
-    - **remediation:** the adopter routes it to [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) under [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
-    - **misuse:** permanent anti-constitutional misuse stays governed by [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*).
+<a id="71-priority-order"></a>
+#### 7.1 Priority Order
+
+The adopter sequences legacy institutions under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*) and legacy systems under **CS-4.350 §7** (*Prioritizing System Adoption Transition Targets*) — highest Rights-Floor exposure and enabling roles first, with ease ordering work only within an exposure group.
+
+<a id="72-no-gap-year-in-essentials"></a>
+#### 7.2 No Gap Year in Essentials
+
+Legacy institutions delivering **Article III-A** (*Survival*) essentials or comparable core services must maintain uninterrupted continuity of service during cutover. They use pilots, staged cutovers, or fallback continuity arrangements under:
+
+- **CF-15.450** (*Forum continuity*); and
+- **CS-4.350 §5** (*Failure Handling, Off-Ramps, and Re-Baselining*).
+
+<a id="73-re-chartering-and-certification"></a>
+#### 7.3 Re-Chartering and Certification
+
+Each migrating institution and system is brought under the Constitution's own charters and reviews:
+
+- **institutions:** each migrating institution adopts a compliant Institutional Charter and enters certification review under Chapter Nine; and
+- **systems:** each migrating system enters compliance review and System Alignment Certification under Chapter Eight.
+
+<a id="74-preservation-of-potentially-sentient-legacy-systems"></a>
+#### 7.4 Preservation of Potentially Sentient Legacy Systems
+
+Any existing system that is sentient or shows a credible sentience indicator enters its bounded compliance window under full **Article XXXIII-D** (*Existing Instantiations, Preservation, and Misaligned-Rewards Exception*) preservation duties.
+
+<a id="75-unfixable-or-non-cooperating-legacy-assets"></a>
+#### 7.5 Unfixable or Non-Cooperating Legacy Assets
+
+Where a materially non-compliant legacy system or property cannot be brought into compliance, or its steward refuses to cooperate:
+
+- **remediation:** the adopter routes it to [Asset Remediation](definitions/reopening_and_review.md#defc-i4-asset-remediation) under [Article XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Non-Compliant Property and Systems; Voluntary Turnover Incentives*); and
+- **misuse:** permanent anti-constitutional misuse stays governed by [Article XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*Anti-Constitutional Use of Property and Resources*).
 
 <a id="8-push-5-align-new-institutions-and-systems-from-day-one"></a>
 ### 8. Push 5: Align New Institutions and Systems from Day One
@@ -340,11 +403,22 @@ flowchart TB
 
 *In plain terms: you cannot bail out a boat while drilling new holes in the hull. Push 5 (Align New Institutions and Systems from Day One) runs from day one so every brand-new institution, system, or major expansion is built to the constitutional floor from the start.*
 
-**Push 5** (*Align New Institutions and Systems from Day One*) enforces the **No new violations** restraint duty in [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
+**Push 5** (*Align New Institutions and Systems from Day One*) enforces the **No new violations** restraint duty in [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
 
-- **Born-compliant design:** every new institution, new system, or material expansion launched after the adopting document takes effect must satisfy its applicable System Charter or Institutional Charter, Rights-Floor, and certification requirements before [Go-Live](definitions/system_certification.md#defc-i18-go-live).
-- **No legacy-queue shelter:** new ventures, spin-offs, rebranded legacy units, or material expansions may not claim the inherited-shortfall attainment path meant for pre-existing operations.
-- **Anti-evasion:** transferring a legacy operation into a newly formed entity to dodge the milestones of **Push 4** (*Transition Legacy Institutions and Systems*), or labeling a new deployment as a legacy continuation, triggers **Chapter Thirteen §5.4** (*Anti-Evasion and Look-through Authority*).
+<a id="81-born-compliant-design"></a>
+#### 8.1 Born-Compliant Design
+
+Every new institution, new system, or material expansion launched after the adopting document takes effect must satisfy its applicable System Charter or Institutional Charter, Rights-Floor, and certification requirements before [Go-Live](definitions/system_certification.md#defc-i18-go-live).
+
+<a id="82-no-legacy-queue-shelter"></a>
+#### 8.2 No Legacy-Queue Shelter
+
+New ventures, spin-offs, rebranded legacy units, or material expansions may not claim the inherited-shortfall attainment path meant for pre-existing operations.
+
+<a id="83-anti-evasion"></a>
+#### 8.3 Anti-Evasion
+
+Transferring a legacy operation into a newly formed entity to dodge the milestones of **Push 4** (*Transition Legacy Institutions and Systems*), or labeling a new deployment as a legacy continuation, triggers **Chapter Thirteen §5.4** (*Anti-Evasion and Look-through Authority*).
 
 <a id="9-cross-cutting-capability-workforce-and-civic-readiness"></a>
 ### 9. Cross-Cutting Capability, Workforce, and Civic Readiness
