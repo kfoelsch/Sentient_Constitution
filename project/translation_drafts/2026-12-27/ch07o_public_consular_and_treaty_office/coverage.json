@@ -336,6 +336,109 @@
           "draft_sha256": "5ec6ffc6be699f93560111224efb5daf6e4f906279f86b5112e7509472ff820b"
         }
       }
+    },
+    "4": {
+      "source_title": "4. Consular Protection and Travel Credentials",
+      "source_anchor": "4-consular-protection-and-travel-credentials",
+      "source_section_sha256": "c2af88c785c9f13bee289b4079646979a4147df5c98137c3c37c447ff0c86bea",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/es.md",
+          "draft_sha256": "2aa7be5ac2a8fced2990e80fee7875b9db5abfbbac8d65ceddc4d35df29b829c"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/fr.md",
+          "draft_sha256": "4f7b19b05dcda8aa7c3318e989bc7570d66edb99dba6aa9a94608280365d8a0a"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/pt.md",
+          "draft_sha256": "5fa75215b1dd7ad899f805da45e1ea380b0658d5e0765f82b98a0d3bb444b2a8"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ru.md",
+          "draft_sha256": "a0f9101732d751c1106702b61a286b19d8563baf8f9e1f8016bad841a670c853"
+        },
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ar.md",
+          "draft_sha256": "a1dc1c013860f1fe43520623da8748aac023ceba4c5aaef1faf55c7e4bc0f338"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/bn.md",
+          "draft_sha256": "ccdc697c3aff9a7bf9f8687e666723a5ab6502bc1daf57cbcbf3a42012add928"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/fa.md",
+          "draft_sha256": "817ababa7ccc0578d1bc4e8bbf69b56ca07b27273fa3f35f7815117f0e63e4da"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/hi.md",
+          "draft_sha256": "66b950b39318a01dcc3b7772b2c83b66a452e66eefe7cda536b4d8223e704d05"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/id.md",
+          "draft_sha256": "a9bea98dd955c1e7fa89c8f4b8d014be953d026f1290e43d093e237d74b7c6a3"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ja.md",
+          "draft_sha256": "6eb7653ce7b4b9df903a408ea3d34137ebaa50df0567c91f3295d996bce728eb"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ko.md",
+          "draft_sha256": "5b9e79d94457ba28bd3fe73e2d10d84bb0034d1f53387a31d0d3c72c50ca2351"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/mr.md",
+          "draft_sha256": "141fe8e33957d828df8da4754c6592cb574613a6406a21a98c6ccf0efa4426d3"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ta.md",
+          "draft_sha256": "993cce391d37ec5d347c94436677b5858aa5cf2bd542ed615571292a39f7ca2c"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/te.md",
+          "draft_sha256": "89cb2f166d6e8d4a9f86de7ad4c4cad50600820cce40ad0c8ad4912cf4eacdc8"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/th.md",
+          "draft_sha256": "744a2c8277502a1c74e06b646d453a7cad4ff23580c5e4450af040ab9d54782f"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/tr.md",
+          "draft_sha256": "405ee4cc7c612224dbd43996d6b42a51c8938c62850ec924837eb43fb694005c"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ur.md",
+          "draft_sha256": "be94dece5d1e6ee74788c804a520d4e0d55de791571f0a42a8fc9942a08c52a7"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/vi.md",
+          "draft_sha256": "7c959c9da3db4f392ed012223a443acafff4957c40568321ee8f0267a18b9796"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/zh.md",
+          "draft_sha256": "6cfe65c962583296cf649dba8fb81e3be5ba31a8d682cc23014a4f207775112b"
+        }
+      }
     }
   }
 }

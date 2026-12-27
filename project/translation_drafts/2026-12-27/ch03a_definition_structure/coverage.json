@@ -336,6 +336,109 @@
           "draft_sha256": "8d02d1184defa0235cefe38a763d60f13c9295cba3153d4e875646516a499f54"
         }
       }
+    },
+    "4": {
+      "source_title": "4. Definition Integrity Requirement",
+      "source_anchor": "4-definition-integrity-requirement",
+      "source_section_sha256": "72401249349105a24faf6b6017e1ea0dc8a1054fdf2a23469c02267700e3a9cd",
+      "status": "drafted_unreviewed",
+      "locales": {
+        "es": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/es.md",
+          "draft_sha256": "9fdb95db44678a4b94c4e4f56060eb046b1a8d32b0a523346fe24796040061ee"
+        },
+        "fr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/fr.md",
+          "draft_sha256": "7dd0a8e724ca261ac91e7b9f9ec7d9ee4ca0136409bdef3f15febfad94e93e24"
+        },
+        "pt": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/pt.md",
+          "draft_sha256": "9462f4ad1b0e6dc9b95b37236cd9c55d9dc1fe73a609a668faa300f2ca2783be"
+        },
+        "ru": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ru.md",
+          "draft_sha256": "fe6dc959925476afef86a2d8060e02592a6410a74812eafd6eca0edefad43748"
+        },
+        "zh": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/zh.md",
+          "draft_sha256": "a881ee179128cc9b2ea66db8ccef9d94fc964d8a601e7875bc6bf796c45bcd49"
+        },
+        "ja": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ja.md",
+          "draft_sha256": "438cadfc550bf176bb340ddd4b7f821c0e637029d101552e2749b93d95f2b71e"
+        },
+        "ko": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ko.md",
+          "draft_sha256": "9ade25c73b27a75b0363763ce67e73b9c8afa5c139251d94be9ec18afb2fc887"
+        },
+        "ar": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ar.md",
+          "draft_sha256": "7c8dd664242317b850de92242125981bb8d8992ce515c7eb7be9541c0b26ffe8"
+        },
+        "bn": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/bn.md",
+          "draft_sha256": "2e38ca2abc22750165469e4c5cb2e69b010a5a8f52cc29f366ffaf068fd56739"
+        },
+        "fa": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/fa.md",
+          "draft_sha256": "dc1110eaf5feadd34f91ae42a66f4865bc5efc9ab4126224164e8b2c9cebed9c"
+        },
+        "hi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/hi.md",
+          "draft_sha256": "47aead658810314f70edf9b2bdec470fde986696ef289cd4bdfbc2dc7bb4b1c6"
+        },
+        "id": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/id.md",
+          "draft_sha256": "f7fc63eff302da49927b63001091ad276f19da9638967f5fd243d9efc09849f4"
+        },
+        "mr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/mr.md",
+          "draft_sha256": "f161c2c09ddba62e7e3b43664f05743589693572cadde6716328863fdd1aa3ab"
+        },
+        "ta": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ta.md",
+          "draft_sha256": "e4e4e6a76ee93823b9fd796cc75f21da498252e6fc47ddd5b5b7783593cc4b44"
+        },
+        "te": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/te.md",
+          "draft_sha256": "afc8bd84d3b86e03c245410a63bba3c51a5f021d0d80610b742cc931b72673b3"
+        },
+        "th": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/th.md",
+          "draft_sha256": "189883553ee1f36c41bacf518b1b97a38bba291f2b4de7c13f4edfea6f1d1092"
+        },
+        "tr": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/tr.md",
+          "draft_sha256": "0316564bab5d9d9a14a2d7b8dc4f020675e2d8fdcb873af7db456ebd0d1f7c82"
+        },
+        "ur": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/ur.md",
+          "draft_sha256": "00a75cae63afd77f29e4b91f5b0ba1130ebb572a4dcc955ca1f026a821e5f45f"
+        },
+        "vi": {
+          "status": "drafted_unreviewed",
+          "draft": "sections/4/vi.md",
+          "draft_sha256": "e8f1d3b9c8191c9020e364c191c480e344126a46f650b4d4e098ec532a79166d"
+        }
+      }
     }
   }
 }
