@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2719
+# Archived doc_architecture move history: moves 2626–2721
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -198,3 +198,7 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and eighteenth move (Subcore 4-G section 11.3 Clock item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Clock** item now has sub-bullets for when the clock starts, no delay by the ledger owner, and when verification is due. The two bold labels in 11.3 are now numbered 11.3.1 and 11.3.2, and the readiness evidence for institutions, capability, and culture is now in sub-bullets. One SECTION-SPLIT-01 and two STRUCTURE-DENSITY-01 baseline entries were cleared. No duty or clock changed. Committed.
 
 **Two thousand seven hundred and nineteenth move (Subcore 4-G section 11.3.1 Declaration bound item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Declaration bound** item now has sub-bullets for when the declaration is due, the plan's own bound, and withholding past the bound. No duty or bound changed. Committed.
+
+**Two thousand seven hundred and twentieth move (Tier 3 section_split: clear Core 7, Core 13, and Core 19 to 0, 161 → 153, custodian, asked in session, 2026-12-27, layout only).** Split all 8 remaining non-Chapter-Two `core_*` `SECTION-SPLIT-01` entries into numbered subsections with lead-in prose (`core_07.000_independent_bodies.md` §3.3 → §§3.3.1–3.3.3, §4.2 → §§4.2.1–4.2.5, §5.1 → §§5.1.1–5.1.3; `core_13.000_final_effect_restoration_enforcement.md` §3.1 → §§3.1.1–3.1.3, §3.3 → §§3.3.1–3.3.3, §3.4 → §§3.4.1–3.4.3, §4.1 → §§4.1.1–4.1.4; and `core_19.000_governance.md` §8 → §§8.1–8.7), clearing Chapters Seven, Thirteen, and Nineteen to 0 (only 12 `core_02.*` entries remain across all `core_*` files) and resolving all 7 touched `structure_density` items cleanly. Shrank `tools/architecture/baselines/section_split.json` (161 → 153) and `tools/architecture/baselines/structure_density.json` (1690 → 1683), and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, and `make audit-report` pass (193/193). Committed.
+
+**Two thousand seven hundred and twenty-first move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 and 8.1–8.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.

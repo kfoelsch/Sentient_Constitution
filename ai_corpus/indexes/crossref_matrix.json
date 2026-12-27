@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/crossref_matrix.schema.json",
-  "generated_at": "2026-12-27T15:16:24+00:00",
+  "generated_at": "2026-12-27T15:32:26+00:00",
   "description": "Source-derived file-to-file Markdown reference graph.",
   "format": "interned-v1",
   "layout": {"nodes": "[id, type]", "anchors": "distinct anchor strings", "edges": "[source_index, [[target_index, count, [anchor_index, ...]], ...]]"},
@@ -2124,7 +2124,7 @@
 "#5-the-public-risk-register-and-warnings",
 "#7-working-with-the-other-offices",
 "#46-tax-incentives",
-"#5-three-economic-bands",
+"#5-the-cycle-gauge",
 "#35-equal-and-separate-bodies",
 "#63-open-work-and-corrections",
 "#10-members-pay",

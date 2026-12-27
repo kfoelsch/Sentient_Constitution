@@ -209,9 +209,9 @@ The office certifies these:
 
 - **Debt and output:** at the close of each fiscal year, the certified figures of §7.2 (*How debt is measured*): public debt, trend output, and the cyclically adjusted balance.
 - **Spending against the range:** at the close of each fiscal year, total public spending against trend output, counted as [Subcore 17-B §3 The Spending Range](subcore_17.020_public_spending.md#3-the-spending-range) says.
-- **The economic band:** each quarter, whether the economy is in a recession, a recovery, or a boom, under [Subcore 17-B §5 Three Economic Bands](subcore_17.020_public_spending.md#5-three-economic-bands).
+- **The cycle gauge:** each quarter, the reading and the gauge setting, under [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge).
 
-**Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. For the economic band, [Subcore 17-B §5 Three Economic Bands](subcore_17.020_public_spending.md#5-three-economic-bands) says what happens when a figure cannot be verified. Any other figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
+**Verification:** every certified figure that carries a consequence under this file is verified by the Public Audit Office under [Subcore 7-G §4 What It Verifies](subcore_07.070_public_audit_office.md#4-what-it-verifies) before the consequence follows. For the cycle gauge, [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge) says what happens when a figure cannot be verified. Any other figure the Public Audit Office cannot verify is read as [Subcore 7-G §6 Figures It Cannot Verify](subcore_07.070_public_audit_office.md#6-figures-it-cannot-verify) provides: debt that cannot be verified is not treated as below the ceiling.
 
 <a id="6-protected-commitments-paid-first"></a>
 ### 6. Protected Commitments Paid First
@@ -250,7 +250,7 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 
 - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
 - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls).
-- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. In a recession, the stabilization reserve of [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve) pays before any borrowing.
+- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve) pays before any borrowing, as the cycle gauge allows.
 - **No more than needed:** the office collects for a body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
 - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
@@ -337,7 +337,7 @@ A sufficient standby schedule must remain enacted at all times:
 The office applies the schedule as written, without discretion:
 
 - **On at once:** when certified public debt passes the ceiling, the office publishes a **ceiling notice** and, with it, switches on the steps needed to bring the forecast cyclically adjusted balance into surplus, lowest-numbered first. No window for the assembly comes first.
-    - **After a pause:** the steps phase in under §8 (*Pause in an Emergency or Recession*) instead.
+    - **How much of each step:** a step that is on is collected at the brake strength of §8.1 (*Brake Strength*). Whether more steps are needed is judged as if every step were at full strength.
     - **With early notice:** where the early warning served notice of those steps at least a full tax notice period before, they take effect on the day of the ceiling notice.
     - **Without it:** otherwise they take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends, counted from the first notice of them.
 - **More if needed:** at each later certification, if debt is still above the ceiling and the forecast balance is still in deficit, the office switches on the next step.
@@ -371,21 +371,39 @@ To meet the ceiling or the surplus, no assembly, executive, or office may:
 
 <br>
 
-*In plain terms: a community may borrow to get through a disaster or a slump without automatic cuts and tax rises making it worse. When the trouble passes, the plan to bring debt down starts again, step by step.*
+*In plain terms: a community may borrow to get through a disaster or a slump without automatic cuts and tax rises making it worse. As things improve, the plan to bring debt down returns smoothly.*
 
-The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses, and no step switches on, while either of these holds:
+The fiscal brake of §7 (*The Debt Ceiling and the Fiscal Brake*) pauses in a declared emergency or a recession, and eases as a recession comes near.
 
-- **Declared emergency:** an emergency declared under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), for as long as it lasts under that section; or
-- **Recession:** the economy is in recession under the **recession test** that the Public Stewardship Office sets under [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test). The test looks at how the median sentient is faring, not at output alone, and gains at the top count only after the rest of the population. This office certifies whether it is met, and the Public Audit Office verifies it.
+<a id="81-brake-strength"></a>
+#### 8.1 Brake Strength
 
-During a pause:
+The **brake strength** is the part of each switched-on step that is collected. It follows the gauge setting of [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge):
 
-- **Reserve before borrowing:** in a declared emergency, the costs of the response are paid first from the emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding), and borrowing covers what is left. In a recession, the stabilization reserve is used first, under [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve).
-- **Borrowing published:** the office publishes the debt taken on during the pause and its purpose.
-- **Path back:** if debt is still above the ceiling when the pause ends, the steps phase in, so that a sudden tax rise does not end the recovery:
-    - **One at a time:** the office switches on one step at the first certification after the pause ends, and one more at each later certification, lowest-numbered first, until those on are enough under §7.5 (*Switching On and Off*).
-    - **All at once in a boom:** once a boom is certified under [Subcore 17-B §5 Three Economic Bands](subcore_17.020_public_spending.md#5-three-economic-bands), every step still needed switches on together.
-    - **Replaced by the assembly:** no step switches on where the assembly has already enacted measures that replace it.
+- **Off in a recession:** at or below the recession mark, the brake is paused. No step switches on and nothing is collected under one. The recession mark comes from the **recession test** of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test), which looks at how the median sentient is faring, not at output alone.
+- **Full at normal:** at or above the normal mark, every step that is needed is collected in full.
+- **In proportion between them:** halfway between the two marks, half of each step is collected, so that tax falls smoothly in a slowdown and returns smoothly as the economy mends.
+- **Off in a declared emergency:** the brake is paused for as long as an emergency declared under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies) lasts. Afterward it returns in equal yearly parts over three fiscal years, never above the strength the gauge sets.
+
+<a id="82-when-the-strength-changes"></a>
+#### 8.2 When the Strength Changes
+
+Taxpayers can plan for each change:
+
+- **Slow to rise:** the strength rises only at the start of a fiscal year, after the notice that Subcore 17-A §8 (*Notice before effect*) requires.
+- **Down without waiting:** it falls in any quarter in which the gauge setting falls.
+- **Certified by two offices:** this office certifies the strength, and the Public Audit Office verifies it.
+- **Replaced by the assembly:** no step is collected where the assembly has already enacted measures that replace it.
+
+<a id="83-while-the-brake-is-eased"></a>
+#### 8.3 While the Brake Is Eased
+
+While the brake is paused or below full strength:
+
+- **Reserves before borrowing:** borrowing covers only what these reserves cannot:
+    - **In a declared emergency:** the emergency response reserve pays the costs of the response first, under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding); and
+    - **In a slowdown or recession:** the stabilization reserve pays first, under [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve).
+- **Borrowing published:** the office publishes the debt taken on and its purpose.
 - **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
 
 <a id="9-working-with-the-other-offices"></a>
@@ -464,7 +482,7 @@ The office watches at least these processes:
 
 - **Assessment accuracy:** assessments corrected on review or challenge, in each direction, per thousand assessments.
 - **Refunds and corrections:** time to pay refunds and to correct errors.
-- **Forecast error:** the gap between forecast and actual revenue and debt, and how late each recession or boom was certified.
+- **Forecast error:** the gap between forecast and actual revenue and debt, and how late the cycle gauge showed each turn in the economy.
 - **Protected commitments:** payments of protected commitments made late or short.
 
 **Errors that lean one way:** assessment errors are also charted by kind of taxpayer, so that errors that always fall on the same sentients are found and corrected.

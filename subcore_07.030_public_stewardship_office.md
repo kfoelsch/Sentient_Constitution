@@ -341,14 +341,14 @@ Certification and independent verification of whether the test is met rest with 
 <a id="634-the-boom-test"></a>
 ##### 6.3.4 The Boom Test
 
-The office also sets the **boom test**, which decides when the economy is in a boom under [Subcore 17-B §5 Three Economic Bands](subcore_17.020_public_spending.md#5-three-economic-bands):
+The office also sets the **boom test**. With the recession test, it sets the marks on the cycle gauge of [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge):
 
 - **Three signs together:** the test is met only when all three hold:
   - **Output:** the economy produces more than its trend;
   - **Work:** jobs are plentiful, and few sentients who want work, or more of it, are without it; and
   - **Income:** real median income is above its previous peak, so that gains at the top alone never count as a boom.
-- **Marks published with it:** the office also publishes what counts as a sharp fall that starts a recession at once, and what counts as high inflation under [Subcore 17-B §6 How Spending Moves](subcore_17.020_public_spending.md#6-how-spending-moves).
-- **Same rhythm, same hands:** the boom test and these marks change, and are applied, as §6.3.2 (*When It Changes*) and §6.3.3 (*Who Applies It*) set out for the recession test.
+- **Published with it:** the office also publishes the formula of the gauge, its normal mark, what counts as a sharp fall, and what counts as high inflation under [Subcore 17-B §6 How Spending Moves](subcore_17.020_public_spending.md#6-how-spending-moves).
+- **Same rhythm, same hands:** all of these change, and are applied, as §6.3.2 (*When It Changes*) and §6.3.3 (*Who Applies It*) set out for the recession test.
 
 <a id="64-response-and-follow-up"></a>
 
@@ -898,7 +898,7 @@ Incentives and guidance remain voluntary, with two narrow exceptions:
 - An incentive is an offer, never a duty. No one is penalized for declining one, and no public body may make an incentive a condition of any right or service.
 - Its guidance is advice. No rule, contract, or funding decision may treat it as a command. There are two exceptions:
     - **The strategic-development list:** it limits what a tax incentive may support under [Subcore 17-A §4.6 Tax Incentives](subcore_17.010_taxation.md#46-tax-incentives), and requires no one to offer an incentive; and
-    - **The recession and boom tests:** they decide the economic band under [Subcore 17-B §5 Three Economic Bands](subcore_17.020_public_spending.md#5-three-economic-bands), and with it when the fiscal brake pauses under Subcore 7-H §8 (*Pause in an Emergency or Recession*). They require no one outside government to act.
+    - **The recession and boom tests:** they set the marks on the cycle gauge of [Subcore 17-B §5 The Cycle Gauge](subcore_17.020_public_spending.md#5-the-cycle-gauge), and with it how strongly the fiscal brake works under Subcore 7-H §8 (*Pause in an Emergency or Recession*). They require no one outside government to act.
 - More than one long-term strategy can be legitimate. The office's guidance never limits the pluralism protected by [Chapter Nineteen §3.1.4 Contestation, Correction, and Pluralism](core_19.000_governance.md#314-contestation-correction-and-pluralism).
 
 <a id="14-records-audit-and-challenge"></a>

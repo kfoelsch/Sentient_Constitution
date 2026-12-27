@@ -6,14 +6,14 @@
 > This file is **part of the Sentient Constitution**: a [subcore](definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-B**, which follows Subcore 17-A. It was added on 2026-12-27.
 >
 > **Upstream:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (*Adopts the budget*); [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-> **Read with:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), for the figures, the debt ceiling, and the order in which money is paid; [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test), for the tests that decide the economic band.
+> **Read with:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), for the figures, the debt ceiling, and the order in which money is paid; [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test), for the tests that set the marks on the cycle gauge.
 > **Downstream:** [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 7-Q §5 Countercyclical Restoration Engine and Reserve](subcore_07.170_public_ecology_office.md#5-countercyclical-restoration-engine-and-reserve); [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); and adopted implementation text that divides the figures here among the tiers.
 
 </details>
 
 <br>
 
-Subcore 17-B is the constitutional owner of **how much the public spends, and when**: the spending range, the three spending groups, the three economic bands, and the stabilization reserve.
+Subcore 17-B is the constitutional owner of **how much the public spends, and when**: the spending range, the three spending groups, the cycle gauge, and the stabilization reserve.
 
 ---
 
@@ -37,7 +37,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, and wh
 **Role:** Where it sits:
 
 - **The assembly decides:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) gives each assembly its budget. This file sets the frame, and the assembly chooses what to fund within it.
-- **The offices measure:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the figures and the band, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
+- **The offices measure:** [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the figures and the gauge, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
 - **The debt ceiling still holds:** [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake) limits debt. This file limits neither debt nor taxes.
 
 **Subcore scope:** This Subcore covers:
@@ -45,8 +45,8 @@ Subcore 17-B is the constitutional owner of **how much the public spends, and wh
 - **How much:** the spending range, and what happens when spending leaves it (**section 3**);
 - **When:**
   - the three spending groups (**section 4**);
-  - the three economic bands (**section 5**); and
-  - how spending moves between bands (**section 6**); and
+  - the cycle gauge (**section 5**); and
+  - how spending moves along it (**section 6**); and
 - **With what:** the stabilization reserve (**section 7**), and what is published and how it is challenged (**section 8**).
 
 **Out of scope:** This Subcore does not:
@@ -55,7 +55,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, and wh
 - **Set taxes:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) governs them; or
 - **Set interest rates or the supply of money:** these stay with [Subcore 7-AL Public Archives Office](subcore_07.380_public_archives_office.md#subcore-7-al-public-archives-office).
 
-**Adopters without an economy of their own:** an adopter with no territory, or whose members earn their living elsewhere, applies the spending groups to its own budget. It may leave out the range, the bands, and the reserve by a published statement of why they do not fit.
+**Adopters without an economy of their own:** an adopter with no territory, or whose members earn their living elsewhere, applies the spending groups to its own budget. It may leave out the range, the gauge, and the reserve by a published statement of why they do not fit.
 
 <a id="2-why-this-subcore-exists"></a>
 ### 2. Why This Subcore Exists
@@ -78,7 +78,7 @@ Three patterns come back again and again in public budgets:
 - **Unexplained growth or shrinking:** the public part of the economy grows or shrinks by many small choices, and no one ever has to say why.
 - **Late answers:** a budget written after a slump begins often arrives when the slump is nearly over.
 
-A range that must be answered for makes someone explain. Groups and bands agreed in advance deal with timing and delay. Evidence on how much extra spending helps in a slump is mixed, so these rules rely most on what works fastest: help that rises with need, and work that is ready to start.
+A range that must be answered for makes someone explain. Groups and a gauge agreed in advance deal with timing and delay. Evidence on how much extra spending helps in a slump is mixed, so these rules rely most on what works fastest: help that rises with need, and work that is ready to start.
 
 **Grounded in:**
 
@@ -130,7 +130,7 @@ Total public spending is counted on these terms:
 
 The range is judged at the close of each fiscal year:
 
-- **Which years count:** a fiscal year with a recession in it is not judged. The cost of responding to a declared emergency is left out. Spending below the range is not judged in a boom.
+- **Which years count:** a fiscal year in which the gauge setting reached the recession mark is not judged. The cost of responding to a declared emergency is left out. Spending below the range is not judged where the setting averaged at or above the boom mark.
 - **A public review:** when certified spending is outside the range, the assembly publishes, before it adopts its next budget:
   - **The cause:** what moved spending out of the range, and who gained or lost by it;
   - **The plan:** how and by when spending will return, or why staying outside for now serves sentients better; and
@@ -182,8 +182,8 @@ Adjustable spending follows section 5 unless the assembly decides otherwise for 
 - **By open vote:** the assembly decides by a published vote that gives its reasons, the cost, and an end date no later than the close of the [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle).
 - **Never the essentials:** no vote under this subsection moves an essential into another group.
 
-<a id="5-three-economic-bands"></a>
-### 5. Three Economic Bands
+<a id="5-the-cycle-gauge"></a>
+### 5. The Cycle Gauge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -195,44 +195,50 @@ Adjustable spending follows section 5 unless the assembly decides otherwise for 
 
 <br>
 
-*In plain terms: the economy is always in one of three states: recession, recovery, or boom. Recovery is the ordinary state, and covers everything between the other two. An independent office says which one we are in, using published tests, and the spending rules follow.*
+*In plain terms: one published gauge shows how the economy is doing. Recession, normal, and boom are marks on it, like marks on a thermometer. Spending, saving, and the debt brake follow the gauge smoothly, so nothing jumps when a mark is passed.*
 
-<a id="51-the-bands"></a>
-#### 5.1 The Bands
+<a id="51-three-marks-on-one-gauge"></a>
+#### 5.1 Three Marks on One Gauge
 
-The economy is always in one **economic band**:
+The **cycle gauge** is one continuous measure of how far the economy is from its normal state. Three marks give it a scale:
 
-- **Recession:** the recession test of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test) is met. That test looks first at how the median sentient is faring.
-- **Boom:** the boom test of [Subcore 7-C §6.3.4 The Boom Test](subcore_07.030_public_stewardship_office.md#634-the-boom-test) is met.
-- **Recovery:** neither test is met. This is the ordinary band, whether the economy is climbing out of a recession or simply steady.
+- **Recession mark:** the point where the recession test of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test) is just met.
+- **Normal mark:** the point where the economy is at its trend and the median sentient is faring as well as the trend would bring.
+- **Boom mark:** the point where the boom test of [Subcore 7-C §6.3.4 The Boom Test](subcore_07.030_public_stewardship_office.md#634-the-boom-test) is just met.
 
-<a id="52-who-says-which-band"></a>
-#### 5.2 Who Says Which Band
+The marks are names for points, not separate states. Where this Constitution says that the economy is in recession, it means that the gauge is at or below the recession mark.
 
-The band is certified by rule, not chosen:
+<a id="52-how-it-is-read"></a>
+#### 5.2 How It Is Read
 
-- **Separate hands:** no assembly or executive decides the band. Three offices do, each its own part:
-  - [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) sets the tests;
-  - [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the band each quarter; and
+The gauge is read by rule, not chosen:
+
+- **Separate hands:** no assembly or executive decides the reading. Three offices do, each its own part:
+  - [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) sets the formula and the marks;
+  - [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the reading each quarter; and
   - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies it.
-- **Two readings to change:** the band changes when two quarterly readings in a row show the new one, so that one odd quarter does not swing spending.
-- **A sharp fall:** a recession starts at the first reading that meets the published mark for a sharp fall, without waiting for a second.
-- **In doubt:** where a figure cannot be verified, the last verified band stays in force until it can.
+- **The median sentient first:**
+  - **Above the normal mark:** the gauge follows the weakest of output, work, and median income, so that gains at the top alone never read as a boom.
+  - **Below it:** the gauge gives most weight to how the median sentient and those below the median are faring.
+- **Steady but quick to help:**
+  - **Smoothed:** the **gauge setting**, which everything in this file follows, is the average of the last two quarterly readings.
+  - **A sharp fall:** where the latest reading is lower than the one before by more than a published amount, the setting is the latest reading alone.
+  - **In doubt:** where a figure cannot be verified, the last verified setting stays in force until it can.
 
-<a id="53-what-each-band-does"></a>
-#### 5.3 What Each Band Does
+<a id="53-what-follows-the-gauge"></a>
+#### 5.3 What Follows the Gauge
 
-Each band sets what happens to spending, saving, and debt:
+Three things follow the gauge setting. The table shows them at the marks, and each moves smoothly between one mark and the next:
 
-| | Recession | Recovery | Boom |
+| | At the recession mark | At the normal mark | At the boom mark |
 |---|---|---|---|
-| **Essentials** | Rise with need | Follow need | Follow need, which usually falls |
-| **Steady work** | Grows with trend output | Grows with trend output | Grows with trend output |
-| **Adjustable spending** | Speeds up | Returns gradually to its normal level | Slows to a minimum, and started projects finish |
-| **Stabilization reserve** | Pays out | Stops paying out, then refills | Fills fastest |
-| **Debt brake** | Paused | On, and phased in after a recession | On in full |
+| **Adjustable spending** | Highest | Normal level | Minimum, and started projects finish |
+| **Stabilization reserve** | Pays out fastest | Fills slowly | Fills fastest |
+| **Debt brake, when debt is over the ceiling** | Off | Fully on | Fully on |
 
-The debt brake is the fiscal brake of [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake), and [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) governs its pause and its return.
+Beyond the outer marks, each stays at the level shown for that mark. The debt brake is the fiscal brake of [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake), and [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) says how its strength is set.
+
+**What does not follow it:** essentials follow need at every point on the gauge, and steady work grows with trend output.
 
 <a id="6-how-spending-moves"></a>
 ### 6. How Spending Moves
@@ -254,27 +260,27 @@ The debt brake is the fiscal brake of [Subcore 7-H §7 The Debt Ceiling and the 
 
 Adjustable spending moves on these terms:
 
-- **By degrees:** within a band, it moves in proportion to how far the economy is from trend, under a formula published with the budget. A change of band never brings a sudden stop or a rush.
-- **Ready before it is needed:** each budget holds a ranked list of approved work that can start quickly. The assembly has already chosen it, so that a recession needs no new vote to begin.
-- **Finished once started:** a project under way is completed in every band. Only new starts slow down.
+- **By degrees:** it moves in proportion to the gauge setting, under a formula published with the budget. Passing a mark never brings a sudden stop or a rush.
+- **Ready before it is needed:** each budget holds a ranked list of approved work that can start quickly. The assembly has already chosen it, so that no new vote is needed when the economy slows.
+- **Finished once started:** a project under way is completed wherever the gauge stands. Only new starts slow down.
 - **Where the slump is:** where one region is hit harder, more of the work goes there.
 
 <a id="62-work-for-those-who-lose-it"></a>
 #### 6.2 Work for Those Who Lose It
 
-In a recession, the needed-work list of [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) becomes a source of paid work:
+As the gauge falls below the normal mark, the needed-work list of [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list) becomes a growing source of paid work:
 
 - **Offered first in hard-hit places:** listed work is funded early where many sentients have lost work, with the training to take it up.
 - **Always free to decline:** the list stays an invitation, and refusing it never reduces any help.
 
-<a id="63-when-prices-rise-in-a-recession"></a>
-#### 6.3 When Prices Rise in a Recession
+<a id="63-when-prices-rise-in-a-slump"></a>
+#### 6.3 When Prices Rise in a Slump
 
-Extra spending can push prices up further when goods are scarce. Where high inflation is certified during a recession:
+Extra spending can push prices up further when goods are scarce. Where high inflation is certified while the gauge is below the normal mark:
 
 - **Help goes to sentients directly:** essentials still rise with need, and payments keep up with the cost of living.
 - **Money goes to the shortage:** adjustable spending speeds up only for work that eases what is scarce, such as growing food, producing energy, or building homes.
-- **General spending waits:** other adjustable spending stays at its normal level until prices settle.
+- **General spending waits:** other adjustable spending stays at its normal level. It returns to the formula by degrees as prices settle.
 
 The Public Stewardship Office publishes what counts as high inflation with the tests of [Subcore 7-C §6.3 Recession Test](subcore_07.030_public_stewardship_office.md#63-recession-test).
 
@@ -293,33 +299,42 @@ The Public Stewardship Office publishes what counts as high inflation with the t
 
 *In plain terms: save in good years, spend the savings in bad ones, and borrow only after that.*
 
-<a id="71-building-it"></a>
-#### 7.1 Building It
+<a id="71-how-it-fills-and-pays"></a>
+#### 7.1 How It Fills and Pays
 
-Every adopter keeps a **stabilization reserve**, built on these terms:
+Every adopter keeps a **stabilization reserve**. Money flows into it or out of it at one rate, the **reserve flow**, which moves smoothly with the gauge setting:
 
-- **How much:**
-  - **Target:** by default, one tenth of trend output for all tiers together, which is a rough starting figure. It covers extra spending of one twentieth of trend output in each of two fiscal years. An adopter may set another target with published reasons.
-  - **What comes first:** essentials are paid before any money is set aside. While public debt is above the debt ceiling, the money brings debt down instead.
-- **When it fills:**
-  - **In a boom:** revenue above what the economy would bring in at trend goes to the reserve until it reaches its target.
-  - **In a recovery:** refilling starts once the band has held for four quarterly readings in a row, by a yearly amount set in the budget.
-  - **Once it is full:** the money above the target pays down debt or lowers taxes for a time, as the assembly decides. It does not start new permanent spending.
+- **Filling:**
+  - **At the boom mark:** it fills fastest, with all the revenue above what the economy would bring in at trend.
+  - **At the normal mark:** it still fills, slowly, by default at a yearly amount equal to one two-hundredth of trend output.
+- **Paying out:**
+  - **At the recession mark:** it pays out fastest. By default, that is half of the balance it held when paying out began, for each year.
+  - **The turning point:** filling slows as the gauge falls below the normal mark, and stops halfway to the recession mark. Below that point the reserve pays out, slowly at first.
 
-<a id="72-using-it"></a>
-#### 7.2 Using It
+<a id="72-its-target"></a>
+#### 7.2 Its Target
 
-The reserve is opened by the band, not by a vote:
+The reserve grows toward a target, and slows as it gets there:
 
-- **When and how much:**
-  - **Only in a recession:** a tier may draw once a recession is certified, and no new draw starts after it ends.
-  - **Made to last:** no more than half of the balance at the start of a recession is drawn in its first year, unless essentials need more.
+- **Target:** by default, one tenth of trend output for all tiers together, which is a rough starting figure. It covers extra spending of one twentieth of trend output in each of two fiscal years.
+- **Near the target:** filling tapers off as the balance nears the target. Revenue left over pays down debt or lowers taxes for a time, as the assembly decides, and does not start new permanent spending.
+
+An adopter may set other default figures with published reasons, as long as the reserve still fills at the normal mark and the flow has no jumps.
+
+<a id="73-rules-for-using-it"></a>
+#### 7.3 Rules for Using It
+
+The reserve is opened by the gauge, not by a vote:
+
 - **What it pays for, in this order:**
   1. essentials, where need has risen or revenue has fallen;
   2. steady work, where revenue has fallen; and
   3. adjustable spending that speeds up under section 6.
+- **What comes first:**
+  - **Essentials:** they are paid before any money is set aside, and may draw faster than the reserve flow where need requires it.
+  - **Debt over the ceiling:** while public debt is above the debt ceiling, money that would fill the reserve brings debt down instead.
 - **Its place among other money:**
-  - **Before borrowing:** borrowing under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) covers only what the reserve cannot. An office with a countercyclical reserve of its own draws on that one first.
+  - **Before borrowing:** borrowing under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) covers only what the reserve flow cannot. An office with a countercyclical reserve of its own draws on that one first.
   - **Kept safe:** [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, apart from the emergency response reserve of [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It is never lent, pledged, or spent on anything else.
 
 <a id="8-records-audit-and-challenge"></a>
@@ -335,17 +350,17 @@ The reserve is opened by the band, not by a vote:
 
 <br>
 
-*In plain terms: anyone can see how much is spent, which band we are in, and what is in the reserve, and anyone affected can challenge it.*
+*In plain terms: anyone can see how much is spent, where the gauge stands, and what is in the reserve, and anyone affected can challenge it.*
 
 These rules are answered for as follows:
 
 - **What is published:**
-  - **Each quarter:** the readings, the band, and the reserve's balance and draws;
+  - **Each quarter:** the readings, the gauge setting, and the reserve's balance and draws;
   - **Each fiscal year:** total public spending against the range, by tier and by group; and
-  - **Each funding cycle:** how well the timing worked, with how late each change of band was seen, whether projects started on time, and who found work.
+  - **Each funding cycle:** how well the timing worked, with how late each turn in the economy was seen, whether projects started on time, and who found work.
 - **Learning from it:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates these results, and the assembly answers its findings when it next sets the formula of section 6.
-- **Who can challenge:** any sentient affected may challenge a certified figure or band, the group given to a budget line, a missing review under section 3, or a draw on the reserve. A challenge to an office's or an assembly's act goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and a challenge to the evidence goes to a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
-- **While a challenge is heard:** the certified band stays in force, and essentials go on being paid.
+- **Who can challenge:** any sentient affected may challenge a certified figure or reading, the group given to a budget line, a missing review under section 3, or a draw on the reserve. A challenge to an office's or an assembly's act goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and a challenge to the evidence goes to a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **While a challenge is heard:** the certified setting stays in force, and essentials go on being paid.
 
 ---
 
