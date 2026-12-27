@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2707:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2707_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2707_ARCHIVED_2026-12-27.md) (base commit `ec617300`). Entries retain their original wording.
-
-**Two thousand seven hundred and eighth move (Subcore 4-G sections 9 and 10 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Section 9 now holds 9.1 to 9.3 and section 10 holds 10.1 to 10.3, one for each former list item, and the longer items are now lists. Section headings and anchors are unchanged. No duty changed. Committed.
+**Historical moves 2626–2708:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2708_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2708_ARCHIVED_2026-12-27.md) (base commit `8c0c37ee68`). Entries retain their original wording.
 
 **Two thousand seven hundred and ninth move (Add Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-A §3 shared floors statement and 18-B §3 financial remediation scope in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and fifty-sixth move (Chapter Eleven section 4, What Contribution Brings, custodian decision, 2026-12-27, changes meaning).** From the same decision card. Verified work on a needed-work list brings fair pay, a gain share, paid learning, help to start, proof that travels, and recognition. The benefits attach to the work, never to a Standing Record or a total. Section 4.4 says what contribution never brings: more or faster essentials, extra votes, lighter consequences, tradable credits, or any loss for a sentient who contributes nothing. Defaults the custodian may change: a gain share of one-fifth of the verified gain, never above one-half, with half of it held until the gain has lasted a full funding cycle. The owner line, purpose, and chapter scope now name contribution benefits. Committed.
 
 **Two thousand seven hundred and fifty-seventh move (Essential treatment and basic education in the payment order, proposed to the custodian, 2026-12-27, changes meaning).** Subcore 7-H section 6 did not say where treatment under Article III-B or basic education under Article IV-B stood when money runs short. Essential treatment is now paid in line 1 with survival, and basic education in line 2 with the protected floors. The custodian was told of this change before drafting and did not object, but has not yet confirmed it. Committed.
+
+**Two thousand seven hundred and fifty-eighth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 4.3.1, 4.3.2, 4.3.3, 6.3, 6.3.1, 6.3.2, 6.3.3, 9.4, 9.4.1, 9.4.2, 9.4.3, 9.4.4 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
