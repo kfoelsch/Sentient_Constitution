@@ -88,7 +88,10 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
 
 Treating an Adoption Transition as one linear checklist fails in practice. Legacy systems keep running, new institutions keep forming, and sentients still need healthcare, dispute resolution, safety oversight, and livelihood every day. Splitting the work into five parallel, gate-verified pushes keeps the handoff honest:
 
-- **Structures, systems, and sentients move together:** institutions (Pushes 1, 3, 4, and 5), technical systems and assets (Pushes 1, 4, and 5), and qualified sentients (Push 2) each have their own bottlenecks and must advance in lockstep.
+- **Structures, systems, and sentients move together:** each has its own bottlenecks, and all three must advance in lockstep:
+  - **institutions:** Pushes 1, 3, 4, and 5;
+  - **technical systems and assets:** Pushes 1, 4, and 5; and
+  - **qualified sentients:** Push 2.
 - **New harm stops on day one:** Push 5 runs from the effective date so new institutions and systems never add to the legacy backlog.
 - **Enablers come first:** Push 2 and Push 3 build the staffing, forums, oversight, and verification machinery that Push 4 depends on.
 
