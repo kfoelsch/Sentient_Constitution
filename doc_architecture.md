@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2797:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2797_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2797_ARCHIVED_2026-12-27.md) (base commit `e33e093df3`). Entries retain their original wording.
-
-**Two thousand seven hundred and ninety-eighth move (Balance spending between regions, custodian decision, 2026-12-27, changes meaning).** New Subcore 17-B §8 divides steady work and adjustable spending between regions by a published formula: by default half by population, and half weighted for how far the region's median sentient falls below the adopter's median and how far its lower-earning half falls below its own. Essentials follow need and are never limited by it. Records moves from §8 to §9. Updated Chapter Seventeen §3 and the README. Committed.
+**Historical moves 2626–2798:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2798_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2798_ARCHIVED_2026-12-27.md) (base commit `523294bac8`). Entries retain their original wording.
 
 **Two thousand seven hundred and ninety-ninth move (Add environmental condition to the regional formula, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §8 now has three default parts: half by population, a quarter by economic condition, and a quarter by environmental condition. New §8.3 counts the environment where sentients live, damaged ecosystems, and the care of healthy ones. Those who caused damage pay for it, and new damage a region allowed adds nothing to its amount. *Keeping It Fair* moves to §8.4. Aligned Subcore 7-Q §5.2. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and forty-sixth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I1, Def.P-S2.1, Def.P-S2.2, Def.O1.7 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Two thousand eight hundred and forty-seventh move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.O1.8, Def.O1.6 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
+
+**Two thousand eight hundred and forty-eighth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.O1.2, Def.P-S3.4 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

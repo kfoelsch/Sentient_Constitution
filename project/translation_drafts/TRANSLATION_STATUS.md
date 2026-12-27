@@ -75,7 +75,7 @@ The [published review manifest](../../translations/review_status.json) records 0
 
 ## Definitions
 
-The separate [definition tracker](definitions/progress.md) records 1064 definition-language entries (456 awaiting review, 608 partial). Definition IDs use a different unit and are excluded from chapter totals.
+The separate [definition tracker](definitions/progress.md) records 1102 definition-language entries (494 awaiting review, 608 partial). Definition IDs use a different unit and are excluded from chapter totals.
 
 ## Source details
 

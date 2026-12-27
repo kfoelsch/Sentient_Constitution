@@ -758,3 +758,5 @@ Added unreviewed drafts for Def.C-I2, Def.C-I3, Def.O-I2 in all 19 languages aft
 Added unreviewed drafts for Def.C-I1, Def.P-S2.1, Def.P-S2.2, Def.O1.7 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
 
 Added unreviewed drafts for Def.O1.8, Def.O1.6 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Added unreviewed drafts for Def.O1.2, Def.P-S3.4 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.

@@ -87,7 +87,7 @@ See [status meanings and refresh instructions](README.md).
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L294) | Def.P-S3.1 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L377) | Def.P-S3.2 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L461) | Def.P-S3.3 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
-| [community_and_fairness](../../../definitions/community_and_fairness.md#L584) | Def.P-S3.4 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
+| [community_and_fairness](../../../definitions/community_and_fairness.md#L584) | Def.P-S3.4 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L694) | Def.P-S3.5 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [corpus_and_authority](../../../definitions/corpus_and_authority.md#L28) | Def.I-I4 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [corpus_and_authority](../../../definitions/corpus_and_authority.md#L104) | Def.I-I6 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
@@ -379,7 +379,7 @@ See [status meanings and refresh instructions](README.md).
 | [timing_and_urgency](../../../definitions/timing_and_urgency.md#L241) | Def.C-I41 | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L26) | Def.O1 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | ? | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L112) | Def.O1.1 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | ? | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
-| [transparency_and_audit](../../../definitions/transparency_and_audit.md#L206) | Def.O1.2 | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| [transparency_and_audit](../../../definitions/transparency_and_audit.md#L206) | Def.O1.2 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L288) | Def.O1.3 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | ? | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L350) | Def.O1.4 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L393) | Def.O1.5 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | ? | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
