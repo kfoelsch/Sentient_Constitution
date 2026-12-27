@@ -383,9 +383,9 @@ See [status meanings and refresh instructions](README.md).
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L288) | Def.O1.3 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | ? | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L350) | Def.O1.4 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L393) | Def.O1.5 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | ? | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
-| [transparency_and_audit](../../../definitions/transparency_and_audit.md#L503) | Def.O1.6 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | ? | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
+| [transparency_and_audit](../../../definitions/transparency_and_audit.md#L503) | Def.O1.6 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [transparency_and_audit](../../../definitions/transparency_and_audit.md#L564) | Def.O1.7 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
-| [transparency_and_audit](../../../definitions/transparency_and_audit.md#L652) | Def.O1.8 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
+| [transparency_and_audit](../../../definitions/transparency_and_audit.md#L652) | Def.O1.8 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [truth_and_publication](../../../definitions/truth_and_publication.md#L28) | Def.A-I1 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [truth_and_publication](../../../definitions/truth_and_publication.md#L73) | Def.A-I4 | – | – | ? | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [truth_and_publication](../../../definitions/truth_and_publication.md#L107) | Def.O2 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | – | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |

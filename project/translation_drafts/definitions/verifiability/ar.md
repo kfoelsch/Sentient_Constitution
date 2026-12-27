@@ -1,11 +1,52 @@
 # Def.O1.8 - ar
 
-Unreviewed partial draft from [Verifiability](../../../../definitions/transparency_and_audit.md#verifiability) at c4f6f594e. Move 1883 only.
+<!-- AI-assisted draft, unreviewed. Source: definitions/transparency_and_audit.md, definition SHA-256 06bbe2ed164ea1d271e5138cce63e0b103a02172b34baa57e5df11c8eb4f0dea. -->
 
-## Rule - external detection (line 673)
+<a id="observability"></a>
+<a id="verification"></a>
+<a id="verification-accessibility"></a>
+<a id="verification-feasibility"></a>
+<a id="verification-independence"></a>
+<a id="verification-proportionality"></a>
+<a id="verification-robustness"></a>
+<a id="verifiability"></a>
 
-لا يُعتدّ بالتحقق المستقل إلا إذا أمكن رصد السلوك وقياسه من الخارج. ويجب، خصوصًا للأنظمة والمؤسسات من الفئات A وB وC، توافر عدد كافٍ من الملاحظات الخارجية القابلة للتكرار على امتداد الزمن لتطبيق الضبط الإحصائي للعمليات (SPC) بالقياس إلى خطوط الأساس.
+#### Def.O1.8 قابلية التحقق
 
-## Secondary assessment - external evidence (line 701)
+<details>
+<summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-يجب أن تستند الأساليب إلى أدلة يمكن رصدها من الخارج من دون الاعتماد على ادعاءات داخلية أو نوايا مستنتجة. ويجب، خصوصًا للأنظمة والمؤسسات من الفئات A وB وC، توافر عدد كافٍ من الملاحظات المتكررة القابلة للمقارنة لتطبيق الضبط الإحصائي للعمليات (SPC) بالقياس إلى خطوط الأساس.
+- [الشفافية وقابلية التدقيق والتحقق](../../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
+- [إتاحة التحقق XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility).
+- اقرأ مع: [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability), [الشفافية](../../../../definitions/transparency_and_audit.md#defo17-transparency), [قابلية الاعتراض](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [التناسب](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality), [الجدوى](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility), [الحقيقة (قيد دستوري)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), [الظروف الخصومية والمتوسعة والمستغلة](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+
+</details>
+
+<br>
+
+*يمكن لمن هم خارج النظام أو المؤسسة كشف ما يفعله وقياسه، ويمكن لجهة مستقلة التحقق من الملاحظات عمليًا. لا تكفي رؤية المشغلين الداخلية أو قولهم أو حق على الورق.*
+
+- **ما هو**
+  - **داخل النطاق:**
+    - **يشمل:** تتناول هذه القابلية إمكان كشف سلوك النظام أو المؤسسة ومخرجاته وآثاره وقياسها والتحقق منها مستقلاً لأغراض [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability).
+    - **قاعدة:** لا يُعتدّ بالتحقق المستقل إلا إذا أمكن رصد السلوك وقياسه من الخارج. ويجب، خصوصًا للأنظمة والمؤسسات من الفئات A وB وC، توافر عدد كافٍ من الملاحظات الخارجية القابلة للتكرار على امتداد الزمن لتطبيق الضبط الإحصائي للعمليات (SPC) بالقياس إلى خطوط الأساس.
+      - الوصول العملي وفق [إتاحة التحقق XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) و[الجدوى](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility)؛ الاستقلال عن قول المشغل أو المؤسسة؛ عبء متناسب وفق [التناسب](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) و[الأثر المادي](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact)؛ وموثوقية تحت الضغط المعتاد وسوء الاستخدام و[الظروف الخصومية والمتوسعة والمستغلة](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+  - **خارج النطاق:** لا يكفي القياس الداخلي أو أدوات المشغل وحدها؛ ولا تدخل واجبات إعادة البناء في [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability) بذاتها في هذا التعريف.
+
+<a id="verifiability-a"></a>
+
+- **اقرأ مع**
+  - [عائلة قياس الرقابة](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family). [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability). تحقق من إمكان الكشف الخارجي بموجب [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability) في سياقات التشغيل [المتوقع بصورة معقولة](../../../../definitions/truth_and_publication.md#defo26-reasonably-foreseeable) العادية والمتدهورة والخصومية.
+  - [عائلة قياس الرقابة](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family). يجب أن تستند الأساليب إلى أدلة يمكن رصدها من الخارج من دون الاعتماد على ادعاءات داخلية أو نوايا مستنتجة. ويجب، خصوصًا للأنظمة والمؤسسات من الفئات A وB وC، توافر عدد كافٍ من الملاحظات المتكررة القابلة للمقارنة لتطبيق الضبط الإحصائي للعمليات (SPC) بالقياس إلى خطوط الأساس. تحقق من أن الطرق قابلة للتنفيذ للمتأثرين والمراجعين المصرح لهم وفق [إتاحة التحقق XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) و[الجدوى](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility)، ومتناسبة مع الأثر وفق [التناسب](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) و[الأثر المادي](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact)، وموثوقة تحت الضغط وسوء الاستخدام و[الظروف الخصومية والمتوسعة والمستغلة](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+  - اسأل هل يفشل التحقق رغم توثيق الطرق على الورق بالرجوع إلى [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability) و[الأثر المادي](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) و[قابلية الاعتراض](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) و[الحقيقة (قيد دستوري)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint). افحص مع التقييمين السابقين تحققًا يخل بأي شرط في القاعدة رغم وجود قناة شكلية.
+
+<a id="verifiability-c"></a>
+
+- **يجب أن يظل قائماً**
+  - قلة الكشف الخارجي التي تبطل [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability) أو [قابلية الاعتراض](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) أو التحقق المستقل؛ ادعاءات لا يمكن التحقق منها وفق [قابلية التدقيق](../../../../definitions/transparency_and_audit.md#defo11-auditability) أو [الشفافية](../../../../definitions/transparency_and_audit.md#defo17-transparency) أو [الحقيقة (قيد دستوري)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)؛ أو اعتبار قول المشغل أو المؤسسة دليلًا على السلوك.
+  - التحقق النظري أو المثالي فقط أو المعتمد على ادعاء داخلي؛ ما لا يستطيع المتأثرون أو المراجعون إكماله أو تكراره بالأدلة والوصول اللازمين؛ عبء مفرط لأثر منخفض أو شكلي لأثر عال؛ أو عدم الموثوقية في ظروف [المتوقع بصورة معقولة](../../../../definitions/truth_and_publication.md#defo26-reasonably-foreseeable) التشغيلية والمتدهورة والمتوسعة والخصومية.
+  - قناة تحقق موجودة على الورق بينما تغيب عمليًا [قابلية الاعتراض](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) أو أي شروط أخرى.
+
+---
+
+[الملف السابق](../../../../definitions/truth_and_publication.md) · [الملف التالي](../../../../definitions/materiality_and_scrutiny.md)

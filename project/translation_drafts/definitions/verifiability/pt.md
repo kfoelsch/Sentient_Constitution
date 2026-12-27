@@ -1,11 +1,52 @@
 # Def.O1.8 - pt
 
-Unreviewed partial draft from [Verifiability](../../../../definitions/transparency_and_audit.md#verifiability) at c4f6f594e. Move 1883 only.
+<!-- AI-assisted draft, unreviewed. Source: definitions/transparency_and_audit.md, definition SHA-256 06bbe2ed164ea1d271e5138cce63e0b103a02172b34baa57e5df11c8eb4f0dea. -->
 
-## Rule - external detection (line 673)
+<a id="observability"></a>
+<a id="verification"></a>
+<a id="verification-accessibility"></a>
+<a id="verification-feasibility"></a>
+<a id="verification-independence"></a>
+<a id="verification-proportionality"></a>
+<a id="verification-robustness"></a>
+<a id="verifiability"></a>
 
-A validação independente só é válida se o comportamento puder ser detectado e medido de fora. Em especial para sistemas e instituições das classes A, B e C, é preciso haver observações externas repetíveis em número suficiente ao longo do tempo para aplicar o controle estatístico de processos (SPC) em relação às linhas de base.
+#### Def.O1.8 Verificabilidade
 
-## Secondary assessment - external evidence (line 701)
+<details>
+<summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-Os métodos devem se apoiar em evidências detectáveis de fora, sem depender de alegações internas ou de intenções inferidas. Em especial para sistemas e instituições das classes A, B e C, devem contar com observações repetidas e comparáveis em número suficiente para aplicar o controle estatístico de processos (SPC) em relação às linhas de base.
+- [Transparência, Auditabilidade e Verificação](../../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
+- [Acessibilidade da verificação XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility).
+- Ler com: [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Transparência](../../../../definitions/transparency_and_audit.md#defo17-transparency), [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Proporcionalidade](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality), [Viabilidade](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility), [Verdade (restrição constitucional)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), [Condições adversariais, escaladas e exploradas](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+
+</details>
+
+<br>
+
+*Quem está fora pode detectar e medir o que um sistema ou instituição faz, e uma parte independente pode verificar as observações na prática. A visão interna, a palavra dos operadores ou um direito no papel não bastam.*
+
+- **Definição**
+  - **No âmbito:**
+    - **Abrange:** Esta propriedade diz respeito à detecção e medição externas do comportamento, resultados e efeitos de um sistema ou instituição e à validação independente para [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability).
+    - **Regra:** A validação independente só é válida se o comportamento puder ser detectado e medido de fora. Em especial para sistemas e instituições das classes A, B e C, é preciso haver observações externas repetíveis em número suficiente ao longo do tempo para aplicar o controle estatístico de processos (SPC) em relação às linhas de base.
+      - Acesso prático sob [Acessibilidade da verificação XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) e [Viabilidade](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility); independência da palavra do operador ou instituição; ônus proporcional sob [Proporcionalidade](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) e [Impacto material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact); e confiabilidade sob estresse comum, uso indevido e [Condições adversariais, escaladas e exploradas](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+  - **Fora do âmbito:** Telemetria interna ou instrumentos vistos apenas pelo operador não bastam; os deveres de reconstrução de [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability) não são por si validação externa independente.
+
+<a id="verifiability-a"></a>
+
+- **Ler com**
+  - [Família de medição da supervisão](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family). [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability). Confirme a detecção externa sob [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability) nos contextos de operação [Razoavelmente previsível](../../../../definitions/truth_and_publication.md#defo26-reasonably-foreseeable), normais, degradados e adversariais.
+  - [Família de medição da supervisão](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family). Os métodos devem se apoiar em evidências detectáveis de fora, sem depender de alegações internas ou de intenções inferidas. Em especial para sistemas e instituições das classes A, B e C, devem contar com observações repetidas e comparáveis em número suficiente para aplicar o controle estatístico de processos (SPC) em relação às linhas de base. Confirme métodos executáveis pelas partes afetadas e revisores autorizados sob [Acessibilidade da verificação XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) e [Viabilidade](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility), proporcionais ao impacto sob [Proporcionalidade](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) e [Impacto material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) e confiáveis sob estresse, uso indevido e [Condições adversariais, escaladas e exploradas](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+  - Pergunte se a verificação falha apesar de métodos documentados no papel, usando [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Impacto material](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact), [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) e [Verdade (restrição constitucional)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint). Examine com as avaliações anteriores qualquer condição da regra ausente na prática.
+
+<a id="verifiability-c"></a>
+
+- **O que deve ser mantido**
+  - Pouca detecção externa que inviabiliza [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) ou validação independente; alegações não verificáveis sob [Auditabilidade](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Transparência](../../../../definitions/transparency_and_audit.md#defo17-transparency) ou [Verdade (restrição constitucional)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); ou usar a palavra do operador ou instituição como prova do comportamento.
+  - Verificação apenas teórica ou ideal ou baseada em afirmação interna; impossível de completar ou repetir por afetados e revisores qualificados com acesso e provas necessários; onerosa para baixo impacto ou simbólica para alto impacto; ou não confiável sob condições [Razoavelmente previsível](../../../../definitions/truth_and_publication.md#defo26-reasonably-foreseeable) operacionais, degradadas, escaladas ou adversariais.
+  - Canal de verificação existente no papel quando falta na prática [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) ou outra condição da regra.
+
+---
+
+[Arquivo anterior](../../../../definitions/truth_and_publication.md) · [Arquivo seguinte](../../../../definitions/materiality_and_scrutiny.md)
