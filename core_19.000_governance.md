@@ -671,32 +671,58 @@ This section is read with the following:
 
 A public function never lapses because the institution that holds it cannot carry it out. A **public institution** here is any body that holds a duty or power on behalf of the public under this Constitution or adopted implementation: a governing authority, a public body, an Independent Body, including a forum, and a public issuer of last resort. When one of them cannot do its work in time or fairly, the work is handed over under this section. The full rules are in [Subcore 19-G Public Function Handover](subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover), and the Public Backup Office of [Subcore 7-M Public Backup Office](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office) keeps general reserve capacity for it.
 
-**Funding cycle:** every public institution's [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) is one year, the adopter's fiscal year, counted under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Counting months and years*). Every rule that counts in funding cycles, in this chapter or elsewhere, uses that year.
+<a id="81-funding-cycle"></a>
+#### 8.1 Funding Cycle
 
-**When a handover happens:** a handover happens automatically, with no order needed, where a public institution misses a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), passes its published capacity, cannot act because of recusal, conflict, or credibly alleged capture, or stops before its work is done because it is dissolved, suspended, or loses its adopter.
+Every public institution's [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) is one year, the adopter's fiscal year, counted under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Counting months and years*). Every rule that counts in funding cycles, in this chapter or elsewhere, uses that year.
 
-**The floor every handover meets:**
+<a id="82-when-a-handover-happens"></a>
+#### 8.2 When a Handover Happens
 
-- **Before anything goes wrong:**
-  - **A published line:** each public institution publishes in advance, for each function, who receives its work and in what order: its own reserve, the Public Backup Office, a body of the same kind at the same adopter, and a body of the same kind at another adopter under a standing agreement.
-  - **Tested:** each line is tested before it is needed, and a line that cannot work is a breakdown to be repaired.
-  - **Backup Office help first:** the Public Backup Office watches the staffing of every public institution and lends trained staff as soon as an institution nears its capacity, so that the work stays where it is. A handover starts only where that help cannot keep the institution within its capacity, or cannot remove the cause, as [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover) sets out.
-- **Starting a handover:**
-  - **No chosen receiver:** the work goes to the first receiver in the line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body.
-  - **Overflow:** capacity is measured and verified as it is for forums under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). Where no receiver has capacity, a capacity emergency starts automatically and allows only preliminary and protective steps until ordinary capacity returns.
-- **During a handover:**
-  - **Case files and sentients move together:** the case files move with the work under the same data protections. Each sentient keeps every route, protection, and window they had, and no delay counts against them.
-  - **Resources follow the work:** the institution whose function it is pays the receiver at a published rate, from its own funding, then its reserve, then the governing authority that funds it. The receiver's own funding is never used up for another's work, and payment never buys direction.
-  - **The receiver stays independent:** it applies the rules that govern the function, takes direction from no one, and answers for its own acts.
-- **After a handover:**
-  - **Return:** new work returns automatically, with its full case file, once the cause has ended.
-  - **Forums for disputes and chronic problems only:**
-    - a forum settles disputes about a handover;
-    - an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examines an institution whose handovers have become chronic, finds where the problem lies, and orders it fixed under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body); and
-    - whether handovers are chronic is judged by statistical process control against published tolerances, so ordinary ups and downs never count, while handovers that stay out of tolerance, or a found cause that is not fixed, do.
-  - **Published:** each handover is published with its cause, receiver, cost, and dates.
+A handover happens automatically, with no order needed, where a public institution misses a window under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), passes its published capacity, cannot act because of recusal, conflict, or credibly alleged capture, or stops before its work is done because it is dissolved, suspended, or loses its adopter.
 
-**What this section does not change:** standing sharing between adopters stays under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), and emergency succession to a forum's deciding seats stays under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). This section governs the case files, costs, independence, and return around them.
+<a id="83-before-anything-goes-wrong"></a>
+#### 8.3 Before Anything Goes Wrong
+
+Every public institution prepares and tests its handover line in advance, with backup staffing deployed first:
+
+- **A published line:** each public institution publishes in advance, for each function, who receives its work and in what order: its own reserve, the Public Backup Office, a body of the same kind at the same adopter, and a body of the same kind at another adopter under a standing agreement.
+- **Tested:** each line is tested before it is needed, and a line that cannot work is a breakdown to be repaired.
+- **Backup Office help first:** the Public Backup Office watches the staffing of every public institution and lends trained staff as soon as an institution nears its capacity, so that the work stays where it is. A handover starts only where that help cannot keep the institution within its capacity, or cannot remove the cause, as [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover) sets out.
+
+<a id="84-starting-a-handover"></a>
+#### 8.4 Starting a Handover
+
+Selection of the receiver is automatic, and overflow triggers a capacity emergency:
+
+- **No chosen receiver:** the work goes to the first receiver in the line that has capacity and no conflict. No party chooses, and the work never goes to a less independent body.
+- **Overflow:** capacity is measured and verified as it is for forums under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). Where no receiver has capacity, a capacity emergency starts automatically and allows only preliminary and protective steps until ordinary capacity returns.
+
+<a id="85-during-a-handover"></a>
+#### 8.5 During a Handover
+
+While a handover is active, case files, sentients' rights, funding, and receiver independence are preserved:
+
+- **Case files and sentients move together:** the case files move with the work under the same data protections. Each sentient keeps every route, protection, and window they had, and no delay counts against them.
+- **Resources follow the work:** the institution whose function it is pays the receiver at a published rate, from its own funding, then its reserve, then the governing authority that funds it. The receiver's own funding is never used up for another's work, and payment never buys direction.
+- **The receiver stays independent:** it applies the rules that govern the function, takes direction from no one, and answers for its own acts.
+
+<a id="86-after-a-handover"></a>
+#### 8.6 After a Handover
+
+Work returns automatically once the cause ends, while disputes, chronic handovers, and public reporting follow fixed rules:
+
+- **Return:** new work returns automatically, with its full case file, once the cause has ended.
+- **Forums for disputes and chronic problems only:**
+  - a forum settles disputes about a handover;
+  - an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) examines an institution whose handovers have become chronic, finds where the problem lies, and orders it fixed under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body); and
+  - whether handovers are chronic is judged by statistical process control against published tolerances, so ordinary ups and downs never count, while handovers that stay out of tolerance, or a found cause that is not fixed, do.
+- **Published:** each handover is published with its cause, receiver, cost, and dates.
+
+<a id="87-what-this-section-does-not-change"></a>
+#### 8.7 What This Section Does Not Change
+
+Standing sharing between adopters stays under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*), and emergency succession to a forum's deciding seats stays under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). This section governs the case files, costs, independence, and return around them.
 
 ---
 
