@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2699:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2699_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2699_ARCHIVED_2026-12-27.md) (base commit `b31fb8e1ce`). Entries retain their original wording.
-
-**Two thousand seven hundredth move (Subcore 4-G sections 4 to 8 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Sections 4 to 8 now hold 17 numbered subsections: 4.1 to 4.3, 5.1 to 5.3, 6.1 to 6.3, 7.1 to 7.5, and 8.1 to 8.3. Each keeps its rules in their original order, with short lead-in sentences added. Section headings and anchors are unchanged. Three SECTION-SPLIT-01 and two CHAPTER-CITE-NAME-01 baseline entries were cleared. No duty changed. Committed.
+**Historical moves 2626–2700:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2700_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2700_ARCHIVED_2026-12-27.md) (base commit `d8f5f39404`). Entries retain their original wording.
 
 **Two thousand seven hundred and first move (Add Subcore 18-D and 18-E administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-D §3.1 limits statement and the 18-E §11 review-responsibility statement in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and forty-eighth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 5.2 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and forty-ninth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 5, 6.1, 7.4, 7.6, 8.2, 9.1, 9.3, 9.5, 10.2, 10.3, 10.4, 10.6 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and fiftieth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7.3, 7.3.1, 7.3.2, 7.3.3, 9.2, 9.2.1, 9.2.2, 9.2.3, 10.5, 10.5.1, 10.5.2, 10.5.3 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
