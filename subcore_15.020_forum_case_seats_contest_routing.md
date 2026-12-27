@@ -195,25 +195,39 @@ While a challenge is pending:
 
 *In plain terms: how a Standing Record is contested, what a challenge may claim, what the forum may do, and where each kind of challenge goes.*
 
-A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). A Standing Record may be contested before or after any filing, as follows:
+A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). A Standing Record may be contested before or after any filing.
 
-- **Raising a challenge:**
-  - A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3 Challenge Received on the Standing Record](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record); the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
-  - Where the record-opening authority was a Backup Record Authority under [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
-  - A sentient, institution, system, community, or other affected subject may ask a forum with jurisdiction to review a **contribution Standing Record** or **violation Standing Record** when they claim the Standing Record is:
-    - **Wrong or incomplete:**
-      - wrong;
-      - incomplete;
-      - stale;
-    - **Wrongly scoped or founded:**
-      - mis-scoped;
-      - based on an invalid finding;
-    - **Missing or misused:**
-      - missing required context;
-      - missing a required cross-reference; or
-      - being used for a purpose it does not cover.
+<a id="61-raising-a-challenge"></a>
+
+#### 6.1 Raising a Challenge
+
+An affected subject may challenge a Standing Record before or after filing on any of the claims below:
+
+- **Pre-filing challenge:**
+  - A challenge raised on a Standing Record before any filing — to the custodian, the record-opening authority, or any office of the institution — is logged on the Standing Record, set *under challenge*, and routed by the custodian under [Subcore 10-B §8.3 Challenge Received on the Standing Record](subcore_10.020_standing_assessment.md#83-challenge-received-on-the-standing-record).
+  - The tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from that receipt, and the **forum case record** opens when the contest reaches a forum.
+- Where the record-opening authority was a Backup Record Authority under [Subcore 10-B §9.3 Backup Record Authority](subcore_10.020_standing_assessment.md#93-backup-record-authority), a contest of that Standing Record goes to a forum with jurisdiction and never back to that authority. The Backup Record Authority sits outside the intake triage body and is not a merits panel.
+- A sentient, institution, system, community, or other affected subject may ask a forum with jurisdiction to review a **contribution Standing Record** or **violation Standing Record** when they claim the Standing Record is:
+  - **Wrong or incomplete:**
+    - wrong;
+    - incomplete;
+    - stale;
+  - **Wrongly scoped or founded:**
+    - mis-scoped;
+    - based on an invalid finding;
+  - **Missing or misused:**
+    - missing required context;
+    - missing a required cross-reference; or
+    - being used for a purpose it does not cover.
+
+<a id="62-forum-role-and-routing"></a>
+
+#### 6.2 Forum Role and Routing
+
+The reviewing forum addresses only the challenged Standing Record and routes by the primary issue in dispute:
+
 - **What the forum does:**
-  - The forum's job is to review the challenged record and the way it is being used. It may:
+  - The forum's job is to review the challenged Standing Record and the way it is being used. It may:
     - **Settle the Standing Record:**
       - confirm the Standing Record;
       - require correction;
@@ -222,7 +236,7 @@ A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#d
       - limit or pause reliance on the Standing Record;
       - send an underlying issue to the right forum; or
       - send a constitutional question for ruling.
-  - The forum must **not** turn a Standing-Record contest into a general reputation trial or merge contribution and violation review into one undifferentiated merits hearing when the challenge targets only one axis-pure record.
+  - The forum must **not** turn a Standing-Record contest into a general reputation trial or merge contribution and violation review into one undifferentiated merits hearing when the challenge targets only one axis-pure Standing Record.
 - **Routing:** Routing follows the real issue in the challenge:
   - **Facts and institutional use:**
     - factual or evidentiary defects go to the forum family that can fairly review that material;
@@ -246,29 +260,41 @@ A Standing-Record contest is a [Review Case](definitions/forums_and_routing.md#d
 
 *In plain terms: what in an adopter's transition can be contested, who hears it, and what the forum may and may not do.*
 
-A contest of an [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The adopter keeps and publishes the Adoption Transition Record under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), and this section does not change that duty. An affected sentient, institution, community, or oversight body may contest:
+A contest of an [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is a [Review Case](definitions/forums_and_routing.md#defa215-review-case). The adopter keeps and publishes the Adoption Transition Record under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), and this section does not change that duty.
 
-- **Gates and readiness:**
+<a id="71-what-may-be-contested"></a>
+
+#### 7.1 What May Be Contested
+
+An affected sentient, institution, community, or oversight body may contest any of the following Adoption Transition Record items:
+
+- **Gates, readiness, and ledger:**
   - a phase-gate decision, its criteria, or the evidence it rested on;
   - an enforcement-readiness declaration, as premature or as withheld;
-- **Ledger and interim authority:**
   - a ledger entry that cannot be independently verified, or a gap presented as closed without verified ledger data;
+- **Interim authority, provisional entries, and closing:**
   - interim authority that has outrun its stated limits or been reauthorized without stated reasons; or
-- **Provisional entries and closing:**
   - a provisional entry presented as settled, or a closing of the Adoption Transition Record without the hand-over.
 
-Who hears the contest:
+<a id="72-who-hears-the-contest-and-routing"></a>
 
-- A contest of an enforcement-readiness declaration is decided by a party independent of the ledger owner ([**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*)).
-- Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [Subcore 4-G §12.2 Interim Enforcement of Restraint Duties](subcore_04.070_adoption_transition_architecture.md#122-interim-enforcement-of-restraint-duties) decides the contest, and this section applies from the time a forum is ready.
-- The forum is chosen under **section 4**, so no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision or declaration holds a seat on the review.
+#### 7.2 Who Hears the Contest and Routing
 
-Routing follows the real issue in the contest:
+Contests go to an independent forum or interim route chosen by the real issue in dispute:
 
-- what the adopter may do, is charged to do, or whether it followed its own published plan goes to **Institutional** forums;
-- capture, concealment, falsified or withheld ledger data, or retaliation goes to **Integrity** forums where integrity is primary;
-- ledger measurement methods and evidence standards go to **Technical Forum Domains**;
-- a plan or re-baselining that lowers the fixed Rights-Floor target, or an action beyond lawful authority, goes to **Constitutional** forums through certification or direct routing where Chapter Fifteen (*Standards, Routing, and Forum Cases*) allows it.
+- **Who hears the contest:**
+  - A contest of an enforcement-readiness declaration is decided by a party independent of the ledger owner ([**CI-4.275 §4**](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-4-article-xxxiii-a-phased-adoption-and-rights-floor-continuity--rights-floor-attainment-ledger-measures-verification-and-publication) (*Rights-Floor attainment ledger*)).
+  - Where no forum is yet ready for the enforceability scope in question, the interim route under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) and [Subcore 4-G §12.2 Interim Enforcement of Restraint Duties](subcore_04.070_adoption_transition_architecture.md#122-interim-enforcement-of-restraint-duties) decides the contest, and this section applies from the time a forum is ready.
+  - The forum is chosen under **section 4**, so no office in the adopter's own line, no ledger owner, no Adoption Transition authority, and no party that made the contested decision or declaration holds a seat on the review.
+- **Routing by issue:**
+  - what the adopter may do, is charged to do, or whether it followed its own published plan goes to **Institutional** forums;
+  - capture, concealment, falsified or withheld ledger data, or retaliation goes to **Integrity** forums where integrity is primary;
+  - ledger measurement methods and evidence standards go to **Technical Forum Domains**;
+  - a plan or re-baselining that lowers the fixed Rights-Floor target, or an action beyond lawful authority, goes to **Constitutional** forums through certification or direct routing where Chapter Fifteen (*Standards, Routing, and Forum Cases*) allows it.
+
+<a id="73-forum-authority-limits-and-adoption-charter-entries"></a>
+
+#### 7.3 Forum Authority, Limits, and Adoption Charter Entries
 
 The forum's job is to review the contested decision or entry and the way it is being relied on. It may:
 
@@ -283,7 +309,7 @@ The forum's job is to review the contested decision or entry and the way it is b
 
 The forum must **not** set the plan, its phase-gate criteria, or its target, lower the fixed Rights-Floor target, or rerun the Adoption Transition. A pending contest does not suspend the restraint duties that bind from the effective date, and the tier windows under **Chapter Sixteen §5** (*Timely Resolution, Materiality Tiers, and Anti-Delay Discipline*) run from receipt of the contest.
 
-**Adoption Charter entries:** A contest of an entry in an adopter's [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter), such as its record custodian, its gatekeeper-check contact, or its forum authority assignment, follows this section in the same way, including who hears it and what the forum may and may not do. A contest of a level of trust the adopter extends is not heard under this section; [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) governs it.
+A contest of an entry in an adopter's [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter), such as its record custodian, its gatekeeper-check contact, or its forum authority assignment, follows this section in the same way, including who hears it and what the forum may and may not do. A contest of a level of trust the adopter extends is not heard under this section; [Chapter Thirteen §3.4 Gatekeeper Checks Across Adopters and Levels of Trust](core_13.000_final_effect_restoration_enforcement.md#34-gatekeeper-checks-across-adopters-and-levels-of-trust) governs it.
 
 <a id="8-review-body-assignment-and-the-constitutional-review-panel"></a>
 ### 8. Review-Body Assignment and the Constitutional Review Panel

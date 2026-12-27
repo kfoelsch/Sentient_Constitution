@@ -3,42 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::bfdb51dd0a3b",
-      "snippet": "§4 Remedy-System Durability and Parity: 8 groups"
-    },
-    {
-      "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::c385e78ebf06",
-      "snippet": "§3 Gatekeeper Checks Across Adopters: 7 groups"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::7208df8fae4f",
-      "snippet": "§8 Obstruction of Accountability: Criteria Interaction: 5 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::7600ad9dc082",
-      "snippet": "§5.1 Bribery and Improper Benefit Exchange: 16 groups"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::afb8eb991bda",
-      "snippet": "§7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct: 38 groups"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::b86ab1f62992",
-      "snippet": "§3 Pattern Applications and Criteria Routing — Participation and Accountability-Pathway Integrity: 5 groups"
-    },
-    {
-      "key": "subcore_14.010_misconduct_pattern_applications.md::cda64981a262",
-      "snippet": "§4.3 Info-Sphere Zone Flooding: 9 groups"
-    },
-    {
-      "key": "subcore_15.020_forum_case_seats_contest_routing.md::4ccd96235cea",
-      "snippet": "§7 Adoption Transition Record Contests: 6 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_15.020_forum_case_seats_contest_routing.md::b66552b4130d",
-      "snippet": "§6 Standing-Record Contests: 2 groups"
-    },
-    {
       "key": "subcore_17.010_taxation.md::08115186b061",
       "snippet": "§4.5 The Profits Tax Floor: 4 groups"
     },

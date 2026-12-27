@@ -125,16 +125,30 @@ Capture, manipulation of evidence, and domination of markets or information recu
 
 *In plain terms: the rest of this file applies the same decision model to recurring anti-constitutional patterns. “Participation and accountability-pathway integrity” names the **attack targets** — contest, standing, audit, forum, and related accountability pathways — not a catalog of new Chapter Twelve (Violation Consequences) lock types. These examples do not create new criteria or new special locks; they show how named conduct routes through the criteria, process safeguards, and file boundaries already stated above. Locks stay in Chapter Twelve (Violation Consequences).*
 
-Each pattern in the sections below routes its named conduct through the existing Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) sequence:
+Each pattern in the sections below routes its named conduct through the existing Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) sequence.
 
-- **Assess and decide:**
-  - **Assess together:** Assess every materially implicated pattern together on the **unified incident record** under **Chapter Fourteen section 5**.
-  - **Decide designation:** Decide designation under **Chapter Fourteen section 6**.
-- **Safeguards and consequences:**
-  - **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen section 3.2** boundary with Chapters Twenty through Twenty-Two.
-  - **Consequences stay in Chapter Twelve (*Violation Consequences*):** The one pattern-specific lock hook is the **Forum-Service Standing Lock** for required-recusal failure under [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure and Biased Panel Participation*).
-- **No new criterion:**
-  - **No new criterion:** No subsection below adds an additional ACMD criterion beyond the **Chapter Fourteen section 5** set; each routes evaluation of its named pattern into that set.
+<a id="31-unified-assessment-and-acmd-decision"></a>
+
+#### 3.1 Unified Assessment and ACMD Decision
+
+Materially implicated patterns are assessed together before any anti-constitutional misconduct designation decision is reached:
+
+- **Assess together:** Assess every materially implicated pattern together on the **unified incident record** under **Chapter Fourteen section 5**.
+- **Decide designation:** Decide designation under **Chapter Fourteen section 6**.
+
+<a id="32-safeguards-and-chapter-twelve-boundary"></a>
+
+#### 3.2 Safeguards and Chapter Twelve Boundary
+
+Process safeguards and lock ownership remain unchanged across all pattern applications:
+
+- **Preserve safeguards and boundary:** Preserve **Chapter Fourteen section 7** safeguards and the **Chapter Fourteen section 3.2** boundary with Chapters Twenty through Twenty-Two.
+- **Consequences stay in Chapter Twelve (*Violation Consequences*):** The one pattern-specific lock hook is the **Forum-Service Standing Lock** for required-recusal failure under [§6.3](#63-forum-recusal-failure-and-biased-panel-participation) (*Forum Recusal Failure and Biased Panel Participation*).
+- **No new criterion:** No subsection below adds an additional ACMD criterion beyond the **Chapter Fourteen section 5** set; each routes evaluation of its named pattern into that set.
+
+<a id="33-pattern-groups"></a>
+
+#### 3.3 Pattern Groups
 
 The patterns are grouped by what the conduct attacks:
 
@@ -424,7 +438,12 @@ Evaluators assess these patterns as follows:
 
 *In plain terms: hammering the shared information environment with coordinated junk, bots, or meaningless volume can keep **sentients** from finding true signals, checking claims, or correcting lies in time. That is different from burying a forum docket. Both can undermine constitutional contestability, but the info-sphere version works through attention, discovery, and epistemic noise rather than filing desks.*
 
+<a id="431-covered-conduct-and-burdened-pathways"></a>
+
+##### 4.3.1 Covered Conduct and Burdened Pathways
+
 **Info-sphere zone flooding** (including **epistemic flooding** and **attention-pathway denial**) is **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means deliberate, reckless, or foreseeably indifferent use of:
+
 - **Volume and coordination:**
   - high volume, redundancy, distributed load, or automation;
   - coordination across channels;
@@ -434,22 +453,30 @@ Evaluators assess these patterns as follows:
   - comparable means.
 
 Those means are in scope when they burden the following **info-sphere** pathways:
+
 - access, attention, indexing, or search;
 - verification, audit, or correction;
 - notice or publication; or
 - comparable info-sphere pathway capacity.
 
+<a id="432-material-effects"></a>
+
+##### 4.3.2 Material Effects
+
 The conduct is in scope only where it has one of the following material effects:
 
-- **Integrity and clarity:**
+- **Integrity, clarity, and contestability:**
   - Degrading **[Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity)** or **[Truth](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint)** conditions.
   - Burying decision-relevant clarity under volume or obscurity.
-- **Contest and correction:**
   - Defeating practical contestability of material claims at population scale.
+- **Correction, cost, and ordinary use:**
   - Preventing timely correction of material falsehoods in constitutionally governed contexts.
-- **Cost and ordinary use:**
   - Substantially increasing the practical cost of access, verification, moderation, correction, or ordinary participation.
   - Preventing or defeating ordinary use of info-sphere systems, interfaces, or channels needed for constitutionally material access, verification, or coordination.
+
+<a id="433-in-scope-means"></a>
+
+##### 4.3.3 In-Scope Means
 
 The following are non-exhaustive examples of in-scope means:
 
@@ -461,15 +488,20 @@ The following are non-exhaustive examples of in-scope means:
   - Flooding channels used for governance notice, constitutional publication, or Rights-Floor communications.
   - Substituting volume, formatting, or attention capture for decision-relevant clarity in ways that defeat **[Transparency](definitions/transparency_and_audit.md#defo17-transparency)** obligations where material.
 
-**Exclusions.** This subsection does **not** treat the following as info-sphere zone flooding:
+<a id="434-exclusions-and-operational-response"></a>
+
+##### 4.3.4 Exclusions and Operational Response
+
+This subsection does **not** treat the following as info-sphere zone flooding:
 
 - Plural speech, dissent, organized advocacy, journalism, whistleblowing, satire, or good-faith scientific or political contestation that does not produce the defeat, degradation, or denial-of-verification effects above.
 - Ordinary virality or high attention without the imputed purpose or material effect stated here.
 - Volume alone, without culpable purpose or foreseeable indifference tied to those effects.
 
-**Relation to section 4.2.** The same campaign may implicate both **contest-pathway flooding** and **info-sphere flooding**. Evaluators must assess them together on a **unified incident record** where facts overlap. They must not double-count the same conduct element toward criteria satisfaction twice without independent substantiation for each pattern.
+The same campaign may implicate both **contest-pathway flooding** ([§4.2 Flooding the Zone and Contest-Pathway Denial](#42-flooding-the-zone-and-contest-pathway-denial)) and **info-sphere flooding**. Evaluators must assess them together on a **unified incident record** where facts overlap. They must not double-count the same conduct element toward criteria satisfaction twice without independent substantiation for each pattern.
 
-**Operational response** remains governed by those documents and adopted owner layers, including:
+Operational response remains governed by those documents and adopted owner layers, including:
+
 - Rights-Floor implementation under **Chapter Four** (*Foundational Rights*);
 - **Article XVIII** (*Audit, Transparency, and Independent Verification*) verification and auditability discipline;
 - **[Subcore 4-A — Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** handling where designated; and
@@ -477,7 +509,12 @@ The following are non-exhaustive examples of in-scope means:
 
 This subsection states when such conduct may implicate final ACMD under this file; it does not relocate operational rules to this file.
 
-**Criteria routing.** Evaluators assess these patterns as follows:
+<a id="435-criteria-routing"></a>
+
+##### 4.3.5 Criteria Routing
+
+Evaluators assess these patterns as follows:
+
 - **Criteria that can apply:**
   - **Criterion 4** (*Causally significant conduct*) — where conduct materially contributes to blocked challenge rights, delayed correction beyond practical remedy, Rights-Floor degradation, or impaired verification or audit access in practice.
   - **Criterion 3** (*Material rollback effect*) — where the pattern operates as an equivalent structural workaround producing material rollback of constitutional protections.
@@ -544,28 +581,30 @@ The two subsections below apply the same sequence to conduct that pushes a duty-
 
 *In plain terms: bribery can corrupt constitutional government from either side. Offering or giving the benefit, asking for or receiving it, routing it through an ally or shell entity, or disguising it as funding can all matter if the exchange distorts duties, records, review, votes, enforcement, or remedies.*
 
-**Bribery and improper benefit exchange** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means any of the following acts:
-- **Giving and asking:**
-  - offering, promising, or giving;
-  - soliciting or requesting;
-  - accepting or receiving;
-- **Hiding and routing:**
-  - concealing; or
-  - routing
+<a id="511-covered-acts-and-value-exchanged"></a>
 
-involving any of the following things of value:
-- **Benefits and relief:**
+##### 5.1.1 Covered Acts and Value Exchanged
+
+**Bribery and improper benefit exchange** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
+
+It covers offering, promising, giving, soliciting, requesting, accepting, receiving, concealing, or routing any of the following things of value:
+
+- **Benefits, positions, and funding:**
   - a material benefit or advantage;
   - threat-relief;
-- **Positions and money:**
   - an appointment or opportunity;
   - a funding stream;
-- **Treatment, information, and the like:**
+- **Treatment, information, and equivalents:**
   - favorable treatment;
   - an information advantage; or
-  - a comparable thing of value
+  - a comparable thing of value.
 
-when the exchange or expected exchange is materially linked to one or more of the following effects:
+<a id="512-material-effects"></a>
+
+##### 5.1.2 Material Effects
+
+The exchange or expected exchange is in scope when materially linked to one or more of the following effects:
+
 - **Distorting and manipulating:**
   - Distorting, buying, selling, or chilling a constitutionally governed duty, decision, judgment, independence, stewardship, vote, appointment, or allocation.
   - Manipulating constitutional custody, verification, publication, audit, disclosure, record integrity, or a forum or review path.
@@ -574,7 +613,12 @@ when the exchange or expected exchange is materially linked to one or more of th
   - Producing Rights-Floor degradation, material rollback, system capture, or an equivalent structural workaround.
   - Making constitutional process or remedies unusable in practice through corrupt dependency, conflicted control, or concealed influence.
 
+<a id="513-covered-actors"></a>
+
+##### 5.1.3 Covered Actors
+
 Scope covers both sides of the exchange and anyone who routes it, provided the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), and the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports accountable attribution under the **Chapter Fourteen section 7** safeguards. Covered actors include:
+
 - **The two sides:**
   - the **giver**, **offeror**, or **promisor**;
   - the **solicitor**;
@@ -584,18 +628,26 @@ Scope covers both sides of the exchange and anyone who routes it, provided the c
   - a **coordinating sponsor**; or
   - any other role functionally equivalent to any of the above.
 
+<a id="514-indirect-forms"></a>
+
+##### 5.1.4 Indirect Forms
+
 Hiding the exchange behind another actor, entity, label, or later payoff does not take it out of scope when that material linkage is present. Indirect forms include:
-- **Related parties and channels:**
+
+- **Related parties, channels, and claims:**
   - affiliates, contractors, or shell entities;
   - family or associational channels;
-- **Claims and terms:**
   - contingent claims or donations;
+- **Terms, deferred rewards, and equivalents:**
   - procurement terms or employment promises;
-- **Deferred and other forms:**
   - deferred rewards or post-decision benefits; or
   - any other indirect form functionally equivalent to these.
 
-**Exclusions.** This subsection does **not** treat the following as bribery merely because value changes hands, when they are transparent, lawful, and constitutionally aligned:
+<a id="515-exclusions"></a>
+
+##### 5.1.5 Exclusions
+
+This subsection does **not** treat the following as bribery merely because value changes hands, when they are transparent, lawful, and constitutionally aligned:
 
 - **Pay and public money:**
   - compensation or reimbursement;
@@ -608,7 +660,12 @@ Hiding the exchange behind another actor, entity, label, or later payoff does no
 
 Benefit exchange alone is not sufficient. The materially corrupt linkage to constitutional distortion, concealment, capture, or accountability-pathway impairment must be substantiated.
 
-**Criteria routing.** Evaluators assess these patterns as follows:
+<a id="516-criteria-routing"></a>
+
+##### 5.1.6 Criteria Routing
+
+Evaluators assess these patterns as follows:
+
 - **Criteria that can apply:**
   - **Criteria 1 and 2** (*Willful deceptive intent* and *Knowing falsification or suppression*) — where deception, concealment, material omission, or record, custody, disclosure, provenance, or verification manipulation is implicated.
   - **Criterion 3** (*Material rollback effect*) — where the exchange produces material rollback or an equivalent structural workaround.
@@ -1568,163 +1625,90 @@ Three limits apply to this finding:
 
 *In plain terms: cutting off or wrecking infrastructure can be a constitutional attack when the result is to make sentients lose survival support, lose access to remedies, or lose the practical ability to live under the Constitution. The label depends on the real effect, not on whether the actor calls the cutoff maintenance, security, business judgment, ownership, or ordinary access control.*
 
-**Infrastructure denial, destruction, or dependency cutoff conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. It means acting in any of the following modes:
-- **State of mind:**
-  - knowingly;
-  - recklessly;
-- **Corruption, coercion, and indifference:**
-  - corruptly;
-  - coercively; or
-  - with foreseeable indifference
+<a id="721-modes-and-covered-actions"></a>
 
-and doing any of the following:
-- **Denying and disabling:**
-  - denying;
-  - disabling;
-  - destroying;
-  - degrading;
-- **Withholding and capturing:**
-  - withholding;
-  - capturing;
-  - monopolizing;
-- **Cutting off:**
-  - disconnecting;
-  - throttling;
-  - sabotaging;
-  - de-authenticating;
-- **Removing access:**
-  - deplatforming;
-  - deprovisioning; or
-  - otherwise making materially unusable
+##### 7.2.1 Modes and Covered Actions
 
-any of the following:
-- **Infrastructure and tools:**
-  - infrastructure;
-  - dependencies;
-  - tools;
-  - services;
-- **Flows, records, and access:**
-  - resource flows;
-  - records;
-  - interfaces;
-  - credentials;
-- **Compute, communications, and supply:**
-  - compute;
-  - communications;
-  - energy;
-  - logistics;
-- **Places, bodies, and remedy routes:**
-  - shelter or operating environments;
-  - bodily-maintenance pathways;
-  - audit systems and remedy pathways; or
-  - comparable constitutional operating conditions.
+**Infrastructure denial, destruction, or dependency cutoff conduct** is **anti-constitutional misconduct within this file's scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation.
 
-Accountability does not require any of the following:
-- **Roles and ownership:**
-  - a formal role or title;
-  - an ownership interest;
-- **Contracts, platforms, and visible ties:**
-  - a contract or license;
-  - platform status; or
-  - an otherwise visible relationship to the infrastructure.
+It means acting knowingly, recklessly, corruptly, coercively, or with foreseeable indifference to take any of the following actions:
 
-The conduct is in scope wherever the conduct is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports accountable attribution under the **Chapter Fourteen section 7** safeguards, and the Standing Record shows that the actor materially did any of the following regarding the anti-constitutional condition or result:
-- **Making and causing:**
-  - created it;
-  - caused it;
-  - maintained it;
-- **Using and hiding:**
-  - exploited it;
-  - concealed it;
-- **Directing and paying:**
-  - directed it;
-  - financed it;
-  - authorized it;
-- **Benefit and equivalents:**
-  - benefited from it; or
-  - took any other action functionally equivalent to these.
+- **Denying, disabling, and capturing:**
+  - denying, disabling, destroying, or degrading;
+  - withholding, capturing, or monopolizing;
+- **Cutting off and removing access:**
+  - disconnecting, throttling, sabotaging, or de-authenticating;
+  - deplatforming, deprovisioning, or otherwise making materially unusable.
 
-The following do not defeat scope:
-- **Outsiders and hidden control:**
-  - outsider status;
-  - hidden control;
-  - indirect routing;
-- **Anonymity and go-betweens:**
-  - anonymity;
-  - intermediary use;
-- **Technical and financial cover:**
-  - technical architecture;
-  - insolvency;
-  - security or maintenance labels;
-- **Automation and equivalents:**
-  - delegation to automated systems; or
-  - any other device functionally equivalent to these.
+<a id="722-protected-infrastructure-and-operating-conditions"></a>
+
+##### 7.2.2 Protected Infrastructure and Operating Conditions
+
+Those actions are in scope when directed against any of the following:
+
+- **Infrastructure, flows, and access:**
+  - infrastructure, dependencies, tools, or services;
+  - resource flows, records, interfaces, or credentials;
+- **Compute, supply, environments, and remedy routes:**
+  - compute, communications, energy, or logistics;
+  - shelter or operating environments, bodily-maintenance pathways, audit systems and remedy pathways, or comparable constitutional operating conditions.
+
+<a id="723-scope-attribution-and-non-defeating-devices"></a>
+
+##### 7.2.3 Scope, Attribution, and Non-Defeating Devices
+
+Accountability does not require a formal role or title, an ownership interest, a contract or license, platform status, or an otherwise visible relationship to the infrastructure.
+
+The conduct is in scope wherever it is verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), the Standing Record, on evidence that meets the verification standards of **Subcores 3-A to 3-C**, supports accountable attribution under the **Chapter Fourteen section 7** safeguards, and the Standing Record shows a material link to the anti-constitutional condition or result:
+
+- **Material roles regarding the condition or result:**
+  - creating, causing, or maintaining it;
+  - exploiting or concealing it;
+  - directing, financing, or authorizing it;
+  - benefiting from it, or taking any other action functionally equivalent to these.
+- **Devices that do not defeat scope:**
+  - outsider status, hidden control, or indirect routing;
+  - anonymity or intermediary use;
+  - technical architecture, insolvency, or security or maintenance labels;
+  - delegation to automated systems, or any other device functionally equivalent to these.
+
+<a id="724-material-effects"></a>
+
+##### 7.2.4 Material Effects
 
 The conduct is in scope only where materially linked to one or more of the following effects:
-- **Essentials and standing:**
+
+- **Essentials, standing, and accountability records:**
   - deprivation or material degradation of survival essentials, bodily-maintenance access, safe operating environments, communications, or other **Chapter Four** (*Foundational Rights*) Rights-Floor conditions;
   - blocked, chilled, delayed, or practically unusable standing, audit, contestability, protected reporting, review, enforcement, or remedy pathways;
-- **Records and dependency:**
   - destruction, disabling, corruption, or withholding of records, tools, credentials, evidence, custody chains, observability, or verification infrastructure needed for constitutional accountability;
+- **Dependency, damage, and coercion:**
   - dependency leverage, access discrimination, technical lockout, or resource-flow cutoff that produces Rights-Floor degradation, material rollback, system capture, or an equivalent structural workaround;
-- **Damage and coercion:**
   - infrastructure damage, cascade, or reliability collapse that materially threatens constitutional operation, population-scale wellbeing, or survival-relevant continuity;
   - coercive use of infrastructure control to force unlawful or unconstitutional compliance, suppress opposition, punish protected reporting, or make constitutional process or remedies unusable in practice.
 
-**Emergency, security, and maintenance boundary.** This subsection does **not** treat every instance of the following as anti-constitutional misconduct:
-- **Outages and limits:**
-  - outage;
-  - shutdown;
-  - rate limit;
-  - denial of service;
-- **Access and isolation:**
-  - access revocation;
-  - quarantine;
-- **Maintenance and rerouting:**
-  - patching window;
-  - emergency rerouting;
-- **Custody and triage:**
-  - lawful custody transfer; or
-  - resource triage.
+<a id="725-emergency-security-and-maintenance-boundary"></a>
 
-Good-faith measures for any of the following are not misconduct merely because infrastructure access changes:
-- **Safety and security:**
-  - safety;
-  - cybersecurity;
-  - reliability;
-- **Upkeep and continuity:**
-  - maintenance;
-  - capacity management;
-  - emergency continuity;
-- **Fraud, containment, and enforcement:**
-  - fraud prevention;
-  - rights-protective containment; or
-  - proportionate enforcement.
+##### 7.2.5 Emergency, Security, and Maintenance Boundary
 
-Even then, those good-faith measures must stay within the following limits:
-- **Necessity and proportion:**
-  - **Necessity**;
-  - **Proportionality**;
-- **Fairness and safety:**
-  - **Procedural Fairness**;
-  - **Safety**;
-- **Reversibility, evidence, and restoration:**
-  - **Reversibility** where feasible;
-  - [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation); and
-  - timely restoration or review pathways.
+This subsection does **not** treat every outage, shutdown, rate limit, denial of service, access revocation, quarantine, patching window, emergency rerouting, lawful custody transfer, or resource triage as anti-constitutional misconduct.
 
-Security, maintenance, ownership, budget, or emergency labels must not be used as pretext for any of the following:
-- **Rights and exclusion:**
-  - Rights-Floor defeat;
-  - unconstitutional exclusion;
-- **Dependency and retaliation:**
-  - dependency abuse;
-  - retaliation;
-- **Obstruction and equivalents:**
-  - accountability obstruction; or
-  - any other effect functionally equivalent to these.
+Good-faith measures remain outside misconduct when they stay within constitutional limits and are not used as pretext:
 
-**Criteria routing.** Evaluators assess these patterns as follows:
+- **Good-faith purposes:**
+  - safety, cybersecurity, or reliability;
+  - maintenance, capacity management, or emergency continuity;
+  - fraud prevention, rights-protective containment, or proportionate enforcement.
+- **Required limits and anti-pretext rule:**
+  - Good-faith measures must stay within **Necessity**, **Proportionality**, **Procedural Fairness**, **Safety**, **Reversibility** where feasible, [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation), and timely restoration or review pathways.
+  - Security, maintenance, ownership, budget, or emergency labels must not be used as pretext for Rights-Floor defeat, unconstitutional exclusion, dependency abuse, retaliation, accountability obstruction, or any functionally equivalent effect.
+
+<a id="726-criteria-routing-and-scope-limits"></a>
+
+##### 7.2.6 Criteria Routing and Scope Limits
+
+Evaluators assess these patterns as follows:
+
 - **Intent and rollback:**
   - **Criteria 1 and 2** (*Willful deceptive intent* and *Knowing falsification or suppression*) — where deception, concealment, material omission, evidence suppression, custody manipulation, infrastructure-health misreporting, access-record falsification, provenance distortion, or verification manipulation is implicated.
   - **Criterion 3** (*Material rollback effect*) — where the denial, destruction, disabling, or cutoff produces material rollback or an equivalent structural workaround.
@@ -1734,6 +1718,7 @@ Security, maintenance, ownership, budget, or emergency labels must not be used a
   - **Criterion 6** (*Operative nullification*) — only where **Chapter Fourteen section 5** and **Chapter Fourteen section 7** substantiation shows that constitutional process or remedies became unusable in practice through infrastructure denial, destruction, capture, disabling, or dependency cutoff.
 
 This subsection does **not**:
+
 - create a general public-utility ownership rule;
 - prohibit all exclusion or security control; or
 - relocate infrastructure operations from Chapter Four (*Foundational Rights*), Chapter Fifteen (*Standards, Routing, and Forum Cases*), adopted systems protocols, or implementation law.
@@ -1800,7 +1785,11 @@ It routes evaluation of the named pattern into the existing ACMD criteria and du
 
 **Obstruction of accountability** is not a separate ACMD criterion. It names verified **conduct** that disables answerability machinery — evidence integrity, verification, forum process, Standing Records, remedy windows, or contest and redress paths. Distinguish it from [Capture of Resolution Pathways](definitions/capture_and_resistance.md#capture-of-resolution-pathways), which often names a structural condition; this section evaluates the conduct that produces, maintains, or exploits that disablement.
 
-**Silence is not obstruction:** a sentient's use of the right of silence under [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never obstruction of accountability. Destroying, hiding, or falsifying records and evidence is.
+A sentient's use of the right of silence under [**Article XI-D**](core_04.020_rights_part_c.md#article-xi-d-right-of-silence) (*Right of Silence*) is never obstruction of accountability. Destroying, hiding, or falsifying records and evidence is.
+
+<a id="81-criteria-interaction"></a>
+
+#### 8.1 Criteria Interaction
 
 Where a Violation Axis finding already occupies slot 7, 8, or 9 and anti-constitutional misconduct is materially alleged, obstruction is reached through the existing **Chapter Fourteen section 5** criteria where it produces the equivalent constitutional effect:
 
@@ -1811,6 +1800,10 @@ Where a Violation Axis finding already occupies slot 7, 8, or 9 and anti-constit
   - **Criterion 3** (*Material rollback effect*) — where obstruction operates as material rollback or an equivalent structural workaround that weakens constitutional protections.
   - **Criterion 4** (*Causally significant conduct*) — where obstruction materially contributes to delayed correction, blocked challenge rights, Rights-Floor degradation, or selectively weakened enforcement or remedy.
   - **Criterion 6** (*Operative nullification*) — only where **Chapter Fourteen section 5** and **Chapter Fourteen section 7** substantiation shows that constitutional process or remedies became unusable in practice through the obstruction.
+
+<a id="82-named-modes-and-chapter-boundaries"></a>
+
+#### 8.2 Named Modes and Chapter Boundaries
 
 Named patterns elsewhere in Subcore 14-A are **modes** of obstruction, not competing taxonomies:
 
@@ -1825,10 +1818,12 @@ Named patterns elsewhere in Subcore 14-A are **modes** of obstruction, not compe
 A case does not have to fit one of the named modes above to count. If the verified facts of the obstruction meet the **Chapter Fourteen section 5** criteria on their own, designation can still follow.
 
 Two other chapters keep their own jobs:
+
 - Only Subcore 10-D sets the Violation Axis slot (see [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded)).
 - Only Chapter Twelve (*Violation Consequences*) attaches the ordinary gated pathway locks and, after a final ACMD, the Anti-Constitutional Trust Lock.
 
 This section does **not**:
+
 - convert every obstruction finding into an Anti-Constitutional Misconduct Review matter;
 - equate obstruction of accountability with ACMD; or
 - relocate standing measurement, ordinary locks, or forum supervision from Subcore 10-D, Chapter Twelve (*Violation Consequences*), or Chapter Fifteen (*Standards, Routing, and Forum Cases*).
