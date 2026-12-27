@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 2 · Partial 60 · Recheck 5 · No tracked draft 66
-- Current complete draft units: 11514/60325 (19.1%; heading × language); partial 304, stale 10849, invalid 0, missing 37658, other/duplicate 0
+- Source files: 133 · Complete 2 · Partial 61 · Recheck 5 · No tracked draft 65
+- Current complete draft units: 11780/60325 (19.5%; heading × language); partial 304, stale 10849, invalid 0, missing 37392, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -27,7 +27,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 04 · Chapter Four: Foundational Rights | 14 | 1 | 5 | 2 | 6 | 1254/8569 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 893/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 3 | 0 | 36 | 950/19000 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 4 | 0 | 35 | 1216/19000 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 1 | 0 | 1 | 6 | 646/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 606 | 16 | 571 | 1982 | 0 |
-| Bengali (bn) | 606 | 16 | 571 | 1982 | 0 |
-| Spanish (es) | 606 | 16 | 571 | 1982 | 0 |
-| Persian (fa) | 606 | 16 | 571 | 1982 | 0 |
-| French (fr) | 606 | 16 | 571 | 1982 | 0 |
-| Hindi (hi) | 606 | 16 | 571 | 1982 | 0 |
-| Indonesian (id) | 606 | 16 | 571 | 1982 | 0 |
-| Japanese (ja) | 606 | 16 | 571 | 1982 | 0 |
-| Korean (ko) | 606 | 16 | 571 | 1982 | 0 |
-| Marathi (mr) | 606 | 16 | 571 | 1982 | 0 |
-| Portuguese (pt) | 606 | 16 | 571 | 1982 | 0 |
-| Russian (ru) | 606 | 16 | 571 | 1982 | 0 |
-| Tamil (ta) | 606 | 16 | 571 | 1982 | 0 |
-| Telugu (te) | 606 | 16 | 571 | 1982 | 0 |
-| Thai (th) | 606 | 16 | 571 | 1982 | 0 |
-| Turkish (tr) | 606 | 16 | 571 | 1982 | 0 |
-| Urdu (ur) | 606 | 16 | 571 | 1982 | 0 |
-| Vietnamese (vi) | 606 | 16 | 571 | 1982 | 0 |
-| Chinese (zh) | 606 | 16 | 571 | 1982 | 0 |
+| Arabic (ar) | 620 | 16 | 571 | 1968 | 0 |
+| Bengali (bn) | 620 | 16 | 571 | 1968 | 0 |
+| Spanish (es) | 620 | 16 | 571 | 1968 | 0 |
+| Persian (fa) | 620 | 16 | 571 | 1968 | 0 |
+| French (fr) | 620 | 16 | 571 | 1968 | 0 |
+| Hindi (hi) | 620 | 16 | 571 | 1968 | 0 |
+| Indonesian (id) | 620 | 16 | 571 | 1968 | 0 |
+| Japanese (ja) | 620 | 16 | 571 | 1968 | 0 |
+| Korean (ko) | 620 | 16 | 571 | 1968 | 0 |
+| Marathi (mr) | 620 | 16 | 571 | 1968 | 0 |
+| Portuguese (pt) | 620 | 16 | 571 | 1968 | 0 |
+| Russian (ru) | 620 | 16 | 571 | 1968 | 0 |
+| Tamil (ta) | 620 | 16 | 571 | 1968 | 0 |
+| Telugu (te) | 620 | 16 | 571 | 1968 | 0 |
+| Thai (th) | 620 | 16 | 571 | 1968 | 0 |
+| Turkish (tr) | 620 | 16 | 571 | 1968 | 0 |
+| Urdu (ur) | 620 | 16 | 571 | 1968 | 0 |
+| Vietnamese (vi) | 620 | 16 | 571 | 1968 | 0 |
+| Chinese (zh) | 620 | 16 | 571 | 1968 | 0 |
 
 ## Published translations and review
 
@@ -168,7 +168,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [CHAPTER SEVEN: INDEPENDENT BODIES](../../core_07.000_independent_bodies.md) | partial · pin changed · 1 unmatched headings | 437/1159 | [coverage](2026-12-25/ch07_independent_bodies/coverage.json) |
 | [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | partial | 38/494 | [coverage](2026-12-27/ch07a_electoral_office/coverage.json) |
 | [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | untracked | 0/1045 | — |
-| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/1387 | — |
+| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | partial | 266/1387 | [coverage](2026-12-27/ch07c_public_stewardship_office/coverage.json) |
 | [SUBCORE 7-D: PUBLIC INFORMATION OFFICE](../../subcore_07.040_public_information_office.md) | untracked | 0/380 | — |
 | [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | untracked | 0/627 | — |
 | [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 475/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |

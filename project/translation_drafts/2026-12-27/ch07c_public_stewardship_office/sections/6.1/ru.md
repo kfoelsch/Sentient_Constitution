@@ -1,0 +1,11 @@
+<!-- locale: ru -->
+<!-- source-file-sha256: 5cd72cc5ad58fb28fb01fd984fec9c67d56216833b1a24f6755b61f674b5f584 -->
+<!-- canonical-section-sha256: a2e526951f119a78c7423c49321c56fc0f577dbd36d98858d8255cd7841ab581 -->
+<!-- source-title: 6.1 Stewardship Guidance -->
+<!-- source-anchor: #61-stewardship-guidance -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="61-stewardship-guidance"></a>
+#### 6.1 Рекомендации по опеке
+
+Вместе с каждым Годовым отчетом об опеке ведомство публикует или обновляет рекомендации: наиболее важные, по его оценке, долгосрочные приоритеты и варианты их достижения. Рекомендации никого не обязывают.
