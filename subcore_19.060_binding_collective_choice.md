@@ -212,7 +212,9 @@ Binding collective choice is read with the related rules held elsewhere in the s
 
 Within [Chapter Nineteen §6 Voting and Binding Collective Choice Protocols](core_19.000_governance.md#6-voting-and-binding-collective-choice-protocols), voting rules are read with these sources:
 
-- **Voting requirements:** [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) and [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) state voting requirements together with **Chapter Four**, **Article X-B** (*Governance Participation and Voting Entitlement*).
+- **Voting requirements:** voting requirements are stated together by:
+  - [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) and [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality); and
+  - **Chapter Four** (*Foundational Rights*), **Article X-B** (*Governance Participation and Voting Entitlement*).
 - **Technical implementation:** adopted governance, systems, and institutional implementation text provides applicable rules where **technical** implementation of voting touches classified systems, data handling, steward obligations, or designated institutional procedure.
 
 <a id="62-other-chapters"></a>

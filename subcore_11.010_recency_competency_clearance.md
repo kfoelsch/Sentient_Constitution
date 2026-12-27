@@ -50,7 +50,7 @@ Subcore 11-A is the constitutional owner of the **detail of contribution consequ
 
 *In plain terms: if each adopter set its own decay rate or its own bar rules, good work would count for more in one place than another, and gatekeepers would pick the rules that suit them.*
 
-How fast contribution fades and how a bar is set decide who can reach a role. An adopter free to choose a faster decay, to demand formal credentials that informal workers cannot get, or to bundle clearances together could shut sentients out while keeping Chapter Eleven's words. One formula and one set of bar rules, shared by every adopter, mean a sentient's verified work counts the same everywhere, and anyone can see when a bar has become an exclusionary gate.
+How fast contribution fades and how a bar is set decide who can reach a role. An adopter free to choose a faster decay, to demand formal credentials that informal workers cannot get, or to bundle clearances together could shut sentients out while keeping the words of Chapter Eleven (*Contribution Consequences*). One formula and one set of bar rules, shared by every adopter, mean a sentient's verified work counts the same everywhere, and anyone can see when a bar has become an exclusionary gate.
 
 **Grounded in:**
 
@@ -231,7 +231,7 @@ The integration record must also identify access and review paths, and trust-sen
 **Material capacity change.** Clearance may also be reassessed when verified facts show a material change in the capacity the gated pathway actually requires — for example loss of motion or language after a stroke, or a mental-health condition that impairs judgment needed for that role. Reassessment must:
 
 - target the role-relevant capacity at stake as it is now, not disability or health status as such, under [Chapter Two §3.1.5 Present Capability and Proactive Help](core_02.000_values_principles.md#315-present-capability-and-proactive-help);
-- remain necessary, proportionate, open to review, and consistent with accessibility and anti-discrimination floors under Chapters Three and Four; and
+- remain necessary, proportionate, open to review, and consistent with accessibility and anti-discrimination floors under Chapters Three (*Foundational Definitions*) and Four (*Foundational Rights*); and
 - consider accommodation, support, or a narrower gated pathway before withdrawing clearance, where those options would preserve safe readiness.
 
 <a id="44-what-the-clearance-record-must-say"></a>

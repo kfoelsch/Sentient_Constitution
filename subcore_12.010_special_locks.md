@@ -579,7 +579,9 @@ Later-born dependents, non-separation limits, and the body-and-mind limit govern
 
 - **Limits on the lock:**
   - **A sentient born or derived later:** where a child is born to the subject, or a sentient is derived from the subject, while the lock stands, the lock applies to care authority over that sentient from the start.
-  - **Separation:** where the lock separates a protected care relationship, **Article VIII-G** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply, and the Chapter Three definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard) governs for the dependent.
+  - **Separation:** where the lock separates a protected care relationship:
+    - **Article VIII-G** (*Non-Separation*) and [Chapter Twelve §4.1.5 Separation Limits](core_12.000_violation_consequences.md#415-separation-limits) apply; and
+    - the Chapter Three (*Foundational Definitions*) definition of [*Best-Interest Standard*](definitions/development_family_care.md#defp31-best-interest-standard) governs for the dependent.
   - **Body-and-mind limit:** the [body-and-mind limit](core_12.000_violation_consequences.md#body-and-mind-limit) in Chapter Twelve §4.4.7 Capacity Locks applies to this lock.
 - **Risk and protected interests:**
   - **Risk:** renewed harm to the same sentient or to another developing or dependent sentient.

@@ -70,7 +70,7 @@ Labels tell you which book and which shelf. Constitutional dictionary entries (*
 
 | If you are trying to… | Open |
 |------------------------|---------|
-| Look up what a constitutional word means | **Chapter Three** (with Subcores 3-A to 3-C for O/M/A/C mechanics). Binding home: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) |
+| Look up what a constitutional word means | **Chapter Three** (*Foundational Definitions*) (with Subcores 3-A to 3-C for O/M/A/C mechanics). Binding home: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) |
 | Look up a shared cross-layer how-to term | **oDef** / [CJS-3.105](cjs_03.105_cross_implementation_operational_terms.md). Binding homes: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-1-section-identifiers-and-article-references) and [CJS-0.110 §3 shared implementation-corpus preamble contract](cjs_00.110_scope_purpose_boundary_interface.md#cjs-0110-3-shared-implementation-corpus-preamble-contract) |
 | Learn how to read an **oDef** entry | [CJS-3.140 §13](cjs_03.140_odef_parse_mechanics.md#cjs-3140-13-operational-structure-and-subsection-local-terminology) and [CJS-3.140 §14](cjs_03.140_odef_parse_mechanics.md#cjs-3140-14-operational-clusters) |
 | Find which file owns a topic | [non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md); maintainer table [CJS-0.105 §1 Cross-File Routing](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) (*Cross-File Routing*) |

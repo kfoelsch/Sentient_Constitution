@@ -658,7 +658,7 @@ Once open, the challenge path remains available for as long as the system has st
 
 *In plain terms: a System Certification Record has to say where to push back. There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalation. Where waiting would do harm, a challenger can go straight to a forum.*
 
-A System Certification Record must name the four challenge paths below, so anyone affected knows where to take a dispute. The paths apply Chapter Fifteen's [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) to System Certification Records. They are routes into the forums, not a new forum, and Chapter Fifteen (*Standards, Routing, and Forum Cases*) still decides which forum has authority. The order they run in is in [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain).
+A System Certification Record must name the four challenge paths below, so anyone affected knows where to take a dispute. The paths apply the [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) of Chapter Fifteen (*Standards, Routing, and Forum Cases*) to System Certification Records. They are routes into the forums, not a new forum, and Chapter Fifteen (*Standards, Routing, and Forum Cases*) still decides which forum has authority. The order they run in is in [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain).
 
 - **Published record challenge path** — the ordinary first step for an ordinary dispute about the System Certification Record. The System Certification Record names the contest seat ([Subcore 8-D §3.1.1 Four Seats in a Certification](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#311-four-seats-in-a-certification)):
   - who receives the challenge;
@@ -704,7 +704,7 @@ Direct access to a forum path remains available when delay would materially enda
 
 <br>
 
-*In plain terms: certification can inform standing, but it does not decide standing. A System Certification Record may provide verified facts to Chapter Ten (Standing Assessment) only through its input gate. Chapter Ten (Standing Assessment) governs Standing Records and measurement; Chapters Eleven through Thirteen govern consequences and final effects.*
+*In plain terms: certification can inform standing, but it does not decide standing. A System Certification Record may provide verified facts to Chapter Ten (Standing Assessment) only through its input gate. Chapter Ten (Standing Assessment) governs Standing Records and measurement; Chapters Eleven (Contribution Consequences) through Thirteen (Final Effect, Restoration, and Enforcement) govern consequences and final effects.*
 
 This section is sub-phase **VIb** of Phase VI (Operate), after [§4 Recertification and Reopening](#4-recertification-and-reopening) and [§5 Challenging a Certification](#5-challenging-a-certification) (**VIa**). It is the standing bridge.
 

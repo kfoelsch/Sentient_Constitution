@@ -1315,10 +1315,6 @@
       "snippet": "ungrouped | 6.5 Open Decisions | - **Calendar:** where it decides on a regular cycle, it publishes the calendar of decisions in advan"
     },
     {
-      "key": "core_07.000_independent_bodies.md::61c85e16e5cf",
-      "snippet": "ungrouped | 7.2 The Forum Families | - a case goes to the family whose primary stake it is, and no party can choose a friendlier forum;"
-    },
-    {
       "key": "core_07.000_independent_bodies.md::665c0c4527bc",
       "snippet": "overlong | 5.4 Staffing a Surge | - **Surge experience counts:** time served in a temporary promotion, and the competence shown in it,"
     },
@@ -1329,10 +1325,6 @@
     {
       "key": "core_07.000_independent_bodies.md::74ad565e601e",
       "snippet": "ungrouped | 3.7 Forum Families | - **Rulings are reviewed on appeal:** a ruling in a forum case is reviewed through appeal and second"
-    },
-    {
-      "key": "core_07.000_independent_bodies.md::87a3a71d323b",
-      "snippet": "overlong | 7.2 The Forum Families | - **The forum families:** the six forum families of [Chapter Sixteen §3 Forum Family Definitions](co"
     },
     {
       "key": "core_07.000_independent_bodies.md::8b926937ee3c",
@@ -2099,10 +2091,6 @@
       "snippet": "overlong-prose | Forums Identifier and Article-Reference Rules | Apply **CJS-0.110 §1** (*Section Identifiers and Article References*) as the shared implementat"
     },
     {
-      "key": "corpus_forum/cf_00.410_scope_authority_boundary_rules.md::9a2b392ed85a",
-      "snippet": "ungrouped | CF-0.410 §3 Scope and Authority Boundaries | - which forum family decides which primary question, and why — that remains in Chapter Fifteen;"
-    },
-    {
       "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::53ad5db8c6b6",
       "snippet": "ungrouped | CF-15.405 §4 Family-to-Forum-Structure Translation Map | - which forum, bench, panel, or set of adjudicative bodies performs the work of each consti"
     },
@@ -2177,10 +2165,6 @@
     {
       "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::cc75e8424087",
       "snippet": "ungrouped | CF-15.410 §16 Independent Representative Appointment | - is a sentient or body with no material dependence on, ownership interest in, or employment "
-    },
-    {
-      "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::d1cdc88386c4",
-      "snippet": "ungrouped | CF-15.410 §3 Lawful Panel Definitions | - `adjudicator` has the Chapter Three meaning. In this section, an adjudicator becomes a `panel memb"
     },
     {
       "key": "corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::f05c66ce31e9",
@@ -2297,10 +2281,6 @@
     {
       "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::e0c0000873a1",
       "snippet": "ungrouped | CF-15.425 §5.8 Family-Level Capture Activation | - repeated inability to form independent panels across a material class of cases;"
-    },
-    {
-      "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::eba3332caa2c",
-      "snippet": "overlong-prose | CF-15.425 §5 Anti-Self-Judging Activation, Capture-Sensitive Routing, Contest-Integrity Interfaces, and Family-Level Capture | **Purpose.** Pro"
     },
     {
       "key": "corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md::ecc8f457d0d5",
@@ -2607,10 +2587,6 @@
       "snippet": "ungrouped | CI-4.240 §3: Institutional Interfaces and Local Duties | - **application-record custody** — the official file showing how **Article VII-E** (*Adult "
     },
     {
-      "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::12df78637ca4",
-      "snippet": "inline-list | CI-4.240 §3: Institutional Interfaces and Local Duties | - [**Article VII-E**](../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-comm"
-    },
-    {
       "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::6226fb5b5a37",
       "snippet": "inline-list | CI-4.240 §1: Purpose, Role, and Scope | - **Read with** — **CI-15.205** (*Procedure integrity, contestability, and secondary review*) for lo"
     },
@@ -2657,10 +2633,6 @@
     {
       "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::01f0e0fe4dad",
       "snippet": "inline-list | CI-4.255 §3: Institutional Interfaces and Local Duties | - **continuity and succession routing** — who preserves governance records, handoff autho"
-    },
-    {
-      "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::1749a0f3dc53",
-      "snippet": "inline-list | CI-4.255 §3: Institutional Interfaces and Local Duties | - Chapter Three [*Collective Organization*](../definitions/collective_choice_and_associat"
     },
     {
       "key": "corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md::19251fffab7f",
@@ -4209,10 +4181,6 @@
     {
       "key": "definitions/force_and_coercion.md::649a7dab9a93",
       "snippet": "ungrouped | Def.A4.4 Irreversible Deprivation Measure | - re-introduction framings that route the prohibited measure through:"
-    },
-    {
-      "key": "definitions/force_and_coercion.md::74f544432fcc",
-      "snippet": "ungrouped | Def.A4.4 Irreversible Deprivation Measure | - Subcore 10-D impact slots or Chapter Fourteen designation (\"final slot 8 / slot 9\" predicates);"
     },
     {
       "key": "definitions/force_and_coercion.md::7db0ab731410",
@@ -5973,10 +5941,6 @@
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::d258d8a87738",
       "snippet": "overlong | 9.3 Deciding and Ordering It | 10. sets a **bar on return:** the order carries a Dissolution Reformation Lock under [Chapter Twelve"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::df3ead3e3aff",
-      "snippet": "overlong-prose | 3. Opening a Consequence Matter | The lead Integrity Forum opens a consequence matter against a Chartered Party, or against a Class P "
     },
     {
       "key": "subcore_12.030_consequence_orders_dissolution.md::e0b161661128",

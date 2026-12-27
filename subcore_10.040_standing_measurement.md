@@ -13,7 +13,7 @@
   - Upstream:
     - [Subcore 10-B §3](subcore_10.020_standing_assessment.md#3-the-three-questions) (*three-question frame*);
     - [Subcore 10-B §4](subcore_10.020_standing_assessment.md#4-question-1--what-happened) through [Subcore 10-B §8 Question 1 — verified facts, Standing Records, custody, and handling](subcore_10.020_standing_assessment.md#8-handling-a-standing-record);
-    - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (1.000 §8) (*Chapters Eight through Fifteen chain*).
+    - [Chapter One §8 Key Practical Process Pipelines](core_01.000_constitutional_map.md#8-key-practical-process-pipelines) (1.000 §8) (*Chapters Eight (*System Alignment, Certification, and Evaluation*) through Fifteen (*Standards, Routing, and Forum Cases*) chain*).
   - Subsections in this file:
     - **Measurement rules:**
       - [§3](#3-question-2--how-good-or-bad-was-it) (*Question 2 — LEQU baseline, status bridge, limits, and scope*);
@@ -269,7 +269,7 @@ Reminder: none of this cancels out an open violation record. The no-offset rule 
 
 | **What to look at** | **What it does** | **Where they are set out** |
 | --- | --- | --- |
-| **How big it is overall (LEQU)** | The main measure, and the one that controls the slot. For a contribution, it is the total verified good that was done, counted in LEQU. For a violation, it is the total verified constitutional loss. Chapter Fourteen's misconduct designation is decided separately. | [§8 Unified proportional LEQU scale](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
+| **How big it is overall (LEQU)** | The main measure, and the one that controls the slot. For a contribution, it is the total verified good that was done, counted in LEQU. For a violation, it is the total verified constitutional loss. The anti-constitutional misconduct designation under Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) is decided separately. | [§8 Unified proportional LEQU scale](#8-unified-proportional-lequ-scale--contribution-and-violation-axes) |
 | **Who it reaches (how many, how deeply, how vulnerable)** | Adjusts the LEQU estimate and how much the benefit or harm matters (its materiality). | [§6.2 Shared Impact-Scaling Rules](#62-shared-impact-scaling-rules); [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) |
 | **How long it lasts (duration; durability of a benefit, irreversibility of a harm)** | Adjusts the LEQU estimate. For a contribution, lasting stewardship, benefit across generations, or lasting repair of an institution point toward the top slots. For a violation, lasting trauma, loss that cannot be undone, and lasting damage to sentients' ability to act for themselves raise the estimate of the total loss. | [§6.2 Shared Impact-Scaling Rules](#62-shared-impact-scaling-rules) |
 | **How far it reaches (across places or institutions)** | Adjusts the LEQU estimate. For a contribution, for example benefit across communities or institutions, or at the scale of a civilization. For a violation, harm that spreads across communities or institutions, or across a civilization, may raise the estimate of the total loss. | [§6.2 Shared Impact-Scaling Rules](#62-shared-impact-scaling-rules) |

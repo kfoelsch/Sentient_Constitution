@@ -139,7 +139,10 @@ Eligibility may not turn on age, openly or in disguise:
 
 - **No age bar:** **calendar age or life stage alone** must not disqualify eligibility.
 - **Residence is not an age rule:** the residence period in [§6 Joining the Electorate](#6-joining-the-electorate) is not an age rule: it applies to every sentient alike.
-- **Competency requirements:** competency, capacity, or role-fitness requirements must satisfy **Chapter Three, including its subcore** ([**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness), [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality), and [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity)) and must not operate as **disguised age discrimination**.
+- **Competency requirements:** competency, capacity, or role-fitness requirements must not operate as **disguised age discrimination**, and must satisfy **Chapter Three (*Foundational Definitions*), including its subcore**:
+  - [**Substantive Fairness**](definitions/community_and_fairness.md#defp-s35-substantive-fairness);
+  - [**Proportionality**](definitions/harm_and_proportionality.md#defa-i7-proportionality); and
+  - [**Necessity**](definitions/harm_and_proportionality.md#defa-i6-necessity).
 - **Suspension and restoration:** suspension and restoration of this participation **track attachment and lifting of the applicable standing lock** under the same constitutional and incorporated criteria.
 
 <a id="6-joining-the-electorate"></a>

@@ -50,7 +50,7 @@ Subcore 13-A is the constitutional owner of two sets of detail that [Chapter Thi
 
 *In plain terms: if adopters wrote their own rules for sharing answers across borders or for funding remedy, a Standing Record could leak through a friendly neighbor, and punishments could be funded while repair starves.*
 
-Two adopters that trust each other are tempted to share more than they should, and an adopter short of money is tempted to fund locks before remedies. Either shift would empty Chapter Thirteen's guarantees while keeping its words. Fixed levels of trust with a lock floor that never widens, and a parity minimum that ties remedy funding to lock funding, mean a sentient's Standing Record stays where it belongs and a verified harm is actually repaired, whichever adopter holds the case.
+Two adopters that trust each other are tempted to share more than they should, and an adopter short of money is tempted to fund locks before remedies. Either shift would empty the guarantees of Chapter Thirteen (*Final Effect, Restoration, and Enforcement*) while keeping its words. Fixed levels of trust with a lock floor that never widens, and a parity minimum that ties remedy funding to lock funding, mean a sentient's Standing Record stays where it belongs and a verified harm is actually repaired, whichever adopter holds the case.
 
 **Grounded in:**
 
