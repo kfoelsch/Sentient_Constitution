@@ -1757,13 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2685:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2685_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2685_ARCHIVED_2026-12-27.md) (base commit `6ba158c8db`). Entries retain their original wording.
-
-**Two thousand six hundred and eighty-sixth move (Tier 2 citation baselines cleared: cite_title_in_link and subcore_cite_title, custodian, asked in session, 2026-12-26, no change of meaning).** Cleared two major shrink-only citation baselines across the corpus and resolved all touched-line ripple findings:
-  - **`cite_title_in_link` (299 → 0):** ran `tools/cite_title_in_link_audit.py --fix` across 77 files to move trailing glosses into link text and place cites ahead of descriptions (`CITE-TITLE-IN-LINK-01` / `CITE-FIRST-01`).
-  - **`subcore_cite_title` (347 → 0):** added canonical subcore H1 titles to 360 bare `[Subcore N-X](…)` links across 85 files (`SUBCORE-CITE-02`).
-  - **Touched-line ripple cleanup and bonus shrinkage:** resolved touched-line findings in `article-cite-gloss-audit` (1), `corpus-ref-name-audit` (1), `article-list-order-audit` (2), `ch10-duplication-audit` (2), `chapter-cite-name-audit` (**2563 → 2536**), `reference-density-audit` (**493 → 472**), `structure-density-audit` (**1738 → 1723**), and `section-split-audit` (split `core_21.000` §9 into §§9.1–9.2 and `subcore_07.160` §7 into §§7.1–7.2).
-  - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+**Historical moves 2626–2686:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2686_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2686_ARCHIVED_2026-12-27.md) (base commit `360721e8ac`). Entries retain their original wording.
 
 **Two thousand six hundred and eighty-seventh move (Draft Subcore 18-C, 18-D administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1862,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and thirty-fourth move (Custodian sign-off for Subcore 4-G, custodian decision, 2026-12-27, sign-off only).** The custodian signed off on [Subcore 4-G Adoption Transition Architecture and Operational Pushes](subcore_04.070_adoption_transition_architecture.md#subcore-4-g-adoption-transition-architecture-and-operational-pushes), covering the whole file as of move 2732. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01 and in the subcore consistency tracker. No rule changed. Committed.
 
 **Two thousand seven hundred and thirty-fifth move (Extend Subcore 7-F translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 2.1, 6.1, 7, 7.1, 9, 9.1 and 9.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
+
+**Two thousand seven hundred and thirty-sixth move (Extend Subcore 7-F translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of the subcore introduction and selected passages of §1 in all 19 languages. Updated coverage hashes and the translation tracker. Section 1 remains partial. Other headings remain pending. Committed.
 
 **Next file:** [README.md](README.md)
