@@ -1,0 +1,11 @@
+<!-- locale: hi -->
+<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
+<!-- canonical-section-sha256: f88ce48561f64d948ac45f56e8a6a0329e16feb228e9b0f69a2cc89f93133750 -->
+<!-- source-title: 3.1 Whether to Act -->
+<!-- source-anchor: #31-whether-to-act -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="31-whether-to-act"></a>
+#### 3.1 कार्रवाई करनी है या नहीं
+
+प्रवर्तन अभिलेख, नामित निकाय और किसी कम हस्तक्षेप वाली कार्रवाई के कारगर न होने का कारण दर्ज किए बिना कोई कदम नहीं उठाया जाता।
