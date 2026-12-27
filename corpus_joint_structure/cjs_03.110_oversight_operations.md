@@ -764,7 +764,11 @@ Structured review and incentive-integrity minimum
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in structured review and incentive-integrity minimum.
 <a id="structured-review-and-incentive-integrity-minimum-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** review records distinguish verified criticism, unresolved concern, requested clarification, value judgment, and reliance consequence; that signed, pseudonymous, confidential, or specialist review modes remain auditable where used; that bundled prestige, revenue, ranking, curation, or funding structures do not control access, correction, or reliance without independent audit; and that incentives for hiring, promotion, grantmaking, procurement, ranking, adoption, or standing do not primarily reward opaque prestige proxies, selective-publication bias, hype inflation, citation cartels, suppression of competing results, or concealment of correction history
+  - **Primary measure:**
+    - review records distinguish verified criticism, unresolved concern, requested clarification, value judgment, and reliance consequence;
+    - signed, pseudonymous, confidential, or specialist review modes remain auditable where used;
+    - bundled prestige, revenue, ranking, curation, or funding structures do not control access, correction, or reliance without independent audit; and
+    - incentives for hiring, promotion, grantmaking, procurement, ranking, adoption, or standing do not primarily reward opaque prestige proxies, selective-publication bias, hype inflation, citation cartels, suppression of competing results, or concealment of correction history.
 
     **Primary assessment:** Evaluation must verify that review records distinguish verified criticism, unresolved concern, requested clarification, value judgment, and reliance consequence; that signed, pseudonymous, confidential, or specialist review modes remain auditable where used; that bundled prestige, revenue, ranking, curation, or funding structures do not control access, correction, or reliance without independent audit; and that incentives for hiring, promotion, grantmaking, procurement, ranking, adoption, or standing do not primarily reward opaque prestige proxies, selective-publication bias, hype inflation, citation cartels, suppression of competing results, or concealment of correction history.
 <a id="structured-review-and-incentive-integrity-minimum-c"></a>

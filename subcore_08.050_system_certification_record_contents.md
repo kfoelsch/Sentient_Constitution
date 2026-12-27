@@ -227,7 +227,9 @@ The System Certification Record must state any disclosure limits and certificati
 The System Certification Record must identify, at minimum:
 
 - **Technical evidence and assurance:** the technical standards, tests, measurements, uncertainty, safety margins, failure modes, security-test results, and evidence basis materially relied on, together with:
-  - the regression-testing results for each recertification, as CS-4.345 (*System lifecycle*) requires: regression scope; standard and custom test suites run; results; known failures; remediations; and accepted residual risk with justification; and
+  - the regression-testing results for each recertification, as CS-4.345 (*System lifecycle*) requires:
+    - **Scope and execution:** regression scope, standard and custom test suites run, and results;
+    - **Failures and residual risk:** known failures, remediations, and accepted residual risk with justification; and
   - the certification-and-review evidence package for the certification cycle, as CS-4.345 (*System lifecycle*) *Forum certification and lifecycle review* requires, covering:
     - **Scope and testing:**
       - scope;

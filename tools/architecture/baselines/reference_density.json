@@ -431,10 +431,6 @@
       "snippet": "- **CI-4.215 §2** — when high-impact scope requires continuity drills and crisis-readiness under [CS-4.345 §8](../corpus_systems/cs_04.345_design_testing_verifi"
     },
     {
-      "key": "corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md::3c57efc487ed",
-      "snippet": "- [**Article VI-D**](../core_04.010_rights_part_b.md#article-vi-d-accessibility) (*Accessibility*); [**Article XIV**](../core_04.020_rights_part_c.md#article-xi"
-    },
-    {
       "key": "corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md::c4da28647258",
       "snippet": "- **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*) / **CI-4.205 §3** (*Digital Self-Service Pathway Integrity*); **CI"
     },
@@ -451,16 +447,8 @@
       "snippet": "- **reproductive-labor and care-work labor routes** — who connects paid care workers, family carers, and platform or agency intermediaries to fair-compensation,"
     },
     {
-      "key": "corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md::2c0d4ee537cb",
-      "snippet": "- [**Article VII-D**](../core_04.010_rights_part_b.md#article-vii-d-voluntary-discontinuation-of-ones-own-existence) (*Voluntary Discontinuation of One's Own Ex"
-    },
-    {
       "key": "corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md::63e841abec75",
       "snippet": "- **Hard limits** — voluntary discontinuation under **Article VII-D** (*Voluntary Discontinuation of One's Own Existence*) is distinct from irreversible, involu"
-    },
-    {
-      "key": "corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md::422a2ef624c0",
-      "snippet": "- [**Article I-D**](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Ca"
     },
     {
       "key": "corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md::8b90dd3edeff",
@@ -691,10 +679,6 @@
       "snippet": "This file is the joint-structure implementation home for **CJS-3.105 §0** (*Cross-Band: Role-Definition Preface and Standing Competency Bar and Clearance Interf"
     },
     {
-      "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::998995ba0ebf",
-      "snippet": "It does not replace the role rules in [Chapter Nineteen §7 Authorized Roles, Competency Development, and Contribution](../core_19.000_governance.md#7-authorized"
-    },
-    {
       "key": "corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md::e1e93755c78e",
       "snippet": "[CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.13"
     },
@@ -745,10 +729,6 @@
     {
       "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::55ce60016cdb",
       "snippet": "- **Rules applied:** This example does not create a Flooding Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-speci"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_14.105_application_vignettes.md::7682c7ad641a",
-      "snippet": "Had this tenant applied for the school-shuttle driving shift they considered in the summer, they would have met a **published competency bar** for that trust-se"
     },
     {
       "key": "corpus_joint_structure/cjs_23.105_drafting_contracts.md::2ef0dfa63661",
@@ -1541,10 +1521,6 @@
     {
       "key": "subcore_10.020_standing_assessment.md::46c98ee48a81",
       "snippet": "This subsection implements, and must not narrow, [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrit"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::8743d7eb6e47",
-      "snippet": "This section adds what is specific to Standing Records: who is excluded from a Standing Record ([§7.4 No Self-Custody](#74-no-self-custody)); how that exclusion"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::89e5dfc12946",

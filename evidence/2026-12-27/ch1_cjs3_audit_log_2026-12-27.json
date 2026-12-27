@@ -843,7 +843,7 @@
       "title": "Oversight: Independent Verification and Claim-Integrity Terms",
       "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
       "start_line": 617,
-      "end_line": 775,
+      "end_line": 779,
       "read_with": [],
       "direct_ch1_refs": [
         "14.2",
@@ -953,8 +953,8 @@
       "cluster_id": "CJS-3.110 \u00a76",
       "title": "Oversight: Integrity Assurance and Resilience Operations",
       "file": "corpus_joint_structure/cjs_03.110_oversight_operations.md",
-      "start_line": 776,
-      "end_line": 1134,
+      "start_line": 780,
+      "end_line": 1138,
       "read_with": [],
       "direct_ch1_refs": [
         "14.1",
@@ -981,7 +981,7 @@
       "op_rules": [
         {
           "label": "integrity assurance and resilience operations",
-          "line": 821,
+          "line": 825,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -992,7 +992,7 @@
         },
         {
           "label": "Adversarial response and revalidation non-entrenchment",
-          "line": 838,
+          "line": 842,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1003,7 +1003,7 @@
         },
         {
           "label": "Audit reconstruction and access-level continuity",
-          "line": 855,
+          "line": 859,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1014,7 +1014,7 @@
         },
         {
           "label": "Class-scaled contest-monitor independence and mandate",
-          "line": 872,
+          "line": 876,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1025,7 +1025,7 @@
         },
         {
           "label": "Containment, reversibility, and retention lifecycle coherence",
-          "line": 889,
+          "line": 893,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1036,7 +1036,7 @@
         },
         {
           "label": "Contest-integrity pathway chain",
-          "line": 906,
+          "line": 910,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1047,7 +1047,7 @@
         },
         {
           "label": "Control-failure declaration chain",
-          "line": 923,
+          "line": 927,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1058,7 +1058,7 @@
         },
         {
           "label": "Cross-institution coordination and escalation chain",
-          "line": 940,
+          "line": 944,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1069,7 +1069,7 @@
         },
         {
           "label": "External assurance trigger minimum",
-          "line": 957,
+          "line": 961,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1080,7 +1080,7 @@
         },
         {
           "label": "Incident and assurance notification urgency (NU)",
-          "line": 974,
+          "line": 978,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1091,7 +1091,7 @@
         },
         {
           "label": "Independent verification path integrity",
-          "line": 991,
+          "line": 995,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1102,7 +1102,7 @@
         },
         {
           "label": "Influence-contact and lobbying boundaries",
-          "line": 1008,
+          "line": 1012,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1113,7 +1113,7 @@
         },
         {
           "label": "Integrity-trigger routing chain",
-          "line": 1025,
+          "line": 1029,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1124,7 +1124,7 @@
         },
         {
           "label": "Property-custody and incentive-separation control chain",
-          "line": 1042,
+          "line": 1046,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1135,7 +1135,7 @@
         },
         {
           "label": "Selection-funding integrity controls",
-          "line": 1059,
+          "line": 1063,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1146,7 +1146,7 @@
         },
         {
           "label": "Shared anti-capture control stack",
-          "line": 1076,
+          "line": 1080,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1157,7 +1157,7 @@
         },
         {
           "label": "Sortition and civic-lottery integrity controls",
-          "line": 1093,
+          "line": 1097,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1168,7 +1168,7 @@
         },
         {
           "label": "Three-lines assurance model",
-          "line": 1110,
+          "line": 1114,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1659,7 +1659,7 @@
       "title": "Participation: Disclosure Sufficiency and Observability Terms",
       "file": "corpus_joint_structure/cjs_03.120_participation_operations.md",
       "start_line": 732,
-      "end_line": 898,
+      "end_line": 905,
       "read_with": [],
       "direct_ch1_refs": [
         "14",
@@ -1741,7 +1741,7 @@
         },
         {
           "label": "Ratings, rankings, and paid promotion",
-          "line": 861,
+          "line": 868,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
@@ -1752,7 +1752,7 @@
         },
         {
           "label": "Verification and comparative interpretation enablement",
-          "line": 878,
+          "line": 885,
           "has_what_it_is": true,
           "has_how_to_measure": true,
           "has_what_must_hold": true,
