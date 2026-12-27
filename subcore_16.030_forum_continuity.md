@@ -14,7 +14,7 @@
 
 <br>
 
-Subcore 16-C is the constitutional owner of **forum continuity floors**.
+Subcore 16-C is the constitutional owner of the **floors for forum continuity**: what a degraded or emergency forum must preserve, when a continuity mode may start, the limits on reduced panels and fallback, triage, independent review, restoration, and reserve and surge capacity.
 
 ### 1. Purpose, Role, and Scope
 

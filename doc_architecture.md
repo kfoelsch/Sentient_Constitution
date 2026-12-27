@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2695:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2695_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2695_ARCHIVED_2026-12-27.md) (base commit `acd0e5ade4`). Entries retain their original wording.
-
-**Two thousand six hundred and ninety-sixth move (Continue Subcore 18-E administrative drafts, custodian, asked in session, 2026-12-27).** Added partial §2 rationale and citation drafts in all 19 languages. Updated the translation coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2626–2696:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2696_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2696_ARCHIVED_2026-12-27.md) (base commit `b495bb29`). Entries retain their original wording.
 
 **Two thousand six hundred and ninety-seventh move (Subcore 4-G: every numbered push carries its name; new audit rule PUSH-NAMED-01, custodian, asked in session, 2026-12-27, wording and audit).** The territorial and federated adopter items in section 3 are now sub-bullets. Every numbered push in Subcore 4-G now carries its section name in parentheses, each grouped number ("Pushes 1, 3, 4, and 5") names each push separately, and the chart labels use the full names. The new audit `tools/push_named_audit.py` reads the names from the Subcore 4-G headings and has no baseline. No duty changed. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and forty-fourth move (Extend Subcore 7-F statistics drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3.2 and 4.6.3 in all 19 languages. Updated coverage hashes and the translation tracker. Section 1 remains partial and other headings remain pending. Committed.
 
 **Two thousand seven hundred and forty-fifth move (Tier 3 section_split: clear Subcores 7-A, 7-B, and 7-C to 0, 120 → 110, custodian, asked in session, 2026-12-27, layout only).** Split all 10 remaining `SECTION-SPLIT-01` entries across Subcores `7-A`, `7-B`, and `7-C` into numbered `#####` subsections with lead-in prose (`subcore_07.010_electoral_office.md` §11.2 → §§11.2.1–11.2.3; `subcore_07.020_public_policy_office.md` §4.4 → §§4.4.1–4.4.3, §4.5 → §§4.5.1–4.5.3, §4.7 → §§4.7.1–4.7.3; and `subcore_07.030_public_stewardship_office.md` §4.3 → §§4.3.1–4.3.3, §6.3 → §§6.3.1–6.3.3, §7.3 → §§7.3.1–7.3.3, §9.2 → §§9.2.1–9.2.3, §9.4 → §§9.4.1–9.4.4, §10.5 → §§10.5.1–10.5.3), clearing all three offices to **0** in `SECTION-SPLIT-01`. Shrank `tools/architecture/baselines/section_split.json` (120 → 110) and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, `make time-reference-audit`, and `make audit-report` pass (193/193). Committed.
+
+**Two thousand seven hundred and forty-sixth move (Approved ownership statements for Subcores 12-B, 12-C, and 16-A to 16-D, custodian decision, 2026-12-27, ownership wording).** Each file's short ownership statement from move 2684 is replaced with the wording the custodian approved, which names what the file covers. Only the six statements changed. Committed.
 
 **Next file:** [README.md](README.md)
