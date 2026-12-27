@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2746
+# Archived doc_architecture move history: moves 2626–2747
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -252,3 +252,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and forty-fifth move (Tier 3 section_split: clear Subcores 7-A, 7-B, and 7-C to 0, 120 → 110, custodian, asked in session, 2026-12-27, layout only).** Split all 10 remaining `SECTION-SPLIT-01` entries across Subcores `7-A`, `7-B`, and `7-C` into numbered `#####` subsections with lead-in prose (`subcore_07.010_electoral_office.md` §11.2 → §§11.2.1–11.2.3; `subcore_07.020_public_policy_office.md` §4.4 → §§4.4.1–4.4.3, §4.5 → §§4.5.1–4.5.3, §4.7 → §§4.7.1–4.7.3; and `subcore_07.030_public_stewardship_office.md` §4.3 → §§4.3.1–4.3.3, §6.3 → §§6.3.1–6.3.3, §7.3 → §§7.3.1–7.3.3, §9.2 → §§9.2.1–9.2.3, §9.4 → §§9.4.1–9.4.4, §10.5 → §§10.5.1–10.5.3), clearing all three offices to **0** in `SECTION-SPLIT-01`. Shrank `tools/architecture/baselines/section_split.json` (120 → 110) and refreshed AI corpus indexes. `make lexical-vocabulary-audit`, `make corpus-markdown-audit`, `make time-reference-audit`, and `make audit-report` pass (193/193). Committed.
 
 **Two thousand seven hundred and forty-sixth move (Approved ownership statements for Subcores 12-B, 12-C, and 16-A to 16-D, custodian decision, 2026-12-27, ownership wording).** Each file's short ownership statement from move 2684 is replaced with the wording the custodian approved, which names what the file covers. Only the six statements changed. Committed.
+
+**Two thousand seven hundred and forty-seventh move (Draft Subcore 6-A seats and functional separation, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3.1, 3.2, 3.4, 3.5, 4.2 in all 19 languages. Compared these sections with the signed baseline at move 2161; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.

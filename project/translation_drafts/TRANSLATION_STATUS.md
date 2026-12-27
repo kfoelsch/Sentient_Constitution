@@ -4,9 +4,9 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 136 · Complete 0 · Partial 77 · Recheck 5 · No tracked draft 54
-- Current complete draft units: 13908/65113 (21.4%; heading × language); partial 304, stale 11134, invalid 0, missing 39767, other/duplicate 0
-- Files with source or draft reconciliation flags: 59
+- Source files: 136 · Complete 0 · Partial 78 · Recheck 5 · No tracked draft 53
+- Current complete draft units: 14022/65113 (21.5%; heading × language); partial 304, stale 11134, invalid 0, missing 39653, other/duplicate 0
+- Files with source or draft reconciliation flags: 61
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
 
@@ -24,10 +24,10 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 114/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1520 | 0 |
-| 04 · Chapter Four: Foundational Rights | 15 | 0 | 9 | 2 | 4 | 1368/8892 | 8 |
+| 04 · Chapter Four: Foundational Rights | 15 | 0 | 10 | 2 | 3 | 1482/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3363/20178 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3363/20178 | 3 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 570/5206 | 2 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 399/2774 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1045/3458 | 7 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 732 | 16 | 586 | 2093 | 0 |
-| Bengali (bn) | 732 | 16 | 586 | 2093 | 0 |
-| Spanish (es) | 732 | 16 | 586 | 2093 | 0 |
-| Persian (fa) | 732 | 16 | 586 | 2093 | 0 |
-| French (fr) | 732 | 16 | 586 | 2093 | 0 |
-| Hindi (hi) | 732 | 16 | 586 | 2093 | 0 |
-| Indonesian (id) | 732 | 16 | 586 | 2093 | 0 |
-| Japanese (ja) | 732 | 16 | 586 | 2093 | 0 |
-| Korean (ko) | 732 | 16 | 586 | 2093 | 0 |
-| Marathi (mr) | 732 | 16 | 586 | 2093 | 0 |
-| Portuguese (pt) | 732 | 16 | 586 | 2093 | 0 |
-| Russian (ru) | 732 | 16 | 586 | 2093 | 0 |
-| Tamil (ta) | 732 | 16 | 586 | 2093 | 0 |
-| Telugu (te) | 732 | 16 | 586 | 2093 | 0 |
-| Thai (th) | 732 | 16 | 586 | 2093 | 0 |
-| Turkish (tr) | 732 | 16 | 586 | 2093 | 0 |
-| Urdu (ur) | 732 | 16 | 586 | 2093 | 0 |
-| Vietnamese (vi) | 732 | 16 | 586 | 2093 | 0 |
-| Chinese (zh) | 732 | 16 | 586 | 2093 | 0 |
+| Arabic (ar) | 738 | 16 | 586 | 2087 | 0 |
+| Bengali (bn) | 738 | 16 | 586 | 2087 | 0 |
+| Spanish (es) | 738 | 16 | 586 | 2087 | 0 |
+| Persian (fa) | 738 | 16 | 586 | 2087 | 0 |
+| French (fr) | 738 | 16 | 586 | 2087 | 0 |
+| Hindi (hi) | 738 | 16 | 586 | 2087 | 0 |
+| Indonesian (id) | 738 | 16 | 586 | 2087 | 0 |
+| Japanese (ja) | 738 | 16 | 586 | 2087 | 0 |
+| Korean (ko) | 738 | 16 | 586 | 2087 | 0 |
+| Marathi (mr) | 738 | 16 | 586 | 2087 | 0 |
+| Portuguese (pt) | 738 | 16 | 586 | 2087 | 0 |
+| Russian (ru) | 738 | 16 | 586 | 2087 | 0 |
+| Tamil (ta) | 738 | 16 | 586 | 2087 | 0 |
+| Telugu (te) | 738 | 16 | 586 | 2087 | 0 |
+| Thai (th) | 738 | 16 | 586 | 2087 | 0 |
+| Turkish (tr) | 738 | 16 | 586 | 2087 | 0 |
+| Urdu (ur) | 738 | 16 | 586 | 2087 | 0 |
+| Vietnamese (vi) | 738 | 16 | 586 | 2087 | 0 |
+| Chinese (zh) | 738 | 16 | 586 | 2087 | 0 |
 
 ## Published translations and review
 
@@ -138,7 +138,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-B: DATA GOVERNANCE, TYPE O BASELINE, AND SENTIENT CONTROL](../../subcore_04.020_data_governance_and_control.md) | partial | 38/570 | [coverage](2026-12-27/ch04b_data_governance_and_control/coverage.json) |
 | [SUBCORE 4-C: OPEN AND AUDIT-ACCESSIBLE DATA TYPES (E, G, O)](../../subcore_04.030_data_types_open_and_audit.md) | partial | 38/171 | [coverage](2026-12-27/ch04c_data_types_open_and_audit/coverage.json) |
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | partial | 76/342 | [coverage](2026-12-27/ch04d_data_types_restricted_and_non_accessible/coverage.json) |
-| [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | untracked | 0/779 | — |
+| [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | partial | 114/779 | [coverage](2026-12-27/ch04e_data_types_creative_works_and_grants/coverage.json) |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
 | [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | partial · pin changed | 1026/1064 | [coverage](2026-12-27/ch04g_adoption_transition_architecture/coverage.json) |
 | [SUBCORE 4-H: SECURING ESSENTIALS](../../subcore_04.080_securing_essentials.md) | untracked | 0/323 | — |
@@ -182,8 +182,8 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-M: PUBLIC BACKUP OFFICE](../../subcore_07.130_public_backup_office.md) | untracked | 0/456 | — |
 | [SUBCORE 7-N: PUBLIC COMPENSATION OFFICE](../../subcore_07.140_public_compensation_office.md) | partial | 19/304 | [coverage](2026-12-27/ch07n_public_compensation_office/coverage.json) |
 | [SUBCORE 7-O: PUBLIC CONSULAR AND TREATY OFFICE](../../subcore_07.150_public_consular_and_treaty_office.md) | untracked | 0/266 | — |
-| [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | partial | 19/361 | [coverage](2026-12-27/ch07p_public_infrastructure_office/coverage.json) |
-| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial | 19/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
+| [SUBCORE 7-P: PUBLIC INFRASTRUCTURE OFFICE](../../subcore_07.160_public_infrastructure_office.md) | partial · pin changed | 19/361 | [coverage](2026-12-27/ch07p_public_infrastructure_office/coverage.json) |
+| [SUBCORE 7-Q: PUBLIC ECOLOGY OFFICE](../../subcore_07.170_public_ecology_office.md) | partial · pin changed | 19/361 | [coverage](2026-12-27/ch07q_public_ecology_office/coverage.json) |
 | [SUBCORE 7-R: PUBLIC CONTRACTING OFFICE](../../subcore_07.180_public_contracting_office.md) | untracked | 0/285 | — |
 | [SUBCORE 7-S: PUBLIC STANDARDS OFFICE](../../subcore_07.190_public_standards_office.md) | untracked | 0/399 | — |
 | [SUBCORE 7-T: PUBLIC ROOT-CAUSE EVALUATION OFFICE](../../subcore_07.200_public_root_cause_evaluation_office.md) | untracked | 0/380 | — |

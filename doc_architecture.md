@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2746:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2746_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2746_ARCHIVED_2026-12-27.md) (base commit `2555c25a1`). Entries retain their original wording.
-
-**Two thousand seven hundred and forty-seventh move (Draft Subcore 6-A seats and functional separation, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3.1, 3.2, 3.4, 3.5, 4.2 in all 19 languages. Compared these sections with the signed baseline at move 2161; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2747:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2747_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2747_ARCHIVED_2026-12-27.md) (base commit `8e27e1a0e6`). Entries retain their original wording.
 
 **Two thousand seven hundred and forty-eighth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 5.2 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and ninety-fifth move (Draft Subcore 4-D restricted and non-accessible data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5, 5.1 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and ninety-sixth move (Let project pace follow the cycle gauge, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §6.1 adds the pace of started projects as a second lever beside new starts: faster when the gauge is low and slower when it is high, only where viable, under terms set in the contract, and never stopped. Aligned Subcores 7-P §5.2 and 7-Q §5.2, which had limited the throttle to new starts. Committed.
+
+**Two thousand seven hundred and ninety-seventh move (Draft Subcore 4-E creative works and commercial grants, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5.3, 5.4, 8.4, 8.6 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
