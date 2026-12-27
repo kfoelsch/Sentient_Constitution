@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2739:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2739_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2739_ARCHIVED_2026-12-27.md) (base commit `89786b322d`). Entries retain their original wording.
-
-**Two thousand seven hundred and fortieth move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7, 7.1, 7.2, 7.3, 7.4, 7.5, 8, 8.1, 8.2, 8.3, 9, 9.1, 9.2, 9.3, 10, 10.1, 10.2, 10.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
+**Historical moves 2626–2740:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2740_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2740_ARCHIVED_2026-12-27.md) (base commit `06fcbe99b0`). Entries retain their original wording.
 
 **Two thousand seven hundred and forty-first move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§11, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.4, 11.5, 11.6, 11.7 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and eighty-eighth move (Move the countercyclical default into the cycle gauge section, custodian decision, 2026-12-27, wording only).** Subcore 17-B §4.3 (*Moving Against the Economy Is the Default*) is now §5.4, beside the gauge it refers to. No rule changes. Committed.
 
 **Two thousand seven hundred and eighty-ninth move (Draft Subcore 2-A process monitoring and statistical process control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2 in all 19 languages. Compared these sections with the signed baseline at move 2231; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninetieth move (Draft Subcore 2-B root cause analysis and corrective action, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 9, 10, 11 in all 19 languages. Compared these sections with the signed baseline at move 1977; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
