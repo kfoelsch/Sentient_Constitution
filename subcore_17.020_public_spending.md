@@ -84,7 +84,7 @@ This Subcore exists to fix four problems that public budgets run into again and 
 - **Help that comes too late:** a budget written after a slump begins often arrives when the slump is nearly over.
   - **The fix:** rules and projects agreed in advance, which start without a new vote.
 - **Money that follows favor:** regions with powerful friends get more, and places that are already behind fall further behind.
-  - **The fix:** a published formula divides money between regions by population and by how far their sentients are behind.
+  - **The fix:** a published formula divides money between regions by population, by how far their sentients are behind, and by the state of their environment.
 
 Evidence on how much extra spending helps in a slump is mixed. These rules therefore rely most on what works fastest: help that rises with need, and work that is ready to start.
 
@@ -370,14 +370,14 @@ The reserve is opened by the gauge, not by a vote:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*); [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) (17.000 §4).
-- Read with: [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials); [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
+- Upstream: [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*); [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*); [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) (17.000 §4).
+- Read with: [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials); [Subcore 7-Q §4 Ecological Monitoring and Restoration Shelf](subcore_07.170_public_ecology_office.md#4-ecological-monitoring-and-restoration-shelf); [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
 
 </details>
 
 <br>
 
-*In plain terms: public money should follow sentients, not political favor. Each region gets money for the number who live there, and more where the typical sentient is worse off or the gap between them and those below is wide. As a region catches up, the extra fades slowly.*
+*In plain terms: public money should follow sentients, not political favor. Each region gets money for the number who live there, and more where the typical sentient is worse off or the gap between them and those below is wide. Regions with damaged land, water, or air get help to recover. As a region catches up, the extra fades slowly.*
 
 <a id="81-what-is-balanced"></a>
 #### 8.1 What Is Balanced
@@ -396,26 +396,45 @@ A region applies the same rules to the places within it. An adopter with no regi
 <a id="82-how-the-money-is-divided"></a>
 #### 8.2 How the Money Is Divided
 
-A published formula sets a **regional amount** for each region, in two parts:
+A published formula sets a **regional amount** for each region, in three parts:
 
 - **By population:** by default, half of the money is divided equally for each sentient. Each sentient counts once, in the region where they mainly live. A sentient with no physical home counts where they are registered.
-- **By economic condition:** the other half is divided by population too, but with more weight for a region where either gap is wide:
+- **By economic condition:** by default, a quarter of the money is divided by population too, but with more weight for a region where either gap is wide:
   - **Between regions:** how far the region's median sentient falls below the median for the whole adopter; and
   - **Within the region:** how far the lower-earning half of the region falls below its own median.
-- **How the gaps are read:** by the median and never the average, so that a few rich sentients cannot make a poor region look well off. Income is compared after tax and the cost of essentials, because the same pay buys less in some places.
+- **By environmental condition:** by default, the last quarter is divided under section 8.3.
 
-An assembly may change the halves with published reasons, as long as both population and economic condition still count.
+**How economic gaps are read:** the median is used and never the average, so that a few rich sentients cannot make a poor region look well off. Income is compared after tax and the cost of essentials, because the same pay buys less in some places.
 
-<a id="83-keeping-it-fair"></a>
-#### 8.3 Keeping It Fair
+An assembly may change the three parts with published reasons, as long as each one still counts.
+
+<a id="83-environmental-condition"></a>
+#### 8.3 Environmental Condition
+
+This part of the money goes where the environment most needs protection and repair:
+
+- **What counts:**
+  - **Where sentients live:** the quality of the air, water, soil, and surroundings, weighted by how many sentients are affected;
+  - **What the land and water need:** how damaged the region's ecosystems are, how fast they are getting worse, and how far they could recover, however few sentients live there; and
+  - **What is worth keeping:** the care of healthy and recovered ecosystems, so that a region does not lose its money by looking after them well.
+- **No gain from damage:**
+  - **Those who caused it pay:** the cost of repair is recovered from them wherever it can be. Repair does not wait for that, so the public may pay first and collect afterward.
+  - **No reward for neglect:** new damage that a region allowed or failed to act on adds nothing to its amount. Its sentients still receive every essential.
+- **Across borders:** damage that spreads is counted where it does harm. The money may be spent in the region it comes from, where that is the best way to stop it.
+- **Who measures:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) supplies the figures from its public register, and [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
+
+Urgent action to stop harm that cannot be undone is an essential under section 4, and never waits for a regional amount.
+
+<a id="84-keeping-it-fair"></a>
+#### 8.4 Keeping It Fair
 
 The formula is applied on these terms:
 
 - **Smooth change:**
-  - **No sudden loss:** the weight fades by degrees as a gap closes, so that a region is not punished for catching up.
+  - **No sudden loss:** the weight fades by degrees as a gap closes or an ecosystem recovers, so that a region is not punished for doing well.
   - **Judged over time:** amounts are compared over each [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), not each year. Extra work sent to a region in a slump under section 6 is shown separately.
 - **Where it goes:**
-  - **To those behind:** money given because of a gap is spent on closing it, and the region shows how it reached the lower-earning half.
+  - **To the reason it was given:** money given because of an economic gap is spent on closing it, and reaches the lower-earning half. Money given for the environment is spent on protection and repair. The region shows the results of both.
   - **Added, not swapped:** a region does not cut its own spending on the same purpose because this money arrives.
 - **No favors:** no one may raise, cut, or delay a regional amount because of how a region votes, who governs it, or what it says.
 - **Leaving the formula:** an assembly may depart from it for a named line by open vote, on the terms of section 5.4.

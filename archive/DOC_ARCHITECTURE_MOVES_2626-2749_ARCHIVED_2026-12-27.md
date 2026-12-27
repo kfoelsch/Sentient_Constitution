@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2748
+# Archived doc_architecture move history: moves 2626–2749
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -256,3 +256,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and forty-seventh move (Draft Subcore 6-A seats and functional separation, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3.1, 3.2, 3.4, 3.5, 4.2 in all 19 languages. Compared these sections with the signed baseline at move 2161; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and forty-eighth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 5.2 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and forty-ninth move (Restraint Records kept independently, custodian decision, 2026-12-27, changes meaning).** Subcore 4-G section 12.2.2 now says that no one named in a complaint may open or keep its Restraint Record, and that the plan names someone else to do both when the usual recipient is named in the complaint. The custodian approved the rule after signing off on the file in move 2734. Committed.
