@@ -706,3 +706,5 @@ Subcore 7-G public audit office is partially drafted in [Subcore 7-G public audi
 Subcore 7-H public tax office is partially drafted in [Subcore 7-H public tax office](2026-12-27/ch07h_public_tax_office/README.md). Sections 7.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 7-N public compensation office is partially drafted in [Subcore 7-N public compensation office](2026-12-27/ch07n_public_compensation_office/README.md). Sections 5.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P public infrastructure office](2026-12-27/ch07p_public_infrastructure_office/README.md). Sections 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
