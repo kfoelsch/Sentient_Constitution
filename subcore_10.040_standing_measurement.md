@@ -452,6 +452,12 @@ Use the following rules to interpret both axes in **section 8**:
 
 The dimensions are not a checklist requiring every form of scale. Explain which dimensions controlled, which did not, and why.
 
+<a id="621-slot-assignment-and-character-separation"></a>
+
+##### 6.2.1 Slot Assignment and Character Separation
+
+Slot assignment, conduct-character separation, and unrealized danger follow these shared rules:
+
 - **Shared slot method:**
   - Estimate integrated verified benefit or loss in LEQU under Proportionality (for a violation, the larger of LEQU loss and [LEQU at risk](#lequ-at-risk)), then assign the one slot whose numeric band contains that magnitude.
   - The same thresholds apply on both axes.
@@ -472,10 +478,12 @@ If a danger has not actually happened yet, record each of these separately:
 
 Do not count that danger as harm that has already happened (LEQU loss). It counts as **LEQU at risk**, as stated next.
 
-<a id="lequ-at-risk"></a>
-**LEQU at risk.** Putting others at risk is measured on the same scale as harming them, so that negligence with their lives and wellbeing is recorded at least as severely as violence of the same expected loss:
+<a id="622-how-lequ-at-risk-is-measured"></a>
 
-**How LEQU at risk is measured:**
+##### 6.2.2 How LEQU at Risk Is Measured
+
+<a id="lequ-at-risk"></a>
+Putting others at risk (**LEQU at risk**) is measured on the same scale as harming them, so that negligence with their lives and wellbeing is recorded at least as severely as violence of the same expected loss:
 
 - **What it measures:** danger to others that verified conduct created, or failed to control where there was a duty to. An attempt at violence that caused no harm is measured the same way.
 - **How big it is:** how likely the harm was, times how many it would have reached, times the LEQU each would have lost. It is judged from what was known or should have been known at the time, with its uncertainty stated.
@@ -484,15 +492,23 @@ Do not count that danger as harm that has already happened (LEQU loss). It count
   - **Worst outcome:** where a realistic outcome of the process is [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, it is not less than the LEQU that would be lost in the worst such outcome.
   - **Where it is applied:** [Subcore 2-A §3 Measuring a Process's Risk](subcore_02.010_process_monitoring_statistical_process_control.md#3-measuring-a-processs-risk) applies it and states its two exceptions, for shared existential causal pathways and for environmental stress.
 
-**How it counts:**
+<a id="623-how-lequ-at-risk-counts"></a>
+
+##### 6.2.3 How LEQU at Risk Counts
+
+LEQU at risk and LEQU loss are never double-counted and stay distinct on the Standing Record:
 
 - **The slot follows the larger:** the Violation Axis slot is set by the larger of the LEQU loss and the LEQU at risk of the same conduct. They are never added.
 - **Counted once:** when the danger becomes harm, the LEQU loss takes the place of that part of the LEQU at risk.
 - **Kept apart:** the Standing Record shows LEQU at risk and LEQU loss separately. LEQU at risk is not a loss owed as compensation.
 
-**What it does not do:**
+<a id="624-limits-on-lequ-at-risk"></a>
 
-- **What does not count:** a risk that falls only on the one who took it; a risk disclosed to, and consented to by, those who bore it, and managed with care; and an honest error, which opens no actor-specific violation record.
+##### 6.2.4 Limits on LEQU at Risk
+
+Consent, honest error, attribution, calibration, and non-coercion limit how LEQU at risk is used:
+
+- **What does not count:** a risk that falls only on the one who took it; a risk disclosed to, and consented to by, those who bore it, and managed with care; and an honest error, which opens no actor-specific violation Standing Record.
 - **Attribution:** [Subcore 10-B §6.3 Collective and Actor-Specific Records](subcore_10.020_standing_assessment.md#63-collective-and-actor-specific-records) applies. It is recorded against those who made, drove, or approved the choice, never against one who had no power to refuse it or who raised the risk, and the party that asserts it bears the burden.
 - **Calibration:** adopted implementation may publish a risk calibration (a method for converting risk into LEQU) that anyone can inspect. It may refine the estimate, and it may not exclude what this rule counts.
 - **No force from a number:** LEQU at risk sets the Standing Record, and a process's yearly LEQU at risk sets the class floor of the [Subcore 8-A §4.1 risk line](subcore_08.010_system_classification.md#risk-line) and the monitoring duties of [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control). Neither authorizes any restraint, and the limit on coercive use in this subcore stands.
@@ -621,31 +637,46 @@ flowchart TB
 
 Apply **Proportionality** to estimate integrated LEQU impact from depth, sentient scope, vulnerability, duration, durability or irreversibility, reach, and constitutional criticality. These dimensions shape the LEQU estimate; they are not independent slot bonuses.
 
-- **Order and slot:**
-  - Use **Table 2** after Question 1 confirms what happened, Question 2 measures the verified benefit or loss, **sections 3–5 and 6.2** are applied, and the constitutional sources required by **section 7** are identified.
-  - Assign one slot from the integrated LEQU estimate.
-    - Explain how each material scaling dimension affected the estimate and why omitted dimensions did not control.
-    - Every assignment must satisfy:
-      - traceability;
-      - auditability;
-      - contestability; and
-      - the applicable Rights Floor.
-    - Contribution must also satisfy non-externalization and constitutional alignment.
-- **Character and consequences:**
-  - Record conduct-character facts as separately traceable descriptors, and never as slot changes (the rule is in [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded)).
-  - Fully assess the verified consequences of the action or course of conduct through the material scaling dimensions, including:
-    - **Bodily and mental:**
-      - physical injury;
-      - psychological trauma;
-    - **Coercion and liberty:**
-      - coercive effects;
-      - deprivation or danger to liberty;
-    - **Cumulative and other:**
-      - cumulative harm; and
-      - other constitutionally cognizable benefit or loss.
-  - Do not infer conduct character from magnitude or substitute conduct character for verified magnitude.
+<a id="81-order-and-slot"></a>
 
-**Table 2** lists the nine slots in order. Each row gives the slot number `s`, how much benefit added or loss imposed reaches that slot (with an 80-year human lifespan as the calibration example), and the slot's name on each axis. The same thresholds apply on both axes, but the two names stay separate: a Contribution Axis slot and a Violation Axis slot are different records and never offset.
+#### 8.1 Order and Slot
+
+Slot assignment follows the required prerequisites and constitutional floor checks:
+
+- Use **Table 2** after Question 1 confirms what happened, Question 2 measures the verified benefit or loss, **sections 3–5 and 6.2** are applied, and the constitutional sources required by **section 7** are identified.
+- Assign one slot from the integrated LEQU estimate.
+  - Explain how each material scaling dimension affected the estimate and why omitted dimensions did not control.
+  - Every assignment must satisfy:
+    - traceability;
+    - auditability;
+    - contestability; and
+    - the applicable Rights Floor.
+  - Contribution must also satisfy non-externalization and constitutional alignment.
+
+<a id="82-character-and-consequences"></a>
+
+#### 8.2 Character and Consequences
+
+Conduct character stays separate from the slot, while verified consequences shape the integrated LEQU estimate:
+
+- Record conduct-character facts as separately traceable descriptors, and never as slot changes (the rule is in [§4.2.2 How the Way a Harm Was Caused Is Recorded](#422-how-the-way-a-harm-was-caused-is-recorded)).
+- Fully assess the verified consequences of the action or course of conduct through the material scaling dimensions, including:
+  - **Bodily and mental:**
+    - physical injury;
+    - psychological trauma;
+  - **Coercion and liberty:**
+    - coercive effects;
+    - deprivation or danger to liberty;
+  - **Cumulative and other:**
+    - cumulative harm; and
+    - other constitutionally cognizable benefit or loss.
+- Do not infer conduct character from magnitude or substitute conduct character for verified magnitude.
+
+<a id="83-table-2--nine-slot-scale"></a>
+
+#### 8.3 Table 2 — Nine-Slot Scale
+
+**Table 2** lists the nine slots in order. Each row gives the slot number `s`, how much benefit added or loss imposed reaches that slot (with an 80-year human lifespan as the calibration example), and the slot's name on each axis. The same thresholds apply on both axes, but the two names stay separate: a Contribution Axis slot and a Violation Axis slot are different Standing Records and never offset.
 
 | `s` | 80-year human calibration — benefit added / loss imposed | Contribution Axis | Violation Axis |
 | ---: | --- | --- | --- |

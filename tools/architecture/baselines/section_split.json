@@ -3,42 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::c6126d8a33b9",
-      "snippet": "§6 Informal and Small-Scope Records: 4 groups"
-    },
-    {
-      "key": "subcore_10.010_standing_record_event_types_fields_custody.md::e6b4fdccbaeb",
-      "snippet": "§4.1 Fields Every Standing Record Must Carry: 4 groups"
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::010c982509c9",
-      "snippet": "§8 Unified Proportional LEQU Scale — Contribution and Violation Axes: 2 groups"
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::160fe1ff6eda",
-      "snippet": "§6.2 Shared Impact-Scaling Rules: 6 groups"
-    },
-    {
-      "key": "subcore_10.050_integration_record_processing_order.md::a579d6c113c2",
-      "snippet": "§5 Processing Order: 4 groups"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::0bd02bfed121",
-      "snippet": "§4.2 Guarding against Gatekeeping: 3 groups"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::10e4cd02c34b",
-      "snippet": "§4.6 Practice License, Practice Clearance, and Joint Professional Practice: 6 groups"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::1c6e979830b0",
-      "snippet": "§4.5 Practice Licenses and Practice Clearances: 9 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::adbc48af8504",
-      "snippet": "§3 Currentness Calculation: 2 groups"
-    },
-    {
       "key": "subcore_12.010_special_locks.md::2eaf80dc6f1f",
       "snippet": "§3.7 Care and Stewardship Lock: 8 groups, 1 run-in"
     },
