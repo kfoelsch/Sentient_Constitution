@@ -473,6 +473,11 @@
       "tier_depth": "primary_only",
       "status": "approved"
     },
+    "Restraint Record": {
+      "ch00_category": "3.3 Continuity",
+      "tier_depth": "primary_only",
+      "status": "approved"
+    },
     "Asset Remediation": {
       "ch00_category": "3.3 Continuity",
       "tier_depth": "primary_only",

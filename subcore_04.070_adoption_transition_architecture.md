@@ -506,7 +506,7 @@ The Adoption Transition closes only at the final verified gate, when:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record), and [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 
@@ -622,11 +622,36 @@ A declaration can be contested, is made in stages, and rests on evidence:
 
 These rules apply to restraint duties while an enforceability scope's forum is not yet ready.
 
-- Until a forum or equivalent is declared ready for an enforceability scope, the restraint duties in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) are enforced through the oversight, verification, public-reporting, protected-reporting, and contest channels that already exist for that enforceability scope.
-- The plan names those channels for each enforceability scope and names who receives a complaint that a restraint duty was violated.
-- Each complaint is recorded with its date, subject, and outcome, and counted in the ledger. Complaints the existing channels cannot decide are held and referred to the **Chapter Fourteen** path as soon as the enforceability scope's forum is ready.
-- A complaint is not closed because the forum is not yet ready. The official record shows what was done meanwhile, such as stopping the conduct, interim containment, or preservation.
-- Protected-reporting and no-retaliation protections apply.
+<a id="1141-interim-channels"></a>
+##### 11.4.1 Interim Channels
+
+Until a forum or equivalent is declared ready for an enforceability scope, complaints go through the channels that already exist:
+
+- **Which channels:** The restraint duties in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) are enforced through the oversight, verification, public-reporting, protected-reporting, and contest channels that already exist for that enforceability scope.
+- **Named in the plan:** The plan names those channels for each enforceability scope. It also names who receives a complaint that a restraint duty was violated.
+- **Safe to complain:** Protected-reporting and no-retaliation protections apply.
+
+<a id="1142-restraint-records"></a>
+##### 11.4.2 Restraint Records
+
+Each complaint that a restraint duty was violated has its own [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record):
+
+- **Who opens it:** Whoever the plan names to receive the complaint opens the Restraint Record when the complaint arrives.
+- **What it holds:**
+  - the date and subject of the complaint;
+  - the restraint duty and the enforceability scope it concerns;
+  - what was done meanwhile, such as stopping the conduct, interim containment, or preservation; and
+  - the outcome.
+- **Counted in the ledger:** The ledger counts every Restraint Record. The privacy rule in [§11.2.3 How Results Are Judged and Published](#1123-how-results-are-judged-and-published) applies to those counts and to information about any sentient.
+- **Not a violation finding:** A Restraint Record shows what was alleged and what was done. By itself it does not prove a violation, and it is not a [Standing Record](definitions/standing.md#defa312-standing-record).
+
+<a id="1143-until-the-forum-is-ready"></a>
+##### 11.4.3 Until the Forum Is Ready
+
+A complaint never lapses for lack of a forum:
+
+- **Held, not closed:** A Restraint Record is not closed because the forum is not yet ready. A complaint the existing channels cannot decide is held.
+- **Then referred:** As soon as the enforceability scope's forum is ready, the held complaint and its Restraint Record go to that forum under [Chapter Fifteen §5.1 Intakes](core_15.000_forum.md#51-intakes).
 
 <a id="115-interim-safeguards-for-gap-affected-sentients"></a>
 #### 11.5 Interim Safeguards for Gap-Affected Sentients

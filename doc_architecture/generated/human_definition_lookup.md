@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** Term → one-sentence gloss → source. This is a locator, not a second dictionary. Where a gloss and the source differ, the source binds. Official meaning lives on the named Chapter Three home (and Preamble named terms where listed in the start list).
 
-Coverage: **0** of **350** registry terms carry a source gloss.
+Coverage: **0** of **351** registry terms carry a source gloss.
 
 ## Start here
 
@@ -308,6 +308,7 @@ Names someone would actually type. Each row points; it does not replace the defi
 | Reproductive Autonomy | *(no plain-terms gloss in source)* | [Source](../../definitions/development_family_care.md#defp-s46-reproductive-autonomy) |
 | Residual Risk / Misalignment | *(no plain-terms gloss in source)* | [Source](../../definitions/materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment) |
 | Restorative Justice | *(no plain-terms gloss in source)* | [Source](../../definitions/accountability_and_redress.md#defa-s122-restorative-justice) |
+| Restraint Record | *(no plain-terms gloss in source)* | [Source](../../definitions/adoption_and_transition.md#defc-i45-restraint-record) |
 | Reversibility | *(no plain-terms gloss in source)* | [Source](../../definitions/safety_resilience_emergency.md#defc-s64-reversibility) |
 | Review and Correction Duty | *(no plain-terms gloss in source)* | [Source](../../definitions/stewardship_and_trust.md#defc34-review-and-correction-duty) |
 | Review Case | *(no plain-terms gloss in source)* | [Source](../../definitions/forums_and_routing.md#defa215-review-case) |

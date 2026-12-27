@@ -248,7 +248,7 @@ The letter after `Def.` identifies the band. An apex ID ends in `^`. Within each
 
 | Topic | Definition IDs |
 |---|---|
-| [Adoption and transition](definitions/adoption_and_transition.md) | Def.C-I1, Def.C-I2, Def.C-I3 |
+| [Adoption and transition](definitions/adoption_and_transition.md) | Def.C-I1, Def.C-I2, Def.C-I3, Def.C-I45 |
 | [Capture and resistance](definitions/capture_and_resistance.md) | Def.C-S10 |
 | [Ecology and sustainability](definitions/ecology_and_sustainability.md) | Def.C-S4 |
 | [Efficiency capacity dependency](definitions/efficiency_capacity_dependency.md) | Def.C-I17, Def.C-I33, Def.C-I44, Def.C-S2, Def.C-S3 |
@@ -594,6 +594,7 @@ This directory lists **Definitions A-Z** and **Clusters A-Z** separately. Each v
 - [Reproductive Autonomy](definitions/development_family_care.md#defp-s46-reproductive-autonomy)
 - [Residual Risk / Misalignment](definitions/materiality_and_scrutiny.md#defc-i40-residual-risk--misalignment)
 - [Restorative Justice](definitions/accountability_and_redress.md#defa-s122-restorative-justice)
+- [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record)
 - [Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility)
 - [Review and Correction Duty](definitions/stewardship_and_trust.md#defc34-review-and-correction-duty)
 - [Review Case](definitions/forums_and_routing.md#defa215-review-case)

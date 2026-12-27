@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T08:31:34+00:00",
+  "generated_at": "2026-12-27T08:37:28+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -212,9 +212,9 @@
       ]
     },
     "core_03.000_definitions_home.md": {
-      "total_lines": 1072,
+      "total_lines": 1073,
       "sections": [
-        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1072,"anchor":"#chapter-three-foundational-definitions"},
+        {"header":"CHAPTER THREE: FOUNDATIONAL DEFINITIONS","level":1,"line_start":2,"line_end":1073,"anchor":"#chapter-three-foundational-definitions"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":52,"anchor":null},
         {"header":"2. Why Definitions Have One Home","level":3,"line_start":53,"line_end":89,"anchor":"#2-why-definitions-have-one-home"},
         {"header":"3. Independent Definitions","level":3,"line_start":90,"line_end":150,"anchor":"#3-independent-definitions"},
@@ -228,22 +228,22 @@
         {"header":"4.1 Joint Invocation and Satisfaction","level":4,"line_start":159,"line_end":172,"anchor":"#41-joint-invocation-and-satisfaction"},
         {"header":"4.2 Standalone Definitions Interaction and Full Context","level":4,"line_start":173,"line_end":176,"anchor":"#42-standalone-definitions-interaction-and-full-context"},
         {"header":"5. How Definitions and Proof Work","level":3,"line_start":177,"line_end":191,"anchor":"#5-how-definitions-and-proof-work"},
-        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":699,"anchor":"#6-compass-and-definition-map"},
+        {"header":"6. Compass and Definition Map","level":3,"line_start":192,"line_end":700,"anchor":"#6-compass-and-definition-map"},
         {"header":"Accountability band","level":4,"line_start":233,"line_end":246,"anchor":null},
         {"header":"Continuity band","level":4,"line_start":247,"line_end":269,"anchor":null},
         {"header":"Integrative band","level":4,"line_start":270,"line_end":278,"anchor":null},
         {"header":"Oversight band","level":4,"line_start":279,"line_end":288,"anchor":null},
         {"header":"Participation band","level":4,"line_start":289,"line_end":318,"anchor":null},
-        {"header":"Definitions A-Z","level":4,"line_start":319,"line_end":674,"anchor":"#definitions-a-z"},
-        {"header":"Clusters A-Z","level":4,"line_start":675,"line_end":699,"anchor":"#clusters-a-z"},
-        {"header":"7. Two Complete Definitions","level":3,"line_start":700,"line_end":1072,"anchor":"#7-two-complete-definitions"},
-        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":719,"line_end":780,"anchor":"#71-an-independent-definition-no-bypass"},
-        {"header":"Def.I-I10 No-Bypass","level":5,"line_start":727,"line_end":780,"anchor":null},
-        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":781,"line_end":1072,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
-        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":789,"line_end":1072,"anchor":null},
-        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":885,"line_end":950,"anchor":null},
-        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":951,"line_end":1002,"anchor":null},
-        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":1003,"line_end":1072,"anchor":null}
+        {"header":"Definitions A-Z","level":4,"line_start":319,"line_end":675,"anchor":"#definitions-a-z"},
+        {"header":"Clusters A-Z","level":4,"line_start":676,"line_end":700,"anchor":"#clusters-a-z"},
+        {"header":"7. Two Complete Definitions","level":3,"line_start":701,"line_end":1073,"anchor":"#7-two-complete-definitions"},
+        {"header":"7.1 An Independent Definition: No-Bypass","level":4,"line_start":720,"line_end":781,"anchor":"#71-an-independent-definition-no-bypass"},
+        {"header":"Def.I-I10 No-Bypass","level":5,"line_start":728,"line_end":781,"anchor":null},
+        {"header":"7.2 A Dependent Cluster: Binding Stakeholder Choice","level":4,"line_start":782,"line_end":1073,"anchor":"#72-a-dependent-cluster-binding-stakeholder-choice"},
+        {"header":"Def.P2 Binding Stakeholder Choice","level":5,"line_start":790,"line_end":1073,"anchor":null},
+        {"header":"Def.P2.1 Binding Stakeholder Choice — Decision-Resolution Requirements","level":6,"line_start":886,"line_end":951,"anchor":null},
+        {"header":"Def.P2.2 Stakeholder Representation and Weight Limits (Binding Stakeholder Choice)","level":6,"line_start":952,"line_end":1003,"anchor":null},
+        {"header":"Def.P2.3 Stakeholder Rights-Collision Record (Binding Stakeholder Choice)","level":6,"line_start":1004,"line_end":1073,"anchor":null}
       ]
     },
     "core_04.000_rights_part_a.md": {
@@ -1409,9 +1409,9 @@
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
-      "total_lines": 698,
+      "total_lines": 723,
       "sections": [
-        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":698,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
+        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":723,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":75,"line_end":118,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
         {"header":"3. Overview: The Five Pushes and the Phase-Gate Loop","level":3,"line_start":119,"line_end":210,"anchor":"#3-overview-the-five-pushes-and-the-phase-gate-loop"},
@@ -1445,7 +1445,7 @@
         {"header":"10.1 Gate Convergence","level":4,"line_start":476,"line_end":483,"anchor":"#101-gate-convergence"},
         {"header":"10.2 Off-Ramps and Re-Baselining","level":4,"line_start":484,"line_end":492,"anchor":"#102-off-ramps-and-re-baselining"},
         {"header":"10.3 Closing the Adoption Transition","level":4,"line_start":493,"line_end":502,"anchor":"#103-closing-the-adoption-transition"},
-        {"header":"11. Rights-Floor Attainment Ledger","level":3,"line_start":503,"line_end":698,"anchor":"#11-rights-floor-attainment-ledger"},
+        {"header":"11. Rights-Floor Attainment Ledger","level":3,"line_start":503,"line_end":723,"anchor":"#11-rights-floor-attainment-ledger"},
         {"header":"11.1 Minimum Measure Families","level":4,"line_start":520,"line_end":538,"anchor":"#111-minimum-measure-families"},
         {"header":"11.2 Measurement Rules","level":4,"line_start":539,"line_end":573,"anchor":"#112-measurement-rules"},
         {"header":"11.2.1 What Is Measured","level":5,"line_start":544,"line_end":555,"anchor":"#1121-what-is-measured"},
@@ -1454,13 +1454,16 @@
         {"header":"11.3 Enforcement-Readiness Declarations","level":4,"line_start":574,"line_end":620,"anchor":"#113-enforcement-readiness-declarations"},
         {"header":"11.3.1 Declaring and Timing","level":5,"line_start":579,"line_end":596,"anchor":"#1131-declaring-and-timing"},
         {"header":"11.3.2 Contest, Staging, and Evidence","level":5,"line_start":597,"line_end":620,"anchor":"#1132-contest-staging-and-evidence"},
-        {"header":"11.4 Interim Enforcement of Restraint Duties","level":4,"line_start":621,"line_end":631,"anchor":"#114-interim-enforcement-of-restraint-duties"},
-        {"header":"11.5 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":632,"line_end":640,"anchor":"#115-interim-safeguards-for-gap-affected-sentients"},
-        {"header":"11.6 Verification (Scaled to Material Stake)","level":4,"line_start":641,"line_end":651,"anchor":"#116-verification-scaled-to-material-stake"},
-        {"header":"11.7 Indicators That Verification Is Unreliable","level":4,"line_start":652,"line_end":663,"anchor":"#117-indicators-that-verification-is-unreliable"},
-        {"header":"11.8 Status and Consequences","level":4,"line_start":664,"line_end":674,"anchor":"#118-status-and-consequences"},
-        {"header":"11.9 Publication","level":4,"line_start":675,"line_end":685,"anchor":"#119-publication"},
-        {"header":"11.10 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":686,"line_end":698,"anchor":"#1110-use-in-gates-reauthorization-and-re-baselining"}
+        {"header":"11.4 Interim Enforcement of Restraint Duties","level":4,"line_start":621,"line_end":656,"anchor":"#114-interim-enforcement-of-restraint-duties"},
+        {"header":"11.4.1 Interim Channels","level":5,"line_start":626,"line_end":634,"anchor":"#1141-interim-channels"},
+        {"header":"11.4.2 Restraint Records","level":5,"line_start":635,"line_end":648,"anchor":"#1142-restraint-records"},
+        {"header":"11.4.3 Until the Forum Is Ready","level":5,"line_start":649,"line_end":656,"anchor":"#1143-until-the-forum-is-ready"},
+        {"header":"11.5 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":657,"line_end":665,"anchor":"#115-interim-safeguards-for-gap-affected-sentients"},
+        {"header":"11.6 Verification (Scaled to Material Stake)","level":4,"line_start":666,"line_end":676,"anchor":"#116-verification-scaled-to-material-stake"},
+        {"header":"11.7 Indicators That Verification Is Unreliable","level":4,"line_start":677,"line_end":688,"anchor":"#117-indicators-that-verification-is-unreliable"},
+        {"header":"11.8 Status and Consequences","level":4,"line_start":689,"line_end":699,"anchor":"#118-status-and-consequences"},
+        {"header":"11.9 Publication","level":4,"line_start":700,"line_end":710,"anchor":"#119-publication"},
+        {"header":"11.10 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":711,"line_end":723,"anchor":"#1110-use-in-gates-reauthorization-and-re-baselining"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
@@ -3718,15 +3721,16 @@
       ]
     },
     "definitions/adoption_and_transition.md": {
-      "total_lines": 402,
+      "total_lines": 459,
       "sections": [
-        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":402,"anchor":"#definitions-adoption-and-transition"},
-        {"header":"Contents","level":3,"line_start":14,"line_end":28,"anchor":null},
-        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":29,"line_end":109,"anchor":"#adoption-charter"},
-        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":110,"line_end":175,"anchor":"#adoption-transition"},
-        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":176,"line_end":257,"anchor":"#adoption-transition-record"},
-        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":258,"line_end":326,"anchor":"#adoption-transition-gate"},
-        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":327,"line_end":402,"anchor":"#adoption-transition-gate-criteria"}
+        {"header":"DEFINITIONS: ADOPTION AND TRANSITION","level":1,"line_start":2,"line_end":459,"anchor":"#definitions-adoption-and-transition"},
+        {"header":"Contents","level":3,"line_start":14,"line_end":29,"anchor":null},
+        {"header":"Def.C-I1 Adoption Charter","level":3,"line_start":30,"line_end":110,"anchor":"#adoption-charter"},
+        {"header":"Def.C-I2 Adoption Transition","level":3,"line_start":111,"line_end":176,"anchor":"#adoption-transition"},
+        {"header":"Def.C-I3 Adoption Transition Record","level":3,"line_start":177,"line_end":258,"anchor":"#adoption-transition-record"},
+        {"header":"Def.C-I45 Restraint Record","level":3,"line_start":259,"line_end":314,"anchor":"#restraint-record"},
+        {"header":"Def.O-I1 Adoption Transition Gate","level":3,"line_start":315,"line_end":383,"anchor":"#adoption-transition-gate"},
+        {"header":"Def.O-I2 Adoption Transition Gate Criteria","level":3,"line_start":384,"line_end":459,"anchor":"#adoption-transition-gate-criteria"}
       ]
     },
     "definitions/agency_consent_expression.md": {

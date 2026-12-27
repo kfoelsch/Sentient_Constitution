@@ -18,6 +18,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 | Def.C-I1 | Adoption Charter |
 | Def.C-I2 | Adoption Transition |
 | Def.C-I3 | Adoption Transition Record |
+| Def.C-I45 | Restraint Record |
 | Def.O-I1 | Adoption Transition Gate |
 | Def.O-I2 | Adoption Transition Gate Criteria |
 
@@ -249,6 +250,62 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - A ledger entry has no starting measure or dated path.
     - Provisional entries outlast their stated period.
   - **Tertiary failure:** archiving the Adoption Transition Record in a way that erases or hides the history of the transition.
+
+---
+
+
+<a id="restraint-record"></a>
+
+### Def.C-I45 Restraint Record
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Canonical owner: [Subcore 4-G §11.4 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties).
+- Upstream: [Article XXXIII-B](../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
+- Cluster component: none. This entry stands alone in the Continuity band.
+- Read with:
+  - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [Protected Reporting (Whistleblowing)](accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), and
+  - [Forum Case Record](forums_and_routing.md#defa25-forum-case-record).
+- Distinguish: a Restraint Record is not a [Standing Record](standing.md#defa312-standing-record), which is opened only on verified facts. It also does not record holding or confining a sentient, which is governed by [Article XXIX-C](../core_04.050_rights_part_f.md#article-xxix-c-restraint-of-movement-house-arrest-and-imprisonment) (*Restraint of Movement, House Arrest, and Imprisonment*).
+
+</details>
+
+<br>
+
+*In plain terms: some things are forbidden from the first day of an Adoption Transition, even before there is a forum ready to hear complaints about them. A **Restraint Record** makes sure such a complaint is not lost. It says what was complained about, what was done in the meantime, and how it ended, and it stays open until someone with authority decides the complaint.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** The official record of one complaint, made during an [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition) before the forum for the enforceability scope is ready, that a restraint duty under [Article XXXIII-B](../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*) was violated. It holds:
+      - the date and subject of the complaint;
+      - the restraint duty and the enforceability scope it concerns;
+      - what was done meanwhile; and
+      - the outcome.
+    - **Rule:** Keep one Restraint Record for each complaint, from the day the complaint is received until it is decided.
+    - **Not a defense:** The lack of a ready forum is not a reason to refuse, close, or leave out a complaint.
+  - **Out of scope:**
+    - a [Standing Record](standing.md#defa312-standing-record) or a verified violation finding, because a Restraint Record alone proves no violation;
+    - a [Forum Case Record](forums_and_routing.md#defa25-forum-case-record), which the forum opens once it takes the case; and
+    - a shortfall in a delivery duty that is not yet enforceable, which the Rights-Floor attainment ledger tracks as an attainment gap.
+  - **Depends on:** [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition).
+  - The rules for opening, holding, and referring it are stated in [Subcore 4-G §11.4 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties); this entry gives only the meaning of the term.
+<a id="restraint-record-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
+
+    **Primary assessment:** Evaluate whether:
+    1. every complaint received has a Restraint Record, and the ledger count matches;
+    2. each Restraint Record shows what was done meanwhile and the outcome, or that the complaint is still held; and
+    3. every held complaint reached the forum once the forum was ready.
+<a id="restraint-record-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - closing or refusing a complaint because no forum is ready;
+    - receiving a complaint and opening no Restraint Record for it; or
+    - treating a Restraint Record as proof that a violation occurred.
+  - **Secondary failure:** a held complaint that is not referred once the forum is ready, or a Restraint Record that does not show what was done meanwhile.
 
 ---
 

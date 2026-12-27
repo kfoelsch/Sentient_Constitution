@@ -117,7 +117,7 @@
       "href": "../../core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases"
     }
   ],
-  "term_count": 350,
+  "term_count": 351,
   "terms": [
     {
       "term": "Abstract Strictness",
@@ -2043,6 +2043,13 @@
       "anchor": "#restorative-justice",
       "plain_terms": null,
       "href": "../../definitions/accountability_and_redress.md#defa-s122-restorative-justice"
+    },
+    {
+      "term": "Restraint Record",
+      "file": "definitions/adoption_and_transition.md",
+      "anchor": "#restraint-record",
+      "plain_terms": null,
+      "href": "../../definitions/adoption_and_transition.md#defc-i45-restraint-record"
     },
     {
       "term": "Reversibility",
