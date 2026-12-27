@@ -746,3 +746,7 @@ Subcore 17-B public spending and the economic cycle is fully drafted in [Subcore
 Def.A-S2 and its separate member definitions Def.A-S2.1 and Def.A-S2.2 have [protected-reporting drafts](definitions/protected_reporting/) in all 19 languages. The drafts match the signed English baseline and await independent review.
 
 Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Added unreviewed drafts for Def.P-S3.1, Def.P-S3.2, Def.C-S10.4 in all 19 languages after checking the signed English entries and citation targets. Changed operative text remains pending. Published translations are unchanged.
+
+Reused the historical [Preamble §2](2026-12-27/ch00_preamble/README.md) drafts in all 19 languages after verifying the heading against the signed baseline. Other headings remain pending.

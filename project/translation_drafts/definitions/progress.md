@@ -64,7 +64,7 @@ See [status meanings and refresh instructions](README.md).
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L158) | Def.C-S10.1 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L244) | Def.C-S10.2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L332) | Def.C-S10.3 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
-| [capture_and_resistance](../../../definitions/capture_and_resistance.md#L396) | Def.C-S10.4 | – | – | ? | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
+| [capture_and_resistance](../../../definitions/capture_and_resistance.md#L396) | Def.C-S10.4 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L28) | Def.P-S2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L94) | Def.P-S2.1 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L168) | Def.P-S2.2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
@@ -84,8 +84,8 @@ See [status meanings and refresh instructions](README.md).
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L162) | Def.P-I7 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L210) | Def.P-I10 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L266) | Def.P-S3 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
-| [community_and_fairness](../../../definitions/community_and_fairness.md#L294) | Def.P-S3.1 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
-| [community_and_fairness](../../../definitions/community_and_fairness.md#L377) | Def.P-S3.2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
+| [community_and_fairness](../../../definitions/community_and_fairness.md#L294) | Def.P-S3.1 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
+| [community_and_fairness](../../../definitions/community_and_fairness.md#L377) | Def.P-S3.2 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L461) | Def.P-S3.3 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L584) | Def.P-S3.4 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L694) | Def.P-S3.5 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |

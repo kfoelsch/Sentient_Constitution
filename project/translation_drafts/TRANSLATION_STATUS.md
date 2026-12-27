@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 136 · Complete 1 · Partial 83 · Recheck 6 · No tracked draft 46
-- Current complete draft units: 15694/69179 (22.7%; heading × language); partial 285, stale 11172, invalid 0, missing 42028, other/duplicate 0
+- Source files: 136 · Complete 1 · Partial 84 · Recheck 6 · No tracked draft 45
+- Current complete draft units: 15713/69179 (22.7%; heading × language); partial 285, stale 11172, invalid 0, missing 42009, other/duplicate 0
 - Files with source or draft reconciliation flags: 62
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -20,7 +20,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Chapter | Files | Complete | Partial | Recheck | No tracked draft | Current draft units | Flags |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 00 · Preamble / Foundational Requirements | 1 | 0 | 0 | 0 | 1 | 0/228 | 0 |
+| 00 · Preamble / Foundational Requirements | 1 | 0 | 1 | 0 | 0 | 19/228 | 0 |
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 133/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 190/1520 | 0 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 826 | 15 | 588 | 2212 | 0 |
-| Bengali (bn) | 826 | 15 | 588 | 2212 | 0 |
-| Spanish (es) | 826 | 15 | 588 | 2212 | 0 |
-| Persian (fa) | 826 | 15 | 588 | 2212 | 0 |
-| French (fr) | 826 | 15 | 588 | 2212 | 0 |
-| Hindi (hi) | 826 | 15 | 588 | 2212 | 0 |
-| Indonesian (id) | 826 | 15 | 588 | 2212 | 0 |
-| Japanese (ja) | 826 | 15 | 588 | 2212 | 0 |
-| Korean (ko) | 826 | 15 | 588 | 2212 | 0 |
-| Marathi (mr) | 826 | 15 | 588 | 2212 | 0 |
-| Portuguese (pt) | 826 | 15 | 588 | 2212 | 0 |
-| Russian (ru) | 826 | 15 | 588 | 2212 | 0 |
-| Tamil (ta) | 826 | 15 | 588 | 2212 | 0 |
-| Telugu (te) | 826 | 15 | 588 | 2212 | 0 |
-| Thai (th) | 826 | 15 | 588 | 2212 | 0 |
-| Turkish (tr) | 826 | 15 | 588 | 2212 | 0 |
-| Urdu (ur) | 826 | 15 | 588 | 2212 | 0 |
-| Vietnamese (vi) | 826 | 15 | 588 | 2212 | 0 |
-| Chinese (zh) | 826 | 15 | 588 | 2212 | 0 |
+| Arabic (ar) | 827 | 15 | 588 | 2211 | 0 |
+| Bengali (bn) | 827 | 15 | 588 | 2211 | 0 |
+| Spanish (es) | 827 | 15 | 588 | 2211 | 0 |
+| Persian (fa) | 827 | 15 | 588 | 2211 | 0 |
+| French (fr) | 827 | 15 | 588 | 2211 | 0 |
+| Hindi (hi) | 827 | 15 | 588 | 2211 | 0 |
+| Indonesian (id) | 827 | 15 | 588 | 2211 | 0 |
+| Japanese (ja) | 827 | 15 | 588 | 2211 | 0 |
+| Korean (ko) | 827 | 15 | 588 | 2211 | 0 |
+| Marathi (mr) | 827 | 15 | 588 | 2211 | 0 |
+| Portuguese (pt) | 827 | 15 | 588 | 2211 | 0 |
+| Russian (ru) | 827 | 15 | 588 | 2211 | 0 |
+| Tamil (ta) | 827 | 15 | 588 | 2211 | 0 |
+| Telugu (te) | 827 | 15 | 588 | 2211 | 0 |
+| Thai (th) | 827 | 15 | 588 | 2211 | 0 |
+| Turkish (tr) | 827 | 15 | 588 | 2211 | 0 |
+| Urdu (ur) | 827 | 15 | 588 | 2211 | 0 |
+| Vietnamese (vi) | 827 | 15 | 588 | 2211 | 0 |
+| Chinese (zh) | 827 | 15 | 588 | 2211 | 0 |
 
 ## Published translations and review
 
@@ -75,7 +75,7 @@ The [published review manifest](../../translations/review_status.json) records 0
 
 ## Definitions
 
-The separate [definition tracker](definitions/progress.md) records 836 definition-language entries (171 awaiting review, 665 partial). Definition IDs use a different unit and are excluded from chapter totals.
+The separate [definition tracker](definitions/progress.md) records 893 definition-language entries (228 awaiting review, 665 partial). Definition IDs use a different unit and are excluded from chapter totals.
 
 ## Source details
 
@@ -85,7 +85,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [PREAMBLE / FOUNDATIONAL REQUIREMENTS](../../core_00.000_preamble.md) | untracked | 0/228 | — |
+| [PREAMBLE / FOUNDATIONAL REQUIREMENTS](../../core_00.000_preamble.md) | partial | 19/228 | [coverage](2026-12-27/ch00_preamble/coverage.json) |
 
 </details>
 

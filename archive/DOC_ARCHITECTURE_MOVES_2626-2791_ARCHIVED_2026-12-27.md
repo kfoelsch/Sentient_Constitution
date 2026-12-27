@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2790
+# Archived doc_architecture move history: moves 2626–2791
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -340,3 +340,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and eighty-ninth move (Draft Subcore 2-A process monitoring and statistical process control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2 in all 19 languages. Compared these sections with the signed baseline at move 2231; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and ninetieth move (Draft Subcore 2-B root cause analysis and corrective action, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 9, 10, 11 in all 19 languages. Compared these sections with the signed baseline at move 1977; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-first move (Draft Subcore 4-B data governance, Type O baseline, and sentient control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.

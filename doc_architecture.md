@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2790:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2790_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2790_ARCHIVED_2026-12-27.md) (base commit `1e1de092b7`). Entries retain their original wording.
-
-**Two thousand seven hundred and ninety-first move (Draft Subcore 4-B data governance, Type O baseline, and sentient control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2791:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2791_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2791_ARCHIVED_2026-12-27.md) (base commit `a30ae072c8`). Entries retain their original wording.
 
 **Two thousand seven hundred and ninety-second move (Add seasonal adjustment to Subcore 17-B, custodian decision, 2026-12-27, changes meaning).** Readings of the cycle gauge are adjusted for the usual pattern of the seasons (§5.2). New §6.4 (*Through the Seasons*) plans adjustable work for local slow seasons and readies money for seasonal need, without changing the total for the year. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and thirty-ninth move (Extend signed-baseline translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 3-A definition structure and component requirements §§4; Subcore 7-O public consular and treaty office §§4; Subcore 7-P public infrastructure office §§5, 6; Subcore 7-Q public ecology office §§5. Verified current heading hashes, signed-baseline comparisons and draft hashes. Only unchanged text and citation remaps are included. Changed operative text remains pending renewed sign-off. Drafts are unreviewed and unpublished. Committed.
 
 **Two thousand eight hundred and fortieth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
+
+**Two thousand eight hundred and forty-first move (Extend signed-baseline definition and preamble drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.P-S3.1, Def.P-S3.2, Def.C-S10.4 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Reused Preamble §2 drafts after confirming the unchanged signed heading. Published translations remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
