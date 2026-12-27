@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2708
+# Archived doc_architecture move history: moves 2626–2709
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -176,3 +176,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and seventh move (Tier 3 section_split: clear all remaining Core 18 sections and 5 Chapter Seven sections, 175 → 168, custodian, asked in session, 2026-12-27, layout only).** Split `core_18.000_enforcement.md` §§6 and 8 (clearing 100% of Chapter Eighteen from `SECTION-SPLIT-01`), `subcore_07.030_public_stewardship_office.md` §13, `subcore_07.080_public_tax_office.md` §4, and `subcore_07.090_public_disclosure_office.md` §§5, 6, and 8 into numbered `####` subsections using their existing topic headings. Shrank `tools/architecture/baselines/section_split.json` from 175 to 168 and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Two thousand seven hundred and eighth move (Subcore 4-G sections 9 and 10 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Section 9 now holds 9.1 to 9.3 and section 10 holds 10.1 to 10.3, one for each former list item, and the longer items are now lists. Section headings and anchors are unchanged. No duty changed. Committed.
+
+**Two thousand seven hundred and ninth move (Add Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-A §3 shared floors statement and 18-B §3 financial remediation scope in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
