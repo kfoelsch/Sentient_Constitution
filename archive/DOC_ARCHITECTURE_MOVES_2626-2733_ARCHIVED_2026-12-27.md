@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2732
+# Archived doc_architecture move history: moves 2626–2733
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -224,3 +224,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and thirty-first move (Subcore 4-G section 11.5 Failed item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Failed** item now lists what counts as failed, any one of three, and the three things that follow. No rule changed. Committed.
 
 **Two thousand seven hundred and thirty-second move (Subcore 4-G section 12.3 repeatability and precedent, custodian, asked in session, 2026-12-27, changes meaning).** Section 12.3 is now 12.3.1 *What Is Provided*, with its three rules unchanged, and the new 12.3.2 *Learning from Earlier Cases*. New: the adopter documents each interim safeguard so it can be repeated, publishes the ones that worked, and makes a recurring one a standard procedure. A safeguard that worked is the starting point for similar later cases, and a departure needs a documented reason that can be challenged. An earlier case is never a ceiling, and it does not lower a Rights Floor, extend its time, or bind a forum. The starting-point rule follows the presumptive approach CF-15.420 takes to published forum rules. Committed.
+
+**Two thousand seven hundred and thirty-third move (Draft Subcore 7-F administrative sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2.2, 2.3, 3 and 10 in all 19 languages. Compared the renewed signed revision with the current source and found citation-label changes only. Added coverage and draft hashes and updated the tracker. Other headings remain pending. Committed.

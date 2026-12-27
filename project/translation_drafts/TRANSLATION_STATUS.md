@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 69 · Recheck 5 · No tracked draft 62
-- Current complete draft units: 13471/63479 (21.2%; heading × language); partial 304, stale 11001, invalid 0, missing 38703, other/duplicate 0
+- Current complete draft units: 13471/64391 (20.9%; heading × language); partial 304, stale 11058, invalid 0, missing 39558, other/duplicate 0
 - Files with source or draft reconciliation flags: 59
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -27,9 +27,9 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 04 · Chapter Four: Foundational Rights | 15 | 0 | 6 | 2 | 7 | 1216/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 10 | 0 | 30 | 3059/20178 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 40 | 0 | 10 | 0 | 30 | 3116/20178 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 570/5206 | 2 |
-| 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
+| 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 399/2774 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 152/494 | 2 |
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 912/1767 | 4 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 709 | 16 | 579 | 2037 | 0 |
-| Bengali (bn) | 709 | 16 | 579 | 2037 | 0 |
-| Spanish (es) | 709 | 16 | 579 | 2037 | 0 |
-| Persian (fa) | 709 | 16 | 579 | 2037 | 0 |
-| French (fr) | 709 | 16 | 579 | 2037 | 0 |
-| Hindi (hi) | 709 | 16 | 579 | 2037 | 0 |
-| Indonesian (id) | 709 | 16 | 579 | 2037 | 0 |
-| Japanese (ja) | 709 | 16 | 579 | 2037 | 0 |
-| Korean (ko) | 709 | 16 | 579 | 2037 | 0 |
-| Marathi (mr) | 709 | 16 | 579 | 2037 | 0 |
-| Portuguese (pt) | 709 | 16 | 579 | 2037 | 0 |
-| Russian (ru) | 709 | 16 | 579 | 2037 | 0 |
-| Tamil (ta) | 709 | 16 | 579 | 2037 | 0 |
-| Telugu (te) | 709 | 16 | 579 | 2037 | 0 |
-| Thai (th) | 709 | 16 | 579 | 2037 | 0 |
-| Turkish (tr) | 709 | 16 | 579 | 2037 | 0 |
-| Urdu (ur) | 709 | 16 | 579 | 2037 | 0 |
-| Vietnamese (vi) | 709 | 16 | 579 | 2037 | 0 |
-| Chinese (zh) | 709 | 16 | 579 | 2037 | 0 |
+| Arabic (ar) | 709 | 16 | 582 | 2082 | 0 |
+| Bengali (bn) | 709 | 16 | 582 | 2082 | 0 |
+| Spanish (es) | 709 | 16 | 582 | 2082 | 0 |
+| Persian (fa) | 709 | 16 | 582 | 2082 | 0 |
+| French (fr) | 709 | 16 | 582 | 2082 | 0 |
+| Hindi (hi) | 709 | 16 | 582 | 2082 | 0 |
+| Indonesian (id) | 709 | 16 | 582 | 2082 | 0 |
+| Japanese (ja) | 709 | 16 | 582 | 2082 | 0 |
+| Korean (ko) | 709 | 16 | 582 | 2082 | 0 |
+| Marathi (mr) | 709 | 16 | 582 | 2082 | 0 |
+| Portuguese (pt) | 709 | 16 | 582 | 2082 | 0 |
+| Russian (ru) | 709 | 16 | 582 | 2082 | 0 |
+| Tamil (ta) | 709 | 16 | 582 | 2082 | 0 |
+| Telugu (te) | 709 | 16 | 582 | 2082 | 0 |
+| Thai (th) | 709 | 16 | 582 | 2082 | 0 |
+| Turkish (tr) | 709 | 16 | 582 | 2082 | 0 |
+| Urdu (ur) | 709 | 16 | 582 | 2082 | 0 |
+| Vietnamese (vi) | 709 | 16 | 582 | 2082 | 0 |
+| Chinese (zh) | 709 | 16 | 582 | 2082 | 0 |
 
 ## Published translations and review
 
@@ -172,7 +172,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | partial | 1121/1406 | [coverage](2026-12-27/ch07c_public_stewardship_office/coverage.json) |
 | [SUBCORE 7-D: PUBLIC INFORMATION OFFICE](../../subcore_07.040_public_information_office.md) | partial | 228/380 | [coverage](2026-12-27/ch07d_public_information_office/coverage.json) |
 | [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | partial | 228/722 | [coverage](2026-12-27/ch07e_public_risk_office/coverage.json) |
-| [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 475/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |
+| [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 532/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |
 | [SUBCORE 7-G: PUBLIC AUDIT OFFICE](../../subcore_07.070_public_audit_office.md) | partial | 57/456 | [coverage](2026-12-27/ch07g_public_audit_office/coverage.json) |
 | [SUBCORE 7-H: PUBLIC TAX OFFICE](../../subcore_07.080_public_tax_office.md) | partial | 19/684 | [coverage](2026-12-27/ch07h_public_tax_office/coverage.json) |
 | [SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE](../../subcore_07.090_public_disclosure_office.md) | untracked | 0/608 | — |
@@ -229,12 +229,12 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](../../core_09.000_institutional_alignment_certification_evaluation.md) | partial · pin changed | 38/114 | [coverage](2026-12-25/ch09_institutional_alignment/coverage.json) |
-| [SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS](../../subcore_09.010_institution_class_evaluation_items.md) | partial · pin changed | 152/228 | [coverage](2026-12-25/ch09a_institution_class/coverage.json) |
-| [SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | partial · pin changed | 114/228 | [coverage](2026-12-25/ch09b_institutional_evaluation/coverage.json) |
-| [SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | partial · pin changed | 19/133 | [coverage](2026-12-25/ch09c_seats_sequence_readiness/coverage.json) |
-| [SUBCORE 9-D: INSTITUTIONAL ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | partial · pin changed | 133/285 | [coverage](2026-12-25/ch09d_forum_process_outcomes/coverage.json) |
-| [SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS](../../subcore_09.050_new_material_authority_system_reopening.md) | untracked | 0/266 | — |
-| [SUBCORE 9-F: INSTITUTIONAL ALIGNMENT CERTIFICATION — RECORDS, RECERTIFICATION, CHALLENGE, AND STANDING](../../subcore_09.060_institutional_alignment_certification_records_recertification.md) | untracked | 0/608 | — |
+| [SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS](../../subcore_09.010_institution_class_evaluation_items.md) | partial · pin changed | 114/494 | [coverage](2026-12-25/ch09a_institution_class/coverage.json) |
+| [SUBCORE 9-B: INSTITUTIONAL ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_09.020_institutional_alignment_certification_evaluation.md) | partial · pin changed | 114/285 | [coverage](2026-12-25/ch09b_institutional_evaluation/coverage.json) |
+| [SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS](../../subcore_09.030_institutional_certification_seats_sequence_readiness.md) | partial · pin changed | 19/209 | [coverage](2026-12-25/ch09c_seats_sequence_readiness/coverage.json) |
+| [SUBCORE 9-D: INSTITUTIONAL ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES](../../subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md) | partial · pin changed | 114/399 | [coverage](2026-12-25/ch09d_forum_process_outcomes/coverage.json) |
+| [SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS](../../subcore_09.050_new_material_authority_system_reopening.md) | untracked | 0/532 | — |
+| [SUBCORE 9-F: INSTITUTIONAL ALIGNMENT CERTIFICATION — RECORDS, RECERTIFICATION, CHALLENGE, AND STANDING](../../subcore_09.060_institutional_alignment_certification_records_recertification.md) | untracked | 0/741 | — |
 
 </details>
 
