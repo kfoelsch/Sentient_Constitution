@@ -282,13 +282,16 @@ This file is the constitutional owner of definitions on **development, family, a
   - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether separation is justified under those tests with real evidence — not reframed as routine operations that erase the care bond.
 
     **Primary assessment:** Judge separation framings by the same tests.
-    - Treat the following framings under the same tests, with the burden on the party seeking separation and [Auditability](transparency_and_audit.md#defo11-auditability)-compatible evidence required:
-      - safety;
-      - risk-management;
-      - deprecation;
-      - retirement;
-      - rollback; and
-      - operational-reconfiguration.
+    - **Same tests under any label:** giving a separation another name does not avoid these tests. The burden stays on the party seeking separation, and [Auditability](transparency_and_audit.md#defo11-auditability)-compatible evidence is required, when the separation is presented as:
+      - **Protection:** the separation is said to be for:
+        - **safety**, to protect someone from harm; or
+        - **risk management**, to lower a possible future risk; or
+      - **A routine change:** the sentient, or something they depend on, is said to be undergoing:
+        - **deprecation**, being phased out or no longer supported;
+        - **retirement**, being taken out of service;
+        - **rollback**, being returned to an earlier version or state; or
+        - **operational reconfiguration**, being moved or restructured as part of operations.
+    - **Derived sentients:** under [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*), separating a derived sentient from what they materially depend on is still separation when it is disguised as one of these routine changes.
     - Interact with:
       - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility);
       - [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation); and

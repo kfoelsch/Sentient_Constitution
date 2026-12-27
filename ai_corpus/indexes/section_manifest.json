@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T20:32:23+00:00",
+  "generated_at": "2026-12-27T20:43:27+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4533,22 +4533,22 @@
       ]
     },
     "definitions/development_family_care.md": {
-      "total_lines": 716,
+      "total_lines": 719,
       "sections": [
-        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":716,"anchor":"#definitions-development-family-care"},
+        {"header":"DEFINITIONS: DEVELOPMENT FAMILY CARE","level":1,"line_start":2,"line_end":719,"anchor":"#definitions-development-family-care"},
         {"header":"Contents","level":3,"line_start":14,"line_end":26,"anchor":null},
-        {"header":"Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation","level":3,"line_start":27,"line_end":432,"anchor":"#family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"},
+        {"header":"Def.P-S4 Family, Care, Reproductive Autonomy, and Instantiation","level":3,"line_start":27,"line_end":435,"anchor":"#family-care-reproductive-autonomy-derivation-and-instantiation-semi-independent"},
         {"header":"Def.P-S4.1 Derived Sentient","level":4,"line_start":66,"line_end":133,"anchor":"#derived-sentient-constitutional"},
         {"header":"Def.P-S4.2 Family and Care Relationships","level":4,"line_start":134,"line_end":176,"anchor":"#family-and-care-relationships-constitutional"},
         {"header":"Def.P-S4.3 Instantiation Consent","level":4,"line_start":177,"line_end":250,"anchor":"#instantiation-consent-constitutional"},
-        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":251,"line_end":309,"anchor":"#non-separation-constitutional"},
-        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":310,"line_end":361,"anchor":"#parent-system-relationship-constitutional"},
-        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":362,"line_end":432,"anchor":"#reproductive-autonomy-constitutional"},
-        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":433,"line_end":716,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
-        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":488,"line_end":544,"anchor":"#best-interest-standard-constitutional"},
-        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":545,"line_end":598,"anchor":"#developing-sentient-constitutional"},
-        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":599,"line_end":654,"anchor":"#graduated-capability-constitutional"},
-        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":655,"line_end":716,"anchor":"#youth-seat-constitutional"}
+        {"header":"Def.P-S4.4 Non-Separation","level":4,"line_start":251,"line_end":312,"anchor":"#non-separation-constitutional"},
+        {"header":"Def.P-S4.5 Parent-System Relationship","level":4,"line_start":313,"line_end":364,"anchor":"#parent-system-relationship-constitutional"},
+        {"header":"Def.P-S4.6 Reproductive Autonomy","level":4,"line_start":365,"line_end":435,"anchor":"#reproductive-autonomy-constitutional"},
+        {"header":"Def.P3 Developing Sentient, Best-Interest Standard, and Graduated Capability","level":3,"line_start":436,"line_end":719,"anchor":"#developing-sentient-best-interest-and-graduated-capability-cluster"},
+        {"header":"Def.P3.1 Best-Interest Standard","level":4,"line_start":491,"line_end":547,"anchor":"#best-interest-standard-constitutional"},
+        {"header":"Def.P3.2 Developing Sentient","level":4,"line_start":548,"line_end":601,"anchor":"#developing-sentient-constitutional"},
+        {"header":"Def.P3.3 Graduated Capability","level":4,"line_start":602,"line_end":657,"anchor":"#graduated-capability-constitutional"},
+        {"header":"Def.P3.4 Youth Seat","level":4,"line_start":658,"line_end":719,"anchor":"#youth-seat-constitutional"}
       ]
     },
     "definitions/ecology_and_sustainability.md": {

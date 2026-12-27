@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2784:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2784_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2784_ARCHIVED_2026-12-27.md) (base commit `7e0685299d`). Entries retain their original wording.
-
-**Two thousand seven hundred and eighty-fifth move (Draft Subcore 7-P public infrastructure office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.1 in all 19 languages. Compared these sections with the signed baseline at move 1746; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2785:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2785_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2785_ARCHIVED_2026-12-27.md) (base commit `14f788bfb`). Entries retain their original wording.
 
 **Two thousand seven hundred and eighty-sixth move (Draft Subcore 7-Y public health office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 in all 19 languages. Compared these sections with the signed baseline at move 2469; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and thirty-third move (Extend signed infrastructure translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-P public infrastructure office headings 2, 4. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand eight hundred and thirty-fourth move (Extend signed ecology translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-Q public ecology office headings 2, 4, 5.1. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and thirty-fifth move (Frame the separation labels in Def.P-S4.4 Non-Separation, custodian, asked in session, 2026-12-27; wording only).** In [definitions/development_family_care.md](definitions/development_family_care.md), the bare list of labels (safety, risk management, deprecation, retirement, rollback, operational reconfiguration) now opens by saying that renaming a separation does not avoid the tests, groups the labels as *Protection* and *A routine change*, and gives each a short plain description. A new line points to **Article VIII-G** (*Non-Separation*), which states the same rule for derived sentients. The tests, burden, and evidence requirement are unchanged. Committed.
 
 **Next file:** [README.md](README.md)
