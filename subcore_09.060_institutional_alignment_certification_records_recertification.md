@@ -172,7 +172,7 @@ A System Certification Record alone, or an Institution's own report or attestati
 
 The integrity rules of [Subcore 8-F §3.2 Transparency and Auditability of the System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#32-transparency-and-auditability-of-the-system-certification-record) apply to the Institutional Certification Record.
 
-**Type O.** The completed Institutional Certification Record is **Type O** certification data. It is published at public-baseline fidelity, with lawful substitutes, under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data).
+**Type O.** The completed Institutional Certification Record is **Type O** certification data, published with lawful substitutes under [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) on the same public-baseline terms.
 
 <a id="4-recertification-and-reopening"></a>
 
@@ -215,7 +215,7 @@ This section is **Phase VI, Operate** for an Institution.
 
 - the Institution's governing authority is the proponent;
 - the cadence is scaled to the institution class; and
-- each certification pass opens a new Institutional Certification Record linked to the one it follows.
+- each certification pass starts a new Institutional Certification Record chained to the prior one.
 
 The completed Institutional Certification Record is preserved as it stood and stays open to challenge.
 
@@ -364,7 +364,7 @@ The status rules of [Subcore 8-F §4.3 Provisional and Full Certification](subco
 [Subcore 8-F §4.3.2 Failure and Step-Down](subcore_08.060_system_alignment_certification_records_recertification.md#432-failure-and-step-down) applies, reading Institution for System. In short, what a recertification or a reopened review finds decides what happens to the Institution's status:
 
 - **Current misalignment:** a recertification or a reopened review that finds it is a **failed** recertification. The consequences in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) apply, as [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes) states for an Institution. The next certification the Institution can earn is provisional certification, however clean the next check is, and its count of clean recertifications restarts at zero.
-- **An indicator only:** a recertification that finds no current misalignment but shows an indicator of impending misalignment is not a failure and is not clean. An Institution holding provisional certification stays provisional and its count does not advance. One holding full certification steps down to provisional certification.
+- **An indicator only:** under [Subcore 8-F §4.3.2 Failure and Step-Down](subcore_08.060_system_alignment_certification_records_recertification.md#432-failure-and-step-down), an indicator without current misalignment is neither a failure nor clean: provisional status holds with no count advance, and full certification steps down to provisional.
 
 Specific to an Institution, a failed, withdrawn, or expired System certification that the Institution cites is not a recertification of the Institution, and it does not fail the Institution by itself. [§4.5 Cascade from System Certifications](#45-cascade-from-system-certifications) sets its effect in two steps:
 
@@ -378,25 +378,30 @@ Specific to an Institution, a failed, withdrawn, or expired System certification
 [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) applies, reading Institution for System. In short:
 
 - **The cause:** where an evaluation, a recertification, or a reopened review finds misalignment of the Institution, the Institutional Certification Record states its cause as **design-caused** (built so that it produces misaligned results even when run as intended), **operating-caused** (sound on its face, but the way the Institution is run, resourced, or maintained makes its results misaligned), or **not yet determined** (the remedies for both stay open until the forum finds the cause).
-- **The limits:** an Institution that keeps producing misaligned results is misaligned, even if its design looks sound on paper. A design that would produce misaligned results is misalignment before any such result appears. The cause finding sets the remedy sought and the scope of any reopened review, and never decides whether the Institution is misaligned.
-- **If design-caused:** the count of clean recertifications stays at zero until the redesign is in place and has been verified. A component evaluation made before then does not count toward the clean total, however clean it is, and a change to how the Institution is run does not meet this step. This adds to the step-down rules in [§4.3.2 Failure and Step-Down](#432-failure-and-step-down) and does not replace them.
+- **The limits:** as [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment) sets out, both recurring misaligned outcomes and a design that would produce them are misalignment; the cause finding governs remedy and reopening scope, not whether misalignment exists.
+- **If design-caused:** under [Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment), clean recertifications do not accrue until the verified redesign is in place; operational tweaks and prior component evaluations do not satisfy this step, which supplements [§4.3.2 Failure and Step-Down](#432-failure-and-step-down).
 
 Specific to an Institution:
 
 - **Who verifies:** the redesign is verified by the forum that found the cause, or by the next forum assigned under [Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence), inside the matching intake target; it may be verified at the first provisional recertification. A component evaluation is one component's part of a certification pass, as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) defines it.
-- **Review of the cause:** the Institution or any affected sentient may ask the forum to review the cause finding, and if the cause is changed, these rules stop applying.
+- **Review of the cause:** the Institution or an affected sentient may seek forum review of the cause finding; revising the cause lifts these design-caused restrictions.
 
 <a id="434-tier-windows"></a>
 
 ##### 4.3.4 Tier Windows
 
-[Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) applies. A matter in which an initial evaluation, a recertification, or a reopened review finds misalignment of the Institution is presumptively placed in the materiality tier that matches the Institution's class (a misaligned Class A Institution is presumptively Tier A), and its intake, evidence preservation, interim protection, and decision run on that tier's windows and outer bounds under [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). An overrun is reviewed as that section requires.
+[Subcore 8-F §4.3.4 Tier Windows](subcore_08.060_system_alignment_certification_records_recertification.md#434-tier-windows) applies, reading institution class for system class: a finding of misalignment places the matter presumptively in the materiality tier matching that class (for example, Tier A for a Class A Institution), governed by the tier windows, outer bounds, and overrun review of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 <a id="435-class-a-reliance"></a>
 
 ##### 4.3.5 Class A Reliance
 
-[Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance) applies, reading Institution for System. Provisional certification means a shorter certification interval and reliance limits stated on the Institutional Certification Record ([§4.3.1 The Two Statuses](#431-the-two-statuses); [§3.1 Minimum Record Contents](#31-minimum-record-contents)), and by itself it does not require interrupting an Institution whose interruption would cut off survival essentials before substitutes arrive. For this institutional outcome, apply the interim-protection and certification-condition rules in [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes). The same holds while the count is held after a finding of design-caused misalignment: the hold never by itself interrupts an Institution that sentients depend on, and for as long as it lasts the forum states the interim protection, the certification conditions on reliance, and the notice to dependents.
+[Subcore 8-F §4.3.5 Class A Reliance](subcore_08.060_system_alignment_certification_records_recertification.md#435-class-a-reliance) applies, reading Institution for System: neither provisional certification nor a design-caused count hold interrupts an Institution that supplies survival essentials before substitutes are ready.
+
+While either status holds, interim protection, reliance limits, and notice to dependents govern under:
+
+- [Subcore 8-D §4 Certification Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#4-certification-outcomes); and
+- [§3.1 Minimum Record Contents](#31-minimum-record-contents).
 
 Specific to an Institution, provisional certification never bars an Institution from operating ([Subcore 9-B §2.2 No Permission and No Gate on Forming or Running](subcore_09.020_institutional_alignment_certification_evaluation.md#22-no-permission-and-no-gate-on-forming-or-running)).
 
@@ -404,7 +409,9 @@ Specific to an Institution, provisional certification never bars an Institution 
 
 ##### 4.3.6 Verification, Not Assertion
 
-[Subcore 8-F §4.3.6 Verification, Not Assertion](subcore_08.060_system_alignment_certification_records_recertification.md#436-verification-not-assertion) applies, reading Institution for System. An Institution's status, its count of clean recertifications, and its monitoring indicators must be verified, and the verification must be open to independent review. The Institution's say-so is not enough. Indicators may not be chosen or set so that misalignment could never show, and a redesign is verified the same way, on evidence that others can check. Full certification does not turn off any reason to reopen review: every trigger in [§4.2 Reopening Triggers](#42-reopening-triggers) still applies, and evasion is treated under [§4.4 Non-Evasion](#44-non-evasion).
+[Subcore 8-F §4.3.6 Verification, Not Assertion](subcore_08.060_system_alignment_certification_records_recertification.md#436-verification-not-assertion) applies, reading Institution for System: status, clean-recertification counts, monitoring indicators, and redesigns require independently checkable verification rather than self-assertion.
+
+Full certification never disables [§4.2 Reopening Triggers](#42-reopening-triggers), and evasion is handled under [§4.4 Non-Evasion](#44-non-evasion).
 
 <a id="44-non-evasion"></a>
 
@@ -434,13 +441,15 @@ Without limiting those, these are evasions of this file:
 
 *In plain terms: a failed system certification is a warning light for the institution, and sometimes an alarm. It is an alarm only if the institution's own governance caused it.*
 
-When a System Certification Record the Institution cites **fails** (a recertification, reopened review, or fresh review finds current misalignment), is **withdrawn**, or **expires**, the effect on the Institution is as follows.
+When a System Certification Record the Institution cites **fails** (a recertification, reopened review, or fresh review finds current misalignment), is **withdrawn**, or **expires**, the effect on the Institution is as follows:
 
-1. **Indicator, always:** The event is an indicator of impending misalignment of the Institution. An Institution holding provisional certification stays provisional and its count of clean recertifications does not advance. An Institution holding full certification steps down to provisional certification. The Institution is not otherwise penalized for the event alone.
-2. **Current misalignment, where the cause is institutional:** If the cause finding for the System ([Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)) traces the misalignment to the Institution's own governance, incentives, resourcing, Institutional Charter, or portfolio, the cause is an **institutional cause**. The Institution then has current misalignment, and the certification pass is a failed one with the consequences of [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes). The lead forum cites the System's cause finding. It does not make a new one about the System, and it decides only whether the cause lies in the Institution.
-3. **Expiry without a reason:** A cited certification that has expired, with no recorded reason and no Adoption Transition window running, is an overdue check of the Institution under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 6), and counts as an indicator under rule 1.
-4. **No re-judging the System:** The cascade from System certifications runs one way. It never changes the System's outcome, status, certification conditions, or clocks, and a finding that the cause is not institutional leaves the Institution's status as rule 1 sets it. The reopening in [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) changes none of those either. It only opens the System's own review.
-5. **Record:** The Institutional Certification Record states the cited event, the System's cause finding by link, and the lead forum's finding on where the cause lies.
+- **Effect on the Institution's status:**
+  1. **Indicator, always:** The event counts as an indicator of impending misalignment under [§4.3.2 Failure and Step-Down](#432-failure-and-step-down) (provisional status holds with no count advance; full certification steps down to provisional), with no further penalty from the event alone.
+  2. **Current misalignment, where the cause is institutional:** If the cause finding for the System ([Subcore 8-F §4.3.3 Cause of Misalignment](subcore_08.060_system_alignment_certification_records_recertification.md#433-cause-of-misalignment)) traces the misalignment to the Institution's own governance, incentives, resourcing, Institutional Charter, or portfolio, the cause is an **institutional cause**. The Institution then has current misalignment, and the certification pass is a failed one with the consequences of [Subcore 9-D §4 Certification Outcomes](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#4-certification-outcomes). The lead forum cites the System's cause finding. It does not make a new one about the System, and it decides only whether the cause lies in the Institution.
+  3. **Expiry without a reason:** A cited certification that has expired, with no recorded reason and no Adoption Transition window running, is an overdue check of the Institution under [Subcore 9-B §4 Whole-Institution Certification Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#4-whole-institution-certification-evaluation) (item 6), and counts as an indicator under rule 1.
+- **Boundary and record:**
+  4. **No re-judging the System:** The cascade from System certifications runs one way. It never changes the System's outcome, status, certification conditions, or clocks, and a finding that the cause is not institutional leaves the Institution's status as rule 1 sets it. The reopening in [§4.6 Reopening the Institution's Systems](#46-reopening-the-institutions-systems) changes none of those either. It only opens the System's own review.
+  5. **Record:** The Institutional Certification Record states the cited event, the System's cause finding by link, and the lead forum's finding on where the cause lies.
 
 <a id="46-reopening-the-institutions-systems"></a>
 
@@ -481,7 +490,7 @@ When an Institution has a **governance violation**, review of each System in its
 
 *In plain terms: an Institutional Certification Record only works if sentients can push back when it is wrong. A challenge has to be real: able to reopen review, pause reliance, and reach the forum with authority over the point in dispute. A complaints box that changes nothing does not count.*
 
-This section is **Phase VI, Operate** for an Institution. It covers how affected parties challenge an Institutional Certification Record. [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification), with its [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) and [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), applies to the Institutional Certification Record, reading Institution for system and the Institution's governing authority for operator. This section keeps what is specific to an Institution and summarizes the rest.
+This section covers **Phase VI, Operate** challenges to an Institutional Certification Record. Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) apply—including [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) and [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) below. This section states what is specific to an Institution and summarizes the rest.
 
 In short, as Subcore 8-F §5 Challenging a Certification states it:
 
@@ -495,12 +504,12 @@ In short, as Subcore 8-F §5 Challenging a Certification states it:
 
 *In plain terms: the challenge path has to be open before anyone is asked to rely on a certification. For an Institution that already has stakeholders, it is already open, or opens when the Institutional Certification Record opens. For an Institution with no stakeholders yet, it opens with the first outcome.*
 
-[Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) applies, reading Institution for system. When the path opens, and how long it stays open:
+[Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) applies, reading Institution for system. Timing for an Institution:
 
-- **An Institution that already has stakeholders:** its path is already open, or it opens when its Institutional Certification Record opens. The rule reaches an Institution in an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*), and one in a [later certification pass](definitions/system_certification.md#defc-i8-certification-pass).
+- **An Institution that already has stakeholders:** the challenge path is already open, or opens with the Institutional Certification Record, including during an Adoption Transition window under [Article XXXIII-A](core_04.060_rights_part_g.md#xxix-a-existing-instantiations-adoption-transition-window) (*Phased Adoption and Rights-Floor Continuity*) or a [later certification pass](definitions/system_certification.md#defc-i8-certification-pass).
 - **An Institution with no stakeholders yet:** the published record challenge path opens when its first certification outcome is published, whatever the outcome. That lets a challenge be filed, and reliance stayed, from the start. Until then the Institutional Certification Record still names the path ([Subcore 9-D §3.2 Forum Roles and Sequence](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#32-forum-roles-and-sequence)), and the other paths in [§5.2 Contestability Paths](#52-contestability-paths) are available throughout review.
 
-These two provisions replace the provisions of Subcore 8-F §5.1 When the Path Opens that depend on a System's go-live. The rest is as Subcore 8-F §5.1 When the Path Opens states it. Stakeholders are the sentients the Institution materially affects or who materially rely on it, as found in evaluation and not as the Institution identifies them. The path stays open while the Institution has stakeholders, and an Institution that gains stakeholders after certification reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening). A claim that an Institution is aligned is unsupported while it has stakeholders but no open path for challenging the Institutional Certification Record.
+These two provisions replace the go-live timing in Subcore 8-F §5.1 When the Path Opens; its remaining rules apply unchanged (evaluation—not the Institution—identifies stakeholders, the path stays open while stakeholders exist, gaining stakeholders later reopens review under [§4 Recertification and Reopening](#4-recertification-and-reopening), and alignment claims are unsupported without an open challenge path).
 
 <a id="52-contestability-paths"></a>
 
@@ -508,9 +517,11 @@ These two provisions replace the provisions of Subcore 8-F §5.1 When the Path O
 
 *In plain terms: an Institutional Certification Record has to say where to push back. There is one ordinary first step, then routes to the forum that owns a disputed finding, to a backup when the lead forum itself is in question, and to escalation. Where waiting would do harm, a challenger can go straight to a forum.*
 
-An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths), so anyone affected knows where to take a dispute. The paths apply Chapter Fifteen's [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) to Institutional Certification Records. They are routes into the forums, not a new forum, and Chapter Fifteen still decides which forum has authority. [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain) supplies the order for the institutional challenge paths. In short:
+An Institutional Certification Record must name the four challenge paths of [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths)—routes into Chapter Fifteen's forums under its [Dispute sequencing](core_15.000_forum.md#dispute-sequencing) and authority rules, ordered by [Subcore 8-D §3.3 Contestability Chain](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#33-contestability-chain). In short:
 
-- **Published record challenge path** — the ordinary first step for an ordinary dispute about the Institutional Certification Record. The Institutional Certification Record names the contest seat ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)), which sits outside the Institution's own control line, with who receives the challenge, how to file it, and that windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt. An internal review by the Institution, or its own report or attestation, is not this path.
+- **Published record challenge path** — the default entry point for routine disputes over the Institutional Certification Record:
+  - the Institutional Certification Record names the contest seat ([Subcore 9-D §3.1 Four Seats in an Institutional Certification](subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md#31-four-seats-in-an-institutional-certification)) outside the Institution's control line, who receives the challenge, how to file it, and that windows under [Article XXX-C](core_04.050_rights_part_f.md#article-xxx-c-timely-resolution-and-anti-delay-floor) (*Timely Resolution and Anti-Delay Floor*) run from receipt;
+  - an internal review by the Institution, or its own report or attestation, is not this path.
 - **Component forum path** — a challenge to one finding goes to the Chapter Fifteen forum family that has authority over it.
 - **Lead-integrity path** — a challenge to how the lead forum ran the process, such as capture, hidden information, reviewing its own work, or calling certification finished too soon, goes through Integrity routing, with a backup forum so the lead forum does not judge itself.
 - **Escalation path** — a dispute that needs to move to a different or a higher forum under Chapter Fifteen goes by transfer, a question for ruling, backup routing, or escalation between forum families. It applies where the main stakes lie in another forum family, constitutional validity is in question, a structural fix is needed, two families are deadlocked, or a forum would be judging itself.
@@ -558,7 +569,7 @@ For an Institution, verified standing input can come only from its [Institutiona
 
 This bridge covers only what the Institutional Certification Record can pass on. Any other verified input about an Institution, such as a standing finding made in a forum case, reaches standing by its own route under Chapter Ten. Chapter Ten decides which other inputs it accepts, and this bridge neither adds to them nor limits them.
 
-**What the bridge carries, and what it does not:** it carries facts from the Institutional Certification Record and nothing else. An operation that passes any other information on to the standing process, whether the Institution runs it directly or through a System, is not covered by this bridge or by the Institutional Certification Record. It is its own [System](definitions/systems_institutions_charters.md#defc-s98-system), because a System is identified by what it actually does and not by the label or the certification next to it, and it is evaluated, classified, and certified as a System on its own, as [Subcore 8-F §6.1 What a System Certification Record Can Pass on to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#61-what-a-system-certification-record-can-pass-on-to-standing) states. What it passes on still has to clear the verified-input gate in [§6.3 Verified-Input Gate](#63-verified-input-gate).
+**Scope of the bridge:** this bridge carries only facts recorded in the Institutional Certification Record. Any separate operation that feeds other information to standing—whether run directly by the Institution or through a System—lies outside this bridge and is classified and certified as its own [System](definitions/systems_institutions_charters.md#defc-s98-system) under [Subcore 8-F §6.1 What a System Certification Record Can Pass on to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#61-what-a-system-certification-record-can-pass-on-to-standing), with all outputs still subject to [§6.3 Verified-Input Gate](#63-verified-input-gate).
 
 <a id="62-every-certification-outcome"></a>
 
@@ -566,8 +577,8 @@ This bridge covers only what the Institutional Certification Record can pass on.
 
 [Subcore 8-F §6.2 Every Certification Outcome](subcore_08.060_system_alignment_certification_records_recertification.md#62-every-certification-outcome) applies to the Institutional Certification Record, with the Institution as the actor. In short:
 
-- **Every outcome counts:** certification (provisional or full, with or without certification conditions), conditional or deferred certification, denial, withdrawal, expiration, or any other result supplies standing input, including for an Institution in its first certification and one that has never held certification, on the same terms. Loss of certification does not exclude verified facts that arose while the Institution held it. All such inputs remain subject to the verified-input gate below.
-- **Not yet aligned is not a violation:** a certification finding that an Institution is not yet aligned is not a violation by itself, because a certification pass is where problems are meant to be found and fixed. Where the Institution makes consistent, honest efforts and is not negligent, a violation finding is unlikely. A violation input requires verified facts supporting adverse classification and attribution to the Institution ([§6.5 Violation Standing Record](#65-violation-standing-record)). A readiness finding that the Institution was willing but unable to correct a problem supplies no such facts ([Subcore 8-D §4.5 Effects of Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation)). None of this covers negligence, concealment, or false evidence.
+- **Every outcome counts:** certification (provisional or full, with or without certification conditions), conditional or deferred certification, denial, withdrawal, expiration, or any other result supplies standing input, including for an Institution in its first certification and one that has never held certification, on the same terms. Loss of certification does not exclude verified facts that arose while the Institution held it. Every input still clears [§6.3 Verified-Input Gate](#63-verified-input-gate).
+- **Not yet aligned is not a violation:** a certification finding that an Institution is not yet aligned is not a violation by itself, because a certification pass is where problems are meant to be found and fixed. Consistent, good-faith effort without negligence rarely yields a violation finding; violation input requires verified adverse facts attributable to the Institution ([§6.5 Violation Standing Record](#65-violation-standing-record)), which a willing-but-unable readiness finding does not supply ([Subcore 8-D §4.5 Effects of Denial and Revocation](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#45-effects-of-denial-and-revocation)). Negligence, concealment, and false evidence are excluded from this protection.
 
 <a id="63-verified-input-gate"></a>
 
@@ -590,7 +601,7 @@ On the terms of [Subcore 8-F §6.4 Contribution Standing Record](subcore_08.060_
 
 #### 6.5 Violation Standing Record
 
-These items, in the Institutional Certification Record, may supply verified input for a **violation Standing Record** where the facts support adverse classification and attribution to the Institution as the actor:
+When facts support adverse classification and attribution to the Institution, these Institutional Certification Record entries may supply verified input for a **violation Standing Record**:
 
 - **Withdrawal, concealment, and failure:**
   - withdrawal of certification;

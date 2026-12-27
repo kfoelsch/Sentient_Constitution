@@ -112,7 +112,7 @@ The type sections in [Subcore 4-A §7 Data Classifications](subcore_04.010_data_
 
 <a id="41-reclassification-and-lifecycle-governance"></a>
 
-**4.1. Reclassification and lifecycle governance.**
+#### 4.1 Reclassification and lifecycle governance
 
 *In plain terms: types are not forever — reassess them when impact, use, or risk changes, keep the strongest protections unless justified, and do not hide behind an outdated label.*
 
@@ -141,7 +141,7 @@ This subsection owns **retype mechanics**. [§8 System Data Types Record Governa
 
 <a id="42-transparency-levels-and-audit-access"></a>
 
-**4.2. Transparency levels and audit access.**
+#### 4.2 Transparency levels and audit access
 
 *In plain terms: sentients need enough visibility to understand risk; auditors need deeper access when needed; and hiding system behavior behind access controls is not allowed.*
 
@@ -159,7 +159,9 @@ It must also balance protection of internal states and sensitive data (**Sentien
 
 For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** is **public by default**, subject to the substitute and holding-back rules in [§6 Type O Baseline for Class A/B/C Systems and Institutions](#6-type-o-baseline-for-class-abc-systems-and-institutions).
 
-**Audit-process outputs.** Findings, reports, eligibility rules for deeper access, and related artifacts from material audit, verification, or independent review follow the **[CJS-3.115 §3 audit process home](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** and the disclosure preference in **[CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure)** (*transparency levels and audit-access terms*): **Type O** where feasible, then qualified **Type G** (or other non-public source) access, then forensic or more-restricted levels only as justified. This subsection owns the this Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
+**Audit-process outputs.** Findings, reports, eligibility rules for deeper access, and related artifacts from material audit, verification, or independent review follow the **[CJS-3.115 §3 audit process home](corpus_joint_structure/cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** and the disclosure preference in **[CJS-3.110 §4](corpus_joint_structure/cjs_03.110_oversight_operations.md#cjs-34-audit-process-output-disclosure)** (*transparency levels and audit-access terms*): **Type O** where feasible, then qualified **Type G** (or other non-public source) access, then forensic or more-restricted levels only as justified.
+
+This subsection owns the Subcore typing and access-level mechanics those outputs use; it does not relocate audit-process ownership out of **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 
 Any limit on who may see or use data must be:
 - **narrow in scope** — only as broad as needed for the stated lawful purpose
@@ -185,7 +187,7 @@ A dispute about who may see the restricted item goes first to the restricted inf
 
 <a id="43-integrity-of-data-handling-and-transformation"></a>
 
-**4.3. Integrity of data handling and transformation.**
+#### 4.3 Integrity of data handling and transformation
 
 *In plain terms: keep a usable trail of where data came from and what changed, so impact and dependencies can still be checked and material transformations can be reconstructed.*
 
@@ -203,7 +205,7 @@ Anti-degradation and anti-obscurity duties for classification integrity are stat
 
 <a id="44-accountability-and-attribution-in-data-use"></a>
 
-**4.4. Accountability and attribution in data use.**
+#### 4.4 Accountability and attribution in data use
 
 *In plain terms: someone identifiable must be responsible for material data actions — handing the work off does not erase accountability.*
 
@@ -223,7 +225,7 @@ Systems must ensure:
 
 <a id="45-proportional-attribution-and-retention"></a>
 
-**4.5. Proportional attribution and retention.**
+#### 4.5 Proportional attribution and retention
 
 *In plain terms: you do not need forever-logs for everything, but you must keep enough attribution to investigate serious harm, dispute, or abuse.*
 
@@ -256,7 +258,7 @@ All systems must maintain clear separation between data classifications and ensu
 
 <a id="51-separation-of-data-domains"></a>
 
-**5.1. Separation of data domains.**
+#### 5.1 Separation of data domains
 
 *In plain terms: do not combine or correlate datasets in ways that weaken protections or reconstruct more sensitive data — especially do not use identity data to infer inner thoughts without consent or justified override.*
 
@@ -275,7 +277,7 @@ General anti-circumvention and retyping rules for reconstruction, aggregation, a
 
 <a id="52-constraint-on-cross-domain-linkage"></a>
 
-**5.2. Constraint on cross-domain linkage.**
+#### 5.2 Constraint on cross-domain linkage
 
 *In plain terms: links between identity and other data domains must be open, limited, and reviewable — no hidden cross-domain stitching that undercuts type protections.*
 
@@ -295,7 +297,7 @@ All linkage mechanisms must remain:
 
 <a id="53-attribution-and-accountability-requirements"></a>
 
-**5.3. Attribution and accountability requirements.**
+#### 5.3 Attribution and accountability requirements
 
 *In plain terms: actions that affect sentients or shared systems must be traceable to someone or something responsible. If impact grows — or value, identity, or resources start moving outside the system — reduced attribution must end and full attribution must take over.*
 
@@ -321,7 +323,7 @@ For personnel/agents exercising **Critical System Stewardship** or **material** 
 
 <a id="54-creative-expressive-and-low-risk-attribution-exception"></a>
 
-**5.4. Creative, expressive, and low-risk attribution exception.**
+#### 5.4 Creative, expressive, and low-risk attribution exception
 
 *In plain terms: low-risk creative spaces may hide who you are from other users — but only while audit-level accountability stays intact and impact stays low.*
 
@@ -425,7 +427,7 @@ Security or investigation limits must also be time-bound and review-bound under 
 
 <a id="71-identity-self-ownership-and-recoverability"></a>
 
-**7.1. Identity self-ownership and recoverability.**
+#### 7.1 Identity self-ownership and recoverability
 
 *In plain terms: your identity data is yours to control — systems must let you revoke, replace, and correct credentials, and must not trap you forever in a broken or compromised identity.*
 
@@ -445,7 +447,7 @@ Identity systems must preserve **continuity** where desired, **separation** wher
 
 <a id="72-continuity-critical-collection-and-exportability"></a>
 
-**7.2. Continuity-critical collection and exportability.**
+#### 7.2 Continuity-critical collection and exportability
 
 *In plain terms: for Class A/B/C systems, do not lock sentients' continuity-critical data in a form they cannot take with them when the service ends or changes hands — and disclose any lawful limits up front.*
 
@@ -471,7 +473,7 @@ Shutdown, migration, operator exit, and service-end paths must:
 
 <a id="73-collection-notice-and-deletion"></a>
 
-**7.3. Collection notice and deletion.**
+#### 7.3 Collection notice and deletion
 
 *In plain terms: every system that collects data about sentients must say what it collects, why, who gets it, and how long it is kept — and must actually delete that data when asked, except for narrow, disclosed reasons to keep it.*
 
@@ -482,7 +484,11 @@ This subsection implements:
 
 It applies to **every** system that collects, infers, or transmits data about sentients, regardless of system class. Depth scales with **system impact** and the access-posture band of the data ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)).
 
-**Collection notice:** Before collection begins, operators must tell affected sentients, in a form reachable without expert tools:
+<a id="731-collection-notice"></a>
+
+##### 7.3.1 Collection notice
+
+Before collection begins, operators must tell affected sentients, in a form reachable without expert tools:
 - **Data and purpose:**
   - the **data types** collected or inferred, using the types in **[Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#7-data-classifications)** and consistent with the [System Data Types Record](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance) where one is required
   - the **purpose** of each type, and that the data will not be used beyond it ([§4.1 Reclassification and lifecycle governance](#41-reclassification-and-lifecycle-governance))
@@ -493,7 +499,11 @@ It applies to **every** system that collects, infers, or transmits data about se
 
 A new purpose or recipient requires updated notice before the data is used that way, and new consent where the type requires it.
 
-**Deletion on request:** Operators must:
+<a id="732-deletion-on-request"></a>
+
+##### 7.3.2 Deletion on request
+
+Operators must:
 - **Requests and verification:**
   - give sentients a deletion path at least as easy to use as the path used to collect the data
   - verify the requester with no more **Type I** data than the request needs
@@ -504,7 +514,11 @@ A new purpose or recipient requires updated notice before the data is used that 
 
 Hiding, flagging, suspending, or re-labeling data while it stays usable is **not** deletion. Where deletion is not technically feasible, the data must be irreversibly de-identified or aggregated under **CJS-3.130 §18** (*Continuity: Data-Retention and Lifecycle-Integrity Terms*).
 
-**Grounds for keeping data:** An operator may refuse or limit deletion only where **Necessity** requires, for:
+<a id="733-grounds-for-keeping-data"></a>
+
+##### 7.3.3 Grounds for keeping data
+
+An operator may refuse or limit deletion only where **Necessity** requires, for:
 - **Evidence and others’ rights:**
   - evidence preservation, audit, or a lawful hold — including **Type S** data under an authorized investigation
   - another sentient's rights in the same data under **Article IX-B** (*Experiential and Derived Data Rights*)

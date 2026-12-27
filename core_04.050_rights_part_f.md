@@ -487,7 +487,11 @@ This Article sets out the limits on voting locks and special locks:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §5 Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint) (2.000 §5), [Chapter Two §7 Freedom](core_02.000_values_principles.md#7-freedom-bounded-agency) (2.000 §7), and [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) (2.020 §12.2.3).
-- Downstream: [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity), [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1), [Chapter Thirteen §3.2 Plain Statement of Effect and Burden](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden) (13.000 §3.2), and [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) (13.000 §3.3).
+- Downstream:
+  - [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continuity);
+  - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1);
+  - [Chapter Thirteen §3.2 Plain Statement of Effect and Burden](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden) (13.000 §3.2);
+  - [Chapter Thirteen §3.3 Public Notice of Violation Findings](core_13.000_final_effect_restoration_enforcement.md#33-public-notice-of-violation-findings) (13.000 §3.3).
 - Read with: **Article VII-B** (*Self-Ownership of Mind*); **Article XXVIII-A** (*Standing Distinction*); **Subcore 4-A** (*Data Types*).
 </details>
 

@@ -13,6 +13,8 @@
 
 <br>
 
+Subcore 12-B is the constitutional owner of **post-merits protective containment, adjudication sandboxes, and Long-Term Protective Stasis**.
+
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
 

@@ -105,7 +105,7 @@ The System Certification Record must identify, at minimum:
 The System Certification Record must identify, at minimum:
 
 - **System Classification Record:** the [System Classification Record](definitions/system_certification.md#defc-s83-system-classification-record), or its required contents under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*), reflecting the evaluation under [Subcore 8-B §3 System Class Evaluation](subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation), stating:
-  - **Class and reasons:**
+  - **System class and reasons:**
     - the assigned system class;
     - the classification rationale;
     - key assumptions, including material-impact assumptions;

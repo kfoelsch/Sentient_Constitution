@@ -14,6 +14,8 @@
 
 <br>
 
+Subcore 16-C is the constitutional owner of **forum continuity floors**.
+
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: when a forum is degraded or in an emergency, some things must keep working. This file says what may never be lost, when a continuity mode may start, and the minimum functions that must survive.*

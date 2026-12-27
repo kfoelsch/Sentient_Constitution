@@ -66,9 +66,11 @@ LINK_RE = re.compile(r"\[(?P<text>[^\]]*)\]\((?P<target>[^)\s]+)(?P<rest>[^)]*)\
 ANCHOR_ID_RE = re.compile(r'(<a\s+id=")([^"]+)(")')
 
 # Words that already qualify "class": "system class", "impact class", "risk class",
-# and Chapter Nine's defined term "institution class" (heading "Institution Class Evaluation").
+# "intake class" (forum intake tiers in CF-15.415 §3), and Chapter Nine's defined
+# term "institution class" (heading "Institution Class Evaluation").
 QUALIFIERS = {
     "system", "system's", "system’s", "systems'", "systems’", "impact", "risk",
+    "intake",
     "institution", "institution's", "institution’s", "institutions'", "institutions’",
 }
 # "handling class" may name a data-handling tier, not the system class; a person decides.

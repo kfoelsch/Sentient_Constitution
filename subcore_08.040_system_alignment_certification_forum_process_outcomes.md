@@ -258,7 +258,7 @@ Where a system materially affects how a community governs itself, Sentient Forum
 
 ##### 3.1.6 Institutional Forums
 
-Where an institution is involved, Institutional Forums supply the component findings on its mandate, supervision, class, and duties, and decide whether certification would preserve or defeat the Chapter Four Rights Floors when those floors are materially involved. Their role in full, with the list of those floors, is in [Subcore 8-C §4.3 Institutional Forums](subcore_08.030_certification_seats_forum_roles_sequence.md#43-institutional-forums).
+Where an institution is involved, Institutional Forums supply the component findings on its mandate, supervision, institution class, and duties, and decide whether certification would preserve or defeat the Chapter Four Rights Floors when those floors are materially involved. Their role in full, with the list of those floors, is in [Subcore 8-C §4.3 Institutional Forums](subcore_08.030_certification_seats_forum_roles_sequence.md#43-institutional-forums).
 
 <a id="317-constitutional-and-other-regular-forum-families"></a>
 

@@ -14,6 +14,8 @@
 
 <br>
 
+Subcore 16-D is the constitutional owner of **forum record retention and custody**.
+
 ### 1. Purpose, Role, and Scope
 
 *In plain terms: a forum's records must outlast outages, capture, and time. This file says who may see each Forum Case Record entry, which entries get a physical backup kept offline, which Essential Records must be kept in three regions, and who keeps the public and sealed shelves.*

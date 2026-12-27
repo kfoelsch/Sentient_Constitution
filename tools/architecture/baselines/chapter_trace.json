@@ -1,34 +1,5 @@
 {
   "rule": "CHAPTER-NUMBER-01",
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
-  "entries": [
-    {
-      "key": "core_04.050_rights_part_f.md::5da43672efc6",
-      "snippet": "- Downstream: [Subcore 10-F §4 Automatic Integration, Review, and Continuity](subcore_10.060_standing_integration.md#4-automatic-integration-review-and-continui"
-    },
-    {
-      "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::fc1ba00d6615",
-      "snippet": "- Topic routing (primary owner): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*"
-    },
-    {
-      "key": "corpus_forum/cf_15.405_forum_formation_chamber_structure.md::fc1ba00d6615#2",
-      "snippet": "- Topic routing (primary owner): **CJS-R02** (*Forum chambers, divisions, and designated panels (Chapter Fifteen fa…*) in **CJS-0.105 §1** (*Cross-File Routing*"
-    },
-    {
-      "key": "corpus_forum/cf_15.470_staffing_reserve_capacity_structural_records.md::e90d4ba1d168",
-      "snippet": "- Topic routing (primary owner): **CJS-R13** (*Forum staffing, shared administration, structural review, structural re…*) in **CJS-0.105 §1** (*Cross-File Routi"
-    },
-    {
-      "key": "corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md::db51b5f87a48",
-      "snippet": "- Topic routing (primary owner): **CJS-R15** (*Contest-integrity monitoring (contest-pathway integrity, not merits)*) in **CJS-0.105 §1** (*Cross-File Routing*)"
-    },
-    {
-      "key": "corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md::e9d0bb4c4162",
-      "snippet": "- Topic routing (primary owner): **CJS-R01** (*Delegated binding bodies and hybrid composition (non-forum institutions)*) in **CJS-0.105 §1** (*Cross-File Routi"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_03.140_odef_parse_mechanics.md::0782f84c2c33",
-      "snippet": "- Read with: **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*); **CJS-3.140 §14** (*Operational Clusters*); [CJS-3.105 Operational Cl"
-    }
-  ]
+  "entries": []
 }
