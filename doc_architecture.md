@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2738:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2738_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2738_ARCHIVED_2026-12-27.md) (base commit `bd59c160a`). Entries retain their original wording.
-
-**Two thousand seven hundred and thirty-ninth move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.3, 6, 6.1, 6.2, 6.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
+**Historical moves 2626–2739:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2739_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2739_ARCHIVED_2026-12-27.md) (base commit `89786b322d`). Entries retain their original wording.
 
 **Two thousand seven hundred and fortieth move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7, 7.1, 7.2, 7.3, 7.4, 7.5, 8, 8.1, 8.2, 8.3, 9, 9.1, 9.2, 9.3, 10, 10.1, 10.2, 10.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and eighty-seventh move (Draft Subcore 7-Q public ecology office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 in all 19 languages. Compared these sections with the signed baseline at move 1746; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and eighty-eighth move (Move the countercyclical default into the cycle gauge section, custodian decision, 2026-12-27, wording only).** Subcore 17-B §4.3 (*Moving Against the Economy Is the Default*) is now §5.4, beside the gauge it refers to. No rule changes. Committed.
+
+**Two thousand seven hundred and eighty-ninth move (Draft Subcore 2-A process monitoring and statistical process control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2 in all 19 languages. Compared these sections with the signed baseline at move 2231; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
