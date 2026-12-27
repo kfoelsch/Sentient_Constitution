@@ -3,66 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_17.010_taxation.md::08115186b061",
-      "snippet": "§4.5 The Profits Tax Floor: 4 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::08d52a005626",
-      "snippet": "§10 Outcome Review Measures: 4 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::1ff22d2e75ce",
-      "snippet": "§7.3 Fair and Even Enforcement: 3 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::2cd5e644fb0d",
-      "snippet": "§4.7 Environmental Permit Markets: 5 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::37bb3d62cbec",
-      "snippet": "§4.6 Tax Incentives: 4 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::60dbb343602b",
-      "snippet": "§5.2 Allowed Only with Reasons and Review: 3 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::88953ca89cba",
-      "snippet": "§3 Tests Every Tax Must Pass: 2 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::b62ddf72c727",
-      "snippet": "§8 Making and Changing Tax Rules: 3 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::dff59f16d0b4",
-      "snippet": "§5.1 Never Allowed: 3 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::e7c37d46b1b7",
-      "snippet": "§4.2 Preferred Designs: 4 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::f3fc4a71dec9",
-      "snippet": "§6 Ease of Use: 3 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::f8d70681015a",
-      "snippet": "§9 Taxpayer Rights: 4 groups"
-    },
-    {
-      "key": "subcore_17.010_taxation.md::f973b301a967",
-      "snippet": "§4.1 Revenue Priorities: 5 groups"
-    },
-    {
-      "key": "subcore_18.010_special_enforcement.md::598e2ffbc8e1",
-      "snippet": "§4 Money, Assets, and Seizure: 3 groups"
-    },
-    {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::40d9a1cfb638",
-      "snippet": "§12.1 The List: 4 groups"
-    },
-    {
       "key": "subcore_19.030_voting_entitlement.md::2cef3dde4a82",
       "snippet": "§7.2 Second Vote after Fast Growth (Adopter-Tunable): 3 groups"
     },

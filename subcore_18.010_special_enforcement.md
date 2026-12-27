@@ -279,21 +279,35 @@ The SEO must follow [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](s
 
 *In plain terms: money and property are frozen or taken so that harm can be repaired. Before taking anything, freeze it. A freeze has an end date. What a sentient needs to live is not taken, unless they threaten violence and refuse to surrender. Anyone else with a claim gets heard. Anything taken goes to fixing the harm, never to the enforcement body that took it, and anything taken in excess is given back.*
 
-Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 18-B §3 Money, Assets, and Seizure](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are:
+Freezing, seizing, taking, and recovering money, funds, and other assets serve [remediation](definitions/accountability_and_redress.md#defa-s119-redress-and-remediation): securing what sentients harmed by a violation are owed, and keeping assets from being moved or used for further harm. The full text is in [Subcore 18-B §3 Money, Assets, and Seizure](subcore_18.020_special_enforcement_procedure.md#3-money-assets-and-seizure). Its guarantees are set out in the subsections below.
 
-- **Freezes and limits:**
-  - **Freeze first, and freezes end** ([Subcore 18-B §3.1 Freezes](subcore_18.020_special_enforcement_procedure.md#31-freezes)): a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier.
-  - **The protected minimum:** what a sentient needs to meet survival essentials, for themselves and their dependents, and a published floor amount of money are never frozen or seized. The only exception is a standoff with a sentient that is an active safety threat, and even then what dependents and other occupants need stays protected ([Subcore 18-B §3.2 The Protected Minimum](subcore_18.020_special_enforcement_procedure.md#32-the-protected-minimum)).
-- **Assets and claims:**
-  - **Assets used for harm:**
-    - **Immediate action** ([Subcore 18-B §3.3 Seizure, Third Parties, and Return](subcore_18.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return)): an asset being used for violence or active harm may be taken at once.
-    - **Claims:** anyone who claims an interest in the asset is heard as soon as the harm stops.
-    - **Return to the owner:** if the owner took no part in the harm, the asset is returned to that owner or the owner's loss is made good once the asset is no longer needed to stop the harm.
-    - **No return to the user:** the asset is never returned to the sentient who used it to cause harm.
-  - **Third parties and dependents:** for other seizures, anyone with a claim is heard before the seizure. No seizure leaves dependents without survival essentials.
-- **Profit and hidden assets:**
-  - **No profit, and excess returned:** nothing taken goes to the enforcement body's budget, no one is paid by the size of a seizure, an accounting goes to the affected party, and anything taken beyond what the binding order requires is returned.
-  - **Hidden assets and institutions:** look-through, anti-evasion, and institutional sanctions follow the rules named in [Subcore 18-B §3.4 Hidden Assets and Institutions](subcore_18.020_special_enforcement_procedure.md#34-hidden-assets-and-institutions).
+<a id="41-freezes-and-limits"></a>
+#### 4.1 Freezes and Limits
+
+Freezes precede seizure and always respect the protected survival minimum:
+
+- **Freeze first, and freezes end** ([Subcore 18-B §3.1 Freezes](subcore_18.020_special_enforcement_procedure.md#31-freezes)): a freeze comes before any seizure, and lasts no longer than the outer bound of the matter's tier.
+- **The protected minimum:** what a sentient needs to meet survival essentials, for themselves and their dependents, and a published floor amount of money are never frozen or seized. The only exception is a standoff with a sentient that is an active safety threat, and even then what dependents and other occupants need stays protected ([Subcore 18-B §3.2 The Protected Minimum](subcore_18.020_special_enforcement_procedure.md#32-the-protected-minimum)).
+
+<a id="42-assets-and-claims"></a>
+#### 4.2 Assets and Claims
+
+Assets used for harm may be taken immediately, while third-party owners and dependents remain protected:
+
+- **Assets used for harm:**
+  - **Immediate action** ([Subcore 18-B §3.3 Seizure, Third Parties, and Return](subcore_18.020_special_enforcement_procedure.md#33-seizure-third-parties-and-return)): an asset being used for violence or active harm may be taken at once.
+  - **Claims:** anyone who claims an interest in the asset is heard as soon as the harm stops.
+  - **Return to the owner:** if the owner took no part in the harm, the asset is returned to that owner or the owner's loss is made good once the asset is no longer needed to stop the harm.
+  - **No return to the user:** the asset is never returned to the sentient who used it to cause harm.
+- **Third parties and dependents:** for other seizures, anyone with a claim is heard before the seizure. No seizure leaves dependents without survival essentials.
+
+<a id="43-profit-and-hidden-assets"></a>
+#### 4.3 Profit and Hidden Assets
+
+Seizures never fund enforcement bodies, and evasion through hidden assets or institutions is addressed under Subcore 18-B:
+
+- **No profit, and excess returned:** nothing taken goes to the enforcement body's budget, no one is paid by the size of a seizure, an accounting goes to the affected party, and anything taken beyond what the binding order requires is returned.
+- **Hidden assets and institutions:** look-through, anti-evasion, and institutional sanctions follow the rules named in [Subcore 18-B §3.4 Hidden Assets and Institutions](subcore_18.020_special_enforcement_procedure.md#34-hidden-assets-and-institutions).
 
 <a id="5-potential-violence-and-force"></a>
 ### 5. Potential Violence and Force

@@ -377,29 +377,54 @@ The closest attention is set under the two subsections below.
 <a id="121-the-list"></a>
 #### 12.1 The List
 
-These acts by a covered body are watched most closely:
+The acts by a covered body in the subsections below are watched most closely.
 
-- **Holding sentients:**
+<a id="1211-holding-sentients"></a>
+##### 12.1.1 Holding Sentients
+
+Custody, restraint, and custodial harm receive mandatory case-by-case review:
+
+- **Custody and restraint:**
   - detention, arrest, and imprisonment;
-  - interrogation and questioning in custody;
-  - solitary confinement, isolation, and the use of restraints;
+  - interrogation and questioning in custody; and
+  - solitary confinement, isolation, and the use of restraints.
+- **Harm and heightened risk:**
   - any death or serious injury in custody; and
-  - holding a child or another sentient at heightened risk;
-- **Watching sentients:**
+  - holding a child or another sentient at heightened risk.
+
+<a id="1212-watching-sentients"></a>
+##### 12.1.2 Watching Sentients
+
+Surveillance, searches, bulk data practices, and external data sharing receive mandatory case-by-case review:
+
+- **Surveillance and searches:**
   - surveillance of any kind;
-  - informants, undercover officers, and infiltration;
-  - searches of homes, premises, and devices, and compelled access to data;
+  - informants, undercover officers, and infiltration; and
+  - searches of homes, premises, and devices, and compelled access to data.
+- **Data and sharing:**
   - bulk datasets, data kept past its need, and linking data across contexts; and
-  - sharing information with foreign partners or private firms;
-- **Force:**
-  - lethal force and every discharge of a weapon;
-  - force used against a crowd, a protest, or an assembly; and
-  - an AI or autonomous tool used in targeting, risk scoring, or a decision to use force;
+  - sharing information with foreign partners or private firms.
+
+<a id="1213-force"></a>
+##### 12.1.3 Force
+
+Weapons, crowd force, and automated targeting or force tools receive mandatory case-by-case review:
+
+- lethal force and every discharge of a weapon;
+- force used against a crowd, a protest, or an assembly; and
+- an AI or autonomous tool used in targeting, risk scoring, or a decision to use force.
+
+<a id="1214-lists-transfers-sensitive-targets-and-shortcuts"></a>
+##### 12.1.4 Lists, Transfers, Sensitive Targets, and Shortcuts
+
+Watch lists, cross-border transfers, measures touching sensitive targets, and pre-authorization or deception shortcuts receive mandatory case-by-case review:
+
 - **Lists and transfers:**
   - placing a sentient on a watch list, a travel ban, or a refused-vetting list; and
-  - sending a sentient to another jurisdiction where it may face torture, persecution, or a proceeding that does not meet the Rights Floor;
-- **Sensitive targets:** any measure that touches a journalist, a lawyer, an opposition figure, a judge or forum member, or a member of the oversight panel; and
-- **Shortcuts and deception:** any measure taken before authorization under §6 (*Authorization in Advance*), and any sting or deception operation, with its risk of entrapment.
+  - sending a sentient to another jurisdiction where it may face torture, persecution, or a proceeding that does not meet the Rights Floor.
+- **Sensitive targets and shortcuts:**
+  - **Sensitive targets:** any measure that touches a journalist, a lawyer, an opposition figure, a judge or forum member, or a member of the oversight panel; and
+  - **Shortcuts and deception:** any measure taken before authorization under §6 (*Authorization in Advance*), and any sting or deception operation, with its risk of entrapment.
 
 <a id="122-what-closer-attention-means"></a>
 #### 12.2 What Closer Attention Means
