@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2798
+# Archived doc_architecture move history: moves 2626–2799
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -356,3 +356,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and ninety-seventh move (Draft Subcore 4-E creative works and commercial grants, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5.3, 5.4, 8.4, 8.6 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and ninety-eighth move (Balance spending between regions, custodian decision, 2026-12-27, changes meaning).** New Subcore 17-B §8 divides steady work and adjustable spending between regions by a published formula: by default half by population, and half weighted for how far the region's median sentient falls below the adopter's median and how far its lower-earning half falls below its own. Essentials follow need and are never limited by it. Records moves from §8 to §9. Updated Chapter Seventeen §3 and the README. Committed.
+
+**Two thousand seven hundred and ninety-ninth move (Add environmental condition to the regional formula, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §8 now has three default parts: half by population, a quarter by economic condition, and a quarter by environmental condition. New §8.3 counts the environment where sentients live, damaged ecosystems, and the care of healthy ones. Those who caused damage pay for it, and new damage a region allowed adds nothing to its amount. *Keeping It Fair* moves to §8.4. Aligned Subcore 7-Q §5.2. Committed.

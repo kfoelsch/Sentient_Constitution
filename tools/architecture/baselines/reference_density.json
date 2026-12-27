@@ -439,16 +439,8 @@
       "snippet": "- **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*) / **CI-4.205 §3** (*Digital Self-Service Pathway Integrity*); **CI"
     },
     {
-      "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::50d9efeb7432",
-      "snippet": "- **unpaid-care metrics** — who maintains the fields, added to the governance report under [Subcore 19-A §3 Governance Disclosure Report](../subcore_19.010_gove"
-    },
-    {
       "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::52975ffa5b29",
       "snippet": "- **Hard limits** — survival floors cannot be conditioned on care labor (**CI-8.210 §4** (*Survival floors, voluntary exchange, and markets*)); billing and char"
-    },
-    {
-      "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::5b2a52134296",
-      "snippet": "- **CI-8.210 §4** (*Survival floors, voluntary exchange, and markets*); **CI-4.210** (*Public revenue, fees, recurring charges, and billing integrity*): charge "
     },
     {
       "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::8b7a31a7c5ad",
@@ -457,10 +449,6 @@
     {
       "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::b0257675eca4",
       "snippet": "- **reproductive-labor and care-work labor routes** — who connects paid care workers, family carers, and platform or agency intermediaries to fair-compensation,"
-    },
-    {
-      "key": "corpus_institutions/ci_04.225_care_labor_dependent_support_respite_care_economy_fairness.md::b8fc6694c387",
-      "snippet": "- [**Article VIII-A**](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*); [**Article VIII-G**](../"
     },
     {
       "key": "corpus_institutions/ci_04.230_end_of_life_continuity_memorial_dignity_posthumous_data.md::2c0d4ee537cb",
@@ -489,14 +477,6 @@
     {
       "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::04446661091c",
       "snippet": "Read **CI-15.205** (*Procedure integrity, contestability, and secondary review*), **CI-4.205** (*Transparency, participation, and accessible challenge and servi"
-    },
-    {
-      "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::705918b93f8d",
-      "snippet": "- **CI-15.205** (*Procedure integrity, contestability, and secondary review*); **CI-4.205** (*Transparency, participation, and accessible challenge and service "
-    },
-    {
-      "key": "corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md::70ec32905f7f",
-      "snippet": "- [**Article X-A**](../core_04.010_rights_part_b.md#article-x-a-agency-and-freedom-from-manipulation) (*Agency and Freedom from Manipulation*); [**Article XII-B"
     },
     {
       "key": "corpus_institutions/ci_04.250_community_life_voluntary_association_non_instrumental_time.md::334180ed1fc5",
@@ -615,8 +595,8 @@
       "snippet": "- for each rung ordered under [Subcore 12-C §6 Correction and Constrained Authority](../subcore_12.030_consequence_orders_dissolution.md#6-correction-and-constr"
     },
     {
-      "key": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::83f6f869412b",
-      "snippet": "Shared due-process minimums live in **CJS-23.110 §5** (*Shared Procedural Abstractions for Delegated Bodies and Forum Routing*) and **CJS-3.125 §13** (*procedur"
+      "key": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::57d6bd73bd92",
+      "snippet": "*In plain terms: **CI-15.205** (*Procedure integrity, contestability, and secondary review*) is the institutions layer's fair-process rulebook — how each instit"
     },
     {
       "key": "corpus_institutions/ci_15.205_procedure_integrity_contestability_secondary_review.md::a9f96282f178",
@@ -677,14 +657,6 @@
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::712809392712",
       "snippet": "Applicability, combined satisfaction, and the [Fullest Protective Effect](../definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rul"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::79da7f241b78",
-      "snippet": "Four scales set how fast something moves: the tier labels A, B, C, L, and P ([Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline"
-    },
-    {
-      "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::bfd63056ea4a",
-      "snippet": "These already end in a kind word or name a date, and this list does not rename them: the default expiry of an emergency measure ([Chapter Sixteen §6 Emergency M"
     },
     {
       "key": "corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md::cfb485b5d5bc",
@@ -1031,10 +1003,6 @@
       "snippet": "Class scaling stays in **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*) and **CS-19.305 — Critical system stewards"
     },
     {
-      "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::401171d8708b",
-      "snippet": "**Systems-layer indicators (non-exhaustive):** concealed dependencies; concealed stakeholders; concealed risk exposure; **Class P** or \"experimental\" labeling u"
-    },
-    {
       "key": "corpus_systems/cs_04.345_design_testing_verification_deployment.md::47753c8b838c",
       "snippet": "Step-up floors — transparent, timely move toward **Article XIX-A** (*Lifecycle Governance and Environment Separation*) and **CS-4.345** (*System lifecycle*) **N"
     },
@@ -1205,14 +1173,6 @@
     {
       "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::ec5a3b2d2bed",
       "snippet": "- pointers to domain evaluations in [Subcore 8-B §4.4 Data Types and Handling Evaluation](../subcore_08.020_system_alignment_certification_evaluation.md#44-data"
-    },
-    {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::ef68adb4e338",
-      "snippet": "- **Binding text stays in Subcore 8-B:** system class scaling, including participation and proportionality ([Subcore 8-B §3.2 How System Class Scales Every Eval"
-    },
-    {
-      "key": "corpus_systems/cs_08.320_system_alignment_certification_illustrations.md::fb2925d23367",
-      "snippet": "A **Class C** scheduling platform must not keep a token trustworthiness paragraph while reliability badges or vendor scores materially shape staffing or procure"
     },
     {
       "key": "corpus_systems/cs_19.305_critical_system_stewardship.md::05bfcfd8e17a",
