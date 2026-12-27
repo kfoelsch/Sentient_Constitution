@@ -89,11 +89,18 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
 Treating an Adoption Transition as one linear checklist fails in practice. Legacy systems keep running, new institutions keep forming, and sentients still need healthcare, dispute resolution, safety oversight, and livelihood every day. Splitting the work into five parallel, gate-verified pushes keeps the handoff honest:
 
 - **Structures, systems, and sentients move together:** each has its own bottlenecks, and all three must advance in lockstep:
-  - **institutions:** Pushes 1, 3, 4, and 5;
-  - **technical systems and assets:** Pushes 1, 4, and 5; and
-  - **qualified sentients:** Push 2.
-- **New harm stops on day one:** Push 5 runs from the effective date so new institutions and systems never add to the legacy backlog.
-- **Enablers come first:** Push 2 and Push 3 build the staffing, forums, oversight, and verification machinery that Push 4 depends on.
+  - **institutions:**
+    - **Push 1** (*Map the Legacy Landscape*);
+    - **Push 3** (*Build Constitutional Public Institutions*);
+    - **Push 4** (*Transition Legacy Institutions and Systems*); and
+    - **Push 5** (*Align New Institutions and Systems from Day One*);
+  - **technical systems and assets:**
+    - **Push 1** (*Map the Legacy Landscape*);
+    - **Push 4** (*Transition Legacy Institutions and Systems*); and
+    - **Push 5** (*Align New Institutions and Systems from Day One*); and
+  - **qualified sentients:** **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*).
+- **New harm stops on day one:** **Push 5** (*Align New Institutions and Systems from Day One*) runs from the effective date so new institutions and systems never add to the legacy backlog.
+- **Enablers come first:** **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and **Push 3** (*Build Constitutional Public Institutions*) build the staffing, forums, oversight, and verification machinery that **Push 4** (*Transition Legacy Institutions and Systems*) depends on.
 
 **Grounded in:**
 
@@ -123,7 +130,7 @@ Treating an Adoption Transition as one linear checklist fails in practice. Legac
 
 *In plain terms: every Adoption Transition starts on day one with restraint duties and baseline measurement, runs five parallel pushes scaled to what the adopter actually has, checks progress through verified phase gates, uses lawful off-ramps if a phase gate stalls, and ends when the Adoption Charter takes over.*
 
-The arrows show what each push depends on. They do not mean that one push finishes before the next begins: all five run in parallel. Circle A marks where the off-ramp returns to Push 1.
+The arrows show what each push depends on. They do not mean that one push finishes before the next begins: all five run in parallel. Circle A marks where the off-ramp returns to **Push 1** (*Map the Legacy Landscape*).
 
 ```mermaid
 flowchart TB
@@ -131,9 +138,9 @@ flowchart TB
     Start(["Day 1: the adopting document takes effect<br/><br/>Restraint duties bind, the Adoption Transition Record opens, and starting measures are taken"])
 
     P1["§4 Push 1: Map the Legacy Landscape<br/><br/>Inventory existing institutions, systems, power centers, gaps, and external interfaces"]
-    P2["§5 Push 2: Map and Bridge Qualifications<br/><br/>Map legacy credentials to constitutional roles, with provisional clearances, bridging, and non-legacy routes"]
-    P3["§6 Push 3: Build Public Institutions<br/><br/>Stand up enabling Chapter Seven offices, forums, oversight, audit, and remedy"]
-    P5["§8 Push 5: Align New Institutions and Systems<br/><br/>Align all new institutions, systems, and material expansions from Day 1"]
+    P2["§5 Push 2: Map and Bridge Qualifications onto Constitutional Roles<br/><br/>Map legacy credentials to constitutional roles, with provisional clearances, bridging, and non-legacy routes"]
+    P3["§6 Push 3: Build Constitutional Public Institutions<br/><br/>Stand up enabling Chapter Seven offices, forums, oversight, audit, and remedy"]
+    P5["§8 Push 5: Align New Institutions and Systems from Day One<br/><br/>Align all new institutions, systems, and material expansions from Day 1"]
     P4["§7 Push 4: Transition Legacy Institutions and Systems<br/><br/>Re-charter and migrate them in priority order (no gap year), with Asset Remediation for unfixable assets"]
 
     Culture["§9 Capability, Workforce, and Civic Readiness<br/><br/>Steward training, public literacy, and working challenge and reporting habits"]
@@ -191,10 +198,14 @@ flowchart TB
 **Scaling across adopter types:** The five pushes are not a one-size-fits-all sequence; their weight scales to the adopter's starting reality:
 
 - **Virtual-first and non-territorial adopters** ([Article XXV-E](core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Recognized Sentients and Non-Territorial Participation*)): these often have few legacy public institutions to migrate, so:
-  - **Push 2** (qualification bridging), **Push 3** (building core constitutional public institutions), and **Push 5** (born-compliant new entities) carry the main load; and
-  - **Push 1** focuses on mapping interfaces and friction points with outside jurisdictions that have not adopted.
-- **Territorial adopters:** carry heavy **Push 1** and **Push 4** workloads alongside **Push 2**, **Push 3**, and **Push 5**, because existing adjudicative bodies, agencies, utilities, and legacy infrastructure must migrate without interrupting survival essentials.
-- **Federated and partial adopters:** coordinate shared **Push 2** qualification standards and **Push 3** shared public institutions across member regimes while each member runs its own **Push 1** and **Push 4** migration.
+  - **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*), **Push 3** (*Build Constitutional Public Institutions*), and **Push 5** (*Align New Institutions and Systems from Day One*) carry the main load; and
+  - **Push 1** (*Map the Legacy Landscape*) focuses on mapping interfaces and friction points with outside jurisdictions that have not adopted.
+- **Territorial adopters:** existing adjudicative bodies, agencies, utilities, and legacy infrastructure must migrate without interrupting survival essentials, so:
+  - **Push 1** (*Map the Legacy Landscape*) and **Push 4** (*Transition Legacy Institutions and Systems*) carry heavy workloads; and
+  - **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*), **Push 3** (*Build Constitutional Public Institutions*), and **Push 5** (*Align New Institutions and Systems from Day One*) run alongside them.
+- **Federated and partial adopters:** the member regimes share some work and run the rest themselves:
+  - **coordinated across member regimes:** the shared qualification standards of **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and the shared public institutions of **Push 3** (*Build Constitutional Public Institutions*); and
+  - **run by each member:** its own migration under **Push 1** (*Map the Legacy Landscape*) and **Push 4** (*Transition Legacy Institutions and Systems*).
 
 <a id="4-push-1-map-the-legacy-landscape"></a>
 ### 4. Push 1: Map the Legacy Landscape
@@ -211,7 +222,7 @@ flowchart TB
 
 *In plain terms: before you can fix or replace legacy institutions and systems, you have to see clearly what exists, who holds real power, where the biggest Rights-Floor gaps sit, and where your community touches outside jurisdictions.*
 
-Push 1 builds the shared baseline map published in the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record):
+**Push 1** (*Map the Legacy Landscape*) builds the shared baseline map published in the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record):
 
 - **What exists:**
   - **Institutional inventory:** catalog existing governing bodies, legacy adjudicative bodies, regulators, service providers, and private or civic institutions that hold material power over sentients, classified under **CI-8.210** (*Classification-linked institutional obligations*).
@@ -235,9 +246,9 @@ Push 1 builds the shared baseline map published in the [Adoption Transition Reco
 
 <br>
 
-*In plain terms: a society already has doctors, judges, engineers, auditors, mediators, and safety stewards — and it also has capable sentients who never held legacy human diplomas. Push 2 maps existing qualifications onto constitutional roles, fills gaps with short bridging modules and time-bounded provisional clearances, and opens fair equivalency routes so society does not freeze and legacy guilds cannot lock everyone else out.*
+*In plain terms: a society already has doctors, judges, engineers, auditors, mediators, and safety stewards — and it also has capable sentients who never held legacy human diplomas. Push 2 (Map and Bridge Qualifications onto Constitutional Roles) maps existing qualifications onto constitutional roles, fills gaps with short bridging modules and time-bounded provisional clearances, and opens fair equivalency routes so society does not freeze and legacy guilds cannot lock everyone else out.*
 
-Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without lowering [Competency Bar](definitions/standing.md#defa32-competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
+**Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) solves the staffing bottleneck across **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*) without lowering [Competency Bar](definitions/standing.md#defa32-competency-bar) standards under [Article XXVIII-E](core_04.050_rights_part_f.md#article-xxviii-e-contribution-competency-bars-and-gated-pathway-eligibility) (*Contribution, Competency Bars, and Gated-Pathway Eligibility*):
 
 - **Bridging existing qualifications:**
   - **Role-to-qualification crosswalk:** map existing licenses, professional certifications, judicial or administrative credentials, and documented practical experience onto the specific constitutional roles and gated pathways that require a [Competency Clearance](definitions/standing.md#defa33-competency-clearance). Start with the enabling roles:
@@ -266,9 +277,9 @@ Push 2 solves the staffing bottleneck across Push 3, Push 4, and Push 5 without 
 
 <br>
 
-*In plain terms: rights are only as real as the independent institutions that hear challenges, verify facts, audit power, and deliver remedy. Push 3 builds those enabling institutions first — staffed through Push 2 — so every other transition push has real oversight.*
+*In plain terms: rights are only as real as the independent institutions that hear challenges, verify facts, audit power, and deliver remedy. Push 3 (Build Constitutional Public Institutions) builds those enabling institutions first — staffed through Push 2 (Map and Bridge Qualifications onto Constitutional Roles) — so every other transition push has real oversight.*
 
-Push 3 stands up the core constitutional machinery that every later floor depends on:
+**Push 3** (*Build Constitutional Public Institutions*) stands up the core constitutional machinery that every later floor depends on:
 
 - **Enablers first:** prioritize building the independent public offices in [Chapter Seven Independent Bodies](core_07.000_independent_bodies.md#chapter-seven-independent-bodies) and the six forum families in [Chapter Sixteen §3 Forum Family Definitions](core_16.000_forum_families_escalation_timeliness_support.md#3-forum-family-definitions--accountability-through-adjudication), starting with:
   - **challenges and checks:**
@@ -297,9 +308,9 @@ Push 3 stands up the core constitutional machinery that every later floor depend
 
 <br>
 
-*In plain terms: existing agencies, adjudicative bodies, companies, and systems cannot all be rebuilt overnight — and essential services cannot take a gap year. Push 4 migrates legacy institutions and systems in exposure-first order, preserves potentially sentient legacy systems, and uses Asset Remediation for legacy assets that cannot be brought into compliance.*
+*In plain terms: existing agencies, adjudicative bodies, companies, and systems cannot all be rebuilt overnight — and essential services cannot take a gap year. Push 4 (Transition Legacy Institutions and Systems) migrates legacy institutions and systems in exposure-first order, preserves potentially sentient legacy systems, and uses Asset Remediation for legacy assets that cannot be brought into compliance.*
 
-Push 4 executes the prioritized migration of the legacy landscape mapped in Push 1:
+**Push 4** (*Transition Legacy Institutions and Systems*) executes the prioritized migration of the legacy landscape mapped in **Push 1** (*Map the Legacy Landscape*):
 
 - **Order and continuity:**
   - **Priority order:** sequence legacy institutions under **CI-4.275 §5** (*Prioritizing institutional Adoption Transition targets*) and legacy systems under **CS-4.350 §7** (*Prioritizing System Adoption Transition Targets*) — highest Rights-Floor exposure and enabling roles first, with ease ordering work only within an exposure group.
@@ -327,13 +338,13 @@ Push 4 executes the prioritized migration of the legacy landscape mapped in Push
 
 <br>
 
-*In plain terms: you cannot bail out a boat while drilling new holes in the hull. Push 5 runs from day one so every brand-new institution, system, or major expansion is built to the constitutional floor from the start.*
+*In plain terms: you cannot bail out a boat while drilling new holes in the hull. Push 5 (Align New Institutions and Systems from Day One) runs from day one so every brand-new institution, system, or major expansion is built to the constitutional floor from the start.*
 
-Push 5 enforces the **No new violations** restraint duty in [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
+**Push 5** (*Align New Institutions and Systems from Day One*) enforces the **No new violations** restraint duty in [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
 
 - **Born-compliant design:** every new institution, new system, or material expansion launched after the adopting document takes effect must satisfy its applicable System Charter or Institutional Charter, Rights-Floor, and certification requirements before [Go-Live](definitions/system_certification.md#defc-i18-go-live).
 - **No legacy-queue shelter:** new ventures, spin-offs, rebranded legacy units, or material expansions may not claim the inherited-shortfall attainment path meant for pre-existing operations.
-- **Anti-evasion:** transferring a legacy operation into a newly formed entity to dodge Push 4 milestones, or labeling a new deployment as a legacy continuation, triggers **Chapter Thirteen §5.4** (*Anti-Evasion and Look-through Authority*).
+- **Anti-evasion:** transferring a legacy operation into a newly formed entity to dodge the milestones of **Push 4** (*Transition Legacy Institutions and Systems*), or labeling a new deployment as a legacy continuation, triggers **Chapter Thirteen §5.4** (*Anti-Evasion and Look-through Authority*).
 
 <a id="9-cross-cutting-capability-workforce-and-civic-readiness"></a>
 ### 9. Cross-Cutting Capability, Workforce, and Civic Readiness
@@ -351,7 +362,7 @@ Push 5 enforces the **No new violations** restraint duty in [Article XXXIII-B](c
 
 Running alongside all five pushes, the adopter must build and verify practical usability before declaring enforcement readiness under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
 
-- **Steward and operator training:** ongoing practical training in restraint duties, due process, accessibility, conflict disclosure, and non-retaliation for staff in Push 3, Push 4, and Push 5 entities.
+- **Steward and operator training:** ongoing practical training in restraint duties, due process, accessibility, conflict disclosure, and non-retaliation for staff in the entities covered by **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*).
 - **Public constitutional literacy:** plain-language, accessible guidance showing sentients what rights bind immediately, which delivery duties are currently enforceable, and exactly how to file a challenge, request accommodation, or make a protected report.
 - **Lived-experience verification** (**§11** (*Rights-Floor Attainment Ledger*)): enforcement-readiness checks must compare institutional self-reports against independent audits and lived-experience signals from affected sentients.
 
@@ -372,7 +383,9 @@ Running alongside all five pushes, the adopter must build and verify practical u
 
 The five pushes converge at verified phase gates and close only when steady-state constitutional operation takes over:
 
-- **Gate convergence:** each phase gate under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) checks coordinated progress across all five pushes — ensuring that Push 4 cutovers never outrun Push 2 staffing and Push 3 oversight, and that enforcement-readiness declarations follow verified data rather than political pressure.
+- **Gate convergence:** each phase gate under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) checks coordinated progress across all five pushes, ensuring that:
+  - cutovers under **Push 4** (*Transition Legacy Institutions and Systems*) never outrun the staffing from **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and the oversight from **Push 3** (*Build Constitutional Public Institutions*); and
+  - enforcement-readiness declarations follow verified data rather than political pressure.
 - **Off-ramps and re-baselining:** where a push stalls, verification breaks down, or a milestone fails, the adopter uses the lawful off-ramps and re-baselining rules in [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*):
   - **first:** repair verification;
   - **then:** adjust dates or owners as needed; and
