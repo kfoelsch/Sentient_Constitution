@@ -738,3 +738,5 @@ Subcore 7-O public consular and treaty office is partially drafted in [Subcore 7
 Subcore 7-R public contracting office is partially drafted in [Subcore 7-R public contracting office](2026-12-27/ch07r_public_contracting_office/README.md). Sections 2, 6 have unreviewed drafts in all 19 languages.
 
 Chapter Seventeen assemblies is partially drafted in [Chapter Seventeen assemblies](2026-12-26/ch17_assemblies/README.md). 18 headings match current text. Earlier changed headings need review.
+
+Reused the migrated Spanish entries for [Agency, Consent, and Anti-Coercion](definitions/agency_consent_and_anti_coercion/es.md) and [Stakeholder Status and Weight](definitions/stakeholder_status_and_weight/es.md). Compared the English entries with the signed baseline and corrected citation targets and numbering. Both drafts await independent review. Other languages remain pending.

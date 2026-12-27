@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 136 · Complete 0 · Partial 84 · Recheck 5 · No tracked draft 47
-- Current complete draft units: 15029/66671 (22.5%; heading × language); partial 304, stale 10982, invalid 0, missing 40356, other/duplicate 0
+- Source files: 136 · Complete 0 · Partial 83 · Recheck 6 · No tracked draft 47
+- Current complete draft units: 15010/67298 (22.3%; heading × language); partial 304, stale 11001, invalid 0, missing 40983, other/duplicate 0
 - Files with source or draft reconciliation flags: 63
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -33,9 +33,9 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 76/779 | 2 |
 | 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 893/2508 | 4 |
-| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 304/684 | 2 |
-| 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 589/1311 | 2 |
-| 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 494/1007 | 3 |
+| 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 1 | 1 | 0 | 285/798 | 2 |
+| 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 589/1729 | 2 |
+| 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 494/1102 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 779/1672 | 5 |
 | 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 684/1843 | 2 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 791 | 16 | 578 | 2124 | 0 |
-| Bengali (bn) | 791 | 16 | 578 | 2124 | 0 |
-| Spanish (es) | 791 | 16 | 578 | 2124 | 0 |
-| Persian (fa) | 791 | 16 | 578 | 2124 | 0 |
-| French (fr) | 791 | 16 | 578 | 2124 | 0 |
-| Hindi (hi) | 791 | 16 | 578 | 2124 | 0 |
-| Indonesian (id) | 791 | 16 | 578 | 2124 | 0 |
-| Japanese (ja) | 791 | 16 | 578 | 2124 | 0 |
-| Korean (ko) | 791 | 16 | 578 | 2124 | 0 |
-| Marathi (mr) | 791 | 16 | 578 | 2124 | 0 |
-| Portuguese (pt) | 791 | 16 | 578 | 2124 | 0 |
-| Russian (ru) | 791 | 16 | 578 | 2124 | 0 |
-| Tamil (ta) | 791 | 16 | 578 | 2124 | 0 |
-| Telugu (te) | 791 | 16 | 578 | 2124 | 0 |
-| Thai (th) | 791 | 16 | 578 | 2124 | 0 |
-| Turkish (tr) | 791 | 16 | 578 | 2124 | 0 |
-| Urdu (ur) | 791 | 16 | 578 | 2124 | 0 |
-| Vietnamese (vi) | 791 | 16 | 578 | 2124 | 0 |
-| Chinese (zh) | 791 | 16 | 578 | 2124 | 0 |
+| Arabic (ar) | 790 | 16 | 579 | 2157 | 0 |
+| Bengali (bn) | 790 | 16 | 579 | 2157 | 0 |
+| Spanish (es) | 790 | 16 | 579 | 2157 | 0 |
+| Persian (fa) | 790 | 16 | 579 | 2157 | 0 |
+| French (fr) | 790 | 16 | 579 | 2157 | 0 |
+| Hindi (hi) | 790 | 16 | 579 | 2157 | 0 |
+| Indonesian (id) | 790 | 16 | 579 | 2157 | 0 |
+| Japanese (ja) | 790 | 16 | 579 | 2157 | 0 |
+| Korean (ko) | 790 | 16 | 579 | 2157 | 0 |
+| Marathi (mr) | 790 | 16 | 579 | 2157 | 0 |
+| Portuguese (pt) | 790 | 16 | 579 | 2157 | 0 |
+| Russian (ru) | 790 | 16 | 579 | 2157 | 0 |
+| Tamil (ta) | 790 | 16 | 579 | 2157 | 0 |
+| Telugu (te) | 790 | 16 | 579 | 2157 | 0 |
+| Thai (th) | 790 | 16 | 579 | 2157 | 0 |
+| Turkish (tr) | 790 | 16 | 579 | 2157 | 0 |
+| Urdu (ur) | 790 | 16 | 579 | 2157 | 0 |
+| Vietnamese (vi) | 790 | 16 | 579 | 2157 | 0 |
+| Chinese (zh) | 790 | 16 | 579 | 2157 | 0 |
 
 ## Published translations and review
 
@@ -75,7 +75,7 @@ The [published review manifest](../../translations/review_status.json) records 0
 
 ## Definitions
 
-The separate [definition tracker](definitions/progress.md) records 665 definition-language entries (665 partial). Definition IDs use a different unit and are excluded from chapter totals.
+The separate [definition tracker](definitions/progress.md) records 667 definition-language entries (2 awaiting review, 665 partial). Definition IDs use a different unit and are excluded from chapter totals.
 
 ## Source details
 
@@ -277,7 +277,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER THIRTEEN: FINAL STANDING EFFECT, RESTORATION, AND ENFORCEMENT](../../core_13.000_final_effect_restoration_enforcement.md) | partial · pin changed | 285/589 | [coverage](2026-12-25/ch13_final_effect_restoration_enforcement/coverage.json) |
-| [SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | partial · pin changed | 19/95 | [coverage](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/coverage.json) |
+| [SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY](../../subcore_13.010_cross_adopter_checks_remedy_durability.md) | recheck · pin changed | 0/209 | [coverage](2026-12-25/ch13a_cross_adopter_checks_remedy_durability/coverage.json) |
 
 </details>
 
@@ -286,7 +286,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER FOURTEEN: ANTI-CONSTITUTIONAL MISCONDUCT DESIGNATION](../../core_14.000_misconduct_designation.md) | partial · pin changed | 114/342 | [coverage](2026-12-26/ch14_anti_constitutional_misconduct_designation/coverage.json) |
-| [SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING](../../subcore_14.010_misconduct_pattern_applications.md) | partial · pin changed | 475/969 | [coverage](2026-12-26/ch14a_misconduct_pattern_applications/coverage.json) |
+| [SUBCORE 14-A: ANTI-CONSTITUTIONAL MISCONDUCT — PATTERN APPLICATIONS AND CRITERIA ROUTING](../../subcore_14.010_misconduct_pattern_applications.md) | partial · pin changed | 475/1387 | [coverage](2026-12-26/ch14a_misconduct_pattern_applications/coverage.json) |
 
 </details>
 
@@ -296,7 +296,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER FIFTEEN: STANDARDS, ROUTING, AND FORUM CASES](../../core_15.000_forum.md) | partial · pin changed | 437/646 | [coverage](2026-12-26/ch15_forum_standards_routing_cases/coverage.json) |
 | [SUBCORE 15-A: FORUM INTAKE AND DEFAULT VENUE](../../subcore_15.010_forum_intake_default_venue.md) | partial · pin changed | 38/171 | [coverage](2026-12-26/ch15a_forum_intake_default_venue/coverage.json) |
-| [SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING](../../subcore_15.020_forum_case_seats_contest_routing.md) | partial · pin changed | 19/190 | [coverage](2026-12-26/ch15b_forum_case_seats_contest_routing/coverage.json) |
+| [SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING](../../subcore_15.020_forum_case_seats_contest_routing.md) | partial · pin changed | 19/285 | [coverage](2026-12-26/ch15b_forum_case_seats_contest_routing/coverage.json) |
 
 </details>
 

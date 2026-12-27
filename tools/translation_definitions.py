@@ -57,6 +57,20 @@ def historical(aliases):
     return hits
 
 
+def migrated_inventory(paths, sources):
+    """Separate mapped translations from retired or unrecognized IDs for review."""
+    mapped = defaultdict(list)
+    unmapped = defaultdict(list)
+    for path in sorted(paths):
+        for key, body, line in entries(path):
+            location = f"{path}:{line}"
+            if key not in sources:
+                unmapped[key].append(location)
+            else:
+                mapped[key, path.parts[1]].append(location)
+    return mapped, unmapped
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", action="store_true", help="refresh the Markdown table")
@@ -71,12 +85,9 @@ def main():
             for anchor in ANCHOR.findall(body):
                 aliases[anchor].add(key)
     prior = historical(aliases)
-    migrated = defaultdict(list)
-    for path in sorted(Path("translations").glob("*/definitions/*.md")):
-        for key, body, line in entries(path):
-            if key not in sources:
-                raise ValueError(f"Unmapped ID {key} in {path}")
-            migrated[key, path.parts[1]].append(f"{path}:{line}")
+    migrated, unmapped = migrated_inventory(
+        Path("translations").glob("*/definitions/*.md"), sources
+    )
     baseline = json.loads((HERE / "migration.json").read_text())
     records = json.loads((HERE / "coverage.json").read_text())
     rows = []
@@ -110,9 +121,25 @@ def main():
                          " | ".join(candidates), " | ".join(old)))
         table.append(f"| [{path.stem}](../../../{path}#L{line}) | {key} | " +
                      " | ".join(cells) + " |")
-    obsolete = (records.keys() | baseline.keys()) - sources.keys()
+    obsolete = records.keys() - sources.keys()
     if obsolete:
-        raise ValueError(f"Reconcile retired IDs {sorted(obsolete)}")
+        raise ValueError(f"Reconcile retired draft IDs {sorted(obsolete)}")
+    retired_pins = baseline.keys() - sources.keys()
+    if retired_pins:
+        table.extend(["", "## Retired migration pins", "",
+                      "These historical pins have no current English ID.", ""])
+        for key in sorted(retired_pins):
+            table.append(f"- `{key}` — `{baseline[key]}`")
+        print(f"Retired migration pins: {len(retired_pins)}", file=sys.stderr)
+    if unmapped:
+        table.extend(["", "## Unmapped migrated IDs", "",
+                      "These entries have no current English ID and need manual reconciliation.", ""])
+        for key, locations in sorted(unmapped.items()):
+            for location in locations:
+                table.append(f"- `{key}` in `{location}`")
+                rows.append((key, Path(location.split(":", 1)[0]).parts[1], "unmapped",
+                             "", "", "", "", "", location, ""))
+        print(f"Unmapped migrated IDs: {len(unmapped)}", file=sys.stderr)
     print(Counter(row[2] for row in rows), file=sys.stderr)
     if args.snapshot:
         (HERE / "progress.md").write_text("\n".join(table) + "\n")
