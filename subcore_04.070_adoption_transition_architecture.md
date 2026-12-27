@@ -288,7 +288,7 @@ Mapping never locks in legacy holders or shuts out everyone else:
 
 - **No blind grandfathering:** holding a legacy title, office, or license never confers an automatic lifetime constitutional clearance or exemption from conflict-of-interest, rotation, or standing rules.
 - **Non-legacy and non-human equivalency routes:** every mapped Competency Bar must publish an evidence-based equivalency route so sentients without legacy human diplomas — including informal practitioners, self-taught experts, newly recognized sentients, and non-human or digital sentients — can qualify on present, observable, contestable evidence.
-- **No guild capture** (**Article XV-A** (*Non-Capture Structure*)): legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, restrict supply for incumbent benefit, or be the only ones who decide whether their own credentials meet those bars.
+- **No guild capture** (**Article XV-A** (*Non-Capture Structure*)): legacy professional associations and licensing boards may contribute technical evidence during mapping, but they may not veto constitutional Competency Bars, keep newcomers out to protect those already in the field, or be the only ones who decide whether their own credentials meet those bars.
 
 <a id="6-push-3-build-constitutional-public-institutions"></a>
 ### 6. Push 3: Build Constitutional Public Institutions

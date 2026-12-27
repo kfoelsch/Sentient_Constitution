@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2659:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2659_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2659_ARCHIVED_2026-12-27.md) (base commit `57be3060d`). Entries retain their original wording.
-
-**Two thousand six hundred and sixtieth move (Close the Chapter Fifteen gap, custodian, asked in session, 2026-12-26).** Renumbered Chapters Sixteen through Twenty-Four as Fifteen through Twenty-Three, carrying their subcores and implementation homes with them. Updated filenames, citations, anchors, registries, audit fixtures, and generated indexes. The chapter subjects, section numbers, and operative rules remain unchanged. Committed.
+**Historical moves 2626–2660:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2660_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2660_ARCHIVED_2026-12-27.md) (base commit `6de8d9ea`). Entries retain their original wording.
 
 **Two thousand six hundred and sixty-first move (Move the restriction and disclosure limits into the principles kind, custodian, asked in session, 2026-12-26, changes meaning).** Revises moves 2658 and 2659. In [Def.I1.2 Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint), kinds 4 (restriction and limitation) and 5 (epistemic and disclosure) were ranked below Rights Floors, but necessity, proportionality, and the knowledge and disclosure limits are Chapter Two principles. Both are now listed inside kind 2 (*Other principle constraints*), above Rights Floors, so there are five kinds: Safety and Truth; the other principles; Rights Floors; evaluation; and operational and implementation. The two limits on kind 2 now cover them as well: they override an article only where a real conflict remains after integrated reading, and they may not shrink a Rights Floor beyond what Chapter Two expressly allows or cross the absolute floors in §12.1.4. Truth is no longer repeated under the disclosure limits, because it is kind 1. Committed.
 
@@ -1873,5 +1871,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and eighth move (Subcore 4-G sections 9 and 10 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Section 9 now holds 9.1 to 9.3 and section 10 holds 10.1 to 10.3, one for each former list item, and the longer items are now lists. Section headings and anchors are unchanged. No duty changed. Committed.
 
 **Two thousand seven hundred and ninth move (Add Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-A §3 shared floors statement and 18-B §3 financial remediation scope in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand seven hundred and tenth move (Subcore 4-G section 5.3 plain wording, custodian, asked in session, 2026-12-27, wording only).** In the **No guild capture** item, "restrict supply for incumbent benefit" now reads "keep newcomers out to protect those already in the field." No duty changed. Committed.
 
 **Next file:** [README.md](README.md)
