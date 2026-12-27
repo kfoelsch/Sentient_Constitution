@@ -575,21 +575,43 @@ Results are judged by limits set beforehand and published without exposing anyon
 
 These rules govern how an enforceability scope is declared enforceable.
 
-**Declaring and timing:**
+<a id="1131-declaring-and-timing"></a>
+##### 11.3.1 Declaring and Timing
+
+A floor is declared enforceable on set criteria, by an independent party, and on time:
 
 - **Criteria set in advance:** For each domain and scope, the plan states before results are known the measurable readiness criteria for institutions, capability, and culture, and the verification level that applies.
 - **Independent declaration:** When the verified criteria are met, the independent verifying authority, or a body independent of the ledger owner, declares the floor enforceable for that enforceability scope and publishes its reasons.
-- **Clock:** The declaration clock runs from the day the data show the verified criteria are met. The ledger owner cannot delay it by delaying verification, which is itself due inside the intake target of the Tier that matches the enforceability scope's class, or Tier B for an enforceability scope that is not a system class.
+- **Clock:**
+  - **When it starts:** The declaration clock runs from the day the data show the verified criteria are met.
+  - **No delay:** The ledger owner cannot delay the clock by delaying verification.
+  - **When verification is due:** Verification is itself due inside the intake target of:
+    - the Tier that matches the enforceability scope's class; or
+    - Tier B, for an enforceability scope that is not a system class.
 - **Declaration bound:** The declaration is due inside the bound set in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), counted from when the verified criteria are met. The plan states the bound for each enforceability scope; it may be shorter than that bound, not longer. Withholding beyond it is self-created delay for **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) purposes.
 
-**Contest, staging, and evidence:**
+<a id="1132-contest-staging-and-evidence"></a>
+##### 11.3.2 Contest, Staging, and Evidence
+
+A declaration can be contested, is made in stages, and rests on evidence:
 
 - **Contest:** Affected sentients and oversight bodies may contest a declaration as premature or as withheld. The contest is decided by a party independent of the ledger owner.
 - **Staged scopes:** Scopes are sequenced so that enforcement demand matches enforcement capacity. The plan states the sequence and its reasons.
 - **Readiness criteria and evidence:**
-  - **Institutions:** forum capacity measured against expected volume (for example time to first hearing); documented standing and challenge pathways; oversight and verification bodies outside the reporting line of the party checked; and funding, staffing, and record-keeping in place.
-  - **Capability:** reviewer and operator competence shown in practice (case audits, error and reversal rates); working tools; and tested evidence-custody practice.
-  - **Culture and legitimacy:** contest uptake across groups; retaliation reports and findings; survey measures of awareness and trust; and operator-practice audits. Training attendance, policy adoption, and declarations of commitment do not satisfy these criteria.
+  - **Institutions:**
+    - forum capacity measured against expected volume (for example time to first hearing);
+    - documented standing and challenge pathways;
+    - oversight and verification bodies outside the reporting line of the party checked; and
+    - funding, staffing, and record-keeping in place.
+  - **Capability:**
+    - reviewer and operator competence shown in practice (case audits, error and reversal rates);
+    - working tools; and
+    - tested evidence-custody practice.
+  - **Culture and legitimacy:** Training attendance, policy adoption, and declarations of commitment do not satisfy these criteria. The evidence is:
+    - contest uptake across groups;
+    - retaliation reports and findings;
+    - survey measures of awareness and trust; and
+    - operator-practice audits.
 - **No narrowing:** A declaration is not withdrawn. If capacity is later lost, the ledger records the loss and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) institutional-failure handling applies.
 
 <a id="114-interim-enforcement-of-restraint-duties"></a>
