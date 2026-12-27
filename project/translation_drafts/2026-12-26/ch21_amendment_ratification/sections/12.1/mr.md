@@ -1,5 +1,5 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: 1904dc11703d1a6aef6382638699da2eef9b8946cabbf86e603fe99183758b2f -->
 <!-- source-title: 12.1 Deliberate Adoption -->
 <!-- source-anchor: #121-deliberate-adoption -->

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: babb6e621372190284f36d3da3fd0da414612dd3f34cade8bebed4b1f9d5e5dc -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: e0711c0ca3879fbfabbd4d47290a1a6770d6f61f5b23fe26452d72bdac5c5397 -->
 <!-- source-title: 4. High Scrutiny for Rights-Affecting Changes -->
 <!-- source-anchor: #4-high-scrutiny-for-rights-affecting-changes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தொடர்புத் தடம்</span></strong></summary>
 
-- முந்தைய மேற்கோள்கள்: [இருபத்தொன்றாம் அத்தியாயம்](#chapter-twenty-one-amendment-ratification-and-procedural-validity) செல்லுபடி நிபந்தனைகளின் அடுக்கு; [அத்தியாயம் நான்கு](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) உரிமைக் குறைந்தபட்சம்.
+- முந்தைய மேற்கோள்கள்: [இருபத்தொன்றாம் அத்தியாயம் — திருத்தமும் ஒப்புறுதியும்](#chapter-twenty-one-amendment-ratification-and-procedural-validity) செல்லுபடி நிபந்தனைகளின் அடுக்கு; [அத்தியாயம் நான்கு](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) உரிமைக் குறைந்தபட்சம்.
 - பிந்தைய மேற்கோள்கள்: [§5](#5-burden-of-justification-and-public-traceability) பொது நியாயம்; [§9](#9-review-triggers) தானியக்கக் காரணங்களின் பட்டியல்.
 - இவற்றுடன் படிக்கவும்: [உறுப்புரை XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*பங்குதாரர் அமைப்பின் பங்கேற்பு, பிரதிநிதித்துவம் மற்றும் உரிய நடைமுறை*) உரிமைகளைக் குறிப்பிடத்தக்க வகையில் பாதிக்கும் நடைமுறை வடிவமைப்புக் குடும்பம்.
 </details>

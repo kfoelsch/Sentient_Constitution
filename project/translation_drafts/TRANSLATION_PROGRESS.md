@@ -44,7 +44,7 @@ Chapter Twenty-Three incorporation is fully drafted in [Chapter Twenty-Three inc
 
 Chapter Twenty-Two expansion and supremacy is fully drafted in [Chapter Twenty-Two expansion and supremacy](2026-12-26/ch22_expansion_supremacy/README.md). Drafts remain unreviewed and unpublished.
 
-Chapter Twenty-One amendment and ratification is fully drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). Drafts remain unreviewed and unpublished.
+Chapter Twenty-One amendment and ratification is partially drafted in [Chapter Twenty-One amendment and ratification](2026-12-26/ch21_amendment_ratification/README.md). 24 headings match current text. Older changed headings need review. Drafts remain unreviewed and unpublished.
 
 Chapter Twenty non-regression is fully drafted in [Chapter Twenty non-regression](2026-12-26/ch20_non_regression/README.md). Drafts remain unreviewed and unpublished. Hindi drafts corrected for language consistency against the current source.
 

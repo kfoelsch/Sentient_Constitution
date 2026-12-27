@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: d56b3391e6ef100ded21bf98d300b560ce85de3a7e9230b9df1a9ee680e9540d -->
 <!-- source-title: 6. Procedural Test 2 — Procedural Validity and Proposal Publication Integrity -->
 <!-- source-anchor: #6-procedural-test-2--procedural-validity-and-proposal-publication-integrity -->

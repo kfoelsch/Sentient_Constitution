@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: 276a7a0aed41d0961b40c6bcf15c7eca70a7a7c82593c74fd39ca5d8901fdab5 -->
 <!-- source-title: 11.1 Effect of an Invalidity Finding -->
 <!-- source-anchor: #111-effect-of-an-invalidity-finding -->

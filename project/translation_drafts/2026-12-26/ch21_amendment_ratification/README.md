@@ -1,9 +1,7 @@
 # Chapter Twenty-One amendment and ratification translation drafts
 
-Current coverage: **34 of 34 headings drafted** across 19 languages. All headings are drafted.
+24 headings match current text in all 19 languages. Sections 9.1 and 9.2 reuse translated text from the earlier §9. Section 4 has a localized citation-title update. Older drafts for chapter, 1, 2, 3.2.5, 3.2.6, 5, 7, 9, 11.3, 12.2, 12.4, 12.4.2 retain their original pins for review.
 
-Source: `core_21.000_amendment_ratification.md`, SHA-256 `c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b`. Drafts are AI-assisted, unreviewed and unpublished. The English source controls. Published files under `translations/` are unchanged.
+Source: `core_21.000_amendment_ratification.md`, SHA-256 `d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da`. The historical signed baseline is `f7581ef16e`. The current whole file has not been re-signed. Drafts are unreviewed and unpublished.
 
-Drafts follow the current English source and its published structure.
-
-See [coverage.json](coverage.json) for source and draft hashes. Fluent and fidelity review remain necessary before publication.
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

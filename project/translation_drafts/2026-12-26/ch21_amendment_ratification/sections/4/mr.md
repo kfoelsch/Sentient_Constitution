@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: babb6e621372190284f36d3da3fd0da414612dd3f34cade8bebed4b1f9d5e5dc -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: e0711c0ca3879fbfabbd4d47290a1a6770d6f61f5b23fe26452d72bdac5c5397 -->
 <!-- source-title: 4. High Scrutiny for Rights-Affecting Changes -->
 <!-- source-anchor: #4-high-scrutiny-for-rights-affecting-changes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भक्रम</span></strong></summary>
 
-- आधीचे संदर्भ: [प्रकरण एकवीस](#chapter-twenty-one-amendment-ratification-and-procedural-validity) वैधता अटींचा क्रम; [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) हक्कांची किमान पातळी.
+- आधीचे संदर्भ: [प्रकरण एकवीस — दुरुस्ती आणि अनुसमर्थन](#chapter-twenty-one-amendment-ratification-and-procedural-validity) वैधता अटींचा क्रम; [प्रकरण चार](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) हक्कांची किमान पातळी.
 - पुढील संदर्भ: [§5](#5-burden-of-justification-and-public-traceability) सार्वजनिक समर्थन; [§9](#9-review-triggers) स्वयंचलित संकेतांची यादी.
 - सोबत वाचा: [अनुच्छेद XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*हितधारक प्रणालीचा सहभाग, प्रतिनिधित्व आणि योग्य प्रक्रिया*) हक्कांवर महत्त्वाचा परिणाम करणाऱ्या प्रक्रिया रचनेचे कुटुंब.
 </details>

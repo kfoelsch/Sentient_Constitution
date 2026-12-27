@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
-- Current complete draft units: 14630/66614 (22.0%; heading × language); partial 304, stale 11248, invalid 0, missing 40432, other/duplicate 0
+- Current complete draft units: 14687/66614 (22.0%; heading × language); partial 304, stale 11229, invalid 0, missing 40394, other/duplicate 0
 - Files with source or draft reconciliation flags: 63
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -41,7 +41,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 988/1919 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 95/323 | 2 |
-| 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 399/684 | 1 |
+| 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 456/684 | 1 |
 | 22 · Chapter Twenty-Two: Expansion, Supremacy, And External Legal Orders | 1 | 0 | 1 | 0 | 0 | 133/285 | 1 |
 | 23 · Chapter Twenty-Three: Incorporation Bridge | 1 | 0 | 1 | 0 | 0 | 133/266 | 1 |
 
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 770 | 16 | 592 | 2128 | 0 |
-| Bengali (bn) | 770 | 16 | 592 | 2128 | 0 |
-| Spanish (es) | 770 | 16 | 592 | 2128 | 0 |
-| Persian (fa) | 770 | 16 | 592 | 2128 | 0 |
-| French (fr) | 770 | 16 | 592 | 2128 | 0 |
-| Hindi (hi) | 770 | 16 | 592 | 2128 | 0 |
-| Indonesian (id) | 770 | 16 | 592 | 2128 | 0 |
-| Japanese (ja) | 770 | 16 | 592 | 2128 | 0 |
-| Korean (ko) | 770 | 16 | 592 | 2128 | 0 |
-| Marathi (mr) | 770 | 16 | 592 | 2128 | 0 |
-| Portuguese (pt) | 770 | 16 | 592 | 2128 | 0 |
-| Russian (ru) | 770 | 16 | 592 | 2128 | 0 |
-| Tamil (ta) | 770 | 16 | 592 | 2128 | 0 |
-| Telugu (te) | 770 | 16 | 592 | 2128 | 0 |
-| Thai (th) | 770 | 16 | 592 | 2128 | 0 |
-| Turkish (tr) | 770 | 16 | 592 | 2128 | 0 |
-| Urdu (ur) | 770 | 16 | 592 | 2128 | 0 |
-| Vietnamese (vi) | 770 | 16 | 592 | 2128 | 0 |
-| Chinese (zh) | 770 | 16 | 592 | 2128 | 0 |
+| Arabic (ar) | 773 | 16 | 591 | 2126 | 0 |
+| Bengali (bn) | 773 | 16 | 591 | 2126 | 0 |
+| Spanish (es) | 773 | 16 | 591 | 2126 | 0 |
+| Persian (fa) | 773 | 16 | 591 | 2126 | 0 |
+| French (fr) | 773 | 16 | 591 | 2126 | 0 |
+| Hindi (hi) | 773 | 16 | 591 | 2126 | 0 |
+| Indonesian (id) | 773 | 16 | 591 | 2126 | 0 |
+| Japanese (ja) | 773 | 16 | 591 | 2126 | 0 |
+| Korean (ko) | 773 | 16 | 591 | 2126 | 0 |
+| Marathi (mr) | 773 | 16 | 591 | 2126 | 0 |
+| Portuguese (pt) | 773 | 16 | 591 | 2126 | 0 |
+| Russian (ru) | 773 | 16 | 591 | 2126 | 0 |
+| Tamil (ta) | 773 | 16 | 591 | 2126 | 0 |
+| Telugu (te) | 773 | 16 | 591 | 2126 | 0 |
+| Thai (th) | 773 | 16 | 591 | 2126 | 0 |
+| Turkish (tr) | 773 | 16 | 591 | 2126 | 0 |
+| Urdu (ur) | 773 | 16 | 591 | 2126 | 0 |
+| Vietnamese (vi) | 773 | 16 | 591 | 2126 | 0 |
+| Chinese (zh) | 773 | 16 | 591 | 2126 | 0 |
 
 ## Published translations and review
 
@@ -365,7 +365,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_21.000_amendment_ratification.md) | partial · pin changed | 399/684 | [coverage](2026-12-26/ch21_amendment_ratification/coverage.json) |
+| [CHAPTER TWENTY-ONE: AMENDMENT, RATIFICATION, AND PROCEDURAL VALIDITY](../../core_21.000_amendment_ratification.md) | partial · pin changed | 456/684 | [coverage](2026-12-26/ch21_amendment_ratification/coverage.json) |
 
 </details>
 

@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: babb6e621372190284f36d3da3fd0da414612dd3f34cade8bebed4b1f9d5e5dc -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: e0711c0ca3879fbfabbd4d47290a1a6770d6f61f5b23fe26452d72bdac5c5397 -->
 <!-- source-title: 4. High Scrutiny for Rights-Affecting Changes -->
 <!-- source-anchor: #4-high-scrutiny-for-rights-affecting-changes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సంబంధాల జాడ</span></strong></summary>
 
-- ఎగువ సూచనలు: [అధ్యాయం ఇరవై ఒకటి](#chapter-twenty-one-amendment-ratification-and-procedural-validity) చెల్లుబాటు క్రమం; [అధ్యాయం నాలుగు](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) హక్కుల కనీస ప్రమాణం.
+- ఎగువ సూచనలు: [అధ్యాయం ఇరవై ఒకటి — సవరణ మరియు ఆమోదం](#chapter-twenty-one-amendment-ratification-and-procedural-validity) చెల్లుబాటు క్రమం; [అధ్యాయం నాలుగు](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) హక్కుల కనీస ప్రమాణం.
 - దిగువ సూచనలు: [§5](#5-burden-of-justification-and-public-traceability) బహిరంగ సమర్థన; [§9](#9-review-triggers) స్వయంచాలక ప్రేరక జాబితా.
 - కలిపి చదవాలి: [ఆర్టికల్ XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) హక్కులపై గణనీయ ప్రభావ ప్రక్రియ రూపకల్పనకు (*భాగస్వాముల పాల్గొనడం, ప్రాతినిధ్యం, న్యాయ ప్రక్రియ*) కుటుంబం.
 </details>

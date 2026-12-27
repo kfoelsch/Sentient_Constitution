@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2762:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2762_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2762_ARCHIVED_2026-12-27.md) (base commit `634dff95bd`). Entries retain their original wording.
-
-**Two thousand seven hundred and sixty-third move (Stabilization reserve, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §7 creates a reserve filled in good years and opened only by a certified recession, before any borrowing. The default target is one tenth of trend output, a starting figure for the custodian to confirm. The Public Reserve Office holds it (Subcore 7-U §§1, 6.1, and 8), apart from the emergency response reserve. Committed.
+**Historical moves 2626–2763:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2763_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2763_ARCHIVED_2026-12-27.md) (base commit `713de73f66`). Entries retain their original wording.
 
 **Two thousand seven hundred and sixty-fourth move (Phase in the standby tax steps after a pause, custodian decision, 2026-12-27, changes meaning).** Subcore 7-H §8 now switches on one standby step at each certification after a pause ends, instead of every needed step at the first one, so that a sudden tax rise does not end a recovery. In a certified boom, every step still needed switches on together. The debt ceiling stays at twenty-five percent of trend output. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and eleventh move (Draft Subcore 8-A classification subsections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.5.2 and 8.1.1–8.1.3 across 19 languages. Checked the historical signed text and current introductory framing after the section splits. Retained earlier parent drafts with their original pins and updated the tracker. Committed.
 
 **Two thousand eight hundred and twelfth move (Reconcile Chapter Thirteen reassessment translations, custodian, asked in session, 2026-12-27).** Reused the earlier translated reassessment bullets in separate drafts for §§4.1.1–4.1.4 across 19 languages. Checked the signed baseline and retained stale parent drafts with their original pins. Updated the tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and thirteenth move (Reconcile Chapter Twenty-One translation drafts, custodian, asked in session, 2026-12-27).** Reused earlier §9 translations for §§9.1 and 9.2 and localized the revised §4 citation title across 19 languages. Retained stale drafts with their original pins and updated the tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
 <!-- canonical-section-sha256: ee28da39df4b13f88d3c5f6b3ebd244132de580ce5b30f96ff0564894e58bd5c -->
 <!-- source-title: 3.2.4 Counting a Forum or Steward Majority -->
 <!-- source-anchor: #324-counting-a-forum-or-steward-majority -->

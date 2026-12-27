@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: babb6e621372190284f36d3da3fd0da414612dd3f34cade8bebed4b1f9d5e5dc -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: e0711c0ca3879fbfabbd4d47290a1a6770d6f61f5b23fe26452d72bdac5c5397 -->
 <!-- source-title: 4. High Scrutiny for Rights-Affecting Changes -->
 <!-- source-anchor: #4-high-scrutiny-for-rights-affecting-changes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসন্ধানসূত্র</span></strong></summary>
 
-- পূর্বসূত্র: [একবিংশ অধ্যায়](#chapter-twenty-one-amendment-ratification-and-procedural-validity) বৈধতার স্তরসমূহ; [অধ্যায় চার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) অধিকারের ন্যূনতম স্তর.
+- পূর্বসূত্র: [একবিংশ অধ্যায় — সংশোধন ও অনুসমর্থন](#chapter-twenty-one-amendment-ratification-and-procedural-validity) বৈধতার স্তরসমূহ; [অধ্যায় চার](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) অধিকারের ন্যূনতম স্তর.
 - পরবর্তী সূত্র: [§5](#5-burden-of-justification-and-public-traceability) প্রকাশ্য যুক্তি; [§9](#9-review-triggers) স্বয়ংক্রিয় সূচনার তালিকা.
 - সঙ্গে পড়ুন: [অনুচ্ছেদ XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*অংশীজন ব্যবস্থা, প্রতিনিধিত্ব ও যথাযথ প্রক্রিয়া*) পরিবার, অধিকারে বাস্তব প্রভাব ফেলা প্রক্রিয়ার নকশার জন্য।
 </details>

@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: c92c163e09772d31a26768a122fc0e6698be973d3b07ab9a88351dffb8e2f20b -->
-<!-- canonical-section-sha256: babb6e621372190284f36d3da3fd0da414612dd3f34cade8bebed4b1f9d5e5dc -->
+<!-- source-file-sha256: d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da -->
+<!-- canonical-section-sha256: e0711c0ca3879fbfabbd4d47290a1a6770d6f61f5b23fe26452d72bdac5c5397 -->
 <!-- source-title: 4. High Scrutiny for Rights-Affecting Changes -->
 <!-- source-anchor: #4-high-scrutiny-for-rights-affecting-changes -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
-- Trước đó: [Chương Hai mươi mốt](#chapter-twenty-one-amendment-ratification-and-procedural-validity) hệ thống hiệu lực và [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Sàn Quyền.
+- Trước đó: [Chương Hai mươi mốt — Sửa đổi và Phê chuẩn](#chapter-twenty-one-amendment-ratification-and-procedural-validity) hệ thống hiệu lực và [Chương Bốn](core_04.000_rights_part_a.md#chapter-four-foundational-rights) (4.000) Sàn Quyền.
 - Tiếp theo: [§5](#5-burden-of-justification-and-public-traceability) lý do công khai và [§9](#9-review-triggers) danh sách kích hoạt tự động.
 - Đọc cùng nhóm [Điều XIV](core_04.020_rights_part_c.md#article-xiv-stakeholder-system-participation-representation-and-due-process) (*Sự Tham gia, Đại diện và Thủ tục Công bằng của các Bên liên quan đến Hệ thống*) về thiết kế quy trình ảnh hưởng đáng kể đến quyền.
 </details>
