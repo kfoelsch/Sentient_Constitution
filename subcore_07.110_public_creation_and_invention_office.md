@@ -45,7 +45,7 @@ Subcore 7-K is the constitutional owner of **unified public registration of expr
   - **No fee-funded capture:** its protected budget never depends on application, examination, or renewal fees, so the office has no financial reason to approve weak or overbroad claims.
   - **Kept apart from funding and buyouts:** prizes, grants, pooled-access funds, and public buyouts sit with the [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) or adopting public bodies, not this office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - keeps a voluntary, open Expressive Works Registry for provenance, timestamps, and expiry tracking (§4 *Expressive Works Registry*);

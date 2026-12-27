@@ -29,7 +29,11 @@ Subcore 19-D is the constitutional owner of the **standard detail of sortition i
 
 *In plain terms: Chapter Nineteen says when sortition may be used and that it must be fair and open. This file lists exactly what a fair, open lottery must publish and protect.*
 
-[Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Bodies must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
+**Purpose:** Subcore 19-D states the published integrity rules and operational safeguards required whenever sortition fills public seats.
+
+**Role:** [Chapter Nineteen §3.1.2 Sortition Integrity and Anti-Capture Use](core_19.000_governance.md#312-sortition-integrity-and-anti-capture-use) states the guarantees: sortition may be used against capture, Independent Bodies must use it, a mechanism must publish its integrity rules, private contact with selected members is barred, and a lottery may not be used as legitimacy theater.
+
+**Subcore scope:** This file covers anti-capture uses, published integrity rules, operational safeguards, and lots drawn from an elected pool.
 
 ### 2. Why Sortition Rules Are the Same for Every Adopter
 <details>

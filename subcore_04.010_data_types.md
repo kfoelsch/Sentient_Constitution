@@ -20,6 +20,12 @@ Subcore 4-A is the constitutional owner of **data types**: how data is typed, th
 
 *In plain terms: this is where the Constitution says what kinds of data there are and how each kind must be handled, so that the Chapter Four Rights Floors rest on trustworthy data. Every material dataset gets a type, and the type sets who may see it and how it must be protected. Subcores 4-B to 4-E carry the rules for access, integrity, identity self-ownership, and Class A/B/C continuity, and the duties of each type. Systems must stay able to publish the truth, with safeguards that grow stronger as impact grows.*
 
+**Purpose:** Subcore 4-A establishes the constitutional data-typing system so that every material dataset receives functional protections matched to its effects.
+
+**Role:** This subcore implements Chapter Four (*Foundational Rights*) info-sphere, audit, privacy, and comprehensibility duties in the systems layer, alongside Subcores 4-B to 4-E.
+
+**Subcore scope:** This file covers determination of classification, access-posture bands, temporal, systemic, and dependency scope of rights, anti-circumvention and classification integrity, and the data classifications.
+
 **Sentient Constitution Chapter Four** (Articles **I**–**XXXIII**, presented in **Chapter Four Parts A–F**) states Foundational Rights that depend on strong, reproducible data handling, including info-sphere, audit, and comprehensibility duties. Examples include:
 
 - **Article XVIII** (*Audit, Transparency, and Independent Verification*);

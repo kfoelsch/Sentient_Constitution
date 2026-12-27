@@ -44,7 +44,7 @@ Subcore 7-P is the constitutional owner of the **public asset-condition register
   - [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office): publishing official labor, output, and median-income statistics belongs to the Public Information Office; and
   - verifying economic triggers, debt headroom, and accounts belongs to the Public Audit Office ([Subcore 7-G](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office)) and the Public Tax Office ([Subcore 7-H](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office)).
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - keeps the public asset-condition inventory and prepares a pre-approved shovel-ready shelf (§4 *Public Asset Inventory and Shovel-Ready Shelf*);

@@ -30,7 +30,11 @@ Subcore 8-C is the constitutional owner of the **detail of who does what in a sy
 
 *In plain terms: Chapter Eight says no one certifies their own system and no single kind of forum runs the whole review. This file says exactly who sits in each seat, what each kind of forum contributes, and the order the steps run in.*
 
-[Subcore 8-D Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) states the forum process, the Integrity lead, the guarantees, and the outcomes; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 8-C sets out the operational detail of who holds each seat, what each forum family contributes, and in what order a system certification runs.
+
+**Role:** [Subcore 8-D Forum Process and Outcomes](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#subcore-8-d-system-alignment-certification--forum-process-and-outcomes) states the forum process, the Integrity lead, the guarantees, and the outcomes; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the four seats in a certification, the component roles of the forum families, and the default certification sequence.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 

@@ -24,6 +24,8 @@ Subcore 16-A is the constitutional owner of **shared technical standards**.
 
 **Role:** These rules are the same for every adopter. Which chambers an adopter creates, how cases are routed to them, and how panels are staffed stay in **CF-15.440** (*Technical specialist forums and specialist chambers*).
 
+**Subcore scope:** This file covers standard-setting constraints, departure and variance, cross-jurisdiction recognition, and research and uncertainty-reduction authority.
+
 **Out of scope:** This file does not decide which forum family leads a dispute, which stays under [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes).
 
 ### 2. Why Shared Standards Need Fixed Rules

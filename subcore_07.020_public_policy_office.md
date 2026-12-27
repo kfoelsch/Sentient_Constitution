@@ -43,7 +43,7 @@ Subcore 7-B is the constitutional owner of **policy impact evaluation**: the eva
 - The [Subcore 7-C Public Stewardship Office](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) looks decades ahead across all policy. This office looks at one proposal at a time. For a proposal with long-horizon or irreversible effects, the two publish one combined evaluation (§6.1 *Contents*).
 - The governing authority pays for the office under [Chapter Seven §4 Protected Funding](core_07.000_independent_bodies.md#4-protected-funding) and does not direct it.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Which proposals it evaluates:**
   - evaluates proposals for binding policy that meet the materiality threshold in §4.1 (*The Materiality Threshold*), or are asked for under §4.2 (*Evaluation on Request*) and §4.3 (*Gap Questions*), and updates an evaluation when a proposal is materially amended (§7 *Timing, Response, and No Veto*);

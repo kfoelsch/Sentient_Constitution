@@ -30,7 +30,11 @@ Subcore 11-A is the constitutional owner of the **detail of contribution consequ
 
 *In plain terms: Chapter Eleven says what good work can and cannot do for a sentient. This file has the arithmetic and the step-by-step rules, so every adopter weighs contribution and sets bars the same way.*
 
-[Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 11-A states the shared recency formula and competency-bar rules so verified contributions are weighed consistently everywhere.
+
+**Role:** [Chapter Eleven Contribution Consequences](core_11.000_contribution_consequences.md#chapter-eleven-contribution-consequences) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers currentness calculation and competency bars and clearances in detail.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 

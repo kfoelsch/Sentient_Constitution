@@ -34,6 +34,8 @@ Subcore 12-B is the constitutional owner of **post-merits protective containment
 
 **Role:** Subcore 12-B owns the post-merits protective containment ladder for high-risk sentients on every substrate, with particular operational attention to synthetic and hybrid sentients whose capabilities, speed, persuasibility, or resource demands differ from biological custody.
 
+**Subcore scope:** This file covers upstream operator liability and creation lock, capability-bounded adjudication sandboxes, Tier 1 air-gapped running custody, Tier 2 Long-Term Protective Stasis, and voluntary, consented rehabilitation and staged re-entry.
+
 **Out of scope:** This file does not authorize pre-merits indefinite suspension (which remains governed by the Tier A emergency clocks of **Article XXIX-E** (*Suspension*)), does not authorize deletion or termination, and does not authorize involuntary rewriting of memory, weights, values, or internal state.
 
 <a id="2-why-protective-containment-and-long-term-stasis-exist"></a>

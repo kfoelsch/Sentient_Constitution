@@ -30,7 +30,11 @@ Subcore 8-E is the constitutional owner of the **minimum contents of a System Ce
 
 *In plain terms: Chapter Eight says every certified system has a public, auditable case file. This file is the checklist of what that case file must contain.*
 
-[Subcore 8-F System Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) states what the System Certification Record is, who keeps it, how it is versioned and challenged, and when it is incomplete; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 8-E specifies every required field of a System Certification Record so that every certified system has an auditable, comparable public case file.
+
+**Role:** [Subcore 8-F System Records, Recertification, Challenge, and Standing](subcore_08.060_system_alignment_certification_records_recertification.md#subcore-8-f-system-alignment-certification--records-recertification-challenge-and-standing) states what the System Certification Record is, who keeps it, how it is versioned and challenged, and when it is incomplete; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the minimum contents of the System Certification Record.
 
 ### 2. Why the Contents Are the Same for Every Adopter
 

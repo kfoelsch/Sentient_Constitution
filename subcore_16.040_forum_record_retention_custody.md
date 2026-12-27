@@ -24,6 +24,8 @@ Subcore 16-D is the constitutional owner of **forum record retention and custody
 
 **Role:** These rules are the same for every adopter. The Forum Case Record templates, required fields, evidence-artifact handling, and publication and reconciliation stay in **CF-15.465** (*Standard records, forms, and evidence artifacts*).
 
+**Subcore scope:** This file covers Forum Case Record access classes, retention classes and physical backup, and the Constitutional Library and Constitutional Archive.
+
 **Out of scope:** How long evidence is kept before or outside a case follows [Chapter Sixteen §5.5.5 Keeping the Evidence](core_16.000_forum_families_escalation_timeliness_support.md#555-keeping-the-evidence). This file does not govern Standing Records, whose custody follows [Subcore 10-B §7 Record Custody and Opening Authority](subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority).
 
 ### 2. Why Forum Records Need Fixed Custody

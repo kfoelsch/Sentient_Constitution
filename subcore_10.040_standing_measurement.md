@@ -66,7 +66,7 @@ Subcore 10-D is the constitutional owner of **Question 2**, which measures the f
 - Subcore 10-D alone assigns the numeric slot. [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation) adds an anti-constitutional-misconduct designation to a qualifying slot and does not move it.
 - The common scale compares magnitude, not moral worth, and never lets help cancel harm.
 
-**Scope:** This file begins at [§3 Question 2 — How Good or Bad Was It?](#3-question-2--how-good-or-bad-was-it). It covers:
+**Subcore scope:** This file begins at [§3 Question 2 — How Good or Bad Was It?](#3-question-2--how-good-or-bad-was-it). It covers:
 
 - **Question 2 and its inputs:**
   - Question 2, with the LEQU baseline and its limits (**section 3**), and the scope of Question 2 and its routing to the harm side and the benefit side (**section 3.3**);

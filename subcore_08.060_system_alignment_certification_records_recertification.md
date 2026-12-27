@@ -74,7 +74,7 @@ Subcore 8-F is the constitutional owner of these parts of system alignment certi
 - It hands verified facts to Chapter Ten only through the verified-input gate (**section 6.3**).
 - Standing Records and their effects are decided in [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) and [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement), not here.
 
-**Scope:** The file covers:
+**Subcore scope:** The file covers:
 
 - the System Certification Record (**section 3**);
 - recertification and reopening (**section 4**);

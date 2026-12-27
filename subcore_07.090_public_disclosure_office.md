@@ -40,7 +40,7 @@ Subcore 7-I is the constitutional owner of **the influence register**, **the rec
   - **What it covers:** the approach to covered bodies from outside, under **Article XVI** (*Influence and Anti-Corruption Safeguards*).
   - **What it leaves alone:** the disclosures that members and panelists make of their own ties under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*). These stay with their bodies and the disclosure audits of the Public Audit Office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Gathering and publishing:**
   - collects filings from covered bodies and their funders and declarations from interested parties (§4 *What It Collects*);

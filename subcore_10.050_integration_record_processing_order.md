@@ -30,7 +30,11 @@ Subcore 10-E is the constitutional owner of the **mechanics of standing integrat
 
 *In plain terms: Subcore 10-F says what a Question 3 decision may and may not do. This file lists exactly what goes into the decision, what the integration record must show, and the order of the steps, so that every adopter runs the decision the same way.*
 
-[Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 10-E specifies the integration-record fields, processing order, and outage-continuity rules for Question 3 standing integration.
+
+**Role:** [Subcore 10-F Standing Integration](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the contents of the Standing Records used, what the integration record identifies, processing order, and outage continuity.
 
 ### 2. Why the Mechanics Are the Same for Every Adopter
 

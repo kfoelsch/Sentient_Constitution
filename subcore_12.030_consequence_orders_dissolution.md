@@ -25,6 +25,8 @@ Subcore 12-C is the constitutional owner of **consequence orders and dissolution
 
 **Role:** These rules are the same for every adopter. The local duties of an institution during a consequence matter, and the Integrity Forum lead record that holds the matter, stay in **CI-12.210** (*Institutional failure and dissolution*).
 
+**Subcore scope:** This file covers opening a consequence matter, required pre-order findings, notice and resolution, the ladder from correction through contraction, receivership, and dissolution, emergency containment, Systems under consequence orders, and review, fairness, and enforcement.
+
 **Out of scope:** This file does not designate anti-constitutional misconduct, which stays under [Chapter Fourteen](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), and it does not replace personal accountability for the sentients responsible.
 
 <a id="2-why-consequence-orders-exist"></a>

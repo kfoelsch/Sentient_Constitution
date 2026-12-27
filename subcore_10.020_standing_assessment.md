@@ -86,7 +86,7 @@ Subcore 10-B is the constitutional owner of **the verified factual record (Quest
   - Certification outcomes reach it only as verified inputs, through the verified-input gate in [Subcore 8-F §6 Relationship to Standing](subcore_08.060_system_alignment_certification_records_recertification.md#6-relationship-to-standing) and its institutional counterpart, [Subcore 9-F §6 Relationship to Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#6-relationship-to-standing).
   - [Chapter Six](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties)'s four-seat rule is applied to Standing Records in **section 7**.
 
-**Scope:** This file runs from [§3 The Three Questions](#3-the-three-questions) through [§8 Handling a Standing Record](#8-handling-a-standing-record). It covers:
+**Subcore scope:** This file runs from [§3 The Three Questions](#3-the-three-questions) through [§8 Handling a Standing Record](#8-handling-a-standing-record). It covers:
 
 - **Questions and event types:**
   - the three questions (**section 3**);

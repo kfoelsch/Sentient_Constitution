@@ -29,12 +29,16 @@ Subcore 19-E is the constitutional owner of the **published rules for role holde
 
 *In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the bodies that interpret the Constitution must not be stacked by one group.*
 
-Related rules sit elsewhere:
+**Purpose:** Subcore 19-E establishes public role criteria, appointment and removal standards, interpretive-body safeguards, and private primary-role registers.
+
+**Role:** Related rules sit elsewhere:
 
 - the seat catalog is in [Subcore 6-A §7 Seat Catalog — Process-Role Archetypes and Operational Boundaries](subcore_06.010_constitutional_lanes.md#7-seat-catalog--process-role-archetypes-and-operational-boundaries); and
 - practice licenses are in [Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice).
 
 Staffing depth, periodic review, and each institution's role map stay in [CI-19.205](corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md#ci-19205-appointment-competency-rotation-and-removal) (*Appointment, competency, rotation, and removal*).
+
+**Subcore scope:** This file covers role criteria, appointment standards, and removal paths, interpretive-body composition controls, and private primary roles.
 
 ### 2. Why These Rules Are the Same for Every Adopter
 <details>

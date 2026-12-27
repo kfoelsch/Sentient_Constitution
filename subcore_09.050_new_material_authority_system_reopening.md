@@ -30,7 +30,11 @@ Subcore 9-E is the constitutional owner of three procedures of institutional rec
 
 *In plain terms: Chapter Nine says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
 
-[Subcore 9-F Institutional Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 9-E sets out the step-by-step procedures for clearing new material institutional authority, pre-operation readiness, and reopening an Institution's Systems after governance failure.
+
+**Role:** [Subcore 9-F Institutional Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers new material authority recertification and reopening the Institution's Systems.
 
 ### 2. Why the Procedure Is the Same for Every Adopter
 

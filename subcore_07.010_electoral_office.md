@@ -41,7 +41,7 @@ Subcore 7-A is the constitutional owner of **electoral administration**: the ele
 - [Chapter Seventeen](core_17.000_assemblies.md#chapter-seventeen-assemblies) and [Chapter Nineteen §3 Authorization and Legitimacy of Governing Authority](core_19.000_governance.md#3-authorization-and-legitimacy-of-governing-authority) say what is elected and how. The office runs the vote by the method they set.
 - Forums decide disputes about entitlement, results, and draws. The office decides first, and its decisions can be challenged.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **The vote:**
   - [§4 The Electorate Roll](#4-the-electorate-roll): keeps the electorate roll for every governance tier (such as local, regional, and national);

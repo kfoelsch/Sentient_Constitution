@@ -41,7 +41,7 @@ Subcore 7-L is the constitutional owner of **public administration of ordered re
 - **Baseline and fallback, never a single-office monopoly:** [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) bars dependence on one fragile office. This office coordinates with and backs up domain-specific remedy systems (dependent care, environmental, benefits, survivor support, and sector systems) rather than replacing them.
 - **Protected parity budget:** its funding gives an explicit institutional home to the [Chapter Thirteen §5.2 Remedy-Parity Funding Minimum](core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum), so restoration and repair capacity cannot be quietly starved while lock and enforcement machinery grows.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - administers post-order remedy tracking, restitution disbursement, and insolvency-bridge reserves (§4 *Post-Order Remedy Execution and Restitution Administration*);

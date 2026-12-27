@@ -35,6 +35,8 @@ Subcore 20-A is the constitutional owner of **how a non-regression determination
 
 **Role:** [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) keeps the floor, the test, and the anti-evasion clause, and states each rule here in one line.
 
+**Subcore scope:** This file covers trade-offs between classes, who decides, replacing a mechanism, corrections, protective steps while a change is in doubt, and work Chapter Twenty (*Non-Regression and Substantive Amendment Validity*) leaves to other chapters.
+
 **Out of scope:** This file does not add to what counts as a protection, which stays with Chapter Twenty §3 (*Non-Regression Floor*) and §4 (*Substantive Test 1 — Substantive Non-Regression Validity*), and it does not set the procedure for proposing or ratifying a change, which stays with Chapter Twenty-One.
 
 <a id="2-why-non-regression-is-decided-in-public"></a>

@@ -40,7 +40,7 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 - **Not the taxing power:** only an assembly sets taxes, by general rule under [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide). The office applies rules and chooses no rate, base, or taxpayer.
 - **Certifies, does not verify itself:** the office certifies fiscal figures, and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies those that carry a consequence.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Money in and out:**
   - assesses and collects tax (§4 *Revenue Administration*);

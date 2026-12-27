@@ -49,7 +49,7 @@ Subcore 7-C is the constitutional owner of the **Long-Term Outlook**, **stewards
 - **Public accounts:**
   - The governing authority's published accounts report the obligations that later generations will carry, and this office takes them into account.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Looking ahead:**
   - publishes the Long-Term Outlook (§4 *Long-Term Outlook*) and keeps the Long-Term Risk Register (§5 *Long-Term Risk Register*);

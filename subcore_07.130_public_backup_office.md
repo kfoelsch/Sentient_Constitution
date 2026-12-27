@@ -38,7 +38,7 @@ Subcore 7-M is the constitutional owner of the **reserve corps**, the **cross-tr
 - **Institutions' own reserves:** each institution keeps its own substitutes and emergency reserve roster under [Chapter Two §15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster). This office comes after them and does not replace them.
 - **Forums:** forums keep their own reserve and succession under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession). This office may lend them staff, but never decides a case.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - keeps a reserve corps and lends it to public institutions (§4 *General Reserve Capacity*);

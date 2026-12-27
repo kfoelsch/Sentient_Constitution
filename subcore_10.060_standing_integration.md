@@ -67,7 +67,7 @@ A **[gated pathway](definitions/standing.md#defa35-gated-pathway)** is a specifi
   - Where a case looks like an attack family in [Subcore 14-A §3 Pattern applications and criteria routing](subcore_14.010_misconduct_pattern_applications.md#3-pattern-applications-and-criteria-routing--participation-and-accountability-pathway-integrity), this file decides only whether the sentient is kept out of a gated pathway, based on the sentient's verified Standing Record. Chapter Fourteen separately decides the ACMD.
 - [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) forums supervise these decisions. A forum that verifies a pipeline error or material new facts may set a Standing Record aside or require it to be updated, corrected, or superseded ([§3.5 Changes Come Only through Chapter Ten](#35-changes-come-only-through-chapter-ten)).
 
-**Scope:** This file works in this order, and [§4.4 Processing Order](#44-processing-order) sets the full sequence:
+**Subcore scope:** This file works in this order, and [§4.4 Processing Order](#44-processing-order) sets the full sequence:
 
 - **Inputs:**
   - [§3 Chapter Ten Records Do Not Change](#3-chapter-ten-records-do-not-change): it starts from the verified Standing Records, unchanged;

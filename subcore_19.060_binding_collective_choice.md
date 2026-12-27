@@ -34,7 +34,11 @@ Subcore 19-F is the constitutional owner of the **full rules for binding collect
 
 *In plain terms: Chapter Nineteen says a binding vote must have clear rules, checkable results, and a fair process. This file gives the exact lists and steps.*
 
-[Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) state each guarantee in one line; this file holds the full text.
+**Purpose:** Subcore 19-F provides the detailed records, binding-effect gates, method-neutrality rules, and decision-resolution standards for binding collective choice.
+
+**Role:** [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) state each guarantee in one line; this file holds the full text.
+
+**Subcore scope:** This file covers records, binding-effect gates, and method neutrality, decision-resolution requirements for binding stakeholder choice, the Charter Pointer rule, and related rules elsewhere.
 
 ### 2. Why Binding Collective Choice Is the Same for Every Adopter
 <details>

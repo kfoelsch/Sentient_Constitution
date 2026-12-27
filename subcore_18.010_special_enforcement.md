@@ -61,7 +61,7 @@ Every step under this file applies these principles:
 
 This file says how those principles apply when money, assets, or force are involved; it does not restate them.
 
-**Chapter scope:** The chapter covers:
+**Subcore scope:** The chapter covers:
 
 - **money and seizure:** freezing, seizing, taking, or recovering money, funds, or other assets, including protection of what a sentient needs to live and of those who depend on the party;
 - **potential violence:** any use or threat of physical force, and any carrying out of a binding order where violence is reasonably foreseeable, with de-escalation first and force only as a last resort;

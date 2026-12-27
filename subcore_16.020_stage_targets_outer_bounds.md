@@ -23,6 +23,8 @@ Subcore 16-B is the constitutional owner of **tier-default stage targets and out
 
 **Role:** These clocks are the same for every adopter, and an adopter may only shorten them. How a forum family measures, reports, and remedies its performance against them stays in **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*).
 
+**Subcore scope:** This file covers tier-default stage targets and outer bounds, restricted-evidence timing, and statistical process control in forums.
+
 **Out of scope:** This file does not assign a matter's tier, which follows [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline).
 
 ### 2. Why Fixed Clocks Exist

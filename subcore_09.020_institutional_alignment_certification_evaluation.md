@@ -111,7 +111,7 @@ Subcore 9-B is the constitutional owner of **the evaluation of institutional ali
 - **Not a license:**
   - The certification is not a license. Nobody needs its permission to start or run an institution.
 
-**Scope:** The file covers the evaluation phases for an Institution:
+**Subcore scope:** The file covers the evaluation phases for an Institution:
 
 - why institutional alignment certification exists, how it links to system certification, who is certified, and the window for the first certification (**section 2**);
 - the institution class, and how it scales the evaluation (**section 3**);

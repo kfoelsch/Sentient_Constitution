@@ -36,7 +36,7 @@ Subcore 14-A is the constitutional owner of **named pattern applications and cri
 - It takes the ACMD criteria and safeguards from Chapter Fourteen as fixed.
 - After a final ACMD, [Subcore 10-F Standing Integration — Question 3, What Follows?](subcore_10.060_standing_integration.md#subcore-10-f-standing-integration--question-3-what-follows) integrates the standing effect, and [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) routes the case and certifies the forum.
 
-**Scope:** This file covers the named patterns:
+**Subcore scope:** This file covers the named patterns:
 
 - **Participation and contest:**
   - attacks on participation and accountability-pathway integrity (**section 3**);

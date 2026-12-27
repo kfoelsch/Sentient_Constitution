@@ -37,7 +37,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.
 - The Public Backup Office ([Subcore 7-M](subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
 
-**Scope:** This file covers:
+**Subcore scope:** This file covers:
 
 - **Before a handover:** the handover line every public institution publishes and the standing agreements behind it (§3 *The Handover Line*);
 - **Starting a handover:** when a handover starts, who receives the work, and what happens on overflow (§4 *Starting a Handover*);

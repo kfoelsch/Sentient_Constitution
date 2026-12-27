@@ -43,7 +43,7 @@ Subcore 7-D is the constitutional owner of **public constitutional measurement**
 - **Figures it uses:** it may use the published safety statistics of the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office).
 - **Kept apart:** each of these offices is a separate Independent Body, kept apart from this one under [Chapter Seven §3.5 Equal and Separate Bodies](core_07.000_independent_bodies.md#35-equal-and-separate-bodies).
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Measuring:**
   - measures constitutional results and maps them to the principles and measurement categories (§4.1 *Measuring Constitutional Results*);

@@ -29,7 +29,9 @@ Subcore 19-B is the constitutional owner of the **standard detail of the selecti
 
 *In plain terms: Chapter Nineteen says who may pay for a campaign and that the money must be limited and public. This file gives the exact numbers and steps.*
 
-[Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) states the guarantees:
+**Purpose:** Subcore 19-B sets out the standardized rules for selection-funding disclosure, contribution caps, anti-circumvention, and public support.
+
+**Role:** [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) states the guarantees:
 
 - **The money:**
   - money given or spent to influence a selection is conduct, not expression;
@@ -38,6 +40,8 @@ Subcore 19-B is the constitutional owner of the **standard detail of the selecti
 - **Disclosure and enforcement:**
   - support is disclosed before the selection is decided; and
   - an independent body enforces the rules.
+
+**Subcore scope:** This file covers the disclosure register and protected-identity route, anti-circumvention, contribution caps, third-party spending limits, public support default design, and outcome review measures.
 
 ### 2. Why the Funding Detail Is the Same for Every Adopter
 <details>

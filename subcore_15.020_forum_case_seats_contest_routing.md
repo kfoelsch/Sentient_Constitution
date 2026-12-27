@@ -31,7 +31,11 @@ Subcore 15-B is the constitutional owner of the **detail of forum cases**: the i
 
 *In plain terms: Chapter Fifteen says how a sentient can bring or contest a case and what the forum may and may not do. This file sets out who sits where and which forum hears which contest, so that every adopter runs forum cases the same way.*
 
-[Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 15-B specifies the intake table, forum-case seats, contest routes, and independent assignment safeguards for forum proceedings.
+
+**Role:** [Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers the intake table, seats in a forum case, certification, Standing-Record, and Adoption Transition Record contests, review-body assignment, and shared administration safeguards.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 <details>

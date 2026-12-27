@@ -68,7 +68,7 @@ Subcore 8-D is the constitutional owner of these parts of system alignment certi
 - It hands the System Certification Record, recertification, challenge, and the standing bridge to Subcore 8-F.
 - Under the oversight leg of the Tetrad, SAC is one especially large, high-stakes audit process among others. The auditing floors stay at **Article XVIII** (*Audit, Transparency, and Independent Verification*) and [Chapter Three](core_03.000_definitions_home.md#chapter-three-foundational-definitions) *Auditability*.
 
-**Scope:** The file covers:
+**Subcore scope:** The file covers:
 
 - the forum process (**section 3**); and
 - the certification outcomes (**section 4**).

@@ -44,7 +44,7 @@ Subcore 7-R is the constitutional owner of **open public bidding rules**, the **
   - deciding whether bid-rigging, fraud, or misconduct occurred and imposing debarment or standing locks belong to [Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums); and
   - [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office): auditing accounts, change orders, and unit-cost figures belongs to the Public Audit Office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - runs the open public bidding platform and enforces fair, non-tailored bid rules, and sets up standing contracts for any public institution (§4 *Open Fair Bidding and Materiality Tiers*);

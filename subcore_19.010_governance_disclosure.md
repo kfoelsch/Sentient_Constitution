@@ -32,7 +32,11 @@ Subcore 19-A is the constitutional owner of the **governance disclosure report**
 
 *In plain terms: every institution publishes the same kind of governance report, so anyone can compare one institution with another and with its own past reports.*
 
-How often an institution publishes, and in what format, stay in the institutions corpus.
+**Purpose:** Subcore 19-A defines the standard governance disclosure report so institutional governance can be compared across adopters.
+
+**Role:** How often an institution publishes, and in what format, stay in the institutions corpus.
+
+**Subcore scope:** This file covers the required contents and structure of the Governance Disclosure Report.
 
 ### 2. Why Every Institution Reports the Same Way
 <details>

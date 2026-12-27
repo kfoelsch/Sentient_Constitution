@@ -30,7 +30,9 @@ Subcore 9-A is the constitutional owner of the **detailed tests of an Institutio
 
 *In plain terms: Chapter Nine says what an Institution's certification looks at. This file says exactly how each thing is tested, so that every adopter evaluates Institutions the same way.*
 
-[Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 9-A supplies the detailed evaluation factors, items, and triggers used to classify and evaluate an Institution.
+
+**Role:** [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 This file also decides when an organization is a **Critical System Steward**, and at which stewardship level (**CSS-A** to **CSS-C**), in [§6 Classification as Steward](#6-classification-as-steward) and the section after it. Those tests start from the system class that Subcore 8-A finds.
 
@@ -38,6 +40,8 @@ Two rules on what organizations do close the file:
 
 - [§8 Small Businesses: Routine Decisions and Policy-Once Rule](#8-small-businesses-routine-decisions-and-policy-once-rule) sets how a small business applies the lines to its own decisions; and
 - [§9 Published Domain Map](#9-published-domain-map) sets the map that organizations publish of the industries and domains they work in.
+
+**Subcore scope:** This file covers institution class factors, the eight evaluation items, Rights-Floor and domain triggers, steward classification and criticality levels, small-business routine decisions, and the published domain map.
 
 ### 2. Why the Tests Are the Same for Every Adopter
 

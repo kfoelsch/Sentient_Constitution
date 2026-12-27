@@ -38,7 +38,7 @@ Subcore 7-G is the constitutional owner of **verified figures** and of the **aud
 - **The auditor of last resort:** where a rule calls for an independent audit and no other qualified auditor is available, or every other one is conflicted or captured, this office audits.
 - **One check among several:** it does not replace the other auditors and reviewers that [Article XVIII](core_04.030_rights_part_d.md#article-xviii-audit-transparency-and-independent-verification) (*Audit, Transparency, and Independent Verification*) requires, and no single auditor controls review.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Checking:**
   - verifies the figures listed in §4 (*What It Verifies*), receives audit information automatically, and audits the disclosures of members and panelists, and of other role holders where it is auditor of last resort, and audits integrity control maps and integrity trigger logs;

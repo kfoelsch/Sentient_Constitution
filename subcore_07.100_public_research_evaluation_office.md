@@ -45,7 +45,7 @@ Subcore 7-J is the constitutional owner of **independent public research evaluat
 - **Whom it protects:**
   - **Protects good-faith inquiry:** honest mistakes, preliminary or incomplete work, and good-faith disagreement belong on the lower rungs of the confidence ladder (Rungs 1 to 4) and are never treated as violations.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - evaluates external scientific and empirical claims relied on for public decisions, safety, or governance (§4 *Evaluating Research Claims*);

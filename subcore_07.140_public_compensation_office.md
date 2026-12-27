@@ -41,7 +41,7 @@ Subcore 7-N is the constitutional owner of the **public pay schedule**, the **ou
   - forfeiture of rewards gained through misconduct is decided by a forum under [Chapter Twelve §4.4.2 Misaligned Rewards](core_12.000_violation_consequences.md#442-misaligned-rewards); and
   - the awards of the Stewardship Fund ([Subcore 7-C](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here)) and the registries of the Public Creation and Invention Office ([Subcore 7-K](subcore_07.110_public_creation_and_invention_office.md#subcore-7-k-public-creation-and-invention-office)) stay with those offices.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - sets the public pay schedule (§4 *Public Pay Schedule*);

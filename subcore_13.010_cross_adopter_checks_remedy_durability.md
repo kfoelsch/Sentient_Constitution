@@ -30,7 +30,11 @@ Subcore 13-A is the constitutional owner of two sets of detail that [Chapter Thi
 
 *In plain terms: Chapter Thirteen says that a lock follows a sentient across a border without their whole Standing Record, and that remedies must be funded as well as punishments. This file sets out how both work, the same way for every adopter.*
 
-[Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+**Purpose:** Subcore 13-A specifies how cross-adopter lock checks operate without exposing full Standing Records and how remedy systems stay funded and durable.
+
+**Role:** [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+
+**Subcore scope:** This file covers gatekeeper checks across adopters and remedy-system durability and parity.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 

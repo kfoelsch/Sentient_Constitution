@@ -44,7 +44,7 @@ Subcore 7-Q is the constitutional owner of **public ecological baseline monitori
   - [Subcore 7-C Public Stewardship Office — Looking Ahead for Those Not yet Here](subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here): publishing century-scale outlooks, basic research grants, and innovation prizes belongs to the Public Stewardship Office; and
   - [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office): monitoring total environmental stress, watching present cross-domain risks, and issuing warnings.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - runs continuous ecological baseline monitoring and keeps a pre-approved, locally consulted restoration shelf (§4 *Ecological Monitoring and Restoration Shelf*);

@@ -52,7 +52,7 @@ If one of an Institution's Systems loses its certification, the Institution answ
 - It cites System Certification Records by link and does not copy or re-decide them.
 - [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) accepts verified facts from this file only at the verified-input gate (**section 6.3**), and what they do to standing is decided there and in [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement).
 
-**Scope:** This file covers:
+**Subcore scope:** This file covers:
 
 - the Institutional Certification Record (**section 3**);
 - recertification and reopening (**section 4**);

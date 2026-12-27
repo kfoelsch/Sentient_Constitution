@@ -46,7 +46,7 @@ An outcome decides what the Institution may say about itself, who is warned, and
 - It cites System Certification Records by link and does not redo them.
 - [Subcore 9-F Institutional Alignment Certification — Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) takes over from here, with the Institutional Certification Record, recertification, challenge, and the standing bridge.
 
-**Scope:** The file covers:
+**Subcore scope:** The file covers:
 
 - the forum process (**section 3**); and
 - the outcomes (**section 4**).

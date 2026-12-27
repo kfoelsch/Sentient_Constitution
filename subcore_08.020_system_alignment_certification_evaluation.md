@@ -118,7 +118,7 @@ Subcore 8-B is the constitutional owner of **system alignment certification eval
   - [Subcore 9-B Institutional Alignment Certification — Evaluation](subcore_09.020_institutional_alignment_certification_evaluation.md#subcore-9-b-institutional-alignment-certification--evaluation) covers the same process for an Institution, with the same section numbers.
   - [CS-8.320 System alignment certification illustrations](corpus_systems/cs_08.320_system_alignment_certification_illustrations.md#cs-8320-system-alignment-certification-illustrations) carries worked illustrations of the evaluation sections.
 
-**Chapter scope:** The chapter covers:
+**Subcore scope:** The chapter covers:
 
 - **Why and how deep:**
   - why system alignment certification exists, the one question it answers, and the process at a glance (**section 2**);

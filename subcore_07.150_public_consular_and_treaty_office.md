@@ -44,7 +44,7 @@ Subcore 7-O is the constitutional owner of **neutral consular protection**, **tr
   - disputes over rights, standing, or treaty validity belong to the forums under [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) and [Chapter Sixteen](core_16.000_forum_families_escalation_timeliness_support.md#chapter-sixteen-forum-families-escalation-timely-resolution-and-support); and
   - [Subcore 7-I Public Disclosure Office](subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office): foreign-influence contact records belong to the Public Disclosure Office.
 
-**Scope:** The office:
+**Subcore scope:** The office:
 
 - **Its work:**
   - administers consular protection and travel or identity credentials (§4 *Consular Protection and Travel Credentials*);

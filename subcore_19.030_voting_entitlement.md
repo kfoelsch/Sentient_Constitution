@@ -39,7 +39,11 @@ Subcore 19-C is the constitutional owner of the **full rules of governance-votin
 
 *In plain terms: Chapter Nineteen says who gets a vote and that no one can be silenced for good. This file gives the exact counting rules and the exact steps for getting a vote back.*
 
-[Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) states each guarantee in one line; this file holds the full text.
+**Purpose:** Subcore 19-C gives the detailed counting, joining, political-equality, and voice-restoration rules for governance voting.
+
+**Role:** [Chapter Nineteen §6.1 Entitlement and Eligibility](core_19.000_governance.md#61-entitlement-and-eligibility) states each guarantee in one line; this file holds the full text.
+
+**Subcore scope:** This file covers governance-voting entitlement, separation of stakeholder voice, no age disqualification, joining the electorate, the political-equality floor, and durable political-voice restoration.
 
 ### 2. Why Voting Entitlement Is the Same for Every Adopter
 <details>
