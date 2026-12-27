@@ -453,36 +453,64 @@ The office removes barriers to preventive care on these terms:
 <a id="83-community-programs"></a>
 #### 8.3 Community Programs
 
-The office deploys community health programs, for body and mind alike, on these terms:
+The office deploys community health programs, for body and mind alike, on the terms below.
 
-- **What programs cover:**
-  - **For the body:** areas such as nutrition, physical activity, and maternal and child health;
-  - **For the mind:** areas such as recovery from trauma, support in grief, relief from isolation and heavy stress, and healthy relationships and parenting; and
-  - **For substance use and addiction:** programs, and the office's guidance, favor care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires;
-- **How programs are built:**
-  - **With the community:** it designs each program with the community it serves, on published evidence and local need;
-  - **Community health workers:** it funds providers and community associations to employ community health workers drawn from the communities they serve, trained to notice both physical and mental-health needs;
-  - **Delivered through others:** programs run through providers, places of learning, and community associations, so the office stays out of giving care itself;
-- **How programs answer for results:**
-  - **Measured:** each program has published goals and results, and the office changes or ends any program that its evidence shows is not working; and
-  - **Voluntary:** taking part is voluntary, and no benefit, service, or right depends on taking part.
+<a id="831-what-programs-cover"></a>
+##### 8.3.1 What Programs Cover
+
+Community programs address physical health, mental wellbeing, and addiction-informed care:
+
+- **For the body:** areas such as nutrition, physical activity, and maternal and child health;
+- **For the mind:** areas such as recovery from trauma, support in grief, relief from isolation and heavy stress, and healthy relationships and parenting; and
+- **For substance use and addiction:** programs, and the office's guidance, favor care, stabilization, and harm reduction over punishment, as [CI-4.235](corpus_institutions/ci_04.235_collective_public_health_epidemic_response_addiction_informed_care.md#ci-4235-collective-public-health-epidemic-response-and-addiction-informed-care) (*Collective public health, epidemic response, and addiction-informed care*) requires;
+
+<a id="832-how-programs-are-built"></a>
+##### 8.3.2 How Programs Are Built
+
+Programs are co-designed with communities and delivered through external providers and associations:
+
+- **With the community:** it designs each program with the community it serves, on published evidence and local need;
+- **Community health workers:** it funds providers and community associations to employ community health workers drawn from the communities they serve, trained to notice both physical and mental-health needs;
+- **Delivered through others:** programs run through providers, places of learning, and community associations, so the office stays out of giving care itself;
+
+<a id="833-how-programs-answer-for-results"></a>
+##### 8.3.3 How Programs Answer for Results
+
+Programs are evaluated against published goals and remain strictly voluntary:
+
+- **Measured:** each program has published goals and results, and the office changes or ends any program that its evidence shows is not working; and
+- **Voluntary:** taking part is voluntary, and no benefit, service, or right depends on taking part.
 
 <a id="84-mental-health"></a>
 #### 8.4 Mental Health
 
-The office treats mental health as part of health on these terms:
+The office treats mental health as part of health on the terms below.
 
-- **Equal footing:**
-  - **On the lists:** mental-health services sit on the preventive services list, and mental-health medicines on the essential medicines list, chosen by the same evidence rules as physical care;
-  - **In price:** what a sentient pays for mental-health care is held to the same out-of-pocket cap as physical care under §7.2 (*Prices and Purchasing*); and
-  - **In its watch:** it watches mental health, suicide, and self-harm across the population as it watches disease under §4.1 (*What It Watches*);
-- **Crisis help:**
-  - **Crisis line:** it funds providers to run a free crisis line that any sentient can reach at any hour, in the languages its population uses;
-  - **Health-led response:** it funds mobile crisis teams of trained health responders, so that a mental-health crisis is answered by health workers rather than enforcement officers, except where a real and immediate threat of violence requires enforcement to attend as well; and
-  - **No detention by the office:** neither the office nor the responders it funds may detain or treat a sentient without consent, except under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and its review;
-- **Prevention and support:**
-  - **Suicide prevention:** it keeps a published suicide prevention plan, built on evidence, that covers follow-up care after a crisis, safer access to the means of self-harm, and responsible public reporting; and
-  - **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §8.3 (*Community Programs*).
+<a id="841-equal-footing"></a>
+##### 8.4.1 Equal Footing
+
+Mental health receives the same coverage, pricing limits, and population monitoring as physical health:
+
+- **On the lists:** mental-health services sit on the preventive services list, and mental-health medicines on the essential medicines list, chosen by the same evidence rules as physical care;
+- **In price:** what a sentient pays for mental-health care is held to the same out-of-pocket cap as physical care under §7.2 (*Prices and Purchasing*); and
+- **In its watch:** it watches mental health, suicide, and self-harm across the population as it watches disease under §4.1 (*What It Watches*);
+
+<a id="842-crisis-help"></a>
+##### 8.4.2 Crisis Help
+
+Crisis services are free, health-led, and bound by consent and involuntary-intervention safeguards:
+
+- **Crisis line:** it funds providers to run a free crisis line that any sentient can reach at any hour, in the languages its population uses;
+- **Health-led response:** it funds mobile crisis teams of trained health responders, so that a mental-health crisis is answered by health workers rather than enforcement officers, except where a real and immediate threat of violence requires enforcement to attend as well; and
+- **No detention by the office:** neither the office nor the responders it funds may detain or treat a sentient without consent, except under [Article VII-C](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor) (*Health Crisis and Involuntary-Intervention Floor*) and its review;
+
+<a id="843-prevention-and-support"></a>
+##### 8.4.3 Prevention and Support
+
+Ongoing prevention and peer support are built on published evidence and lived experience:
+
+- **Suicide prevention:** it keeps a published suicide prevention plan, built on evidence, that covers follow-up care after a crisis, safer access to the means of self-harm, and responsible public reporting; and
+- **Peer support:** it funds peer-support programs led by sentients with lived experience of mental illness, delivered through providers and community associations under §8.3 (*Community Programs*).
 
 <a id="9-mental-health-education"></a>
 ### 9. Mental Health Education

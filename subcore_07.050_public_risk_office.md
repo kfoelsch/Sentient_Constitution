@@ -82,12 +82,18 @@ Subcore 7-E is the constitutional owner of the **Public Risk Register**, **publi
 
 [Chapter Two §4.1 Engaging Risk](core_02.000_values_principles.md#41-engaging-risk) puts risk to others at the center of the Constitution: exposing others to risk they did not accept is a wrong even when no harm follows, and restricting others in risk's name needs a shown danger. Both rules depend on someone seeing the risk in time. Without an independent watcher, the main sources of that information are those who carry the risk, who gain by understating it, and those who would restrict others, who may gain by overstating it. Forums and locks act after a filing or a violation finding. The Public Stewardship Office looks decades ahead. No body watches present risk to others across every field, in public, with no stake in the answer.
 
-**Why apart from the Public Information Office:**
+<a id="21-why-apart-from-the-public-information-office"></a>
+#### 2.1 Why Apart from the Public Information Office
+
+Keeping risk assessment separate from official statistics protects both functions from pressure and capture:
 
 - **Different work:** the Public Information Office measures what has happened and must be trusted by everyone, whatever its numbers show. Risk work looks ahead, names the bodies that carry a risk, and leads to warnings that others may act on. Pressure on a warning would become pressure on the official statistics if one office held both.
 - **Statistics are never turned on those they describe:** under the [One-Way Statistics Rule](definitions/transparency_and_audit.md#defo14-one-way-statistics-rule) of [Chapter Seven §6.1.3 One-Way Statistics](core_07.000_independent_bodies.md#613-one-way-statistics), data held for statistics is never used against anyone it identifies. An office that watches named bodies for risk must not hold that data. Keeping the two offices apart keeps that line firm.
 - **Each tests the other:** the Public Information Office publishes the outcome data against which this office's past warnings are scored, and this office may question whether a statistic captures a risk. Neither can do that to itself.
 - **No single office of official truth:** one office holding both the official numbers and the official warnings would be the most valuable target for capture in the Constitution.
+
+<a id="22-constitutional-grounding"></a>
+#### 2.2 Constitutional Grounding
 
 **Grounded in:**
 
@@ -272,21 +278,35 @@ The office's information comes from three sources:
 
 *In plain terms: watching the total load on nature is one of this office's main jobs. It adds up what everyone is doing to living systems, says in public whether the total is too much, and warns early when it is.*
 
-Monitoring environmental stress, the combined load that [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) describes, is a primary responsibility of the office. It is done at all times and does not wait for a report or a referral:
+Monitoring environmental stress, the combined load that [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) describes, is a primary responsibility of the office. It is done at all times and does not wait for a report or a referral.
 
-- **What it monitors:**
-  - **Each pressure and the total:** every material pressure on living systems, how the pressures worsen one another, and the total they make, for each affected ecosystem and for the planet
-  - **Room left:** how near the total is to a tipping point, and to the limits each polity adopter sets
-  - **Where it comes from:** which kinds of sources, and which systems and Institutions of Class C or higher, add the most, with each release counted once in the total
-- **What it publishes:**
-  - **A yearly report:** an **Environmental Stress Report**, published every year, with the total, its trend, and the figures per unit of [§4.2 How It Assesses Risk](#42-how-it-assesses-risk)
-  - **A finding on the limits:** whether each polity's limits exist, are being met, and are tight enough for the evidence
-  - **A finding on permit markets:** where a polity uses one under [Subcore 17-A §4.7 Environmental Permit Markets](subcore_17.010_taxation.md#47-environmental-permit-markets), where harm is concentrated, whether trading moves it toward particular places or communities, and whether the concentration charge is high enough to prevent that
-  - **An early warning:** a warning under [§5.2 Warnings and Naming](#52-warnings-and-naming) where the total is over a limit or heading there, or where a limit is missing or too loose
-- **How it works with others:**
-  - **The Public Ecology Office:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) measures the condition of ecosystems on the ground. This office uses those measurements, adds up the stress from all sources, and judges the risk. Neither directs the other
-  - **Slow dangers stay in view:** the office keeps monitoring stress that builds slowly, even where the worst harm would arrive after the first outlook horizon, and links its entries to the Long-Term Risk Register
-  - **No power to set limits:** assemblies set the limits, and forums decide whether one was broken
+<a id="451-what-it-monitors"></a>
+##### 4.5.1 What It Monitors
+
+The office continuously tracks combined ecological pressures, remaining headroom, and major sources:
+
+- **Each pressure and the total:** every material pressure on living systems, how the pressures worsen one another, and the total they make, for each affected ecosystem and for the planet
+- **Room left:** how near the total is to a tipping point, and to the limits each polity adopter sets
+- **Where it comes from:** which kinds of sources, and which systems and Institutions of Class C or higher, add the most, with each release counted once in the total
+
+<a id="452-what-it-publishes"></a>
+##### 4.5.2 What It Publishes
+
+The office publishes an annual environmental stress report, limit and permit-market findings, and early warnings:
+
+- **A yearly report:** an **Environmental Stress Report**, published every year, with the total, its trend, and the figures per unit of [§4.2 How It Assesses Risk](#42-how-it-assesses-risk)
+- **A finding on the limits:** whether each polity's limits exist, are being met, and are tight enough for the evidence
+- **A finding on permit markets:** where a polity uses one under [Subcore 17-A §4.7 Environmental Permit Markets](subcore_17.010_taxation.md#47-environmental-permit-markets), where harm is concentrated, whether trading moves it toward particular places or communities, and whether the concentration charge is high enough to prevent that
+- **An early warning:** a warning under [§5.2 Warnings and Naming](#52-warnings-and-naming) where the total is over a limit or heading there, or where a limit is missing or too loose
+
+<a id="453-how-it-works-with-others"></a>
+##### 4.5.3 How It Works with Others
+
+The office coordinates with the Public Ecology Office and long-term risk tracking without setting or adjudicating limits:
+
+- **The Public Ecology Office:** [Subcore 7-Q Public Ecology Office](subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) measures the condition of ecosystems on the ground. This office uses those measurements, adds up the stress from all sources, and judges the risk. Neither directs the other
+- **Slow dangers stay in view:** the office keeps monitoring stress that builds slowly, even where the worst harm would arrive after the first outlook horizon, and links its entries to the Long-Term Risk Register
+- **No power to set limits:** assemblies set the limits, and forums decide whether one was broken
 
 <a id="5-the-public-risk-register-and-warnings"></a>
 ### 5. The Public Risk Register and Warnings

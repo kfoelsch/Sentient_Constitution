@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2700
+# Archived doc_architecture move history: moves 2626–2701
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -160,3 +160,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and ninety-ninth move (Tier 2 pre-announcement evaluation prep: 5th case packet drafted and 6th packet rebaselined, custodian, asked in session, 2026-12-27, non-operative project files only).** Drafted Case 5 of `project/plans/pre_announcement_evaluation_plan_2026-12-23.md` (*Paused AI whose sentience is contested*) at `project/trials/paused_ai_contested_sentience_2026-12-27/CASE_PACKET.md`, covering `Article VI-B`, `Article XXIX-E`, `Subcore 12-B`, `Chapter Sixteen §4`, `CF-15.475`, and all three broken-path variations. Satisfied the `B04` dependency rebaseline for Case 6 (*Agent cooperative*) by preserving the historical 2026-10-20 manifest and desk walkthrough untouched and adding `project/trials/agent_cooperative_2026-10-20/source_manifest_2026-12-27.json` (23 current SHA-256 hashes at commit `1b91bc2f5e`) and `project/trials/agent_cooperative_2026-10-20/REBASELINE_2026-12-27.md`. Linked both in `project/plans/pre_announcement_evaluation_plan_2026-12-23.md`. `make preflight` (110/110) and `make corpus-markdown-audit` pass. Committed.
 
 **Two thousand seven hundredth move (Subcore 4-G sections 4 to 8 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Sections 4 to 8 now hold 17 numbered subsections: 4.1 to 4.3, 5.1 to 5.3, 6.1 to 6.3, 7.1 to 7.5, and 8.1 to 8.3. Each keeps its rules in their original order, with short lead-in sentences added. Section headings and anchors are unchanged. Three SECTION-SPLIT-01 and two CHAPTER-CITE-NAME-01 baseline entries were cleared. No duty changed. Committed.
+
+**Two thousand seven hundred and first move (Add Subcore 18-D and 18-E administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-D §3.1 limits statement and the 18-E §11 review-responsibility statement in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.

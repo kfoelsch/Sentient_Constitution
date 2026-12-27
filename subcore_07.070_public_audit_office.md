@@ -90,7 +90,13 @@ The escalation chain, capacity emergencies, emergency reserves, and missed-windo
 - **Reserves can be hollowed:** a reserve reported as full may not be; and
 - **No one audits the hardest cases:** where every qualified auditor is conflicted or captured, a required audit simply does not happen.
 
-**Why apart from the other offices:** the office that verifies figures must have no stake in what they show. The Public Information Office measures results, the Public Risk Office warns, and the Public Safety Office counts incidents; each produces figures that this office may be asked to check, so none of them may verify its own.
+<a id="21-why-apart-from-other-offices"></a>
+#### 2.1 Why Apart from Other Offices
+
+The office that verifies figures must have no stake in what they show. The Public Information Office measures results, the Public Risk Office warns, and the Public Safety Office counts incidents; each produces figures that this office may be asked to verify, so none of them may verify its own.
+
+<a id="22-constitutional-grounding"></a>
+#### 2.2 Constitutional Grounding
 
 **Grounded in:**
 
@@ -160,25 +166,44 @@ This section lists the figures the office verifies, says how audit information r
 
 *In plain terms: these are the numbers the office checks.*
 
-The office verifies these figures:
+The office verifies figures across capacity, funding and deadlines, public pay, and certification and disclosure.
 
-- **Capacity:**
-  - **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency or Independent Body surge, under [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
-      - **Its own figures:** where the Public Audit Office itself is surging, an independent backup auditor verifies its figures;
-  - **Emergency capacity reserves:** their balances, draws, and restoration across all Independent Bodies and forums;
-  - **Emergency response reserves:** each tier's target, balance, draws, and restoration under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding);
-- **Money and deadlines:**
-  - **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
-  - **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
-  - **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
-- **Pay:**
-  - **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Seventeen §10 Members' Pay](core_17.000_assemblies.md#10-members-pay);
-  - **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Subcore 7-N §4 Public Pay Schedule](subcore_07.140_public_compensation_office.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
-- **Certification and disclosures:**
-  - **Certification and readiness figures,** where a forum or an affected sentient challenges them;
-  - **Process monitoring:** the statistical method of each Class B process, and the method and figures of each Class A process, under [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires);
-  - **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences; and
-  - **Integrity maps and trigger logs:** the integrity control map and integrity trigger log of each institution of Class L or higher and each covered body, by random and pinpointed audit under [Subcore 4-F §3.6 Outside Checks](subcore_04.060_integrity_triggers_enforcement.md#36-outside-checks). The office sees every log in full at any time. It does not investigate the triggers.
+<a id="411-capacity"></a>
+##### 4.1.1 Capacity
+
+The office verifies operational capacity figures and emergency reserve balances:
+
+- **Capacity and backlog figures** that skip a backup, or start, grade, or end a capacity emergency or Independent Body surge, under [Chapter Seven §5 Emergency Capacity and Surge](core_07.000_independent_bodies.md#5-emergency-capacity-and-surge) and [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
+    - **Its own figures:** where the Public Audit Office itself is surging, an independent backup auditor verifies its figures;
+- **Emergency capacity reserves:** their balances, draws, and restoration across all Independent Bodies and forums;
+- **Emergency response reserves:** each tier's target, balance, draws, and restoration under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding);
+
+<a id="412-money-and-deadlines"></a>
+##### 4.1.2 Money and Deadlines
+
+The office verifies protected funding floors, missed-window logs, and fiscal figures with constitutional consequences:
+
+- **Funding floors:** whether the protected funding floors and reserves of Independent Bodies under Chapter Seven §3 (*What Makes a Body Independent*) are paid;
+- **Missed windows:** the published log of missed windows under [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate), where a body disputes it or a pattern is alleged;
+- **Fiscal figures:** public revenue, spending, and debt figures where this Constitution attaches a consequence to them;
+
+<a id="413-pay"></a>
+##### 4.1.3 Pay
+
+The office verifies assembly pay benchmarks and places the Public Compensation Office's own roles:
+
+- **Assembly pay figures:** the area wage and real median income figures that the Public Information Office publishes to set assembly members' pay under [Chapter Seventeen §10 Members' Pay](core_17.000_assemblies.md#10-members-pay);
+- **The pay office's own pay:** the office places the roles of the Public Compensation Office in the pay categories of [Subcore 7-N §4 Public Pay Schedule](subcore_07.140_public_compensation_office.md#4-public-pay-schedule), by the same published rule that places every other role, and verifies their pay, so that the Public Compensation Office never sets its own pay. It places no other role;
+
+<a id="414-certification-and-disclosures"></a>
+##### 4.1.4 Certification and Disclosures
+
+The office verifies challenged certification figures, higher-class process monitoring, conflict disclosures, and integrity logs:
+
+- **Certification and readiness figures,** where a forum or an affected sentient challenges them;
+- **Process monitoring:** the statistical method of each Class B process, and the method and figures of each Class A process, under [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires);
+- **Disclosures:** the affiliations, dependencies, holdings, and conflicts that members and panelists of covered bodies disclose under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), by random and pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). It refers an undisclosed conflict to an **Integrity** forum, which decides recusal and its consequences; and
+- **Integrity maps and trigger logs:** the integrity control map and integrity trigger log of each institution of Class L or higher and each covered body, by random and pinpointed audit under [Subcore 4-F §3.6 Outside Checks](subcore_04.060_integrity_triggers_enforcement.md#36-outside-checks). The office sees every log in full at any time. It does not investigate the triggers.
 
 Implementation text may add figures to the list. It may not remove one.
 

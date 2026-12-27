@@ -81,7 +81,12 @@ Subcore 7-H is the constitutional owner of **revenue administration**, **fiscal 
 
 *In plain terms: debt that runs high in good times leaves nothing for bad times. Once a crisis starts, high debt can spiral quickly. An assembly that knows the brake switches on the moment debt passes the ceiling has every reason to act early.*
 
-An assembly decides taxes and spending, and that does not change. Without an independent revenue office and a brake on debt:
+An assembly decides taxes and spending, and that does not change. Without an independent revenue office and a brake on debt, both revenue administration and long-term fiscal capacity break down.
+
+<a id="21-risks-without-an-independent-office-and-fiscal-brake"></a>
+#### 2.1 Risks Without an Independent Office and Fiscal Brake
+
+Political control over tax administration and unchecked borrowing create recurring failures inside the office and across the budget:
 
 - **Inside the office:**
   - **Collection bends to politics:** a revenue office under the executive can favor friends and pursue opponents;
@@ -91,7 +96,13 @@ An assembly decides taxes and spending, and that does not change. Without an ind
   - **Debt leaves no room for a crisis:** debt that grows in ordinary times leaves too little room to borrow when a crisis comes, and high debt can spiral out of control once one starts; and
   - **The bill passes to those not yet here:** debt left unchecked is carried by later generations, who had no say in it.
 
-**Why a low ceiling:** the ceiling is not set where debt becomes dangerous. It is set far below that point, so that the room between the ceiling and real danger is there to borrow in an emergency.
+<a id="22-why-a-low-ceiling"></a>
+#### 2.2 Why a Low Ceiling
+
+The ceiling is not set where debt becomes dangerous. It is set far below that point, so that the room between the ceiling and real danger is there to borrow in an emergency.
+
+<a id="23-constitutional-grounding"></a>
+#### 2.3 Constitutional Grounding
 
 **Grounded in:**
 
@@ -280,18 +291,32 @@ The warning names the year in which debt is forecast to pass the ceiling, the st
 <a id="74-the-standby-tax-schedule"></a>
 #### 7.4 The Standby Tax Schedule
 
-Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 17-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide. It must meet these terms:
+Every assembly that sets taxes keeps a **standby tax schedule** enacted at all times. It is a general rule, adopted, published, and challengeable like any tax rule under Subcore 17-A §8 (*Making and Changing Tax Rules*), that sets out tax increases in numbered steps, to take effect only as this section and §6.1 (*Raising the Money*) provide.
 
-- **Who pays:**
-  - **Most able to pay:** each step raises revenue only from sources in the first four groups of Subcore 17-A §4.1 (*Revenue Priorities*), drawn in that order as far as practicable.
-      - **The fourth group:** an increase in the fourth group falls only on income or spending above a published threshold, set so that sentients with lower incomes pay no more.
-      - **The last group:** no step uses a source in the last group.
-  - **No one pushed below survival:** no step may leave a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and the offset of Subcore 17-A §4.3 (*Taxes on Harm*) applies to every harm tax raised.
-- **Rules every step meets:**
-  - **Every test met:** each step passes the tests of Subcore 17-A §3 (*Tests Every Tax Must Pass*) and uses no design barred by Subcore 17-A §5 (*Barred Tax Policies*).
-- **Always ready:**
-  - **Enough steps:** the schedule as a whole must be able to bring the cyclically adjusted balance into surplus from any deficit the office has forecast in the last five fiscal years.
-  - **Never none:** an adopter's implementation text includes a first standby schedule from incorporation. An assembly may replace its schedule, but never leave itself without one.
+<a id="741-who-pays"></a>
+##### 7.4.1 Who Pays
+
+Standby steps draw from higher-priority revenue sources and protect every sentient's survival floor:
+
+- **Most able to pay:** each step raises revenue only from sources in the first four groups of Subcore 17-A §4.1 (*Revenue Priorities*), drawn in that order as far as practicable.
+    - **The fourth group:** an increase in the fourth group falls only on income or spending above a published threshold, set so that sentients with lower incomes pay no more.
+    - **The last group:** no step uses a source in the last group.
+- **No one pushed below survival:** no step may leave a sentient below the [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) floor, and the offset of Subcore 17-A §4.3 (*Taxes on Harm*) applies to every harm tax raised.
+
+<a id="742-rules-every-step-meets"></a>
+##### 7.4.2 Rules Every Step Meets
+
+Every standby step satisfies the same constitutional tax rules as ordinary legislation:
+
+- **Every test met:** each step passes the tests of Subcore 17-A §3 (*Tests Every Tax Must Pass*) and uses no design barred by Subcore 17-A §5 (*Barred Tax Policies*).
+
+<a id="743-always-ready"></a>
+##### 7.4.3 Always Ready
+
+A sufficient standby schedule must remain enacted at all times:
+
+- **Enough steps:** the schedule as a whole must be able to bring the cyclically adjusted balance into surplus from any deficit the office has forecast in the last five fiscal years.
+- **Never none:** an adopter's implementation text includes a first standby schedule from incorporation. An assembly may replace its schedule, but never leave itself without one.
 
 <a id="75-switching-on-and-off"></a>
 #### 7.5 Switching On and Off
