@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2641
+# Archived doc_architecture move history: moves 2626–2642
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -29,3 +29,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and fortieth move (Trim the out-of-scope note in Foundational Constitutional Choice, custodian, asked in session, 2026-12-26, wording only).** In [Def.I-I7 Foundational Constitutional Choice](../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice), removed the two sub-bullets under everyday stakeholder decisions (*who counts and how much* and *limits*) as too much detail for a scope note. The scope is unchanged. The stakeholder identification, weight, and Article XIV rules stay with their owner entries in [Collective choice and association](../definitions/collective_choice_and_association.md), which this entry still links in its Trace and *What must hold*. Committed.
 
 **Two thousand six hundred and forty-first move (Create the Public Registry and Licensing Office, Subcore 7-AK, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AK Public Registry and Licensing Office](../subcore_07.370_public_registry_and_licensing_office.md#subcore-7-ak-public-registry-and-licensing-office) under Articles XIII-B and XIII-D to provide neutral entity and business registration, maintain a universal verified Beneficial-Ownership Register across all registered entities, and administer practice licenses strictly within risk outer bounds and anti-gatekeeping rules without incumbent guild control. Registered Subcore 7-AK in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AJ and Chapter Eight. Committed.
+
+**Two thousand six hundred and forty-second move (Draft Subcore 20-D sortition integrity, custodian, asked in session, 2026-12-26).** Drafted all seven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.

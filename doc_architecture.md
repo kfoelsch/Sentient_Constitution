@@ -1756,9 +1756,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2641:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2641_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2641_ARCHIVED_2026-12-27.md) (base commit `165cd137`). Entries retain their original wording.
-
-**Two thousand six hundred and forty-second move (Draft Subcore 20-D sortition integrity, custodian, asked in session, 2026-12-26).** Drafted all seven headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2626–2642:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2642_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2642_ARCHIVED_2026-12-27.md) (base commit `967b07db`). Entries retain their original wording.
 
 **Two thousand six hundred and forty-third move (Create the Public Archives Office, Subcore 7-AL, custodian, asked in session, 2026-12-26, changes meaning).** Created [Subcore 7-AL Public Archives Office](subcore_07.380_public_archives_office.md#subcore-7-al-public-archives-office) under Article XVIII-A and Chapter Six §9 to permanently preserve official public acts, enacted laws, forum rulings, transcripts, and audits in open, tamper-evident, geographically replicated storage, run scheduled release of delayed transcripts, and flag missing or destroyed records while strictly excluding Type N data. Registered Subcore 7-AL in Chapter Seven, README, `tools/architecture/chapter_numbers.json`, `tools/footer_audit.py`, and `tools/owner_line_audit.py`, and updated Prev/Next footers on Subcore 7-AK and Chapter Eight. Committed.
 
@@ -1872,5 +1870,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and ninetieth move (Tier 2 desk check of electorate-growth defaults and CI-7.205 / CI-7.210 pending forms, custodian, asked in session, 2026-12-27, working review note only).** Added `project/reviews/electorate_growth_and_pending_forms_desk_check_2026-12-27.md` testing the default electorate-growth figures in Article VIII-D (1% / 10 sentients) and Subcore 19-C §7.2 (10% / 100 sentients) across community sizes from 20 to 100,000,000, and desk-testing all 13 forms tracked under `PENDING-TESTS-01` (`CI-7.205` §§1–6 and `CI-7.210` §§1–7). No binding text changed and no pending-test status was closed without custodian review. Committed.
 
 **Two thousand six hundred and ninety-first move (Subcore 4-G chart: Push 1 also leads to Push 4, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 1 to Push 4, because section 7 says that Push 4 migrates the legacy landscape mapped in Push 1. The link through Push 3 stays. Invisible spacer links were adjusted to keep the chart centered and free of crossings. No operative text changed. Committed.
+
+**Two thousand six hundred and ninety-second move (Subcore 4-G chart: Push 3 also leads to section 9, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 3 to section 9, because section 9 trains the staff of Push 3 institutions as well as those of Push 4 and Push 5. No operative text changed. Committed.
 
 **Next file:** [README.md](README.md)

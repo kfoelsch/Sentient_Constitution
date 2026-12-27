@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T06:14:00+00:00",
+  "generated_at": "2026-12-27T06:20:44+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1347,30 +1347,30 @@
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
-      "total_lines": 531,
+      "total_lines": 528,
       "sections": [
-        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":531,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
+        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":528,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":75,"line_end":111,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
-        {"header":"3. Overview: The Five Pushes and the Phase-Gate Loop","level":3,"line_start":112,"line_end":200,"anchor":"#3-overview-the-five-pushes-and-the-phase-gate-loop"},
-        {"header":"4. Push 1: Map the Legacy Landscape","level":3,"line_start":201,"line_end":226,"anchor":"#4-push-1-map-the-legacy-landscape"},
-        {"header":"5. Push 2: Map and Bridge Qualifications onto Constitutional Roles","level":3,"line_start":227,"line_end":258,"anchor":"#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"},
-        {"header":"6. Push 3: Build Constitutional Public Institutions","level":3,"line_start":259,"line_end":288,"anchor":"#6-push-3-build-constitutional-public-institutions"},
-        {"header":"7. Push 4: Transition Legacy Institutions and Systems","level":3,"line_start":289,"line_end":318,"anchor":"#7-push-4-transition-legacy-institutions-and-systems"},
-        {"header":"8. Push 5: Align New Institutions and Systems from Day One","level":3,"line_start":319,"line_end":339,"anchor":"#8-push-5-align-new-institutions-and-systems-from-day-one"},
-        {"header":"9. Cross-Cutting Capability, Workforce, and Civic Readiness","level":3,"line_start":340,"line_end":359,"anchor":"#9-cross-cutting-capability-workforce-and-civic-readiness"},
-        {"header":"10. Verified Gates, Off-Ramps, and Steady-State Handoff","level":3,"line_start":360,"line_end":383,"anchor":"#10-verified-gates-off-ramps-and-steady-state-handoff"},
-        {"header":"11. Rights-Floor Attainment Ledger","level":3,"line_start":384,"line_end":531,"anchor":"#11-rights-floor-attainment-ledger"},
-        {"header":"11.1 Minimum Measure Families","level":4,"line_start":401,"line_end":419,"anchor":"#111-minimum-measure-families"},
-        {"header":"11.2 Measurement Rules","level":4,"line_start":420,"line_end":431,"anchor":"#112-measurement-rules"},
-        {"header":"11.3 Enforcement-Readiness Declarations","level":4,"line_start":432,"line_end":453,"anchor":"#113-enforcement-readiness-declarations"},
-        {"header":"11.4 Interim Enforcement of Restraint Duties","level":4,"line_start":454,"line_end":464,"anchor":"#114-interim-enforcement-of-restraint-duties"},
-        {"header":"11.5 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":465,"line_end":473,"anchor":"#115-interim-safeguards-for-gap-affected-sentients"},
-        {"header":"11.6 Verification (Scaled to Material Stake)","level":4,"line_start":474,"line_end":484,"anchor":"#116-verification-scaled-to-material-stake"},
-        {"header":"11.7 Indicators That Verification Is Unreliable","level":4,"line_start":485,"line_end":496,"anchor":"#117-indicators-that-verification-is-unreliable"},
-        {"header":"11.8 Status and Consequences","level":4,"line_start":497,"line_end":507,"anchor":"#118-status-and-consequences"},
-        {"header":"11.9 Publication","level":4,"line_start":508,"line_end":518,"anchor":"#119-publication"},
-        {"header":"11.10 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":519,"line_end":531,"anchor":"#1110-use-in-gates-reauthorization-and-re-baselining"}
+        {"header":"3. Overview: The Five Pushes and the Phase-Gate Loop","level":3,"line_start":112,"line_end":197,"anchor":"#3-overview-the-five-pushes-and-the-phase-gate-loop"},
+        {"header":"4. Push 1: Map the Legacy Landscape","level":3,"line_start":198,"line_end":223,"anchor":"#4-push-1-map-the-legacy-landscape"},
+        {"header":"5. Push 2: Map and Bridge Qualifications onto Constitutional Roles","level":3,"line_start":224,"line_end":255,"anchor":"#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"},
+        {"header":"6. Push 3: Build Constitutional Public Institutions","level":3,"line_start":256,"line_end":285,"anchor":"#6-push-3-build-constitutional-public-institutions"},
+        {"header":"7. Push 4: Transition Legacy Institutions and Systems","level":3,"line_start":286,"line_end":315,"anchor":"#7-push-4-transition-legacy-institutions-and-systems"},
+        {"header":"8. Push 5: Align New Institutions and Systems from Day One","level":3,"line_start":316,"line_end":336,"anchor":"#8-push-5-align-new-institutions-and-systems-from-day-one"},
+        {"header":"9. Cross-Cutting Capability, Workforce, and Civic Readiness","level":3,"line_start":337,"line_end":356,"anchor":"#9-cross-cutting-capability-workforce-and-civic-readiness"},
+        {"header":"10. Verified Gates, Off-Ramps, and Steady-State Handoff","level":3,"line_start":357,"line_end":380,"anchor":"#10-verified-gates-off-ramps-and-steady-state-handoff"},
+        {"header":"11. Rights-Floor Attainment Ledger","level":3,"line_start":381,"line_end":528,"anchor":"#11-rights-floor-attainment-ledger"},
+        {"header":"11.1 Minimum Measure Families","level":4,"line_start":398,"line_end":416,"anchor":"#111-minimum-measure-families"},
+        {"header":"11.2 Measurement Rules","level":4,"line_start":417,"line_end":428,"anchor":"#112-measurement-rules"},
+        {"header":"11.3 Enforcement-Readiness Declarations","level":4,"line_start":429,"line_end":450,"anchor":"#113-enforcement-readiness-declarations"},
+        {"header":"11.4 Interim Enforcement of Restraint Duties","level":4,"line_start":451,"line_end":461,"anchor":"#114-interim-enforcement-of-restraint-duties"},
+        {"header":"11.5 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":462,"line_end":470,"anchor":"#115-interim-safeguards-for-gap-affected-sentients"},
+        {"header":"11.6 Verification (Scaled to Material Stake)","level":4,"line_start":471,"line_end":481,"anchor":"#116-verification-scaled-to-material-stake"},
+        {"header":"11.7 Indicators That Verification Is Unreliable","level":4,"line_start":482,"line_end":493,"anchor":"#117-indicators-that-verification-is-unreliable"},
+        {"header":"11.8 Status and Consequences","level":4,"line_start":494,"line_end":504,"anchor":"#118-status-and-consequences"},
+        {"header":"11.9 Publication","level":4,"line_start":505,"line_end":515,"anchor":"#119-publication"},
+        {"header":"11.10 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":516,"line_end":528,"anchor":"#1110-use-in-gates-reauthorization-and-re-baselining"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
