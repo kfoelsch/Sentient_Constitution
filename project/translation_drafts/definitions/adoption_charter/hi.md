@@ -1,26 +1,22 @@
 # Def.C-I1 अंगीकरण चार्टर
 
-एआई-सहायता से किया गया अनुवाद-मसौदा, अभी समीक्षित नहीं। अंग्रेज़ी स्रोत `definitions/adoption_and_transition.md`, SHA-256 `ac62d84edd3d2e559850fedf75972ec95ae16508275b33e1302526ea0ea7a316`।
+AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_transition.md. Signed baseline: 0d0246bffe.
 
-#### Def.C-I1 अंगीकरण चार्टर
+### Def.C-I1 अंगीकरण चार्टर
+
+यह फ़ाइल संवेदनशील सत्ताओं के संविधान का भाग है और [मूलभूत परिभाषाएँ](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) से जुड़ी समान बल वाली सबकोर फ़ाइल है। इसमें अंगीकरण और संक्रमण की परिभाषाएँ हैं; [मूलभूत परिभाषाएँ](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) प्रत्येक परिभाषा और पहचान सूचीबद्ध करता है। यह [मूलभूत परिभाषाएँ](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) के अंतर्गत इन परिभाषाओं की संवैधानिक स्वामी है और अध्याय तथा शेष सबकोर के साथ पढ़ी जाती है।
 
 <details>
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
-- संवैधानिक ढाँचा: [संवैधानिक चतुष्टय](../../../../../../../core_00.000_preamble.md#constitutional-tetrad) — **निरीक्षण**, **जवाबदेही** और **समयबद्धता**; [दो संवैधानिक उद्देश्य](../../../../../../../core_00.000_preamble.md#two-constitutional-aims)।
-- निचले स्रोत:
-  - [अध्याय तेरह §3.1 नियंत्रित-मार्ग प्रभावों का एकत्रीकरण रोकना](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*प्रवेश-द्वार संरक्षक अभिलेख संरक्षक से पूछता है; अंगीकरण चार्टर वह जगह है जहाँ अंगीकारकर्ता उस संरक्षक और पूछताछ के कार्यालय का नाम देता है*);
-  - [सबकोर 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*अभिलेख की अभिरक्षा और उसे खोलने का अधिकार*); और
-  - [अध्याय इक्कीस §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*अंगीकरण दस्तावेज़ अंगीकरण की कार्रवाई दर्ज करता है और एक अलग दस्तावेज़ है*)।
-- समूह घटक: कोई नहीं। यह प्रविष्टि निरंतरता खंड में स्वतंत्र है।
-- इनके साथ पढ़ें:
-  - [अंगीकरण संक्रमण अभिलेख](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [अंगीकरण संक्रमण](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [अभिलेख संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
-  - [चार्टर भूमिका मानचित्र](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [सार्वजनिक निरीक्षण आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), और
-  - [निजता (सूचनात्मक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational)।
-- भेद: अंगीकरण चार्टर वह दस्तावेज़ नहीं जिसके द्वारा कोई निकाय इस संविधान को अंगीकार करता है (अंगीकरण दस्तावेज़); न ही अंगीकरण संक्रमण का चालू अभिलेख ([अंगीकरण संक्रमण अभिलेख](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)); और न [प्रणाली चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थागत चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) या [संवैधानिक चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter)।
+- प्रामाणिक स्रोत: [संवैधानिक चतुष्टय](../../../../core_00.000_preamble.md#constitutional-tetrad), [दो संवैधानिक उद्देश्य](../../../../core_00.000_preamble.md#two-constitutional-aims).
+- पूर्व आधार: [अध्याय तेरह §3.1](../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), [सबकोर 10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), [अध्याय इक्कीस §12.2](../../../../core_21.000_amendment_ratification.md#122-adoption-document).
+- भेद: [अंगीकरण संक्रमण अभिलेख](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [प्रणाली चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थागत चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), [संवैधानिक चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
+- साथ पढ़ें: [अंगीकरण संक्रमण अभिलेख](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [अंगीकरण संक्रमण](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), [अभिलेख संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian), [चार्टर भूमिका मानचित्रों](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map), [सार्वजनिक निरीक्षण आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), [निजता (सूचनात्मक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational), [अंगीकारकर्ताओं के बीच संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+
+संवैधानिक ढाँचा चार्टर को पर्यवेक्षण, जवाबदेही और समयबद्धता से जोड़ता है। द्वारपाल की जाँच अभिलेख के संरक्षक से पूछती है और अंगीकरण चार्टर उस संरक्षक और संबंधित कार्यालय का नाम बताता है। उपकोर 10-B §7 अभिलेख की अभिरक्षा और खोलने के अधिकार से संबंधित है। अंगीकरण दस्तावेज़ अंगीकरण के कार्य को दर्ज करता है और अलग दस्तावेज़ है।
+
+चार्टर वह दस्तावेज़ नहीं है जिससे कोई निकाय इस संविधान को अपनाता है, न ही अंगीकरण संक्रमण का चालू अभिलेख है, और न प्रणाली, संस्था या संवैधानिक चार्टर है।
 
 </details>
 
@@ -30,42 +26,37 @@
 
 - **यह क्या है**
   - **दायरे में:**
-    - **इसमें शामिल:** उस अंगीकारकर्ता का प्रकाशित दस्तावेज़ जिसका अंगीकरण संक्रमण समाप्त हो गया है और जिसने अंतिम द्वार पार कर लिया है। इसमें यह बताया जाता है:
-      - फ़ोरम-अधिकार का आवंटन: अन्य अंगीकारकर्ताओं को दिए गए भरोसे से जुड़े अंगीकारकर्ता के प्रश्नों पर कौन-सा फ़ोरम निर्णय लेता है, और निजता तथा सुरक्षा पर तकनीकी सलाह किस मार्ग से उस फ़ोरम तक पहुँचती है;
-      - पक्ष-स्थिति अभिलेखों के लिए अंगीकारकर्ता का [अभिलेख संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian), और कार्यालय-स्तर का वह संपर्क जहाँ प्रवेश-द्वार संरक्षक की जाँच भेजी जाती है;
-      - अन्य प्रत्येक अंगीकारकर्ता को उनके बीच साझा करने के लिए अंगीकारकर्ता द्वारा दिया गया भरोसे का स्तर, साथ में उसके कारण और उस स्तर का आधार बनी तकनीकी सलाह, तथा उस सलाह से किसी भी विचलन के कारण;
-      - अन्य अंगीकारकर्ताओं के साथ अंगीकारकर्ता द्वारा सहमत मानक; और
-      - हर उस [चार्टर भूमिका मानचित्र](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) के लिए [चार्टर संकेतक](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) जो अंगीकारकर्ता की प्रणालियों और संस्थाओं पर लागू हो।
+    - **शामिल:** उस अंगीकारकर्ता का प्रकाशित दस्तावेज़ जिसका संक्रमण समाप्त और अंतिम द्वार पार हो चुका है। इसमें ये बातें होती हैं।
+      - **अंगीकारकर्ता की पहचान और संचालन**
+        - अंगीकरण दस्तावेज़ का संकेत जिससे पता चले कि किसने क्या अंगीकार किया; [अध्याय सात §7 संविधान द्वारा बनाए निकाय](../../../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) के सभी स्वतंत्र निकायों की सूची, फोरम परिवारों सहित, जिन्हें अपना, नामित अंगीकारकर्ताओं के साथ साझा या अन्य से प्रयुक्त बताया जाए, और प्रकाशित साझेदारी समझौतों तथा साझा चयन समूहों के संकेत। ([चार्टर संकेतक](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer))
+        - अंगीकारकर्ता की प्रणालियों और संस्थाओं पर लागू हर [चार्टर भूमिका मानचित्रों](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) के लिए [चार्टर संकेतक](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer)।
+      - **निर्णय और संपर्क**
+        - [फोरम अधिकार आवंटन](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) बताता है कि कौन अपना फोरम विश्वास पर निर्णय, सलाह और समीक्षा करता है; स्थिति अभिलेखों का [अभिलेख संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) और [द्वारपाल जाँच](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) के लिए कार्यालय संपर्क; [वैकल्पिक अभिलेख संरक्षक](../../../../subcore_10.020_standing_assessment.md#94-backup-record-custodian) के अनुसार वैकल्पिक संरक्षक; और दूसरों के निर्णय पैकेज लेने वाला कार्यालय।
+        - [सार्वजनिक वाणिज्य-दूत और संधि कार्यालय](../../../../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) का अंतर-अंगीकारकर्ता संपर्क और उसका सार्वजनिक संधि तथा बाहरी दायित्व रजिस्टर संकेत।
+      - **अन्य अंगीकारकर्ताओं से शर्तें**
+        - हर अन्य अंगीकारकर्ता के लिए [विश्वास स्तर](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust), कारण और तकनीकी सलाह सहित; सहमत प्रत्येक [अंगीकारकर्ताओं के बीच मानक](../../../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard); और अतिरिक्त पक्ष स्वीकारने के नियम, यदि हों।
+      - चार्टर [सार्वजनिक निरीक्षण आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) के रूप में प्रकाशित हो। कार्यालय और भूमिकाएँ नामित हों, किसी विशिष्ट संवेदनशील सत्ता का पता, फोन या संपर्क नहीं, जो [निजता (सूचनात्मक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) से सुरक्षित हैं।
+    - **नियम:** अंतिम द्वार पार करने के बाद संक्रमणोत्तर दस्तावेज़ प्रकाशित करें। अंगीकरण दस्तावेज़ अकेला संक्रमण पूरा होना सिद्ध नहीं करता।
+  - **दायरे से बाहर:** अंगीकरण दस्तावेज़; [अंगीकरण संक्रमण अभिलेख](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), जो संक्रमण चलाता है और चार्टर आने पर बंद और संग्रहीत होता है; [प्रणाली चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थागत चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) या [संवैधानिक चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); तथा प्रविष्टियों का अर्थ जिसे [अंगीकारकर्ताओं के बीच संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) परिभाषित करता है।
+  - **निर्भरता:** [सार्वजनिक निरीक्षण आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) समझने, निरीक्षण और चुनौती के लिए न्यूनतम खुला प्रकाशन है। कोई भी बिना पूछे चार्टर पढ़ सकता है। इसकी सामग्री [प्रकार O](../../../../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) है, जो सबकोर 4-C §5 के अनुसार मूलतः सार्वजनिक है।
+  - यह प्रविष्टि केवल अध्याय तीन का अर्थ देती है। प्रकाशन का कर्तव्य, न्यूनतम सामग्री और अनुमत विश्वास स्तर किसी प्रवर्तक अध्याय में बताए जाने चाहिए। यह प्रविष्टि कर्तव्य नहीं बनाती।
 
-      अंगीकरण चार्टर [सार्वजनिक निरीक्षण आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) के रूप में प्रकाशित होता है। इसमें कार्यालयों और भूमिकाओं के नाम होते हैं, किसी नामित संवेदनशील प्राणी का पता, फ़ोन नंबर या अन्य संपर्क विवरण नहीं; वे [निजता (सूचनात्मक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) के तहत सुरक्षित रहते हैं।
-    - **नियम:** अंतिम द्वार पार होने के बाद अंगीकारकर्ता का संक्रमण-पश्चात दस्तावेज़ प्रकाशित करें।
-    - **यह बचाव नहीं है:** केवल अंगीकरण दस्तावेज़ से संक्रमण पूरा होना सिद्ध नहीं होता।
-  - **दायरे से बाहर:**
-    - वह अंगीकरण दस्तावेज़ जिसके द्वारा कोई निकाय इस संविधान को अंगीकार करता है;
-    - [अंगीकरण संक्रमण अभिलेख](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), जो संक्रमण को नियंत्रित करता है और अंगीकरण चार्टर के कार्यभार लेने पर बंद करके संग्रहित किया जाता है;
-    - [प्रणाली चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थागत चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) या [संवैधानिक चार्टर](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); या
-    - [अध्याय तेरह §3.1 नियंत्रित-मार्ग प्रभावों का एकत्रीकरण रोकना](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) की सीमाओं से आगे प्रकटीकरण का दायरा बढ़ाना। दिया गया भरोसे का स्तर तय करता है कि कौन पूछ सकता है और किस प्रकार का उत्तर मिलेगा। यह कभी तय नहीं करता कि पक्ष-स्थिति अभिलेख का कितना हिस्सा प्रकट किया जाएगा।
-  - **निर्भर करता है:** [सार्वजनिक निरीक्षण आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)।
-  - यह प्रविष्टि केवल अध्याय तीन का अर्थ देती है। अंगीकरण चार्टर प्रकाशित करने का कर्तव्य, उसकी न्यूनतम सामग्री और अंगीकारकर्ता द्वारा दिए जा सकने वाले भरोसे के स्तर किसी संचालनकारी अध्याय में बताए जाने चाहिए। यह प्रविष्टि ऐसा कर्तव्य नहीं बनाती।
 <a id="adoption-charter-a"></a>
-- **मापन और आकलन कैसे करें**
-  - **प्राथमिक माप:** [निरंतरता मापन परिवार](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *क्या संवेदनशील प्राणी और प्रणालियाँ पारिस्थितिक रूप से, भरोसेमंद ढंग से और विफलता के दौरान टिक सकते हैं?*
 
-    **प्राथमिक आकलन:** जाँचें कि:
-    1. अंगीकारकर्ता के अंतिम द्वार पार करने के बाद अंगीकरण चार्टर सार्वजनिक निरीक्षण आधारभूत प्रकटीकरण के रूप में प्रकाशित और खोजने योग्य है, और इसमें केवल कार्यालयों तथा भूमिकाओं के नाम हैं;
-    2. फ़ोरम-अधिकार आवंटन उस फ़ोरम से अलग फ़ोरम का नाम देता है जो उन्हीं अभिलेखों पर निर्णय करता है जिनके संरक्षक का पद उससे अलग रखा जाना चाहिए, और तकनीकी सलाह का मार्ग बताता है;
-    3. नामित कार्यालय को भेजी गई प्रवेश-द्वार संरक्षक की जाँच सक्रिय संरक्षक तक पहुँचती है और [अध्याय तेरह §3.1 नियंत्रित-मार्ग प्रभावों का एकत्रीकरण रोकना](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) की जाँच-उत्तर अवधि में उत्तर पाती है, जिससे कागज़ पर नामित [अभिलेख संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) व्यवहार में भी संपर्क योग्य हो;
-    4. दिए गए हर भरोसे के स्तर को उसके कारणों और आधार बनी तकनीकी सलाह सहित प्रकाशित किया गया है, तथा उस सलाह से विचलन के लिखित कारण दिए गए हैं; और
-    5. प्रविष्टियाँ लागू [चार्टर भूमिका मानचित्रों](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) से मेल खाती हैं और अंगीकारकर्ता के अंगीकरण संक्रमण अभिलेख में रखी अस्थायी प्रविष्टियों की पुष्टि या उनका स्थान लेती हैं।
+- **मापन और मूल्यांकन**
+  - **मुख्य माप:** [निरंतरता मापन परिवार](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).
+
+    **मुख्य मूल्यांकन:** क्या संवेदनशील प्राणी और प्रणालियाँ पारिस्थितिक रूप से, भरोसेमंद ढंग से और विफलताओं के बीच टिक सकती हैं?
+    1. जाँचें कि अंतिम द्वार पार करने के दिन से चार्टर सार्वजनिक और आसानी से मिल सकने वाला है तथा केवल कार्यालय और भूमिकाएँ बताता है।
+    2. जाँचें कि सभी प्रविष्टियाँ हैं, सूची कार्यरत निकायों और प्रकाशित समझौतों से मिलती है तथा हर प्रविष्टि [अंगीकारकर्ताओं के बीच संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) में अपने आकलन को पूरा करती है।
+    3. [अंगीकारकर्ताओं के बीच संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) के अनुसार जाँचें कि अन्य कार्यालय तक पहुँचकर उत्तर पाते हैं और प्रकाशित विश्वास व्यवहार में लागू होता है।
+    4. प्रविष्टियों को लागू [चार्टर भूमिका मानचित्रों](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) से मिलाएँ और संक्रमण अभिलेख की हर अस्थायी प्रविष्टि की पुष्टि करें या बदलें।
+
 <a id="adoption-charter-c"></a>
-- **क्या कायम रहना चाहिए**
-  - **प्राथमिक विफलता:**
-    - अंगीकरण चार्टर को अंगीकरण, प्रमाणन या अंगीकरण संक्रमण पूरा होने का प्रमाण बताना; या
-    - कार्यालय या भूमिका के संपर्क के स्थान पर किसी नामित संवेदनशील प्राणी का संपर्क विवरण प्रकाशित करना।
-  - **द्वितीयक विफलता:**
-    - [अध्याय इक्कीस §12.4 अंगीकरण संक्रमण अभिलेख और अंगीकरण चार्टर](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) की समीक्षा-अवधि में पुष्टि न होने के कारण चार्टर का अप्रकाशित, न मिलने योग्य, निष्क्रिय या पुराना होना;
-    - नामित संरक्षक या संपर्क द्वारा जाँच-उत्तर अवधि में जवाब न देना;
-    - प्रविष्टियों का चार्टर भूमिका मानचित्र से टकराना;
-    - दिए गए भरोसे के स्तर के प्रकाशित कारण न होना; या
-    - तकनीकी सलाह से विचलन के लिखित कारण न होना।
-  - **तृतीयक विफलता:** दिए गए भरोसे के स्तर का उपयोग करके वैध प्रवेश-द्वार संरक्षक जाँच अस्वीकार करना, या [अध्याय तेरह §3.1 नियंत्रित-मार्ग प्रभावों का एकत्रीकरण रोकना](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) से आगे प्रकटीकरण बढ़ाना।
+
+- **क्या कायम रहे**
+  - **मुख्य विफलता:** चार्टर को अंगीकरण, प्रमाणन या संक्रमण पूर्ण होने का प्रमाण बताना; या किसी विशिष्ट सत्ता का संपर्क प्रकाशित करना।
+  - **द्वितीयक विफलता:** चार्टर अप्रकाशित, न मिल सकने वाला, निष्क्रिय या [अध्याय इक्कीस §12.4](../../../../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) की अवधि में पुष्टि न होने से पुराना हो; कार्यालय तक पहुँच या समय पर उत्तर न मिले; आवश्यक निकाय छूटे या प्रकाशित समझौते बिना साझा बताया जाए; प्रविष्टि गायब या भूमिका मानचित्र से विपरीत हो।
+  - [अंगीकारकर्ताओं के बीच संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) स्वयं प्रविष्टियों की विफलताएँ बताता है, जैसे प्रकाशित कारण बिना विश्वास या द्वारपाल जाँच से इनकार या जरूरत से अधिक उत्तर।
+
+---

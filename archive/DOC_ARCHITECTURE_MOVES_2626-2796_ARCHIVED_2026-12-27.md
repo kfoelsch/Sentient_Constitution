@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2795
+# Archived doc_architecture move history: moves 2626–2796
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -350,3 +350,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and ninety-fourth move (Draft Subcore 4-C open and audit-accessible data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and ninety-fifth move (Draft Subcore 4-D restricted and non-accessible data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5, 5.1 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-sixth move (Let project pace follow the cycle gauge, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §6.1 adds the pace of started projects as a second lever beside new starts: faster when the gauge is low and slower when it is high, only where viable, under terms set in the contract, and never stopped. Aligned Subcores 7-P §5.2 and 7-Q §5.2, which had limited the throttle to new starts. Committed.

@@ -1,26 +1,22 @@
 # Def.C-I1 গ্রহণ-সনদ
 
-এআই-সহায়তায় তৈরি অনুবাদের খসড়া, পর্যালোচনা করা হয়নি। ইংরেজি উৎস `definitions/adoption_and_transition.md`, SHA-256 `ac62d84edd3d2e559850fedf75972ec95ae16508275b33e1302526ea0ea7a316`।
+AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_transition.md. Signed baseline: 0d0246bffe.
 
-#### Def.C-I1 গ্রহণ-সনদ
+### Def.C-I1 গ্রহণ-সনদ
+
+এই ফাইল সংবেদনশীল সত্তাদের সংবিধানের অংশ, [মৌলিক সংজ্ঞা](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) সংযুক্ত উপকোর এবং একই শক্তিসম্পন্ন। এতে গ্রহণ ও রূপান্তরের সংজ্ঞা আছে; [মৌলিক সংজ্ঞা](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) প্রতিটি সংজ্ঞা ও পরিচয় দেয়। এটি [মৌলিক সংজ্ঞা](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) অধীনে এই সংজ্ঞাগুলির সাংবিধানিক মালিক এবং অধ্যায় ও বাকি উপকোরের সঙ্গে পড়তে হয়।
 
 <details>
-<summary><strong><span style="color: #2563eb;">অনুসরণ-সূত্র</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">অনুসরণযোগ্যতা</span></strong></summary>
 
-- সাংবিধানিক কাঠামো: [সাংবিধানিক চতুষ্টয়](../../../../../../../core_00.000_preamble.md#constitutional-tetrad) — **তদারকি**, **জবাবদিহি** ও **সময়োপযোগিতা**; [দুটি সাংবিধানিক লক্ষ্য](../../../../../../../core_00.000_preamble.md#two-constitutional-aims)।
-- নিম্নতন উৎস:
-  - [অধ্যায় তেরো §3.1 নিয়ন্ত্রিত পথের প্রভাব একত্র করা নিষিদ্ধ](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*প্রবেশ-দ্বাররক্ষক নথির রক্ষকের কাছে যাচাই পাঠায়; গ্রহণ-সনদে গ্রহণকারী সেই রক্ষক ও যে দপ্তরে জানতে হবে তা নির্দিষ্ট করে*);
-  - [সাবকোর 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*নথির হেফাজত ও খোলার কর্তৃত্ব*); এবং
-  - [অধ্যায় একুশ §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*গ্রহণ-দলিল গ্রহণের কাজটি নথিবদ্ধ করে এবং এটি আলাদা দলিল*)।
-- গুচ্ছের উপাদান: নেই। ধারাবাহিকতা পরিসরে এই এন্ট্রি স্বতন্ত্র।
-- এর সঙ্গে পড়ুন:
-  - [গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [গ্রহণ-পরিবর্তন](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
-  - [সনদের ভূমিকা-মানচিত্র](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), এবং
-  - [গোপনীয়তা (তথ্যগত)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational)।
-- পার্থক্য: গ্রহণ-সনদ হলো না সেই দলিল যার মাধ্যমে কোনো সংস্থা এই সংবিধান গ্রহণ করে (গ্রহণ-দলিল); নয় গ্রহণ-পরিবর্তনের চলমান নথি ([গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)); নয় [ব্যবস্থা-সনদ](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) বা [সাংবিধানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter)।
+- মূল কর্তৃপক্ষ: [সাংবিধানিক চতুষ্টয়](../../../../core_00.000_preamble.md#constitutional-tetrad), [দুটি সাংবিধানিক লক্ষ্য](../../../../core_00.000_preamble.md#two-constitutional-aims).
+- পূর্বসূত্র: [অধ্যায় তেরো §3.1](../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), [উপকোর 10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), [অধ্যায় একুশ §12.2](../../../../core_21.000_amendment_ratification.md#122-adoption-document).
+- পার্থক্য: [গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [ব্যবস্থা-সনদ](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), [সাংবিধানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
+- সঙ্গে পড়ুন: [গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [গ্রহণ-পরিবর্তন](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian), [সনদের ভূমিকা-মানচিত্রের](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map), [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), [গোপনীয়তা (তথ্যগত)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational), [গ্রহণকারীদের পারস্পরিক সম্পর্ক](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+
+সাংবিধানিক কাঠামোটি তদারকি, জবাবদিহি ও সময়ানুবর্তিতার সঙ্গে সনদকে যুক্ত করে। প্রবেশদ্বারের যাচাইয়ে নথির তত্ত্বাবধায়কের কাছে জানতে চাওয়া হয়, আর গ্রহণ সনদে সেই তত্ত্বাবধায়ক ও সংশ্লিষ্ট দপ্তরের নাম থাকে। উপমূল 10-B §7 নথির হেফাজত ও খোলার কর্তৃত্ব নিয়ে। গ্রহণ দলিল গ্রহণের কাজটি লিপিবদ্ধ করে এবং এটি আলাদা দলিল।
+
+সনদটি কোনো সংস্থার এই সংবিধান গ্রহণের দলিল নয়, গ্রহণ-পরিবর্তনের চলমান নথিও নয়, এবং ব্যবস্থা, প্রতিষ্ঠান বা সংবিধানের সনদও নয়।
 
 </details>
 
@@ -29,43 +25,38 @@
 *সহজ কথায়: একটি **গ্রহণ-সনদ** হলো প্রতিষ্ঠিত গ্রহণকারী কীভাবে সেই বিষয়গুলো পরিচালনা করে, যেগুলোর জন্য অন্য গ্রহণকারীদের তার সঙ্গে যোগাযোগ করতে হয়—ফোরামের প্রশ্নগুলো কে সিদ্ধান্ত নেয়, অধিকার-অবস্থানের নথি কে রাখে ও কোন দপ্তরে জানতে হবে, এবং অন্য প্রতিটি গ্রহণকারীকে কতটা আস্থা দেওয়া হয়—তার প্রকাশিত বিবৃতি। এটি গ্রহণের কাজটি নয় (সেটি গ্রহণ-দলিল), এবং পুরোনো কার্যক্রম থেকে উত্তরণের পর্যায়টিও নয় (সেটি গ্রহণ-পরিবর্তন নথি)। গ্রহণ-পরিবর্তন শেষ হলে এটি শুরু হয়।*
 
 - **এটি কী**
-  - **পরিধির মধ্যে:**
-    - **অন্তর্ভুক্ত:** যে গ্রহণকারীর গ্রহণ-পরিবর্তন শেষ হয়েছে এবং চূড়ান্ত প্রবেশদ্বার অতিক্রান্ত, তার প্রকাশিত দলিল। এতে উল্লেখ থাকবে:
-      - ফোরামের কর্তৃত্ব বণ্টন: অন্য গ্রহণকারীদের প্রতি তার আস্থা নিয়ে গ্রহণকারীর প্রশ্ন কোন ফোরাম সিদ্ধান্ত নেয়, এবং গোপনীয়তা ও নিরাপত্তা বিষয়ে কারিগরি পরামর্শ কোন পথে সেই ফোরামে পৌঁছায়;
-      - অধিকার-অবস্থানের নথির জন্য গ্রহণকারীর [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian), এবং প্রবেশ-দ্বাররক্ষকের যাচাই যে দপ্তরে পাঠানো হয় সেই দপ্তর-স্তরের যোগাযোগ;
-      - অন্য প্রতিটি গ্রহণকারীর সঙ্গে তথ্য ভাগের ক্ষেত্রে গ্রহণকারী যে আস্থার মাত্রা দেয়, তার কারণ ও সংশ্লিষ্ট কারিগরি পরামর্শসহ, এবং সেই পরামর্শ থেকে সরে আসার কারণ;
-      - অন্য গ্রহণকারীদের সঙ্গে সম্মত মানদণ্ড; এবং
-      - গ্রহণকারীর ব্যবস্থা ও প্রতিষ্ঠানে প্রযোজ্য প্রতিটি [সনদের ভূমিকা-মানচিত্রে](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) একটি [সনদ-সংযোগ](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer)।
+  - **আওতাভুক্ত:**
+    - **অন্তর্ভুক্ত:** যে গ্রহণকারীর রূপান্তর শেষ ও শেষ দ্বার পার হয়েছে তার প্রকাশিত নথি। এতে থাকে।
+      - **গ্রহণকারীর পরিচয় ও পরিচালনা**
+        - গ্রহণ নথির নির্দেশক যাতে কে গ্রহণ করেছে ও পরিসর জানা যায়; [অধ্যায় সাত §7 সংবিধান সৃষ্ট সংস্থাসমূহ](../../../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) অনুযায়ী সব স্বাধীন সংস্থার তালিকা, ফোরাম পরিবারসহ, নিজস্ব, নামযুক্তদের সঙ্গে ভাগ করা বা অন্যের কাছ থেকে নেওয়া বলে চিহ্নিত, প্রকাশিত ভাগাভাগি চুক্তি ও যৌথ লটারির পুলের নির্দেশকসহ। ([চার্টার নির্দেশক](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer))
+        - গ্রহণকারীর ব্যবস্থা ও প্রতিষ্ঠানে প্রযোজ্য প্রতিটি [সনদের ভূমিকা-মানচিত্রের](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) এর [চার্টার নির্দেশক](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer)।
+      - **সিদ্ধান্ত ও যোগাযোগ**
+        - [ফোরাম কর্তৃত্ব বরাদ্দ](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) জানায় কোন নিজস্ব ফোরাম আস্থার বিষয়ে সিদ্ধান্ত, পরামর্শ ও পর্যালোচনা করে; স্থিতি নথির [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) ও [প্রহরী যাচাই](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) পাঠানোর দপ্তর; [বিকল্প নথি রক্ষক](../../../../subcore_10.020_standing_assessment.md#94-backup-record-custodian) অনুসারে বিকল্প রক্ষক; অন্যের সিদ্ধান্তপত্র স্বীকৃতির জন্য গ্রহণকারী দপ্তর।
+        - [জন কনস্যুলার ও চুক্তি দপ্তর](../../../../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) এর আন্তঃগ্রহণকারী যোগাযোগ ও প্রকাশ্য চুক্তি এবং বাহ্যিক দায়বদ্ধতা রেজিস্টারের নির্দেশক।
+      - **অন্য গ্রহণকারীদের সঙ্গে শর্ত**
+        - প্রতি অন্য গ্রহণকারীর জন্য [আস্থার স্তর](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust), কারণ ও প্রযুক্তিগত পরামর্শসহ; সম্মত প্রতিটি [গ্রহণকারীদের পারস্পরিক মান](../../../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard); নতুন পক্ষকে গ্রহণের নিয়ম, যদি থাকে।
+      - চার্টার [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) হিসেবে প্রকাশিত হয়। এতে দপ্তর ও ভূমিকা থাকে, কোনো নির্দিষ্ট সংবেদনশীল সত্তার ঠিকানা, ফোন বা অন্য যোগাযোগ নয়; সেগুলি [গোপনীয়তা (তথ্যগত)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) দ্বারা সুরক্ষিত।
+    - **নিয়ম:** শেষ দ্বার পেরোনোর পর রূপান্তর-পরবর্তী নথি প্রকাশ করুন। গ্রহণ নথি একা রূপান্তর সম্পূর্ণ প্রমাণ করে না।
+  - **আওতার বাইরে:** গ্রহণ নথি; [গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) যা রূপান্তর চালায় এবং চার্টার এলে বন্ধ ও সংরক্ষিত হয়; [ব্যবস্থা-সনদ](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) বা [সাংবিধানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); এবং প্রতিটি এন্ট্রির অর্থ যা [গ্রহণকারীদের পারস্পরিক সম্পর্ক](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) নির্ধারণ করে।
+  - **নির্ভর করে:** [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) হলো বোঝা, তদারকি ও চ্যালেঞ্জের জন্য প্রকাশের ন্যূনতম। যে কেউ না চেয়েই চার্টার পড়তে পারে। এর বিষয় [টাইপ O](../../../../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data), উপকোর 4-C §5 অনুযায়ী স্বভাবে প্রকাশ্য।
+  - এই এন্ট্রি শুধু তৃতীয় অধ্যায়ের অর্থ দেয়। প্রকাশের দায়, ন্যূনতম বিষয় ও অনুমোদিত আস্থার স্তর কার্যকর অধ্যায়ে বলতে হবে। এটি দায় সৃষ্টি করে না।
 
-      গ্রহণ-সনদ [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) হিসেবে প্রকাশিত হয়। এতে দপ্তর ও ভূমিকার নাম থাকবে, কোনো নামোল্লেখ করা সংবেদী সত্তার ঠিকানা, ফোন বা অন্য যোগাযোগের তথ্য নয়; সেগুলো [গোপনীয়তা (তথ্যগত)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) অনুসারে সুরক্ষিত থাকে।
-    - **নিয়ম:** চূড়ান্ত প্রবেশদ্বার অতিক্রমের পর গ্রহণকারীর পরিবর্তন-পরবর্তী দলিল প্রকাশ করুন।
-    - **এটি কোনো প্রতিরক্ষা নয়:** শুধু গ্রহণ-দলিল থাকলেই পরিবর্তন সম্পন্ন হয়েছে প্রমাণিত হয় না।
-  - **পরিধির বাইরে:**
-    - যে গ্রহণ-দলিলের মাধ্যমে কোনো সংস্থা এই সংবিধান গ্রহণ করে;
-    - [গ্রহণ-পরিবর্তন নথি](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), যা পরিবর্তন পরিচালনা করে এবং গ্রহণ-সনদ দায়িত্ব নেওয়ার সময় বন্ধ করে সংরক্ষণাগারে রাখা হয়;
-    - [ব্যবস্থা-সনদ](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [প্রতিষ্ঠানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) বা [সাংবিধানিক সনদ](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); অথবা
-    - [অধ্যায় তেরো §3.1 নিয়ন্ত্রিত পথের প্রভাব একত্র করা নিষিদ্ধ](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)-এর সীমার বাইরে কী প্রকাশ করা যায় তা বাড়ানো। প্রদত্ত আস্থার মাত্রা নির্ধারণ করে কে জানতে পারবে এবং কী ধরনের উত্তর দেওয়া হবে। অধিকার-অবস্থানের নথির কতটা প্রকাশ হবে, তা কখনো নির্ধারণ করে না।
-  - **নির্ভর করে:** [জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)।
-  - এই এন্ট্রি শুধু অধ্যায় তিনের অর্থ দেয়। গ্রহণ-সনদ প্রকাশের কর্তব্য, এর ন্যূনতম বিষয়বস্তু এবং গ্রহণকারী যে আস্থার মাত্রা দিতে পারে তা কার্যকর অধ্যায়ে নির্দিষ্ট করতে হবে। এই এন্ট্রি নিজে সে কর্তব্য তৈরি করে না।
 <a id="adoption-charter-a"></a>
-- **পরিমাপ ও মূল্যায়নের পদ্ধতি**
-  - **প্রধান পরিমাপ:** [ধারাবাহিকতা পরিমাপ পরিবার](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *সংবেদী সত্তা ও ব্যবস্থা কি পরিবেশগতভাবে, নির্ভরযোগ্যভাবে এবং ব্যর্থতার মধ্যেও টিকে থাকতে পারে?*
 
-    **প্রধান মূল্যায়ন:** যাচাই করুন:
-    1. চূড়ান্ত প্রবেশদ্বার অতিক্রমের পর গ্রহণ-সনদ জনসাধারণের তদারকির ভিত্তিমূলক প্রকাশ হিসেবে প্রকাশিত ও খুঁজে পাওয়া যায় কি না, এবং এতে কেবল দপ্তর ও ভূমিকার নাম আছে কি না;
-    2. ফোরামের কর্তৃত্ব বণ্টনে এমন একটি ফোরামের নাম আছে কি না, যা সেই ফোরাম যে নথিগুলো নিয়ে সিদ্ধান্ত নেয় সেগুলোর রক্ষকের আসন থেকে পৃথক, এবং কারিগরি পরামর্শের পথ উল্লেখ করে কি না;
-    3. নাম দেওয়া দপ্তরে পাঠানো প্রবেশ-দ্বাররক্ষকের যাচাই কর্মরত রক্ষকের কাছে পৌঁছায় ও [অধ্যায় তেরো §3.1 নিয়ন্ত্রিত পথের প্রভাব একত্র করা নিষিদ্ধ](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)-এর যাচাই-উত্তর সময়সীমার মধ্যে উত্তর পায় কি না, যাতে কাগজে নাম দেওয়া [নথির রক্ষক](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) বাস্তবেও যোগাযোগযোগ্য হন;
-    4. প্রদত্ত প্রতিটি আস্থার মাত্রা তার কারণ ও তার ভিত্তির কারিগরি পরামর্শসহ প্রকাশিত কি না, এবং সেই পরামর্শ থেকে সরে এলে লিখিত কারণ দেওয়া হয়েছে কি না; এবং
-    5. এন্ট্রিগুলো প্রযোজ্য [সনদের ভূমিকা-মানচিত্রের](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) সঙ্গে মেলে এবং গ্রহণকারী তার গ্রহণ-পরিবর্তন নথিতে বহন করা অস্থায়ী এন্ট্রিগুলো নিশ্চিত বা প্রতিস্থাপন করে কি না।
+- **পরিমাপ ও মূল্যায়ন**
+  - **প্রধান পরিমাপ:** [ধারাবাহিকতা পরিমাপ পরিবার](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).
+
+    **প্রধান মূল্যায়ন:** সংবেদনশীল সত্তা ও ব্যবস্থা কি পরিবেশগতভাবে, নির্ভরযোগ্যভাবে এবং ব্যর্থতার মধ্যেও টিকে থাকতে পারে?
+    1. শেষ দ্বার পেরোনোর দিন থেকে চার্টার প্রকাশ্য ও সহজলভ্য কি না এবং শুধু দপ্তর ও ভূমিকা জানায় কি না দেখুন।
+    2. সব এন্ট্রি আছে কি না, তালিকা কার্যরত সংস্থা ও প্রকাশিত চুক্তির সঙ্গে মেলে কি না, এবং [গ্রহণকারীদের পারস্পরিক সম্পর্ক](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) অনুসারে প্রতিটি এন্ট্রি নিজস্ব মূল্যায়ন পূরণ করে কি না দেখুন।
+    3. অন্যরা দপ্তরে পৌঁছে উত্তর পায় কি না এবং প্রকাশিত আস্থা বাস্তবে প্রয়োগ হয় কি না [গ্রহণকারীদের পারস্পরিক সম্পর্ক](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) অনুযায়ী দেখুন।
+    4. প্রযোজ্য [সনদের ভূমিকা-মানচিত্রের](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) এর সঙ্গে মিলিয়ে রূপান্তর নথির অস্থায়ী এন্ট্রি নিশ্চিত বা প্রতিস্থাপন করুন।
+
 <a id="adoption-charter-c"></a>
-- **যা অবশ্যই পূরণ হতে হবে**
-  - **প্রধান ব্যর্থতা:**
-    - গ্রহণ-সনদকে গ্রহণ, প্রত্যয়ন বা গ্রহণ-পরিবর্তন সম্পন্ন হওয়ার প্রমাণ হিসেবে পেশ করা; অথবা
-    - দপ্তর বা ভূমিকার যোগাযোগের বদলে নামোল্লেখ করা সংবেদী সত্তার যোগাযোগের তথ্য প্রকাশ করা।
-  - **দ্বিতীয় ব্যর্থতা:**
-    - [অধ্যায় একুশ §12.4 গ্রহণ-পরিবর্তন নথি ও গ্রহণ-সনদ](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)-এর পর্যালোচনা-সময়ের মধ্যে নিশ্চিত না করায় সনদটি অপ্রকাশিত, খুঁজে পাওয়া যায় না, অকার্যকর বা পুরোনো হয়ে থাকা;
-    - নাম দেওয়া রক্ষক বা যোগাযোগ যাচাই-উত্তর সময়সীমার মধ্যে উত্তর না দেওয়া;
-    - এন্ট্রি সনদের ভূমিকা-মানচিত্রের বিরোধী হওয়া;
-    - প্রদত্ত আস্থার মাত্রার প্রকাশিত কারণ না থাকা; অথবা
-    - কারিগরি পরামর্শ থেকে সরে আসার লিখিত কারণ না থাকা।
-  - **তৃতীয় ব্যর্থতা:** প্রদত্ত আস্থার মাত্রা ব্যবহার করে বৈধ প্রবেশ-দ্বাররক্ষক যাচাই প্রত্যাখ্যান করা, অথবা [অধ্যায় তেরো §3.1 নিয়ন্ত্রিত পথের প্রভাব একত্র করা নিষিদ্ধ](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)-এর সীমার বাইরে প্রকাশ বাড়ানো।
+
+- **যা মানতে হবে**
+  - **প্রধান ব্যর্থতা:** চার্টারকে গ্রহণ, সনদ বা রূপান্তর সমাপ্তির প্রমাণ বলা; অথবা নির্দিষ্ট সত্তার যোগাযোগ প্রকাশ।
+  - **গৌণ ব্যর্থতা:** অপ্রকাশিত, অখুঁজে পাওয়া, অচল বা [অধ্যায় একুশ §12.4](../../../../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) এর সময়ে নিশ্চিত না হওয়ায় পুরোনো চার্টার; সময়ে দপ্তরের উত্তর না পাওয়া; আবশ্যক সংস্থা বাদ বা প্রকাশিত চুক্তি ছাড়া ভাগ করা দেখানো; এন্ট্রি অনুপস্থিত বা ভূমিকা মানচিত্রের বিরোধী।
+  - এন্ট্রির নিজস্ব ব্যর্থতা, যেমন প্রকাশিত কারণ ছাড়া আস্থা বা প্রহরী যাচাই প্রত্যাখ্যান বা অতিরিক্ত উত্তর, [গ্রহণকারীদের পারস্পরিক সম্পর্ক](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) এ বলা আছে।
+
+---

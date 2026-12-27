@@ -1,71 +1,87 @@
-<!-- Translation draft: Turkish; status: unreviewed; source-sha256: ac62d84edd3d2e559850fedf75972ec95ae16508275b33e1302526ea0ea7a316 -->
+# Def.C-I1 - tr
+
+<!-- AI-assisted draft, unreviewed. Source: definitions/adoption_and_transition.md, definition SHA-256 579b75a8d70bfa11af46ed5313d6d164940d24a94c82c43c9ea9f82ad6f76b03. -->
 
 <a id="adoption-charter"></a>
 
-### Def.C-I1 Kabul Şartı
+Bu dosya, duyumsayan varlıkların Anayasasının bir parçasıdır. Aynı güce sahip [Üçüncü Bölüm Temel Tanımlar](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) ile bağlantılı bir alt çekirdektir. Kabul ve geçiş tanımlarını içerir. [Üçüncü Bölüm pusulası](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) her tanımı ve kimliğini listeler.
+
+Bu dosya, [Üçüncü Bölüm Temel Tanımlar](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) kapsamında kabul ve geçiş tanımlarının anayasal sahibidir. Bölümle aynı bağlayıcı güce sahiptir ve çekirdek ile alt çekirdeğin geri kalanıyla birlikte okunur.
+
+### Def.C-I1 Benimseme Şartı
 
 <details>
-<summary><strong><span style="color: #2563eb;">İz / kaynak bağlantısı</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">İz sürme</span></strong></summary>
 
-- Anayasal çerçeve: [Constitutional Tetrad](../core_00.000_preamble.md#constitutional-tetrad) — **gözetim**, **hesap verebilirlik** ve **zamanlılık**; [Two Constitutional Aims](../core_00.000_preamble.md#two-constitutional-aims).
-- Alt kaynaklar:
-  - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*kapı bekçisi kontrolü kayıt sorumlusuna sorar; Kabul Şartı bu sorumluyu ve iletişime geçilecek makamı adlandırır*);
-  - [Subcore 10-B §7](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*kayıtların gözetimi ve açma yetkisi*); ve
-  - [Chapter Twenty-One §12.2](../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*kabul belgesi kabul işlemini kaydeder ve ayrı bir belgedir*).
-- Küme bileşeni: Yok. Bu kayıt Continuity bandında tek başına durur.
-- Şunlarla birlikte okuyun:
-  - [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition),
-  - [Record Custodian](governance_architecture.md#defa-s36-record-custodian),
-  - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) ve
-  - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational).
-- Ayrım: Kabul Şartı, bir organın bu Anayasayı kabul ettiği belge (kabul belgesi), geçişin işletim kaydı ([Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record)) veya bir [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) ya da [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter) değildir.
+- Anayasal çerçeve: [Anayasal Dörtlü](../../../../core_00.000_preamble.md#constitutional-tetrad) — gözetim, hesap verebilirlik ve zamanında işlem; [İki Anayasal Amaç](../../../../core_00.000_preamble.md#two-constitutional-aims).
+- Aşağı akış kaynakları:
+  - [On Üçüncü Bölüm §3.1 Geçide Tabi Yol Etkilerinin Birleştirilmesinin Önlenmesi](../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (geçit denetimi kayıt sorumlusuna sorar; benimseyen bu sorumluyu ve başvurulacak ofisi Benimseme Şartında belirtir);
+  - [Alt Çekirdek 10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (kayıtların saklanması ve açma yetkisi); ve
+  - [Yirmi Birinci Bölüm §12.2](../../../../core_21.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (benimseme belgesi benimseme eylemini kaydeder ve ayrı bir belgedir).
+- Küme bileşeni: yok. Bu kayıt Süreklilik bandında bağımsızdır.
+- Birlikte okuyun:
+  - [Benimseme Geçişi Kaydı](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
+  - [Benimseme Geçişi](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
+  - [Kayıt Sorumlusu](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
+  - [Şart Rol Haritası](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
+  - [Kamu Gözetimi Başlangıç Açıklaması](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure),
+  - [Gizlilik (Bilgisel)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) ve
+  - [Benimseyenler Arası İlişkiler](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+- Ayrım: Benimseme Şartı, bir kurumun bu Anayasayı benimsediği belge (benimseme belgesi), Benimseme Geçişinin sürekli kaydı (bu [Benimseme Geçişi Kaydı](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)), [Sistem Şartı](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Kurum Şartı](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) veya [Anayasal Şart](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter) değildir.
 
 </details>
 
 <br>
 
-*Basitçe: **Adoption Charter**, geçişi tamamlanmış bir benimseyenin diğer benimseyenlerin onunla iş yapması gereken konuları nasıl yürüttüğünü yayımlayan beyandır: forum sorularını kimin karara bağladığı, Standing Records'ı kimin tuttuğu ve hangi makamla iletişim kurulacağı, ayrıca diğer her benimseyene ne düzeyde güven duyduğu. Kabul işlemi değildir (o, kabul belgesidir) ve eski işleyişten geçiş kaydı da değildir (o, Adoption Transition Record'dur). Adoption Transition bitince yürürlüğe girer.*
+Yalın ifadeyle Benimseme Şartı, yerleşik bir benimseyenin diğer benimseyenlerin ilişki kurmak için bilmesi gereken kısımları nasıl işlettiğine dair yayımlanmış beyanıdır. Hangi forumun sorularını karara bağladığını, Kayıtlarını kimin tuttuğunu ve hangi ofise başvurulacağını, her diğer benimseyene ne kadar güven tanıdığını söyler. Benimseme eylemi (bu, benimseme belgesidir) veya eski işleyişten geçiş (bu da Benimseme Geçişi Kaydıdır) değildir. Benimseme Geçişi bittiğinde başlar.
 
-- **Tanım**
-  - **Kapsam dahilinde:**
-    - **Kapsar:** Adoption Transition'ı sona ermiş ve son kapıyı geçmiş benimseyenin yayımlanan belgesi. Şunları belirtir:
-      - forum yetkisinin atanması: diğer benimseyenlere duyduğu güven hakkındaki soruları hangi forum karara bağlar ve gizlilik ile güvenlik konularındaki teknik tavsiye hangi yoldan bu foruma ulaşır;
-      - Standing Records için [Record Custodian](governance_architecture.md#defa-s36-record-custodian) ve kapı bekçisi kontrolünün gönderileceği makam düzeyindeki irtibat;
-      - benimseyenin diğer her benimseyene aralarındaki paylaşım için tanıdığı güven düzeyi, gerekçeleri ve dayandığı teknik tavsiye ile tavsiyeden ayrılma gerekçeleri;
-      - diğer benimseyenlerle üzerinde anlaştığı standartlar; ve
-      - benimseyenin sistemleri ve kurumları için geçerli her [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) için [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer).
+- **Anlamı**
+  - **Kapsam içinde:**
+    - **Kapsar:** Benimseme Geçişi sona ermiş ve son geçiş kapısını aşmış bir benimseyenin yayımlanmış belgesi. Şunları belirtir:
+      - **Benimseyenin kim olduğu ve neyi işlettiği:**
+        - kimin benimsediğini ve benimsemenin neyi kapsadığını söyleyen benimseme belgesine işaret;
+        - [Yedinci Bölüm §7 Bu Anayasanın Oluşturduğu Organlar](../../../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) tarafından gereken her Bağımsız Organ ve forum aileleri dahil kurum listesi. Her biri benimseyenin kendi organı, adı belirtilen benimseyenlerle ortak veya başka bir benimseyenden kullanılan olarak işaretlenir; yayımlanmış her paylaşım anlaşmasına ve diğer benimseyenlerle ortak her kura havuzuna [Şart İşaretçisi](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) verilir;
+        - benimseyenin sistem ve kurumlarına uygulanan her [Şart Rol Haritası](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) için bir [Şart İşaretçisi](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map);
+      - **Kimin karar verdiği ve diğer benimseyenlerin kime başvuracağı:**
+        - benimseyenin [Forum Yetki Ataması](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment): diğer benimseyenlere tanıdığı güveni kendi forumlarından hangisinin karara bağladığı, tavsiye ettiği ve incelediği;
+        - Duruş Kayıtları için benimseyenin [Kayıt Sorumlusu](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) ve başka bir benimseyenden gelen [Geçit Denetimi](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check)nin gönderileceği ofis düzeyindeki irtibat;
+        - benimseyenin [Alt Çekirdek 10-B §9.4 Yedek Kayıt Sorumlusu](../../../../subcore_10.020_standing_assessment.md#94-backup-record-custodian) uyarınca tuttuğu Yedek Kayıt Sorumlusu;
+        - başka bir benimseyenin karar paketlerini tanınma için alan ofis;
+        - benimseyenin Kamu Konsolosluk ve Antlaşma Ofisinin benimseyenler arası irtibatı ve [Alt Çekirdek 7-O Kamu Konsolosluk ve Antlaşma Ofisi](../../../../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) uyarınca kamuya açık Antlaşmalar ve Dış Yükümlülükler Siciline işaret;
+      - **Diğer benimseyenlerle koşullar:**
+        - her diğer benimseyene tanınan [Güven Düzeyi](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust), bunun nedenleri ve dayandığı teknik tavsiye;
+        - diğer benimseyenlerle üzerinde anlaşılmış her [Benimseyenler Arası Standart](../../../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard);
+        - ek tarafları benimseyen olarak kabul ettiği durumlarda bunun kuralları.
 
-      Adoption Charter, [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) olarak yayımlanır. Kişi olarak tanımlanmış bir sentientin adresi, telefonu veya diğer iletişim bilgileri değil, yalnızca makam ve roller adlandırılır; bunlar [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational) kapsamında korunur.
-    - **Kural:** Son kapı geçildikten sonra benimseyenin geçiş sonrası belgesini yayımlayın.
-    - **Savunma değildir:** Kabul belgesi tek başına geçişin tamamlandığını göstermez.
-  - **Kapsam dışı:**
-    - Bir organın bu Anayasayı kabul ettiği kabul belgesi;
-    - geçişi düzenleyen ve Adoption Charter devraldığında kapatılıp arşivlenen [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record);
-    - [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) veya [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); ya da
-    - [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) sınırlarının ötesinde açıklanabilecek bilgiyi genişletmek. Tanınan güven düzeyi kimin soru sorabileceğini ve ne tür yanıt alacağını belirler; bir Standing Record'ın ne kadarının açıklanacağını hiçbir zaman belirlemez.
-  - **Dayanak:** [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
-  - Bu kayıt yalnızca Chapter Three anlamını verir. Adoption Charter yayımlama yükümlülüğü, asgari içeriği ve benimseyenin tanıyabileceği güven düzeyleri yürürlükteki bir bölümde belirtilmelidir. Bu kayıt kendi başına böyle bir yükümlülük oluşturmaz.
+      Benimseme Şartı [Kamu Gözetimi Başlangıç Açıklaması](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) olarak yayımlanır. Ofisleri ve rolleri belirtir, adı belirtilen duyarlı bir varlığın adresini, telefonunu veya diğer iletişim bilgilerini asla yayımlamaz. Bunlar [Gizlilik (Bilgisel)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) kapsamında korunur.
+    - **Kural:** Son Benimseme Geçişi kapısı aşıldıktan sonra benimseyenin geçiş sonrası belgesini yayımlayın.
+    - **Savunma değildir:** Tek başına benimseme belgesi tamamlanmış geçişi göstermez.
+  - **Kapsam dışında:**
+    - bir kurumun bu Anayasayı benimsediği benimseme belgesi;
+    - geçişi yöneten ve Benimseme Şartı devraldığında kapatılıp arşivlenen [Benimseme Geçişi Kaydı](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record);
+    - [Sistem Şartı](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [Kurum Şartı](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) veya [Anayasal Şart](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); ve
+    - belirttiği her kaydın anlamı, bunların sahibi olan [Benimseyenler Arası İlişkiler](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) tanımlarında yer alır.
+  - **Dayanır:** [Kamu Gözetimi Başlangıç Açıklaması](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), duyarlı varlıkların kendilerini etkileyenleri anlaması, gözetmesi ve bunlara itiraz etmesi için açıkça yayımlanması gereken asgari bilgidir. Benimseme Şartı bu standarda göre yayımlanır, böylece diğer benimseyenler dahil herkes sormadan okuyabilir. İçeriği, Alt Çekirdek 4-C §5 (Tür O: Açık Kamu Gözetimi Başlangıç Açıklaması Verileri) uyarınca varsayılan olarak halka açık [Tür O](../../../../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) verisidir.
+  - Bu kayıt yalnızca Üçüncü Bölümün (Temel Tanımlar) anlamını verir. Şart yayımlama görevi, asgari içeriği ve benimseyenin tanıyabileceği güven düzeyleri işletimsel bir bölümde belirtilmelidir. Bu kayıt bunları oluşturmaz.
 <a id="adoption-charter-a"></a>
-- **Ölçme ve değerlendirme**
-  - **Birincil ölçüt:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Sentientler ve sistemler ekolojik olarak, güvenilir biçimde ve başarısızlıklar karşısında varlığını sürdürebilir mi?*
+- **Nasıl ölçülür ve değerlendirilir**
+  - **Birincil ölçüm:** [Süreklilik ölçüm ailesi](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — Duyarlı varlıklar ve sistemler ekolojik olarak, güvenilir biçimde ve başarısızlıklara rağmen sürebilir mi?
 
-    **Birincil değerlendirme:** Şunları değerlendirin:
-    1. Son kapı geçildikten sonra Adoption Charter, Public Oversight Baseline Disclosure olarak yayımlanıp bulunabilir mi ve yalnızca makamları ve rolleri mi adlandırıyor;
-    2. forum yetkisi ataması, karar verdiği kayıtların sorumlu koltuğundan ayrı bir forum belirtiyor ve teknik tavsiye yolunu adlandırıyor mu;
-    3. belirtilen makama gönderilen kapı bekçisi kontrolü, çalışan bir sorumluya ulaşıp [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) kontrol-yanıt süresi içinde yanıt alıyor mu; böylece kâğıt üzerindeki [Record Custodian](governance_architecture.md#defa-s36-record-custodian) uygulamada da erişilebilir mi;
-    4. her güven düzeyi gerekçeleri ve dayandığı teknik tavsiye ile yayımlanmış mı, tavsiyeden ayrılma yazılı gerekçeye sahip mi; ve
-    5. kayıtlar geçerli [Charter Role Maps](systems_institutions_charters.md#defc-s92-charter-role-map) ile uyumlu mu ve Adoption Transition Record'daki geçici kayıtları doğruluyor ya da değiştiriyor mu?
+    **Birincil değerlendirme:** Şunları değerlendirin.
+    1. Benimseme Şartı, benimseyenin son geçiş kapısını aştığı günden itibaren Kamu Gözetimi Başlangıç Açıklaması olarak halka açık ve kolay bulunur mu, yalnızca ofisleri ve rolleri mi listeler;
+    2. yukarıda listelenen her kaydı belirtir mi, kurum listesi benimseyen için gerçekten çalışan Bağımsız Organlarla ve yayımlanmış paylaşım anlaşmalarıyla örtüşür mü, her benimseyenler arası kayıt [Benimseyenler Arası İlişkiler](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) tanımlarındaki kendi değerlendirmesini karşılar mı;
+    3. diğer benimseyenlerle ilişkiler hakkında söyledikleri uygulamada işler mi, diğerleri belirttiği ofise ulaşıp yanıt alabilir mi ve tanıdığı güven yayımlandığı gibi uygulanır mı? [Benimseyenler Arası İlişkiler](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) tanımları her parçanın nasıl değerlendirileceğini söyler; ve
+    4. kayıtlar geçerli [Şart Rol Haritaları](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ile uyuşur mu ve benimseyenin Geçiş Kaydında taşıdığı her geçici kaydı doğrular ya da değiştirir mi?
 <a id="adoption-charter-c"></a>
 - **Korunması gerekenler**
-  - **Birincil ihlal:**
-    - Adoption Charter'ı kabulün, sertifikasyonun veya Adoption Transition'ın tamamlandığının kanıtı olarak sunmak; ya da
-    - makam veya rol iletişimi yerine adı belirtilmiş bir sentientin iletişim bilgilerini yayımlamak.
-  - **İkincil ihlal:**
-    - Adoption Charter'ın yayımlanmaması, bulunamaması, işlevsiz veya eski olması ya da [Chapter Twenty-One §12.4 Adoption Transition Record and Adoption Charter](../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) kapsamındaki inceleme döneminde doğrulanmaması.
-    - Adı belirtilen sorumlu veya irtibatın kontrol-yanıt süresinde yanıt vermemesi.
-    - Kayıtların Charter Role Map ile çelişmesi.
-    - Tanınan güven düzeyinin yayımlanmış gerekçelerinin olmaması.
-    - Teknik tavsiyeden ayrılmanın yazılı gerekçesinin olmaması.
-  - **Üçüncül ihlal:** Hukuka uygun kapı bekçisi kontrolünü reddetmek veya açıklamayı [Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) sınırlarının ötesine genişletmek için tanınan güven düzeyini kullanmak.
+  - **Birincil başarısızlık:**
+    - Benimseme Şartını benimseme, belgelendirme veya geçişin tamamlandığının kanıtı olarak sunmak; veya
+    - ofis ya da rol irtibatı yerine adı belirtilen duyarlı varlığın iletişim bilgilerini yayımlamak.
+  - **İkincil başarısızlık:**
+    - [Yirmi Birinci Bölüm §12.4 Benimseme Geçişi Kaydı ve Benimseme Şartı](../../../../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) inceleme aralığında doğrulanmadığı için Şartın yayımlanmamış, bulunamaz, işlevsiz veya eski olması.
+    - Diğer benimseyenlerin belirtilen ofise ulaşamaması veya zamanında yanıt alamaması.
+    - Kurum listesinin gereken bir Bağımsız Organı atlaması ya da yayımlanmış paylaşım anlaşması olmadan ortak veya ödünç kullanılmış olarak göstermesi.
+    - Bir kaydın eksik olması veya Şart Rol Haritasıyla çelişmesi.
+  - Yayımlanmış gerekçesi olmayan güven düzeyi veya reddedilmiş ya da aşırı yanıtlanmış geçit denetimi gibi kayıtlardaki başarısızlıklar [Benimseyenler Arası İlişkiler](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) tanımlarında belirtilir.
+
+---

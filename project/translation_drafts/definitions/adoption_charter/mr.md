@@ -1,26 +1,22 @@
 # Def.C-I1 स्वीकार सनद
 
-AI-सहाय्यित भाषांतराचा मसुदा, अद्याप पुनरावलोकन केलेले नाही. इंग्रजी स्रोत `definitions/adoption_and_transition.md`, SHA-256 `ac62d84edd3d2e559850fedf75972ec95ae16508275b33e1302526ea0ea7a316`.
+AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_transition.md. Signed baseline: 0d0246bffe.
 
-#### Def.C-I1 स्वीकार सनद
+### Def.C-I1 स्वीकार सनद
+
+ही फाइल संवेदनशील जीवांच्या संविधानाचा भाग आणि [मूलभूत व्याख्या](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) शी जोडलेली समान बलाची उपकोर फाइल आहे. यात स्वीकार आणि संक्रमणाच्या व्याख्या आहेत; [मूलभूत व्याख्या](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) प्रत्येक व्याख्या आणि ओळख सूचीबद्ध करतो. ही फाइल [मूलभूत व्याख्या](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) अंतर्गत या व्याख्यांची घटनात्मक मालक असून अध्याय व उर्वरित उपकोरसह वाचली जाते.
 
 <details>
-<summary><strong><span style="color: #2563eb;">संदर्भ मागोवा</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
-- घटनात्मक चौकट: [घटनात्मक चतुष्टय](../../../../../../../core_00.000_preamble.md#constitutional-tetrad) — **देखरेख**, **उत्तरदायित्व**, आणि **वेळेवरपणा**; [दोन घटनात्मक उद्दिष्टे](../../../../../../../core_00.000_preamble.md#two-constitutional-aims).
-- खालचे स्रोत:
-  - [प्रकरण तेरा §3.1 द्वारबंद मार्गांच्या परिणामांचे एकत्रीकरण प्रतिबंध](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*द्वाररक्षक तपासणी नोंद-संरक्षकाकडे विचारते; स्वीकार सनदेत स्वीकारकर्ता त्या संरक्षकाचे आणि विचारायच्या कार्यालयाचे नाव देतो*);
-  - [उपमूल 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*नोंद-संरक्षण आणि उघडण्याचा अधिकार*); आणि
-  - [प्रकरण एकवीस §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*स्वीकार दस्तऐवज स्वीकाराची कृती नोंदवतो आणि वेगळा दस्तऐवज असतो*).
-- समूह घटक: नाही. ही नोंद सातत्य पट्ट्यात स्वतंत्र आहे.
-- यांच्यासह वाचा:
-  - [स्वीकार संक्रमण नोंद](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record),
-  - [स्वीकार संक्रमण](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition),
-  - [नोंद-संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian),
-  - [सनद भूमिका नकाशा](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map),
-  - [सार्वजनिक देखरेख आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), आणि
-  - [गोपनीयता (माहितीविषयक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
-- फरक: स्वीकार सनद ही संस्था हे संविधान स्वीकारते तो दस्तऐवज नाही, स्वीकार संक्रमणाची चालू नोंद नाही, आणि [प्रणाली सनद](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) किंवा [घटनात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter) नाही.
+- मूळ अधिकार: [घटनात्मक चतुष्टय](../../../../core_00.000_preamble.md#constitutional-tetrad), [दोन घटनात्मक उद्दिष्टे](../../../../core_00.000_preamble.md#two-constitutional-aims).
+- पूर्वाधार: [प्रकरण तेरा §3.1](../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), [सबकोर 10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), [प्रकरण एकवीस §12.2](../../../../core_21.000_amendment_ratification.md#122-adoption-document).
+- भेद: [स्वीकार संक्रमण नोंद](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [प्रणाली सनद](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), [घटनात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
+- सोबत वाचा: [स्वीकार संक्रमण नोंद](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [स्वीकार संक्रमण](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), [नोंद-संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian), [सनद भूमिका नकाशांशी](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map), [सार्वजनिक देखरेख आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), [गोपनीयता (माहितीविषयक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational), [स्वीकारकर्त्यांमधील संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+
+संवैधानिक चौकट सनदेला देखरेख, उत्तरदायित्व आणि वेळेचे पालन यांशी जोडते. प्रवेशपालाची तपासणी नोंद संरक्षकाकडे विचारते आणि स्वीकार सनद त्या संरक्षकाचे व संबंधित कार्यालयाचे नाव देते. उपमूल 10-B §7 नोंदीची अभिरक्षा आणि उघडण्याचा अधिकार यांविषयी आहे. स्वीकार दस्तऐवज स्वीकाराची कृती नोंदवतो आणि तो स्वतंत्र दस्तऐवज आहे.
+
+ही सनद कोणतीही संस्था हे संविधान ज्या दस्तऐवजाने स्वीकारते तो दस्तऐवज नाही, स्वीकार संक्रमणाची चालू नोंदही नाही आणि प्रणाली, संस्था किंवा संविधानाची सनदही नाही.
 
 </details>
 
@@ -28,44 +24,39 @@ AI-सहाय्यित भाषांतराचा मसुदा, अ�
 
 *सोप्या भाषेत: **स्वीकार सनद** म्हणजे स्थिर झालेला स्वीकारकर्ता इतर स्वीकारकर्त्यांशी संबंधित बाबी कशा चालवतो याचे प्रकाशित निवेदन: त्याच्या फोरमचे प्रश्न कोण ठरवतो, स्थिती नोंदी कोण राखतो आणि कोणत्या कार्यालयाशी संपर्क साधायचा, तसेच प्रत्येक अन्य स्वीकारकर्त्याला किती विश्वास दिला जातो. ती स्वीकाराची कृती (स्वीकार दस्तऐवज) नाही आणि जुन्या कार्यपद्धतीतून संक्रमण (स्वीकार संक्रमण नोंद) नाही. स्वीकार संक्रमण संपल्यानंतर ती सुरू होते.*
 
-- **याचा अर्थ**
-  - **व्याप्तीत समाविष्ट:**
-    - **यात समाविष्ट:** ज्याचे स्वीकार संक्रमण संपले आहे आणि ज्याने अंतिम द्वार पार केले आहे अशा स्वीकारकर्त्याचा प्रकाशित दस्तऐवज. तो पुढील बाबी नमूद करतो:
-      - फोरम अधिकार-वाटप: इतर स्वीकारकर्त्यांना दिलेल्या विश्वासाबाबतचे प्रश्न कोणता फोरम ठरवतो आणि गोपनीयता व सुरक्षेवरील तांत्रिक सल्ला त्या फोरमपर्यंत कोणत्या मार्गाने पोहोचतो;
-      - स्वीकारकर्त्याच्या स्थिती नोंदींचा [नोंद-संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) आणि द्वाररक्षक तपासणी पाठवायचा कार्यालय-स्तरीय संपर्क;
-      - स्वीकारकर्त्यांमध्ये माहिती वाटण्यासाठी प्रत्येक अन्य स्वीकारकर्त्याला दिलेली विश्वासाची पातळी, तिची कारणे व आधारभूत तांत्रिक सल्ला, तसेच त्या सल्ल्यापासून विचलनाची कारणे;
-      - इतर स्वीकारकर्त्यांसोबत मान्य केलेली मानके; आणि
-      - स्वीकारकर्त्याच्या प्रणाली व संस्थांना लागू असलेल्या प्रत्येक [सनद भूमिका नकाशाकडे](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) निर्देश करणारा [सनद निर्देशांक](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
+- **हे काय आहे**
+  - **व्याप्तीत:**
+    - **समावेश:** संक्रमण संपून अंतिम द्वार पार केलेल्या स्वीकारकर्त्याचा प्रकाशित दस्तऐवज. यात पुढील बाबी असतात.
+      - **स्वीकारकर्त्याची ओळख आणि संचालन**
+        - कोणी काय स्वीकारले हे सांगणाऱ्या स्वीकार दस्तऐवजाचा निर्देश; [प्रकरण सात §7 संविधाननिर्मित संस्था](../../../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) नुसार प्रत्येक स्वतंत्र संस्थेची यादी, मंच कुटुंबांसह, स्वतःची, नामनिर्दिष्टांसोबत सामायिक किंवा इतरांकडून वापरलेली अशी दर्शवून, प्रकाशित सामायिक करार व सामायिक निवड गटांचे निर्देश. ([सनद निर्देश](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer))
+        - स्वीकारकर्त्याच्या प्रणाली व संस्थांना लागू प्रत्येक [सनद भूमिका नकाशांशी](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) साठी [सनद निर्देश](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer).
+      - **निर्णय आणि संपर्क**
+        - [मंच अधिकार वाटप](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) कोणता स्वतःचा मंच विश्वासावर निर्णय, सल्ला व पुनरावलोकन करतो हे सांगते; स्थिती अभिलेखांचा [नोंद-संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) व [द्वारपाल तपासणी](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) साठी कार्यालय संपर्क; [पर्यायी अभिलेख संरक्षक](../../../../subcore_10.020_standing_assessment.md#94-backup-record-custodian) नुसार पर्यायी संरक्षक; आणि इतरांचे निर्णय संच घेणारे कार्यालय.
+        - [सार्वजनिक वाणिज्यदूत आणि करार कार्यालय](../../../../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) मधील आंतर-स्वीकारकर्ता संपर्क आणि सार्वजनिक करार व बाह्य दायित्व नोंदवहीचा निर्देश.
+      - **इतर स्वीकारकर्त्यांशी अटी**
+        - प्रत्येकासाठी [विश्वास पातळी](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust), कारणे व तांत्रिक सल्ल्यासह; मान्य प्रत्येक [स्वीकारकर्त्यांमधील मानक](../../../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard); आणि अतिरिक्त पक्ष स्वीकारण्याचे नियम असल्यास.
+      - सनद [सार्वजनिक देखरेख आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) म्हणून प्रकाशित होते. कार्यालये व भूमिका नमूद होतात. विशिष्ट संवेदनशील जीवाचा पत्ता, फोन किंवा संपर्क [गोपनीयता (माहितीविषयक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) अंतर्गत सुरक्षित राहतो.
+    - **नियम:** अंतिम द्वार पार झाल्यावर संक्रमणोत्तर दस्तऐवज प्रकाशित करा. स्वीकार दस्तऐवज एकट्याने संक्रमण पूर्ण झाल्याचे सिद्ध करत नाही.
+  - **व्याप्तीबाहेर:** स्वीकार दस्तऐवज; संक्रमण चालवणारा [स्वीकार संक्रमण नोंद](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), जो सनद आल्यावर बंद व संग्रहित होतो; [प्रणाली सनद](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) किंवा [घटनात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); आणि नोंदींचा अर्थ जो [स्वीकारकर्त्यांमधील संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) ठरवतात.
+  - **अवलंबून:** [सार्वजनिक देखरेख आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) समजून घेणे, देखरेख व आव्हानासाठी किमान सार्वजनिक माहिती आहे. कोणीही न विचारता सनद वाचू शकतो. मजकूर [प्रकार O](../../../../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) असून सबकोर 4-C §5 नुसार मूलतः सार्वजनिक आहे.
+  - ही नोंद केवळ प्रकरण तीनचा अर्थ देते. प्रकाशनाचे कर्तव्य, किमान मजकूर व अनुमत विश्वास पातळ्या कार्यकारी प्रकरणात सांगाव्यात. ही नोंद कर्तव्य निर्माण करत नाही.
 
-      स्वीकार सनद [सार्वजनिक देखरेख आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) म्हणून प्रकाशित होते. ती कार्यालये आणि भूमिका नमूद करते; नावाने ओळखलेल्या संवेदनशील अस्तित्वाचा पत्ता, दूरध्वनी क्रमांक किंवा इतर संपर्क तपशील कधीही नाही. ते तपशील [गोपनीयता (माहितीविषयक)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational) अंतर्गत संरक्षित राहतात.
-    - **नियम:** अंतिम द्वार पार झाल्यानंतर स्वीकारकर्त्याचा संक्रमणोत्तर दस्तऐवज प्रकाशित करा.
-    - **बचाव ठरत नाही:** केवळ स्वीकार दस्तऐवजामुळे संक्रमण पूर्ण झाले असे सिद्ध होत नाही.
-  - **व्याप्तीबाहेर:**
-    - संस्था हे संविधान स्वीकारते तो दस्तऐवज;
-    - [स्वीकार संक्रमण नोंद](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), जी संक्रमण नियंत्रित करते आणि स्वीकार सनद जबाबदारी घेते तेव्हा बंद करून संग्रहित केली जाते;
-    - [प्रणाली सनद](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [संस्थात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) किंवा [घटनात्मक सनद](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter); किंवा
-    - [प्रकरण तेरा §3.1 द्वारबंद मार्गांच्या परिणामांचे एकत्रीकरण प्रतिबंध](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) मधील मर्यादेपलीकडे काय उघड करता येते याचा विस्तार. दिलेली विश्वास-पातळी कोण विचारू शकतो आणि कोणत्या प्रकारचे उत्तर मिळेल हे ठरवते. स्थिती नोंदीचा किती भाग उघड करायचा हे ती कधीही ठरवत नाही.
-  - **अवलंबून:** [सार्वजनिक देखरेख आधारभूत प्रकटीकरण](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
-  - ही नोंद केवळ प्रकरण तीनचा अर्थ देते. स्वीकार सनद प्रकाशित करण्याचे कर्तव्य, तिचा किमान मजकूर आणि स्वीकारकर्ता देऊ शकणाऱ्या विश्वास-पातळ्या कार्यकारी अध्यायात नमूद करणे आवश्यक आहे. ही नोंद असे कर्तव्य निर्माण करत नाही.
 <a id="adoption-charter-a"></a>
-- **मोजमाप आणि मूल्यमापन कसे करावे**
-  - **प्राथमिक मोजमाप:** [सातत्य मोजमाप संच](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *संवेदनशील अस्तित्वे आणि प्रणाली पर्यावरणीयदृष्ट्या, विश्वासार्हरीत्या आणि अपयशातून टिकू शकतात का?*
 
-    **प्राथमिक मूल्यमापन:** तपासा:
-    1. अंतिम द्वार पार झाल्यावर स्वीकार सनद सार्वजनिक देखरेख आधारभूत प्रकटीकरण म्हणून प्रकाशित व शोधण्यायोग्य आहे का, आणि ती फक्त कार्यालये व भूमिका नमूद करते का;
-    2. फोरम अधिकार-वाटपात, फोरम ज्या नोंदींवर निर्णय घेतो त्यांच्या संरक्षक पदापासून वेगळा फोरम नमूद केला आहे का, तसेच तांत्रिक सल्ल्याचा मार्ग दाखवला आहे का;
-    3. नमूद कार्यालयाला पाठवलेली द्वाररक्षक तपासणी प्रत्यक्ष काम करणाऱ्या संरक्षकापर्यंत पोहोचते आणि [प्रकरण तेरा §3.1 द्वारबंद मार्गांच्या परिणामांचे एकत्रीकरण प्रतिबंध](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) मधील तपासणी-उत्तर कालावधीत उत्तर मिळते का, जेणेकरून कागदावर नमूद [नोंद-संरक्षक](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) प्रत्यक्षातही संपर्कयोग्य असेल;
-    4. दिलेली प्रत्येक विश्वास-पातळी तिच्या कारणांसह व आधारभूत तांत्रिक सल्ल्यासह प्रकाशित आहे का, आणि त्या सल्ल्यापासून विचलनासाठी लेखी कारणे दिली आहेत का; आणि
-    5. नोंदी लागू [सनद भूमिका नकाशांशी](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) जुळतात का आणि संक्रमण नोंदीतील तात्पुरत्या नोंदींची पुष्टी करतात किंवा त्यांची जागा घेतात का.
+- **मापन आणि मूल्यांकन**
+  - **मुख्य माप:** [सातत्य मापन कुटुंब](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).
+
+    **मुख्य मूल्यांकन:** संवेदनशील जीव आणि प्रणाली पर्यावरणीयदृष्ट्या, विश्वासार्हपणे आणि अपयशातही टिकू शकतात का?
+    1. अंतिम द्वार पार केल्यापासून सनद सार्वजनिक, सहज सापडणारी व केवळ कार्यालये आणि भूमिका सांगणारी आहे का तपासा.
+    2. सर्व नोंदी, कार्यरत संस्था व प्रकाशित करारांशी यादीची जुळवणी आणि [स्वीकारकर्त्यांमधील संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) नुसार प्रत्येक नोंदीचे मूल्यांकन तपासा.
+    3. [स्वीकारकर्त्यांमधील संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) नुसार इतरांना कार्यालयाशी संपर्क व उत्तर मिळते का आणि प्रकाशित विश्वास प्रत्यक्ष लागू होतो का तपासा.
+    4. नोंदी लागू [सनद भूमिका नकाशांशी](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) शी जुळवा आणि संक्रमण अभिलेखातील प्रत्येक तात्पुरती नोंद पुष्ट किंवा बदलून घ्या.
+
 <a id="adoption-charter-c"></a>
-- **काय पाळले गेले पाहिजे**
-  - **प्राथमिक उल्लंघन:**
-    - स्वीकार, प्रमाणन किंवा स्वीकार संक्रमण पूर्ण झाल्याचा पुरावा म्हणून स्वीकार सनद देणे; किंवा
-    - कार्यालय किंवा भूमिका संपर्काऐवजी नावाने ओळखलेल्या संवेदनशील अस्तित्वाचे संपर्क तपशील प्रकाशित करणे.
-  - **दुय्यम उल्लंघन:**
-    - [प्रकरण एकवीस §12.4 स्वीकार संक्रमण नोंद आणि स्वीकार सनद](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) मधील स्वीकार सनद पुनरावलोकन कालावधीत पुष्टी न झाल्याने सनद अप्रकाशित, न शोधता येण्याजोगी, निष्क्रिय किंवा कालबाह्य असणे;
-    - नमूद संरक्षक किंवा संपर्काने तपासणी-उत्तर कालावधीत उत्तर न देणे;
-    - नोंदी सनद भूमिका नकाशाशी विसंगत असणे;
-    - दिलेल्या विश्वास-पातळीला प्रकाशित कारणे नसणे; किंवा
-    - तांत्रिक सल्ल्यापासून विचलनासाठी लेखी कारणे नसणे.
-  - **तृतीयक उल्लंघन:** दिलेल्या विश्वास-पातळीचा वापर करून कायदेशीर द्वाररक्षक तपासणी नाकारणे किंवा [प्रकरण तेरा §3.1 द्वारबंद मार्गांच्या परिणामांचे एकत्रीकरण प्रतिबंध](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) पलीकडे प्रकटीकरण वाढवणे.
+
+- **काय टिकावे**
+  - **मुख्य अपयश:** सनद स्वीकार, प्रमाणन किंवा संक्रमण पूर्ण झाल्याचा पुरावा मानणे; किंवा विशिष्ट जीवाचा संपर्क प्रकाशित करणे.
+  - **दुय्यम अपयश:** सनद अप्रकाशित, न सापडणारी, निष्क्रिय किंवा [प्रकरण एकवीस §12.4](../../../../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter) मध्ये पुष्टी नसल्याने जुनी असणे; कार्यालय न गाठता येणे किंवा वेळेत उत्तर न मिळणे; आवश्यक संस्था वगळणे किंवा प्रकाशित कराराशिवाय सामायिक दाखवणे; नोंद गहाळ किंवा भूमिका नकाशाशी विसंगत असणे.
+  - [स्वीकारकर्त्यांमधील संबंध](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) स्वतःच्या नोंदींचे अपयश सांगतात, जसे प्रकाशित कारणांशिवाय विश्वास किंवा द्वारपाल तपासणी नाकारणे अथवा अतिउत्तर देणे.
+
+---

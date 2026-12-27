@@ -1,26 +1,22 @@
 # Def.C-I1 ميثاق التبنّي
 
-مسودة ترجمة بمساعدة الذكاء الاصطناعي، غير مراجعة. المصدر الإنجليزي `definitions/adoption_and_transition.md`، بصمة SHA-256 `ac62d84edd3d2e559850fedf75972ec95ae16508275b33e1302526ea0ea7a316`.
+AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_transition.md. Signed baseline: 0d0246bffe.
 
-#### Def.C-I1 ميثاق التبنّي
+### Def.C-I1 ميثاق التبنّي
+
+هذا الملف جزء من دستور الكائنات الواعية، وهو ملف فرعي تابع لـ[المواد الدستورية المؤسسة](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) وله القوة نفسها. يتضمن تعريفات التبني والانتقال، ويورد [المواد الدستورية المؤسسة](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map) كل تعريف ومعرّفه. هذا الملف هو المرجع الدستوري لهذه التعريفات بموجب [المواد الدستورية المؤسسة](../../../../core_03.000_definitions_home.md#chapter-three-foundational-definitions) ويُقرأ مع الفصل وبقية الملف الفرعي.
 
 <details>
-<summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
+<summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-- الإطار الدستوري: [الرباعي الدستوري](../../../../../../../core_00.000_preamble.md#constitutional-tetrad) — **الرقابة** و**المساءلة** و**التوقيت المناسب**؛ [الهدفان الدستوريان](../../../../../../../core_00.000_preamble.md#two-constitutional-aims).
-- المصادر اللاحقة:
-  - [الفصل الثالث عشر §3.1 منع تجميع آثار المسارات المقيّدة](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects) (13.000 §3.1) (*يتحقق حارس البوابة من أمين السجل؛ وميثاق التبنّي هو المكان الذي يسمّي فيه المتبنّي ذلك الأمين والمكتب الذي يُسأل*)؛
-  - [المجموعة الفرعية 10-B §7](../../../../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) (S10-B §7) (*حفظ السجلات وسلطة فتحها*)؛ و
-  - [الفصل الحادي والعشرون §12.2](../../../../../../../core_20.000_amendment_ratification.md#122-adoption-document) (21.000 §12.2) (*وثيقة التبنّي تسجل فعل التبنّي وهي وثيقة مختلفة*).
-- مكوّن المجموعة: لا يوجد. هذا المدخل مستقل ضمن نطاق الاستمرارية.
-- يُقرأ مع:
-  - [سجل انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)،
-  - [انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)،
-  - [أمين السجل](../../../../definitions/governance_architecture.md#defa-s36-record-custodian)،
-  - [خريطة أدوار الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map)،
-  - [إفصاح خط الأساس للرقابة العامة](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)، و
-  - [الخصوصية (المعلوماتية)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
-- تمييز: ميثاق التبنّي ليس الوثيقة التي تتبنّى بها هيئة هذا الدستور (وثيقة التبنّي)، ولا السجل المستمر لانتقال التبنّي ([سجل انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record))، ولا [ميثاق نظام](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter) أو [ميثاق مؤسسة](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) أو [ميثاق دستوري](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
+- المرجع الأصلي: [الرباعي الدستوري](../../../../core_00.000_preamble.md#constitutional-tetrad), [الهدفان الدستوريان](../../../../core_00.000_preamble.md#two-constitutional-aims).
+- المراجع السابقة: [الفصل الثالث عشر §3.1](../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects), [المجموعة الفرعية 10-B §7](../../../../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority), [الفصل الحادي والعشرون §12.2](../../../../core_21.000_amendment_ratification.md#122-adoption-document).
+- تمييز: [سجل انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [ميثاق نظام](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter), [ميثاق مؤسسة](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter), [ميثاق دستوري](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter).
+- يُقرأ مع: [سجل انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition), [أمين السجل](../../../../definitions/governance_architecture.md#defa-s36-record-custodian), [خرائط أدوار الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map), [إفصاح خط الأساس للرقابة العامة](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), [الخصوصية (المعلوماتية)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational), [العلاقات بين المتبنين](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+
+يربط الإطار الدستوري الميثاق بالرقابة والمساءلة والتوقيت المناسب. يسأل تحقق حارس البوابة أمين السجل، ويسمي ميثاق التبني ذلك الأمين والمكتب المقصود. يشير القسم 7 من المجموعة الفرعية 10-B إلى حفظ السجل وسلطة فتحه. توثق وثيقة التبني فعل التبني وهي وثيقة مختلفة.
+
+الميثاق ليس الوثيقة التي تتبنى بها هيئة الدستور، ولا السجل الجاري لانتقال التبني، ولا ميثاق النظام أو المؤسسة أو الميثاق الدستوري.
 
 </details>
 
@@ -28,44 +24,39 @@
 
 *بعبارة بسيطة: **ميثاق التبنّي** بيان منشور يوضح كيف يدير المتبنّي المستقر الجوانب التي يحتاج المتبنّون الآخرون إلى التعامل معه بشأنها: من يبت في أسئلة المنتدى، ومن يحفظ سجلات الأهلية وأي مكتب يُسأل، ومقدار الثقة التي يمنحها لكل متبنٍّ آخر. ليس هو فعل التبنّي (فتلك وثيقة التبنّي)، ولا مرحلة الانتقال من التشغيل الموروث (فذلك سجل انتقال التبنّي). ويبدأ بعد انتهاء انتقال التبنّي.*
 
-- **ماهيته**
+- **ما هو**
   - **داخل النطاق:**
-    - **يشمل:** الوثيقة المنشورة لمتبنٍّ انتهى انتقال تبنّيه واجتاز البوابة النهائية. وتبين:
-      - إسناد سلطة المنتدى: أي منتدى يبت في أسئلة المتبنّي عن الثقة التي يمنحها للمتبنّين الآخرين، والمسار الذي تصل عبره المشورة التقنية بشأن الخصوصية والأمن إلى ذلك المنتدى؛
-      - [أمين السجل](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) لدى المتبنّي لسجلات الأهلية، وجهة الاتصال على مستوى المكتب التي يُرسل إليها تحقق حارس البوابة؛
-      - مستوى الثقة الذي يمنحه المتبنّي لكل متبنٍّ آخر لأغراض المشاركة بين المتبنّين، مع الأسباب والمشورة التقنية التي يستند إليها كل مستوى، وأسباب أي مخالفة لتلك المشورة؛
-      - المعايير التي اتفق عليها المتبنّي مع المتبنّين الآخرين؛ و
-      - [مؤشرًا إلى الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) لكل [خريطة أدوار للميثاق](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) تنطبق على أنظمة المتبنّي ومؤسساته.
+    - **يشمل:** الوثيقة المنشورة لمتبنٍ انتهى انتقاله واجتاز بوابته النهائية، وتبين ما يلي.
+      - **هوية المتبني وما يديره**
+        - إشارة إلى وثيقة التبني التي تبين من تبنى وما يشمله التبني؛ وقائمة كل هيئة مستقلة يقتضيها [الفصل السابع §7 الهيئات التي ينشئها الدستور](../../../../core_07.000_independent_bodies.md#7-the-bodies-this-constitution-creates) بما فيها عائلات المنتديات، مع بيان أنها خاصة بالمتبني أو مشتركة مع متبنين مسمين أو مستخدمة من متبن آخر، ومؤشر إلى كل اتفاق مشاركة منشور وكل مجمع اختيار مشترك. ([مؤشر الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer))
+        - [مؤشر الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s91-charter-pointer) لكل [خرائط أدوار الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) ينطبق على أنظمة المتبني ومؤسساته.
+      - **الجهات التي تتخذ القرار وسبل الاتصال**
+        - [تخصيص سلطة المنتدى](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) يحدد أي منتدياته يبت وينصح ويراجع الثقة الممنوحة للآخرين؛ و[أمين السجل](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) لسجلات الأهلية وجهة الاتصال المكتبية لتلقي [تحقق حارس البوابة](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check)؛ والأمين الاحتياطي وفق [أمين السجل الاحتياطي](../../../../subcore_10.020_standing_assessment.md#94-backup-record-custodian)؛ والمكتب الذي يتلقى حزم قرارات الآخرين للاعتراف بها.
+        - جهة الاتصال بين المتبنين لدى [المكتب القنصلي ومكتب المعاهدات العام](../../../../subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office) ومؤشر إلى سجله العلني للمعاهدات والالتزامات الخارجية.
+      - **الشروط مع المتبنين الآخرين**
+        - [مستوى الثقة](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust) لكل متبن آخر مع الأسباب والمشورة التقنية التي يستند إليها؛ وكل [المعيار بين المتبنين](../../../../definitions/inter_adopter_relations.md#defc-s113-inter-adopter-standard) اتفق عليه الطرفان؛ وقواعد قبول أطراف إضافية إن وجدت.
+      - ينشر الميثاق بوصفه [إفصاح خط الأساس للرقابة العامة](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure)، فيسمي المكاتب والأدوار دون عنوان شخص واع بعينه أو هاتفه أو بيانات اتصاله المحمية بموجب [الخصوصية (المعلوماتية)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
+    - **القاعدة:** انشر وثيقة ما بعد الانتقال بعد اجتياز البوابة النهائية. وثيقة التبني وحدها لا تثبت اكتمال الانتقال.
+  - **خارج النطاق:** وثيقة التبني؛ و[سجل انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) الذي يحكم الانتقال ويغلق ويؤرشف عند تسلم الميثاق؛ و[ميثاق نظام](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter) أو [ميثاق مؤسسة](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) أو [ميثاق دستوري](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter)؛ ومعنى المدخلات الذي تحدده [العلاقات بين المتبنين](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+  - **يعتمد على:** [إفصاح خط الأساس للرقابة العامة](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) هو الحد الأدنى المنشور علنًا لفهم ما يؤثر في الكائنات والإشراف عليه والطعن فيه. يمكن للجميع قراءة الميثاق دون طلب، ومحتواه [النوع O](../../../../subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) مفتوح افتراضيًا وفق المجموعة الفرعية 4-C §5.
+  - يحدد هذا المدخل معنى الفصل الثالث فقط. يجب أن يقرر فصل تشغيلي واجب النشر والمحتوى الأدنى ومستويات الثقة المسموحة. لا ينشئ المدخل الواجب.
 
-      يُنشر ميثاق التبنّي بوصفه [إفصاح خط الأساس للرقابة العامة](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure). ويسمّي المكاتب والأدوار، ولا يورد عنوان كائن واعٍ بعينه أو رقم هاتفه أو بيانات اتصاله الأخرى، التي تظل محمية بموجب [الخصوصية (المعلوماتية)](../../../../definitions/privacy_and_information.md#defc22-privacy-informational).
-    - **القاعدة:** انشر وثيقة المتبنّي لما بعد الانتقال بعد اجتياز البوابة النهائية.
-    - **ليس دفاعًا:** لا تثبت وثيقة التبنّي وحدها اكتمال الانتقال.
-  - **خارج النطاق:**
-    - وثيقة التبنّي التي تتبنّى بها هيئة هذا الدستور؛
-    - [سجل انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i3-adoption-transition-record)، الذي ينظم الانتقال ويُغلق ويؤرشف عندما يحل ميثاق التبنّي محله؛
-    - [ميثاق نظام](../../../../definitions/systems_institutions_charters.md#defc-s911-system-charter) أو [ميثاق مؤسسة](../../../../definitions/systems_institutions_charters.md#defc-s96-institutional-charter) أو [ميثاق دستوري](../../../../definitions/systems_institutions_charters.md#defc-s94-constitutional-charter)؛ أو
-    - توسيع ما يجوز الإفصاح عنه بما يتجاوز حدود [الفصل الثالث عشر §3.1 منع تجميع آثار المسارات المقيّدة](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects). يحدد مستوى الثقة الذي يمنحه المتبنّي من يحق له السؤال ونوع الإجابة. ولا يحدد مطلقًا مقدار ما يُكشف من سجل أهلية.
-  - **يعتمد على:** [إفصاح خط الأساس للرقابة العامة](../../../../definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
-  - يورد هذا المدخل معنى الفصل الثالث وحده. ويجب أن يحدد فصل تشغيلي واجب نشر ميثاق التبنّي ومحتواه الأدنى ومستويات الثقة التي يجوز للمتبنّي منحها. ولا ينشئ هذا المدخل ذلك الواجب.
 <a id="adoption-charter-a"></a>
-- **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس الاستمرارية](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *هل تستطيع الكائنات الواعية والأنظمة الصمود — بيئيًا وبموثوقية وعبر حالات الإخفاق؟*
 
-    **التقييم الأساسي:** قيّم ما إذا كان:
-    1. ميثاق التبنّي منشورًا ويمكن العثور عليه بوصفه إفصاح خط الأساس للرقابة العامة بعد اجتياز المتبنّي بوابته النهائية، ولا يسمّي إلا المكاتب والأدوار؛
-    2. إسناد سلطة المنتدى يسمّي منتدى منفصلًا عن مقعد أمين السجلات التي يبت فيها ذلك المنتدى، ويسمّي مسار المشورة التقنية؛
-    3. يصل تحقق حارس البوابة المرسل إلى المكتب المسمّى إلى أمين سجل عامل ويتلقى جوابًا ضمن مهلة الرد على التحقق في [الفصل الثالث عشر §3.1 منع تجميع آثار المسارات المقيّدة](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)، بحيث يكون [أمين السجل](../../../../definitions/governance_architecture.md#defa-s36-record-custodian) المسمّى على الورق قابلًا للوصول عمليًا أيضًا؛
-    4. نُشر كل مستوى ثقة ممنوح مع أسبابه والمشورة التقنية التي يستند إليها، وأُرفقت أسباب مكتوبة بأي خروج عن تلك المشورة؛ و
-    5. تتطابق المدخلات مع [خرائط أدوار الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) المنطبقة، وتؤكد المدخلات المؤقتة التي أدرجها المتبنّي في سجل انتقال التبنّي أو تحل محلها.
+- **القياس والتقييم**
+  - **المقياس الرئيسي:** [عائلة قياس الاستمرارية](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family).
+
+    **التقييم الرئيسي:** هل تستطيع الكائنات والأنظمة الاستمرار بيئيًا وبموثوقية وعبر حالات الفشل؟
+    1. تحقق مما إذا كان الميثاق عامًا وسهل العثور عليه منذ اجتياز البوابة النهائية ويسمي المكاتب والأدوار فقط.
+    2. تحقق من اكتمال المدخلات ومطابقة قائمة المؤسسات للهيئات العاملة واتفاقات المشاركة المنشورة، واستيفاء كل مدخل لتقييمه في [العلاقات بين المتبنين](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+    3. تحقق من قدرة الآخرين على الوصول إلى المكتب والحصول على إجابات وتطبيق الثقة كما نشرت، وفق تقييمات [العلاقات بين المتبنين](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations).
+    4. طابق المدخلات مع [خرائط أدوار الميثاق](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map) وأكد أو استبدل كل مدخل مؤقت في سجل انتقال التبني.
+
 <a id="adoption-charter-c"></a>
+
 - **ما يجب أن يتحقق**
-  - **الإخفاق الأساسي:**
-    - تقديم ميثاق التبنّي دليلًا على التبنّي أو الاعتماد أو اكتمال انتقال التبنّي؛ أو
-    - نشر بيانات اتصال كائن واعٍ مسمّى بدلًا من بيانات مكتب أو دور.
-  - **الإخفاق الثانوي:**
-    - عدم نشر ميثاق التبنّي أو تعذر العثور عليه أو تعطله أو تقادمه لعدم تأكيده ضمن فترة مراجعة ميثاق التبنّي المحددة في [الفصل الحادي والعشرين §12.4 سجل انتقال التبنّي وميثاق التبنّي](../../../../../../../core_20.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)؛
-    - عدم رد أمين السجل أو جهة الاتصال المسمّاة ضمن مهلة الرد على التحقق؛
-    - تعارض المدخلات مع خريطة أدوار الميثاق؛
-    - غياب الأسباب المنشورة عن مستوى الثقة الممنوح؛ أو
-    - غياب الأسباب المكتوبة للخروج عن المشورة التقنية.
-  - **الإخفاق الثالث:** استخدام مستوى الثقة الممنوح لرفض تحقق قانوني لحارس البوابة، أو لتوسيع الإفصاح بما يتجاوز [الفصل الثالث عشر §3.1 منع تجميع آثار المسارات المقيّدة](../../../../../../../core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects).
+  - **الإخفاق الرئيسي:** تقديم الميثاق دليلًا على التبني أو الاعتماد أو اكتمال الانتقال؛ أو نشر بيانات اتصال شخص بعينه.
+  - **الإخفاق الثانوي:** عدم نشر الميثاق أو تعذر العثور عليه أو تعطله أو تقادمه بعد مهلة المراجعة في [الفصل الحادي والعشرون §12.4](../../../../core_21.000_amendment_ratification.md#124-adoption-transition-record-and-adoption-charter)؛ تعذر الوصول إلى مكتب أو الحصول على رد في الوقت المناسب؛ غياب هيئة مطلوبة أو وصفها بالمشتركة أو المستعارة دون اتفاق منشور؛ فقد مدخل أو تعارضه مع خريطة الأدوار.
+  - تحدد [العلاقات بين المتبنين](../../../../definitions/inter_adopter_relations.md#defc-s11-inter-adopter-relations) إخفاقات المدخلات نفسها، مثل الثقة دون أسباب منشورة أو رفض تحقق حارس البوابة أو الإفراط في إجابته.
+
+---

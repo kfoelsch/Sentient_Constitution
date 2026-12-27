@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2795:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2795_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2795_ARCHIVED_2026-12-27.md) (base commit `df73aab8c9`). Entries retain their original wording.
-
-**Two thousand seven hundred and ninety-sixth move (Let project pace follow the cycle gauge, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §6.1 adds the pace of started projects as a second lever beside new starts: faster when the gauge is low and slower when it is high, only where viable, under terms set in the contract, and never stopped. Aligned Subcores 7-P §5.2 and 7-Q §5.2, which had limited the throttle to new starts. Committed.
+**Historical moves 2626–2796:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2796_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2796_ARCHIVED_2026-12-27.md) (base commit `f1e726865c`). Entries retain their original wording.
 
 **Two thousand seven hundred and ninety-seventh move (Draft Subcore 4-E creative works and commercial grants, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5.3, 5.4, 8.4, 8.6 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and forty-fourth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I2, Def.C-I3, Def.O-I2 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Two thousand eight hundred and forty-fifth move (Tier 3 chapter_cite_name batch 3: clear final 51 unsigned entries across 39 files — 190 → 139, plus 20 REF-DENSITY-01 and 9 STRUCTURE-DENSITY-01, custodian, asked in session, 2026-12-27, citation and layout only).** Added canonical chapter titles to bare `Chapter <Name>` cites across all remaining 39 unsigned files (excluding the 22 literal `Chapter Two basis:` Trace metadata lines expected by `cjs-operational-cluster-audit` across `cjs_03.110`–`03.135`), shrinking `tools/architecture/baselines/chapter_cite_name.json` (190 → 139, leaving only those 22 CJS Trace metadata lines and 117 entries in signed-off files). Also resolved 20 `REF-DENSITY-01` packed-citation sentences (437 → 417) and 9 `STRUCTURE-DENSITY-01` items (1552 → 1543) with zero new baseline entries added, and refreshed AI corpus indexes. No duty, scope, or signed-off file changed. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
+
+**Two thousand eight hundred and forty-sixth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I1, Def.P-S2.1, Def.P-S2.2, Def.O1.7 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)
