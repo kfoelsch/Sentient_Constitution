@@ -5903,28 +5903,12 @@
       "snippet": "ungrouped | 4.1 Fields Every Standing Record Must Carry | - **What and who:**"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::03145932def3",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - **Answer:** It accepts custody, or refers the Standing Record, within the **intake target** of the"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::0daeb90fe261",
-      "snippet": "overlong | 6.3 Collective and Actor-Specific Records | - **Honest error:** A mistake made without knowledge, intent, recklessness, or negligence is an hone"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::12dcfe245a95",
       "snippet": "overlong | 7.8 Fallback When No System Charter or Institutional Charter Reaches the Standing Record | - **Stewards:** A steward who is asked to fill a seat that"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::1d5de0578d1a",
       "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - the Backup Record Custodian ([§9.4 Backup Record Custodian](#94-backup-record-custodian)), named b"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::1d899acf5abb",
-      "snippet": "overlong | 6.3 Collective and Actor-Specific Records | - **Inside an institution or system:** The analysis must say whether the conditions the institution "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::27499f2873e5",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - **Answer:** It accepts custody, or refers the Standing Record, within the **intake target** of the"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::36f9c95b5312",
@@ -5935,28 +5919,8 @@
       "snippet": "ungrouped | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architect"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::51fee65d6043",
-      "snippet": "ungrouped | 9.1 Institutional and Local Registrars | - It does not grant or withhold permission to form or operate."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::56c33e3980fd",
-      "snippet": "overlong | 9.3 Backup Record Authority | - It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::5bab2419f57e",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - On the day notice of the gap reaches a forum, a registrar, or the Backup Record Authority, any ope"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::65f901ed85fc",
-      "snippet": "overlong | 8.3 Challenge Received on the Standing Record | - **No contest seat named:** If no contest seat (the office that hears challenges) has been named, t"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::6debc4860c2b",
       "snippet": "overlong | 8.1 Recorder Statements Are Inputs | - **Statements explaining an omission:** Where the statement explains *why* the Standing Record was "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::740cdc9d8cff",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - Anyone may log a gap, without standing, by notice to a forum, a registrar, or the Backup Record Au"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::740d44a8d354",
@@ -5971,14 +5935,6 @@
       "snippet": "overlong | 7.10 Who May Hold a Standing-Record Seat | - **Outside the line:** It sits outside the [Material Control Line](definitions/governance_architect"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::7e57efd68336",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - **Answer:** It authorizes, refuses, or refers the Standing Record within the **intake target** of "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::85bc15c78586",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - It does not verify or authorize a Standing Record, and it does not hear a contest of a Standing Re"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::928ab257a1b5",
       "snippet": "overlong-prose | 7.5 Two Kinds of Standing Record by Subject | The conflicts of interest differ with the subject, so the custody rules differ. A Standing Record"
     },
@@ -5987,68 +5943,20 @@
       "snippet": "overlong | 8.5 Physical Backup and Certified Copies | - **How fast:** A copy request is not a System or Institution step and states no window of its own, "
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::9ee1513f786c",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - **Outside the line:** The Chartered Party cannot choose, appoint, or fund it through a channel the"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::b04de1ab578c",
       "snippet": "overlong | 7.4 No Self-Custody | - **Stewards inside the subject:** A steward who is part of the Standing Record's subject (that is, "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::b93161cff738",
-      "snippet": "overlong | 9.3 Backup Record Authority | - **A gap in the System Charter or Institutional Charter:** From the day the gap is logged, for oper"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::bee2e741b61a",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - It logs the request and routes it the day it arrives."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::bfbbcad3d3a7",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - It does not verify or authorize a Standing Record, and it does not hear a contest of a Standing Re"
     },
     {
       "key": "subcore_10.020_standing_assessment.md::c560f7d2e2ec",
       "snippet": "overlong | 7.2 Named Record-Opening Authority | - **No authority named:** Where a System Charter or Institutional Charter reaches the Standing Recor"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::cbdc3d5ddb10",
-      "snippet": "overlong | 9.4 Backup Record Custodian | - **Silence:** If it has not answered by then, the Standing Record goes to a forum under [Subcore 10"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::cd2702fa8211",
-      "snippet": "ungrouped | 9.1 Institutional and Local Registrars | - It receives a System Charter or Institutional Charter with its Charter Role Map and formation chec"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::d0e412113891",
-      "snippet": "ungrouped | 9.2 Integrity Registrar | - It receives the result with the audited party, the period and scope covered, the method, the date,"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::d958b5f0e620",
-      "snippet": "overlong-prose | 9.4 Backup Record Custodian | **Where it sits:** The **Institutional** forum family, or the local forum where the Chartered Party "
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::ddf106845270",
       "snippet": "overlong | 7.10 Who May Hold a Standing-Record Seat | - **Checked before it acts:** Except for the Backup Record Authority and the Backup Record Custodian"
     },
     {
-      "key": "subcore_10.020_standing_assessment.md::e02d610ae55b",
-      "snippet": "ungrouped | 9.4 Backup Record Custodian | - It logs the request and routes it the day it arrives."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::e240b2245bc0",
-      "snippet": "ungrouped | 9.3 Backup Record Authority | - It does not enter or hold the Standing Record (that belongs to the record custodian, or the Backup"
-    },
-    {
       "key": "subcore_10.020_standing_assessment.md::ef057b575efe",
       "snippet": "overlong | 7.3 Record Custodian | - **If the Backup Record Custodian cannot act:** The supervising forum under **section 4.7** holds t"
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::f6d18cf25343",
-      "snippet": "overlong | 9.3 Backup Record Authority | - **Answer:** It authorizes, refuses, or refers the Standing Record within the **intake target** of "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::f88751cb8ba4",
-      "snippet": "ungrouped | 9.2 Integrity Registrar | - **A receipt is not an endorsement:** The registrar's check is administrative. A forum is not bound"
     },
     {
       "key": "subcore_10.040_standing_measurement.md::c5484c0afaef",
