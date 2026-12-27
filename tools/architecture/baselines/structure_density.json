@@ -1059,10 +1059,6 @@
       "snippet": "ungrouped | Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization | - administrative convenience;"
     },
     {
-      "key": "core_04.060_rights_part_g.md::6fd9107dc568",
-      "snippet": "overlong | Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement | - **Attainment is measured, not asserted:** Attainment and readiness mu"
-    },
-    {
       "key": "core_04.060_rights_part_g.md::76e8d2e66c5f",
       "snippet": "ungrouped | Article XXXII-B: Periodic Revalidation and Transparent Change | - **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)"
     },
@@ -5461,26 +5457,6 @@
     {
       "key": "subcore_04.050_data_types_creative_works_and_grants.md::8cd21db806ac",
       "snippet": "overlong | 8.1 What Can Be Granted | - **Type H**, **Type I**, **Type K**, **Type N**, and **Type S** data — non-personal system history,"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::02ca1cb8b22d",
-      "snippet": "ungrouped | 11.9 Publication | - **Live ledger:** the ledger is published continuously and updated as new measurements and verifica"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::0ef78a632959",
-      "snippet": "inline-list | 11.9 Publication | - **Major progress report:** at least every three months, and at every phase gate, the institution p"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::12419c563b6c",
-      "snippet": "inline-list | 11.9 Publication | - **Content of the live ledger:** a plain-language dashboard showing, for each domain, the starting "
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::7ff01c65caad",
-      "snippet": "ungrouped | 11.6 Verification (Scaled to Material Stake) | - **Lower stake:** self-reported with an audit trail and periodic independent spot-checks."
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::eaa57a4a3646",
-      "snippet": "ungrouped | 11.8 Status and Consequences | - **On track:** at or ahead of the current milestone."
     },
     {
       "key": "subcore_06.010_constitutional_lanes.md::111eebd40f3f",

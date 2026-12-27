@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2677
+# Archived doc_architecture move history: moves 2626–2678
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -99,3 +99,8 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and seventy-sixth move (Subcore 4-G owner statement moved to the opening, custodian, asked in session, 2026-12-27, layout only).** The sentence "Subcore 4-G is the constitutional owner of the five-push operational architecture for an Adoption Transition", with the list it introduces, sat inside §1 of `subcore_04.070_adoption_transition_architecture.md`, after the plain-terms gloss. It now stands after the opening widgets and before §1, where OWNER-OPENING-01 places it. No wording changed. The file's entry was removed from the `owner_parity` baseline. Committed.
 
 **Two thousand six hundred and seventy-seventh move (Continue Subcore 18-A and 18-B translation drafts, custodian, asked in session, 2026-12-26).** Drafted Subcore 18-A §3.1 and Subcore 18-B §§3.1 and 3.4 in all 19 languages. Updated the translation coverage trackers. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and seventy-eighth move (Owner statements moved to the opening everywhere, and misplacement can no longer be grandfathered, custodian, asked in session, 2026-12-26, layout and audit rule).** Every owner statement that sat inside section 1 now stands before it. This covers twenty-three subcores (4-F, 8-C, 8-E, 9-A, 9-C, 9-E, 10-A, 10-C, 10-E, 11-A, 12-A, 13-A, 15-A, 15-B, 17-A, 19-A to 19-G, and 20-A) and the seven `definitions/apex_*.md` files (Subcores 3-D to 3-J).
+  - **Text kept:** sentences that followed the owner claim, such as how a file relates to its sibling, stay in section 1.
+  - **Small wording changes:** the apex claims name their Subcore instead of "It"; Subcore 10-C says "these tables" for "them"; Subcore 13-A has its two domains in bold; Subcore 17-A, whose Purpose paragraph was the owner claim, has a new one-sentence Purpose drawn from its own Role and section 2 text; bare chapter and subcore cites in the moved text gained their titles; Subcore 8-E says "system class" for "class"; and the pointers in Subcores 19-B and 19-E are now lists. No duty, authority, or scope changed.
+  - **Audit:** `make owner-line-audit` had found the subcores, but the `owner_parity` baseline listed them as accepted backlog, and the apex files were not checked for placement. The baseline may now hold only a subcore with no owner line yet and the "this chapter" self-reference; a misplaced or malformed claim always fails, and OWNER-OPENING-03 checks placement in the apex files. The baseline went from 46 entries to 19. Committed.

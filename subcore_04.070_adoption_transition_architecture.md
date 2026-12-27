@@ -68,8 +68,9 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
   - [§8 Push 5: Align New Institutions and Systems from Day One](#8-push-5-align-new-institutions-and-systems-from-day-one): keeping new institutions and systems aligned from the start;
 - **What keeps the pushes honest:**
   - [§9 Cross-Cutting Capability, Workforce, and Civic Readiness](#9-cross-cutting-capability-workforce-and-civic-readiness): the training, literacy, and practical-usability floor required before delivery duties are declared enforceable;
-  - [§10 Verified Gates, Off-Ramps, and Steady-State Handoff](#10-verified-gates-off-ramps-and-steady-state-handoff): how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter); and
-  - [§11 Rights-Floor Attainment Ledger](#11-rights-floor-attainment-ledger): the rules every attainment ledger follows, including what it measures, how it is verified, when a domain fails, and how it is published.
+  - [§10 Verified Gates, Off-Ramps, and Steady-State Handoff](#10-verified-gates-off-ramps-and-steady-state-handoff): how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter);
+  - [§11 Rights-Floor Attainment Ledger](#11-rights-floor-attainment-ledger): the rules every attainment ledger follows, including what it measures, how it is verified, when a domain fails, and how it is published; and
+  - [§12 Enforcement Readiness and Interim Protection](#12-enforcement-readiness-and-interim-protection): how a Rights Floor is declared enforceable, and what protects sentients until it is.
 
 <a id="2-why-an-adoption-transition-runs-as-five-parallel-pushes"></a>
 ### 2. Why an Adoption Transition Runs as Five Parallel Pushes
@@ -506,7 +507,7 @@ The Adoption Transition closes only at the final verified gate, when:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
-- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record), [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record), and [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
+- Read with: [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) and [Adoption Transition Gate Criteria](definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria).
 
 </details>
 
@@ -570,13 +571,98 @@ Results are judged by limits set beforehand and published without exposing anyon
   - **Published numbers:** Publish totals, never information about one sentient. Where a group is so small that someone could work out who is in it, combine it with another group or leave the number out. Published totals are **Type O** ([Subcore 4-C §5 Type O: Open Public Oversight Baseline Disclosure Data](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)). A number that could still identify a sentient stays **Type I** ([Subcore 4-A §4.6.3 What the rule reaches](subcore_04.010_data_types.md#463-what-the-rule-reaches)).
   - **Information about one sentient:** Information about a gap-affected sentient is **Type I** ([Subcore 4-D §5 Type I: Personal Data](subcore_04.040_data_types_restricted_and_non_accessible.md#5-type-i-personal-data)). Collect only what is needed, use it only for the purpose it was collected for, and keep it no longer than needed.
 
-<a id="113-enforcement-readiness-declarations"></a>
-#### 11.3 Enforcement-Readiness Declarations
+<a id="113-verification-scaled-to-material-stake"></a>
+#### 11.3 Verification (Scaled to Material Stake)
+
+Verification scales to the material stake.
+
+- **Verification by level of stake:**
+  - **Lower stake:** self-reported with an audit trail and periodic independent spot-checks.
+  - **Material stake:** independent sampling or measurement by a party outside the owner's reporting line, applying **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) conflict-disclosure rules.
+  - **High stake** — survival, dignity, core challenge, review, and appeal, irreversible harm, or high-impact class: independent measurement, with affected sentients consulted on method and findings.
+- **Checks for every stake:**
+  - **Lived-experience cross-check:** Each cycle, compare ledger figures with contest, complaint, protected-reporting, and forum-intake data. Unexplained divergence is itself a finding and is handled under the **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) verification-health precondition.
+  - **Separation:** The ledger owner is not the independent verifying authority.
+
+<a id="114-indicators-that-verification-is-unreliable"></a>
+#### 11.4 Indicators That Verification Is Unreliable
+
+These indicators apply to the **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) verification-health precondition:
+
+- System Certification Records that routinely certify systems later found to materially defeat Rights Floors;
+- standing measurement that routinely diverges from verified material reality;
+- ledger data that cannot be independently verified, or that routinely diverge from contests, complaints, and affected-sentient reports; and
+- contest and review pathways that cannot correct those gaps within materiality-scaled time.
+
+While any indicator persists, repair of the verification and measurement machinery takes priority over replanning, and resetting or continuing on a revised baseline is non-compliant.
+
+<a id="115-status-and-consequences"></a>
+#### 11.5 Status and Consequences
+
+Each domain holds one of the statuses below, with the consequences stated.
+
+- **Moving toward the target:**
+  - **On track:** at or ahead of the current milestone.
+  - **At risk:** behind the milestone but within the stated tolerance. A recovery plan is published.
+- **Behind, declining, or unmeasured:**
+  - **Failed:** a milestone missed without **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization, an avoidable or unrecovered regression, or a domain unmeasured past its window. This is an Adoption Transition milestone failure that opens the ordinary path under [Subcore 10-B Standing Records — Question 1: What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). No phase advancement that depends on the domain may proceed, and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) failure handling applies.
+  - **Unmeasured:** treated as unattained and as a measurement priority until measured.
+  - **Regression:** any recorded decline needs a published cause analysis and recovery plan by the next major progress report. It becomes **failed** if it was caused by the adopter's avoidable acts or is not recovered by the following report.
+
+<a id="116-publication"></a>
+#### 11.6 Publication
+
+The ledger is published in the following forms.
+
+- **What is published:**
+  - **Live ledger:** the ledger is published continuously and updated as new measurements and verifications arrive, not held for a reporting date. Every figure shows its "as of" date and verification level. A regression or failed status appears in the live ledger as soon as it is recorded.
+  - **Content of the live ledger:**
+    - a plain-language dashboard showing, for each domain, the starting measure, current measure, target, next milestone, status, and trend;
+    - method notes and verification level;
+    - the list of open gaps with their final attainment dates, and negative results; and
+    - the interim-authority shrinkage summary.
+  - **Major progress report:** at least every three months, and at every phase gate, the institution publishes a report that explains the ledger. It covers:
+    - movement against each milestone, the next quarter's milestones, and gaps closed, opened, or reopened;
+    - regressions and their causes, risks, and recovery plans for at-risk domains;
+    - verification findings and any divergence from lived-experience signals; and
+    - interim-authority shrinkage, sunsets reached, and reauthorizations with their stated reasons.
+- **How it is published:**
+  - **Form:** intelligible without specialist training, with a machine-readable export so third parties can check the figures.
+  - **Limits:** narrow security, safety, and privacy limits only, with the reason for any withholding stated.
+
+<a id="117-use-in-gates-reauthorization-and-re-baselining"></a>
+#### 11.7 Use in Gates, Reauthorization, and Re-Baselining
+
+The ledger feeds the following processes.
+
+- **Gates:** **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) gate evidence includes the ledger extract and readiness declarations for every domain the next phase depends on.
+- **Reauthorization:** **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) requests attach the current ledger extract and shrinkage data.
+- **Re-baselining:** ledger history carries forward unchanged. A new plan baseline does not reset any starting measure.
+
+<a id="12-enforcement-readiness-and-interim-protection"></a>
+### 12. Enforcement Readiness and Interim Protection
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*), [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), and [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*).
+- Read with: [§11 Rights-Floor Attainment Ledger](#11-rights-floor-attainment-ledger) and [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record).
+
+</details>
+
+<strong><span style="color: #2563eb;">Implementation:</span></strong> [Adoption Transition Governance and Institutional Evolution](corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution).
+
+*In plain terms: a right can be enforced only when there are forums, trained staff, and working habits to enforce it. This section sets how an adopter shows that it is ready, and what protects sentients until then. Complaints are still taken and kept, and sentients still affected by a gap get help in the meantime. Adopters may add to these rules; they cannot loosen them.*
+
+The rules below cover the time before and at the point a Rights Floor is declared enforceable for an enforceability scope. Implementation text may add to these rules but not narrow them.
+
+<a id="121-enforcement-readiness-declarations"></a>
+#### 12.1 Enforcement-Readiness Declarations
 
 These rules govern how an enforceability scope is declared enforceable.
 
-<a id="1131-declaring-and-timing"></a>
-##### 11.3.1 Declaring and Timing
+<a id="1211-declaring-and-timing"></a>
+##### 12.1.1 Declaring and Timing
 
 A floor is declared enforceable on set criteria, by an independent party, and on time:
 
@@ -593,8 +679,8 @@ A floor is declared enforceable on set criteria, by an independent party, and on
   - **The plan's own bound:** The plan states the bound for each enforceability scope. It may be shorter than the bound above, not longer.
   - **Withholding past the bound:** Withholding the declaration beyond the bound is self-created delay for **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) purposes.
 
-<a id="1132-contest-staging-and-evidence"></a>
-##### 11.3.2 Contest, Staging, and Evidence
+<a id="1212-contest-staging-and-evidence"></a>
+##### 12.1.2 Contest, Staging, and Evidence
 
 A declaration can be contested, is made in stages, and rests on evidence:
 
@@ -617,13 +703,13 @@ A declaration can be contested, is made in stages, and rests on evidence:
     - operator-practice audits.
 - **No narrowing:** A declaration is not withdrawn. If capacity is later lost, the ledger records the loss and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) institutional-failure handling applies.
 
-<a id="114-interim-enforcement-of-restraint-duties"></a>
-#### 11.4 Interim Enforcement of Restraint Duties
+<a id="122-interim-enforcement-of-restraint-duties"></a>
+#### 12.2 Interim Enforcement of Restraint Duties
 
 These rules apply to restraint duties while an enforceability scope's forum is not yet ready.
 
-<a id="1141-interim-channels"></a>
-##### 11.4.1 Interim Channels
+<a id="1221-interim-channels"></a>
+##### 12.2.1 Interim Channels
 
 Until a forum or equivalent is declared ready for an enforceability scope, complaints go through the channels that already exist:
 
@@ -631,8 +717,8 @@ Until a forum or equivalent is declared ready for an enforceability scope, compl
 - **Named in the plan:** The plan names those channels for each enforceability scope. It also names who receives a complaint that a restraint duty was violated.
 - **Safe to complain:** Protected-reporting and no-retaliation protections apply.
 
-<a id="1142-restraint-records"></a>
-##### 11.4.2 Restraint Records
+<a id="1222-restraint-records"></a>
+##### 12.2.2 Restraint Records
 
 Each complaint that a restraint duty was violated has its own [Restraint Record](definitions/adoption_and_transition.md#defc-i45-restraint-record):
 
@@ -645,76 +731,22 @@ Each complaint that a restraint duty was violated has its own [Restraint Record]
 - **Counted in the ledger:** The ledger counts every Restraint Record. The privacy rule in [§11.2.3 How Results Are Judged and Published](#1123-how-results-are-judged-and-published) applies to those counts and to information about any sentient.
 - **Not a violation finding:** A Restraint Record shows what was alleged and what was done. By itself it does not prove a violation, and it is not a [Standing Record](definitions/standing.md#defa312-standing-record).
 
-<a id="1143-until-the-forum-is-ready"></a>
-##### 11.4.3 Until the Forum Is Ready
+<a id="1223-until-the-forum-is-ready"></a>
+##### 12.2.3 Until the Forum Is Ready
 
 A complaint never lapses for lack of a forum:
 
 - **Held, not closed:** A Restraint Record is not closed because the forum is not yet ready. A complaint the existing channels cannot decide is held.
 - **Then referred:** As soon as the enforceability scope's forum is ready, the held complaint and its Restraint Record go to that forum under [Chapter Fifteen §5.1 Intakes](core_15.000_forum.md#51-intakes).
 
-<a id="115-interim-safeguards-for-gap-affected-sentients"></a>
-#### 11.5 Interim Safeguards for Gap-Affected Sentients
+<a id="123-interim-safeguards-for-gap-affected-sentients"></a>
+#### 12.3 Interim Safeguards for Gap-Affected Sentients
 
 These safeguards apply to gap-affected sentients meanwhile.
 
 - Examples scaled to stake: individual accommodation, priority handling, escalation to independent review, or a documented workaround.
 - Each case may be recorded as gap-affected, and the ledger counts cases recorded and safeguards delivered.
 - These are resourced commitments until the floor is declared enforceable for the enforceability scope. They are not a substitute for the target.
-
-<a id="116-verification-scaled-to-material-stake"></a>
-#### 11.6 Verification (Scaled to Material Stake)
-
-Verification scales to the material stake.
-
-- **Lower stake:** self-reported with an audit trail and periodic independent spot-checks.
-- **Material stake:** independent sampling or measurement by a party outside the owner's reporting line, applying **CI-6.210** (*Conflict integrity, anti-capture, and anti-corruption*) conflict-disclosure rules.
-- **High stake** — survival, dignity, core challenge, review, and appeal, irreversible harm, or high-impact class: independent measurement, with affected sentients consulted on method and findings.
-- **Lived-experience cross-check:** Each cycle, compare ledger figures with contest, complaint, protected-reporting, and forum-intake data. Unexplained divergence is itself a finding and is handled under the **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) verification-health precondition.
-- **Separation:** The ledger owner is not the independent verifying authority.
-
-<a id="117-indicators-that-verification-is-unreliable"></a>
-#### 11.7 Indicators That Verification Is Unreliable
-
-These indicators apply to the **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) verification-health precondition:
-
-- System Certification Records that routinely certify systems later found to materially defeat Rights Floors;
-- standing measurement that routinely diverges from verified material reality;
-- ledger data that cannot be independently verified, or that routinely diverge from contests, complaints, and affected-sentient reports; and
-- contest and review pathways that cannot correct those gaps within materiality-scaled time.
-
-While any indicator persists, repair of the verification and measurement machinery takes priority over replanning, and resetting or continuing on a revised baseline is non-compliant.
-
-<a id="118-status-and-consequences"></a>
-#### 11.8 Status and Consequences
-
-Each domain holds one of the statuses below, with the consequences stated.
-
-- **On track:** at or ahead of the current milestone.
-- **At risk:** behind the milestone but within the stated tolerance. A recovery plan is published.
-- **Failed:** a milestone missed without **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) reauthorization, an avoidable or unrecovered regression, or a domain unmeasured past its window. This is an Adoption Transition milestone failure that opens the ordinary path under [Subcore 10-B Standing Records — Question 1: What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened). No phase advancement that depends on the domain may proceed, and **Article XXXIII-F** (*Failure Off-Ramps, Re-Baselining, and Traceability*) failure handling applies.
-- **Unmeasured:** treated as unattained and as a measurement priority until measured.
-- **Regression:** any recorded decline needs a published cause analysis and recovery plan by the next major progress report. It becomes **failed** if it was caused by the adopter's avoidable acts or is not recovered by the following report.
-
-<a id="119-publication"></a>
-#### 11.9 Publication
-
-The ledger is published in the following forms.
-
-- **Live ledger:** the ledger is published continuously and updated as new measurements and verifications arrive, not held for a reporting date. Every figure shows its "as of" date and verification level. A regression or failed status appears in the live ledger as soon as it is recorded.
-- **Major progress report:** at least every three months, and at every phase gate, the institution publishes a report that explains the ledger. It covers movement against each milestone; gaps closed, opened, or reopened; regressions and their causes; verification findings and any divergence from lived-experience signals; interim-authority shrinkage, sunsets reached, and reauthorizations with their stated reasons; risks, recovery plans for at-risk domains, and the next quarter's milestones.
-- **Content of the live ledger:** a plain-language dashboard showing, for each domain, the starting measure, current measure, target, next milestone, status, and trend; method notes and verification level; the list of open gaps with their final attainment dates; the interim-authority shrinkage summary; and negative results.
-- **Form:** intelligible without specialist training, with a machine-readable export so third parties can check the figures.
-- **Limits:** narrow security, safety, and privacy limits only, with the reason for any withholding stated.
-
-<a id="1110-use-in-gates-reauthorization-and-re-baselining"></a>
-#### 11.10 Use in Gates, Reauthorization, and Re-Baselining
-
-The ledger feeds the following processes.
-
-- **Gates:** **CS-4.350 §3** (*Gate Criteria and Advancement Rules*) gate evidence includes the ledger extract and readiness declarations for every domain the next phase depends on.
-- **Reauthorization:** **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) requests attach the current ledger extract and shrinkage data.
-- **Re-baselining:** ledger history carries forward unchanged. A new plan baseline does not reset any starting measure.
 
 ---
 
