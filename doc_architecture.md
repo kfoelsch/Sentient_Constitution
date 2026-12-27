@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2740:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2740_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2740_ARCHIVED_2026-12-27.md) (base commit `06fcbe99b0`). Entries retain their original wording.
-
-**Two thousand seven hundred and forty-first move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§11, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.4, 11.5, 11.6, 11.7 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
+**Historical moves 2626–2741:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2741_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2741_ARCHIVED_2026-12-27.md) (base commit `5108f82f6d`). Entries retain their original wording.
 
 **Two thousand seven hundred and forty-second move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§12, 12.1, 12.1.1, 12.1.2, 12.2, 12.2.1, 12.2.2, 12.2.3, 12.3, 12.3.1, 12.3.2 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and eighty-ninth move (Draft Subcore 2-A process monitoring and statistical process control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2 in all 19 languages. Compared these sections with the signed baseline at move 2231; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and ninetieth move (Draft Subcore 2-B root cause analysis and corrective action, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 9, 10, 11 in all 19 languages. Compared these sections with the signed baseline at move 1977; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-first move (Draft Subcore 4-B data governance, Type O baseline, and sentient control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)
