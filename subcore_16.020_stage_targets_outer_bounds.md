@@ -154,26 +154,41 @@ For such matters, systems must separately track:
 
 *In plain terms: each forum family tracks over time how long matters take against these clocks and how often its decisions hold up, and a problem in a forum family is heard outside it.*
 
-Each forum family applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+Each forum family applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="51-processes-it-watches"></a>
+#### 5.1 Processes It Watches
+
+Each forum family watches at least these processes:
 
 - **Time against the clocks:** stage times and whole-matter times against the stage targets and outer bounds of §3 (*Stage Targets and Outer Bounds*), by tier;
 - **Decisions that hold:** decisions reversed or sent back on appeal or secondary review;
 - **Backlog and access:** matters waiting, by tier and age, and sentients who could not file or were wrongly turned away; and
 - **Integrity:** missed disclosures and recusals found after a decision.
 
-**Heard outside the family:** where [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) sends a forum family's results to a forum, that forum is outside the family, under Chapter Fifteen §6.3 (*Cross-Forum Anti-Self-Judging Rule*).
+<a id="52-oversight-and-reporting"></a>
+#### 5.2 Oversight and Reporting
 
-**Reporting:** how results are reported stays in **CF-15.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
+External review and reporting follow these rules:
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For forums, questions worth asking include why some kinds of matter take longer or are reversed more often, and which procedures lead to decisions that hold. None of this touches a pending case.
+- **Heard outside the family:** where [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) sends a forum family's results to a forum, that forum is outside the family, under Chapter Fifteen §6.3 (*Cross-Forum Anti-Self-Judging Rule*).
+- **Reporting:** how results are reported stays in **CF-15.445** (*Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility*).
 
-**Security incidents:** each forum family also watches these incidents, counting near misses beside incidents:
+<a id="53-security-incidents"></a>
+#### 5.3 Security Incidents
+
+Each forum family also watches these incidents, counting near misses beside incidents:
 
 - **Case records:** access to sealed or restricted case records outside an assigned task, and case records altered or lost, under §4 (*Restricted-Evidence Timing*);
 - **Draws:** panel draws that were altered, predicted in advance, or not published, under [CF-15.410](corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md#cf-15410-panel-formation-disclosure-recusal-and-lawful-bench-constitution) (*Panel Formation, Disclosure, Recusal, and Lawful Bench Constitution*); and
 - **Panels, parties, and witnesses:** threats to or improper contact with panel members, and exposure of the identity or location of a protected party or witness.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="54-learning-from-patterns"></a>
+#### 5.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For forums, questions worth asking include why some kinds of matter take longer or are reversed more often, and which procedures lead to decisions that hold. None of this touches a pending case.
 
 ---
 

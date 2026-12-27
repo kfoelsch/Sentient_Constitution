@@ -273,20 +273,28 @@ Each responsible body must examine the effects of its practices on participants 
 
 *In plain terms: every body that contacts survivors or holds their information tracks over time how often contact was unsafe or information got out, and fixes the causes.*
 
-Each body with duties under this Subcore applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to the processes that carry them out, at the monitoring class each process earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+Each body with duties under this Subcore applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to the processes that carry them out, at the monitoring class each process earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="121-processes-watched"></a>
+#### 12.1 Processes Watched
+
+Each body watches at least these processes:
 
 - **Exposure:** suspected exposures of protection data and near misses, per contact and per record held, and the time from discovery to containment and to a safe warning under [§9 Response to Suspected Exposure](#9-response-to-suspected-exposure);
 - **Unsafe contact:** messages, notices, and service sent through a channel the sentient had not identified as safe, under [§4 Safe Contact and Communication](#4-safe-contact-and-communication);
 - **Access:** access to protection data outside an assigned task, and permissions not withdrawn when the task ended, under [§7 Access, Disclosure, and Retention](#7-access-disclosure-and-retention); and
 - **Retraumatization:** repeated interviews, forced confrontation, and complaints of avoidable harm caused by procedures, under [§3 Trauma-Informed Treatment and Participation](#3-trauma-informed-treatment-and-participation) and [§11 Training, Evaluation, and Accountability](#11-training-evaluation-and-accountability).
 
-**Rare events and small groups:** where events are rare or data are sparse, examine each event and near miss directly. Results are reported under the confidentiality rules of [§10 Continuing Protection and Safe Follow-Up](#10-continuing-protection-and-safe-follow-up), with small groups combined or withheld.
+<a id="122-rare-events-and-protection-services"></a>
+#### 12.2 Rare Events and Protection Services
 
-**Protection services:** these bodies count the processes above in their own sections, and this section adds no second count:
+Sparse data and coordination with specialized protection services follow these rules:
 
-- **Domestic Enforcement Office:** [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction);
-- **Special Enforcement Office:** [Subcore 18-A §3.5.3 Statistical Process Control and Independent Checks](subcore_18.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
-- **Protection service for sentients at risk of violence:** [Subcore 18-D §6 Statistical Process Control in Protection Services](subcore_18.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services).
+- **Rare events and small groups:** where events are rare or data are sparse, examine each event and near miss directly. Results are reported under the confidentiality rules of [§10 Continuing Protection and Safe Follow-Up](#10-continuing-protection-and-safe-follow-up), with small groups combined or withheld.
+- **Protection services:** these bodies count the processes above in their own sections, and this section adds no second count:
+  - **Domestic Enforcement Office:** [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction);
+  - **Special Enforcement Office:** [Subcore 18-A §3.5.3 Statistical Process Control and Independent Checks](subcore_18.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
+  - **Protection service for sentients at risk of violence:** [Subcore 18-D §6 Statistical Process Control in Protection Services](subcore_18.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services).
 
 ---
 

@@ -166,20 +166,29 @@ These rules are special to this office:
 
 *In plain terms: after a forum orders repair, compensation, or safeguards, this office tracks delivery, disburses restitution safely, bridges urgent shortfalls when a liable party is insolvent, and escalates non-payment to the supervising forum.*
 
-To carry out [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) and [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*), the office administers post-order delivery:
+To carry out [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.000_final_effect_restoration_enforcement.md#51-remediation-capacity-and-funding) and [Article XVII-B](core_04.030_rights_part_d.md#article-xvii-b-right-to-redress-and-remedy) (*Right to Redress and Remedy*), the office administers post-order delivery under the two subsections below.
 
-- **Tracking and paying:**
-  - **Delivery tracking:** for every remedy order routed to it, the office:
-    - logs milestones;
-    - verifies whether compensation, repair, structural safeguards, or disclosures actually reached the affected sentients, communities, or ecological stewards; and
-    - confirms delivery directly with harmed parties where safe to do so.
-  - **Restitution escrow and disbursement:** the office holds ordered restitution and remediation funds in segregated public accounts, never mixed with general revenue or enforcement budgets, and disburses them on published clocks without shifting administrative fees onto harmed sentients.
-  - **Insolvency-bridge reserves:** where a liable actor is insolvent, dissolved, or in receivership and delay would inflict survival-critical or irreversible harm:
-    - **Bridge:** the office may advance urgent bridge redress from a published public remediation reserve; and
-    - **Recovery:** it refers recovery claims against successors, estates, receivers, or transferees under **Chapter Thirteen §5.1** (*Remediation Capacity and Funding*).
-- **Keeping it safe and on time:**
-  - **Survivor-safe delivery:** apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) during intake, contact, and remedy delivery. In cases involving domestic violence, coercive control, or violence risk, keep survivor locations, accounts, and protective details strictly shielded from the liable party under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
-  - **Default escalation:** where a liable party misses a milestone, conceals assets, or attempts evasion through restructuring, the office documents the default and refers it to the supervising forum and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) processes.
+<a id="41-tracking-and-paying"></a>
+#### 4.1 Tracking and Paying
+
+The office tracks milestones, holds escrow, and bridges urgent insolvency gaps:
+
+- **Delivery tracking:** for every remedy order routed to it, the office:
+  - logs milestones;
+  - verifies whether compensation, repair, structural safeguards, or disclosures actually reached the affected sentients, communities, or ecological stewards; and
+  - confirms delivery directly with harmed parties where safe to do so.
+- **Restitution escrow and disbursement:** the office holds ordered restitution and remediation funds in segregated public accounts, never mixed with general revenue or enforcement budgets, and disburses them on published clocks without shifting administrative fees onto harmed sentients.
+- **Insolvency-bridge reserves:** where a liable actor is insolvent, dissolved, or in receivership and delay would inflict survival-critical or irreversible harm:
+  - **Bridge:** the office may advance urgent bridge redress from a published public remediation reserve; and
+  - **Recovery:** it refers recovery claims against successors, estates, receivers, or transferees under **Chapter Thirteen §5.1** (*Remediation Capacity and Funding*).
+
+<a id="42-keeping-it-safe-and-on-time"></a>
+#### 4.2 Keeping It Safe and on Time
+
+Delivery protects survivors and escalates defaults:
+
+- **Survivor-safe delivery:** apply [Subcore 18-E — Trauma-Informed Participation, Safe Contact, and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection) during intake, contact, and remedy delivery. In cases involving domestic violence, coercive control, or violence risk, keep survivor locations, accounts, and protective details strictly shielded from the liable party under [Subcore 18-D Safeguards for Those at Risk of Violence and Survivors](subcore_18.040_violence_risk_and_survivor_safeguards.md#subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors).
+- **Default escalation:** where a liable party misses a milestone, conceals assets, or attempts evasion through restructuring, the office documents the default and refers it to the supervising forum and [Chapter Thirteen §5.4 Anti-Evasion and Look-through Authority](core_13.000_final_effect_restoration_enforcement.md#54-anti-evasion-and-look-through-authority) processes.
 
 <a id="5-restoration-reassessment-intake-and-staged-re-entry-administration"></a>
 ### 5. Restoration, Reassessment Intake, and Staged Re-Entry Administration
@@ -196,25 +205,34 @@ To carry out [Chapter Thirteen §5.1 Remediation Capacity and Funding](core_13.0
 
 *In plain terms: when a sentient under a non-permanent lock has completed the required repairs and safeguards, this office provides an accessible door to submit proof, verifies what was done, coordinates safe supervised steps where required, and hands a clean file to an independent forum to decide.*
 
-To support [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*), the office administers the practical route to reassessment:
+To support [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) and [Article XXVIII-D](core_04.050_rights_part_f.md#article-xxviii-d-procedural-reviewability-of-gated-pathway-restrictions) (*Procedural Reviewability of Gated-Pathway Restrictions*), the office administers the practical route to reassessment under the two subsections below.
 
-- **Getting to a decision:**
-  - **Accessible reassessment intake:** any sentient or Chartered Party subject to a non-permanent lock, or seeking error review of a permanent lock, may open a reassessment intake:
-    - **When:** at the stated review interval, or on material new verified facts;
-    - **With what:** plain-language checklists of the order's exact corrective conditions; and
-    - **At what cost:** none. No financial barrier stands in the way of filing.
-  - **Completion verification:** the office independently verifies factual completion of ordered steps, and prepares a neutral, auditable completion file for the deciding forum. Such steps include:
-    - restitution paid, or structured where lawful;
-    - structural safeguards installed and audits passed; and
-    - recusal or safety requalification completed.
-  - **Staged and supervised re-entry coordination:** where a forum order or special lock requires staged restoration, the office coordinates qualified, conflict-free supervision and compiles the resulting compliance logs for independent forum review. Examples:
-    - supervised contact under a Care and Stewardship Lock;
-    - supervised financial limits under a Financial Authority Standing Lock; and
-    - verified reduced-scale operation under a Risk Authority Standing Lock.
-- **After the decision:**
-  - **Archival and notice takedown:** once a forum enters a final restoration order and the applicable rest-state window in [Chapter Thirteen §4.3 Rest State and Archival](core_13.000_final_effect_restoration_enforcement.md#43-rest-state-and-archival) closes, the office starts the administrative archival of the resolved Standing Record and the removal of any expired public notice. [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) continues.
-  - **No forgiveness or offset:** the office verifies factual completion only. It never treats apology, reputation, prior contribution, or passage of time alone as lifting a lock.
-    - **The forum decides:** it never substitutes its verification for the independent forum finding required by **Chapter Twelve §4.5** (*Special Locks*) and **Chapter Thirteen §4.1** (*Reassessment and Restoration Outcomes*).
+<a id="51-getting-to-a-decision"></a>
+#### 5.1 Getting to a Decision
+
+The office provides free intake, verifies completion, and coordinates supervised steps:
+
+- **Accessible reassessment intake:** any sentient or Chartered Party subject to a non-permanent lock, or seeking error review of a permanent lock, may open a reassessment intake:
+  - **When:** at the stated review interval, or on material new verified facts;
+  - **With what:** plain-language checklists of the order's exact corrective conditions; and
+  - **At what cost:** none. No financial barrier stands in the way of filing.
+- **Completion verification:** the office independently verifies factual completion of ordered steps, and prepares a neutral, auditable completion file for the deciding forum. Such steps include:
+  - restitution paid, or structured where lawful;
+  - structural safeguards installed and audits passed; and
+  - recusal or safety requalification completed.
+- **Staged and supervised re-entry coordination:** where a forum order or special lock requires staged restoration, the office coordinates qualified, conflict-free supervision and compiles the resulting compliance logs for independent forum review. Examples:
+  - supervised contact under a Care and Stewardship Lock;
+  - supervised financial limits under a Financial Authority Standing Lock; and
+  - verified reduced-scale operation under a Risk Authority Standing Lock.
+
+<a id="52-after-the-decision"></a>
+#### 5.2 After the Decision
+
+Once a forum decides, archival and boundary rules apply:
+
+- **Archival and notice takedown:** once a forum enters a final restoration order and the applicable rest-state window in [Chapter Thirteen §4.3 Rest State and Archival](core_13.000_final_effect_restoration_enforcement.md#43-rest-state-and-archival) closes, the office starts the administrative archival of the resolved Standing Record and the removal of any expired public notice. [Evidence Preservation](definitions/transparency_and_audit.md#defo13-evidence-preservation) continues.
+- **No forgiveness or offset:** the office verifies factual completion only. It never treats apology, reputation, prior contribution, or passage of time alone as lifting a lock.
+  - **The forum decides:** it never substitutes its verification for the independent forum finding required by **Chapter Twelve §4.5** (*Special Locks*) and **Chapter Thirteen §4.1** (*Reassessment and Restoration Outcomes*).
 
 <a id="6-remedy-parity-reporting-backlog-tracking-and-anti-monopoly-coordination"></a>
 ### 6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination
@@ -231,7 +249,12 @@ To support [Chapter Thirteen §4 Restoration and Reassessment](core_13.000_final
 
 *In plain terms: this office publishes the exact numbers showing whether remedies and restorations are keeping pace with locks, and it backs up domain-specific remedy offices so no single fragile office becomes a bottleneck.*
 
-To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) and [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability):
+To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) and [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability), the office reports parity and coordinates backup under the two subsections below.
+
+<a id="61-parity-reporting-and-shortfall-referral"></a>
+#### 6.1 Parity Reporting and Shortfall Referral
+
+The office publishes parity figures and escalates shortfalls:
 
 - **Published parity tripwires:** on a schedule compatible with **CF-15.445** (*Forum performance, backlog requirements, publication timeliness, and accessibility*), the office publishes by system class:
   - general and special locks issued;
@@ -241,10 +264,15 @@ To enforce [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.0
 - **Parity-shortfall referral:**
   - **When:** whenever the ratio of locks issued to remedies commenced widens over successive reporting periods, or remedy funding falls below the [Chapter Thirteen §5.2 Remedy-Parity Funding Minimum](core_13.000_final_effect_restoration_enforcement.md#52-remedy-parity-funding-minimum).
   - **What it does:** the office publishes a formal parity alert and refers the shortfall to the primary-stakes forum family and the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office).
-- **Non-monopolistic backup and federation:**
-  - **Domain systems keep their own owners:** domain-specific remedy systems, such as dependent care, environmental enforcement, benefits, detention oversight, public health, and survivor support, keep their own operational owners and succession plans.
-  - **What this office adds:** shared escrow infrastructure, common reporting formats, and continuity fallback if a domain office fails or is captured.
-  - **Across adopters:** it coordinates cross-jurisdiction handoffs under [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity).
+
+<a id="62-non-monopolistic-backup-and-federation"></a>
+#### 6.2 Non-Monopolistic Backup and Federation
+
+Domain-specific remedy systems remain decentralized while sharing backup infrastructure:
+
+- **Domain systems keep their own owners:** domain-specific remedy systems, such as dependent care, environmental enforcement, benefits, detention oversight, public health, and survivor support, keep their own operational owners and succession plans.
+- **What this office adds:** shared escrow infrastructure, common reporting formats, and continuity fallback if a domain office fails or is captured.
+- **Across adopters:** it coordinates cross-jurisdiction handoffs under [Chapter Thirteen §5.3 Cross-Jurisdiction Continuity](core_13.000_final_effect_restoration_enforcement.md#53-cross-jurisdiction-continuity).
 
 <a id="7-working-with-the-other-offices-and-forums"></a>
 ### 7. Working with the Other Offices and Forums

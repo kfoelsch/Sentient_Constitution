@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2653
+# Archived doc_architecture move history: moves 2626–2654
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -53,3 +53,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and fifty-second move (Name the definition files in the Authority Stack, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.1 Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), the first source layer (*binding constitutional sources*) now names the definition files and is split into a short list. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
 
 **Two thousand six hundred and fifty-third move (Correct Chapter Twenty-One Hindi drafts, custodian, asked in session, 2026-12-26).** Corrected the Hindi drafts across all eight headings after a language check identified Marathi wording. Refreshed draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and fifty-fourth move (Draft Subcore 21-A non-regression determinations, custodian, asked in session, 2026-12-26).** Drafted all nine headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.

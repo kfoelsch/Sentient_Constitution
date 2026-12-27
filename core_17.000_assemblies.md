@@ -422,7 +422,12 @@ A polity adopter owes covered sentients abroad neutral, non-discriminatory consu
 
 *In plain terms: each assembly tracks over time whether it does what this Constitution requires of it on time, without ranking its members.*
 
-Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="121-processes-it-watches"></a>
+#### 12.1 Processes It Watches
+
+Each assembly watches at least these processes:
 
 - **Duties on time:** duties with a deadline that this Constitution gives an assembly, met late or missed;
 - **Emergencies:** how often emergencies are declared and renewed, and how long they last, under §8 (*Emergencies*); and
@@ -430,15 +435,21 @@ Each assembly applies [Subcore 2-A — Process Monitoring and Statistical Proces
 
 **Not a ranking of members:** no measure under this section ranks, rewards, or blames an individual member, and how members vote is never a measure.
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For assemblies, questions worth asking include why some duties are met late, and which ways of preparing a decision lead to laws that work as intended.
+<a id="122-security-incidents"></a>
+#### 12.2 Security Incidents
 
-**Security incidents:** each assembly also watches these incidents, counting near misses beside incidents:
+Each assembly also watches these incidents, counting near misses beside incidents:
 
 - **Recorded votes:** recorded votes that differ from the votes members cast, and votes recorded for a member who did not cast them, under §5 (*How Assemblies Decide*);
 - **Members and sittings:** threats, intimidation, and attacks against members or sittings, and sittings disrupted or prevented; and
 - **Enacted texts:** enacted texts and Act Records changed after enactment outside a recorded correction.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="123-learning-from-patterns"></a>
+#### 12.3 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For assemblies, questions worth asking include why some duties are met late, and which ways of preparing a decision lead to laws that work as intended.
 
 ---
 

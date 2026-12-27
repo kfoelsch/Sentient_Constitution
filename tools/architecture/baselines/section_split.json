@@ -103,14 +103,6 @@
       "snippet": "§8.5 Emergency Production Orders: 4 groups"
     },
     {
-      "key": "core_17.000_assemblies.md::9d458ca97d63",
-      "snippet": "§12 Statistical Process Control in Assemblies: 3 groups, 3 run-in"
-    },
-    {
-      "key": "core_18.000_enforcement.md::99051efa302c",
-      "snippet": "§9 Statistical Process Control in Enforcement: 4 groups, 2 run-in"
-    },
-    {
       "key": "core_18.000_enforcement.md::f0311beb05ef",
       "snippet": "§6 Refusal, Stalling, and Evasion: 2 groups"
     },
@@ -301,34 +293,6 @@
     {
       "key": "subcore_07.090_public_disclosure_office.md::ea461ddeeea6",
       "snippet": "§2 Why the Public Disclosure Office Exists: 3 groups"
-    },
-    {
-      "key": "subcore_07.100_public_research_evaluation_office.md::c8705381cf76",
-      "snippet": "§5 Commissioning Independent Replication and Adversarial Review: 3 groups"
-    },
-    {
-      "key": "subcore_07.100_public_research_evaluation_office.md::dc13adb3bcc9",
-      "snippet": "§4 Evaluating Research Claims: 2 groups"
-    },
-    {
-      "key": "subcore_07.110_public_creation_and_invention_office.md::5770e74fd2ae",
-      "snippet": "§5 Functional Works Examination, Prior Art, and Disclosure Registry: 2 groups"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::626e0db6e792",
-      "snippet": "§4 Post-Order Remedy Execution and Restitution Administration: 2 groups"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::65a49cd1c715",
-      "snippet": "§5 Restoration, Reassessment Intake, and Staged Re-Entry Administration: 2 groups"
-    },
-    {
-      "key": "subcore_07.120_public_remedy_and_restoration_office.md::6e0522b8b870",
-      "snippet": "§6 Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination: 2 groups"
-    },
-    {
-      "key": "subcore_07.130_public_backup_office.md::d8c30c9b9239",
-      "snippet": "§4 General Reserve Capacity: 3 groups, 2 run-in"
     },
     {
       "key": "subcore_07.250_public_health_office.md::414b0e2a9bd0",
@@ -615,10 +579,6 @@
       "snippet": "§6 Standing-Record Contests: 2 groups"
     },
     {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::1f88d763b6a9",
-      "snippet": "§5 Statistical Process Control in Forums: 4 groups, 4 run-in"
-    },
-    {
       "key": "subcore_17.010_taxation.md::08115186b061",
       "snippet": "§4.5 The Profits Tax Floor: 4 groups"
     },
@@ -673,14 +633,6 @@
     {
       "key": "subcore_18.010_special_enforcement.md::598e2ffbc8e1",
       "snippet": "§4 Money, Assets, and Seizure: 3 groups"
-    },
-    {
-      "key": "subcore_18.040_violence_risk_and_survivor_safeguards.md::9768598026a6",
-      "snippet": "§6 Statistical Process Control in Protection Services: 2 groups, 2 run-in"
-    },
-    {
-      "key": "subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md::1b111b006c5d",
-      "snippet": "§12 Statistical Process Control for Safe Contact and Data Protection: 2 groups, 2 run-in"
     },
     {
       "key": "subcore_18.060_exceptional_powers_oversight.md::40d9a1cfb638",

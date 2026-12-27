@@ -208,7 +208,10 @@ These limits protect everyone involved:
 
 *In plain terms: the protection service for sentients at risk of violence tracks over time how fast it reaches them, whether they stay safe afterward, and whether their information stays protected.*
 
-**Who applies it:** the protection service designated under [§3.1 Right to Request Protection](#31-right-to-request-protection) and its independent backup.
+<a id="61-who-applies-it-and-processes-watched"></a>
+#### 6.1 Who Applies It and Processes Watched
+
+This section covers the protection service designated under [§3.1 Right to Request Protection](#31-right-to-request-protection) and its independent backup.
 
 Each of them applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each process earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). Each watches at least these processes:
 
@@ -217,7 +220,10 @@ Each of them applies [Subcore 2-A — Process Monitoring and Statistical Process
 - **Harm after contact:** known deaths, injuries, threats, and new, repeated, or escalating violence during and after contact, including retaliation for seeking help; and
 - **Record safety:** exposures of protected data, access outside an assigned task, and near misses under [§4 Privacy, Non-Disclosure, and Record Safety](#4-privacy-non-disclosure-and-record-safety).
 
-**Same measurement rules:** the service applies the rules for comparable measures, missing outcomes, sparse data, and correction in [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction), and follows [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](subcore_18.030_domestic_violence_and_coercive_control.md#64-safe-follow-up-and-independent-checks) for its own cases. It keeps its own evaluation and sends no case files to the Domestic Enforcement Office.
+<a id="62-same-measurement-rules"></a>
+#### 6.2 Same Measurement Rules
+
+The service applies the rules for comparable measures, missing outcomes, sparse data, and correction in [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction), and follows [Subcore 18-C §6.4 Safe Follow-Up and Independent Checks](subcore_18.030_domestic_violence_and_coercive_control.md#64-safe-follow-up-and-independent-checks) for its own cases. It keeps its own evaluation and sends no case files to the Domestic Enforcement Office.
 
 ---
 

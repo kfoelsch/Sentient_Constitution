@@ -134,16 +134,25 @@ The Public Backup Office is an Independent Body and meets [Chapter Seven §3 Wha
 
 The office keeps a **reserve corps**: sentients who have passed its training in the work of one or more kinds of public institution, sized by a published method to the risk of breakdowns across the institutions it serves.
 
-**How the corps helps:**
+<a id="41-how-the-corps-helps"></a>
+#### 4.1 How the Corps Helps
+
+The corps supports public institutions in four ways:
 
 - **Lending staff:** the office lends members to an institution whose staffing figures cross an alert threshold under §6.2 (*Watching Staffing*), before any handover is needed, and to an institution that is over capacity or in handover, to work inside that institution under its rules.
 - **Filling decision seats:** a member fills a decision seat only by passing that institution's competency gate and being drawn by lot from its reserve pool, under [Chapter Seven §3.3 Appointment by Sortition](core_07.000_independent_bodies.md#33-appointment-by-sortition). Membership in the corps gives no seat by itself.
 - **Moving to permanent staff:** where a surge persists under [Chapter Seven §5.5 Persistent Surge](core_07.000_independent_bodies.md#55-persistent-surge), a member lent to that body may move to its permanent staff by consent, and the office's own funding floor rises at the same time so that it can restore its corps to its published size.
 - **Taking on the work itself:** where a handover line names the office as the receiver, it may carry out a function itself, but only where members who meet that function's competency gate do the work, under [Subcore 19-G §8 The Receiving Body](subcore_19.070_public_function_handover.md#8-the-receiving-body).
 
-**What it never takes on:** the office never decides a forum case, never exercises enforcement, never imposes or lifts a standing lock, and never takes on a function that checks, funds, or measures the office itself.
+<a id="42-what-it-never-takes-on"></a>
+#### 4.2 What It Never Takes On
 
-**When it is full:** the office publishes its capacity. When it is past that capacity, a handover line skips it under [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover), and it reports the shortfall to the governing authority that funds it.
+The office never decides a forum case, never exercises enforcement, never imposes or lifts a standing lock, and never takes on a function that checks, funds, or measures the office itself.
+
+<a id="43-when-it-is-full"></a>
+#### 4.3 When It Is Full
+
+The office publishes its capacity. When it is past that capacity, a handover line skips it under [Subcore 19-G §4 Starting a Handover](subcore_19.070_public_function_handover.md#4-starting-a-handover), and it reports the shortfall to the governing authority that funds it.
 
 <a id="5-cross-training"></a>
 ### 5. Cross-Training

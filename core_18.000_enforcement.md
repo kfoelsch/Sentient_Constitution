@@ -252,32 +252,45 @@ This section says which steps go to special enforcement under [Subcore 18-A — 
 
 *In plain terms: every body that carries out binding orders tracks over time how quickly and how safely it does so. Special enforcement adds rules of its own.*
 
-Every body named to carry out binding orders under §4 (*Who Carries Out Binding Orders*) applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class). It watches at least these processes:
+Every body named to carry out binding orders under §4 (*Who Carries Out Binding Orders*) applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its own work, at the monitoring class each of its processes earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+
+<a id="91-processes-it-watches"></a>
+#### 9.1 Processes It Watches
+
+Each body watches at least these processes:
 
 - **Completion:** time from a binding order taking effect to its completion, against the clocks of §5 (*Time Limits and Missed Deadlines*), and orders not carried out;
 - **Delivered as found:** steps that went beyond the order under §7 (*Delivered as Found, and No Further*), and steps taken against the wrong party or asset; and
 - **Harm:** injuries, damage, and complaints per step taken, by kind of step.
 
-**Special enforcement adds:**
+<a id="92-special-enforcement-and-protection-services"></a>
+#### 9.2 Special Enforcement and Protection Services
 
-- **Procedure:** [Subcore 18-B §5.1 Statistical Process Control](subcore_18.020_special_enforcement_procedure.md#51-statistical-process-control);
-- **Special Enforcement Office:** [Subcore 18-A §3.5.3 Statistical Process Control and Independent Checks](subcore_18.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
-- **Domestic Enforcement Office:** [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction).
+Additional monitoring rules apply to specialized enforcement and protection services:
 
-**Protection for those at risk of violence adds:**
+- **Special enforcement adds:**
+  - **Procedure:** [Subcore 18-B §5.1 Statistical Process Control](subcore_18.020_special_enforcement_procedure.md#51-statistical-process-control);
+  - **Special Enforcement Office:** [Subcore 18-A §3.5.3 Statistical Process Control and Independent Checks](subcore_18.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
+  - **Domestic Enforcement Office:** [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction).
+- **Protection for those at risk of violence adds:**
+  - **Protection services:** [Subcore 18-D §6 Statistical Process Control in Protection Services](subcore_18.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services); and
+  - **Safe contact and data protection:** [Subcore 18-E §12 Statistical Process Control for Safe Contact and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection).
 
-- **Protection services:** [Subcore 18-D §6 Statistical Process Control in Protection Services](subcore_18.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services); and
-- **Safe contact and data protection:** [Subcore 18-E §12 Statistical Process Control for Safe Contact and Data Protection](subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md#12-statistical-process-control-for-safe-contact-and-data-protection).
+<a id="93-security-incidents"></a>
+#### 9.3 Security Incidents
 
-A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For enforcement, questions worth asking include why some kinds of steps lead to injury more often, and which approaches complete an order without force.
-
-**Security incidents:** each such body also watches these incidents, counting near misses beside incidents:
+Each such body also watches these incidents, counting near misses beside incidents:
 
 - **Orders:** steps taken on a forged, altered, or expired binding order;
 - **Systems and plans:** access to enforcement systems and records outside an assigned task, and plans for a step disclosed before it is taken; and
 - **Custody:** gaps in the custody of seized assets, frozen funds, and evidence, and amounts that do not reconcile.
 
 **Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
+
+<a id="94-learning-from-patterns"></a>
+#### 9.4 Learning from Patterns
+
+A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures). A pattern that no one can explain or fix becomes a research request under [Subcore 2-A §9 Turning Patterns into Research](subcore_02.010_process_monitoring_statistical_process_control.md#9-turning-patterns-into-research). For enforcement, questions worth asking include why some kinds of steps lead to injury more often, and which approaches complete an order without force.
 
 ---
 

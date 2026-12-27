@@ -197,22 +197,31 @@ To support [Article XXIII-E](core_04.030_rights_part_d.md#article-xxiii-e-creati
 
 *In plain terms: before anyone gets temporary exclusivity over an invention, process, or software code, this office checks that it is genuinely new, not obvious, not already in public or traditional knowledge, and explained well enough for others to rebuild. It also lets anyone submit prior art before or after grant.*
 
-To administer [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) and [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), the office examines functional claims and maintains the open Functional Works Registry:
+To administer [Article XXIII-F](core_04.030_rights_part_d.md#article-xxiii-f-inventions-processes-and-functional-systems) (*Inventions, Processes, and Functional Systems*) and [Article XXIII-D](core_04.030_rights_part_d.md#article-xxiii-d-innovation-reward-disclosure-and-anti-enclosure) (*Innovation Reward, Disclosure, and Anti-Enclosure*), the office examines functional claims and maintains the open Functional Works Registry under the two subsections below.
 
-- **Examining a claim:**
-  - **Disclosure-sufficiency check:** no functional exclusion right is granted unless the public disclosure is clear and complete enough for an independent qualified practitioner to understand, audit, and reproduce the work. Undisclosed secrets earn no exclusion right.
-  - **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art):
-    - **Where it searches:** technical literature, public repositories, open standards, and traditional, Indigenous, and community-held knowledge records.
-    - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred to a forum, as §1 (*Purpose, Role, and Scope*) states.
-  - **Categorical exclusions enforced upfront:** the office rejects any claim that seeks exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or foundational scientific knowledge.
-- **After grant:**
-  - **Open prior-art submission and re-examination:** any sentient or community may submit prior art, before grant or at any time after grant, through a free, accessible public channel.
-    - **Re-examination:** where submitted prior art is verified, the office opens a published re-examination and narrows or cancels the claim accordingly, without forcing challengers into costly litigation.
-  - **Two-phase calendar and reclassification:** every granted functional claim is published with:
-    - its disclosure date;
-    - its exclusive-phase and open-licensing-phase expiry dates under the two-phase exclusivity term of **Article XXIII-F** (*Inventions, Processes, and Functional Systems*); and
-    - any Class A, Class B, or Class C tightening or domain carve-out.
-    - **Later reassessment:** where a work later becomes a dependency-critical coordination layer, the office initiates or records reassessment under **CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*)**.
+<a id="51-examining-a-claim"></a>
+#### 5.1 Examining a Claim
+
+Each functional claim is examined on these terms:
+
+- **Disclosure-sufficiency check:** no functional exclusion right is granted unless the public disclosure is clear and complete enough for an independent qualified practitioner to understand, audit, and reproduce the work. Undisclosed secrets earn no exclusion right.
+- **Prior-art search and novelty examination:** before granting any functional claim, the office examines material novelty and non-obviousness against [Prior Art](definitions/markets_incentives_innovation.md#defi-i12-prior-art):
+  - **Where it searches:** technical literature, public repositories, open standards, and traditional, Indigenous, and community-held knowledge records.
+  - **The claimant's duty:** the office requires each claimant to disclose all known relevant prior art. Intentional withholding voids the exclusion claim. A suspected case is referred to a forum, as §1 (*Purpose, Role, and Scope*) states.
+- **Categorical exclusions enforced upfront:** the office rejects any claim that seeks exclusion over raw algorithms, mathematical methods, abstract ideas, game rules and mechanics, or foundational scientific knowledge.
+
+<a id="52-after-grant"></a>
+#### 5.2 After Grant
+
+Once a claim is granted, it remains open to prior-art challenge and reassessment:
+
+- **Open prior-art submission and re-examination:** any sentient or community may submit prior art, before grant or at any time after grant, through a free, accessible public channel.
+  - **Re-examination:** where submitted prior art is verified, the office opens a published re-examination and narrows or cancels the claim accordingly, without forcing challengers into costly litigation.
+- **Two-phase calendar and reclassification:** every granted functional claim is published with:
+  - its disclosure date;
+  - its exclusive-phase and open-licensing-phase expiry dates under the two-phase exclusivity term of **Article XXIII-F** (*Inventions, Processes, and Functional Systems*); and
+  - any Class A, Class B, or Class C tightening or domain carve-out.
+  - **Later reassessment:** where a work later becomes a dependency-critical coordination layer, the office initiates or records reassessment under **CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*)**.
 
 <a id="6-open-licensing-fee-schedules"></a>
 ### 6. Open-Licensing Fee Schedules
