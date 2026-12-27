@@ -125,27 +125,38 @@ A **competency bar** is the published, gated-pathway-specific qualification stan
 
 A **competency clearance** is the positive standing-effect result when verified readiness meets that bar. In short, it answers: does this sentient currently meet the bar for this gated pathway?
 
-Its full text is in [Subcore 11-A — §4 Competency Bars and Clearances in Detail](subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail). Its guarantees are:
+Its full text is in [Subcore 11-A — §4 Competency Bars and Clearances in Detail](subcore_11.010_recency_competency_clearance.md#4-competency-bars-and-clearances-in-detail). Its guarantees are set out in the three subsections below.
 
-**What a bar may ask:**
+<a id="321-what-a-bar-may-ask"></a>
+##### 3.2.1 What a Bar May Ask
+
+Every competency bar stays proportionate, open, and contestable:
 
 - **Proportionate bars** ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#41-what-a-bar-requires)): a bar asks only for the readiness the gated pathway needs, scaled to its reach, others' reliance on it, and the foreseeable risk, and informal work meets it on the same standard as a formal credential.
 - **No gatekeeping** ([Subcore 11-A — §4.2 Guarding against Gatekeeping](subcore_11.010_recency_competency_clearance.md#42-guarding-against-gatekeeping)): a bar or clearance process may not become arbitrary gatekeeping, opaque credentialism, prestige screening, insider sponsorship, or a formal-channel monopoly.
 - **Trust-sensitive is contestable:** an adopter publishes which gated pathways it treats as trust-sensitive and why, and any sentient affected may challenge that conclusion and the bar before an independent reviewer outside the body that set it.
 - **No bundled clearances:** no one may require clearances from several gated pathways as a joint condition of another role, access, or standing.
 
-**Roles that could do lasting harm:**
+<a id="322-roles-that-could-do-lasting-harm"></a>
+##### 3.2.2 Roles That Could Do Lasting Harm
+
+High-stakes roles require strong reliability evidence without compelled internal-state inspection:
 
 - **Severe, irreversible harm:** a role that could cause it needs strong, independently verified evidence of reliability, on the same bar for every substrate. A sentient may offer an inspection of its internal states as evidence, but no one may require it, and declining costs it nothing else ([Subcore 11-A — §4.1 What a Bar Requires](subcore_11.010_recency_competency_clearance.md#roles-that-could-cause-severe-irreversible-harm)).
 
-**How clearance lasts and reads:**
+<a id="323-how-clearance-lasts-and-reads"></a>
+##### 3.2.3 How Clearance Lasts and Reads
 
-- **Clearance continues:** once granted and open, clearance stays in force by default. Retesting happens only on published, role-proportionate, contestable standards ([Subcore 11-A — §4.3 Continuity, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
-- **Checked at use:** a clearance is checked the moment its authority is claimed or put into use: that it is in force and covers what is claimed. That verification is automated wherever feasible, does not retest the holder, and does not delay an emergency act.
-- **Capacity, not condition:** reassessment after a change in capacity looks at the capacity the role needs now, not at disability or health status, and considers accommodation, support, or a narrower gated pathway before withdrawal.
-- **Readable result** ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)): every clearance result states the outcome, the bar, the evidence, the effect of currentness, the review route, and the reassessment triggers.
-- **Locks control:** clearance never opens a gated pathway that a standing lock blocks.
-- **Practice licenses and clearances** ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)): a practice license or practice clearance for a named act is earned by open, equal routes with no single issuer, an essential service always has a public issuer of last resort, a sub-license covers emergencies and shortages, and the requirement ends at each review unless it is shown again to be needed.
+Clearance continuity, verification, and records follow these rules:
+
+- **Continuity and verification:**
+  - **Clearance continues:** once granted and open, clearance stays in force by default. Retesting happens only on published, role-proportionate, contestable standards ([Subcore 11-A — §4.3 Continuity, Retesting, and Capacity Change](subcore_11.010_recency_competency_clearance.md#43-continuity-retesting-and-capacity-change)).
+  - **Checked at use:** a clearance is checked the moment its authority is claimed or put into use: that it is in force and covers what is claimed. That verification is automated wherever feasible, does not retest the holder, and does not delay an emergency act.
+  - **Capacity, not condition:** reassessment after a change in capacity looks at the capacity the role needs now, not at disability or health status, and considers accommodation, support, or a narrower gated pathway before withdrawal.
+- **Records, locks, and practice licenses:**
+  - **Readable result** ([Subcore 11-A — §4.4 What the Clearance Record Must Say](subcore_11.010_recency_competency_clearance.md#44-what-the-clearance-record-must-say)): every clearance result states the outcome, the bar, the evidence, the effect of currentness, the review route, and the reassessment triggers.
+  - **Locks control:** clearance never opens a gated pathway that a standing lock blocks.
+  - **Practice licenses and clearances** ([Subcore 11-A — §4.5 Practice Licenses and Practice Clearances](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)): a practice license or practice clearance for a named act is earned by open, equal routes with no single issuer, an essential service always has a public issuer of last resort, a sub-license covers emergencies and shortages, and the requirement ends at each review unless it is shown again to be needed.
 
 Gated pathway outcomes after bars and clearances are stated under [§3 Final Standing Effect](core_13.000_final_effect_restoration_enforcement.md#3-final-standing-effect).
 

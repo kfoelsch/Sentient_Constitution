@@ -1091,20 +1091,36 @@ A matter goes only to a backup that has the capacity to rule on it in time:
 <a id="73-starting-and-ending-a-capacity-emergency"></a>
 #### 7.3 Starting and Ending a Capacity Emergency
 
-A capacity emergency starts and ends by verified figures. It needs no confirmation by an assembly, at any tier, and does not lapse for want of one:
+A capacity emergency starts and ends by verified figures. It needs no confirmation by an assembly, at any tier, and does not lapse for want of one. The three subsections below state how it starts, how it ends, and what keeps it honest.
 
-- **What starts it:**
-  - **Trigger:** it begins when the verified capacity figures show that no step of the chain has capacity, and it is graded by those figures.
-  - **No backup with capacity:** where no step of the chain has capacity, the *Institutional breakdown* emergency of Chapter Seventeen §8 (*Emergencies*) is declared automatically, and an emergency panel gives a preliminary ruling on the matter. Escalation, interim protection, and the waiting sentient's rights continue meanwhile.
-  - **Declared before it spreads:** where the overflow would push two or more steps of the chain over their thresholds, a capacity emergency is declared at once, without waiting for each step to fail in turn.
-- **What ends it:**
-  - **End:** it ends automatically when the verified figures for the steps of the chain fall below their aging alert thresholds under **CF-15.445 §6** (*Performance Thresholds and Alerts*), which lie below the thresholds that start it, so that it does not start and stop on small changes. No one may prolong it.
-  - **Not blocked:** the assembly may not end or block it while the trigger holds. It receives a public report on the emergency at each review under [Subcore 16-C §10 Independent Review during Emergency Mode](subcore_16.030_forum_continuity.md#10-independent-review-during-emergency-mode), and may add resources.
-  - **Too long:** a capacity emergency that continues past three consecutive reviews under [Subcore 16-C §10 Independent Review during Emergency Mode](subcore_16.030_forum_continuity.md#10-independent-review-during-emergency-mode) is a capacity failure of the body that funds the chain, heard outside it under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body). The forum that hears it orders the funding body to fund permanent capacity sufficient to end the emergency, by a date it sets. From then on, each preliminary ruling older than its matter's tier window is given its final ruling by a forum of the same family serving another area that has capacity.
-- **What keeps it honest:**
-  - **Limited powers:** it unlocks only what §7 (*Escalation Chain, Capacity, and Emergency Succession*) lists, limited to restoring and growing capacity, and it is recorded and reviewed under [Subcore 16-C §10 Independent Review during Emergency Mode](subcore_16.030_forum_continuity.md#10-independent-review-during-emergency-mode).
-  - **Challenge:** any sentient or body may challenge whether the trigger was met, or still is, before an Integrity Forum serving another area, under [§3.5 Integrity Forums](#35-integrity-forums), on a Tier A window.
-  - **Manipulation is misconduct:** misstating backlog or capacity figures to start or prolong a capacity emergency, or to gain its funds, promotions, or powers, is a violation with standing consequences, and may be anti-constitutional misconduct under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
+<a id="731-what-starts-it"></a>
+##### 7.3.1 What Starts It
+
+A capacity emergency begins automatically on these triggers:
+
+- **Trigger:** it begins when the verified capacity figures show that no step of the chain has capacity, and it is graded by those figures.
+- **No backup with capacity:** where no step of the chain has capacity, the *Institutional breakdown* emergency of Chapter Seventeen §8 (*Emergencies*) is declared automatically, and an emergency panel gives a preliminary ruling on the matter. Escalation, interim protection, and the waiting sentient's rights continue meanwhile.
+- **Declared before it spreads:** where the overflow would push two or more steps of the chain over their thresholds, a capacity emergency is declared at once, without waiting for each step to fail in turn.
+
+<a id="732-what-ends-it"></a>
+##### 7.3.2 What Ends It
+
+A capacity emergency ends on verified recovery, and escalates if prolonged:
+
+- **End:** it ends automatically when the verified figures for the steps of the chain fall below their aging alert thresholds under **CF-15.445 §6** (*Performance Thresholds and Alerts*), which lie below the thresholds that start it, so that it does not start and stop on small changes. No one may prolong it.
+- **Not blocked:** the assembly may not end or block it while the trigger holds. It receives a public report on the emergency at each review under [Subcore 16-C §10 Independent Review during Emergency Mode](subcore_16.030_forum_continuity.md#10-independent-review-during-emergency-mode), and may add resources.
+- **Too long:** a capacity emergency that continues past three consecutive reviews under [Subcore 16-C §10 Independent Review during Emergency Mode](subcore_16.030_forum_continuity.md#10-independent-review-during-emergency-mode) is a capacity failure of the body that funds the chain, heard outside it under [Chapter Fifteen §6.5 Capacity Failure Is Heard Outside the Starved Body](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body):
+  - the forum that hears it orders the funding body to fund permanent capacity sufficient to end the emergency, by a date it sets; and
+  - from then on, each preliminary ruling older than its matter's tier window is given its final ruling by a forum of the same family serving another area that has capacity.
+
+<a id="733-what-keeps-it-honest"></a>
+##### 7.3.3 What Keeps It Honest
+
+Safeguards limit emergency powers and deter manipulation:
+
+- **Limited powers:** it unlocks only what §7 (*Escalation Chain, Capacity, and Emergency Succession*) lists, limited to restoring and growing capacity, and it is recorded and reviewed under [Subcore 16-C §10 Independent Review during Emergency Mode](subcore_16.030_forum_continuity.md#10-independent-review-during-emergency-mode).
+- **Challenge:** any sentient or body may challenge whether the trigger was met, or still is, before an Integrity Forum serving another area, under [§3.5 Integrity Forums](#35-integrity-forums), on a Tier A window.
+- **Manipulation is misconduct:** misstating backlog or capacity figures to start or prolong a capacity emergency, or to gain its funds, promotions, or powers, is a violation with standing consequences, and may be anti-constitutional misconduct under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation).
 
 <a id="74-emergency-panels"></a>
 #### 7.4 Emergency Panels

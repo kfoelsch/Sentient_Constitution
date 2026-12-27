@@ -1115,21 +1115,36 @@ A Chartered Party stays inside the scope its System Charter or Institutional Cha
 <a id="93-regular-review"></a>
 #### 9.3 Regular Review
 
-The Chartered Party reviews its System Charter or Institutional Charter on a schedule, and sooner when something goes wrong:
+The Chartered Party reviews its System Charter or Institutional Charter on a schedule, and sooner when something goes wrong, under the three subsections below.
+
+<a id="931-when-a-review-runs"></a>
+##### 9.3.1 When a Review Runs
+
+Reviews follow the class schedule and trigger early on material change:
 
 - **How often:** On the cadence its class sets in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence) (*Review cadence*).
 - **Sooner when:**
-  - a material incident happens, meaning an event, or a connected series of events, whose harm (actual or likely) is big enough to change which duties apply ([Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality));
-  - dependencies grow;
-  - the class changes;
-  - there is a credible challenge; or
-  - the Chartered Party is seen operating outside its stated scope.
-- **What every review checks:**
-  - whether the stated purpose and limits still match what the Chartered Party actually does, and its [System Boundaries](definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
+  - **Material change:** a material incident happens, meaning an event, or a connected series of events, whose harm (actual or likely) is big enough to change which duties apply ([Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality)), dependencies grow, or the class changes; or
+  - **Challenge or scope departure:** there is a credible challenge, or the Chartered Party is seen operating outside its stated scope.
+
+<a id="932-what-every-review-checks"></a>
+##### 9.3.2 What Every Review Checks
+
+Every review verifies accuracy, honesty, and live routes:
+
+- **Scope and honesty:**
+  - whether the stated purpose and limits still match what the Chartered Party actually does, and its [System Boundaries](definitions/systems_institutions_charters.md#defc-s99-system-boundaries); and
   - whether the classification assumptions are honest;
+- **Live routes and pointers:**
   - whether the amendment and contest paths work in practice;
   - whether every Charter Pointer still leads somewhere; and
   - whether the Charter Role Map still leads to live offices and their current holders.
+
+<a id="933-extra-checks-for-institutional-charters-and-formation-checks"></a>
+##### 9.3.3 Extra Checks for Institutional Charters and Formation Checks
+
+Where applicable, the review adds these review items:
+
 - **Extra checks for an Institutional Charter:**
   - whether the portfolio rationale still explains every System the Institution runs; and
   - whether every included System Charter is current.

@@ -230,44 +230,77 @@ When a health emergency starts automatically, these measures protect sentients a
 <a id="85-emergency-production-orders"></a>
 #### 8.5 Emergency Production Orders
 
-Where an emergency leaves sentients short of goods they need for survival, health, safety, or lawful defense, the executive of the declaring tier may order production on these terms:
+Where an emergency leaves sentients short of goods they need for survival, health, safety, or lawful defense, the executive of the declaring tier may order production under the four subsections below.
 
-- **When an order may issue:**
-  - **Only for listed types:** the type's powers in §8.1 (*Emergency Types and Their Powers*) must include production orders;
-  - **Shortage shown:** the shortage is certified by the Public Health Office for medicines and medical supplies, and shown by figures the Public Audit Office verifies for other goods; and
-  - **Willing makers first:** the tier has offered contracts at a fair price, and willing makers cannot meet the need in time. Where waiting for answers would cost lives, the offer and the order may go out together.
-- **What an order may do:**
-  - **Put the need first:** require a maker or supplier to fill the tier's order before its other orders;
-  - **Turn capacity to the need:** require a maker to use existing lines, equipment, or stock for the needed goods, where it can do so safely; and
-  - **Open the design:** let other makers use a functional work needed for the goods while the order lasts, at the fee set under [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*), and require its holder to share what others need to make the goods safely.
-- **Fair terms for the maker:**
-  - **Paid fairly:** the tier pays the cost of the goods, the cost of changing over and back, and an ordinary return, but no scarcity price;
-  - **Shielded from blame:** a maker does not violate another contract by delaying it to fill the order; and
-  - **Kept in its hands:** the order takes no ownership of the maker or its works.
-- **Limits on every order:**
-  - **Named and bounded:** it names the maker, the goods, the quantity, the reason, and an end date, is entered in the Act Record, and asks for no more than the shortage needs;
-  - **Confirmed:** the assembly confirms each order within the tier's window in §8.2 (*Declaring and Confirming*) or it lapses, even where the emergency itself started automatically, and may revoke it at any time;
-  - **No compelled work:** it binds a business, never a sentient. No one may be made to work under it, and its goods meet the ordinary safety and quality rules; and
-  - **Ends with the need:** it ends when the shortage or the emergency ends, whichever comes first, and the maker may challenge it at any time under §8.8 (*Ending, Challenge, and Afterward*).
+<a id="851-when-an-order-may-issue"></a>
+##### 8.5.1 When an Order May Issue
+
+An emergency production order requires all three conditions:
+
+- **Only for listed types:** the type's powers in §8.1 (*Emergency Types and Their Powers*) must include production orders;
+- **Shortage shown:** the shortage is certified by the Public Health Office for medicines and medical supplies, and shown by figures the Public Audit Office verifies for other goods; and
+- **Willing makers first:** the tier has offered contracts at a fair price, and willing makers cannot meet the need in time. Where waiting for answers would cost lives, the offer and the order may go out together.
+
+<a id="852-what-an-order-may-do"></a>
+##### 8.5.2 What an Order May Do
+
+Within those bounds, an order may direct production as follows:
+
+- **Put the need first:** require a maker or supplier to fill the tier's order before its other orders;
+- **Turn capacity to the need:** require a maker to use existing lines, equipment, or stock for the needed goods, where it can do so safely; and
+- **Open the design:** let other makers use a functional work needed for the goods while the order lasts, at the fee set under [Article XXIII-G](core_04.030_rights_part_d.md#article-xxiii-g-open-licensing-fees-for-functional-works) (*Open-Licensing Fees for Functional Works*), and require its holder to share what others need to make the goods safely.
+
+<a id="853-fair-terms-for-the-maker"></a>
+##### 8.5.3 Fair Terms for the Maker
+
+Makers receive fair compensation and legal protection:
+
+- **Paid fairly:** the tier pays the cost of the goods, the cost of changing over and back, and an ordinary return, but no scarcity price;
+- **Shielded from blame:** a maker does not violate another contract by delaying it to fill the order; and
+- **Kept in its hands:** the order takes no ownership of the maker or its works.
+
+<a id="854-limits-on-every-order"></a>
+##### 8.5.4 Limits on Every Order
+
+Every production order stays bounded, confirmed, and non-coercive:
+
+- **Named and bounded:** it names the maker, the goods, the quantity, the reason, and an end date, is entered in the Act Record, and asks for no more than the shortage needs;
+- **Confirmed:** the assembly confirms each order within the tier's window in §8.2 (*Declaring and Confirming*) or it lapses, even where the emergency itself started automatically, and may revoke it at any time;
+- **No compelled work:** it binds a business, never a sentient. No one may be made to work under it, and its goods meet the ordinary safety and quality rules; and
+- **Ends with the need:** it ends when the shortage or the emergency ends, whichever comes first, and the maker may challenge it at any time under §8.8 (*Ending, Challenge, and Afterward*).
 
 <a id="86-unlocking-reserve-funding"></a>
 #### 8.6 Unlocking Reserve Funding
 
-Every tier that may declare an emergency keeps an **emergency response reserve**, so that help never waits for a budget vote:
+Every tier that may declare an emergency keeps an **emergency response reserve**, so that help never waits for a budget vote, under the three subsections below.
 
-- **Building the reserve:**
-  - **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Outside an emergency it is not lent, pledged, or spent;
-  - **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
-  - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-  - **Built month by month:** it reaches the minimum by equal monthly contributions, on the schedule *Building up* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) sets for a body's reserve.
-- **Unlocking it:**
-  - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
-  - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
-  - **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
-- **Spending it:**
-  - **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
-  - **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward; and
-  - **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to the minimum by monthly contributions on a published schedule.
+<a id="861-building-the-reserve"></a>
+##### 8.6.1 Building the Reserve
+
+Each tier builds and protects its emergency response reserve as follows:
+
+- **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Outside an emergency it is not lent, pledged, or spent;
+- **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
+- **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
+- **Built month by month:** it reaches the minimum by equal monthly contributions, on the schedule *Building up* in [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve) sets for a body's reserve.
+
+<a id="862-unlocking-it"></a>
+##### 8.6.2 Unlocking It
+
+Access to the reserve follows the type of emergency while leaving other bodies' reserves untouched:
+
+- **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
+- **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
+- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Chapter Seven §5.3 Paying for a Surge](core_07.000_independent_bodies.md#53-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
+
+<a id="863-spending-it-and-when-it-runs-out"></a>
+##### 8.6.3 Spending It and When It Runs Out
+
+Draws stay open, bounded to the response, and backed by refill and higher-tier support:
+
+- **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
+- **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward;
+- **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to the minimum by monthly contributions on a published schedule; and
 - **When it runs out:** the response continues. The tier funds the rest at once, and may borrow under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession). A higher tier helps from its own reserve where the lower tier cannot pay.
 
 <a id="87-what-is-never-allowed"></a>
