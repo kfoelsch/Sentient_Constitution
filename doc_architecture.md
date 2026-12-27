@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2786:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2786_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2786_ARCHIVED_2026-12-27.md) (base commit `0a14de2a0e`). Entries retain their original wording.
-
-**Two thousand seven hundred and eighty-seventh move (Draft Subcore 7-Q public ecology office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 in all 19 languages. Compared these sections with the signed baseline at move 1746; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2787:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2787_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2787_ARCHIVED_2026-12-27.md) (base commit `7f9716ccd9`). Entries retain their original wording.
 
 **Two thousand seven hundred and eighty-eighth move (Move the countercyclical default into the cycle gauge section, custodian decision, 2026-12-27, wording only).** Subcore 17-B §4.3 (*Moving Against the Economy Is the Default*) is now §5.4, beside the gauge it refers to. No rule changes. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and thirty-fifth move (Frame the separation labels in Def.P-S4.4 Non-Separation, custodian, asked in session, 2026-12-27; wording only).** In [definitions/development_family_care.md](definitions/development_family_care.md), the bare list of labels (safety, risk management, deprecation, retirement, rollback, operational reconfiguration) now opens by saying that renaming a separation does not avoid the tests, groups the labels as *Protection* and *A routine change*, and gives each a short plain description. A new line points to **Article VIII-G** (*Non-Separation*), which states the same rule for derived sentients. The tests, burden, and evidence requirement are unchanged. Committed.
 
 **Two thousand eight hundred and thirty-sixth move (Extend signed contracting translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-R public contracting office headings 5. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and thirty-seventh move (Extend signed consular and treaty translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-O public consular and treaty office headings 5, 6. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)
