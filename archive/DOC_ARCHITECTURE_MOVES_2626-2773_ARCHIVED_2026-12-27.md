@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2772
+# Archived doc_architecture move history: moves 2626–2773
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -304,3 +304,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and seventy-first move (Scale the debt brake with the gauge, custodian decision, 2026-12-27, changes meaning).** Changes move 2764. Subcore 7-H §8 now collects each standby tax step in part between the recession mark and the normal mark, instead of adding one step a year. The strength rises only at the start of a fiscal year and after notice, and falls in any quarter. After a declared emergency it returns over three fiscal years. Committed.
 
 **Two thousand seven hundred and seventy-second move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 4, 6, 6.4, 7, 7.1, 7.2, 9, 10 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Refreshed source pins and updated §6.3.4 for the cycle-gauge revision in move 2770.
+
+**Two thousand seven hundred and seventy-third move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4, 5 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
