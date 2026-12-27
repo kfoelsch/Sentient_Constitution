@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2730:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2730_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2730_ARCHIVED_2026-12-27.md) (base commit `88a4d0409`). Entries retain their original wording.
-
-**Two thousand seven hundred and thirty-first move (Subcore 4-G section 11.5 Failed item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Failed** item now lists what counts as failed, any one of three, and the three things that follow. No rule changed. Committed.
+**Historical moves 2626–2731:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2731_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2731_ARCHIVED_2026-12-27.md) (base commit `afb9bbafe1`). Entries retain their original wording.
 
 **Two thousand seven hundred and thirty-second move (Subcore 4-G section 12.3 repeatability and precedent, custodian, asked in session, 2026-12-27, changes meaning).** Section 12.3 is now 12.3.1 *What Is Provided*, with its three rules unchanged, and the new 12.3.2 *Learning from Earlier Cases*. New: the adopter documents each interim safeguard so it can be repeated, publishes the ones that worked, and makes a recurring one a standard procedure. A safeguard that worked is the starting point for similar later cases, and a departure needs a documented reason that can be challenged. An earlier case is never a ceiling, and it does not lower a Rights Floor, extend its time, or bind a forum. The starting-point rule follows the presumptive approach CF-15.420 takes to published forum rules. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and seventy-ninth move (Draft Subcore 7-H public tax office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7.2 in all 19 languages. Compared these sections with the signed baseline at move 1575; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and eightieth move (Clarify how money passed between tiers is counted, custodian decision, 2026-12-27, wording only).** Subcore 17-B §3.2 now explains, with an example, that money one tier passes to another counts once, for the tier that finally spends it. No rule changes. Committed.
+
+**Two thousand seven hundred and eighty-first move (Draft Subcore 7-N public compensation office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.2 in all 19 languages. Compared these sections with the signed baseline at move 1886; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)

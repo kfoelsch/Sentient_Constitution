@@ -704,3 +704,5 @@ Subcore 7-E public risk office is partially drafted in [Subcore 7-E public risk 
 Subcore 7-G public audit office is partially drafted in [Subcore 7-G public audit office](2026-12-27/ch07g_public_audit_office/README.md). Sections 5, 6, 7 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 7-H public tax office is partially drafted in [Subcore 7-H public tax office](2026-12-27/ch07h_public_tax_office/README.md). Sections 7.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-N public compensation office is partially drafted in [Subcore 7-N public compensation office](2026-12-27/ch07n_public_compensation_office/README.md). Sections 5.2 have unreviewed drafts in all 19 languages. Other headings remain pending.
