@@ -126,7 +126,9 @@ Total public spending is counted on these terms:
   - **Payments of every kind:** services, payments to sentients, investment, and interest;
   - **Tax breaks:** revenue given up through a special credit, exemption, or reduced rate, so that spending cannot be hidden in the tax rules; and
   - **Spending through others:** the net cost to the public of any body a governing authority controls.
-- **Not counted twice:** money passed from one tier to another counts once, where it is finally spent. Money placed in a public reserve counts when it is spent, not when it is set aside.
+- **Not counted twice:**
+  - **Money passed between tiers:** it counts once, as spending of the tier that finally spends it. If a national tier gives money to a region, and the region builds a school with it, the public has paid for one school, so the money is counted once, for the region.
+  - **Money placed in a public reserve:** it counts when it is spent, not when it is set aside.
 
 <a id="33-when-spending-leaves-the-range"></a>
 #### 3.3 When Spending Leaves the Range
