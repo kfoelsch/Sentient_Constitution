@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2751:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2751_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2751_ARCHIVED_2026-12-27.md) (base commit `59e7e9b648`). Entries retain their original wording.
-
-**Two thousand seven hundred and fifty-second move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 5, 6.1, 7.4, 7.6, 8.2, 9.1, 9.3, 9.5, 10.2, 10.3, 10.4, 10.6 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Its commit message says move 2749; renumbered because move 2749 had already been pushed.
+**Historical moves 2626–2752:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2752_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2752_ARCHIVED_2026-12-27.md) (base commit `6852e2908f`). Entries retain their original wording.
 
 **Two thousand seven hundred and fifty-third move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7.3, 7.3.1, 7.3.2, 7.3.3, 9.2, 9.2.1, 9.2.2, 9.2.3, 10.5, 10.5.1, 10.5.2, 10.5.3 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Its commit message says move 2750; renumbered because move 2750 had already been pushed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundredth move (Draft Subcore 4-F integrity triggers and enforcement, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3.4, 3.5, 6, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 8, 8.1, 8.2, 8.3, 8.4 in all 19 languages. Compared these sections with the signed baseline at move 2537; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand eight hundred and first move (Draft Subcore 3-A definition structure and component requirements, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 4.4 in all 19 languages. Compared these sections with the signed baseline at move 1747; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand eight hundred and second move (Draft Subcore 3-B definition integrity, evasion, and non-compliance, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1.1, 4.2, 4.3, 4.4, 4.5, 5.5 in all 19 languages. Compared these sections with the signed baseline at move 1747; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Next file:** [README.md](README.md)

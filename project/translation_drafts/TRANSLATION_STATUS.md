@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 136 · Complete 0 · Partial 80 · Recheck 5 · No tracked draft 51
-- Current complete draft units: 14364/65208 (22.0%; heading × language); partial 304, stale 11134, invalid 0, missing 39406, other/duplicate 0
+- Source files: 136 · Complete 0 · Partial 81 · Recheck 5 · No tracked draft 50
+- Current complete draft units: 14478/65208 (22.2%; heading × language); partial 304, stale 11134, invalid 0, missing 39292, other/duplicate 0
 - Files with source or draft reconciliation flags: 61
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -23,7 +23,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 00 · Preamble / Foundational Requirements | 1 | 0 | 0 | 0 | 1 | 0/228 | 0 |
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 114/4674 | 0 |
-| 03 · Chapter Three: Foundational Definitions | 4 | 0 | 1 | 0 | 3 | 57/1520 | 0 |
+| 03 · Chapter Three: Foundational Definitions | 4 | 0 | 2 | 0 | 2 | 171/1520 | 0 |
 | 04 · Chapter Four: Foundational Rights | 15 | 0 | 11 | 2 | 2 | 1767/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 756 | 16 | 586 | 2074 | 0 |
-| Bengali (bn) | 756 | 16 | 586 | 2074 | 0 |
-| Spanish (es) | 756 | 16 | 586 | 2074 | 0 |
-| Persian (fa) | 756 | 16 | 586 | 2074 | 0 |
-| French (fr) | 756 | 16 | 586 | 2074 | 0 |
-| Hindi (hi) | 756 | 16 | 586 | 2074 | 0 |
-| Indonesian (id) | 756 | 16 | 586 | 2074 | 0 |
-| Japanese (ja) | 756 | 16 | 586 | 2074 | 0 |
-| Korean (ko) | 756 | 16 | 586 | 2074 | 0 |
-| Marathi (mr) | 756 | 16 | 586 | 2074 | 0 |
-| Portuguese (pt) | 756 | 16 | 586 | 2074 | 0 |
-| Russian (ru) | 756 | 16 | 586 | 2074 | 0 |
-| Tamil (ta) | 756 | 16 | 586 | 2074 | 0 |
-| Telugu (te) | 756 | 16 | 586 | 2074 | 0 |
-| Thai (th) | 756 | 16 | 586 | 2074 | 0 |
-| Turkish (tr) | 756 | 16 | 586 | 2074 | 0 |
-| Urdu (ur) | 756 | 16 | 586 | 2074 | 0 |
-| Vietnamese (vi) | 756 | 16 | 586 | 2074 | 0 |
-| Chinese (zh) | 756 | 16 | 586 | 2074 | 0 |
+| Arabic (ar) | 762 | 16 | 586 | 2068 | 0 |
+| Bengali (bn) | 762 | 16 | 586 | 2068 | 0 |
+| Spanish (es) | 762 | 16 | 586 | 2068 | 0 |
+| Persian (fa) | 762 | 16 | 586 | 2068 | 0 |
+| French (fr) | 762 | 16 | 586 | 2068 | 0 |
+| Hindi (hi) | 762 | 16 | 586 | 2068 | 0 |
+| Indonesian (id) | 762 | 16 | 586 | 2068 | 0 |
+| Japanese (ja) | 762 | 16 | 586 | 2068 | 0 |
+| Korean (ko) | 762 | 16 | 586 | 2068 | 0 |
+| Marathi (mr) | 762 | 16 | 586 | 2068 | 0 |
+| Portuguese (pt) | 762 | 16 | 586 | 2068 | 0 |
+| Russian (ru) | 762 | 16 | 586 | 2068 | 0 |
+| Tamil (ta) | 762 | 16 | 586 | 2068 | 0 |
+| Telugu (te) | 762 | 16 | 586 | 2068 | 0 |
+| Thai (th) | 762 | 16 | 586 | 2068 | 0 |
+| Turkish (tr) | 762 | 16 | 586 | 2068 | 0 |
+| Urdu (ur) | 762 | 16 | 586 | 2068 | 0 |
+| Vietnamese (vi) | 762 | 16 | 586 | 2068 | 0 |
+| Chinese (zh) | 762 | 16 | 586 | 2068 | 0 |
 
 ## Published translations and review
 
@@ -118,7 +118,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER THREE: FOUNDATIONAL DEFINITIONS](../../core_03.000_definitions_home.md) | untracked | 0/570 | — |
 | [SUBCORE 3-A: DEFINITION STRUCTURE AND COMPONENT REQUIREMENTS](../../subcore_03.010_definition_structure.md) | partial | 57/266 | [coverage](2026-12-27/ch03a_definition_structure/coverage.json) |
-| [SUBCORE 3-B: DEFINITION INTEGRITY, EVASION, AND NON-COMPLIANCE](../../subcore_03.020_definition_integrity.md) | untracked | 0/342 | — |
+| [SUBCORE 3-B: DEFINITION INTEGRITY, EVASION, AND NON-COMPLIANCE](../../subcore_03.020_definition_integrity.md) | partial | 114/342 | [coverage](2026-12-27/ch03b_definition_integrity/coverage.json) |
 | [SUBCORE 3-C: BURDEN OF PROOF, TRACEABILITY, AND VERIFICATION](../../subcore_03.030_burden_traceability_verification.md) | untracked | 0/342 | — |
 
 </details>

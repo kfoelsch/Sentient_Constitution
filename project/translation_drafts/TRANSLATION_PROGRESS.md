@@ -728,3 +728,5 @@ Subcore 4-E creative works and commercial grants is partially drafted in [Subcor
 Subcore 4-F integrity triggers and enforcement is partially drafted in [Subcore 4-F integrity triggers and enforcement](2026-12-27/ch04f_integrity_triggers_enforcement/README.md). Sections 3.4, 3.5, 6, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 8, 8.1, 8.2, 8.3, 8.4 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 3-A definition structure and component requirements is partially drafted in [Subcore 3-A definition structure and component requirements](2026-12-27/ch03a_definition_structure/README.md). Sections 4.1, 4.2, 4.4 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 3-B definition integrity, evasion, and non-compliance is partially drafted in [Subcore 3-B definition integrity, evasion, and non-compliance](2026-12-27/ch03b_definition_integrity/README.md). Sections 4.1.1, 4.2, 4.3, 4.4, 4.5, 5.5 have unreviewed drafts in all 19 languages. Other headings remain pending.
