@@ -241,7 +241,7 @@ Operative enforcement within any adopter depends on valid adoption under Chapter
 - How contribution fades over time, and the full rules for competency bars and clearances: [Subcore 11-A](subcore_11.010_recency_competency_clearance.md)
 - The force ladder, freezes and seizure, and the death-review steps: [Subcore 18-B](subcore_18.020_special_enforcement_procedure.md)
 - What every tax must pass, good and barred tax designs, tax enforcement, and taxpayer rights: [Subcore 17-A](subcore_17.010_taxation.md)
-- How much the public spends, and how spending, saving, and the debt brake follow the economy up and down: [Subcore 17-B](subcore_17.020_public_spending.md)
+- How much the public spends, and how spending, saving, and the debt brake follow the economy up and down, and how money is balanced between regions: [Subcore 17-B](subcore_17.020_public_spending.md)
 - What every institution's governance report must contain: [Subcore 19-A](subcore_19.010_governance_disclosure.md)
 - The disclosure register, default caps and limits, and outcome-review measures for selection funding: [Subcore 19-B](subcore_19.020_selection_funding.md)
 - How the voting residence period is counted, the political-equality floor, and restoring a withheld vote: [Subcore 19-C](subcore_19.030_voting_entitlement.md)

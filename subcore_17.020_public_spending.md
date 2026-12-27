@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 17-B is the constitutional owner of **how much the public spends, and when**: the spending range, the three spending groups, the cycle gauge, and the stabilization reserve.
+Subcore 17-B is the constitutional owner of **how much the public spends, when, and where**: the spending range, the three spending groups, the cycle gauge, the stabilization reserve, and the balance between regions.
 
 ---
 
@@ -46,8 +46,11 @@ Subcore 17-B is the constitutional owner of **how much the public spends, and wh
 - **When:**
   - the three spending groups (**section 4**);
   - the cycle gauge (**section 5**); and
-  - how spending moves along it (**section 6**); and
-- **With what:** the stabilization reserve (**section 7**), and what is published and how it is challenged (**section 8**).
+  - how spending moves along it (**section 6**);
+- **With what, and where:**
+  - the stabilization reserve (**section 7**); and
+  - the balance between regions (**section 8**); and
+- **Answering for it:** what is published and how it is challenged (**section 9**).
 
 **Out of scope:** This Subcore does not:
 
@@ -72,7 +75,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, and wh
 
 *In plain terms: governments tend to spend freely when times are good and cut back when times are bad, which makes both worse. These rules turn that around, and they do it in advance, so that no one has to find the nerve in the middle of a slump.*
 
-This Subcore exists to fix three problems that public budgets run into again and again:
+This Subcore exists to fix four problems that public budgets run into again and again:
 
 - **Spending at the wrong time:** revenue is high in a boom, so new projects start when workers and materials are scarce and expensive. Revenue falls in a slump, so projects stop just when sentients need the work.
   - **The fix:** spending that can wait moves against the economy, following the cycle gauge, and the stabilization reserve saves in good years for bad ones.
@@ -80,6 +83,8 @@ This Subcore exists to fix three problems that public budgets run into again and
   - **The fix:** the spending range, which the assembly must answer for in public when spending leaves it.
 - **Help that comes too late:** a budget written after a slump begins often arrives when the slump is nearly over.
   - **The fix:** rules and projects agreed in advance, which start without a new vote.
+- **Money that follows favor:** regions with powerful friends get more, and places that are already behind fall further behind.
+  - **The fix:** a published formula divides money between regions by population and by how far their sentients are behind.
 
 Evidence on how much extra spending helps in a slump is mixed. These rules therefore rely most on what works fastest: help that rises with need, and work that is ready to start.
 
@@ -359,8 +364,64 @@ The reserve is opened by the gauge, not by a vote:
   - **Before borrowing:** borrowing under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) covers only what the reserve flow cannot. An office with a countercyclical reserve of its own draws on that one first.
   - **Kept safe:** [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, apart from the emergency response reserve of [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It is never lent, pledged, or spent on anything else.
 
-<a id="8-records-audit-and-challenge"></a>
-### 8. Records, Audit, and Challenge
+<a id="8-balancing-spending-between-regions"></a>
+### 8. Balancing Spending Between Regions
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*); [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) (17.000 §4).
+- Read with: [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials); [Subcore 7-D Public Information Office](subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
+
+</details>
+
+<br>
+
+*In plain terms: public money should follow sentients, not political favor. Each region gets money for the number who live there, and more where the typical sentient is worse off or the gap between them and those below is wide. As a region catches up, the extra fades slowly.*
+
+<a id="81-what-is-balanced"></a>
+#### 8.1 What Is Balanced
+
+These rules apply when a tier spends in its regions, or passes money to them:
+
+- **Balanced:** steady work and adjustable spending that serve one region more than others.
+- **Not balanced:**
+  - **Essentials:** they follow need, wherever it is, and no regional amount ever limits them.
+  - **Work for everyone:** spending that serves all regions alike, such as defense or basic research, is left out. The tier publishes what it leaves out and where that money is spent.
+  - **Emergency response:** help goes where the emergency is.
+- **A region's own money:** these rules do not touch what a region raises for itself.
+
+A region applies the same rules to the places within it. An adopter with no regions applies them to its places.
+
+<a id="82-how-the-money-is-divided"></a>
+#### 8.2 How the Money Is Divided
+
+A published formula sets a **regional amount** for each region, in two parts:
+
+- **By population:** by default, half of the money is divided equally for each sentient. Each sentient counts once, in the region where they mainly live. A sentient with no physical home counts where they are registered.
+- **By economic condition:** the other half is divided by population too, but with more weight for a region where either gap is wide:
+  - **Between regions:** how far the region's median sentient falls below the median for the whole adopter; and
+  - **Within the region:** how far the lower-earning half of the region falls below its own median.
+- **How the gaps are read:** by the median and never the average, so that a few rich sentients cannot make a poor region look well off. Income is compared after tax and the cost of essentials, because the same pay buys less in some places.
+
+An assembly may change the halves with published reasons, as long as both population and economic condition still count.
+
+<a id="83-keeping-it-fair"></a>
+#### 8.3 Keeping It Fair
+
+The formula is applied on these terms:
+
+- **Smooth change:**
+  - **No sudden loss:** the weight fades by degrees as a gap closes, so that a region is not punished for catching up.
+  - **Judged over time:** amounts are compared over each [funding cycle](definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), not each year. Extra work sent to a region in a slump under section 6 is shown separately.
+- **Where it goes:**
+  - **To those behind:** money given because of a gap is spent on closing it, and the region shows how it reached the lower-earning half.
+  - **Added, not swapped:** a region does not cut its own spending on the same purpose because this money arrives.
+- **No favors:** no one may raise, cut, or delay a regional amount because of how a region votes, who governs it, or what it says.
+- **Leaving the formula:** an assembly may depart from it for a named line by open vote, on the terms of section 5.4.
+
+<a id="9-records-audit-and-challenge"></a>
+### 9. Records, Audit, and Challenge
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -378,10 +439,10 @@ These rules are answered for as follows:
 
 - **What is published:**
   - **Each quarter:** the readings, the gauge setting, and the reserve's balance and draws;
-  - **Each fiscal year:** total public spending against the range, by tier and by group; and
+  - **Each fiscal year:** total public spending against the range, by tier and by group, with each regional amount, the formula behind it, and what was spent; and
   - **Each funding cycle:** how well the timing worked, with how late each turn in the economy was seen, whether projects started on time, and who found work.
 - **Learning from it:** [Subcore 7-B Public Policy Office](subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates these results, and the assembly answers its findings when it next sets the formula of section 6.
-- **Who can challenge:** any sentient affected may challenge a certified figure or reading, the group given to a budget line, a missing review under section 3, or a draw on the reserve. A challenge to an office's or an assembly's act goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and a challenge to the evidence goes to a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
+- **Who can challenge:** any sentient affected may challenge a certified figure or reading, the group given to a budget line, a missing review under section 3, a draw on the reserve, or a regional amount. A challenge to an office's or an assembly's act goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and a challenge to the evidence goes to a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 - **While a challenge is heard:** the certified setting stays in force, and essentials go on being paid.
 
 ---

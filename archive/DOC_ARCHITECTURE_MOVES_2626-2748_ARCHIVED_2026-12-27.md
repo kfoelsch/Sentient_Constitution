@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2747
+# Archived doc_architecture move history: moves 2626–2748
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -254,3 +254,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and forty-sixth move (Approved ownership statements for Subcores 12-B, 12-C, and 16-A to 16-D, custodian decision, 2026-12-27, ownership wording).** Each file's short ownership statement from move 2684 is replaced with the wording the custodian approved, which names what the file covers. Only the six statements changed. Committed.
 
 **Two thousand seven hundred and forty-seventh move (Draft Subcore 6-A seats and functional separation, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3.1, 3.2, 3.4, 3.5, 4.2 in all 19 languages. Compared these sections with the signed baseline at move 2161; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and forty-eighth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 5.2 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.

@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2747:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2747_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2747_ARCHIVED_2026-12-27.md) (base commit `8e27e1a0e6`). Entries retain their original wording.
-
-**Two thousand seven hundred and forty-eighth move (Draft Subcore 7-A electoral office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3, 5.2 in all 19 languages. Compared these sections with the signed baseline at move 1992; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2748:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2748_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2748_ARCHIVED_2026-12-27.md) (base commit `effe7a08e`). Entries retain their original wording.
 
 **Two thousand seven hundred and forty-ninth move (Restraint Records kept independently, custodian decision, 2026-12-27, changes meaning).** Subcore 4-G section 12.2.2 now says that no one named in a complaint may open or keep its Restraint Record, and that the plan names someone else to do both when the usual recipient is named in the complaint. The custodian approved the rule after signing off on the file in move 2734. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and ninety-sixth move (Let project pace follow the cycle gauge, custodian decision, 2026-12-27, changes meaning).** Subcore 17-B §6.1 adds the pace of started projects as a second lever beside new starts: faster when the gauge is low and slower when it is high, only where viable, under terms set in the contract, and never stopped. Aligned Subcores 7-P §5.2 and 7-Q §5.2, which had limited the throttle to new starts. Committed.
 
 **Two thousand seven hundred and ninety-seventh move (Draft Subcore 4-E creative works and commercial grants, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 5.3, 5.4, 8.4, 8.6 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-eighth move (Balance spending between regions, custodian decision, 2026-12-27, changes meaning).** New Subcore 17-B §8 divides steady work and adjustable spending between regions by a published formula: by default half by population, and half weighted for how far the region's median sentient falls below the adopter's median and how far its lower-earning half falls below its own. Essentials follow need and are never limited by it. Records moves from §8 to §9. Updated Chapter Seventeen §3 and the README. Committed.
 
 **Next file:** [README.md](README.md)
