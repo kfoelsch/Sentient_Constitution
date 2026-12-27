@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 1 · Partial 59 · Recheck 5 · No tracked draft 68
-- Current complete draft units: 10887/59736 (18.2%; heading × language); partial 304, stale 10849, invalid 0, missing 37696, other/duplicate 0
+- Current complete draft units: 11096/59736 (18.6%; heading × language); partial 304, stale 10849, invalid 0, missing 37487, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,7 +24,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1520 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 6 | 2 | 6 | 798/8569 | 7 |
+| 04 · Chapter Four: Foundational Rights | 14 | 0 | 6 | 2 | 6 | 1007/8569 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 893/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1444 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 39 | 0 | 2 | 0 | 37 | 874/18411 | 1 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 573 | 16 | 571 | 1984 | 0 |
-| Bengali (bn) | 573 | 16 | 571 | 1984 | 0 |
-| Spanish (es) | 573 | 16 | 571 | 1984 | 0 |
-| Persian (fa) | 573 | 16 | 571 | 1984 | 0 |
-| French (fr) | 573 | 16 | 571 | 1984 | 0 |
-| Hindi (hi) | 573 | 16 | 571 | 1984 | 0 |
-| Indonesian (id) | 573 | 16 | 571 | 1984 | 0 |
-| Japanese (ja) | 573 | 16 | 571 | 1984 | 0 |
-| Korean (ko) | 573 | 16 | 571 | 1984 | 0 |
-| Marathi (mr) | 573 | 16 | 571 | 1984 | 0 |
-| Portuguese (pt) | 573 | 16 | 571 | 1984 | 0 |
-| Russian (ru) | 573 | 16 | 571 | 1984 | 0 |
-| Tamil (ta) | 573 | 16 | 571 | 1984 | 0 |
-| Telugu (te) | 573 | 16 | 571 | 1984 | 0 |
-| Thai (th) | 573 | 16 | 571 | 1984 | 0 |
-| Turkish (tr) | 573 | 16 | 571 | 1984 | 0 |
-| Urdu (ur) | 573 | 16 | 571 | 1984 | 0 |
-| Vietnamese (vi) | 573 | 16 | 571 | 1984 | 0 |
-| Chinese (zh) | 573 | 16 | 571 | 1984 | 0 |
+| Arabic (ar) | 584 | 16 | 571 | 1973 | 0 |
+| Bengali (bn) | 584 | 16 | 571 | 1973 | 0 |
+| Spanish (es) | 584 | 16 | 571 | 1973 | 0 |
+| Persian (fa) | 584 | 16 | 571 | 1973 | 0 |
+| French (fr) | 584 | 16 | 571 | 1973 | 0 |
+| Hindi (hi) | 584 | 16 | 571 | 1973 | 0 |
+| Indonesian (id) | 584 | 16 | 571 | 1973 | 0 |
+| Japanese (ja) | 584 | 16 | 571 | 1973 | 0 |
+| Korean (ko) | 584 | 16 | 571 | 1973 | 0 |
+| Marathi (mr) | 584 | 16 | 571 | 1973 | 0 |
+| Portuguese (pt) | 584 | 16 | 571 | 1973 | 0 |
+| Russian (ru) | 584 | 16 | 571 | 1973 | 0 |
+| Tamil (ta) | 584 | 16 | 571 | 1973 | 0 |
+| Telugu (te) | 584 | 16 | 571 | 1973 | 0 |
+| Thai (th) | 584 | 16 | 571 | 1973 | 0 |
+| Turkish (tr) | 584 | 16 | 571 | 1973 | 0 |
+| Urdu (ur) | 584 | 16 | 571 | 1973 | 0 |
+| Vietnamese (vi) | 584 | 16 | 571 | 1973 | 0 |
+| Chinese (zh) | 584 | 16 | 571 | 1973 | 0 |
 
 ## Published translations and review
 
@@ -140,7 +140,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | untracked | 0/342 | — |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | untracked | 0/779 | — |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
-| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | partial | 608/1064 | [coverage](2026-12-27/ch04g_adoption_transition_architecture/coverage.json) |
+| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | partial | 817/1064 | [coverage](2026-12-27/ch04g_adoption_transition_architecture/coverage.json) |
 
 </details>
 

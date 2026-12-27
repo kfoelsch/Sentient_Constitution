@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2690:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2690_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2690_ARCHIVED_2026-12-27.md) (base commit `c0be107778`). Entries retain their original wording.
-
-**Two thousand six hundred and ninety-first move (Subcore 4-G chart: Push 1 also leads to Push 4, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 1 to Push 4, because section 7 says that Push 4 migrates the legacy landscape mapped in Push 1. The link through Push 3 stays. Invisible spacer links were adjusted to keep the chart centered and free of crossings. No operative text changed. Committed.
+**Historical moves 2626–2691:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2691_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2691_ARCHIVED_2026-12-27.md) (base commit `ce7fae951a`). Entries retain their original wording.
 
 **Two thousand six hundred and ninety-second move (Subcore 4-G chart: Push 3 also leads to section 9, custodian, asked in session, 2026-12-27, chart only).** The section 3 chart now has a direct link from Push 3 to section 9, because section 9 trains the staff of Push 3 institutions as well as those of Push 4 and Push 5. No operative text changed. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and thirty-ninth move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.3, 6, 6.1, 6.2, 6.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
 **Two thousand seven hundred and fortieth move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§7, 7.1, 7.2, 7.3, 7.4, 7.5, 8, 8.1, 8.2, 8.3, 9, 9.1, 9.2, 9.3, 10, 10.1, 10.2, 10.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
+
+**Two thousand seven hundred and forty-first move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§11, 11.1, 11.2, 11.2.1, 11.2.2, 11.2.3, 11.3, 11.4, 11.5, 11.6, 11.7 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
 **Next file:** [README.md](README.md)
