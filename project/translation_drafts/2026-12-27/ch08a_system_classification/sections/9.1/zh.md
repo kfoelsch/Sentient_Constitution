@@ -1,0 +1,16 @@
+<!-- locale: zh -->
+<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- canonical-section-sha256: 718084e895774c14d4a5fea8d6cebd2981ae0d6c676b28f7fe3edd3be1d60bd6 -->
+<!-- source-title: 9.1 Where a Challenge Goes -->
+<!-- source-anchor: #91-where-a-challenge-goes -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="91-where-a-challenge-goes"></a>
+#### 9.1 质疑提交何处
+
+基于[领域特定重大性](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality)的分类认定通过已有途径质疑，不增设办公室、论坛或费用：
+
+- **系统：** [CS-8.305 §7.4 质疑系统分类记录](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record)；
+- **机构：**
+  - [子核心9-F §4.2 重新开启的触发条件](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers)；以及
+  - [子核心9-F §5 质疑认证](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification)。

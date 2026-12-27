@@ -43,7 +43,7 @@ This Subcore implements those duties in the systems layer.
 - [Identity Data Protection](definitions/privacy_and_information.md#defc21-identity-data-protection)
 - [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary)
 
-It also carries out the collection, retention, and use disciplines in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Those homes own meaning. Types, access defaults, and handling rules here carry them out and may not be read to narrow them. Each restricted or non-accessible type names its privacy homes in [§7 Data Classifications](#privacy-link).
+It also carries out the collection, retention, and use disciplines in [Chapter Two §12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination). Those homes own meaning. Types, access defaults, and handling rules here carry them out and may not be read to narrow them. Each restricted or non-accessible type names its privacy homes in [§7 Data Classifications](#74-privacy-link).
 
 Subcore 4-A and Subcores 4-B to 4-E carry four groups of rules:
 
@@ -213,7 +213,7 @@ The privacy rules in [Chapter Two §12.2.3 Privacy and Informational Self-Determ
 - minimize collection, retention, and access to what that purpose needs
 - obtain informed [consent](definitions/agency_consent_expression.md#defp-s12-consent) or another constitutionally adequate authority where required
 
-The band rules put these protections into practice. They do not replace the [privacy provisions](#privacy-link) named for each type.
+The band rules put these protections into practice. They do not replace the [privacy provisions](#74-privacy-link) named for each type.
 
 Where more than one type applies, the **most-restrictive** applicable protections govern ([§3 Determination of Classification](#3-determination-of-classification)). Band membership does **not** displace **Type O** publication duties or **Type E** survival-coordination duties.
 
@@ -443,15 +443,24 @@ These type letters name different kinds of data and how they are usually shared 
 
 **Access-posture bands.** Types are grouped by **default access posture** so shared band rules in [§4 Access-posture bands](#4-access-posture-bands) apply once. Band order below is for reading clarity only — **not** a sensitivity ranking.
 
-**Open / accessible by default** — strong presumption of openness or accessibility; hold-backs are narrow ([§4 Access-posture bands](#4-access-posture-bands)):
+<a id="71-open-and-audit-accessible-bands"></a>
+#### 7.1 Open and Audit-Accessible Bands
+
+Open / accessible by default types carry a strong presumption of openness or accessibility with narrow hold-backs ([§4 Access-posture bands](#4-access-posture-bands)):
+
 - **Type O** — Open public oversight baseline disclosure data: [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) for oversight and contestability, including lawful substitutes where Type G, Type E, or other source stays non-public or non-baseline; open by default (strong presumption).
 - **Type E** — Environmental, emergency, and survival-coordination data: environment, infrastructure, emergency, and other content streams needed to stay safe and coordinate harm prevention; accessible by default (strong presumption); published Public Oversight Baseline Disclosure artifacts drawn from it are Type O.
 - **Public K** — identity and verification information authorized or required to be public; accessible for its authorized identification or verification purpose, subject to overlapping protections.
 
-**Audit-accessible, not public** — fully auditable; not public by default; public face is Type O ([§4 Access-posture bands](#4-access-posture-bands)):
+Audit-accessible, not public types are fully auditable but not public by default; their public face is Type O ([§4 Access-posture bands](#4-access-posture-bands)):
+
 - **Type G** — Governance and operational source data: sensitive records of how systems are run, decided, risked, and challenged; fully auditable through structured or qualified audit access, but not public by default.
 
-**Restricted by default** — purpose-limited access; consent or justified override as the type requires ([§4 Access-posture bands](#4-access-posture-bands)):
+<a id="72-restricted-by-default-band"></a>
+#### 7.2 Restricted by Default Band
+
+Restricted by default types carry purpose-limited access, with consent or justified override as each type requires ([§4 Access-posture bands](#4-access-posture-bands)):
+
 - **Business, history, and identity:**
   - **Type F** — Confidential Business and Functional Information: internal business or functional information with a justified need for restricted access; subject to audit, disclosure, and the protections of every applicable type.
   - **Type H** — Non-personal system and operational history: non-personal records of events, operations, transactions, and dependencies; restricted by default.
@@ -461,20 +470,28 @@ These type letters name different kinds of data and how they are usually shared 
   - **Type S** — Safety, security, and restricted investigation data: temporary exploit-, investigation-, or compromise-sensitive material; restricted by default, time-bound, and review-bound.
   - **Type Y** — Yours: writing, media, code, designs, and other works a sentient creates or provides, while private or shared; restricted by default, with release, reuse, and retention under the creator's direction.
 
-**Public by creator release** — open to all by the creator's choice, and withdrawable by the creator:
+<a id="73-creator-release-commercial-grants-and-non-accessible-bands"></a>
+#### 7.3 Creator Release, Commercial Grants, and Non-Accessible Bands
+
+Public by creator release types are open to all by the creator's choice and withdrawable by the creator:
+
 - **Type W** — Works, published: Type Y works the creator has released publicly; openly accessible while the creator keeps them public, still under the creator's control, and deleted on the creator's request.
 
-**Licensed or assigned** — commercial use by another party under a recorded grant; the creator keeps reserved rights ([§4 Access-posture bands](#4-access-posture-bands)):
+Licensed or assigned types cover commercial use by another party under a recorded grant, while the creator keeps reserved rights ([§4 Access-posture bands](#4-access-posture-bands)):
+
 - **Type U** — Use-licensed: Type Y or Type W works the creator has licensed to one named party for commercial use, for a fixed term; the license cannot be passed on, and the work returns to the creator when it ends.
 - **Type T** — Transferred: works whose commercial rights the creator has assigned to a rights-holder, who may transfer them onward. The rights end with the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*). They may be reclaimed by the creator if the work is shelved under [Subcore 4-E §7.1 Type T Access and Handling Duties](subcore_04.050_data_types_creative_works_and_grants.md#71-type-t-access-and-handling-duties).
 
 **Shared works** made of more than one contributor's **Type Y** or **Type W** data are governed by [Subcore 4-E §5 Shared Works](subcore_04.050_data_types_creative_works_and_grants.md#5-shared-works). **Commercial grants** of either kind are governed by [Subcore 4-E §8 Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#8-commercial-grants).
 
-**Non-accessible by default** — consent or justified override only ([§4 Access-posture bands](#4-access-posture-bands)):
+Non-accessible by default types allow access only on consent or justified override ([§4 Access-posture bands](#4-access-posture-bands)):
+
 - **Type N** — Neurocognitive and internal data: thoughts, feelings, and other inner states, including reconstructions or inferences of them; non-accessible by default.
 
-<a id="privacy-link"></a>
-**Privacy link.** The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type K**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** in [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) and [Subcore 4-E Creative Works and Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t). Those definitions and Articles own meaning. The type rules implement them and may not be read to narrow them.
+<a id="74-privacy-link"></a>
+#### 7.4 Privacy Link
+
+The restricted and non-accessible bands carry out the [**Def.C2** (*Privacy (Informational)* — peer-level cluster head)](definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head) privacy cluster at the systems layer. **Type H**, **Type I**, **Type K**, **Type N**, **Type S**, and **Type Y** each name their **privacy homes** in [Subcore 4-D Restricted and Non-Accessible Data Types](subcore_04.040_data_types_restricted_and_non_accessible.md#subcore-4-d-restricted-and-non-accessible-data-types-f-h-i-k-n-s) and [Subcore 4-E Creative Works and Commercial Grants](subcore_04.050_data_types_creative_works_and_grants.md#subcore-4-e-creative-works-and-commercial-grants-y-w-u-t). Those definitions and Articles own meaning. The type rules implement them and may not be read to narrow them.
 
 Open and audit-accessible types do not switch privacy off. Personal or relational content inside **Type E**, **Type G**, or **Type O** material is typed **I** where it concerns an identified or reasonably identifiable sentient, non-personal system history is typed **H**, and internal-state content is typed **N**, under [§3 Determination of Classification](#3-determination-of-classification) and handled under the more protective type. [Privacy (Informational)](definitions/privacy_and_information.md#defc22-privacy-informational) maps each privacy category to its type.
 

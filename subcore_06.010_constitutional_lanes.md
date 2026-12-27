@@ -650,19 +650,27 @@ Where investigative, security-support, or enforcement-adjacent bodies exercise m
 - **When local independence is not credible:** apply stricter independence, external-participation, or backup-route requirements.
 
 #### 8.1 Non-Forum Investigative, Security-Support, and Enforcement Roles
-This subsection sets out the non-forum investigative, security-support, and enforcement roles:
+This subsection sets out the non-forum investigative, security-support, and enforcement roles.
 
-**Investigation and protection:**
+<a id="811-investigation-and-protection"></a>
+##### 8.1.1 Investigation and Protection
+
+Fact-finding and protective-security roles are separated from charging, adjudication, and coercive command:
 
 - **Investigators** develop, preserve, analyze, and explain facts. They may recommend referral, closure, remediation, or further lawful process, but they do not decide charges, sanctions, final liability, final constitutional meaning, or final standing effects.
 - **Exceptional Powers Review Office (ERO):** this Independent Body investigates the conduct of every exceptional-powers body, including enforcement, under [Subcore 7-W Exceptional Powers Review Office](subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office). It has the same limits as other investigators.
-- **Independent security-support providers** may protect sentients, evidence, official records, facilities, or forum access; assess security risk; advise on stabilization; and support lawful protective measures. They must not become:
-  - ordinary local enforcement or constitutional enforcement command;
-  - detention command;
-  - private coercive enforcement; or
-  - a way to bypass public authorization and review.
+- **Independent security-support providers:**
+  - **May:** protect sentients, evidence, official records, facilities, or forum access, assess security risk, advise on stabilization, and support lawful protective measures.
+  - **Must not become:**
+    - ordinary local enforcement or constitutional enforcement command;
+    - detention command;
+    - private coercive enforcement; or
+    - a way to bypass public authorization and review.
 
-**Enforcement and charging:**
+<a id="812-local-and-constitutional-enforcement"></a>
+##### 8.1.2 Local and Constitutional Enforcement
+
+Operational enforcement bodies execute lawful orders within their assigned mandate without monopolizing investigations:
 
 - **Local enforcement:**
   - **May:** secure scenes, stabilize emergencies, execute lawful custody or access-control steps, serve process, carry out immediate protection, execute forum orders within local scope, or provide comparable local operational support.
@@ -670,6 +678,12 @@ This subsection sets out the non-forum investigative, security-support, and enfo
 - **Constitutional enforcement:**
   - **May:** execute forum orders, preservation duties, Rights-Floor safeguards, system-alignment conditions, institutional-compliance measures, anti-capture remedies, and cross-jurisdiction enforcement steps within lawful scope.
   - **Oversight ties:** because it often depends on technical records, audit trails, forensic methods, system controls, and compliance architecture, it must remain especially tied to Technical standards, Integrity oversight, and forum-review safeguards.
+
+<a id="813-charging-and-alignment-enforcement-authorities"></a>
+##### 8.1.3 Charging and Alignment Enforcement Authorities
+
+Charging and alignment-enforcement authorities pursue claims and remedies before forums without controlling fact-finding or adjudication:
+
 - **Charging authorities:**
   - **May:** decide, within lawful scope, whether to bring charges, file civil or public-law claims, take settlement positions, or choose litigation strategy.
   - **Must not:** monopolize the underlying fact-development, suppress independent preservation, or make continued investigation depend on a desired litigation outcome.

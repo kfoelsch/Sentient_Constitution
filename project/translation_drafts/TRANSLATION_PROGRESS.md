@@ -683,4 +683,6 @@ all 19 locales as unreviewed drafts. The source slot is released. Remaining
 work includes alignment of the rest of Def.O1.8, the separate Auditability
 SPC changes from move 1881, terminology, links and fluent review.
 
-Subcore 8-A system classification is partially drafted in [Subcore 8-A system classification](2026-12-27/ch08a_system_classification/README.md). Sections 1–5, 3.1–3.6, 4.1–4.2, 5.1–5.3, 6–8 and 8.1–8.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
+Subcore 8-A system classification is fully drafted in [Subcore 8-A system classification](2026-12-27/ch08a_system_classification/README.md). All 34 headings have unreviewed drafts in all 19 languages.
+
+Subcore 7-F public safety office is partially drafted in [Subcore 7-F public safety office](2026-12-27/ch07f_public_safety_office/README.md). Sections 2.2, 2.3, 3 and 10 have unreviewed drafts in all 19 languages. Other headings remain pending.

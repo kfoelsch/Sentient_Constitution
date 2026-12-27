@@ -261,7 +261,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 4-G §11.4 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties).
+- Canonical owner: [Subcore 4-G §12.2 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#122-interim-enforcement-of-restraint-duties).
 - Upstream: [Article XXXIII-B](../core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
@@ -290,7 +290,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - a [Forum Case Record](forums_and_routing.md#defa25-forum-case-record), which the forum opens once it takes the case; and
     - a shortfall in a delivery duty that is not yet enforceable, which the Rights-Floor attainment ledger tracks as an attainment gap.
   - **Depends on:** [Adoption Transition](adoption_and_transition.md#defc-i2-adoption-transition).
-  - The rules for opening, holding, and referring it are stated in [Subcore 4-G §11.4 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#114-interim-enforcement-of-restraint-duties); this entry gives only the meaning of the term.
+  - The rules for opening, holding, and referring it are stated in [Subcore 4-G §12.2 Interim Enforcement of Restraint Duties](../subcore_04.070_adoption_transition_architecture.md#122-interim-enforcement-of-restraint-duties); this entry gives only the meaning of the term.
 <a id="restraint-record-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*

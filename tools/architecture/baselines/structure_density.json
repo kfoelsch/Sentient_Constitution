@@ -1059,10 +1059,6 @@
       "snippet": "ungrouped | Article XXXIII-E: Adoption Transition Authority Limits and Reauthorization | - administrative convenience;"
     },
     {
-      "key": "core_04.060_rights_part_g.md::6fd9107dc568",
-      "snippet": "overlong | Article XXXIII-C: Rights-Floor Attainment Path, Priorities, and Measurement | - **Attainment is measured, not asserted:** Attainment and readiness mu"
-    },
-    {
       "key": "core_04.060_rights_part_g.md::76e8d2e66c5f",
       "snippet": "ungrouped | Article XXXII-B: Periodic Revalidation and Transparent Change | - **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)"
     },
@@ -5375,14 +5371,6 @@
       "snippet": "ungrouped | Publication and High-Impact Communication | - [Publication Truthfulness and Recklessness Floor](truth_and_publication.md#defo25-publication-trut"
     },
     {
-      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::11156078df02",
-      "snippet": "ungrouped | 7. Independence and Conflicts of Interest | - **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, seriou"
-    },
-    {
-      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::16475e6d6f04",
-      "snippet": "ungrouped | 8. Corrective and Preventive Action | - **Class C and above:** the correction comes from an analysis at a Class C or higher System or Inst"
-    },
-    {
       "key": "subcore_04.010_data_types.md::49a0dc214d13",
       "snippet": "overlong | 4.6.2 Disclosure, consent, and sharing | - **A sentient's own disclosure:** A sentient may share its own Type I personal data with a recipien"
     },
@@ -5463,44 +5451,12 @@
       "snippet": "ungrouped | SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T) | - **Type Y**: yours;"
     },
     {
-      "key": "subcore_04.050_data_types_creative_works_and_grants.md::4637554785ad",
-      "snippet": "overlong-prose | 7.1 Type T Access and Handling Duties | **Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-hol"
-    },
-    {
-      "key": "subcore_04.050_data_types_creative_works_and_grants.md::8cd21db806ac",
-      "snippet": "overlong | 8.1 What Can Be Granted | - **Type H**, **Type I**, **Type K**, **Type N**, and **Type S** data — non-personal system history,"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::02ca1cb8b22d",
-      "snippet": "ungrouped | 11.9 Publication | - **Live ledger:** the ledger is published continuously and updated as new measurements and verifica"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::0ef78a632959",
-      "snippet": "inline-list | 11.9 Publication | - **Major progress report:** at least every three months, and at every phase gate, the institution p"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::12419c563b6c",
-      "snippet": "inline-list | 11.9 Publication | - **Content of the live ledger:** a plain-language dashboard showing, for each domain, the starting "
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::7ff01c65caad",
-      "snippet": "ungrouped | 11.6 Verification (Scaled to Material Stake) | - **Lower stake:** self-reported with an audit trail and periodic independent spot-checks."
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::eaa57a4a3646",
-      "snippet": "ungrouped | 11.8 Status and Consequences | - **On track:** at or ahead of the current milestone."
-    },
-    {
       "key": "subcore_06.010_constitutional_lanes.md::111eebd40f3f",
       "snippet": "inline-list | 7.3.2 Verify-or-Authorize Seat | - **May not:** be held by the initiating seat for the same act or by anyone in the requester's contr"
     },
     {
       "key": "subcore_06.010_constitutional_lanes.md::16004935271e",
       "snippet": "inline-list | 7.3.3 Record Seat | - **May not:** verify the facts of anything it enters; enter on its own judgment or on a requester's"
-    },
-    {
-      "key": "subcore_06.010_constitutional_lanes.md::2eefb97e1ceb",
-      "snippet": "inline-list | 8.1 Non-Forum Investigative, Security-Support, and Enforcement Roles | - **Independent security-support providers** may protect sentients, evidenc"
     },
     {
       "key": "subcore_06.010_constitutional_lanes.md::3d3d9e889026",

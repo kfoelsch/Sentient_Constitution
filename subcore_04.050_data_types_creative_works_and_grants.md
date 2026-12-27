@@ -144,9 +144,16 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
 
 *In plain terms: use a creator's work only for what they asked, keep it as long as they want, hand it back in full whenever they leave, and never treat uploading or publishing as permission to do something else with it.*
 
-**Core duty.** **Type Y** data must remain under the **creator's direction**. Systems may use it only for purposes the creator requested or consented to. Retention, release, and deletion follow the creator's direction, subject only to justified holds disclosed at commitment or, where a later hold arises, disclosed to the creator wherever that disclosure does not itself create material risk.
+<a id="311-core-duty"></a>
+##### 3.1.1 Core Duty
 
-**Access.** Systems must:
+**Type Y** data must remain under the **creator's direction**. Systems may use it only for purposes the creator requested or consented to. Retention, release, and deletion follow the creator's direction, subject only to justified holds disclosed at commitment or, where a later hold arises, disclosed to the creator wherever that disclosure does not itself create material risk.
+
+<a id="312-use-consent-retention-and-export"></a>
+##### 3.1.2 Use, Consent, Retention, and Export
+
+Systems must honor creator-directed scope, obtain fresh consent for any secondary use, and support full-fidelity export:
+
 - **Use and consent:**
   - use **Type Y** only to deliver what the creator requested, to operate and secure the system, and to meet justified legal or safety duties
   - obtain fresh consent under the shared consent-integrity standard in [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands) for **any other use**, including:
@@ -160,11 +167,19 @@ Works are easy to copy and hard to take back. Without clear types, a system can 
     - [Subcore 4-B §7.2 Continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability)
     - **Article XXIV** (*Interoperability, Portability, and Exit Integrity*)
     - **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*)
-- **Recipients and attribution:**
-  - let **recipients** keep and carry copies of works released to them, within the scope of that release and subject to [§5](#5-shared-works) (*Shared Works*)
-  - preserve creator **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*)
 
-**Handling — prohibited.** Systems managing **Type Y** data must **not:**
+<a id="313-recipients-and-attribution"></a>
+##### 3.1.3 Recipients and Attribution
+
+Systems must protect recipient copies within release scope and preserve creator attribution:
+
+- let **recipients** keep and carry copies of works released to them, within the scope of that release and subject to [§5](#5-shared-works) (*Shared Works*)
+- preserve creator **attribution** under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*)
+
+<a id="314-prohibited-handling"></a>
+##### 3.1.4 Prohibited Handling
+
+Systems managing **Type Y** data must **not:**
 - **Consent and release scope:**
   - treat upload, storage, sharing, or publication as consent to any other use
   - **widen** a work's release scope without the creator's direction
@@ -380,9 +395,10 @@ These rules cover contributors who cannot act and contributors who disagree:
 
 *In plain terms: the licensee may do what the grant says, for as long as it says, and nothing more. It cannot pass the right on, and a company that buys the licensee does not get it automatically. The creator cannot cancel a fair deal partway through, but can end it if the licensee breaks it. When the grant ends, the work goes back to the creator.*
 
-**Core duty.** A **Type U** work remains the **creator's** work. Systems may use it for commercial purposes only within the grant's recorded scope, term, and conditions, and only by the named licensee. Every other use follows the creator's direction under [§3](#3-type-y-yours) (*Type Y: Yours*) and [§4](#4-type-w-works-published) (*Type W: Works, Published*).
+<a id="611-core-duty-and-access"></a>
+##### 6.1.1 Core Duty and Access
 
-**Access.** Systems must:
+A **Type U** work remains the **creator's** work. Systems may use it for commercial purposes only within the grant's recorded scope, term, and conditions, and only by the named licensee. Every other use follows the creator's direction under [§3](#3-type-y-yours) (*Type Y: Yours*) and [§4](#4-type-w-works-published) (*Type W: Works, Published*). Systems must:
 - **Grant and term:**
   - let the licensee exercise the grant in full for its whole term, including through hosts, contractors, and distributors acting **on the licensee's behalf** and under its responsibility — this is not a transfer;
   - keep the grant **fixed for its term**: the creator may not revoke it partway through, except for the licensee's material violation, through an accessible and timely dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), or under the reserved rights in [§8](#8-commercial-grants) (*Commercial Grants*);
@@ -391,9 +407,15 @@ These rules cover contributors who cannot act and contributors who disagree:
   - carry out the creator's directions on release, withdrawal, and deletion under [§3](#3-type-y-yours) (*Type Y: Yours*) and [§4](#4-type-w-works-published) (*Type W: Works, Published*) for every copy **outside** the grant, while the licensee keeps the copies it needs to exercise the grant until the grant ends; and
   - give the creator, on request, a timely account of how the work is being used under the grant, including sales and payments owed.
 
-**Change of licensee.** If the licensee is merged, acquired, or reorganized, or transfers the business that uses the work, the grant does **not** pass to the successor unless the creator consents under the shared consent-integrity standard in [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands). The successor may finish delivering copies and services already sold under the grant, and must then stop.
+<a id="612-change-of-licensee"></a>
+##### 6.1.2 Change of Licensee
 
-**Handling — prohibited.** Systems managing **Type U** data must **not:**
+If the licensee is merged, acquired, or reorganized, or transfers the business that uses the work, the grant does **not** pass to the successor unless the creator consents under the shared consent-integrity standard in [Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands). The successor may finish delivering copies and services already sold under the grant, and must then stop.
+
+<a id="613-prohibited-handling"></a>
+##### 6.1.3 Prohibited Handling
+
+Systems managing **Type U** data must **not:**
 - **Transfers and authorized use:**
   - **sell, assign, sublicense, pledge, or otherwise pass** the grant or the work to any other party, whether directly, through an affiliate, or through a change of control;
   - use the work beyond the grant's recorded scope, term, territory, or medium;
@@ -459,12 +481,15 @@ Examples include:
 
 *In plain terms: the rights-holder runs the commercial side of the work and can sell it on, but every sale is recorded, the time limit keeps running, and the creator's reserved rights travel with the work. Rights cannot be bought to bury a work: if the rights-holder neither uses nor offers it, the rights go back to the creator.*
 
-**Core duty.** A **Type T** work is under the **rights-holder's direction** for the commercial rights assigned. That direction:
+<a id="711-core-duty-and-access"></a>
+##### 7.1.1 Core Duty and Access
+
+A **Type T** work is under the **rights-holder's direction** for the commercial rights assigned. That direction:
 
 - lasts no longer than the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*); and
 - is always subject to the creator's reserved rights in [§8](#8-commercial-grants) (*Commercial Grants*).
 
-**Access.** Systems must:
+Systems must:
 - let the rights-holder exercise, divide, license, or transfer the assigned rights, provided that each transfer or division is entered on the chain-of-title record before it takes effect and carries every condition of the original assignment with it;
 - during the **open-licensing phase** of a functional work under **Article XXIII-F** (*Inventions, Processes, and Functional Systems*), let anyone use the work on payment of the published fee — the rights-holder may not refuse, delay, or add conditions;
 - keep both of these free of the rights-holder's control:
@@ -472,15 +497,26 @@ Examples include:
   - lawful quotation, criticism, and reporting under **Article XXIII-E** (*Creative and Expressive Works*) and **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*); and
 - honor the creator's reserved rights in [§8](#8-commercial-grants) (*Commercial Grants*) whoever holds the work.
 
-**Use it or return it.** Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public. A rights-holder may show, through the dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
+<a id="712-use-it-or-return-it"></a>
+##### 7.1.2 Use It or Return It
 
-**End of the term.** When the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) ends, or is shortened under those Articles:
+Rights may not be held to keep a work from the public. Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of **three years** — or a different period set by adopters, with published justification, through [Chapter Twenty-Three Incorporation](core_23.000_incorporation.md) incorporation — the creator may reclaim the assigned rights. The reclaimed work returns to **Type Y**, or to **Type W** if the creator keeps it public.
+
+A rights-holder may show, through the dispute path under **Article XXX-C** (*Timely Resolution and Anti-Delay Floor*), that a delay was justified and time-bound; commercial preference alone is not a justification. This rule implements the [access-preserving reward and anti-warehousing controls](corpus_joint_structure/cjs_03.130_continuity_operations.md#access-preserving-reward-and-anti-warehousing-controls) under **CJS-3.130 §17** (*interoperability, portability, and exit-integrity terms*).
+
+<a id="713-end-of-the-term"></a>
+##### 7.1.3 End of the Term
+
+When the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*) ends, or is shortened under those Articles:
 - the rights-holder's control ends, and the work leaves **Type T**;
 - a work that was publicly released may then be freely copied, used, and built on by anyone. The creator's attribution and other reserved rights continue, and systems hosting the work may keep offering it;
 - a work that was publicly released returns to the creator as **Type W** for copies the creator holds or a system holds on the creator's behalf, but the creator's deletion right under [§4](#4-type-w-works-published) (*Type W: Works, Published*) does **not** reach copies others lawfully made; and
 - a work that was never publicly released returns to the creator as **Type Y**.
 
-**Handling — prohibited.** Systems managing **Type T** data must **not:**
+<a id="714-prohibited-handling"></a>
+##### 7.1.4 Prohibited Handling
+
+Systems managing **Type T** data must **not:**
 - **Transfer and term:**
   - transfer the work without entering the transfer on the chain-of-title record, or in a way that drops any condition of the original assignment;
   - use an assignment, reassignment, re-release, new edition, or draft history to restart or extend the term under **Article XXIII-E** (*Creative and Expressive Works*) or **Article XXIII-F** (*Inventions, Processes, and Functional Systems*);
@@ -503,15 +539,32 @@ Examples include:
 
 #### 8.1 What Can Be Granted
 
-A commercial grant may cover only **works** that are **Type Y** or **Type W** when the grant is made. In particular:
-- **Data excluded from commercial grants:**
-  - **Type H**, **Type I**, **Type K**, **Type N**, and **Type S** data — non-personal system history, personal data, identity and verification data, inner states, and investigation material — can **never** be licensed or assigned as **Type U** or **Type T**. Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)). The sale of **Type I personal data** is barred outright by the [onward-transfer rule](subcore_04.010_data_types.md#46-onward-transfer-of-type-i-personal-data), and consent cannot waive that. A work that contains such data may still be licensed or assigned and distributed within the grant where its embedded information may lawfully be disclosed under [Subcore 4-A §4.6.4 Biography and historical use](subcore_04.010_data_types.md#464-biography-and-historical-use) or other applicable authority. The data inside it keeps its own type and protections ([§3](#3-type-y-yours) (*Type Y: Yours*)); the grant gives no separate right to extract or broker it;
-  - **Type G**, **Type E**, and **Type O** data — governance records, survival-coordination data, and public oversight disclosure — can **never** be licensed or assigned to escape audit, accessibility, or disclosure duties ([Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification));
-- **Creators and hosting:**
-  - an institution, system, or other non-sentient party is never the **creator** of a work. Where employees, contractors, or members make a work, they are its creators, and the institution holds commercial rights in it only through **Type U** or **Type T**;
-  - rights a system needs only to host, store, display, or deliver a work at the creator's request are **not** a commercial grant. They are service use under [§3](#3-type-y-yours) (*Type Y: Yours*), and a system may not enlarge them into a grant; and
-- **Multiple contributors:**
-  - [§5](#5-shared-works) (*Shared Works*): in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share of the work is material, unless they agreed otherwise in advance.
+A commercial grant may cover only **works** that are **Type Y** or **Type W** when the grant is made.
+
+<a id="811-data-excluded-from-commercial-grants"></a>
+##### 8.1.1 Data Excluded from Commercial Grants
+
+Non-work data types can never be licensed or assigned as **Type U** or **Type T**:
+
+- **Type H, Type I, Type K, Type N, and Type S data:** non-personal system history, personal data, identity and verification data, inner states, and investigation material can **never** be licensed or assigned as **Type U** or **Type T**:
+  - Their sharing and transfer stay under their own type's consent rules and anti-capture limits ([Subcore 4-A §4 Access-posture bands](subcore_04.010_data_types.md#4-access-posture-bands)). The sale of **Type I personal data** is barred outright by the [onward-transfer rule](subcore_04.010_data_types.md#46-onward-transfer-of-type-i-personal-data), and consent cannot waive that.
+  - A work that contains such data may still be licensed or assigned and distributed within the grant where its embedded information may lawfully be disclosed under [Subcore 4-A §4.6.4 Biography and historical use](subcore_04.010_data_types.md#464-biography-and-historical-use) or other applicable authority. The data inside it keeps its own type and protections ([§3](#3-type-y-yours) (*Type Y: Yours*)); the grant gives no separate right to extract or broker it;
+- **Type G, Type E, and Type O data** ([Subcore 4-A §6 Anti-Circumvention and Integrity of Classification](subcore_04.010_data_types.md#6-anti-circumvention-and-integrity-of-classification)): governance records, survival-coordination data, and public oversight disclosure can **never** be licensed or assigned to escape audit, accessibility, or disclosure duties;
+
+<a id="812-creators-and-hosting"></a>
+##### 8.1.2 Creators and Hosting
+
+Only sentients are creators, and routine service hosting is not a commercial grant:
+
+- an institution, system, or other non-sentient party is never the **creator** of a work. Where employees, contractors, or members make a work, they are its creators, and the institution holds commercial rights in it only through **Type U** or **Type T**;
+- rights a system needs only to host, store, display, or deliver a work at the creator's request are **not** a commercial grant. They are service use under [§3](#3-type-y-yours) (*Type Y: Yours*), and a system may not enlarge them into a grant;
+
+<a id="813-multiple-contributors"></a>
+##### 8.1.3 Multiple Contributors
+
+Multi-contributor works follow the shared-works rules for separable and blended contributions:
+
+- [§5](#5-shared-works) (*Shared Works*): in a work with more than one contributor, each contributor grants only their own part of a separable work. A grant covering a blended work needs the direction of every contributor whose share of the work is material, unless they agreed otherwise in advance.
 
 
 #### 8.2 Making a Grant
@@ -530,17 +583,32 @@ A grant is valid only where it meets the shared consent-integrity standard in [S
 
 #### 8.3 Reserved Rights
 
-These rights stay with the creator under every **Type U** license and every **Type T** assignment. They cannot be licensed, assigned, or waived in advance, and they travel with the work to every later licensee or rights-holder:
-- **Attribution and integrity:**
-  - **Attribution:** the creator keeps their attribution under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), and may ask to have it removed or replaced by a pseudonym;
-  - **Integrity and anti-fraud:** no one may present an altered work as the creator's unaltered work, or attribute to the creator a work they did not make;
-- **Identity, training, and protection:**
-  - **Identity, likeness, and inner life:** where a work also carries **Type I** or **Type N** data or the creator's likeness, those protections and **Article IX-A** (*Self-Ownership of Likeness and Reputation*) continue in full, including the creator's right to have such content withdrawn or removed under the applicable type's rules;
-  - **Training-data use:** use of the work as training data needs the creator's own consent under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), given specifically for that use and with the revocation pathway that Article requires. A general license or assignment does not include it;
-  - **Protection from targeted harm:** content that creates material risk of targeted harm to the creator may be withdrawn through documented, independent, timely review under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), on the same terms as [§5.4](#54-copies-held-by-recipients) (*Copies Held by Recipients*);
-- **Copy and reclaim:**
-  - **A personal copy:** the creator may keep a full-fidelity copy for their own personal records, and export it under [Subcore 4-B §7.2 Continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability), but may not use it to compete with the grant; and
-  - **Use it or return it:** the reclaim right under [§7.1](#71-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
+These rights stay with the creator under every **Type U** license and every **Type T** assignment. They cannot be licensed, assigned, or waived in advance, and they travel with the work to every later licensee or rights-holder.
+
+<a id="831-attribution-and-integrity"></a>
+##### 8.3.1 Attribution and Integrity
+
+Creators keep their attribution and protection against misrepresentation of their work:
+
+- **Attribution:** the creator keeps their attribution under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), and may ask to have it removed or replaced by a pseudonym;
+- **Integrity and anti-fraud:** no one may present an altered work as the creator's unaltered work, or attribute to the creator a work they did not make;
+
+<a id="832-identity-training-and-protection"></a>
+##### 8.3.2 Identity, Training, and Protection
+
+Personal data, training-data consent, and protection against targeted harm remain with the creator:
+
+- **Identity, likeness, and inner life:** where a work also carries **Type I** or **Type N** data or the creator's likeness, those protections and **Article IX-A** (*Self-Ownership of Likeness and Reputation*) continue in full, including the creator's right to have such content withdrawn or removed under the applicable type's rules;
+- **Training-data use:** use of the work as training data needs the creator's own consent under **Article IX-D** (*Creative Work, Training-Data Use, and Anti-Displacement*), given specifically for that use and with the revocation pathway that Article requires. A general license or assignment does not include it;
+- **Protection from targeted harm:** content that creates material risk of targeted harm to the creator may be withdrawn through documented, independent, timely review under **CJS-3.125 §12** (*burden-of-justification and constraint terms*), on the same terms as [§5.4](#54-copies-held-by-recipients) (*Copies Held by Recipients*);
+
+<a id="833-personal-copy-and-reclaim"></a>
+##### 8.3.3 Personal Copy and Reclaim
+
+Creators keep a personal copy for their own personal archive and the right to reclaim shelved assignments:
+
+- **A personal copy:** the creator may keep a full-fidelity copy for their own personal records, and export it under [Subcore 4-B §7.2 Continuity-critical collection and exportability](subcore_04.020_data_governance_and_control.md#72-continuity-critical-collection-and-exportability), but may not use it to compete with the grant; and
+- **Use it or return it:** the reclaim right under [§7.1](#71-type-t-access-and-handling-duties) (*Type T Access and Handling Duties*).
 
 
 #### 8.4 The Grant Record

@@ -1,0 +1,16 @@
+<!-- locale: fr -->
+<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- canonical-section-sha256: 718084e895774c14d4a5fea8d6cebd2981ae0d6c676b28f7fe3edd3be1d60bd6 -->
+<!-- source-title: 9.1 Where a Challenge Goes -->
+<!-- source-anchor: #91-where-a-challenge-goes -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="91-where-a-challenge-goes"></a>
+#### 9.1 Où va une contestation
+
+Une décision de classification fondée sur [Matérialité propre au domaine](definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality) se conteste par la voie existante, sans ajouter de bureau, forum ni frais :
+
+- **Pour un système :** [CS-8.305 §7.4 Contester le dossier de classification du système](corpus_systems/cs_08.305_system_classification_machinery.md#74-challenge-the-system-classification-record) ;
+- **Pour une institution :**
+  - [Sous-noyau 9-F §4.2 Motifs de réouverture](subcore_09.060_institutional_alignment_certification_records_recertification.md#42-reopening-triggers) ; et
+  - [Sous-noyau 9-F §5 Contestation d’une certification](subcore_09.060_institutional_alignment_certification_records_recertification.md#5-challenging-a-certification).

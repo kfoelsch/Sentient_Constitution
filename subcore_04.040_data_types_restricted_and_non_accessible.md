@@ -147,18 +147,29 @@ Type H is non-personal, so the personal-data privacy homes do not attach to it a
 
 *In plain terms: keep system records only for a real purpose and only as long as needed, keep them open to audit, and never use them to work out who a sentient is or what it thinks. Once the information can identify a sentient, it is personal data and Type I rules apply.*
 
-**Core duty:**
+<a id="411-core-duty"></a>
+##### 4.1.1 Core Duty
+
+Type H collection and use are strictly purpose-limited and require reclassification for materially different uses:
+
 - Collect, keep, and use **Type H** only for **specific, defined, legitimate** purposes, such as running, securing, maintaining, auditing, or improving a system, and only to the **minimum necessary** for those purposes.
 - Using it for a materially different purpose requires **re-classification** under [Subcore 4-B §4.1 Reclassification and lifecycle governance](subcore_04.020_data_governance_and_control.md#41-reclassification-and-lifecycle-governance) and a documented justification under **CJS-3.125 §12** (*burden-of-justification and constraint terms*).
 
-**Access and retention.** Systems must:
+<a id="412-access-and-retention"></a>
+##### 4.1.2 Access and Retention
+
+Systems must preserve necessary operational and audit access while minimizing retention:
+
 - allow access to the extent necessary for system operation, accountability, dispute resolution, and audit, and keep structured or qualified audit access effective wherever the information is also **Type G**
 - **minimize retention**:
   - do not retain beyond the period necessary for the justified purpose
   - periodically review stored data for deletion or aggregation
   - scale retention to system impact, dispute and audit needs, reversibility requirements, and the risk that persistent accumulation enables re-identification or surveillance
 
-**Re-identification limit.** Where aggregation, analysis, or linkage of **Type H** would make a sentient reasonably identifiable, or would enable inference of internal states, the resulting data is **Type I** or **Type N** under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification), and it must meet that type's requirements before that use begins. Systems managing **Type H** data must **not**:
+<a id="413-re-identification-limit"></a>
+##### 4.1.3 Re-Identification Limit
+
+Where aggregation, analysis, or linkage of **Type H** would make a sentient reasonably identifiable, or would enable inference of internal states, the resulting data is **Type I** or **Type N** under [Subcore 4-A §3 Determination of Classification](subcore_04.010_data_types.md#3-determination-of-classification), and it must meet that type's requirements before that use begins. Systems managing **Type H** data must **not**:
 - **Reconstruction and profiling:**
   - expose, combine, or retain **Type H** in ways that create **latent reconstruction** of **Type I** or **Type N** data
   - use **Type H** to single out, profile, score, or track sentients; such use makes the data **Type I**, subject to the personal-history safeguards in [§5 Type I](#5-type-i-personal-data)
@@ -454,7 +465,7 @@ Shared consent-integrity and security-/intelligence-use record duties are in [Su
       - **scope of impact**
       - **oversight or authorization** pathway
       - **outcomes, findings, or corrective actions** where applicable
-  - **Components that are also Type H, Type I, Private K, or Type N**, including protected-party, witness, or at-risk location and contact data, which are **Type I**, and any standing cryptographic keys or credentials, which are **Private K**: keep them under that type's restricted or non-accessible posture. Expiry ends the security or investigation basis for withholding them. It does **not** make them disclosable; **Private K** keys and credentials are retired only by rotation, revocation, or irreversible destruction. Release beyond the **Type O** summary above requires that type's own consent or justified-override route under its privacy homes ([Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#privacy-link))
+  - **Components that are also Type H, Type I, Private K, or Type N**, including protected-party, witness, or at-risk location and contact data, which are **Type I**, and any standing cryptographic keys or credentials, which are **Private K**: keep them under that type's restricted or non-accessible posture. Expiry ends the security or investigation basis for withholding them. It does **not** make them disclosable; **Private K** keys and credentials are retired only by rotation, revocation, or irreversible destruction. Release beyond the **Type O** summary above requires that type's own consent or justified-override route under its privacy homes ([Subcore 4-A §7 Data Classifications](subcore_04.010_data_types.md#74-privacy-link))
 
 A lapsed or skipped revalidation must **not** become a route to exposing a protected party.
 

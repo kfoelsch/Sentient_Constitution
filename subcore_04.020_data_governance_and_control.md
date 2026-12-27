@@ -79,6 +79,9 @@ A type says what data is; governance says what a system may do with it. Without 
 
 *In plain terms: bigger impact means stricter access, more transparency, deeper audit, and stronger justification — you cannot claim light rules while causing heavy outside effects. When access is allowed or required, it must arrive in time to be useful.*
 
+<a id="31-scaling-access-and-handling"></a>
+#### 3.1 Scaling Access and Handling
+
 Access and handling must scale with:
 - **impact on sentients, the environment, and the info-sphere**
 - stakeholder dependency
@@ -92,6 +95,9 @@ Higher-impact systems and actions require:
 - **Comprehension and justification:**
   - **more comprehensible presentation** where affected stakeholders must understand or act on the data (**CJS-3.120 §8** (*comprehensibility and cognitive accessibility terms*))
   - **stronger justification** for restriction or access (**CJS-3.125 §12** (*burden-of-justification and constraint terms*))
+
+<a id="32-timeliness-fidelity-and-external-effects"></a>
+#### 3.2 Timeliness, Fidelity, and External Effects
 
 Where access is **required or permitted** under the applicable type, it must be **timely enough for the lawful purpose**. That duty scales with [Material Impact](definitions/materiality_and_scrutiny.md#defo-s14-material-impact) and [Proportionality](definitions/harm_and_proportionality.md#defa-i7-proportionality). It does **not** create a duty of public availability for types that are restricted or non-accessible by default.
 
@@ -379,9 +385,15 @@ A rule for one institution may be stricter than this default.
 
 For **Class A**, **Class B**, and **Class C** systems and institutions, [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) — the **Type O** public-baseline content defined in **[Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data)** — is **public by default** and must be released as **Type O**, subject to the substitute and holding-back rules below.
 
-**Certification data, all classes.** The published content of every [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) and [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) is **Type O**, whatever the system class or institution class, as [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems or institutions.
+<a id="61-certification-data-across-all-classes"></a>
+#### 6.1 Certification Data Across All Classes
 
-**Scope of the baseline.** What Public Oversight Baseline Disclosure must cover is **mapped from**:
+The published content of every [System Certification Record](definitions/system_certification.md#defc-s82-system-certification-record) and [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) is **Type O**, whatever the system class or institution class, as [Subcore 4-C §5 Type O](subcore_04.030_data_types_open_and_audit.md#5-type-o-open-public-oversight-baseline-disclosure-data) defines it. The substitute and holding-back rules below apply to it as they do to the baseline. This does not extend the full Public Oversight Baseline Disclosure to Class L or Class P systems or institutions.
+
+<a id="62-scope-of-the-baseline"></a>
+#### 6.2 Scope of the Baseline
+
+What Public Oversight Baseline Disclosure must cover is **mapped from**:
 
 - **For systems:** the governing [System Charter](definitions/systems_institutions_charters.md#defc-s911-system-charter), the assigned system class under **CS-8.305** (*System classification machinery*) and [Subcore 8-A — System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification), and observed [System Boundaries](definitions/systems_institutions_charters.md#defc-s99-system-boundaries);
 - **For institutions:** the governing [Institutional Charter](definitions/systems_institutions_charters.md#defc-s96-institutional-charter), the assigned institution class under [Subcore 9-B §3.1 Institution Class](subcore_09.020_institutional_alignment_certification_evaluation.md#31-institution-class), and observed institutional scope.
@@ -393,7 +405,10 @@ System Charter and Institutional Charter fields — purpose, in-scope and out-of
   - for systems, in the [System Data Types Record](definitions/system_certification.md#defc-s84-system-data-types-record) under **[Subcore 8-F §3 System Certification Record](subcore_08.060_system_alignment_certification_records_recertification.md#3-system-certification-record)** and [§8 CS-4.305 §8 System Data Types Record Governance](corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-8-system-data-types-record-governance); and
   - for institutions, in the [Institutional Certification Record](definitions/institutional_certification.md#defc-i22-institutional-certification-record) under [Subcore 9-F §3.1 Minimum Record Contents](subcore_09.060_institutional_alignment_certification_records_recertification.md#31-minimum-record-contents).
 
-**Substitutes for non-public or restricted source data.** If raw disclosure of **Type G**, **Type E**, or other protected source would harm privacy, identity, internal-state protection, safety, security, or an active restricted investigation, or if full release would exceed Public Oversight Baseline Disclosure, publish the strongest feasible **Type O** substitute instead — for example:
+<a id="63-substitutes-for-non-public-or-restricted-source-data"></a>
+#### 6.3 Substitutes for Non-Public or Restricted Source Data
+
+If raw disclosure of **Type G**, **Type E**, or other protected source would harm privacy, identity, internal-state protection, safety, security, or an active restricted investigation, or if full release would exceed Public Oversight Baseline Disclosure, publish the strongest feasible **Type O** substitute instead — for example:
 - aggregation
 - de-identification
 - summary or delayed disclosure
@@ -402,7 +417,10 @@ A de-identified, aggregate, or pooled substitute counts only where re-identifica
 
 Keep the underlying official records under their original type unless lawfully reclassified. Where full public release is inappropriate, **structured or qualified audit access** to **Type G** or other non-public source must remain available in parallel under **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*) and **CJS-3.110 §4** (*transparency levels and audit-access terms*), and must **not** replace [Public Oversight Baseline Disclosure](definitions/transparency_and_audit.md#defo15-public-oversight-baseline-disclosure).
 
-**Holding back.** Any limit on **Type O** baseline release must be:
+<a id="64-holding-back"></a>
+#### 6.4 Holding Back
+
+Any limit on **Type O** baseline release must be:
 - **Scope and justification:**
   - narrow
   - documented
