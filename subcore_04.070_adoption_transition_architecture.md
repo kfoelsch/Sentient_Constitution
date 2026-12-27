@@ -588,7 +588,10 @@ A floor is declared enforceable on set criteria, by an independent party, and on
   - **When verification is due:** Verification is itself due inside the intake target of:
     - the Tier that matches the enforceability scope's class; or
     - Tier B, for an enforceability scope that is not a system class.
-- **Declaration bound:** The declaration is due inside the bound set in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), counted from when the verified criteria are met. The plan states the bound for each enforceability scope; it may be shorter than that bound, not longer. Withholding beyond it is self-created delay for **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) purposes.
+- **Declaration bound:**
+  - **When the declaration is due:** The declaration is due inside the bound set in **Article XXXIII-B** (*Restraint Duties, Delivery Duties, and Enforcement Readiness*), counted from when the verified criteria are met.
+  - **The plan's own bound:** The plan states the bound for each enforceability scope. It may be shorter than the bound above, not longer.
+  - **Withholding past the bound:** Withholding the declaration beyond the bound is self-created delay for **Article XXXIII-E** (*Adoption Transition Authority Limits and Reauthorization*) purposes.
 
 <a id="1132-contest-staging-and-evidence"></a>
 ##### 11.3.2 Contest, Staging, and Evidence

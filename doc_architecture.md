@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2668:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2668_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2668_ARCHIVED_2026-12-27.md) (base commit `5d2704c8`). Entries retain their original wording.
-
-**Two thousand six hundred and sixty-ninth move (Draft Chapter Twenty-Two expansion and supremacy, custodian, asked in session, 2026-12-26).** Drafted all 15 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2626–2669:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2669_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2669_ARCHIVED_2026-12-27.md) (base commit `8d44a6a1`). Entries retain their original wording.
 
 **Two thousand six hundred and seventieth move (Custodian sign-off for definitions/corpus_and_authority.md, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off on `definitions/corpus_and_authority.md`. The sign-off covers the whole file as of move 2668. Recorded in `tools/architecture/custodian_signoff.json`. Committed.
 
@@ -1873,5 +1871,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and seventeenth move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 7 and 8 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
 
 **Two thousand seven hundred and eighteenth move (Subcore 4-G section 11.3 Clock item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Clock** item now has sub-bullets for when the clock starts, no delay by the ledger owner, and when verification is due. The two bold labels in 11.3 are now numbered 11.3.1 and 11.3.2, and the readiness evidence for institutions, capability, and culture is now in sub-bullets. One SECTION-SPLIT-01 and two STRUCTURE-DENSITY-01 baseline entries were cleared. No duty or clock changed. Committed.
+
+**Two thousand seven hundred and nineteenth move (Subcore 4-G section 11.3.1 Declaration bound item split into sub-bullets, custodian, asked in session, 2026-12-27, layout only).** The **Declaration bound** item now has sub-bullets for when the declaration is due, the plan's own bound, and withholding past the bound. No duty or bound changed. Committed.
 
 **Next file:** [README.md](README.md)
