@@ -46,7 +46,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
   - holds each body's reserves in its own account within one pool (§4 *Holding the Reserves*);
   - holds these reserves of each tier, on the same terms as a body's reserve, with the tier in the place of the body:
     - the emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding); and
-    - the stabilization reserve under [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve);
+    - the stabilization reserve under [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve);
   - receives and tracks each scheduled contribution, and watches whether each tier's emergency money is ready (§5 *Receiving Contributions*); and
   - releases reserve funds to a body by rule (§6 *Releasing Funds*);
 - **Its bounds:**
@@ -244,7 +244,7 @@ The office verifies eligibility and pays on time:
   - the draw is of a kind that Chapter Seven §4 (*Protected Funding*) allows, shown by a published shortfall or a late budget, or by the body's published surge figures or program costs for a draw that leaves the reserve at or above its minimum; and
   - the account holds enough.
 - **Emergency response reserves:** on a tier's request, the office checks only that a declaration is in force, that the draw is of a kind [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding) allows, and that the account holds enough. It pays on the day it is asked, and does not hold the payment back while the Public Audit Office verifies it.
-- **Stabilization reserves:** on a tier's request, the office checks only that the certified gauge setting allows a draw, that the draw is within the limits of [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve), and that the account holds enough.
+- **Stabilization reserves:** on a tier's request, the office checks only that the certified gauge setting allows a draw, that the draw is within the limits of [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve), and that the account holds enough.
 - **How fast:** for every other draw, it pays by the payment date the body names, and never later than the Tier A outer bound of [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline). A draw for a surge or for program costs is paid on the body's published figures and is not held back while the Public Audit Office verifies them.
 
 <a id="62-limits-recovery-and-closure"></a>

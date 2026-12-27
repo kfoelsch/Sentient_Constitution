@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T17:30:43+00:00",
+  "generated_at": "2026-12-27T17:47:40+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -3823,15 +3823,15 @@
         {"header":"6.2 Work for Those Who Lose It","level":4,"line_start":284,"line_end":291,"anchor":"#62-work-for-those-who-lose-it"},
         {"header":"6.3 When Prices Rise in a Slump","level":4,"line_start":292,"line_end":302,"anchor":"#63-when-prices-rise-in-a-slump"},
         {"header":"6.4 Through the Seasons","level":4,"line_start":303,"line_end":314,"anchor":"#64-through-the-seasons"},
-        {"header":"7. The Stabilization Reserve","level":3,"line_start":315,"line_end":367,"anchor":"#7-the-stabilization-reserve"},
-        {"header":"7.1 How It Fills and Pays","level":4,"line_start":330,"line_end":341,"anchor":"#71-how-it-fills-and-pays"},
-        {"header":"7.2 Its Target","level":4,"line_start":342,"line_end":351,"anchor":"#72-its-target"},
-        {"header":"7.3 Rules for Using It","level":4,"line_start":352,"line_end":367,"anchor":"#73-rules-for-using-it"},
-        {"header":"8. Balancing Spending Between Regions","level":3,"line_start":368,"line_end":442,"anchor":"#8-balancing-spending-between-regions"},
-        {"header":"8.1 What Is Balanced","level":4,"line_start":383,"line_end":396,"anchor":"#81-what-is-balanced"},
-        {"header":"8.2 How the Money Is Divided","level":4,"line_start":397,"line_end":411,"anchor":"#82-how-the-money-is-divided"},
-        {"header":"8.3 Environmental Condition","level":4,"line_start":412,"line_end":428,"anchor":"#83-environmental-condition"},
-        {"header":"8.4 Keeping It Fair","level":4,"line_start":429,"line_end":442,"anchor":"#84-keeping-it-fair"},
+        {"header":"7. Balancing Spending Between Regions","level":3,"line_start":315,"line_end":389,"anchor":"#7-balancing-spending-between-regions"},
+        {"header":"7.1 What Is Balanced","level":4,"line_start":330,"line_end":343,"anchor":"#71-what-is-balanced"},
+        {"header":"7.2 How the Money Is Divided","level":4,"line_start":344,"line_end":358,"anchor":"#72-how-the-money-is-divided"},
+        {"header":"7.3 Environmental Condition","level":4,"line_start":359,"line_end":375,"anchor":"#73-environmental-condition"},
+        {"header":"7.4 Keeping It Fair","level":4,"line_start":376,"line_end":389,"anchor":"#74-keeping-it-fair"},
+        {"header":"8. The Stabilization Reserve","level":3,"line_start":390,"line_end":442,"anchor":"#8-the-stabilization-reserve"},
+        {"header":"8.1 How It Fills and Pays","level":4,"line_start":405,"line_end":416,"anchor":"#81-how-it-fills-and-pays"},
+        {"header":"8.2 Its Target","level":4,"line_start":417,"line_end":426,"anchor":"#82-its-target"},
+        {"header":"8.3 Rules for Using It","level":4,"line_start":427,"line_end":442,"anchor":"#83-rules-for-using-it"},
         {"header":"9. Records, Audit, and Challenge","level":3,"line_start":443,"line_end":471,"anchor":"#9-records-audit-and-challenge"}
       ]
     },

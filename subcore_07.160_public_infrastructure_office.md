@@ -191,7 +191,7 @@ The office holds a dedicated **Countercyclical Infrastructure Reserve**, kept se
 - **Steady formula inflow:** assemblies enact a published baseline funding formula (such as a fixed share of public capital revenue or trend output) that flows into the office's program account each funding cycle.
 - **Unraidable in booms:** unspent capital inflows during booms accumulate in the reserve up to a published target cap and may never be diverted, lent, pledged, or swept back into general spending.
 - **Draw order:** during a verified slowdown or recession, the office draws on its reserve first.
-  - **Then the stabilization reserve:** next comes what the budget gives it under [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve).
+  - **Then the stabilization reserve:** next comes what the budget gives it under [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve).
   - **Borrowing last:** only when both are exhausted while a verified recession continues under the fiscal-brake pause of [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) may pre-authorized countercyclical borrowing proceed, strictly within the polity's debt ceiling and debt-path rules and published with its purpose.
 - **Restored in recovery:** once verified slack closes, surplus inflows refill the reserve before any discretionary capital expansion above the baseline floor.
 

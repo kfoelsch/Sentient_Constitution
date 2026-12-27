@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 17-B is the constitutional owner of **how much the public spends, when, and where**: the spending range, the three spending groups, the cycle gauge, the stabilization reserve, and the balance between regions.
+Subcore 17-B is the constitutional owner of **how much the public spends, when, and where**: the spending range, the three spending groups, the cycle gauge, the balance between regions, and the stabilization reserve.
 
 ---
 
@@ -47,9 +47,9 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
   - the three spending groups (**section 4**);
   - the cycle gauge (**section 5**); and
   - how spending moves along it (**section 6**);
-- **With what, and where:**
-  - the stabilization reserve (**section 7**); and
-  - the balance between regions (**section 8**); and
+- **Where, and with what:**
+  - the balance between regions (**section 7**); and
+  - the stabilization reserve (**section 8**); and
 - **Answering for it:** what is published and how it is challenged (**section 9**).
 
 **Out of scope:** This Subcore does not:
@@ -311,61 +311,8 @@ Work and need rise and fall with the seasons, even in a steady economy. The gaug
 - **Place by place:** each region plans by its own seasons, whether they come from weather, harvests, visitors, or school terms.
 - **Timing only:** moving work within the fiscal year does not change its total for the year, and is never a reason to delay an essential.
 
-<a id="7-the-stabilization-reserve"></a>
-### 7. The Stabilization Reserve
-
-<details>
-<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
-
-- Upstream: [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
-- Read with: [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
-
-</details>
-
-<br>
-
-*In plain terms: save in good years, spend the savings in bad ones, and borrow only after that.*
-
-<a id="71-how-it-fills-and-pays"></a>
-#### 7.1 How It Fills and Pays
-
-Every adopter keeps a **stabilization reserve**. Money flows into it or out of it at one rate, the **reserve flow**, which moves smoothly with the gauge setting:
-
-- **Filling:**
-  - **At the boom mark:** it fills fastest, with all the revenue above what the economy would bring in at trend.
-  - **At the normal mark:** it still fills, slowly, by default at a yearly amount equal to one two-hundredth of trend output.
-- **Paying out:**
-  - **At the recession mark:** it pays out fastest. By default, that is half of the balance it held when paying out began, for each year.
-  - **The turning point:** filling slows as the gauge falls below the normal mark, and stops halfway to the recession mark. Below that point the reserve pays out, slowly at first.
-
-<a id="72-its-target"></a>
-#### 7.2 Its Target
-
-The reserve grows toward a target, and slows as it gets there:
-
-- **Target:** by default, one tenth of trend output for all tiers together, which is a rough starting figure. It covers extra spending of one twentieth of trend output in each of two fiscal years.
-- **Near the target:** filling tapers off as the balance nears the target. Revenue left over pays down debt or lowers taxes for a time, as the assembly decides, and does not start new permanent spending.
-
-An adopter may set other default figures with published reasons, as long as the reserve still fills at the normal mark and the flow has no jumps.
-
-<a id="73-rules-for-using-it"></a>
-#### 7.3 Rules for Using It
-
-The reserve is opened by the gauge, not by a vote:
-
-- **What it pays for, in this order:**
-  1. essentials, where need has risen or revenue has fallen;
-  2. steady work, where revenue has fallen; and
-  3. adjustable spending that speeds up under section 6.
-- **What comes first:**
-  - **Essentials:** they are paid before any money is set aside, and may draw faster than the reserve flow where need requires it.
-  - **Debt over the ceiling:** while public debt is above the debt ceiling, money that would fill the reserve brings debt down instead.
-- **Its place among other money:**
-  - **Before borrowing:** borrowing under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) covers only what the reserve flow cannot. An office with a countercyclical reserve of its own draws on that one first.
-  - **Kept safe:** [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, apart from the emergency response reserve of [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It is never lent, pledged, or spent on anything else.
-
-<a id="8-balancing-spending-between-regions"></a>
-### 8. Balancing Spending Between Regions
+<a id="7-balancing-spending-between-regions"></a>
+### 7. Balancing Spending Between Regions
 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
@@ -379,8 +326,8 @@ The reserve is opened by the gauge, not by a vote:
 
 *In plain terms: public money should follow sentients, not political favor. Each region gets money for the number who live there, and more where the typical sentient is worse off or the gap between them and those below is wide. Regions with damaged land, water, or air get help to recover. As a region catches up, the extra fades slowly.*
 
-<a id="81-what-is-balanced"></a>
-#### 8.1 What Is Balanced
+<a id="71-what-is-balanced"></a>
+#### 7.1 What Is Balanced
 
 These rules apply when a tier spends in its regions, or passes money to them:
 
@@ -393,8 +340,8 @@ These rules apply when a tier spends in its regions, or passes money to them:
 
 A region applies the same rules to the places within it. An adopter with no regions applies them to its places.
 
-<a id="82-how-the-money-is-divided"></a>
-#### 8.2 How the Money Is Divided
+<a id="72-how-the-money-is-divided"></a>
+#### 7.2 How the Money Is Divided
 
 A published formula sets a **regional amount** for each region, in three parts:
 
@@ -402,14 +349,14 @@ A published formula sets a **regional amount** for each region, in three parts:
 - **By economic condition:** by default, a quarter of the money is divided by population too, but with more weight for a region where either gap is wide:
   - **Between regions:** how far the region's median sentient falls below the median for the whole adopter; and
   - **Within the region:** how far the lower-earning half of the region falls below its own median.
-- **By environmental condition:** by default, the last quarter is divided under section 8.3.
+- **By environmental condition:** by default, the last quarter is divided under section 7.3.
 
 **How economic gaps are read:** the median is used and never the average, so that a few rich sentients cannot make a poor region look well off. Income is compared after tax and the cost of essentials, because the same pay buys less in some places.
 
 An assembly may change the three parts with published reasons, as long as each one still counts.
 
-<a id="83-environmental-condition"></a>
-#### 8.3 Environmental Condition
+<a id="73-environmental-condition"></a>
+#### 7.3 Environmental Condition
 
 This part of the money goes where the environment most needs protection and repair:
 
@@ -425,8 +372,8 @@ This part of the money goes where the environment most needs protection and repa
 
 Urgent action to stop harm that cannot be undone is an essential under section 4, and never waits for a regional amount.
 
-<a id="84-keeping-it-fair"></a>
-#### 8.4 Keeping It Fair
+<a id="74-keeping-it-fair"></a>
+#### 7.4 Keeping It Fair
 
 The formula is applied on these terms:
 
@@ -438,6 +385,59 @@ The formula is applied on these terms:
   - **Added, not swapped:** a region does not cut its own spending on the same purpose because this money arrives.
 - **No favors:** no one may raise, cut, or delay a regional amount because of how a region votes, who governs it, or what it says.
 - **Leaving the formula:** an assembly may depart from it for a named line by open vote, on the terms of section 5.4.
+
+<a id="8-the-stabilization-reserve"></a>
+### 8. The Stabilization Reserve
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
+- Read with: [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
+
+</details>
+
+<br>
+
+*In plain terms: save in good years, spend the savings in bad ones, and borrow only after that.*
+
+<a id="81-how-it-fills-and-pays"></a>
+#### 8.1 How It Fills and Pays
+
+Every adopter keeps a **stabilization reserve**. Money flows into it or out of it at one rate, the **reserve flow**, which moves smoothly with the gauge setting:
+
+- **Filling:**
+  - **At the boom mark:** it fills fastest, with all the revenue above what the economy would bring in at trend.
+  - **At the normal mark:** it still fills, slowly, by default at a yearly amount equal to one two-hundredth of trend output.
+- **Paying out:**
+  - **At the recession mark:** it pays out fastest. By default, that is half of the balance it held when paying out began, for each year.
+  - **The turning point:** filling slows as the gauge falls below the normal mark, and stops halfway to the recession mark. Below that point the reserve pays out, slowly at first.
+
+<a id="82-its-target"></a>
+#### 8.2 Its Target
+
+The reserve grows toward a target, and slows as it gets there:
+
+- **Target:** by default, one tenth of trend output for all tiers together, which is a rough starting figure. It covers extra spending of one twentieth of trend output in each of two fiscal years.
+- **Near the target:** filling tapers off as the balance nears the target. Revenue left over pays down debt or lowers taxes for a time, as the assembly decides, and does not start new permanent spending.
+
+An adopter may set other default figures with published reasons, as long as the reserve still fills at the normal mark and the flow has no jumps.
+
+<a id="83-rules-for-using-it"></a>
+#### 8.3 Rules for Using It
+
+The reserve is opened by the gauge, not by a vote:
+
+- **What it pays for, in this order:**
+  1. essentials, where need has risen or revenue has fallen;
+  2. steady work, where revenue has fallen; and
+  3. adjustable spending that speeds up under section 6.
+- **What comes first:**
+  - **Essentials:** they are paid before any money is set aside, and may draw faster than the reserve flow where need requires it.
+  - **Debt over the ceiling:** while public debt is above the debt ceiling, money that would fill the reserve brings debt down instead.
+- **Its place among other money:**
+  - **Before borrowing:** borrowing under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) covers only what the reserve flow cannot. An office with a countercyclical reserve of its own draws on that one first.
+  - **Kept safe:** [Subcore 7-U Public Reserve Office](subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, apart from the emergency response reserve of [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It is never lent, pledged, or spent on anything else.
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

@@ -250,7 +250,7 @@ Where a shortfall in the protected floors or reserve contributions of line 2 is 
 
 - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Schedule*), lowest-numbered first, enough to cover the shortfall and to refill, on the published schedule, what the bodies' reserves paid in the meantime. This applies whether or not public debt has passed the ceiling of §7.1 (*The Ceiling*).
 - **Notice:** the steps take effect when the tax notice period of Subcore 17-A §8 (*Notice before effect*) ends. The bodies' reserves keep their floors paid until then, under [Chapter Seven §4.3 Shortfalls](core_07.000_independent_bodies.md#43-shortfalls).
-- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve) pays before any borrowing, as the cycle gauge allows.
+- **In an emergency or recession:** while the brake is paused under §8 (*Pause in an Emergency or Recession*), the governing authority covers the shortfall by borrowing within the ceiling instead, and steps switch on only if it does not. The stabilization reserve of [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve) pays before any borrowing, as the cycle gauge allows.
 - **No more than needed:** the office collects for a body's reserves no more than its published schedule calls for, and nothing for a reserve already at its target under [Chapter Seven §4.2 The Reserve](core_07.000_independent_bodies.md#42-the-reserve). Steps switched on under this subsection raise no more than the shortfall and the refills.
 - **Replaced or ended:** steps switched on under this subsection switch off, highest-numbered first, when the assembly enacts measures that the office certifies cover the same amount, or when the shortfall and the refills are fully paid.
 
@@ -402,7 +402,7 @@ While the brake is paused or below full strength:
 
 - **Reserves before borrowing:** borrowing covers only what these reserves cannot:
     - **In a declared emergency:** the emergency response reserve pays the costs of the response first, under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding); and
-    - **In a slowdown or recession:** the stabilization reserve pays first, under [Subcore 17-B §7 The Stabilization Reserve](subcore_17.020_public_spending.md#7-the-stabilization-reserve).
+    - **In a slowdown or recession:** the stabilization reserve pays first, under [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve).
 - **Borrowing published:** the office publishes the debt taken on and its purpose.
 - **Floors still first:** the order of §6 (*Protected Commitments Paid First*) still applies.
 

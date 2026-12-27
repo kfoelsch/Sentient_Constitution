@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2754:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2754_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2754_ARCHIVED_2026-12-27.md) (base commit `b1a43a69f4`). Entries retain their original wording.
-
-**Two thousand seven hundred and fifty-fifth move (Create the Public Essentials Supply Office, Subcore 7-AM, custodian decision, 2026-12-27, changes meaning).** From the same decision card. New `subcore_07.390_public_essentials_supply_office.md` creates a thirty-ninth office, which answers for food and farming, water, power, connectivity and hosting, treatment places, and school places. It measures, funds, and arranges supply under Subcore 4-H, and runs no farm, utility, clinic, or school. Homes stay with Subcore 7-Z, and medicines and prevention with Subcore 7-Y. Added to Chapter Seven §7.3.1 (whose *Remedy, housing, and support* group is now two groups), the office chart, the *Works with* lists, the README, `chapter_numbers.json`, and the footer chain, with links from Subcores 7-P, 7-R, 7-V, 7-Y, and 7-Z. Committed.
+**Historical moves 2626–2755:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2755_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2755_ARCHIVED_2026-12-27.md) (base commit `7475fe19c`). Entries retain their original wording.
 
 **Two thousand seven hundred and fifty-sixth move (Chapter Eleven section 4, What Contribution Brings, custodian decision, 2026-12-27, changes meaning).** From the same decision card. Verified work on a needed-work list brings fair pay, a gain share, paid learning, help to start, proof that travels, and recognition. The benefits attach to the work, never to a Standing Record or a total. Section 4.4 says what contribution never brings: more or faster essentials, extra votes, lighter consequences, tradable credits, or any loss for a sentient who contributes nothing. Defaults the custodian may change: a gain share of one-fifth of the verified gain, never above one-half, with half of it held until the gain has lasted a full funding cycle. The owner line, purpose, and chapter scope now name contribution benefits. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and third move (Draft Subcore 4-A data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 3.1, 3.2, 3.3, 4.1.3 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand eight hundred and fourth move (Draft Subcore 2-B root cause analysis and corrective action, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5 in all 19 languages. Compared these sections with the signed baseline at move 1977; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand eight hundred and fifth move (Swap the reserve and regional sections of Subcore 17-B, custodian decision, 2026-12-27, wording only).** *Balancing Spending Between Regions* is now Subcore 17-B §7, and *The Stabilization Reserve* is §8, just before *Records, Audit, and Challenge*. Updated the links in Subcores 7-H, 7-P, 7-Q, and 7-U. No rule changes. Committed.
 
 **Next file:** [README.md](README.md)
