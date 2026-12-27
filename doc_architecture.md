@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2688:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2688_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2688_ARCHIVED_2026-12-27.md) (base commit `7ab4418e37`). Entries retain their original wording.
-
-**Two thousand six hundred and eighty-ninth move (Tier 2 gate_qualified baseline cleared: 100 → 0, custodian, asked in session, 2026-12-27, no change of meaning).** Qualified all 100 bare "gate" references across 40 core, subcore, definition, and implementation files (naming authority gates, phase gates, go-live gates, certification gates, competency gates, verified-input gates, filing-integrity gates, sign-off gates, binding-effect gates, formation/operational gates, and replacing verb-form `that gate(s)` with `gating`/`controlling`). Resolved the two touched-line ripples (`core_05.000` §4.1 and `subcore_12.010` §3.9), shrinking `reference_density` (472 → 471) and `structure_density` (1723 → 1722), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+**Historical moves 2626–2689:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2689_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2689_ARCHIVED_2026-12-27.md) (base commit `6beeec0a2c`). Entries retain their original wording.
 
 **Two thousand six hundred and ninetieth move (Tier 2 desk check of electorate-growth defaults and CI-7.205 / CI-7.210 pending forms, custodian, asked in session, 2026-12-27, working review note only).** Added `project/reviews/electorate_growth_and_pending_forms_desk_check_2026-12-27.md` testing the default electorate-growth figures in Article VIII-D (1% / 10 sentients) and Subcore 19-C §7.2 (10% / 100 sentients) across community sizes from 20 to 100,000,000, and desk-testing all 13 forms tracked under `PENDING-TESTS-01` (`CI-7.205` §§1–6 and `CI-7.210` §§1–7). No binding text changed and no pending-test status was closed without custodian review. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and thirty-seventh move (Extend Subcore 7-F administrative translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4, 4.1, 4.3, 4.4, 4.5, 4.6, 9.2, 11, 11.2 and 11.6 in all 19 languages. Updated coverage hashes and the translation tracker. Section 1 remains partial and other headings remain pending. Committed.
 
 **Two thousand seven hundred and thirty-eighth move (Draft Subcore 4-G adoption transition sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 4, 4.1, 4.2 and 4.3 in all 19 languages. Verified the current source against the sign-off in move 2734. Added coverage hashes and updated the translation tracker. Other headings remain pending. Committed.
+
+**Two thousand seven hundred and thirty-ninth move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 5.1, 5.2, 5.3, 6, 6.1, 6.2, 6.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
 **Next file:** [README.md](README.md)
