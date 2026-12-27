@@ -710,3 +710,5 @@ Subcore 7-N public compensation office is partially drafted in [Subcore 7-N publ
 Subcore 7-P public infrastructure office is partially drafted in [Subcore 7-P public infrastructure office](2026-12-27/ch07p_public_infrastructure_office/README.md). Sections 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 7-Y public health office is partially drafted in [Subcore 7-Y public health office](2026-12-27/ch07y_public_health_office/README.md). Sections 3, 3.1, 3.2, 7.1, 7.2, 8.2, 9.4, 10 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 7-Q public ecology office is partially drafted in [Subcore 7-Q public ecology office](2026-12-27/ch07q_public_ecology_office/README.md). Sections 6 have unreviewed drafts in all 19 languages. Other headings remain pending.
