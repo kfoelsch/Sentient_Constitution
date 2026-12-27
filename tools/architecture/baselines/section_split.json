@@ -103,14 +103,6 @@
       "snippet": "§8.5 Emergency Production Orders: 4 groups"
     },
     {
-      "key": "core_18.000_enforcement.md::f0311beb05ef",
-      "snippet": "§6 Refusal, Stalling, and Evasion: 2 groups"
-    },
-    {
-      "key": "core_18.000_enforcement.md::fe479a070617",
-      "snippet": "§8 Routing to Special Enforcement: 3 groups"
-    },
-    {
       "key": "core_19.000_governance.md::c803a382b348",
       "snippet": "§8 Continuity of Public Functions and Handover: 8 groups, 3 run-in"
     },
@@ -239,10 +231,6 @@
       "snippet": "§9.2 Improvement Incentives: 3 groups"
     },
     {
-      "key": "subcore_07.030_public_stewardship_office.md::d058333352fa",
-      "snippet": "§13 Coordination Without Command: 2 groups"
-    },
-    {
       "key": "subcore_07.030_public_stewardship_office.md::d0e7df913939",
       "snippet": "§9.4 Fair Awards and Accountability: 4 groups"
     },
@@ -271,24 +259,8 @@
       "snippet": "§2 Why the Public Tax Office Exists: 4 groups, 1 run-in"
     },
     {
-      "key": "subcore_07.080_public_tax_office.md::69380d706f70",
-      "snippet": "§4 Revenue Administration: 2 groups"
-    },
-    {
-      "key": "subcore_07.090_public_disclosure_office.md::031ef529712a",
-      "snippet": "§8 Privacy and What It Keeps: 3 groups"
-    },
-    {
       "key": "subcore_07.090_public_disclosure_office.md::673761aa626e",
       "snippet": "§4 What It Collects: 9 groups, 9 run-in"
-    },
-    {
-      "key": "subcore_07.090_public_disclosure_office.md::9742c6daa94d",
-      "snippet": "§6 Reconciliation and Pattern Flags: 5 groups, 5 run-in"
-    },
-    {
-      "key": "subcore_07.090_public_disclosure_office.md::d1960138d061",
-      "snippet": "§5 The Influence Register: 2 groups"
     },
     {
       "key": "subcore_07.090_public_disclosure_office.md::ea461ddeeea6",

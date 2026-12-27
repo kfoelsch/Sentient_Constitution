@@ -204,15 +204,24 @@ An adopter may set lower thresholds, and never higher ones. An institution below
 
 *In plain terms: one public, searchable register shows, for each party, every body and matter it approached, and how much money, staff, and volume it used.*
 
-The office keeps the **influence register** and publishes it, open to everyone, searchable, and free of charge:
+The office keeps the **influence register** and publishes it, open to everyone, searchable, and free of charge, under the two subsections below.
 
-- **How it is organized:**
-  - **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
-  - **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
-- **What it shows, and when:**
-  - **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
-  - **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
-  - **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
+<a id="51-how-it-is-organized"></a>
+#### 5.1 How It Is Organized
+
+The register is indexed so readers can look up any party, body, or matter:
+
+- **Keyed by interested party:** each interested party has one entry that brings together every filing and declaration about it, with the others it acted with or through.
+- **Also by body and by matter:** a reader can also see, for each covered body and each matter, every party that approached it.
+
+<a id="52-what-it-shows-and-when"></a>
+#### 5.2 What It Shows, and When
+
+Each entry shows effort, publishes in time for response, and labels flags clearly:
+
+- **Extent of effort:** for each party and each matter, the register shows the money spent, the sentients and systems used, the number of contacts and campaigns, and the gifts offered, each over the twelve-month **gift-aggregation period** and since the party's first entry.
+- **In time to answer:** an entry is published within the seven-day **register entry period** of [Subcore 7-A §7 Selection-Funding Register](subcore_07.010_electoral_office.md#7-selection-funding-register), counted from filing, or within the 24-hour final-period window of §4 (*What It Collects*) for a contact made in the final decision period, and before the matter it concerns is decided, so that other participants can respond on the open Forum Case Record.
+- **Flags shown as flags:** each flag of §6 (*Reconciliation and Pattern Flags*) is shown with the party's answer, and is labeled as not a finding. Outcomes of the integrity process are added when they are published.
 
 <a id="6-reconciliation-and-pattern-flags"></a>
 ### 6. Reconciliation and Pattern Flags
@@ -229,25 +238,34 @@ The office keeps the **influence register** and publishes it, open to everyone, 
 
 *In plain terms: the office compares what each party said with what each body recorded. When they do not match, or when the influence records show a pattern of hidden or coordinated influence, the office sends it to the integrity process, which decides what it means.*
 
-**Reconciliation:** The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
+<a id="61-reconciliation"></a>
+#### 6.1 Reconciliation
+
+The office matches each declaration with the bodies' filings, and each filing with the declarations, for every interested party that must declare. Each of these is a **mismatch**:
 
 - a contact, gift, or campaign that a body filed and the party did not declare, or that the party declared and no body filed, and a funding change that a body reported and its funder did not file;
 - a declaration or filing that differs from the other in who, when, what was asked or offered, or how much;
 - a filing or declaration not made within the gift-register entry window, or within the final-period window for a contact made in the final decision period; and
 - a contact made in the seven-day closing window before a decision.
 
-**Pattern flags:** The office also flags these patterns across bodies, matters, and tiers:
+<a id="62-pattern-flags"></a>
+#### 6.2 Pattern Flags
+
+The office also flags these patterns across bodies, matters, and tiers:
 
 - **Concealment:** contacts, gifts, or later roles that appear in only one side's records, more than once;
 - **Coordinated campaigns:** similar approaches to several bodies by parties acting together or through intermediaries, or a campaign split up to stay below the "in volume" default of **Article XVI-D** (*Authentic Voices and System-Mediated Influence*) or the thresholds of §7 (*Major Influencers*);
 - **Revolving door:** later roles going to former members, panelists, officers, or staff who handled the party's matters; and
 - **Money after a decision:** gifts, funding changes, or selection funding that follow decisions favorable or adverse to the party.
 
-**Referral:** Each mismatch and each pattern flag is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+<a id="63-referral-notice-and-safeguards"></a>
+#### 6.3 Referral, Notice, and Safeguards
 
-**Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-F §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
+Flags and mismatches are referred under these safeguards:
 
-**No reward from flags:** No decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
+- **Referral:** Each mismatch and each pattern flag is an [integrity trigger](definitions/governance_architecture.md#defa-s45-integrity-trigger). The office refers it to the investigating seat under [Subcore 4-F §4 What a Trigger Sets Off](subcore_04.060_integrity_triggers_enforcement.md#4-what-a-trigger-sets-off), with the influence records it rests on, and may ask the Public Audit Office for a pinpointed audit under [Subcore 4-F §8 Disclosure Audits](subcore_04.060_integrity_triggers_enforcement.md#8-disclosure-audits). A mismatch or a flag is not a finding.
+- **Notice:** Before it publishes a flag, the office gives the party the draft and a chance to answer within a published time, and publishes the answer with the flag. Where the investigating seat delays notice to protect evidence under Subcore 4-F §4 (*What a Trigger Sets Off*), the office delays publication of the flag for the same time.
+- **No reward from flags:** No decision-maker or staff member is paid or ranked by the number of flags raised or referrals made.
 
 <a id="7-major-influencers"></a>
 ### 7. Major Influencers
@@ -310,16 +328,28 @@ For each major influencer the office keeps a **major-influencer record**, which 
 
 *In plain terms: the register shows who is pushing, for whom, and with how much. It never shows home addresses or private contact details, and it does not profile sentients who only spoke for themselves, unless they are public figures, such as anyone who holds or has held public office.*
 
-The office keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), and in addition:
+The office keeps identifiable data under [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy), and adds the rules in the three subsections below.
 
-- **Published or not:**
-  - **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
-  - **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
-- **Whose entries:**
-  - **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
-  - **Public figures are named:** a [public figure](definitions/governance_architecture.md#defa-s49-public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
-- **How long:**
-  - **Only what is needed:** the office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
+<a id="81-published-or-not"></a>
+#### 8.1 Published or Not
+
+Publication covers influence activity while shielding private contact details:
+
+- **What is published:** names of parties and of those acting for them, their roles, their sponsors and funders, the money and effort spent, and the bodies and matters approached.
+- **What is not published:** a sentient's home address, phone number, or other private contact details, and anything a protected-identity route shields under the rule it comes from.
+
+<a id="82-whose-entries"></a>
+#### 8.2 Whose Entries
+
+Own-stake voices stay unprofiled while public figures remain named:
+
+- **No profiles of own-stake voices:** a sentient who speaks only for their own stake is not given an entry keyed to them. Their contact stays in the matter record as **Article XVI-A** (*Influence-Contact and Lobbying Boundaries*) provides, and the register counts it only in the totals for the matter.
+- **Public figures are named:** a [public figure](definitions/governance_architecture.md#defa-s49-public-figure), including anyone who holds or has held public office, is named in the register even when speaking only for their own stake, and has an entry keyed to them. Their private contact details are still not published.
+
+<a id="83-how-long"></a>
+#### 8.3 How Long
+
+The office collects only what this file requires, and keeps an ordinary entry for as long as the matter record it comes from, and at least until any cooling-off period it bears on has ended.
 
 <a id="9-working-with-the-other-offices"></a>
 ### 9. Working with the Other Offices

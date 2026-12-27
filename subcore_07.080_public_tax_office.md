@@ -144,17 +144,26 @@ The Public Tax Office is an Independent Body and meets [Chapter Seven §3 What M
 
 *In plain terms: the office collects the taxes the law sets, the same way for everyone, and keeps taxpayers' rights.*
 
-The office assesses and collects every tax an assembly enacts, under [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation):
+The office assesses and collects every tax an assembly enacts, under [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation), under the two subsections below.
 
-- **Applying the rules:**
-  - **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 17-A §5.1 *Never Allowed* (*Make secret deals*).
-  - **Even enforcement:** it enforces under Subcore 17-A §7 (*Enforcement*), including the graduated response and the limits on collection.
-  - **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
-- **Serving taxpayers:**
-  - **Taxpayer rights:** it publishes and keeps the rights of Subcore 17-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
-  - **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 17-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
-  - **Ease of use:** it meets the duties of Subcore 17-A §6 (*Ease of Use*).
-  - **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 17-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
+<a id="41-applying-the-rules"></a>
+#### 4.1 Applying the Rules
+
+Collection and enforcement follow enacted rules evenly:
+
+- **By the rule only:** it applies the enacted rule as written, and publishes every ruling it gives one taxpayer under Subcore 17-A §5.1 *Never Allowed* (*Make secret deals*).
+- **Even enforcement:** it enforces under Subcore 17-A §7 (*Enforcement*), including the graduated response and the limits on collection.
+- **Same for all:** it may not use collection, audit, or forecasts to favor or pursue any sentient, party, or viewpoint.
+
+<a id="42-serving-taxpayers"></a>
+#### 4.2 Serving Taxpayers
+
+Taxpayer protections and multi-tier collection follow these rules:
+
+- **Taxpayer rights:** it publishes and keeps the rights of Subcore 17-A §9 (*Taxpayer Rights*). The taxpayer advocate stays independent of the office, and appeals go to a forum.
+- **Proportion:** it obtains only the taxpayer information a tax rule requires, and keeps it under Subcore 17-A §9 (*To privacy*) and [Chapter Seven §6.1 Information Handling and Privacy](core_07.000_independent_bodies.md#61-information-handling-and-privacy).
+- **Ease of use:** it meets the duties of Subcore 17-A §6 (*Ease of Use*).
+- **Every tier:** where more than one tier taxes the same base, it collects for each through one channel where feasible, under Subcore 17-A §8 (*Coordinated tiers*), and passes each tier its share of the revenue.
 
 <a id="5-forecasts-and-certified-figures"></a>
 ### 5. Forecasts and Certified Figures
