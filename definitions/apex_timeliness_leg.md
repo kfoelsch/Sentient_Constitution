@@ -39,6 +39,8 @@
 
 <br>
 
+Subcore 3-I is the constitutional owner of the **Timeliness head definition** (O/M/A/C), its map of definitions, and the **Timeliness measurement family**.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -47,7 +49,7 @@
 
 **Purpose:** Subcore 3-I defines **Timeliness**, the Tetrad leg that makes problems move in time, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Timeliness head definition (O/M/A/C), its map of definitions, and the Timeliness measurement family. Unlike the other legs, Timeliness has no band letter of its own: the definitions under it carry Accountability (**Def.A**) and Continuity (**Def.C**) IDs, listed in the [Chapter Three Compass and Definition Map](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** Unlike the other legs, Timeliness has no band letter of its own: the definitions under it carry Accountability (**Def.A**) and Continuity (**Def.C**) IDs, listed in the [Chapter Three Compass and Definition Map](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

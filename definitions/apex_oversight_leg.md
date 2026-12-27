@@ -39,6 +39,8 @@
 
 <br>
 
+Subcore 3-G is the constitutional owner of the **Oversight head definition** (O/M/A/C), its map of clusters and terms, and the **Oversight measurement family**.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -47,7 +49,7 @@
 
 **Purpose:** Subcore 3-G defines **Oversight**, the Tetrad leg that watches systems, checks them, and keeps them within bounds, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Oversight head definition (O/M/A/C), its map of clusters and terms, and the Oversight measurement family. The definitions under the leg are in [Oversight definitions (**Def.O** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** The definitions under the leg are in [Oversight definitions (**Def.O** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

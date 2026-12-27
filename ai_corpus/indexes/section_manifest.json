@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-27T04:12:19+00:00",
+  "generated_at": "2026-12-27T04:32:10+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1287,7 +1287,7 @@
       "total_lines": 668,
       "sections": [
         {"header":"SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT","level":1,"line_start":2,"line_end":668,"anchor":"#subcore-4-f-integrity-triggers-and-enforcement"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":50,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":31,"line_end":50,"anchor":null},
         {"header":"2. Why Integrity Rules Are the Same Everywhere","level":3,"line_start":51,"line_end":90,"anchor":null},
         {"header":"3. Integrity Trigger Categories","level":3,"line_start":91,"line_end":288,"anchor":"#3-integrity-trigger-categories"},
         {"header":"3.1 Inside a Body","level":4,"line_start":128,"line_end":170,"anchor":"#31-inside-a-body"},
@@ -1330,30 +1330,30 @@
       ]
     },
     "subcore_04.070_adoption_transition_architecture.md": {
-      "total_lines": 487,
+      "total_lines": 497,
       "sections": [
-        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":487,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":43,"line_end":64,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":65,"line_end":98,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
-        {"header":"3. Overview: The Five Pushes and the Gate Loop","level":3,"line_start":99,"line_end":156,"anchor":"#3-overview-the-five-pushes-and-the-gate-loop"},
-        {"header":"4. Push 1: Map the Legacy Landscape","level":3,"line_start":157,"line_end":182,"anchor":"#4-push-1-map-the-legacy-landscape"},
-        {"header":"5. Push 2: Map and Bridge Qualifications onto Constitutional Roles","level":3,"line_start":183,"line_end":214,"anchor":"#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"},
-        {"header":"6. Push 3: Build Constitutional Public Institutions","level":3,"line_start":215,"line_end":244,"anchor":"#6-push-3-build-constitutional-public-institutions"},
-        {"header":"7. Push 4: Transition Legacy Institutions and Systems","level":3,"line_start":245,"line_end":274,"anchor":"#7-push-4-transition-legacy-institutions-and-systems"},
-        {"header":"8. Push 5: Align New Institutions and Systems from Day One","level":3,"line_start":275,"line_end":295,"anchor":"#8-push-5-align-new-institutions-and-systems-from-day-one"},
-        {"header":"9. Cross-Cutting Capability, Workforce, and Civic Readiness","level":3,"line_start":296,"line_end":315,"anchor":"#9-cross-cutting-capability-workforce-and-civic-readiness"},
-        {"header":"10. Verified Gates, Off-Ramps, and Steady-State Handoff","level":3,"line_start":316,"line_end":339,"anchor":"#10-verified-gates-off-ramps-and-steady-state-handoff"},
-        {"header":"11. Rights-Floor Attainment Ledger","level":3,"line_start":340,"line_end":487,"anchor":"#11-rights-floor-attainment-ledger"},
-        {"header":"11.1 Minimum Measure Families","level":4,"line_start":357,"line_end":375,"anchor":"#111-minimum-measure-families"},
-        {"header":"11.2 Measurement Rules","level":4,"line_start":376,"line_end":387,"anchor":"#112-measurement-rules"},
-        {"header":"11.3 Enforcement-Readiness Declarations","level":4,"line_start":388,"line_end":409,"anchor":"#113-enforcement-readiness-declarations"},
-        {"header":"11.4 Interim Enforcement of Restraint Duties","level":4,"line_start":410,"line_end":420,"anchor":"#114-interim-enforcement-of-restraint-duties"},
-        {"header":"11.5 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":421,"line_end":429,"anchor":"#115-interim-safeguards-for-gap-affected-sentients"},
-        {"header":"11.6 Verification (Scaled to Material Stake)","level":4,"line_start":430,"line_end":440,"anchor":"#116-verification-scaled-to-material-stake"},
-        {"header":"11.7 Indicators That Verification Is Unreliable","level":4,"line_start":441,"line_end":452,"anchor":"#117-indicators-that-verification-is-unreliable"},
-        {"header":"11.8 Status and Consequences","level":4,"line_start":453,"line_end":463,"anchor":"#118-status-and-consequences"},
-        {"header":"11.9 Publication","level":4,"line_start":464,"line_end":474,"anchor":"#119-publication"},
-        {"header":"11.10 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":475,"line_end":487,"anchor":"#1110-use-in-gates-reauthorization-and-re-baselining"}
+        {"header":"SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES","level":1,"line_start":2,"line_end":497,"anchor":"#subcore-4-g-adoption-transition-architecture-and-operational-pushes"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":34,"line_end":74,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why an Adoption Transition Runs as Five Parallel Pushes","level":3,"line_start":75,"line_end":108,"anchor":"#2-why-an-adoption-transition-runs-as-five-parallel-pushes"},
+        {"header":"3. Overview: The Five Pushes and the Gate Loop","level":3,"line_start":109,"line_end":166,"anchor":"#3-overview-the-five-pushes-and-the-gate-loop"},
+        {"header":"4. Push 1: Map the Legacy Landscape","level":3,"line_start":167,"line_end":192,"anchor":"#4-push-1-map-the-legacy-landscape"},
+        {"header":"5. Push 2: Map and Bridge Qualifications onto Constitutional Roles","level":3,"line_start":193,"line_end":224,"anchor":"#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles"},
+        {"header":"6. Push 3: Build Constitutional Public Institutions","level":3,"line_start":225,"line_end":254,"anchor":"#6-push-3-build-constitutional-public-institutions"},
+        {"header":"7. Push 4: Transition Legacy Institutions and Systems","level":3,"line_start":255,"line_end":284,"anchor":"#7-push-4-transition-legacy-institutions-and-systems"},
+        {"header":"8. Push 5: Align New Institutions and Systems from Day One","level":3,"line_start":285,"line_end":305,"anchor":"#8-push-5-align-new-institutions-and-systems-from-day-one"},
+        {"header":"9. Cross-Cutting Capability, Workforce, and Civic Readiness","level":3,"line_start":306,"line_end":325,"anchor":"#9-cross-cutting-capability-workforce-and-civic-readiness"},
+        {"header":"10. Verified Gates, Off-Ramps, and Steady-State Handoff","level":3,"line_start":326,"line_end":349,"anchor":"#10-verified-gates-off-ramps-and-steady-state-handoff"},
+        {"header":"11. Rights-Floor Attainment Ledger","level":3,"line_start":350,"line_end":497,"anchor":"#11-rights-floor-attainment-ledger"},
+        {"header":"11.1 Minimum Measure Families","level":4,"line_start":367,"line_end":385,"anchor":"#111-minimum-measure-families"},
+        {"header":"11.2 Measurement Rules","level":4,"line_start":386,"line_end":397,"anchor":"#112-measurement-rules"},
+        {"header":"11.3 Enforcement-Readiness Declarations","level":4,"line_start":398,"line_end":419,"anchor":"#113-enforcement-readiness-declarations"},
+        {"header":"11.4 Interim Enforcement of Restraint Duties","level":4,"line_start":420,"line_end":430,"anchor":"#114-interim-enforcement-of-restraint-duties"},
+        {"header":"11.5 Interim Safeguards for Gap-Affected Sentients","level":4,"line_start":431,"line_end":439,"anchor":"#115-interim-safeguards-for-gap-affected-sentients"},
+        {"header":"11.6 Verification (Scaled to Material Stake)","level":4,"line_start":440,"line_end":450,"anchor":"#116-verification-scaled-to-material-stake"},
+        {"header":"11.7 Indicators That Verification Is Unreliable","level":4,"line_start":451,"line_end":462,"anchor":"#117-indicators-that-verification-is-unreliable"},
+        {"header":"11.8 Status and Consequences","level":4,"line_start":463,"line_end":473,"anchor":"#118-status-and-consequences"},
+        {"header":"11.9 Publication","level":4,"line_start":474,"line_end":484,"anchor":"#119-publication"},
+        {"header":"11.10 Use in Gates, Reauthorization, and Re-Baselining","level":4,"line_start":485,"line_end":497,"anchor":"#1110-use-in-gates-reauthorization-and-re-baselining"}
       ]
     },
     "subcore_06.010_constitutional_lanes.md": {
@@ -2478,18 +2478,18 @@
       ]
     },
     "subcore_08.030_certification_seats_forum_roles_sequence.md": {
-      "total_lines": 249,
+      "total_lines": 251,
       "sections": [
-        {"header":"SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE","level":1,"line_start":2,"line_end":249,"anchor":"#subcore-8-c-certification-seats-forum-roles-and-default-sequence"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
-        {"header":"3. Four Seats in a Certification","level":3,"line_start":66,"line_end":113,"anchor":"#3-four-seats-in-a-certification"},
-        {"header":"4. Component Roles of the Forum Families","level":3,"line_start":114,"line_end":207,"anchor":"#4-component-roles-of-the-forum-families"},
-        {"header":"4.1 Technical Forums","level":4,"line_start":132,"line_end":149,"anchor":"#41-technical-forums"},
-        {"header":"4.2 Sentient Forums","level":4,"line_start":150,"line_end":168,"anchor":"#42-sentient-forums"},
-        {"header":"4.3 Institutional Forums","level":4,"line_start":169,"line_end":198,"anchor":"#43-institutional-forums"},
-        {"header":"4.4 Constitutional and Other Regular Forum Families","level":4,"line_start":199,"line_end":207,"anchor":"#44-constitutional-and-other-regular-forum-families"},
-        {"header":"5. Default Sequence","level":3,"line_start":208,"line_end":249,"anchor":"#5-default-sequence"}
+        {"header":"SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE","level":1,"line_start":2,"line_end":251,"anchor":"#subcore-8-c-certification-seats-forum-roles-and-default-sequence"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":35,"line_end":67,"anchor":null},
+        {"header":"3. Four Seats in a Certification","level":3,"line_start":68,"line_end":115,"anchor":"#3-four-seats-in-a-certification"},
+        {"header":"4. Component Roles of the Forum Families","level":3,"line_start":116,"line_end":209,"anchor":"#4-component-roles-of-the-forum-families"},
+        {"header":"4.1 Technical Forums","level":4,"line_start":134,"line_end":151,"anchor":"#41-technical-forums"},
+        {"header":"4.2 Sentient Forums","level":4,"line_start":152,"line_end":170,"anchor":"#42-sentient-forums"},
+        {"header":"4.3 Institutional Forums","level":4,"line_start":171,"line_end":200,"anchor":"#43-institutional-forums"},
+        {"header":"4.4 Constitutional and Other Regular Forum Families","level":4,"line_start":201,"line_end":209,"anchor":"#44-constitutional-and-other-regular-forum-families"},
+        {"header":"5. Default Sequence","level":3,"line_start":210,"line_end":251,"anchor":"#5-default-sequence"}
       ]
     },
     "subcore_08.040_system_alignment_certification_forum_process_outcomes.md": {
@@ -2535,21 +2535,21 @@
       ]
     },
     "subcore_08.050_system_certification_record_contents.md": {
-      "total_lines": 281,
+      "total_lines": 283,
       "sections": [
-        {"header":"SUBCORE 8-E: SYSTEM CERTIFICATION RECORD CONTENTS","level":1,"line_start":2,"line_end":281,"anchor":"#subcore-8-e-system-certification-record-contents"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Contents Are the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
-        {"header":"3. Minimum Contents of the System Certification Record","level":3,"line_start":66,"line_end":281,"anchor":"#3-minimum-contents-of-the-system-certification-record"},
-        {"header":"3.1 System Identity, Scope, and Prior System Certification Record","level":4,"line_start":84,"line_end":100,"anchor":"#31-system-identity-scope-and-prior-system-certification-record"},
-        {"header":"3.2 Classification and Whole-System Findings","level":4,"line_start":101,"line_end":126,"anchor":"#32-classification-and-whole-system-findings"},
-        {"header":"3.3 System Data Types Record","level":4,"line_start":127,"line_end":146,"anchor":"#33-system-data-types-record"},
-        {"header":"3.4 Rights-Floor and Domain Findings","level":4,"line_start":147,"line_end":183,"anchor":"#34-rights-floor-and-domain-findings"},
-        {"header":"3.5 Technical Evidence and Review Findings","level":4,"line_start":184,"line_end":207,"anchor":"#35-technical-evidence-and-review-findings"},
-        {"header":"3.6 Supervision, Independence, and Challenge Paths","level":4,"line_start":208,"line_end":220,"anchor":"#36-supervision-independence-and-challenge-paths"},
-        {"header":"3.7 Concerns, Cause, and Remediation Readiness","level":4,"line_start":221,"line_end":240,"anchor":"#37-concerns-cause-and-remediation-readiness"},
-        {"header":"3.8 Outcome and Reliance Limits","level":4,"line_start":241,"line_end":255,"anchor":"#38-outcome-and-reliance-limits"},
-        {"header":"3.9 Operating Plan","level":4,"line_start":256,"line_end":281,"anchor":"#39-operating-plan"}
+        {"header":"SUBCORE 8-E: SYSTEM CERTIFICATION RECORD CONTENTS","level":1,"line_start":2,"line_end":283,"anchor":"#subcore-8-e-system-certification-record-contents"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Contents Are the Same for Every Adopter","level":3,"line_start":35,"line_end":67,"anchor":null},
+        {"header":"3. Minimum Contents of the System Certification Record","level":3,"line_start":68,"line_end":283,"anchor":"#3-minimum-contents-of-the-system-certification-record"},
+        {"header":"3.1 System Identity, Scope, and Prior System Certification Record","level":4,"line_start":86,"line_end":102,"anchor":"#31-system-identity-scope-and-prior-system-certification-record"},
+        {"header":"3.2 Classification and Whole-System Findings","level":4,"line_start":103,"line_end":128,"anchor":"#32-classification-and-whole-system-findings"},
+        {"header":"3.3 System Data Types Record","level":4,"line_start":129,"line_end":148,"anchor":"#33-system-data-types-record"},
+        {"header":"3.4 Rights-Floor and Domain Findings","level":4,"line_start":149,"line_end":185,"anchor":"#34-rights-floor-and-domain-findings"},
+        {"header":"3.5 Technical Evidence and Review Findings","level":4,"line_start":186,"line_end":209,"anchor":"#35-technical-evidence-and-review-findings"},
+        {"header":"3.6 Supervision, Independence, and Challenge Paths","level":4,"line_start":210,"line_end":222,"anchor":"#36-supervision-independence-and-challenge-paths"},
+        {"header":"3.7 Concerns, Cause, and Remediation Readiness","level":4,"line_start":223,"line_end":242,"anchor":"#37-concerns-cause-and-remediation-readiness"},
+        {"header":"3.8 Outcome and Reliance Limits","level":4,"line_start":243,"line_end":257,"anchor":"#38-outcome-and-reliance-limits"},
+        {"header":"3.9 Operating Plan","level":4,"line_start":258,"line_end":283,"anchor":"#39-operating-plan"}
       ]
     },
     "subcore_08.060_system_alignment_certification_records_recertification.md": {
@@ -2616,20 +2616,20 @@
       ]
     },
     "subcore_09.010_institution_class_evaluation_items.md": {
-      "total_lines": 411,
+      "total_lines": 413,
       "sections": [
-        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":411,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":39,"anchor":null},
-        {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":40,"line_end":72,"anchor":null},
-        {"header":"3. Institution Class Factors","level":3,"line_start":73,"line_end":106,"anchor":"#3-institution-class-factors"},
-        {"header":"4. The Eight Evaluation Items","level":3,"line_start":107,"line_end":198,"anchor":"#4-the-eight-evaluation-items"},
-        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":199,"line_end":253,"anchor":"#5-rights-floor-and-domain-triggers"},
-        {"header":"6. Classification as Steward","level":3,"line_start":254,"line_end":307,"anchor":"#6-classification-as-steward"},
-        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":308,"line_end":335,"anchor":"#7-stewardship-criticality-levels"},
-        {"header":"8. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":336,"line_end":365,"anchor":"#8-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"9. Published Domain Map","level":3,"line_start":366,"line_end":411,"anchor":"#9-published-domain-map"},
-        {"header":"9.1 What the Map Is For","level":4,"line_start":381,"line_end":385,"anchor":"#91-what-the-map-is-for"},
-        {"header":"9.2 Entries to Publish","level":4,"line_start":386,"line_end":411,"anchor":"#92-entries-to-publish"}
+        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":413,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":41,"anchor":null},
+        {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":42,"line_end":74,"anchor":null},
+        {"header":"3. Institution Class Factors","level":3,"line_start":75,"line_end":108,"anchor":"#3-institution-class-factors"},
+        {"header":"4. The Eight Evaluation Items","level":3,"line_start":109,"line_end":200,"anchor":"#4-the-eight-evaluation-items"},
+        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":201,"line_end":255,"anchor":"#5-rights-floor-and-domain-triggers"},
+        {"header":"6. Classification as Steward","level":3,"line_start":256,"line_end":309,"anchor":"#6-classification-as-steward"},
+        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":310,"line_end":337,"anchor":"#7-stewardship-criticality-levels"},
+        {"header":"8. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":338,"line_end":367,"anchor":"#8-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"9. Published Domain Map","level":3,"line_start":368,"line_end":413,"anchor":"#9-published-domain-map"},
+        {"header":"9.1 What the Map Is For","level":4,"line_start":383,"line_end":387,"anchor":"#91-what-the-map-is-for"},
+        {"header":"9.2 Entries to Publish","level":4,"line_start":388,"line_end":413,"anchor":"#92-entries-to-publish"}
       ]
     },
     "subcore_09.020_institutional_alignment_certification_evaluation.md": {
@@ -2650,15 +2650,15 @@
       ]
     },
     "subcore_09.030_institutional_certification_seats_sequence_readiness.md": {
-      "total_lines": 243,
+      "total_lines": 245,
       "sections": [
-        {"header":"SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS","level":1,"line_start":2,"line_end":243,"anchor":"#subcore-9-c-institutional-certification-seats-sequence-and-readiness"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
-        {"header":"3. Four Seats in an Institutional Certification","level":3,"line_start":66,"line_end":104,"anchor":"#3-four-seats-in-an-institutional-certification"},
-        {"header":"4. Forum Roles and Sequence","level":3,"line_start":105,"line_end":158,"anchor":"#4-forum-roles-and-sequence"},
-        {"header":"5. Remediation Readiness Factors","level":3,"line_start":159,"line_end":194,"anchor":"#5-remediation-readiness-factors"},
-        {"header":"6. Denial and Revocation Grounds and the One-System Rule","level":3,"line_start":195,"line_end":243,"anchor":"#6-denial-and-revocation-grounds-and-the-one-system-rule"}
+        {"header":"SUBCORE 9-C: INSTITUTIONAL CERTIFICATION SEATS, SEQUENCE, AND READINESS","level":1,"line_start":2,"line_end":245,"anchor":"#subcore-9-c-institutional-certification-seats-sequence-and-readiness"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":35,"line_end":67,"anchor":null},
+        {"header":"3. Four Seats in an Institutional Certification","level":3,"line_start":68,"line_end":106,"anchor":"#3-four-seats-in-an-institutional-certification"},
+        {"header":"4. Forum Roles and Sequence","level":3,"line_start":107,"line_end":160,"anchor":"#4-forum-roles-and-sequence"},
+        {"header":"5. Remediation Readiness Factors","level":3,"line_start":161,"line_end":196,"anchor":"#5-remediation-readiness-factors"},
+        {"header":"6. Denial and Revocation Grounds and the One-System Rule","level":3,"line_start":197,"line_end":245,"anchor":"#6-denial-and-revocation-grounds-and-the-one-system-rule"}
       ]
     },
     "subcore_09.040_institutional_alignment_certification_forum_process_outcomes.md": {
@@ -2682,22 +2682,22 @@
       ]
     },
     "subcore_09.050_new_material_authority_system_reopening.md": {
-      "total_lines": 426,
+      "total_lines": 428,
       "sections": [
-        {"header":"SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS","level":1,"line_start":2,"line_end":426,"anchor":"#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":33,"line_end":67,"anchor":null},
-        {"header":"3. New Material Authority","level":3,"line_start":68,"line_end":362,"anchor":"#3-new-material-authority"},
-        {"header":"3.1 What Counts as New Material Authority","level":4,"line_start":86,"line_end":112,"anchor":"#31-what-counts-as-new-material-authority"},
-        {"header":"3.2 Recertification for New Material Authority","level":4,"line_start":113,"line_end":203,"anchor":"#32-recertification-for-new-material-authority"},
-        {"header":"3.3 Blockers to Clearing New Material Authority","level":4,"line_start":204,"line_end":227,"anchor":"#33-blockers-to-clearing-new-material-authority"},
-        {"header":"3.4 Risks of New Material Authority","level":4,"line_start":228,"line_end":290,"anchor":"#34-risks-of-new-material-authority"},
-        {"header":"3.4.1 Readiness for the Risks","level":5,"line_start":236,"line_end":248,"anchor":"#341-readiness-for-the-risks"},
-        {"header":"3.4.2 When Silence Does Not Clear","level":5,"line_start":249,"line_end":258,"anchor":"#342-when-silence-does-not-clear"},
-        {"header":"3.4.3 Unorthodox Risk Plans","level":5,"line_start":259,"line_end":281,"anchor":"#343-unorthodox-risk-plans"},
-        {"header":"3.4.4 Checking That the Plan Works","level":5,"line_start":282,"line_end":290,"anchor":"#344-checking-that-the-plan-works"},
-        {"header":"3.5 Readiness Before an Institution Begins Operations","level":4,"line_start":291,"line_end":362,"anchor":"#35-readiness-before-an-institution-begins-operations"},
-        {"header":"4. Reopening the Institution's Systems","level":3,"line_start":363,"line_end":426,"anchor":"#4-reopening-the-institutions-systems"}
+        {"header":"SUBCORE 9-E: NEW MATERIAL AUTHORITY AND REOPENING THE INSTITUTION'S SYSTEMS","level":1,"line_start":2,"line_end":428,"anchor":"#subcore-9-e-new-material-authority-and-reopening-the-institutions-systems"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Procedure Is the Same for Every Adopter","level":3,"line_start":35,"line_end":69,"anchor":null},
+        {"header":"3. New Material Authority","level":3,"line_start":70,"line_end":364,"anchor":"#3-new-material-authority"},
+        {"header":"3.1 What Counts as New Material Authority","level":4,"line_start":88,"line_end":114,"anchor":"#31-what-counts-as-new-material-authority"},
+        {"header":"3.2 Recertification for New Material Authority","level":4,"line_start":115,"line_end":205,"anchor":"#32-recertification-for-new-material-authority"},
+        {"header":"3.3 Blockers to Clearing New Material Authority","level":4,"line_start":206,"line_end":229,"anchor":"#33-blockers-to-clearing-new-material-authority"},
+        {"header":"3.4 Risks of New Material Authority","level":4,"line_start":230,"line_end":292,"anchor":"#34-risks-of-new-material-authority"},
+        {"header":"3.4.1 Readiness for the Risks","level":5,"line_start":238,"line_end":250,"anchor":"#341-readiness-for-the-risks"},
+        {"header":"3.4.2 When Silence Does Not Clear","level":5,"line_start":251,"line_end":260,"anchor":"#342-when-silence-does-not-clear"},
+        {"header":"3.4.3 Unorthodox Risk Plans","level":5,"line_start":261,"line_end":283,"anchor":"#343-unorthodox-risk-plans"},
+        {"header":"3.4.4 Checking That the Plan Works","level":5,"line_start":284,"line_end":292,"anchor":"#344-checking-that-the-plan-works"},
+        {"header":"3.5 Readiness Before an Institution Begins Operations","level":4,"line_start":293,"line_end":364,"anchor":"#35-readiness-before-an-institution-begins-operations"},
+        {"header":"4. Reopening the Institution's Systems","level":3,"line_start":365,"line_end":428,"anchor":"#4-reopening-the-institutions-systems"}
       ]
     },
     "subcore_09.060_institutional_alignment_certification_records_recertification.md": {
@@ -2738,20 +2738,20 @@
       ]
     },
     "subcore_10.010_standing_record_event_types_fields_custody.md": {
-      "total_lines": 356,
+      "total_lines": 358,
       "sections": [
-        {"header":"SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS","level":1,"line_start":2,"line_end":356,"anchor":"#subcore-10-a-standing-record-event-types-fields-and-custody-gaps"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":64,"anchor":null},
-        {"header":"3. Event-Type Tables","level":3,"line_start":65,"line_end":125,"anchor":"#3-event-type-tables"},
-        {"header":"3.1 Contribution Event Types","level":4,"line_start":83,"line_end":104,"anchor":"#31-contribution-event-types"},
-        {"header":"3.2 Violation Event Types","level":4,"line_start":105,"line_end":125,"anchor":"#32-violation-event-types"},
-        {"header":"4. Standing Record Fields","level":3,"line_start":126,"line_end":243,"anchor":"#4-standing-record-fields"},
-        {"header":"4.1 Fields Every Standing Record Must Carry","level":4,"line_start":144,"line_end":170,"anchor":"#41-fields-every-standing-record-must-carry"},
-        {"header":"4.2 Additional Fields for Contribution Standing Records","level":4,"line_start":171,"line_end":200,"anchor":"#42-additional-fields-for-contribution-standing-records"},
-        {"header":"4.3 Additional Fields for Violation Standing Records","level":4,"line_start":201,"line_end":243,"anchor":"#43-additional-fields-for-violation-standing-records"},
-        {"header":"5. Unnamed Seats in a System Charter or Institutional Charter","level":3,"line_start":244,"line_end":282,"anchor":"#5-unnamed-seats-in-a-system-charter-or-institutional-charter"},
-        {"header":"6. Informal and Small-Scope Records","level":3,"line_start":283,"line_end":356,"anchor":"#6-informal-and-small-scope-records"}
+        {"header":"SUBCORE 10-A: STANDING RECORD EVENT TYPES, FIELDS, AND CUSTODY GAPS","level":1,"line_start":2,"line_end":358,"anchor":"#subcore-10-a-standing-record-event-types-fields-and-custody-gaps"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":35,"line_end":66,"anchor":null},
+        {"header":"3. Event-Type Tables","level":3,"line_start":67,"line_end":127,"anchor":"#3-event-type-tables"},
+        {"header":"3.1 Contribution Event Types","level":4,"line_start":85,"line_end":106,"anchor":"#31-contribution-event-types"},
+        {"header":"3.2 Violation Event Types","level":4,"line_start":107,"line_end":127,"anchor":"#32-violation-event-types"},
+        {"header":"4. Standing Record Fields","level":3,"line_start":128,"line_end":245,"anchor":"#4-standing-record-fields"},
+        {"header":"4.1 Fields Every Standing Record Must Carry","level":4,"line_start":146,"line_end":172,"anchor":"#41-fields-every-standing-record-must-carry"},
+        {"header":"4.2 Additional Fields for Contribution Standing Records","level":4,"line_start":173,"line_end":202,"anchor":"#42-additional-fields-for-contribution-standing-records"},
+        {"header":"4.3 Additional Fields for Violation Standing Records","level":4,"line_start":203,"line_end":245,"anchor":"#43-additional-fields-for-violation-standing-records"},
+        {"header":"5. Unnamed Seats in a System Charter or Institutional Charter","level":3,"line_start":246,"line_end":284,"anchor":"#5-unnamed-seats-in-a-system-charter-or-institutional-charter"},
+        {"header":"6. Informal and Small-Scope Records","level":3,"line_start":285,"line_end":358,"anchor":"#6-informal-and-small-scope-records"}
       ]
     },
     "subcore_10.020_standing_assessment.md": {
@@ -2812,27 +2812,27 @@
       ]
     },
     "subcore_10.030_route_descriptor_constitutional_input_tables.md": {
-      "total_lines": 257,
+      "total_lines": 259,
       "sections": [
-        {"header":"SUBCORE 10-C: ROUTE DESCRIPTOR AND CONSTITUTIONAL INPUT TABLES","level":1,"line_start":2,"line_end":257,"anchor":"#subcore-10-c-route-descriptor-and-constitutional-input-tables"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Tables Are the Same for Every Adopter","level":3,"line_start":33,"line_end":63,"anchor":null},
-        {"header":"3. Contribution Route Descriptors","level":3,"line_start":64,"line_end":128,"anchor":"#3-contribution-route-descriptors"},
-        {"header":"3.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":82,"line_end":92,"anchor":"#31-bodily-safety-relationships-care-and-agency"},
-        {"header":"3.2 Repair, Property, and Resources","level":4,"line_start":93,"line_end":101,"anchor":"#32-repair-property-and-resources"},
-        {"header":"3.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":102,"line_end":111,"anchor":"#33-knowledge-education-records-and-discovery"},
-        {"header":"3.4 Systems and Constitutional Operation","level":4,"line_start":112,"line_end":120,"anchor":"#34-systems-and-constitutional-operation"},
-        {"header":"3.5 Ecology and Diligence","level":4,"line_start":121,"line_end":128,"anchor":"#35-ecology-and-diligence"},
-        {"header":"4. Violation Route Descriptors","level":3,"line_start":129,"line_end":197,"anchor":"#4-violation-route-descriptors"},
-        {"header":"4.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":147,"line_end":158,"anchor":"#41-bodily-safety-relationships-care-and-agency"},
-        {"header":"4.2 Repair, Property, and Resources","level":4,"line_start":159,"line_end":167,"anchor":"#42-repair-property-and-resources"},
-        {"header":"4.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":168,"line_end":177,"anchor":"#43-knowledge-education-records-and-discovery"},
-        {"header":"4.4 Systems and Constitutional Operation","level":4,"line_start":178,"line_end":189,"anchor":"#44-systems-and-constitutional-operation"},
-        {"header":"4.5 Ecology and Diligence","level":4,"line_start":190,"line_end":197,"anchor":"#45-ecology-and-diligence"},
-        {"header":"5. Constitutional Input Tables","level":3,"line_start":198,"line_end":257,"anchor":"#5-constitutional-input-tables"},
-        {"header":"5.1 Definition Inputs","level":4,"line_start":216,"line_end":230,"anchor":"#51-definition-inputs"},
-        {"header":"5.2 Principle Inputs","level":4,"line_start":231,"line_end":242,"anchor":"#52-principle-inputs"},
-        {"header":"5.3 Rights-Floor and Article Inputs","level":4,"line_start":243,"line_end":257,"anchor":"#53-rights-floor-and-article-inputs"}
+        {"header":"SUBCORE 10-C: ROUTE DESCRIPTOR AND CONSTITUTIONAL INPUT TABLES","level":1,"line_start":2,"line_end":259,"anchor":"#subcore-10-c-route-descriptor-and-constitutional-input-tables"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Tables Are the Same for Every Adopter","level":3,"line_start":35,"line_end":65,"anchor":null},
+        {"header":"3. Contribution Route Descriptors","level":3,"line_start":66,"line_end":130,"anchor":"#3-contribution-route-descriptors"},
+        {"header":"3.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":84,"line_end":94,"anchor":"#31-bodily-safety-relationships-care-and-agency"},
+        {"header":"3.2 Repair, Property, and Resources","level":4,"line_start":95,"line_end":103,"anchor":"#32-repair-property-and-resources"},
+        {"header":"3.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":104,"line_end":113,"anchor":"#33-knowledge-education-records-and-discovery"},
+        {"header":"3.4 Systems and Constitutional Operation","level":4,"line_start":114,"line_end":122,"anchor":"#34-systems-and-constitutional-operation"},
+        {"header":"3.5 Ecology and Diligence","level":4,"line_start":123,"line_end":130,"anchor":"#35-ecology-and-diligence"},
+        {"header":"4. Violation Route Descriptors","level":3,"line_start":131,"line_end":199,"anchor":"#4-violation-route-descriptors"},
+        {"header":"4.1 Bodily Safety, Relationships, Care, and Agency","level":4,"line_start":149,"line_end":160,"anchor":"#41-bodily-safety-relationships-care-and-agency"},
+        {"header":"4.2 Repair, Property, and Resources","level":4,"line_start":161,"line_end":169,"anchor":"#42-repair-property-and-resources"},
+        {"header":"4.3 Knowledge, Education, Records, and Discovery","level":4,"line_start":170,"line_end":179,"anchor":"#43-knowledge-education-records-and-discovery"},
+        {"header":"4.4 Systems and Constitutional Operation","level":4,"line_start":180,"line_end":191,"anchor":"#44-systems-and-constitutional-operation"},
+        {"header":"4.5 Ecology and Diligence","level":4,"line_start":192,"line_end":199,"anchor":"#45-ecology-and-diligence"},
+        {"header":"5. Constitutional Input Tables","level":3,"line_start":200,"line_end":259,"anchor":"#5-constitutional-input-tables"},
+        {"header":"5.1 Definition Inputs","level":4,"line_start":218,"line_end":232,"anchor":"#51-definition-inputs"},
+        {"header":"5.2 Principle Inputs","level":4,"line_start":233,"line_end":244,"anchor":"#52-principle-inputs"},
+        {"header":"5.3 Rights-Floor and Article Inputs","level":4,"line_start":245,"line_end":259,"anchor":"#53-rights-floor-and-article-inputs"}
       ]
     },
     "subcore_10.040_standing_measurement.md": {
@@ -2869,15 +2869,15 @@
       ]
     },
     "subcore_10.050_integration_record_processing_order.md": {
-      "total_lines": 215,
+      "total_lines": 217,
       "sections": [
-        {"header":"SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER","level":1,"line_start":2,"line_end":215,"anchor":"#subcore-10-e-integration-record-and-processing-order"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Mechanics Are the Same for Every Adopter","level":3,"line_start":33,"line_end":64,"anchor":null},
-        {"header":"3. Contents of the Standing Records Used","level":3,"line_start":65,"line_end":105,"anchor":"#3-contents-of-the-standing-records-used"},
-        {"header":"4. What the Integration Record Identifies","level":3,"line_start":106,"line_end":139,"anchor":"#4-what-the-integration-record-identifies"},
-        {"header":"5. Processing Order","level":3,"line_start":140,"line_end":194,"anchor":"#5-processing-order"},
-        {"header":"6. Outage Continuity","level":3,"line_start":195,"line_end":215,"anchor":"#6-outage-continuity"}
+        {"header":"SUBCORE 10-E: INTEGRATION RECORD AND PROCESSING ORDER","level":1,"line_start":2,"line_end":217,"anchor":"#subcore-10-e-integration-record-and-processing-order"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Mechanics Are the Same for Every Adopter","level":3,"line_start":35,"line_end":66,"anchor":null},
+        {"header":"3. Contents of the Standing Records Used","level":3,"line_start":67,"line_end":107,"anchor":"#3-contents-of-the-standing-records-used"},
+        {"header":"4. What the Integration Record Identifies","level":3,"line_start":108,"line_end":141,"anchor":"#4-what-the-integration-record-identifies"},
+        {"header":"5. Processing Order","level":3,"line_start":142,"line_end":196,"anchor":"#5-processing-order"},
+        {"header":"6. Outage Continuity","level":3,"line_start":197,"line_end":217,"anchor":"#6-outage-continuity"}
       ]
     },
     "subcore_10.060_standing_integration.md": {
@@ -2907,38 +2907,38 @@
       ]
     },
     "subcore_11.010_recency_competency_clearance.md": {
-      "total_lines": 417,
+      "total_lines": 419,
       "sections": [
-        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":417,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":65,"anchor":null},
-        {"header":"3. Currentness Calculation","level":3,"line_start":66,"line_end":115,"anchor":"#3-currentness-calculation"},
-        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":116,"line_end":417,"anchor":"#4-competency-bars-and-clearances-in-detail"},
-        {"header":"4.1 What a Bar Requires","level":4,"line_start":142,"line_end":171,"anchor":"#41-what-a-bar-requires"},
-        {"header":"4.2 Guarding against Gatekeeping","level":4,"line_start":172,"line_end":199,"anchor":"#42-guarding-against-gatekeeping"},
-        {"header":"4.3 Continuity, Retesting, and Capacity Change","level":4,"line_start":200,"line_end":214,"anchor":"#43-continuity-retesting-and-capacity-change"},
-        {"header":"4.4 What the Clearance Record Must Say","level":4,"line_start":215,"line_end":232,"anchor":"#44-what-the-clearance-record-must-say"},
-        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":233,"line_end":311,"anchor":"#45-practice-licenses-and-practice-clearances"},
-        {"header":"4.6 Practice License, Practice Clearance, and Joint Professional Practice","level":4,"line_start":312,"line_end":417,"anchor":"#46-practice-license-practice-clearance-and-joint-professional-practice"}
+        {"header":"SUBCORE 11-A: RECENCY AND COMPETENCY CLEARANCE","level":1,"line_start":2,"line_end":419,"anchor":"#subcore-11-a-recency-and-competency-clearance"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":35,"line_end":67,"anchor":null},
+        {"header":"3. Currentness Calculation","level":3,"line_start":68,"line_end":117,"anchor":"#3-currentness-calculation"},
+        {"header":"4. Competency Bars and Clearances in Detail","level":3,"line_start":118,"line_end":419,"anchor":"#4-competency-bars-and-clearances-in-detail"},
+        {"header":"4.1 What a Bar Requires","level":4,"line_start":144,"line_end":173,"anchor":"#41-what-a-bar-requires"},
+        {"header":"4.2 Guarding against Gatekeeping","level":4,"line_start":174,"line_end":201,"anchor":"#42-guarding-against-gatekeeping"},
+        {"header":"4.3 Continuity, Retesting, and Capacity Change","level":4,"line_start":202,"line_end":216,"anchor":"#43-continuity-retesting-and-capacity-change"},
+        {"header":"4.4 What the Clearance Record Must Say","level":4,"line_start":217,"line_end":234,"anchor":"#44-what-the-clearance-record-must-say"},
+        {"header":"4.5 Practice Licenses and Practice Clearances","level":4,"line_start":235,"line_end":313,"anchor":"#45-practice-licenses-and-practice-clearances"},
+        {"header":"4.6 Practice License, Practice Clearance, and Joint Professional Practice","level":4,"line_start":314,"line_end":419,"anchor":"#46-practice-license-practice-clearance-and-joint-professional-practice"}
       ]
     },
     "subcore_12.010_special_locks.md": {
-      "total_lines": 708,
+      "total_lines": 710,
       "sections": [
-        {"header":"SUBCORE 12-A: SPECIAL LOCKS IN DETAIL","level":1,"line_start":2,"line_end":708,"anchor":"#subcore-12-a-special-locks-in-detail"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Locks Are the Same for Every Adopter","level":3,"line_start":33,"line_end":67,"anchor":null},
-        {"header":"3. The Ten Special Locks","level":3,"line_start":68,"line_end":708,"anchor":"#3-the-ten-special-locks"},
-        {"header":"3.1 Forum-Service Standing Lock","level":4,"line_start":86,"line_end":133,"anchor":"#31-forum-service-standing-lock"},
-        {"header":"3.2 Stakeholder-Participation Standing Lock","level":4,"line_start":134,"line_end":176,"anchor":"#32-stakeholder-participation-standing-lock"},
-        {"header":"3.3 Institutional Authority Standing Lock","level":4,"line_start":177,"line_end":261,"anchor":"#33-institutional-authority-standing-lock"},
-        {"header":"3.4 Perjury Standing Lock","level":4,"line_start":262,"line_end":335,"anchor":"#34-perjury-standing-lock"},
-        {"header":"3.5 Anti-Constitutional Trust Lock","level":4,"line_start":336,"line_end":391,"anchor":"#35-anti-constitutional-trust-lock"},
-        {"header":"3.6 Dissolution Reformation Lock","level":4,"line_start":392,"line_end":463,"anchor":"#36-dissolution-reformation-lock"},
-        {"header":"3.7 Care and Stewardship Lock","level":4,"line_start":464,"line_end":510,"anchor":"#37-care-and-stewardship-lock"},
-        {"header":"3.8 Financial Authority Standing Lock","level":4,"line_start":511,"line_end":575,"anchor":"#38-financial-authority-standing-lock"},
-        {"header":"3.9 Risk Authority Standing Lock","level":4,"line_start":576,"line_end":664,"anchor":"#39-risk-authority-standing-lock"},
-        {"header":"3.10 Creation Lock","level":4,"line_start":665,"line_end":708,"anchor":"#310-creation-lock"}
+        {"header":"SUBCORE 12-A: SPECIAL LOCKS IN DETAIL","level":1,"line_start":2,"line_end":710,"anchor":"#subcore-12-a-special-locks-in-detail"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Locks Are the Same for Every Adopter","level":3,"line_start":35,"line_end":69,"anchor":null},
+        {"header":"3. The Ten Special Locks","level":3,"line_start":70,"line_end":710,"anchor":"#3-the-ten-special-locks"},
+        {"header":"3.1 Forum-Service Standing Lock","level":4,"line_start":88,"line_end":135,"anchor":"#31-forum-service-standing-lock"},
+        {"header":"3.2 Stakeholder-Participation Standing Lock","level":4,"line_start":136,"line_end":178,"anchor":"#32-stakeholder-participation-standing-lock"},
+        {"header":"3.3 Institutional Authority Standing Lock","level":4,"line_start":179,"line_end":263,"anchor":"#33-institutional-authority-standing-lock"},
+        {"header":"3.4 Perjury Standing Lock","level":4,"line_start":264,"line_end":337,"anchor":"#34-perjury-standing-lock"},
+        {"header":"3.5 Anti-Constitutional Trust Lock","level":4,"line_start":338,"line_end":393,"anchor":"#35-anti-constitutional-trust-lock"},
+        {"header":"3.6 Dissolution Reformation Lock","level":4,"line_start":394,"line_end":465,"anchor":"#36-dissolution-reformation-lock"},
+        {"header":"3.7 Care and Stewardship Lock","level":4,"line_start":466,"line_end":512,"anchor":"#37-care-and-stewardship-lock"},
+        {"header":"3.8 Financial Authority Standing Lock","level":4,"line_start":513,"line_end":577,"anchor":"#38-financial-authority-standing-lock"},
+        {"header":"3.9 Risk Authority Standing Lock","level":4,"line_start":578,"line_end":666,"anchor":"#39-risk-authority-standing-lock"},
+        {"header":"3.10 Creation Lock","level":4,"line_start":667,"line_end":710,"anchor":"#310-creation-lock"}
       ]
     },
     "subcore_12.020_protective_containment_and_stasis.md": {
@@ -2977,13 +2977,13 @@
       ]
     },
     "subcore_13.010_cross_adopter_checks_remedy_durability.md": {
-      "total_lines": 201,
+      "total_lines": 203,
       "sections": [
-        {"header":"SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-13-a-cross-adopter-checks-and-remedy-system-durability"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":32,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":33,"line_end":64,"anchor":null},
-        {"header":"3. Gatekeeper Checks Across Adopters","level":3,"line_start":65,"line_end":119,"anchor":"#3-gatekeeper-checks-across-adopters"},
-        {"header":"4. Remedy-System Durability and Parity","level":3,"line_start":120,"line_end":201,"anchor":"#4-remedy-system-durability-and-parity"}
+        {"header":"SUBCORE 13-A: CROSS-ADOPTER CHECKS AND REMEDY-SYSTEM DURABILITY","level":1,"line_start":2,"line_end":203,"anchor":"#subcore-13-a-cross-adopter-checks-and-remedy-system-durability"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":34,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":35,"line_end":66,"anchor":null},
+        {"header":"3. Gatekeeper Checks Across Adopters","level":3,"line_start":67,"line_end":121,"anchor":"#3-gatekeeper-checks-across-adopters"},
+        {"header":"4. Remedy-System Durability and Parity","level":3,"line_start":122,"line_end":203,"anchor":"#4-remedy-system-durability-and-parity"}
       ]
     },
     "subcore_14.010_misconduct_pattern_applications.md": {
@@ -3043,32 +3043,32 @@
       ]
     },
     "subcore_15.010_forum_intake_default_venue.md": {
-      "total_lines": 219,
+      "total_lines": 221,
       "sections": [
-        {"header":"SUBCORE 15-A: FORUM INTAKE AND DEFAULT VENUE","level":1,"line_start":2,"line_end":219,"anchor":"#subcore-15-a-forum-intake-and-default-venue"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
-        {"header":"2. Why Default Venue Is Fixed in the Constitution","level":3,"line_start":32,"line_end":66,"anchor":null},
-        {"header":"3. Intake Triage Body (First-Touch Desk)","level":3,"line_start":67,"line_end":96,"anchor":"#3-intake-triage-body-first-touch-desk"},
-        {"header":"4. Routing Sequence at Filing","level":3,"line_start":97,"line_end":117,"anchor":"#4-routing-sequence-at-filing"},
-        {"header":"5. Default Venue Table","level":3,"line_start":118,"line_end":143,"anchor":"#5-default-venue-table"},
-        {"header":"6. Lead-Default Limits","level":3,"line_start":144,"line_end":164,"anchor":"#6-lead-default-limits"},
-        {"header":"7. Special Routing Rules","level":3,"line_start":165,"line_end":194,"anchor":"#7-special-routing-rules"},
-        {"header":"8. Limits on Cross-Institution Coordination","level":3,"line_start":195,"line_end":219,"anchor":"#8-limits-on-cross-institution-coordination"}
+        {"header":"SUBCORE 15-A: FORUM INTAKE AND DEFAULT VENUE","level":1,"line_start":2,"line_end":221,"anchor":"#subcore-15-a-forum-intake-and-default-venue"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":33,"anchor":null},
+        {"header":"2. Why Default Venue Is Fixed in the Constitution","level":3,"line_start":34,"line_end":68,"anchor":null},
+        {"header":"3. Intake Triage Body (First-Touch Desk)","level":3,"line_start":69,"line_end":98,"anchor":"#3-intake-triage-body-first-touch-desk"},
+        {"header":"4. Routing Sequence at Filing","level":3,"line_start":99,"line_end":119,"anchor":"#4-routing-sequence-at-filing"},
+        {"header":"5. Default Venue Table","level":3,"line_start":120,"line_end":145,"anchor":"#5-default-venue-table"},
+        {"header":"6. Lead-Default Limits","level":3,"line_start":146,"line_end":166,"anchor":"#6-lead-default-limits"},
+        {"header":"7. Special Routing Rules","level":3,"line_start":167,"line_end":196,"anchor":"#7-special-routing-rules"},
+        {"header":"8. Limits on Cross-Institution Coordination","level":3,"line_start":197,"line_end":221,"anchor":"#8-limits-on-cross-institution-coordination"}
       ]
     },
     "subcore_15.020_forum_case_seats_contest_routing.md": {
-      "total_lines": 361,
+      "total_lines": 363,
       "sections": [
-        {"header":"SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING","level":1,"line_start":2,"line_end":361,"anchor":"#subcore-15-b-forum-case-seats-and-contest-routing"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":33,"anchor":null},
-        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":34,"line_end":65,"anchor":null},
-        {"header":"3. Intake Table","level":3,"line_start":66,"line_end":88,"anchor":"#3-intake-table"},
-        {"header":"4. Seats in a Forum Case","level":3,"line_start":89,"line_end":133,"anchor":"#4-seats-in-a-forum-case"},
-        {"header":"5. Certification Contest Paths","level":3,"line_start":134,"line_end":178,"anchor":"#5-certification-contest-paths"},
-        {"header":"6. Standing-Record Contests","level":3,"line_start":179,"line_end":229,"anchor":"#6-standing-record-contests"},
-        {"header":"7. Adoption Transition Record Contests","level":3,"line_start":230,"line_end":282,"anchor":"#7-adoption-transition-record-contests"},
-        {"header":"8. Review-Body Assignment and the Constitutional Review Panel","level":3,"line_start":283,"line_end":325,"anchor":"#8-review-body-assignment-and-the-constitutional-review-panel"},
-        {"header":"9. Shared Administration and Objective Assignment Safeguards","level":3,"line_start":326,"line_end":361,"anchor":"#9-shared-administration-and-objective-assignment-safeguards"}
+        {"header":"SUBCORE 15-B: FORUM CASE SEATS AND CONTEST ROUTING","level":1,"line_start":2,"line_end":363,"anchor":"#subcore-15-b-forum-case-seats-and-contest-routing"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":35,"anchor":null},
+        {"header":"2. Why the Detail Is the Same for Every Adopter","level":3,"line_start":36,"line_end":67,"anchor":null},
+        {"header":"3. Intake Table","level":3,"line_start":68,"line_end":90,"anchor":"#3-intake-table"},
+        {"header":"4. Seats in a Forum Case","level":3,"line_start":91,"line_end":135,"anchor":"#4-seats-in-a-forum-case"},
+        {"header":"5. Certification Contest Paths","level":3,"line_start":136,"line_end":180,"anchor":"#5-certification-contest-paths"},
+        {"header":"6. Standing-Record Contests","level":3,"line_start":181,"line_end":231,"anchor":"#6-standing-record-contests"},
+        {"header":"7. Adoption Transition Record Contests","level":3,"line_start":232,"line_end":284,"anchor":"#7-adoption-transition-record-contests"},
+        {"header":"8. Review-Body Assignment and the Constitutional Review Panel","level":3,"line_start":285,"line_end":327,"anchor":"#8-review-body-assignment-and-the-constitutional-review-panel"},
+        {"header":"9. Shared Administration and Objective Assignment Safeguards","level":3,"line_start":328,"line_end":363,"anchor":"#9-shared-administration-and-objective-assignment-safeguards"}
       ]
     },
     "subcore_16.010_shared_technical_standards.md": {
@@ -3125,33 +3125,33 @@
       ]
     },
     "subcore_17.010_taxation.md": {
-      "total_lines": 595,
+      "total_lines": 597,
       "sections": [
-        {"header":"SUBCORE 17-A: TAXATION","level":1,"line_start":2,"line_end":595,"anchor":"#subcore-17-a-taxation"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why the Tax Rules Are the Same for Every Adopter","level":3,"line_start":40,"line_end":75,"anchor":"#2-why-the-tax-rules-are-the-same-for-every-adopter"},
-        {"header":"3. Tests Every Tax Must Pass","level":3,"line_start":76,"line_end":111,"anchor":"#3-tests-every-tax-must-pass"},
-        {"header":"4. Good Tax Policies","level":3,"line_start":112,"line_end":334,"anchor":"#4-good-tax-policies"},
-        {"header":"4.1 Revenue Priorities","level":4,"line_start":127,"line_end":175,"anchor":"#41-revenue-priorities"},
-        {"header":"4.2 Preferred Designs","level":4,"line_start":176,"line_end":199,"anchor":"#42-preferred-designs"},
-        {"header":"4.3 Taxes on Harm","level":4,"line_start":200,"line_end":220,"anchor":"#43-taxes-on-harm"},
-        {"header":"4.4 Tax Breaks Under Review","level":4,"line_start":221,"line_end":236,"anchor":"#44-tax-breaks-under-review"},
-        {"header":"4.5 The Profits Tax Floor","level":4,"line_start":237,"line_end":260,"anchor":"#45-the-profits-tax-floor"},
-        {"header":"4.6 Tax Incentives","level":4,"line_start":261,"line_end":289,"anchor":"#46-tax-incentives"},
-        {"header":"4.7 Environmental Permit Markets","level":4,"line_start":290,"line_end":334,"anchor":"#47-environmental-permit-markets"},
-        {"header":"5. Barred Tax Policies","level":3,"line_start":335,"line_end":394,"anchor":"#5-barred-tax-policies"},
-        {"header":"5.1 Never Allowed","level":4,"line_start":350,"line_end":374,"anchor":"#51-never-allowed"},
-        {"header":"5.2 Allowed Only with Reasons and Review","level":4,"line_start":375,"line_end":394,"anchor":"#52-allowed-only-with-reasons-and-review"},
-        {"header":"6. Ease of Use","level":3,"line_start":395,"line_end":424,"anchor":"#6-ease-of-use"},
-        {"header":"7. Enforcement","level":3,"line_start":425,"line_end":502,"anchor":"#7-enforcement"},
-        {"header":"7.1 A Graduated Response","level":4,"line_start":440,"line_end":450,"anchor":"#71-a-graduated-response"},
-        {"header":"7.2 Penalties and Interest","level":4,"line_start":451,"line_end":461,"anchor":"#72-penalties-and-interest"},
-        {"header":"7.3 Fair and Even Enforcement","level":4,"line_start":462,"line_end":477,"anchor":"#73-fair-and-even-enforcement"},
-        {"header":"7.4 Limits on Collection","level":4,"line_start":478,"line_end":491,"anchor":"#74-limits-on-collection"},
-        {"header":"7.5 Separate Seats","level":4,"line_start":492,"line_end":502,"anchor":"#75-separate-seats"},
-        {"header":"8. Making and Changing Tax Rules","level":3,"line_start":503,"line_end":529,"anchor":"#8-making-and-changing-tax-rules"},
-        {"header":"9. Taxpayer Rights","level":3,"line_start":530,"line_end":559,"anchor":"#9-taxpayer-rights"},
-        {"header":"10. Outcome Review Measures","level":3,"line_start":560,"line_end":595,"anchor":"#10-outcome-review-measures"}
+        {"header":"SUBCORE 17-A: TAXATION","level":1,"line_start":2,"line_end":597,"anchor":"#subcore-17-a-taxation"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":41,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why the Tax Rules Are the Same for Every Adopter","level":3,"line_start":42,"line_end":77,"anchor":"#2-why-the-tax-rules-are-the-same-for-every-adopter"},
+        {"header":"3. Tests Every Tax Must Pass","level":3,"line_start":78,"line_end":113,"anchor":"#3-tests-every-tax-must-pass"},
+        {"header":"4. Good Tax Policies","level":3,"line_start":114,"line_end":336,"anchor":"#4-good-tax-policies"},
+        {"header":"4.1 Revenue Priorities","level":4,"line_start":129,"line_end":177,"anchor":"#41-revenue-priorities"},
+        {"header":"4.2 Preferred Designs","level":4,"line_start":178,"line_end":201,"anchor":"#42-preferred-designs"},
+        {"header":"4.3 Taxes on Harm","level":4,"line_start":202,"line_end":222,"anchor":"#43-taxes-on-harm"},
+        {"header":"4.4 Tax Breaks Under Review","level":4,"line_start":223,"line_end":238,"anchor":"#44-tax-breaks-under-review"},
+        {"header":"4.5 The Profits Tax Floor","level":4,"line_start":239,"line_end":262,"anchor":"#45-the-profits-tax-floor"},
+        {"header":"4.6 Tax Incentives","level":4,"line_start":263,"line_end":291,"anchor":"#46-tax-incentives"},
+        {"header":"4.7 Environmental Permit Markets","level":4,"line_start":292,"line_end":336,"anchor":"#47-environmental-permit-markets"},
+        {"header":"5. Barred Tax Policies","level":3,"line_start":337,"line_end":396,"anchor":"#5-barred-tax-policies"},
+        {"header":"5.1 Never Allowed","level":4,"line_start":352,"line_end":376,"anchor":"#51-never-allowed"},
+        {"header":"5.2 Allowed Only with Reasons and Review","level":4,"line_start":377,"line_end":396,"anchor":"#52-allowed-only-with-reasons-and-review"},
+        {"header":"6. Ease of Use","level":3,"line_start":397,"line_end":426,"anchor":"#6-ease-of-use"},
+        {"header":"7. Enforcement","level":3,"line_start":427,"line_end":504,"anchor":"#7-enforcement"},
+        {"header":"7.1 A Graduated Response","level":4,"line_start":442,"line_end":452,"anchor":"#71-a-graduated-response"},
+        {"header":"7.2 Penalties and Interest","level":4,"line_start":453,"line_end":463,"anchor":"#72-penalties-and-interest"},
+        {"header":"7.3 Fair and Even Enforcement","level":4,"line_start":464,"line_end":479,"anchor":"#73-fair-and-even-enforcement"},
+        {"header":"7.4 Limits on Collection","level":4,"line_start":480,"line_end":493,"anchor":"#74-limits-on-collection"},
+        {"header":"7.5 Separate Seats","level":4,"line_start":494,"line_end":504,"anchor":"#75-separate-seats"},
+        {"header":"8. Making and Changing Tax Rules","level":3,"line_start":505,"line_end":531,"anchor":"#8-making-and-changing-tax-rules"},
+        {"header":"9. Taxpayer Rights","level":3,"line_start":532,"line_end":561,"anchor":"#9-taxpayer-rights"},
+        {"header":"10. Outcome Review Measures","level":3,"line_start":562,"line_end":597,"anchor":"#10-outcome-review-measures"}
       ]
     },
     "subcore_18.010_special_enforcement.md": {
@@ -3320,35 +3320,35 @@
       ]
     },
     "subcore_19.010_governance_disclosure.md": {
-      "total_lines": 136,
+      "total_lines": 138,
       "sections": [
-        {"header":"SUBCORE 19-A: GOVERNANCE DISCLOSURE","level":1,"line_start":2,"line_end":136,"anchor":"#subcore-19-a-governance-disclosure"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":34,"anchor":null},
-        {"header":"2. Why Every Institution Reports the Same Way","level":3,"line_start":35,"line_end":66,"anchor":null},
-        {"header":"3. Governance Disclosure Report","level":3,"line_start":67,"line_end":136,"anchor":"#3-governance-disclosure-report"},
-        {"header":"3.1 Public Institutions: Yearly Report and Reporting Section","level":4,"line_start":104,"line_end":119,"anchor":"#31-public-institutions-yearly-report-and-reporting-section"},
-        {"header":"3.2 Public Institutions: Open Basis, Public Reply, and Track Record","level":4,"line_start":120,"line_end":136,"anchor":"#32-public-institutions-open-basis-public-reply-and-track-record"}
+        {"header":"SUBCORE 19-A: GOVERNANCE DISCLOSURE","level":1,"line_start":2,"line_end":138,"anchor":"#subcore-19-a-governance-disclosure"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":36,"anchor":null},
+        {"header":"2. Why Every Institution Reports the Same Way","level":3,"line_start":37,"line_end":68,"anchor":null},
+        {"header":"3. Governance Disclosure Report","level":3,"line_start":69,"line_end":138,"anchor":"#3-governance-disclosure-report"},
+        {"header":"3.1 Public Institutions: Yearly Report and Reporting Section","level":4,"line_start":106,"line_end":121,"anchor":"#31-public-institutions-yearly-report-and-reporting-section"},
+        {"header":"3.2 Public Institutions: Open Basis, Public Reply, and Track Record","level":4,"line_start":122,"line_end":138,"anchor":"#32-public-institutions-open-basis-public-reply-and-track-record"}
       ]
     },
     "subcore_19.020_selection_funding.md": {
-      "total_lines": 191,
+      "total_lines": 201,
       "sections": [
-        {"header":"SUBCORE 19-B: SELECTION FUNDING","level":1,"line_start":2,"line_end":191,"anchor":"#subcore-19-b-selection-funding"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
-        {"header":"2. Why the Funding Detail Is the Same for Every Adopter","level":3,"line_start":32,"line_end":62,"anchor":null},
-        {"header":"3. Disclosure Register and Protected-Identity Route","level":3,"line_start":63,"line_end":86,"anchor":"#3-disclosure-register-and-protected-identity-route"},
-        {"header":"4. Anti-Circumvention","level":3,"line_start":87,"line_end":108,"anchor":"#4-anti-circumvention"},
-        {"header":"5. Contribution Caps","level":3,"line_start":109,"line_end":128,"anchor":"#5-contribution-caps"},
-        {"header":"6. Third-Party Spending Limits","level":3,"line_start":129,"line_end":148,"anchor":"#6-third-party-spending-limits"},
-        {"header":"7. Public Support Default Design","level":3,"line_start":149,"line_end":167,"anchor":"#7-public-support-default-design"},
-        {"header":"8. Outcome Review Measures","level":3,"line_start":168,"line_end":191,"anchor":"#8-outcome-review-measures"}
+        {"header":"SUBCORE 19-B: SELECTION FUNDING","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-19-b-selection-funding"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":41,"anchor":null},
+        {"header":"2. Why the Funding Detail Is the Same for Every Adopter","level":3,"line_start":42,"line_end":72,"anchor":null},
+        {"header":"3. Disclosure Register and Protected-Identity Route","level":3,"line_start":73,"line_end":96,"anchor":"#3-disclosure-register-and-protected-identity-route"},
+        {"header":"4. Anti-Circumvention","level":3,"line_start":97,"line_end":118,"anchor":"#4-anti-circumvention"},
+        {"header":"5. Contribution Caps","level":3,"line_start":119,"line_end":138,"anchor":"#5-contribution-caps"},
+        {"header":"6. Third-Party Spending Limits","level":3,"line_start":139,"line_end":158,"anchor":"#6-third-party-spending-limits"},
+        {"header":"7. Public Support Default Design","level":3,"line_start":159,"line_end":177,"anchor":"#7-public-support-default-design"},
+        {"header":"8. Outcome Review Measures","level":3,"line_start":178,"line_end":201,"anchor":"#8-outcome-review-measures"}
       ]
     },
     "subcore_19.030_voting_entitlement.md": {
       "total_lines": 282,
       "sections": [
         {"header":"SUBCORE 19-C: VOTING ENTITLEMENT","level":1,"line_start":2,"line_end":282,"anchor":"#subcore-19-c-voting-entitlement"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":43,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":29,"line_end":43,"anchor":null},
         {"header":"2. Why Voting Entitlement Is the Same for Every Adopter","level":3,"line_start":44,"line_end":76,"anchor":null},
         {"header":"3. Governance-Voting Entitlement","level":3,"line_start":77,"line_end":98,"anchor":"#3-governance-voting-entitlement"},
         {"header":"4. Stakeholder Voice Is Separate","level":3,"line_start":99,"line_end":120,"anchor":"#4-stakeholder-voice-is-separate"},
@@ -3361,33 +3361,33 @@
       ]
     },
     "subcore_19.040_sortition_integrity.md": {
-      "total_lines": 185,
+      "total_lines": 187,
       "sections": [
-        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":185,"anchor":"#subcore-19-d-sortition-integrity"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
-        {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":32,"line_end":61,"anchor":null},
-        {"header":"3. Anti-Capture Uses","level":3,"line_start":62,"line_end":86,"anchor":"#3-anti-capture-uses"},
-        {"header":"4. Published Integrity Rules","level":3,"line_start":87,"line_end":125,"anchor":"#4-published-integrity-rules"},
-        {"header":"5. Operational Safeguards","level":3,"line_start":126,"line_end":152,"anchor":"#5-operational-safeguards"},
-        {"header":"6. Lot Drawn from an Elected Pool","level":3,"line_start":153,"line_end":185,"anchor":"#6-lot-drawn-from-an-elected-pool"}
+        {"header":"SUBCORE 19-D: SORTITION INTEGRITY","level":1,"line_start":2,"line_end":187,"anchor":"#subcore-19-d-sortition-integrity"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":33,"anchor":null},
+        {"header":"2. Why Sortition Rules Are the Same for Every Adopter","level":3,"line_start":34,"line_end":63,"anchor":null},
+        {"header":"3. Anti-Capture Uses","level":3,"line_start":64,"line_end":88,"anchor":"#3-anti-capture-uses"},
+        {"header":"4. Published Integrity Rules","level":3,"line_start":89,"line_end":127,"anchor":"#4-published-integrity-rules"},
+        {"header":"5. Operational Safeguards","level":3,"line_start":128,"line_end":154,"anchor":"#5-operational-safeguards"},
+        {"header":"6. Lot Drawn from an Elected Pool","level":3,"line_start":155,"line_end":187,"anchor":"#6-lot-drawn-from-an-elected-pool"}
       ]
     },
     "subcore_19.050_role_holders_interpretive_bodies.md": {
-      "total_lines": 151,
+      "total_lines": 158,
       "sections": [
-        {"header":"SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":151,"anchor":"#subcore-19-e-role-holders-and-interpretive-bodies"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":31,"anchor":null},
-        {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":32,"line_end":62,"anchor":null},
-        {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":63,"line_end":94,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
-        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":95,"line_end":118,"anchor":"#4-interpretive-body-composition-controls"},
-        {"header":"5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":3,"line_start":119,"line_end":151,"anchor":"#5-private-primary-roles-registers-thresholds-and-vacating-a-seat"}
+        {"header":"SUBCORE 19-E: ROLE HOLDERS AND INTERPRETIVE BODIES","level":1,"line_start":2,"line_end":158,"anchor":"#subcore-19-e-role-holders-and-interpretive-bodies"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":38,"anchor":null},
+        {"header":"2. Why These Rules Are the Same for Every Adopter","level":3,"line_start":39,"line_end":69,"anchor":null},
+        {"header":"3. Role Criteria, Appointment Standards, and Removal Pathways","level":3,"line_start":70,"line_end":101,"anchor":"#3-role-criteria-appointment-standards-and-removal-pathways"},
+        {"header":"4. Interpretive-Body Composition Controls","level":3,"line_start":102,"line_end":125,"anchor":"#4-interpretive-body-composition-controls"},
+        {"header":"5. Private Primary Roles: Registers, Thresholds, and Vacating a Seat","level":3,"line_start":126,"line_end":158,"anchor":"#5-private-primary-roles-registers-thresholds-and-vacating-a-seat"}
       ]
     },
     "subcore_19.060_binding_collective_choice.md": {
       "total_lines": 202,
       "sections": [
         {"header":"SUBCORE 19-F: BINDING COLLECTIVE CHOICE","level":1,"line_start":2,"line_end":202,"anchor":"#subcore-19-f-binding-collective-choice"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":38,"anchor":null},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":24,"line_end":38,"anchor":null},
         {"header":"2. Why Binding Collective Choice Is the Same for Every Adopter","level":3,"line_start":39,"line_end":69,"anchor":null},
         {"header":"3. Records, Gates, and Method Neutrality","level":3,"line_start":70,"line_end":115,"anchor":"#3-records-gates-and-method-neutrality"},
         {"header":"4. Decision-Resolution Requirements for Binding Stakeholder Choice","level":3,"line_start":116,"line_end":141,"anchor":"#4-decision-resolution-requirements-for-binding-stakeholder-choice"},
@@ -3396,37 +3396,37 @@
       ]
     },
     "subcore_19.070_public_function_handover.md": {
-      "total_lines": 397,
+      "total_lines": 399,
       "sections": [
-        {"header":"SUBCORE 19-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":397,"anchor":"#subcore-19-g-public-function-handover"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":17,"line_end":61,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Public Function Handover Exists","level":3,"line_start":62,"line_end":91,"anchor":"#2-why-public-function-handover-exists"},
-        {"header":"3. The Handover Line","level":3,"line_start":92,"line_end":125,"anchor":"#3-the-handover-line"},
-        {"header":"4. Starting a Handover","level":3,"line_start":126,"line_end":173,"anchor":"#4-starting-a-handover"},
-        {"header":"5. The Handover Package","level":3,"line_start":174,"line_end":202,"anchor":"#5-the-handover-package"},
-        {"header":"6. Sentients and Clocks","level":3,"line_start":203,"line_end":223,"anchor":"#6-sentients-and-clocks"},
-        {"header":"7. Resources Follow the Work","level":3,"line_start":224,"line_end":261,"anchor":"#7-resources-follow-the-work"},
-        {"header":"8. The Receiving Body","level":3,"line_start":262,"line_end":282,"anchor":"#8-the-receiving-body"},
-        {"header":"9. Ending a Handover","level":3,"line_start":283,"line_end":304,"anchor":"#9-ending-a-handover"},
-        {"header":"10. Watching Handover Patterns","level":3,"line_start":305,"line_end":373,"anchor":"#10-watching-handover-patterns"},
-        {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":324,"line_end":338,"anchor":"#101-handover-measures-and-tolerances"},
-        {"header":"10.2 Reading the Measures","level":4,"line_start":339,"line_end":353,"anchor":"#102-reading-the-measures"},
-        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":354,"line_end":373,"anchor":"#103-when-handovers-are-chronic"},
-        {"header":"11. Records and Publication","level":3,"line_start":374,"line_end":397,"anchor":"#11-records-and-publication"}
+        {"header":"SUBCORE 19-G: PUBLIC FUNCTION HANDOVER","level":1,"line_start":2,"line_end":399,"anchor":"#subcore-19-g-public-function-handover"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":63,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Public Function Handover Exists","level":3,"line_start":64,"line_end":93,"anchor":"#2-why-public-function-handover-exists"},
+        {"header":"3. The Handover Line","level":3,"line_start":94,"line_end":127,"anchor":"#3-the-handover-line"},
+        {"header":"4. Starting a Handover","level":3,"line_start":128,"line_end":175,"anchor":"#4-starting-a-handover"},
+        {"header":"5. The Handover Package","level":3,"line_start":176,"line_end":204,"anchor":"#5-the-handover-package"},
+        {"header":"6. Sentients and Clocks","level":3,"line_start":205,"line_end":225,"anchor":"#6-sentients-and-clocks"},
+        {"header":"7. Resources Follow the Work","level":3,"line_start":226,"line_end":263,"anchor":"#7-resources-follow-the-work"},
+        {"header":"8. The Receiving Body","level":3,"line_start":264,"line_end":284,"anchor":"#8-the-receiving-body"},
+        {"header":"9. Ending a Handover","level":3,"line_start":285,"line_end":306,"anchor":"#9-ending-a-handover"},
+        {"header":"10. Watching Handover Patterns","level":3,"line_start":307,"line_end":375,"anchor":"#10-watching-handover-patterns"},
+        {"header":"10.1 Handover Measures and Tolerances","level":4,"line_start":326,"line_end":340,"anchor":"#101-handover-measures-and-tolerances"},
+        {"header":"10.2 Reading the Measures","level":4,"line_start":341,"line_end":355,"anchor":"#102-reading-the-measures"},
+        {"header":"10.3 When Handovers Are Chronic","level":4,"line_start":356,"line_end":375,"anchor":"#103-when-handovers-are-chronic"},
+        {"header":"11. Records and Publication","level":3,"line_start":376,"line_end":399,"anchor":"#11-records-and-publication"}
       ]
     },
     "subcore_20.010_non_regression_determinations.md": {
-      "total_lines": 236,
+      "total_lines": 238,
       "sections": [
-        {"header":"SUBCORE 20-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":236,"anchor":"#subcore-20-a-non-regression-determinations"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":39,"anchor":"#1-purpose-role-and-scope"},
-        {"header":"2. Why Non-Regression Is Decided in Public","level":3,"line_start":40,"line_end":70,"anchor":"#2-why-non-regression-is-decided-in-public"},
-        {"header":"3. Trade-Offs Between Classes","level":3,"line_start":71,"line_end":92,"anchor":"#3-trade-offs-between-classes"},
-        {"header":"4. Who Decides","level":3,"line_start":93,"line_end":114,"anchor":"#4-who-decides"},
-        {"header":"5. Replacing a Mechanism","level":3,"line_start":115,"line_end":131,"anchor":"#5-replacing-a-mechanism"},
-        {"header":"6. Corrections","level":3,"line_start":132,"line_end":158,"anchor":"#6-corrections"},
-        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":159,"line_end":180,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
-        {"header":"8. Work Chapter Twenty Leaves to Other Chapters","level":3,"line_start":181,"line_end":236,"anchor":"#8-work-chapter-twenty-leaves-to-other-chapters"}
+        {"header":"SUBCORE 20-A: NON-REGRESSION DETERMINATIONS","level":1,"line_start":2,"line_end":238,"anchor":"#subcore-20-a-non-regression-determinations"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":41,"anchor":"#1-purpose-role-and-scope"},
+        {"header":"2. Why Non-Regression Is Decided in Public","level":3,"line_start":42,"line_end":72,"anchor":"#2-why-non-regression-is-decided-in-public"},
+        {"header":"3. Trade-Offs Between Classes","level":3,"line_start":73,"line_end":94,"anchor":"#3-trade-offs-between-classes"},
+        {"header":"4. Who Decides","level":3,"line_start":95,"line_end":116,"anchor":"#4-who-decides"},
+        {"header":"5. Replacing a Mechanism","level":3,"line_start":117,"line_end":133,"anchor":"#5-replacing-a-mechanism"},
+        {"header":"6. Corrections","level":3,"line_start":134,"line_end":160,"anchor":"#6-corrections"},
+        {"header":"7. Protective Steps While a Change Is in Doubt","level":3,"line_start":161,"line_end":182,"anchor":"#7-protective-steps-while-a-change-is-in-doubt"},
+        {"header":"8. Work Chapter Twenty Leaves to Other Chapters","level":3,"line_start":183,"line_end":238,"anchor":"#8-work-chapter-twenty-leaves-to-other-chapters"}
       ]
     },
     "definitions/accountability_and_redress.md": {
@@ -3497,78 +3497,78 @@
       ]
     },
     "definitions/apex_accountability_leg.md": {
-      "total_lines": 186,
+      "total_lines": 188,
       "sections": [
-        {"header":"SUBCORE 3-D: ACCOUNTABILITY (TETRAD LEG)","level":1,"line_start":2,"line_end":186,"anchor":"#subcore-3-d-accountability-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":50,"line_end":63,"anchor":null},
-        {"header":"2. Why Accountability Is a Leg of the Tetrad","level":3,"line_start":64,"line_end":84,"anchor":null},
-        {"header":"Def.A^ Accountability: Head Definition","level":3,"line_start":85,"line_end":121,"anchor":"#accountability-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":122,"line_end":142,"anchor":"#accountability-leg-decomposition"},
-        {"header":"Measuring Accountability","level":3,"line_start":143,"line_end":186,"anchor":"#accountability-measurement-family"}
+        {"header":"SUBCORE 3-D: ACCOUNTABILITY (TETRAD LEG)","level":1,"line_start":2,"line_end":188,"anchor":"#subcore-3-d-accountability-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":52,"line_end":65,"anchor":null},
+        {"header":"2. Why Accountability Is a Leg of the Tetrad","level":3,"line_start":66,"line_end":86,"anchor":null},
+        {"header":"Def.A^ Accountability: Head Definition","level":3,"line_start":87,"line_end":123,"anchor":"#accountability-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":124,"line_end":144,"anchor":"#accountability-leg-decomposition"},
+        {"header":"Measuring Accountability","level":3,"line_start":145,"line_end":188,"anchor":"#accountability-measurement-family"}
       ]
     },
     "definitions/apex_constitutional_performance.md": {
-      "total_lines": 98,
+      "total_lines": 100,
       "sections": [
-        {"header":"Def.M^ SUBCORE 3-J: CONSTITUTIONAL PERFORMANCE (MEASUREMENT FAMILY)","level":1,"line_start":4,"line_end":98,"anchor":"#subcore-3-j-constitutional-performance-measurement-family"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":30,"line_end":39,"anchor":null},
-        {"header":"2. Why Constitutional Performance Is Measured","level":3,"line_start":40,"line_end":62,"anchor":null},
-        {"header":"Measuring Constitutional Performance","level":3,"line_start":63,"line_end":98,"anchor":"#measuring-constitutional-performance"}
+        {"header":"Def.M^ SUBCORE 3-J: CONSTITUTIONAL PERFORMANCE (MEASUREMENT FAMILY)","level":1,"line_start":4,"line_end":100,"anchor":"#subcore-3-j-constitutional-performance-measurement-family"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":32,"line_end":41,"anchor":null},
+        {"header":"2. Why Constitutional Performance Is Measured","level":3,"line_start":42,"line_end":64,"anchor":null},
+        {"header":"Measuring Constitutional Performance","level":3,"line_start":65,"line_end":100,"anchor":"#measuring-constitutional-performance"}
       ]
     },
     "definitions/apex_continuity_aim.md": {
-      "total_lines": 191,
+      "total_lines": 193,
       "sections": [
-        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":191,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
-        {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":58,"line_end":77,"anchor":null},
-        {"header":"Def.C^ Continuity: Head Definition","level":3,"line_start":78,"line_end":118,"anchor":"#continuity-head-definition"},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":119,"line_end":160,"anchor":"#continuity-aim-decomposition"},
-        {"header":"Measuring Continuity","level":3,"line_start":161,"line_end":191,"anchor":"#measuring-continuity"}
+        {"header":"SUBCORE 3-E: CONTINUITY (CONSTITUTIONAL AIM)","level":1,"line_start":4,"line_end":193,"anchor":"#subcore-3-e-continuity-constitutional-aim"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
+        {"header":"2. Why Continuity Is a Constitutional Aim","level":3,"line_start":60,"line_end":79,"anchor":null},
+        {"header":"Def.C^ Continuity: Head Definition","level":3,"line_start":80,"line_end":120,"anchor":"#continuity-head-definition"},
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":121,"line_end":162,"anchor":"#continuity-aim-decomposition"},
+        {"header":"Measuring Continuity","level":3,"line_start":163,"line_end":193,"anchor":"#measuring-continuity"}
       ]
     },
     "definitions/apex_flourishing_aim.md": {
-      "total_lines": 172,
+      "total_lines": 174,
       "sections": [
-        {"header":"SUBCORE 3-F: FLOURISHING (CONSTITUTIONAL AIM)","level":1,"line_start":2,"line_end":172,"anchor":"#subcore-3-f-flourishing-constitutional-aim"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":38,"line_end":51,"anchor":null},
-        {"header":"2. Why Flourishing Is a Constitutional Aim","level":3,"line_start":52,"line_end":72,"anchor":null},
-        {"header":"Def.F^ Flourishing: Head Definition","level":3,"line_start":73,"line_end":110,"anchor":"#flourishing-head-definition"},
-        {"header":"Constitutional Aim Decomposition","level":3,"line_start":111,"line_end":141,"anchor":"#flourishing-aim-decomposition"},
-        {"header":"Measuring Flourishing","level":3,"line_start":142,"line_end":172,"anchor":"#measuring-flourishing"}
+        {"header":"SUBCORE 3-F: FLOURISHING (CONSTITUTIONAL AIM)","level":1,"line_start":2,"line_end":174,"anchor":"#subcore-3-f-flourishing-constitutional-aim"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":40,"line_end":53,"anchor":null},
+        {"header":"2. Why Flourishing Is a Constitutional Aim","level":3,"line_start":54,"line_end":74,"anchor":null},
+        {"header":"Def.F^ Flourishing: Head Definition","level":3,"line_start":75,"line_end":112,"anchor":"#flourishing-head-definition"},
+        {"header":"Constitutional Aim Decomposition","level":3,"line_start":113,"line_end":143,"anchor":"#flourishing-aim-decomposition"},
+        {"header":"Measuring Flourishing","level":3,"line_start":144,"line_end":174,"anchor":"#measuring-flourishing"}
       ]
     },
     "definitions/apex_oversight_leg.md": {
-      "total_lines": 199,
+      "total_lines": 201,
       "sections": [
-        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":199,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
-        {"header":"2. Why Oversight Is a Leg of the Tetrad","level":3,"line_start":58,"line_end":83,"anchor":null},
-        {"header":"Def.O^ Oversight: Head Definition","level":3,"line_start":84,"line_end":140,"anchor":"#oversight-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":141,"line_end":166,"anchor":"#oversight-leg-decomposition"},
-        {"header":"Measuring Oversight","level":3,"line_start":167,"line_end":199,"anchor":"#measuring-oversight"}
+        {"header":"SUBCORE 3-G: OVERSIGHT (TETRAD LEG)","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-3-g-oversight-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
+        {"header":"2. Why Oversight Is a Leg of the Tetrad","level":3,"line_start":60,"line_end":85,"anchor":null},
+        {"header":"Def.O^ Oversight: Head Definition","level":3,"line_start":86,"line_end":142,"anchor":"#oversight-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":143,"line_end":168,"anchor":"#oversight-leg-decomposition"},
+        {"header":"Measuring Oversight","level":3,"line_start":169,"line_end":201,"anchor":"#measuring-oversight"}
       ]
     },
     "definitions/apex_participation_leg.md": {
-      "total_lines": 201,
+      "total_lines": 203,
       "sections": [
-        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":201,"anchor":"#subcore-3-h-participation-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":48,"line_end":61,"anchor":null},
-        {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":62,"line_end":86,"anchor":null},
-        {"header":"Def.P^ Participation: Head Definition","level":3,"line_start":87,"line_end":140,"anchor":"#participation-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":141,"line_end":163,"anchor":"#participation-leg-decomposition"},
-        {"header":"Measuring Participation","level":3,"line_start":164,"line_end":201,"anchor":"#measuring-participation"}
+        {"header":"SUBCORE 3-H: PARTICIPATION (TETRAD LEG)","level":1,"line_start":2,"line_end":203,"anchor":"#subcore-3-h-participation-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":50,"line_end":63,"anchor":null},
+        {"header":"2. Why Participation Is a Leg of the Tetrad","level":3,"line_start":64,"line_end":88,"anchor":null},
+        {"header":"Def.P^ Participation: Head Definition","level":3,"line_start":89,"line_end":142,"anchor":"#participation-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":143,"line_end":165,"anchor":"#participation-leg-decomposition"},
+        {"header":"Measuring Participation","level":3,"line_start":166,"line_end":203,"anchor":"#measuring-participation"}
       ]
     },
     "definitions/apex_timeliness_leg.md": {
-      "total_lines": 175,
+      "total_lines": 177,
       "sections": [
-        {"header":"SUBCORE 3-I: TIMELINESS (TETRAD LEG)","level":1,"line_start":2,"line_end":175,"anchor":"#subcore-3-i-timeliness-tetrad-leg"},
-        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":44,"line_end":57,"anchor":null},
-        {"header":"2. Why Timeliness Is a Leg of the Tetrad","level":3,"line_start":58,"line_end":80,"anchor":null},
-        {"header":"Def.T^ Timeliness: Head Definition","level":3,"line_start":81,"line_end":123,"anchor":"#timeliness-head-definition"},
-        {"header":"Tetrad Leg Decomposition","level":3,"line_start":124,"line_end":148,"anchor":"#timeliness-leg-decomposition"},
-        {"header":"Measuring Timeliness","level":3,"line_start":149,"line_end":175,"anchor":"#measuring-timeliness"}
+        {"header":"SUBCORE 3-I: TIMELINESS (TETRAD LEG)","level":1,"line_start":2,"line_end":177,"anchor":"#subcore-3-i-timeliness-tetrad-leg"},
+        {"header":"1. Purpose, Role, and Scope","level":3,"line_start":46,"line_end":59,"anchor":null},
+        {"header":"2. Why Timeliness Is a Leg of the Tetrad","level":3,"line_start":60,"line_end":82,"anchor":null},
+        {"header":"Def.T^ Timeliness: Head Definition","level":3,"line_start":83,"line_end":125,"anchor":"#timeliness-head-definition"},
+        {"header":"Tetrad Leg Decomposition","level":3,"line_start":126,"line_end":150,"anchor":"#timeliness-leg-decomposition"},
+        {"header":"Measuring Timeliness","level":3,"line_start":151,"line_end":177,"anchor":"#measuring-timeliness"}
       ]
     },
     "definitions/capture_and_resistance.md": {

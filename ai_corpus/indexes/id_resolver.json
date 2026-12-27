@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/id_resolver.schema.json",
-  "generated_at": "2026-12-26T19:08:01+00:00",
+  "generated_at": "2026-12-27T04:30:26+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Derived locator: family/section IDs, CJS-0.105 §1 topics, Chapter Three terms. Indexes point; source text binds. Pre-release: current heading anchors only; no fossil or legacy fragment aliases.",
@@ -673,7 +673,7 @@
     "Def.A4.5": {"file":"definitions/force_and_coercion.md","anchor":"#defa45-use-of-force","heading":"Def.A4.5 Use of Force","line":396,"kind":"section"},
     "Def.A4.6": {"file":"definitions/force_and_coercion.md","anchor":"#defa46-weapons-of-mass-harm","heading":"Def.A4.6 Weapons of Mass Harm","line":473,"kind":"section"},
     "Def.A4.7": {"file":"definitions/force_and_coercion.md","anchor":"#defa47-exceptional-powers-oversight","heading":"Def.A4.7 Exceptional Powers Oversight","line":548,"kind":"section"},
-    "Def.A^": {"file":"definitions/apex_accountability_leg.md","anchor":"#defa-accountability-head-definition","heading":"Def.A^ Accountability: Head Definition","line":85,"kind":"section"},
+    "Def.A^": {"file":"definitions/apex_accountability_leg.md","anchor":"#defa-accountability-head-definition","heading":"Def.A^ Accountability: Head Definition","line":87,"kind":"section"},
     "Def.C-I1": {"file":"definitions/adoption_and_transition.md","anchor":"#defc-i1-adoption-charter","heading":"Def.C-I1 Adoption Charter","line":29,"kind":"section"},
     "Def.C-I10": {"file":"definitions/forums_and_routing.md","anchor":"#defc-i10-challenge-path","heading":"Def.C-I10 Challenge Path","line":726,"kind":"section"},
     "Def.C-I11": {"file":"definitions/systems_institutions_charters.md","anchor":"#defc-i11-cited-system","heading":"Def.C-I11 Cited System","line":27,"kind":"section"},
@@ -811,8 +811,8 @@
     "Def.C4.1": {"file":"definitions/stewardship_and_trust.md","anchor":"#defc41-trust","heading":"Def.C4.1 Trust","line":779,"kind":"section"},
     "Def.C4.2": {"file":"definitions/stewardship_and_trust.md","anchor":"#defc42-trust-degradation-and-misleading-reliance","heading":"Def.C4.2 Trust Degradation and Misleading Reliance","line":822,"kind":"section"},
     "Def.C4.3": {"file":"definitions/stewardship_and_trust.md","anchor":"#defc43-trustworthiness","heading":"Def.C4.3 Trustworthiness","line":934,"kind":"section"},
-    "Def.C^": {"file":"definitions/apex_continuity_aim.md","anchor":"#defc-continuity-head-definition","heading":"Def.C^ Continuity: Head Definition","line":78,"kind":"section"},
-    "Def.F^": {"file":"definitions/apex_flourishing_aim.md","anchor":"#deff-flourishing-head-definition","heading":"Def.F^ Flourishing: Head Definition","line":73,"kind":"section"},
+    "Def.C^": {"file":"definitions/apex_continuity_aim.md","anchor":"#defc-continuity-head-definition","heading":"Def.C^ Continuity: Head Definition","line":80,"kind":"section"},
+    "Def.F^": {"file":"definitions/apex_flourishing_aim.md","anchor":"#deff-flourishing-head-definition","heading":"Def.F^ Flourishing: Head Definition","line":75,"kind":"section"},
     "Def.I-I1": {"file":"definitions/interpretation_and_compliance.md","anchor":"#defi-i1-abstract-strictness","heading":"Def.I-I1 Abstract Strictness","line":30,"kind":"section"},
     "Def.I-I10": {"file":"definitions/interpretation_and_compliance.md","anchor":"#defi-i10-no-bypass","heading":"Def.I-I10 No-Bypass","line":269,"kind":"section"},
     "Def.I-I11": {"file":"definitions/interpretation_and_compliance.md","anchor":"#defi-i11-non-compliance","heading":"Def.I-I11 Non-Compliance","line":328,"kind":"section"},
@@ -876,7 +876,7 @@
     "Def.O2.7": {"file":"definitions/truth_and_publication.md","anchor":"#defo27-security-sensitive-disclosure-balance","heading":"Def.O2.7 Security-Sensitive Disclosure Balance","line":481,"kind":"section"},
     "Def.O2.8": {"file":"definitions/truth_and_publication.md","anchor":"#defo28-truth-constitutional-constraint","heading":"Def.O2.8 Truth (Constitutional Constraint)","line":525,"kind":"section"},
     "Def.O2.9": {"file":"definitions/truth_and_publication.md","anchor":"#defo29-communication-confidence","heading":"Def.O2.9 Communication Confidence","line":578,"kind":"section"},
-    "Def.O^": {"file":"definitions/apex_oversight_leg.md","anchor":"#defo-oversight-head-definition","heading":"Def.O^ Oversight: Head Definition","line":84,"kind":"section"},
+    "Def.O^": {"file":"definitions/apex_oversight_leg.md","anchor":"#defo-oversight-head-definition","heading":"Def.O^ Oversight: Head Definition","line":86,"kind":"section"},
     "Def.P-I1": {"file":"definitions/community_and_fairness.md","anchor":"#defp-i1-accessibility","heading":"Def.P-I1 Accessibility","line":30,"kind":"section"},
     "Def.P-I10": {"file":"definitions/community_and_fairness.md","anchor":"#defp-i10-ordinary-participation","heading":"Def.P-I10 Ordinary Participation","line":210,"kind":"section"},
     "Def.P-I11": {"file":"definitions/sentience_and_personhood.md","anchor":"#defp-i11-personhood","heading":"Def.P-I11 Personhood","line":148,"kind":"section"},
@@ -945,8 +945,8 @@
     "Def.P4.3": {"file":"definitions/agency_consent_expression.md","anchor":"#defp43-hard-content","heading":"Def.P4.3 Hard Content","line":677,"kind":"section"},
     "Def.P4.4": {"file":"definitions/agency_consent_expression.md","anchor":"#defp44-self-determination","heading":"Def.P4.4 Self-Determination","line":767,"kind":"section"},
     "Def.P4.5": {"file":"definitions/agency_consent_expression.md","anchor":"#defp45-volitional-integrity","heading":"Def.P4.5 Volitional Integrity","line":818,"kind":"section"},
-    "Def.P^": {"file":"definitions/apex_participation_leg.md","anchor":"#defp-participation-head-definition","heading":"Def.P^ Participation: Head Definition","line":87,"kind":"section"},
-    "Def.T^": {"file":"definitions/apex_timeliness_leg.md","anchor":"#deft-timeliness-head-definition","heading":"Def.T^ Timeliness: Head Definition","line":81,"kind":"section"}
+    "Def.P^": {"file":"definitions/apex_participation_leg.md","anchor":"#defp-participation-head-definition","heading":"Def.P^ Participation: Head Definition","line":89,"kind":"section"},
+    "Def.T^": {"file":"definitions/apex_timeliness_leg.md","anchor":"#deft-timeliness-head-definition","heading":"Def.T^ Timeliness: Head Definition","line":83,"kind":"section"}
   },
   "topics": [
     {"id":"CJS-R01","topic":"Delegated binding bodies and hybrid composition (non-forum institutions)","domain":"Institutional governance","primary_owners":[{"id":"CI-8.210 §3","file":"corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md","anchor":"#ci-8210-3-delegated-subunits-institutional-design-class-and-attachment-discipline"}],"read_with":[{"id":"CJS-23.110 §1","file":"corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md","anchor":"#cjs-23110-1-hybrid-delegated-authority-delegated-binding-bodies"},{"id":"CJS-23.110 §5","file":"corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md","anchor":"#cjs-23110-5-shared-procedural-abstractions-for-delegated-bodies-and-forum-routing"},{"id":"CJS-3.125 §13","file":"corpus_joint_structure/cjs_03.125_accountability_operations.md","anchor":"#cjs-3125-13-accountability-procedural-integrity-and-adjudication-terms"},{"id":"CI-6.205","file":"corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md","anchor":"#ci-6205-institutional-design-separation-of-powers-and-authority-custody"},{"id":"CJS-3.125 §11","file":"corpus_joint_structure/cjs_03.125_accountability_operations.md","anchor":"#cjs-3125-11-accountability-distributed-and-proportional-authority-terms"},{"id":"CJS-3.125 §12","file":"corpus_joint_structure/cjs_03.125_accountability_operations.md","anchor":"#cjs-3125-12-accountability-burden-of-justification-and-constraint-terms"}]},

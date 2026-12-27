@@ -14,6 +14,8 @@
 
 <br>
 
+Subcore 15-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, the full rules for contesting a Standing Record or an Adoption Transition Record, review-body assignment, and the objective assignment of matters among forums, regions, and chambers.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -29,7 +31,7 @@
 
 *In plain terms: Chapter Fifteen says how a sentient can bring or contest a case and what the forum may and may not do. This file sets out who sits where and which forum hears which contest, so that every adopter runs forum cases the same way.*
 
-Subcore 15-B is the constitutional owner of the **detail of forum cases**: the intake table, who holds each of the four seats for each kind of case and party, the four certification contest paths and who takes each, the full rules for contesting a Standing Record or an Adoption Transition Record, review-body assignment, and the objective assignment of matters among forums, regions, and chambers. [Chapter Fifteen](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
+[Chapter Fifteen Standards, Routing, and Forum Cases](core_15.000_forum.md#chapter-fifteen-standards-routing-and-forum-cases) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 <details>

@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 20-A is the constitutional owner of **how a non-regression determination is made**: how a change that helps one class and costs another is judged, who decides whether a change fails Substantive Test 1, when replacing a mechanism or correcting a protection is not a weakening, the protective steps available while a change is in doubt, and the work [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) leaves to other chapters.
+
 ---
 
 <a id="1-purpose-role-and-scope"></a>
@@ -31,7 +33,7 @@
 
 **Purpose:** Subcore 20-A makes sure that the question whether a change weakens a protection is answered in public, by a forum, on stated rules, and never by the label a proposer or an affected body puts on the change.
 
-**Role:** Subcore 20-A is the constitutional owner of **how a non-regression determination is made**: how a change that helps one class and costs another is judged, who decides whether a change fails Substantive Test 1, when replacing a mechanism or correcting a protection is not a weakening, the protective steps available while a change is in doubt, and the work Chapter Twenty leaves to other chapters. [Chapter Twenty](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) keeps the floor, the test, and the anti-evasion clause, and states each rule here in one line.
+**Role:** [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity) keeps the floor, the test, and the anti-evasion clause, and states each rule here in one line.
 
 **Out of scope:** This file does not add to what counts as a protection, which stays with Chapter Twenty §3 (*Non-Regression Floor*) and §4 (*Substantive Test 1 — Substantive Non-Regression Validity*), and it does not set the procedure for proposing or ratifying a change, which stays with Chapter Twenty-One.
 

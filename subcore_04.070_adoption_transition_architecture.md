@@ -26,16 +26,7 @@
 
 <br>
 
-Subcore 4-G is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition):
-
-- **The pushes and how they scale:**
-  - **The five parallel pushes:** how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
-  - **Scaling across adopter types:** how those five pushes scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor.
-- **What keeps them honest:**
-  - **Qualification bridging floors:** the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture.
-  - **Cross-cutting civic and capability readiness:** the training, literacy, and practical-usability floor required before delivery duties are declared enforceable.
-  - **Gate convergence and steady-state handoff:** how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
-  - **Rights-Floor attainment ledger:** the rules every attainment ledger follows — what it measures, how it is verified, when a domain fails, and how it is published.
+Subcore 4-G is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition): how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
 
 ---
 
@@ -60,6 +51,25 @@ Subcore 4-G is the constitutional owner of the **five-push operational architect
 <br>
 
 *In plain terms: moving a real community — virtual or territorial — onto this Constitution is a multi-track build, not a single switch flip. This file lays out the five parallel pushes that turn the guardrails in **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) into a working handoff: mapping what already exists, mapping and bridging qualifications so roles can be staffed without guild capture, building constitutional public institutions, migrating legacy institutions and systems in priority order, and keeping every new institution and system aligned from day one.*
+
+**Purpose:** Subcore 4-G lets an adopter carry out [Article XXXIII](core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*Adoption Transition Governance, Continuity, and Re-Baselining*) without interrupting essential services, without adding new harm along the way, and with progress that is verified before each next step.
+
+**Role:** **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) sets the floors and limits that every Adoption Transition keeps. This file says how the five pushes run within them. Local owners, the ledger's row format, and an institution's own procedures stay in **CI-4.275** (*Adoption Transition governance and institutional evolution*), and system migration stays in **CS-4.350** (*Adoption Transition constitution and migration governance*).
+
+**Subcore scope:** This Subcore covers:
+
+- **How the pushes fit together and scale:** [§3 Overview](#3-overview-the-five-pushes-and-the-gate-loop): how the five pushes connect, and how they scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor;
+- **Groundwork:**
+  - [§4 Push 1: Map the Legacy Landscape](#4-push-1-map-the-legacy-landscape): the shared map of what already exists;
+  - [§5 Push 2: Map and Bridge Qualifications onto Constitutional Roles](#5-push-2-map-and-bridge-qualifications-onto-constitutional-roles): the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture;
+  - [§6 Push 3: Build Constitutional Public Institutions](#6-push-3-build-constitutional-public-institutions): the public institutions the other pushes depend on;
+- **Existing and new institutions and systems:**
+  - [§7 Push 4: Transition Legacy Institutions and Systems](#7-push-4-transition-legacy-institutions-and-systems): moving existing institutions and systems across in priority order; and
+  - [§8 Push 5: Align New Institutions and Systems from Day One](#8-push-5-align-new-institutions-and-systems-from-day-one): keeping new institutions and systems aligned from the start;
+- **What keeps the pushes honest:**
+  - [§9 Cross-Cutting Capability, Workforce, and Civic Readiness](#9-cross-cutting-capability-workforce-and-civic-readiness): the training, literacy, and practical-usability floor required before delivery duties are declared enforceable;
+  - [§10 Verified Gates, Off-Ramps, and Steady-State Handoff](#10-verified-gates-off-ramps-and-steady-state-handoff): how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter); and
+  - [§11 Rights-Floor Attainment Ledger](#11-rights-floor-attainment-ledger): the rules every attainment ledger follows, including what it measures, how it is verified, when a domain fails, and how it is published.
 
 <a id="2-why-an-adoption-transition-runs-as-five-parallel-pushes"></a>
 ### 2. Why an Adoption Transition Runs as Five Parallel Pushes

@@ -12,6 +12,13 @@
 
 <br>
 
+Subcore 19-F is the constitutional owner of the **full rules for binding collective choice**:
+
+- [§3 Records, Gates, and Method Neutrality](#3-records-gates-and-method-neutrality): what must be published in advance, how outcomes are verified, the gate before a high-impact choice binds, and which voting methods are allowed;
+- [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice): the process a binding stakeholder choice must follow;
+- [§5 Charter Pointer Rule](#5-charter-pointer-rule): how a System Charter or Institutional Charter points to those rules; and
+- [§6 Related Rules Elsewhere](#6-related-rules-elsewhere): where voting rules meet other chapters and implementation text.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -26,13 +33,6 @@
 <br>
 
 *In plain terms: Chapter Nineteen says a binding vote must have clear rules, checkable results, and a fair process. This file gives the exact lists and steps.*
-
-Subcore 19-F is the constitutional owner of the **full rules for binding collective choice**:
-
-- [§3 Records, Gates, and Method Neutrality](#3-records-gates-and-method-neutrality): what must be published in advance, how outcomes are verified, the gate before a high-impact choice binds, and which voting methods are allowed;
-- [§4 Decision-Resolution Requirements for Binding Stakeholder Choice](#4-decision-resolution-requirements-for-binding-stakeholder-choice): the process a binding stakeholder choice must follow;
-- [§5 Charter Pointer Rule](#5-charter-pointer-rule): how a System Charter or Institutional Charter points to those rules; and
-- [§6 Related Rules Elsewhere](#6-related-rules-elsewhere): where voting rules meet other chapters and implementation text.
 
 [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice) state each guarantee in one line; this file holds the full text.
 

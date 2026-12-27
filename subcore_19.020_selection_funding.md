@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 19-B is the constitutional owner of the **standard detail of the selection-funding boundaries**: the disclosure register and the protected-identity route, the anti-circumvention rules, the default contribution cap, the default third-party spending limit, the default public-support design, and the outcome-review measures.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -27,7 +29,15 @@
 
 *In plain terms: Chapter Nineteen says who may pay for a campaign and that the money must be limited and public. This file gives the exact numbers and steps.*
 
-Subcore 19-B is the constitutional owner of the **standard detail of the selection-funding boundaries**: the disclosure register and the protected-identity route, the anti-circumvention rules, the default contribution cap, the default third-party spending limit, the default public-support design, and the outcome-review measures. [Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) states the guarantees: money given or spent to influence a selection is conduct, not expression; only members of the authorizing community may give, from their own resources; support is disclosed before the selection is decided; every donor is capped; and an independent body enforces the rules.
+[Chapter Nineteen §3.2.4 Selection-Funding Boundaries](core_19.000_governance.md#324-selection-funding-boundaries) states the guarantees:
+
+- **The money:**
+  - money given or spent to influence a selection is conduct, not expression;
+  - only members of the authorizing community may give, from their own resources;
+  - every donor is capped; and
+- **Disclosure and enforcement:**
+  - support is disclosed before the selection is decided; and
+  - an independent body enforces the rules.
 
 ### 2. Why the Funding Detail Is the Same for Every Adopter
 <details>

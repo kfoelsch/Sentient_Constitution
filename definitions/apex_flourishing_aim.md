@@ -33,6 +33,8 @@
 
 <br>
 
+Subcore 3-F is the constitutional owner of the **Flourishing head definition** (O/M/A/C), its map of building blocks and clusters, and the **Flourishing measurement family**.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -41,7 +43,7 @@
 
 **Purpose:** Subcore 3-F defines **Flourishing**, the constitutional aim of protecting and improving how well sentients actually live, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Flourishing head definition (O/M/A/C), its map of building blocks and clusters, and the Flourishing measurement family. The definitions under the aim are spread across the topic files listed in the [Chapter Three Compass and Definition Map](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** The definitions under the aim are spread across the topic files listed in the [Chapter Three Compass and Definition Map](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 

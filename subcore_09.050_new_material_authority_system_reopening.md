@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 9-E is the constitutional owner of three procedures of institutional recertification: the **recertification an Institution must pass before it exercises new material authority**, with what counts as such authority and the only blockers that may stop it; the **readiness review an Institution of Class A, B, or C must pass before it begins operations** ([§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations)); and the **reopening of each System in an Institution's portfolio** after a governance violation.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -26,9 +28,9 @@
 
 <br>
 
-Subcore 9-E is the constitutional owner of three procedures of institutional recertification: the **recertification an Institution must pass before it exercises new material authority**, with what counts as such authority and the only blockers that may stop it; the **readiness review an Institution of Class A, B, or C must pass before it begins operations** ([§3.5 Readiness Before an Institution Begins Operations](#35-readiness-before-an-institution-begins-operations)); and the **reopening of each System in an Institution's portfolio** after a governance violation. [Subcore 9-F](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
-
 *In plain terms: Chapter Nine says an institution must wait for a fresh look before taking power over others that its Institutional Charter never covered, that a large new institution must show it is ready for its risks before it starts operating, and that bad governance reopens its systems. This file sets out these procedures step by step.*
+
+[Subcore 9-F Institutional Records, Recertification, Challenge, and Standing](subcore_09.060_institutional_alignment_certification_records_recertification.md#subcore-9-f-institutional-alignment-certification--records-recertification-challenge-and-standing) states the wait, the triggers, and the guarantees; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Procedure Is the Same for Every Adopter
 

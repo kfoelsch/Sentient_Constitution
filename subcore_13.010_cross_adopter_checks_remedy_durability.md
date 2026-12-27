@@ -12,6 +12,8 @@
 
 <br>
 
+Subcore 13-A is the constitutional owner of two sets of detail that [Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) relies on: **how a gatekeeper check crosses from one adopter to another**, with the levels of trust, the lock floor, and how a level of trust is set and lowered; and **what makes a remedy system durable**, with the capacity standards, the roles of each forum family, the failures that violate the rule, and the remedy-parity funding minimum.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -26,9 +28,9 @@
 
 <br>
 
-Subcore 13-A is the constitutional owner of two sets of detail that Chapter Thirteen relies on: how a gatekeeper check crosses from one adopter to another, with the levels of trust, the lock floor, and how a level of trust is set and lowered; and what makes a remedy system durable, with the capacity standards, the roles of each forum family, the failures that violate the rule, and the remedy-parity funding minimum. [Chapter Thirteen](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
-
 *In plain terms: Chapter Thirteen says that a lock follows a sentient across a border without their whole Standing Record, and that remedies must be funded as well as punishments. This file sets out how both work, the same way for every adopter.*
+
+[Chapter Thirteen Final Standing Effect, Restoration, and Enforcement](core_13.000_final_effect_restoration_enforcement.md#chapter-thirteen-final-standing-effect-restoration-and-enforcement) states each guarantee in one line; where a line there and the text here seem to differ, the reading more protective of the affected sentient controls.
 
 ### 2. Why the Detail Is the Same for Every Adopter
 

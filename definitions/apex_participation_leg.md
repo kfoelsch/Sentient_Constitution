@@ -43,6 +43,8 @@
 
 <br>
 
+Subcore 3-H is the constitutional owner of the **Participation head definition** (O/M/A/C), its map of clusters and terms, and the **Participation measurement family**.
+
 ---
 
 ### 1. Purpose, Role, and Scope
@@ -51,7 +53,7 @@
 
 **Purpose:** Subcore 3-H defines **Participation**, the Tetrad leg that gives affected sentients a real say in systems that affect them, and maps where the definitions under it live.
 
-**Role:** It is the constitutional owner of the Participation head definition (O/M/A/C), its map of clusters and terms, and the Participation measurement family. The definitions under the leg are in [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
+**Role:** The definitions under the leg are in [Participation definitions (**Def.P** IDs)](../core_03.000_definitions_home.md#6-compass-and-definition-map).
 
 **Subcore scope:** This Subcore covers:
 
