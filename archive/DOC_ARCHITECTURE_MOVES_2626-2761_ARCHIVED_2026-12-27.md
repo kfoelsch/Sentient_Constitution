@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2760
+# Archived doc_architecture move history: moves 2626–2761
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -280,3 +280,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and fifty-ninth move (Draft Subcore 7-B public policy office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.1, 4.2, 4.3, 4.4, 4.4.1, 4.4.2, 4.4.3, 4.5, 4.5.1, 4.5.2, 4.5.3, 4.7, 4.7.1, 4.7.2, 4.7.3 in all 19 languages. Compared these sections with the signed baseline at move 2007; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and sixtieth move (Draft Subcore 7-C public stewardship office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.4, 6.2, 7.5, 8, 8.1, 8.3, 8.4, 11, 12, 15 in all 19 languages. Compared these sections with the signed baseline at move 2026; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed. Refreshed the source pins and added the new §9.2.3 bullet from move 2754 across all 19 languages.
+
+**Two thousand seven hundred and sixty-first move (Create Subcore 17-B, the spending range, and the three spending groups, custodian decision, 2026-12-27, changes meaning).** Added `subcore_17.020_public_spending.md` (*Public Spending and the Economic Cycle*), attached to Chapter Seventeen after Subcore 17-A. Total public spending has a target range of one quarter to one half of trend output, counting every tier and tax breaks. Leaving it in a normal year brings a public review and a plan, never a cut to essentials. Every budget line is an essential, steady work, or adjustable spending, and adjustable spending moves against the economy by default. Added the spending figure to Subcore 7-H §5 and the budget rule to Chapter Seventeen §3. Registered the file in the README, footers, footer chain, and chapter registry. Committed.

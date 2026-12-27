@@ -1,5 +1,5 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 2ad433535906111067a006578018cf317e8c9f8a0e26f66d108c7139cfcacd7f -->
 <!-- source-title: 5.3 Class C: Wide-Impact, Non-Critical Systems -->
 <!-- source-anchor: #53-class-c-wide-impact-non-critical-systems -->

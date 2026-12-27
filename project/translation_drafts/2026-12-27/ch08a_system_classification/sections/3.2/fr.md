@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 609319ae70a6f1a55135abe4414ba55fb047a91d2a26e9229849a5eeb34d82d0 -->
 <!-- source-title: 3.2 Classification Dimensions -->
 <!-- source-anchor: #32-classification-dimensions -->

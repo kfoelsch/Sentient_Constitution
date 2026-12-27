@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 82 · Recheck 5 · No tracked draft 49
-- Current complete draft units: 14497/65873 (22.0%; heading × language); partial 304, stale 11229, invalid 0, missing 39843, other/duplicate 0
+- Current complete draft units: 14554/66614 (21.8%; heading × language); partial 304, stale 11248, invalid 0, missing 40508, other/duplicate 0
 - Files with source or draft reconciliation flags: 63
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -28,11 +28,11 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3344/20178 | 5 |
-| 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 570/5206 | 2 |
+| 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 646/5206 | 2 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 399/2774 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1026/3819 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 76/779 | 2 |
-| 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 912/1767 | 4 |
+| 12 · Chapter Twelve: Violation Consequences — Remedy, Correction, And Locks | 4 | 0 | 3 | 1 | 0 | 893/2508 | 4 |
 | 13 · Chapter Thirteen: Final Standing Effect, Restoration, And Enforcement | 2 | 0 | 2 | 0 | 0 | 171/684 | 2 |
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 763 | 16 | 591 | 2097 | 0 |
-| Bengali (bn) | 763 | 16 | 591 | 2097 | 0 |
-| Spanish (es) | 763 | 16 | 591 | 2097 | 0 |
-| Persian (fa) | 763 | 16 | 591 | 2097 | 0 |
-| French (fr) | 763 | 16 | 591 | 2097 | 0 |
-| Hindi (hi) | 763 | 16 | 591 | 2097 | 0 |
-| Indonesian (id) | 763 | 16 | 591 | 2097 | 0 |
-| Japanese (ja) | 763 | 16 | 591 | 2097 | 0 |
-| Korean (ko) | 763 | 16 | 591 | 2097 | 0 |
-| Marathi (mr) | 763 | 16 | 591 | 2097 | 0 |
-| Portuguese (pt) | 763 | 16 | 591 | 2097 | 0 |
-| Russian (ru) | 763 | 16 | 591 | 2097 | 0 |
-| Tamil (ta) | 763 | 16 | 591 | 2097 | 0 |
-| Telugu (te) | 763 | 16 | 591 | 2097 | 0 |
-| Thai (th) | 763 | 16 | 591 | 2097 | 0 |
-| Turkish (tr) | 763 | 16 | 591 | 2097 | 0 |
-| Urdu (ur) | 763 | 16 | 591 | 2097 | 0 |
-| Vietnamese (vi) | 763 | 16 | 591 | 2097 | 0 |
-| Chinese (zh) | 763 | 16 | 591 | 2097 | 0 |
+| Arabic (ar) | 766 | 16 | 592 | 2132 | 0 |
+| Bengali (bn) | 766 | 16 | 592 | 2132 | 0 |
+| Spanish (es) | 766 | 16 | 592 | 2132 | 0 |
+| Persian (fa) | 766 | 16 | 592 | 2132 | 0 |
+| French (fr) | 766 | 16 | 592 | 2132 | 0 |
+| Hindi (hi) | 766 | 16 | 592 | 2132 | 0 |
+| Indonesian (id) | 766 | 16 | 592 | 2132 | 0 |
+| Japanese (ja) | 766 | 16 | 592 | 2132 | 0 |
+| Korean (ko) | 766 | 16 | 592 | 2132 | 0 |
+| Marathi (mr) | 766 | 16 | 592 | 2132 | 0 |
+| Portuguese (pt) | 766 | 16 | 592 | 2132 | 0 |
+| Russian (ru) | 766 | 16 | 592 | 2132 | 0 |
+| Tamil (ta) | 766 | 16 | 592 | 2132 | 0 |
+| Telugu (te) | 766 | 16 | 592 | 2132 | 0 |
+| Thai (th) | 766 | 16 | 592 | 2132 | 0 |
+| Turkish (tr) | 766 | 16 | 592 | 2132 | 0 |
+| Urdu (ur) | 766 | 16 | 592 | 2132 | 0 |
+| Vietnamese (vi) | 766 | 16 | 592 | 2132 | 0 |
+| Chinese (zh) | 766 | 16 | 592 | 2132 | 0 |
 
 ## Published translations and review
 
@@ -214,7 +214,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](../../core_08.000_system_alignment_certification_evaluation.md) | recheck · pin changed | 0/114 | [coverage](2026-12-25/ch08_system_alignment/coverage.json) |
-| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | partial · pin changed | 570/912 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
+| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | partial · pin changed | 646/912 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
 | [SUBCORE 8-B: SYSTEM ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_08.020_system_alignment_certification_evaluation.md) | untracked | 0/1368 | — |
 | [SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | untracked | 0/304 | — |
 | [SUBCORE 8-D: SYSTEM ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | untracked | 0/760 | — |
@@ -266,9 +266,9 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER TWELVE: VIOLATION CONSEQUENCES — REMEDY, CORRECTION, AND LOCKS](../../core_12.000_violation_consequences.md) | partial · pin changed | 741/1026 | [coverage](2026-12-25/ch12_violation_consequences/coverage.json) |
-| [SUBCORE 12-A: SPECIAL LOCKS IN DETAIL](../../subcore_12.010_special_locks.md) | recheck · pin changed | 0/266 | [coverage](2026-12-25/ch12a_special_locks/coverage.json) |
+| [SUBCORE 12-A: SPECIAL LOCKS IN DETAIL](../../subcore_12.010_special_locks.md) | recheck · pin changed | 0/893 | [coverage](2026-12-25/ch12a_special_locks/coverage.json) |
 | [SUBCORE 12-B: PROTECTIVE CONTAINMENT, ADJUDICATION SANDBOXES, AND LONG-TERM STASIS](../../subcore_12.020_protective_containment_and_stasis.md) | partial · pin changed | 95/152 | [coverage](2026-12-25/ch12b_protective_containment_and_stasis/coverage.json) |
-| [SUBCORE 12-C: CONSEQUENCE ORDERS AND DISSOLUTION](../../subcore_12.030_consequence_orders_dissolution.md) | partial · pin changed | 76/323 | [coverage](2026-12-25/ch12c_consequence_orders_dissolution/coverage.json) |
+| [SUBCORE 12-C: CONSEQUENCE ORDERS AND DISSOLUTION](../../subcore_12.030_consequence_orders_dissolution.md) | partial · pin changed | 57/437 | [coverage](2026-12-25/ch12c_consequence_orders_dissolution/coverage.json) |
 
 </details>
 

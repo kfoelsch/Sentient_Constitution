@@ -1,5 +1,5 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: 29509d23fcf506833838265f8549164d15087c2b9bd5433897fd89093ff6a4b3 -->
 <!-- source-title: 10. Ordinary Application Examples -->
 <!-- source-anchor: #10-ordinary-application-examples -->

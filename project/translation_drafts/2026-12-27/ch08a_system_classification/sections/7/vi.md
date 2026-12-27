@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 793dfaff056a615cfa29887cc99f091b61a61d9cceb31a209616769c519a5359 -->
+<!-- source-file-sha256: f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2 -->
 <!-- canonical-section-sha256: c69425baa1bc1d13ce009c8754fcce658a7b5f24367e2b4b5a4db9f9d225577d -->
 <!-- source-title: 7. Duties for Each System Class -->
 <!-- source-anchor: #7-duties-for-each-system-class -->
