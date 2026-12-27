@@ -143,21 +143,30 @@ flowchart TB
     A1((A))
 
     M["&nbsp;"]
-    L1["&nbsp;"]
-    L2["&nbsp;"]
-    A2 ~~~ L1 ~~~ L2 ~~~ P4
+    N["&nbsp;"]
+    A2 ~~~~~ P4
     A2 --> P1
-    Start ~~~ L1
     Start --> P1
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
+    Start ~~~ M
     Start ~~~ M
     Start --> P2
     Start --> P5
+    P1 --> P4
     P1 --> P3
     M ~~~ P3
     P2 --> P3
     P3 --> P4
+    P3 ~~~ N
     P3 --> P5
     P4 --> Culture
+    N ~~~ Culture
     P5 --> Culture
     Culture --> Gate
     Gate -- "Stalled or failed" --> Offramp
@@ -176,9 +185,8 @@ flowchart TB
     style End fill:#1e293b,stroke:#2563eb,color:#ffffff
     style A1 fill:#1e293b,stroke:#64748b,color:#ffffff
     style A2 fill:#1e293b,stroke:#64748b,color:#ffffff
-    style L1 fill:none,stroke:none,color:#111111
-    style L2 fill:none,stroke:none,color:#111111
     style M fill:none,stroke:none,color:#111111
+    style N fill:none,stroke:none,color:#111111
 ```
 
 **Scaling across adopter types:** The five pushes are not a one-size-fits-all sequence; their weight scales to the adopter's starting reality:
