@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2666
+# Archived doc_architecture move history: moves 2626–2667
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -79,3 +79,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and sixty-fifth move (Plain-language assessment steps in Constitutional Constraint, custodian, asked in session, 2026-12-26, wording only).** In [Def.I1.2 Constitutional Constraint](../definitions/corpus_and_authority.md#defi12-constitutional-constraint), *How to measure and assess*, rewrote the introduction and the four steps: find every kind that applies, use the rule as stated at its official home, let the higher kind win a conflict, and reject claims that do not name the kind and the rule. The steps and their order are unchanged. Committed.
 
 **Two thousand six hundred and sixty-sixth move (Name the definition files in the Corpus entry, custodian, asked in session, 2026-12-26, clarification).** In [Def.I1.3 Corpus](../definitions/corpus_and_authority.md#defi13-corpus), the plain-terms line, the list of binding sources, and the *Subcore* rule now say that the subcore includes the definition files, matching move 2652 in Def.I1.1. No status changes: each definition file already states that it is a subcore file attached to Chapter Three with the same force as that chapter. Committed.
+
+**Two thousand six hundred and sixty-seventh move (Draft Chapter Twenty-One amendment and ratification, custodian, asked in session, 2026-12-26).** Drafted all 34 headings of the migrated current English chapter across 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.

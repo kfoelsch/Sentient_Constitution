@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 0 · Partial 58 · Recheck 5 · No tracked draft 70
-- Current complete draft units: 9462/56658 (16.7%; heading × language); partial 285, stale 10773, invalid 0, missing 36138, other/duplicate 0
+- Current complete draft units: 9519/56658 (16.8%; heading × language); partial 285, stale 10773, invalid 0, missing 36081, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -28,7 +28,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 893/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1387 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 456/18202 | 1 |
-| 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 190/4123 | 1 |
+| 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 1 | 1 | 6 | 247/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
 | 11 · Chapter Eleven: Contribution Consequences | 2 | 0 | 1 | 1 | 0 | 152/380 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 498 | 15 | 567 | 1902 | 0 |
-| Bengali (bn) | 498 | 15 | 567 | 1902 | 0 |
-| Spanish (es) | 498 | 15 | 567 | 1902 | 0 |
-| Persian (fa) | 498 | 15 | 567 | 1902 | 0 |
-| French (fr) | 498 | 15 | 567 | 1902 | 0 |
-| Hindi (hi) | 498 | 15 | 567 | 1902 | 0 |
-| Indonesian (id) | 498 | 15 | 567 | 1902 | 0 |
-| Japanese (ja) | 498 | 15 | 567 | 1902 | 0 |
-| Korean (ko) | 498 | 15 | 567 | 1902 | 0 |
-| Marathi (mr) | 498 | 15 | 567 | 1902 | 0 |
-| Portuguese (pt) | 498 | 15 | 567 | 1902 | 0 |
-| Russian (ru) | 498 | 15 | 567 | 1902 | 0 |
-| Tamil (ta) | 498 | 15 | 567 | 1902 | 0 |
-| Telugu (te) | 498 | 15 | 567 | 1902 | 0 |
-| Thai (th) | 498 | 15 | 567 | 1902 | 0 |
-| Turkish (tr) | 498 | 15 | 567 | 1902 | 0 |
-| Urdu (ur) | 498 | 15 | 567 | 1902 | 0 |
-| Vietnamese (vi) | 498 | 15 | 567 | 1902 | 0 |
-| Chinese (zh) | 498 | 15 | 567 | 1902 | 0 |
+| Arabic (ar) | 501 | 15 | 567 | 1899 | 0 |
+| Bengali (bn) | 501 | 15 | 567 | 1899 | 0 |
+| Spanish (es) | 501 | 15 | 567 | 1899 | 0 |
+| Persian (fa) | 501 | 15 | 567 | 1899 | 0 |
+| French (fr) | 501 | 15 | 567 | 1899 | 0 |
+| Hindi (hi) | 501 | 15 | 567 | 1899 | 0 |
+| Indonesian (id) | 501 | 15 | 567 | 1899 | 0 |
+| Japanese (ja) | 501 | 15 | 567 | 1899 | 0 |
+| Korean (ko) | 501 | 15 | 567 | 1899 | 0 |
+| Marathi (mr) | 501 | 15 | 567 | 1899 | 0 |
+| Portuguese (pt) | 501 | 15 | 567 | 1899 | 0 |
+| Russian (ru) | 501 | 15 | 567 | 1899 | 0 |
+| Tamil (ta) | 501 | 15 | 567 | 1899 | 0 |
+| Telugu (te) | 501 | 15 | 567 | 1899 | 0 |
+| Thai (th) | 501 | 15 | 567 | 1899 | 0 |
+| Turkish (tr) | 501 | 15 | 567 | 1899 | 0 |
+| Urdu (ur) | 501 | 15 | 567 | 1899 | 0 |
+| Vietnamese (vi) | 501 | 15 | 567 | 1899 | 0 |
+| Chinese (zh) | 501 | 15 | 567 | 1899 | 0 |
 
 ## Published translations and review
 
@@ -212,7 +212,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](../../core_08.000_system_alignment_certification_evaluation.md) | recheck · pin changed | 0/114 | [coverage](2026-12-25/ch08_system_alignment/coverage.json) |
-| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | partial | 190/646 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
+| [SUBCORE 8-A: SYSTEM CLASSIFICATION](../../subcore_08.010_system_classification.md) | partial | 247/646 | [coverage](2026-12-27/ch08a_system_classification/coverage.json) |
 | [SUBCORE 8-B: SYSTEM ALIGNMENT CERTIFICATION — EVALUATION](../../subcore_08.020_system_alignment_certification_evaluation.md) | untracked | 0/1216 | — |
 | [SUBCORE 8-C: CERTIFICATION SEATS, FORUM ROLES, AND DEFAULT SEQUENCE](../../subcore_08.030_certification_seats_forum_roles_sequence.md) | untracked | 0/190 | — |
 | [SUBCORE 8-D: SYSTEM ALIGNMENT CERTIFICATION — FORUM PROCESS AND OUTCOMES](../../subcore_08.040_system_alignment_certification_forum_process_outcomes.md) | untracked | 0/703 | — |
