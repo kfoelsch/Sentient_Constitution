@@ -26,6 +26,17 @@
 
 <br>
 
+Subcore 4-G is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition):
+
+- **The pushes and how they scale:**
+  - **The five parallel pushes:** how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
+  - **Scaling across adopter types:** how those five pushes scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor.
+- **What keeps them honest:**
+  - **Qualification bridging floors:** the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture.
+  - **Cross-cutting civic and capability readiness:** the training, literacy, and practical-usability floor required before delivery duties are declared enforceable.
+  - **Gate convergence and steady-state handoff:** how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
+  - **Rights-Floor attainment ledger:** the rules every attainment ledger follows — what it measures, how it is verified, when a domain fails, and how it is published.
+
 ---
 
 <a id="1-purpose-role-and-scope"></a>
@@ -49,18 +60,6 @@
 <br>
 
 *In plain terms: moving a real community — virtual or territorial — onto this Constitution is a multi-track build, not a single switch flip. This file lays out the five parallel pushes that turn the guardrails in **Article XXXIII** (*Adoption Transition Governance, Continuity, and Re-Baselining*) into a working handoff: mapping what already exists, mapping and bridging qualifications so roles can be staffed without guild capture, building constitutional public institutions, migrating legacy institutions and systems in priority order, and keeping every new institution and system aligned from day one.*
-
-Subcore 4-G is the constitutional owner of the **five-push operational architecture** for an [Adoption Transition](definitions/adoption_and_transition.md#defc-i2-adoption-transition):
-
-- **The pushes and how they scale:**
-  - **The five parallel pushes:** how an adopter organizes its Adoption Transition across legacy mapping, qualification mapping, building public institutions, transitioning legacy institutions and systems, and aligning new institutions and systems from day one.
-  - **Scaling across adopter types:** how those five pushes scale differently for virtual-first or federated adopters versus territorial adopters, without weakening any constitutional floor.
-- **What keeps them honest:**
-  - **Qualification bridging floors:** the constitutional safeguards that let an adopter staff roles without a service gap year while preventing blind grandfathering or legacy guild capture.
-  - **Cross-cutting civic and capability readiness:** the training, literacy, and practical-usability floor required before delivery duties are declared enforceable.
-  - **Gate convergence and steady-state handoff:** how the five pushes feed verified gate decisions, trigger off-ramps when stalled, and close into the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter).
-  - **Rights-Floor attainment ledger:** the rules every attainment ledger follows — what it measures, how it is verified, when a domain fails, and how it is published.
-
 
 <a id="2-why-an-adoption-transition-runs-as-five-parallel-pushes"></a>
 ### 2. Why an Adoption Transition Runs as Five Parallel Pushes
