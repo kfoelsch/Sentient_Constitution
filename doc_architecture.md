@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2791:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2791_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2791_ARCHIVED_2026-12-27.md) (base commit `a30ae072c8`). Entries retain their original wording.
-
-**Two thousand seven hundred and ninety-second move (Add seasonal adjustment to Subcore 17-B, custodian decision, 2026-12-27, changes meaning).** Readings of the cycle gauge are adjusted for the usual pattern of the seasons (§5.2). New §6.4 (*Through the Seasons*) plans adjustable work for local slow seasons and readies money for seasonal need, without changing the total for the year. Committed.
+**Historical moves 2626–2792:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2792_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2792_ARCHIVED_2026-12-27.md) (base commit `d95e54ba18`). Entries retain their original wording.
 
 **Two thousand seven hundred and ninety-third move (Tier 3 section_split: clear all 9 entries in Subcore 10-B, 70 → 61, custodian, asked in session, 2026-12-27, layout only).** Split all 9 `SECTION-SPLIT-01` entries in `subcore_10.020_standing_assessment.md` into numbered subsections with lead-in prose (§4.2 → §§4.2.1–4.2.3, §4.4 → §§4.4.1–4.4.3, §6.3 → §§6.3.1–6.3.3, §7.9 → §§7.9.1–7.9.3, §8.3 → §§8.3.1–8.3.3, §9.1 → §§9.1.1–9.1.4, §9.2 → §§9.2.1–9.2.5, §9.3 → §§9.3.1–9.3.6, and §9.4 → §§9.4.1–9.4.7). Also broke overlong bullets and dense reference sentences into sub-bullets across those sections, shrinking `tools/architecture/baselines/structure_density.json` by 23 (1631 → 1608) and `tools/architecture/baselines/reference_density.json` by 3 (466 → 463), shrank `tools/architecture/baselines/section_split.json` (70 → 61), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and fortieth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Two thousand eight hundred and forty-first move (Extend signed-baseline definition and preamble drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.P-S3.1, Def.P-S3.2, Def.C-S10.4 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Reused Preamble §2 drafts after confirming the unchanged signed heading. Published translations remain unchanged. Committed.
+
+**Two thousand eight hundred and forty-second move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.I-I6, Def.C-S10.2, Def.O-I1 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
 **Next file:** [README.md](README.md)

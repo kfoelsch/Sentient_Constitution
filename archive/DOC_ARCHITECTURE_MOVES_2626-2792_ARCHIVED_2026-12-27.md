@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2791
+# Archived doc_architecture move history: moves 2626–2792
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -342,3 +342,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and ninetieth move (Draft Subcore 2-B root cause analysis and corrective action, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2, 9, 10, 11 in all 19 languages. Compared these sections with the signed baseline at move 1977; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and ninety-first move (Draft Subcore 4-B data governance, Type O baseline, and sentient control, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and ninety-second move (Add seasonal adjustment to Subcore 17-B, custodian decision, 2026-12-27, changes meaning).** Readings of the cycle gauge are adjusted for the usual pattern of the seasons (§5.2). New §6.4 (*Through the Seasons*) plans adjustable work for local slow seasons and readies money for seasonal need, without changing the total for the year. Committed.

@@ -36,7 +36,7 @@ See [status meanings and refresh instructions](README.md).
 | [adoption_and_transition](../../../definitions/adoption_and_transition.md#L111) | Def.C-I2 | ? | – | – | ? | – | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? |
 | [adoption_and_transition](../../../definitions/adoption_and_transition.md#L177) | Def.C-I3 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [adoption_and_transition](../../../definitions/adoption_and_transition.md#L259) | Def.C-I45 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
-| [adoption_and_transition](../../../definitions/adoption_and_transition.md#L315) | Def.O-I1 | Δ | – | – | – | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | Δ |
+| [adoption_and_transition](../../../definitions/adoption_and_transition.md#L315) | Def.O-I1 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [adoption_and_transition](../../../definitions/adoption_and_transition.md#L384) | Def.O-I2 | Δ | – | – | – | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | Δ |
 | [agency_consent_expression](../../../definitions/agency_consent_expression.md#L28) | Def.P-I4 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [agency_consent_expression](../../../definitions/agency_consent_expression.md#L102) | Def.P-I9 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
@@ -62,7 +62,7 @@ See [status meanings and refresh instructions](README.md).
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L75) | Def.A-I8 | – | – | ? | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L137) | Def.C-S10 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L158) | Def.C-S10.1 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
-| [capture_and_resistance](../../../definitions/capture_and_resistance.md#L244) | Def.C-S10.2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
+| [capture_and_resistance](../../../definitions/capture_and_resistance.md#L244) | Def.C-S10.2 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L332) | Def.C-S10.3 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [capture_and_resistance](../../../definitions/capture_and_resistance.md#L396) | Def.C-S10.4 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [collective_choice_and_association](../../../definitions/collective_choice_and_association.md#L28) | Def.P-S2 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
@@ -90,7 +90,7 @@ See [status meanings and refresh instructions](README.md).
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L584) | Def.P-S3.4 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [community_and_fairness](../../../definitions/community_and_fairness.md#L694) | Def.P-S3.5 | – | – | Δ | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |
 | [corpus_and_authority](../../../definitions/corpus_and_authority.md#L28) | Def.I-I4 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
-| [corpus_and_authority](../../../definitions/corpus_and_authority.md#L104) | Def.I-I6 | ? | ? | ? | ? | ? | ? | ? | Δ | ? | ? | ? | ? | ? | ? | ? | ? | ? | ? | Δ |
+| [corpus_and_authority](../../../definitions/corpus_and_authority.md#L104) | Def.I-I6 | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R | R |
 | [corpus_and_authority](../../../definitions/corpus_and_authority.md#L172) | Def.I-I7 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [corpus_and_authority](../../../definitions/corpus_and_authority.md#L239) | Def.I1 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
 | [corpus_and_authority](../../../definitions/corpus_and_authority.md#L308) | Def.I1.1 | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ | Δ |
