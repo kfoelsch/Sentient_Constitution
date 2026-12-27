@@ -750,11 +750,30 @@ A complaint never lapses for lack of a forum:
 <a id="123-interim-safeguards-for-gap-affected-sentients"></a>
 #### 12.3 Interim Safeguards for Gap-Affected Sentients
 
-These safeguards apply to gap-affected sentients meanwhile.
+These safeguards apply to gap-affected sentients until the floor is declared enforceable.
+
+<a id="1231-what-is-provided"></a>
+##### 12.3.1 What Is Provided
+
+Safeguards fit the stake, are counted, and are resourced:
 
 - Examples scaled to stake: individual accommodation, priority handling, escalation to independent review, or a documented workaround.
 - Each case may be recorded as gap-affected, and the ledger counts cases recorded and safeguards delivered.
 - These are resourced commitments until the floor is declared enforceable for the enforceability scope. They are not a substitute for the target.
+
+<a id="1232-learning-from-earlier-cases"></a>
+##### 12.3.2 Learning from Earlier Cases
+
+Similar cases get similar safeguards, and each case makes the next one easier to handle. This applies [§17.6 Standardization](core_02.050_governance_incentive_application.md#176-standardization) and [§3.1.3 Fair Treatment](core_02.000_values_principles.md#313-fair-treatment) to interim safeguards.
+
+- **Making safeguards repeatable:**
+  - **Write it down:** For each safeguard delivered, the adopter documents the kind of gap, the safeguard chosen and why, and whether it worked, clearly enough that someone else could repeat it.
+  - **Share it:** The adopter publishes a list of the safeguards that worked for each kind of gap. The privacy rule in [§11.2.3 How Results Are Judged and Published](#1123-how-results-are-judged-and-published) applies.
+  - **Make it standard:** When the same kind of gap keeps recurring, the adopter turns the safeguard that worked into a standard procedure, so that each affected sentient does not have to argue for it again.
+- **Using earlier cases as precedent:**
+  - **Starting point:** A later case with a similar gap and similar stakes starts from the safeguard that worked before. Departing from it needs a documented reason that can be challenged, such as different needs or a better safeguard.
+  - **Never a ceiling:** An earlier case is not a reason to give a sentient less than their situation needs. Having no earlier case is not a reason to refuse or delay a safeguard.
+  - **Limited to interim safeguards:** An earlier case does not lower a Rights Floor, extend the time to reach it, or bind a forum.
 
 ---
 
