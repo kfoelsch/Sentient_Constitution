@@ -349,7 +349,12 @@ Distributed understanding does **not** require every sentient to master every su
 
 *In plain terms: institutions have to actually learn — not just upgrade software while those in charge stay clueless. That means feedback loops, documented fixes when things fall out of alignment, and keeping competence from walking out the door. Where results can be measured repeatably, they are tracked over time with **statistical process control**, and the more harm a process can do to others, the more thoroughly: Subcore 2-A ties the depth of that watching to the same classes, P through A, that scale other duties. Numbers alone do not count: when indicators look wrong, someone has to investigate and fix the root cause. Dashboards must be honest, scaled to real impact, and written so affected sentients can understand them — not gamed to look good while nothing changes.*
 
-Institutional development is the organizational facet of **Pillar 3** under **[§15 Stewardship in Depth](#15-stewardship-in-depth)**. The full definition, measures, and failure conditions are in [Institutional Development](definitions/stewardship_and_trust.md#defc32-institutional-development). In summary:
+Institutional development is the organizational facet of **Pillar 3** under **[§15 Stewardship in Depth](#15-stewardship-in-depth)**. The full definition, measures, and failure conditions are in [Institutional Development](definitions/stewardship_and_trust.md#defc32-institutional-development).
+
+<a id="1521-organizational-learning"></a>
+##### 15.2.1 Organizational Learning
+
+Organizations and shared systems must build and retain real institutional understanding rather than relying on technical upgrades alone:
 
 - **Paired obligation:** organizations and shared systems **learn** — a core requirement of the **Continuity** aim under the [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims).
 - **What it requires:** the following, which support repair and adaptation:
@@ -360,7 +365,10 @@ Institutional development is the organizational facet of **Pillar 3** under **[�
 - **Tetrad:** it carries the [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad) **participation** and **oversight** legs through institutional learning that keeps competence, feedback, and scrutiny pathways live rather than static.
 - **Not satisfied by:** upgrading technical artifacts while leaving governance and workforce understanding static.
 
-**Monitoring and correction:**
+<a id="1522-monitoring-and-correction"></a>
+##### 15.2.2 Monitoring and Correction
+
+Process monitoring pairs repeatable measurement with documented correction and honest reporting:
 
 - **When measurement applies:** where materially relevant behavior supports **repeated, comparable measurement** under [Verifiability](definitions/transparency_and_audit.md#defo18-verifiability) read with [Auditability](definitions/transparency_and_audit.md#defo11-auditability):
   - **statistical process control** implements those feedback loops by watching variation over time;
@@ -372,7 +380,10 @@ Institutional development is the organizational facet of **Pillar 3** under **[�
   - narrow evaluation to convenient proxies
   - defeat [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) or [Epistemic Integrity](definitions/truth_and_publication.md#defo21-epistemic-integrity) through gaming or misrepresentation
 
-**Root-cause analysis:** [Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) sets the investigation, correction, and verification duties for every public Institution and for every System or Institution of Class C or higher. These duties also apply to a single serious incident, even when repeated measurement is impossible.
+<a id="1523-root-cause-analysis"></a>
+##### 15.2.3 Root-Cause Analysis
+
+[Subcore 2-B — Root-Cause Analysis and Corrective Action](subcore_02.020_root_cause_analysis_and_corrective_action.md#subcore-2-b-root-cause-analysis-and-corrective-action) sets the investigation, correction, and verification duties for every public Institution and for every System or Institution of Class C or higher. These duties also apply to a single serious incident, even when repeated measurement is impossible.
 
 <a id="153-openness-aspiration"></a>
 #### 15.3 Openness Aspiration
@@ -505,21 +516,43 @@ The openness aspiration links the two facets of **Pillar 3**. The full definitio
 
 *In plain terms: when something that matters is done, the Act Record should be made by the doing, at that moment, and by the system itself wherever it can be. No one writes it up later from memory. What is not lawfully restricted should be visible straight away. What is restricted should still leave a visible mark that something was done, and a way to learn more later. The system does the recording, so the steward carries no extra work.*
 
-**Document at Action** is the stewardship default that a consequential act and its Act Record happen together. It is the principle behind any record duty that would otherwise name no time and so let the Act Record slip. It binds human and AI stewards alike, and the institutions and systems they run:
+**Document at Action** is the stewardship default that a consequential act and its Act Record happen together. It is the principle behind any record duty that would otherwise name no time and so let the Act Record slip. It binds human and AI stewards alike, and the institutions and systems they run.
 
-- **The act makes the Act Record:**
-  - The record of a consequential act (what was done, by which role, on whose authority, on what basis, and with what reasons) is produced by the act itself.
-  - Systems and processes should be built to capture it automatically wherever that is feasible, so that no one has to remember to write it up.
-  - Where capture cannot yet be automatic, the sentient acting makes the Act Record at the time of the act, not afterward from memory.
-- **What is not restricted is available at once:**
-  - Information that no lawful restriction holds back is made available when the act is taken, to those entitled to see it. Nobody has to ask for it first.
-  - A restriction needs a lawful ground for restricting disclosure, stated and recorded at the time. It holds back only information within that restriction's scope, never the whole Act Record.
-- **What is restricted still leaves a trace:**
-  - From the moment of the act, a visible marker shows that an act was taken, that part of the Act Record is held back, on what stated ground for restricting disclosure, and by what route the rest will later be released or reconstructed.
-  - Where the lawful ground for withholding the Act Record itself bars even the marker, that basis is still recorded at the time of the act, and the marker appears when the bar ends.
-- **Automation carries the burden, not the steward:**
-  - Recording is a design duty on the system, scaled to [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency). The general rule for stewardship work is [§15.5 Automation](#155-automation).
-  - An Act Record that costs a steward extra hours after every act is an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) defect where capture was feasible and was not built. The fix is to build the capture, not to ask for more diligence.
+<a id="1541-the-act-makes-the-act-record"></a>
+##### 15.4.1 The Act Makes the Act Record
+
+Consequential actions generate their Act Records at the time of execution rather than retrospectively:
+
+- The record of a consequential act (what was done, by which role, on whose authority, on what basis, and with what reasons) is produced by the act itself.
+- Systems and processes should be built to capture it automatically wherever that is feasible, so that no one has to remember to write it up.
+- Where capture cannot yet be automatic, the sentient acting makes the Act Record at the time of the act, not afterward from memory.
+
+<a id="1542-what-is-not-restricted-is-available-at-once"></a>
+##### 15.4.2 What Is Not Restricted Is Available at Once
+
+Unrestricted parts of an Act Record are made available immediately without requiring a separate request:
+
+- Information that no lawful restriction holds back is made available when the act is taken, to those entitled to see it. Nobody has to ask for it first.
+- A restriction needs a lawful ground for restricting disclosure, stated and recorded at the time. It holds back only information within that restriction's scope, never the whole Act Record.
+
+<a id="1543-what-is-restricted-still-leaves-a-trace"></a>
+##### 15.4.3 What Is Restricted Still Leaves a Trace
+
+Withheld information leaves a contemporaneous marker naming its ground for restricting disclosure and later release route:
+
+- From the moment of the act, a visible marker shows that an act was taken, that part of the Act Record is held back, on what stated ground for restricting disclosure, and by what route the rest will later be released or reconstructed.
+- Where the lawful ground for withholding the Act Record itself bars even the marker, that basis is still recorded at the time of the act, and the marker appears when the bar ends.
+
+<a id="1544-automation-carries-the-burden-not-the-steward"></a>
+##### 15.4.4 Automation Carries the Burden, Not the Steward
+
+Systems are designed to capture records automatically so that recording does not become avoidable manual toil:
+
+- Recording is a design duty on the system, scaled to [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality) and [Dependency](definitions/efficiency_capacity_dependency.md#defc-s32-dependency). The general rule for stewardship work is [§15.5 Automation](#155-automation).
+- An Act Record that costs a steward extra hours after every act is an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) defect where capture was feasible and was not built. The fix is to build the capture, not to ask for more diligence.
+
+<a id="1545-what-this-principle-does-not-do"></a>
+##### 15.4.5 What This Principle Does Not Do
 
 This principle does not:
 
@@ -656,11 +689,21 @@ This principle does not:
 
 *In plain terms: every step this Constitution asks anyone to take has a clock. If the rule that asks for the step names no time, a default window applies, so no required step can be left open-ended.*
 
-**Default window** is the stewardship default that a required step with no window of its own is still timed, and never left open-ended. It binds human and AI stewards alike, and the institutions and systems they run:
+**Default window** is the stewardship default that a required step with no window of its own is still timed, and never left open-ended. It binds human and AI stewards alike, and the institutions and systems they run.
 
-- **Every required step has a window:**
-  - Where a rule of this Constitution or of adopted implementation requires a step, answer, notice, copy, or delivery and states no window for it, the step is not open-ended.
-  - Indefinite deferral of a required step is an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) defect and works against the [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional) leg.
+<a id="1561-every-required-step-has-a-window"></a>
+##### 15.6.1 Every Required Step Has a Window
+
+Required steps cannot be deferred indefinitely when their governing rule omits an explicit clock:
+
+- Where a rule of this Constitution or of adopted implementation requires a step, answer, notice, copy, or delivery and states no window for it, the step is not open-ended.
+- Indefinite deferral of a required step is an [Avoidable Burden](definitions/efficiency_capacity_dependency.md#defc-s21-avoidable-burden) defect and works against the [Timeliness](definitions/apex_timeliness_leg.md#timeliness-constitutional) leg.
+
+<a id="1562-what-the-default-is-and-what-overrides-it"></a>
+##### 15.6.2 What the Default Is and What Overrides It
+
+The fallback window follows Tier C or the relevant System or Institution class, while narrower explicit windows always control:
+
 - **What the default is:**
   - For a step that is not directly about a System or an Institution, it is the Tier C window in [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline): begin or answer within the Tier C intake target of **4 calendar days**, and finish within the Tier C outer bound of **30 calendar days**.
   - A step directly about a System or an Institution takes the window of its own class.
@@ -669,7 +712,10 @@ This principle does not:
   - It does not classify the step, or any dispute, as a Tier C matter.
   - It does not slow a matter that has an A or B urgency finding, and it does not lengthen a window that already exists.
 
-**Scaling.** The depth of this discipline scales with [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality). The default is a floor against open-ended steps. It does not replace a window that a rule can fix with more care.
+<a id="1563-scaling-and-what-this-principle-does-not-do"></a>
+##### 15.6.3 Scaling and What This Principle Does Not Do
+
+The depth of this discipline scales with [Materiality](definitions/materiality_and_scrutiny.md#defo-s16-materiality). The default is a floor against open-ended steps. It does not replace a window that a rule can fix with more care.
 
 This principle does not:
 
@@ -705,43 +751,77 @@ This principle does not:
 
 **Missed windows escalate** is the rule that a body's failure to act on time is a failure to be corrected, never a decision. It binds every body this Constitution or adopted implementation gives a window to review, find, renew, or decide: forums, Independent Bodies, certifiers, governing authorities, and the Institutions and Systems that run them.
 
-**What a missed window never does:**
+<a id="1571-what-a-missed-window-never-does"></a>
+##### 15.7.1 What a Missed Window Never Does
+
+Missing a deadline never dissolves a protection or creates an approval by silence:
 
 - **Ends no protection:** missing the window for a review, finding, or renewal never ends a requirement, protection, or duty that exists to protect sentients from harm, and never lowers it.
-- **Grants nothing:** missing a window never grants, extends, or renews an approval, authorization, certification, or power. Silence never approves. The one exception is a second miss on a go-ahead that a sentient is waiting for, as *When a sentient waits for a go-ahead* below provides.
+- **Grants nothing:** missing a window never grants, extends, or renews an approval, authorization, certification, or power. Silence never approves. The one exception is a second miss on a go-ahead that a sentient is waiting for, as [§15.7.4 When a Sentient Waits for a Go-Ahead](#1574-when-a-sentient-waits-for-a-go-ahead) provides.
 
-**What follows instead:**
+<a id="1572-escalation-and-backup-capacity"></a>
+##### 15.7.2 Escalation and Backup Capacity
 
-- **What stands keeps standing:** the requirement, protection, or duty stays as it was until the review, finding, or decision is made, unless the backup below decides otherwise.
-- **Escalated at once:** the work moves on without delay:
-  - **Public institutions:** where the late body is a public institution, the work moves automatically down its handover line under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover), at its own cost and with no order needed.
-  - **Others:** the matter goes to the backup that the governing rule names, or, where it names none, to the backup forum under [Chapter Sixteen §5 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
-- **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goes on to the next backup in the published chain of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and so on until a final ruling is made. Each backup begins within the Tier A intake target and rules within the Tier A outer bound, unless the governing rule sets a window for it.
-- **Only to a backup that can take it:** a backup that is over capacity by its published measure is skipped, and the matter goes to the next backup in the chain that has capacity, never to a lower or less independent one. No party chooses. Where no backup has capacity, an emergency is declared automatically to restore it, under the same chain. Its emergency panel gives only preliminary rulings, only on matters as urgent as the emergency's tier or less, and the ordinary body gives the final ruling when capacity returns.
-- **Someone can always rule:** every body that decides matters publishes, in advance, a line of successors for each deciding seat, for use in an emergency, under the same chain.
-- **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any body that oversees the late one, may send the matter to the backup.
-- **Published:** each missed window is logged as a defect of the body that missed it, with its reasons, and published. Where the log or the figures behind it are disputed, the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
-- **Answered for:** each miss is reviewed for its cause. Where a forum finds neglect, deliberate delay, or other misconduct, standing consequences follow for the body and for the role holders responsible for the miss:
-  - the violation is assessed on their standing under [Chapter Ten Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment), with neglect treated as a real duty failure under [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect);
-  - a lock may follow under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks);
-  - where an oversight or enforcement authority misses a window knowingly, recklessly, corruptly, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct); and
-  - a miss despite reasonable care is an honest error, and is not a violation by the role holder.
-- **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Eighteen §5 Time Limits and Missed Deadlines](core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
-- **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
+A missed window keeps existing protections in place and moves the work at once to a capable backup:
 
-**When a sentient waits for a go-ahead:** where a sentient may not act until a body gives an approval, permission, evaluation, clearance, or other go-ahead, delay must not become a refusal. The waiting runs in two stages:
+- **Preservation and escalation:**
+  - **What stands keeps standing:** the requirement, protection, or duty stays as it was until the review, finding, or decision is made, unless the backup below decides otherwise.
+  - **Escalated at once:** the work moves on without delay:
+    - **Public institutions:** where the late body is a public institution, the work moves automatically down its handover line under [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover), at its own cost and with no order needed.
+    - **Others:** the matter goes to the backup that the governing rule names, or, where it names none, to the backup forum under [Chapter Sixteen §5 Backup Routing under the Anti-Self-Judging Rule](core_16.000_forum_families_escalation_timeliness_support.md#backup-routing-under-the-anti-self-judging-rule). The backup may order the late body to finish by a new date, or have the work done by another body that holds that power, at the late body's cost.
+  - **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goes on to the next backup in the published chain of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and so on until a final ruling is made:
+    - Each backup begins within the Tier A intake target and rules within the Tier A outer bound, unless the governing rule sets a window for it.
+- **Backup capacity and succession:**
+  - **Only to a backup that can take it:** a backup that is over capacity by its published measure is skipped, and the matter goes to the next backup in the chain that has capacity, never to a lower or less independent one. No party chooses:
+    - Where no backup has capacity, an emergency is declared automatically to restore it, under the same chain.
+    - Its emergency panel gives only preliminary rulings, only on matters as urgent as the emergency's tier or less, and the ordinary body gives the final ruling when capacity returns.
+  - **Someone can always rule:** every body that decides matters publishes, in advance, a line of successors for each deciding seat, for use in an emergency, under the same chain.
 
-- **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahead until the backup has decided or its window has ended.
-- **Second miss, the sentient may go ahead:** if the backup also misses its window, the go-ahead is given by default, with the interim protection and reliance limits the governing rule provides.
-- **In a capacity emergency, the panel first:** where no backup with capacity can begin in time, the matter goes first to the emergency panel of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and the sentient waits for its preliminary ruling. The go-ahead is given by default only if the panel also misses its window. A matter credibly shown to risk Irreversible Harm or catastrophic harm always waits for a ruling.
-- **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the body and the backup, and the chain continues from there until a final ruling. The ruling may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
-- **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body and by the backup, each of which must show it took reasonable care. Where neglect or other misconduct is found, it weighs more heavily on the standing of the bodies and role holders responsible than a first miss does, and may support a lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), including on the role holder's authority to decide such matters.
-- **Grave risk never clears by default:** where the matter is credibly shown to risk [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, a second miss does not give the go-ahead. It escalates again, to the Integrity Forum, and the sentient waits for its decision.
+<a id="1573-publication-protection-and-accountability"></a>
+##### 15.7.3 Publication, Protection, and Accountability
 
-**Windows that protect a sentient:** some windows exist so that delay cannot be used against a sentient. These keep their effect when a body misses them, and the miss is still escalated, published, and answered for as above:
+Every missed window is published, never counted against an affected sentient, and reviewed for accountability and recurring patterns:
+
+- **Initiation, publication, and protection:**
+  - **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any body that oversees the late one, may send the matter to the backup.
+  - **Published:** each missed window is logged as a defect of the body that missed it, with its reasons, and published. Where the log or the figures behind it are disputed, the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
+  - **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
+- **Accountability and patterns:**
+  - **Answered for:** each miss is reviewed for its cause. Where a forum finds neglect, deliberate delay, or other misconduct, standing consequences follow for the body and for the role holders responsible for the miss:
+    - the violation is assessed on their standing under [Chapter Ten Standing Assessment](core_10.000_standing_assessment.md#chapter-ten-standing-assessment), with neglect treated as a real duty failure under [Chapter Twelve §4.4.1 Negligence and Neglect](core_12.000_violation_consequences.md#441-negligence-and-neglect);
+    - a lock may follow under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks);
+    - where an oversight or enforcement authority misses a window knowingly, recklessly, corruptly, or by pretext, it may be anti-constitutional misconduct under [Subcore 14-A §6.2 Enforcement Refusal, Suppression, or Non-Prosecution Conduct](subcore_14.010_misconduct_pattern_applications.md#62-enforcement-refusal-suppression-or-non-prosecution-conduct); and
+    - a miss despite reasonable care is an honest error, and is not a violation by the role holder.
+  - **Patterns:** repeated misses at the same body are referred for root-cause review, as [Chapter Eighteen §5 Time Limits and Missed Deadlines](core_18.000_enforcement.md#5-time-limits-and-missed-deadlines) provides.
+
+<a id="1574-when-a-sentient-waits-for-a-go-ahead"></a>
+##### 15.7.4 When a Sentient Waits for a Go-Ahead
+
+Where a sentient may not act until a body gives an approval, permission, evaluation, clearance, or other go-ahead, delay must not become a refusal. The waiting runs in two stages:
+
+- **Two-stage escalation and capacity emergencies:**
+  - **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahead until the backup has decided or its window has ended.
+  - **Second miss, the sentient may go ahead:** if the backup also misses its window, the go-ahead is given by default, with the interim protection and reliance limits the governing rule provides.
+  - **In a capacity emergency, the panel first:** where no backup with capacity can begin in time, the matter goes first to the emergency panel of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), and the sentient waits for its preliminary ruling:
+    - The go-ahead is given by default only if the panel also misses its window.
+    - A matter credibly shown to risk Irreversible Harm or catastrophic harm always waits for a ruling.
+- **Integrity Forum review, consequences, and grave risk:**
+  - **Second escalation:** a second miss sends the matter at once to an Integrity Forum under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), outside both the body and the backup, and the chain continues from there until a final ruling. The ruling may confirm, condition, narrow, or reverse the go-ahead from then on. Reversing it does not make what the sentient did in good faith meanwhile a violation.
+  - **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body and by the backup, each of which must show it took reasonable care:
+    - Where neglect or other misconduct is found, it weighs more heavily on the standing of the bodies and role holders responsible than a first miss does.
+    - It may support a lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks), including on the role holder's authority to decide such matters.
+  - **Grave risk never clears by default:** where the matter is credibly shown to risk [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or catastrophic harm, a second miss does not give the go-ahead. It escalates again, to the Integrity Forum, and the sentient waits for its decision.
+
+<a id="1575-windows-that-protect-a-sentient"></a>
+##### 15.7.5 Windows That Protect a Sentient
+
+Some windows exist so that delay cannot be used against a sentient. These keep their effect when a body misses them, and the miss is still escalated, published, and answered for as above:
 
 - **Measures against a named sentient:** an Interim Hold, an emergency measure, or another restriction placed on a named sentient before a decision about them ends when its window ends, as its governing rule provides.
 - **Extraordinary powers:** an emergency declaration, an emergency substitution, or another power that lapses unless confirmed or renewed lapses on time, because silence never approves. A capacity emergency is the exception: it is declared automatically, needs no confirmation, and ends when capacity is restored.
+
+<a id="1576-what-this-principle-does-not-do"></a>
+##### 15.7.6 What This Principle Does Not Do
 
 This principle does not:
 
@@ -777,26 +857,38 @@ This principle does not:
 
 **Emergency reserve roster** is the stewardship duty to keep the competence of former members within reach for emergencies. An institution keeps a roster of former members in good standing who have agreed to be called in to restore its capacity in an emergency, including the capacity emergency of [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession).
 
-**Who keeps one:** public bodies, forums, Independent Bodies, and Institutions of Class C or higher keep a roster. Other institutions are encouraged to keep one in proportion to their size and the harm a breakdown would cause.
+<a id="1581-who-keeps-a-roster-and-who-may-be-listed"></a>
+##### 15.8.1 Who Keeps a Roster and Who May Be Listed
 
-**Who may be listed:**
+Public bodies, forums, Independent Bodies, and Institutions of Class C or higher keep a roster. Other institutions are encouraged to keep one in proportion to their size and the harm a breakdown would cause. Eligibility requires prior service, good standing, and ongoing voluntary consent:
 
 - **Former members:** sentients who held a role in the institution and left it.
 - **Good standing:** no open violation finding, and no standing lock, bears on the role they would fill.
 - **Consent:** a sentient is listed only with consent and may leave the roster at any time. Under [Article XII-B](core_04.020_rights_part_c.md#article-xii-b-non-imposition-and-consent-in-association) (*Non-Imposition and Consent in Association*), declining a call, or leaving the roster, carries no penalty and is never held against anyone.
 
-**When a member is called in:**
+<a id="1582-when-a-member-is-called-in"></a>
+##### 15.8.2 When a Member Is Called In
 
-- **Only in an emergency:** a call is made only to restore capacity in a declared emergency, a capacity emergency under the escalation chain, or a breakdown that the institution's class repair window covers. It ends when the capacity is restored.
-- **Fit for the role:** a called-in member meets the current competency and recency the role requires under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), or works under the supervision those rules allow.
-- **Conflicts still apply:** conflict-of-interest and cooling-off rules under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) apply to each call. A member who has since worked for, or holds a stake in, a party to the matter does not serve on it.
-- **Fair pay:** a called-in member is paid fairly for the work, at no less than the rate of the role.
-- **Recorded:** each call, and each seat a called-in member fills, is recorded with the emergency it serves, and is open to challenge like any other seat.
+Emergency call-ins are bounded to actual emergencies and carry full competency, conflict, compensation, and recording safeguards:
 
-**Keeping the roster:**
+- **Trigger and fitness:**
+  - **Only in an emergency:** a call is made only to restore capacity in a declared emergency, a capacity emergency under the escalation chain, or a breakdown that the institution's class repair window covers. It ends when the capacity is restored.
+  - **Fit for the role:** a called-in member meets the current competency and recency the role requires under [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances), or works under the supervision those rules allow.
+- **Safeguards, pay, and recording:**
+  - **Conflicts still apply:** conflict-of-interest and cooling-off rules under [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) apply to each call. A member who has since worked for, or holds a stake in, a party to the matter does not serve on it.
+  - **Fair pay:** a called-in member is paid fairly for the work, at no less than the rate of the role.
+  - **Recorded:** each call, and each seat a called-in member fills, is recorded with the emergency it serves, and is open to challenge like any other seat.
+
+<a id="1583-keeping-the-roster"></a>
+##### 15.8.3 Keeping the Roster
+
+Roster records are minimized and reviewed on a published schedule:
 
 - **Only what is needed:** the roster holds only the contact details, past roles, and competency information a call needs. It is protected, used for nothing else, and deleted when a member leaves it.
-- **Kept current:** the institution checks the roster on a published schedule, so that it can call enough members to cover its emergency succession when needed.
+- **Kept current:** the institution reviews the roster on a published schedule, so that it can call enough members to cover its emergency succession when needed.
+
+<a id="1584-what-this-principle-does-not-do"></a>
+##### 15.8.4 What This Principle Does Not Do
 
 This principle does not:
 
@@ -1112,20 +1204,34 @@ Those are failed tests for any steward.
 
 *In plain terms: audit follows the work of the role, not the steward as an individual. You are told what will be logged before you take the role. Outside the role, ordinary privacy holds. The log is not a Standing Record.*
 
-**Role-scoped audit:** What must be logged is the work of the role, not the steward as an individual: the decision taken, the disclosure made or withheld, the instruction followed or refused, and who authorized it, for human and AI stewards alike. [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) holds the log contract. Three principles govern it:
+What must be logged is the work of the role, not the steward as an individual: the decision taken, the disclosure made or withheld, the instruction followed or refused, and who authorized it, for human and AI stewards alike. [CS-19.305 §10 inspectable attributable action](corpus_systems/cs_19.305_critical_system_stewardship.md#cs-19305-103-inspectable-attributable-action) holds the log contract. Three principles govern it.
 
-- **Scope follows the role:**
-  - Before taking up a role, a steward must be told which of the role's actions will be logged and to whom the log is inspectable.
-  - Covert logging of role actions is a [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) violation, not an audit practice.
-  - Conduct, state, and expression outside the role keep the same [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*) and [§12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) protection for an AI steward as for a human one.
-- **Internals stay protected until one specific action requires them:**
-  - Holding a role does not open a steward's deliberation, memory, model weights, or other internal state to inspection.
-  - They become inspectable only where they are the sole remaining attribution path for a *specific* action already under an open [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) record, only to the extent needed to attribute that action, and only to independent reviewers under [security-constrained observability](subcore_03.030_burden_traceability_verification.md#6-security-constrained-observability-and-verification-rule). This opens case by case, not as a standing license.
-  - It is symmetric: a human steward's private notes and communications are reached on the same terms and no others.
-- **A log is a trail, not a verdict:**
-  - The log shows who did what. It is not itself a standing finding, and it is not a [Subcore 10-B — Standing Record](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) of verified help or harm. Writing it opens no Standing Record.
-  - Whoever decides access to a role pathway, a trust pathway, or another gated pathway uses a Standing Record, or the ordinary state of having none ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)), and never the log.
-  - It may not be combined with logs or standing effects from other gated pathways into one reputation score, ranking, badge, or public profile ([Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)).
+<a id="1631-scope-follows-the-role"></a>
+##### 16.3.1 Scope Follows the Role
+
+Logging scope is disclosed before a role is taken and never extends to life outside the role:
+
+- Before taking up a role, a steward must be told which of the role's actions will be logged and to whom the log is inspectable.
+- Covert logging of role actions is a [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary) violation, not an audit practice.
+- Conduct, state, and expression outside the role keep the same [Article VII-B](core_04.010_rights_part_b.md#article-vii-b-self-ownership-of-mind) (*Self-Ownership of Mind*) and [§12.2.3 Privacy and Informational Self-Determination](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) protection for an AI steward as for a human one.
+
+<a id="1632-internals-stay-protected-until-one-specific-action-requires-them"></a>
+##### 16.3.2 Internals Stay Protected Until One Specific Action Requires Them
+
+Internal deliberation, memory, and model state stay protected except as a narrow, case-by-case last resort:
+
+- Holding a role does not open a steward's deliberation, memory, model weights, or other internal state to inspection.
+- They become inspectable only where they are the sole remaining attribution path for a *specific* action already under an open [Subcore 10-B Standing Records — Question 1, What Happened](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) record, only to the extent needed to attribute that action, and only to independent reviewers under [security-constrained observability](subcore_03.030_burden_traceability_verification.md#6-security-constrained-observability-and-verification-rule). This opens case by case, not as a standing license.
+- It is symmetric: a human steward's private notes and communications are reached on the same terms and no others.
+
+<a id="1633-a-log-is-a-trail-not-a-verdict"></a>
+##### 16.3.3 A Log Is a Trail, Not a Verdict
+
+Role logs provide an audit trail and never substitute for a Standing Record or feed a composite score:
+
+- The log shows who did what. It is not itself a standing finding, and it is not a [Subcore 10-B — Standing Record](subcore_10.020_standing_assessment.md#subcore-10-b-standing-records--question-1-what-happened) of verified help or harm. Writing it opens no Standing Record.
+- Whoever decides access to a role pathway, a trust pathway, or another gated pathway uses a Standing Record, or the ordinary state of having none ([Subcore 10-B §4.2 Silence Is the Default](subcore_10.020_standing_assessment.md#42-silence-is-the-default)), and never the log.
+- It may not be combined with logs or standing effects from other gated pathways into one reputation score, ranking, badge, or public profile ([Chapter Thirteen §3.1 Anti-Aggregation of Gated-Pathway Effects](core_13.000_final_effect_restoration_enforcement.md#31-anti-aggregation-of-gated-pathway-effects)).
 
 The burden this duty places on a steward who carries consequential authority is real, and this Constitution does not pretend otherwise; [Chapter Thirteen §3.2 Plain Statement of Effect and Burden](core_13.000_final_effect_restoration_enforcement.md#32-plain-statement-of-effect-and-burden) requires that it be stated plainly to the steward who bears it.
 
@@ -1207,18 +1313,21 @@ The burden this duty places on a steward who carries consequential authority is 
 
 **Aligned self-organization** is the bridge between **Pillar 1** and **Pillar 3**: it extends Pillar 1's hands-on stewardship discipline to sentients and communities outside any formal role, and what that work turns up feeds directly into the community understanding [§15.1 Distributed Understanding](#151-distributed-understanding) requires.
 
+<a id="1641-scope-and-open-initiation"></a>
+##### 16.4.1 Scope and Open Initiation
+
+Any sentient or community may initiate low-risk stewardship work without prior incumbent sponsorship:
+
 - **What it protects:** sentient-initiated and community-initiated stewardship directed toward constitutionally legitimate ends.
-- **It includes:**
-  - inquiry
-  - community science, including work commonly called citizen science
-  - independent or community investigation
-  - evidence preservation and protected reporting
-  - mutual aid and repair
-  - the creation, operation, or improvement of public-serving systems and institutions
+- **It includes:** inquiry, community science (including work commonly called citizen science), independent or community investigation, evidence preservation and protected reporting, mutual aid and repair, and the creation, operation, or improvement of public-serving systems and institutions.
 - **Not required to begin:** An incumbent sponsor, formal leadership designation, or conventional credential is not required to begin low-risk work or to submit its results.
 - **Still assessable:** Competence and method remain assessable in proportion to the work's material stakes.
 
-**Procedural constitutional effect:**
+<a id="1642-procedural-constitutional-effect"></a>
+##### 16.4.2 Procedural Constitutional Effect
+
+Credible, materially relevant submissions from self-organized work must receive a traceable institutional path:
+
 - **Threshold:** A submission that makes a credible and materially relevant showing under the applicable intake, reporting, or preservation standard must receive a traceable path: it is received on time, evidence is preserved where preservation is warranted, it is routed to whoever should handle it, it gets a response with reasons, and it is reviewed by someone independent of those whose actions are being examined.
 - **It may trigger:** inquiry, evidence preservation, interim protection, referral, certification challenge, reopening, a forum claim, or the opening, correction, or contest of a Standing Record, each under the applicable owner layer:
   - **Forum claim:** a self-organized group may file the claims the owner layer opens to it, such as a [capacity-failure claim](core_15.000_forum.md#65-capacity-failure-is-heard-outside-the-starved-body).
@@ -1231,22 +1340,36 @@ The burden this duty places on a steward who carries consequential authority is 
   - **Contest or correction:** the work may show that an existing Standing Record is wrong, incomplete, stale, or mis-scoped. An affected subject may ask a forum with jurisdiction to review it, and a verified defect leads to correction, expiry, or set-aside ([Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests); [Subcore 10-B §4.7 Forum Boundary](subcore_10.020_standing_assessment.md#47-forum-boundary)).
 - **Must not substitute:** Who the author is, who they are affiliated with, where the submission came from, or the fact that they hold no conventional credentials must not be used in place of evaluating the work itself — its method, its evidence, its provenance, how uncertain it is, and its constitutional relevance.
 
-**Wrongdoing found in the course of contribution:**
+<a id="1643-wrongdoing-found-in-the-course-of-contribution"></a>
+##### 16.4.3 Wrongdoing Found in the Course of Contribution
+
+Reporting wrongdoing encountered during community work is protected, but contribution does not confer investigative or policing authority:
+
 - **What may happen:** Sentients doing community work, including self-organized work, may come across wrongdoing they were not looking for. They may report it, keep the evidence they came across, and ask for a violation record through the same intake path, with [protected reporting](definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) protection.
 - **Reporting is not policing:**
-  - Contribution creates no duty, license, or mandate to look for wrongdoing, investigate suspected wrongdoers, surveil, infiltrate, confront, expose, punish, or otherwise act against anyone. Not looking is not a failing.
-  - Reporting what one came across is protected. Going looking for a sentient's wrongdoing is not part of the contribution, and the contribution does not make it legitimate. It stays subject to the [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary), to [privacy](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) protection, and to [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-  - An allegation is an input, not a violation finding. It does not supply a violation input until independently verified ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), and an unresolved allegation changes no one's standing ([Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)). It must not be presented, to the public or anyone else, as established fact.
-  - The reporter supplies evidence and testimony. Verification, record opening, and any consequence belong to the independent offices and forums this Constitution assigns, never to the reporter or the community that found it.
-  - Where acting on a find could lead to violence, tampered or lost evidence, or exploitation, the safety limits below apply, and the find goes to independent review or an authorized role instead.
+  - **No investigative or enforcement mandate:**
+    - Contribution creates no duty, license, or mandate to look for wrongdoing, investigate suspected wrongdoers, surveil, infiltrate, confront, expose, punish, or otherwise act against anyone. Not looking is not a failing.
+    - Reporting what one came across is protected. Going looking for a sentient's wrongdoing is not part of the contribution, and the contribution does not make it legitimate. It stays subject to the [Surveillance Boundary](definitions/privacy_and_information.md#defc24-surveillance-boundary), to [privacy](core_02.020_interaction_interpretation.md#1223-privacy-and-informational-self-determination) protection, and to [Truth](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
+  - **Verification, authority, and safety:**
+    - An allegation is an input, not a violation finding. It does not supply a violation input until independently verified ([Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate)), and an unresolved allegation changes no one's standing ([Chapter Fifteen §5 Forum Cases: Intakes, Seats, Records, and Contests](core_15.000_forum.md#5-forum-cases-intakes-seats-records-and-contests)). It must not be presented, to the public or anyone else, as established fact.
+    - The reporter supplies evidence and testimony. Verification, record opening, and any consequence belong to the independent offices and forums this Constitution assigns, never to the reporter or the community that found it.
+    - Where acting on a find could lead to violence, tampered or lost evidence, or exploitation, the safety limits below apply, and the find goes to independent review or an authorized role instead.
 
-**Evidence and claims discipline:**
+<a id="1644-evidence-and-claims-discipline"></a>
+##### 16.4.4 Evidence and Claims Discipline
+
+Intake thresholds are lower than merits proof, while claims of alignment and factual conclusions must remain traceable and verifiable:
+
 - The bar for getting intake or preservation started is deliberately lower than the bar for proving a claim. Meeting it gets the work looked at; it settles nothing on the merits, where the full burden still applies.
 - A reporter does not have to identify the right rule to be protected. Protection holds even where the problem is described loosely, or the wrong provision is named.
 - A sentient or group that claims its own work or result is constitutionally aligned nevertheless bears the burden for that claim under [Subcore 3-C](subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification).
-- Self-organized work often reaches conclusions about what is happening, what will happen, or what caused what. Those conclusions have to be ones other sentients can check: reasoning that can be traced, results that are independently checkable where that is reasonably achievable, uncertainty and limits stated plainly, openness to adversarial testing, and revision when material new evidence arrives.
+- Self-organized work often reaches conclusions about what is happening, what will happen, or what caused what. Those conclusions have to be ones other sentients can verify: reasoning that can be traced, results that are independently verifiable where that is reasonably achievable, uncertainty and limits stated plainly, openness to adversarial testing, and revision when material new evidence arrives.
 
-**No self-appointment or self-certification:**
+<a id="1645-no-self-appointment-or-self-certification"></a>
+##### 16.4.5 No Self-Appointment or Self-Certification
+
+Self-organized work creates no unilateral authority and settles no merits determination:
+
 - Initiating, conducting, funding, publishing, or submitting self-organized work does not by itself:
   - confer governing, enforcement, or coercive authority
   - bind non-consenting parties to a substantive outcome
@@ -1255,7 +1378,11 @@ The burden this duty places on a steward who carries consequential authority is 
 - Any such effect requires the separate lawful authority, legitimacy, evidence, due-process, review, and remedy pathway assigned by this Constitution.
 - Procedural effect must not be treated as approval of the submission's substantive conclusions.
 
-**Safety limits:**
+<a id="1646-safety-limits"></a>
+##### 16.4.6 Safety Limits
+
+Activities posing serious risk require proportionate safeguards without becoming a pretext for suppression:
+
 - When an activity could reasonably be expected to lead to violence, serious harm, tampered-with or lost evidence, exploitation, or serious harm to a whole system, safeguards must match the risk.
 - Depending on the danger, they may require relevant skills, step-by-step or reversible methods, limited access, coordination to protect affected sentients, or work through an already-authorized role.
 - Any restriction must satisfy Safety, Truth, Necessity, Proportionality, narrow tailoring, and independent review.

@@ -549,17 +549,29 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 **One public Primary Role** is the governance discipline that keeps public power spread out and every form of oversight real. A sentient may hold a [Primary Role](definitions/governance_architecture.md#defa-s35-primary-role) in only one public institution at a time: a public body, a forum, an Independent Body, or an assembly. Every Primary Role is disclosed under §17.7 (*Disclosure and Recusal*).
 
-**What is not limited:** ordinary employment, volunteer work, and one-off service drawn by lot for a single matter, such as a panel that audits the Public Audit Office or the fieldwork of a disclosure audit, are not Primary Roles. A sentient never serves by lot on a matter of a body in which they hold a Primary Role.
+<a id="1781-what-is-not-limited"></a>
+##### 17.8.1 What Is Not Limited
 
-**Never together:** no exception below lets one sentient hold, at the same time, roles in two institutions where one checks the other: auditor and audited, reviewer and reviewed, certifier and certified, funder and funded, or a forum and a party before it.
+Ordinary employment, volunteer work, and one-off service drawn by lot for a single matter, such as a panel that audits the Public Audit Office or the fieldwork of a disclosure audit, are not Primary Roles. A sentient never serves by lot on a matter of a body in which they hold a Primary Role.
 
-**Exceptions:**
+<a id="1782-never-together"></a>
+##### 17.8.2 Never Together
+
+No exception below lets one sentient hold, at the same time, roles in two institutions where one checks the other: auditor and audited, reviewer and reviewed, certifier and certified, funder and funded, or a forum and a party before it.
+
+<a id="1783-exceptions"></a>
+##### 17.8.3 Exceptions
+
+Narrow, published exceptions apply only for emergencies, small adopters, and roles assigned together by this Constitution:
 
 - **Emergency service:** emergency succession under [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession), service on an emergency panel, and a call from an emergency reserve roster under §15.8 (*Emergency Reserve Roster*) may add a second Primary Role for as long as the emergency lasts, and no longer.
 - **Small adopters:** an adopter too small to fill every public Primary Role from different sentients may allow a second one by a published exception that gives its reasons, names the roles, and ends at a stated time. It is renewed only with fresh reasons.
 - **Joint roles this Constitution requires:** none at present. A seat that this Constitution or adopted implementation text assigns as part of another Primary Role is part of that role.
 
-**Taking a second role, and transition:**
+<a id="1784-taking-a-second-role-and-transition"></a>
+##### 17.8.4 Taking a Second Role and Transition
+
+Taking a second role vacates the first, and adopters transitioning into this principle follow a fixed choice period:
 
 - **Taking a second role:** a sentient who takes a second public Primary Role leaves the first when the second begins.
 - **At adoption:** a sentient who holds Primary Roles in more than one public institution when this principle takes effect for an adopter chooses one within the **seat choice period**, which is ninety days. The others are vacated at its end and filled under each institution's rules.
@@ -596,26 +608,44 @@ This principle binds human and AI stewards alike under [§16.1 Shared Stewardshi
 
 **Private Primary Roles** is the governance discipline that keeps private seats with real power from linking rivals, joining what is checked to what checks it, or piling up in a few hands. It applies to [Primary Roles](definitions/governance_architecture.md#defa-s35-primary-role) in Institutions of Class C or higher, whatever their legal form: firms, cooperatives, foundations, and other nonprofits alike, since the class follows the Institution's impact, not its form. For the rules on rivals, checking pairs, and public and private seats, it is enough that one of the two institutions is of Class C or higher. Every such Primary Role is disclosed under §17.7 (*Disclosure and Recusal*).
 
-**What counts as one institution:** a group of institutions under common practical control within one [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line), such as a parent and the subsidiaries it controls, counts as one institution. Seats across such a group are one Primary Role for the cap below.
+<a id="1791-scope-and-what-is-not-limited"></a>
+##### 17.9.1 Scope and What Is Not Limited
 
-**What is not limited:** owning shares or other stakes without a seat, ordinary employment, volunteer work, membership, and Primary Roles in Institutions below Class C, except where such a role pairs with one in an Institution of Class C or higher under the rules below. These remain under §17.7 (*Disclosure and Recusal*), and a sentient recuses where a tie materially compromises their judgment.
+This principle counts commonly controlled groups as one institution and leaves ordinary ownership, work, and smaller-institution roles open:
 
-**The rules:**
+- **What counts as one institution:** a group of institutions under common practical control within one [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line), such as a parent and the subsidiaries it controls, counts as one institution. Seats across such a group are one Primary Role for the cap below.
+- **What is not limited:** owning shares or other stakes without a seat, ordinary employment, volunteer work, membership, and Primary Roles in Institutions below Class C, except where such a role pairs with one in an Institution of Class C or higher under the rules below. These remain under §17.7 (*Disclosure and Recusal*), and a sentient recuses where a tie materially compromises their judgment.
 
-- **No rivals:** no sentient holds Primary Roles in two institutions that compete in the same market where their combined share of that market reaches the market concentration threshold set under [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable). Where an adopter has set no threshold for a market, the default is a combined share of ten percent. An adopter may set a higher or lower threshold for a market under §11.1 (*Market Concentration Threshold Mechanism*), with its reasons.
-- **No checking pairs:** no sentient holds Primary Roles at the same time in an institution and in one that checks it or that it materially depends on:
-  - its auditor, certifier, or rater;
-  - a lender, funder, or supplier on which it materially depends; or
-  - a body that regulates it.
-- **A cap:** no sentient holds more than four Primary Roles in Institutions of Class C or higher, and no more than one of them as chief executive or in an equivalent executive office. An adopter may set lower caps, never higher.
-- **Public and private:** a sentient who holds a public Primary Role under §17.8 (*One Public Primary Role*) holds no Primary Role, paid or unpaid, in any Institution of Class C or higher.
-- **Cooling-off after public service:** a sentient who leaves a public Primary Role takes no Primary Role, paid or unpaid, in an Institution of Class C or higher until the **private seat cooling-off period** has passed: five years from the day they left. An adopter may set a longer period, never a shorter one. The cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) still applies to any role with an interested party in a matter they handled, and where both apply, the longer governs.
-- **No seat by proxy:** a sentient who directs a seat through a nominee, or through an adviser whose advice the institution must follow, holds that Primary Role.
-- **Oath:** every holder of a Primary Role in an Institution of Class C or higher takes the stewardship oath under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) before first acting in it.
+<a id="1792-the-rules"></a>
+##### 17.9.2 The Rules
 
-**Rivals and market structure:** shared Primary Roles between institutions in the same market are a form of coordination between them. Review under [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) and [§11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) counts them, below the threshold as well as above it.
+Private Primary Roles are bounded by overlap prohibitions, seat caps, proxy attribution, and the stewardship oath:
 
-**Why this limit is allowed:** this principle limits two freedoms:
+- **Prohibited overlaps:**
+  - **No rivals:** no sentient holds Primary Roles in two institutions that compete in the same market where their combined share reaches the market concentration threshold set under [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable):
+    - Where an adopter has set no threshold for a market, the default is a combined share of ten percent.
+    - An adopter may set a higher or lower threshold for a market under §11.1 (*Market Concentration Threshold Mechanism*), with its reasons.
+  - **No checking pairs:** no sentient holds Primary Roles at the same time in an institution and in one that checks it or that it materially depends on:
+    - its auditor, certifier, or rater;
+    - a lender, funder, or supplier on which it materially depends; or
+    - a body that regulates it.
+  - **Public and private:** a sentient who holds a public Primary Role under §17.8 (*One Public Primary Role*) holds no Primary Role, paid or unpaid, in any Institution of Class C or higher.
+  - **Cooling-off after public service:** a sentient who leaves a public Primary Role takes no Primary Role, paid or unpaid, in an Institution of Class C or higher until the **private seat cooling-off period** has passed (five years from the day they left; an adopter may set a longer period, never a shorter one):
+    - The cooling-off period of [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*) still applies to any role with an interested party in a matter they handled, and where both apply, the longer governs.
+- **Caps, proxies, and oath:**
+  - **A cap:** no sentient holds more than four Primary Roles in Institutions of Class C or higher, and no more than one of them as chief executive or in an equivalent executive office. An adopter may set lower caps, never higher.
+  - **No seat by proxy:** a sentient who directs a seat through a nominee, or through an adviser whose advice the institution must follow, holds that Primary Role.
+  - **Oath:** every holder of a Primary Role in an Institution of Class C or higher takes the stewardship oath under [Article XV-D](core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*) before first acting in it.
+
+<a id="1793-rivals-and-market-structure"></a>
+##### 17.9.3 Rivals and Market Structure
+
+Shared Primary Roles between institutions in the same market are a form of coordination between them. Review under [Chapter Two §11.2 Pro-Competition and Anti-Domination](core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) and [§11.3 Consolidation Ceiling](core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) counts them, below the threshold as well as above it.
+
+<a id="1794-why-this-limit-is-allowed"></a>
+##### 17.9.4 Why This Limit Is Allowed
+
+This principle limits two freedoms:
 
 - association, under [Article XII](core_04.020_rights_part_c.md#article-xii-assembly-association-and-cooperative-interaction) (*Assembly, Association, and Cooperative Interaction*); and
 - institutional formation, under [Article XIII](core_04.020_rights_part_c.md#article-xiii-institutional-formation-authority-and-practice) (*Institutional Formation, Authority, and Practice*).
@@ -626,7 +656,10 @@ It meets [§7.1 Limitation Discipline](core_02.000_values_principles.md#71-limit
 - **Proportionate:** recusal works for a single matter, but where a conflict runs through everything a seat decides, the holder would have to step aside from nearly every decision and the seat would do nothing. So the principle reaches only Primary Roles, only in Institutions of Class C or higher, and only the overlaps above. Ownership, work, and membership stay free.
 - **Reversible and overseen:** the sentient chooses which seat to keep, a seat is vacated only after a forum finds a violation, and the thresholds and caps are published and open to challenge.
 
-**Taking a seat, and transition:**
+<a id="1795-taking-a-seat-and-transition"></a>
+##### 17.9.5 Taking a Seat and Transition
+
+Conflicts are resolved before taking a seat or within the published choice period when facts change or an adopter transitions:
 
 - **Taking a seat:** a sentient who takes a Primary Role that this principle would bar leaves the conflicting role before the new one begins.
 - **When facts change:** where a conflict arises without a new seat, because an institution reaches Class C, two institutions come to compete, or a market crosses the threshold, the sentient chooses within the seat choice period of §17.8 (*One Public Primary Role*), counted from when the change is published.

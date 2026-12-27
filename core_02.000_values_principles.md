@@ -887,32 +887,53 @@ Systems may not act — or fail to act — in ways that foreseeably increase unc
 
 This principle states how every actor under this Constitution engages risk. It applies [§4 Safety](#4-safety-harm-constraint) and does not lower it.
 
-**How risk is assessed:**
+<a id="411-how-risk-is-assessed"></a>
+##### 4.1.1 How Risk Is Assessed
 
-- **What counts:** risk is assessed as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it: likelihood, speed, and severity of harm, together with whether the harm could be undone ([Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility)). Speculative worry without that assessment is not a risk under this principle.
-- **Who bears it:** every assessment names who would bear the risk and whether they accepted it under [Consent](definitions/agency_consent_expression.md#defp-s12-consent).
-- **Honest uncertainty:** what is not known is stated as unknown, with its methods and limits, under [§5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support). Uncertainty licenses neither recklessness nor prohibition.
-- **Watched in public:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches material risks to others from outside the bodies that carry them, publishes what it finds, and refers it to the bodies that can act. It cannot restrict anyone, and its findings do not replace any actor's own assessment. A practice license or practice clearance may be required only on its risk finding, which by itself requires nothing ([Subcore 11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
-- **Counted in public:** the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records incidents, injuries, near misses, and outcomes in every field and publishes safety statistics, so that risk is judged on what actually happens. A sentient who reports a danger is protected.
-- **Inspected before harm:** the [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office) inspects for safety and may halt one immediate danger until it is made safe, with every stop reviewed by a forum. It may restrict nothing else.
+Risk is assessed against concrete criteria and monitored through public safety and inspection offices:
 
-**Weighing both sides:**
+- **Assessment standards:**
+  - **What counts:** risk is assessed as [Risk](definitions/safety_resilience_emergency.md#defc-s65-risk) defines it: likelihood, speed, and severity of harm, together with whether the harm could be undone ([Reversibility](definitions/safety_resilience_emergency.md#defc-s64-reversibility)). Speculative worry without that assessment is not a risk under this principle.
+  - **Who bears it:** every assessment names who would bear the risk and whether they accepted it under [Consent](definitions/agency_consent_expression.md#defp-s12-consent).
+  - **Honest uncertainty:** what is not known is stated as unknown, with its methods and limits, under [§5.1 Science-Informed Inquiry and Decision Support](#51-science-informed-inquiry-and-decision-support). Uncertainty licenses neither recklessness nor prohibition.
+- **Public watch, records, and inspection:**
+  - **Watched in public:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) watches material risks to others from outside the bodies that carry them, publishes what it finds, and refers it to the bodies that can act:
+    - It cannot restrict anyone, and its findings do not replace any actor's own assessment.
+    - A practice license or practice clearance may be required only on its risk finding, which by itself requires nothing ([Subcore 11-A §4.5](subcore_11.010_recency_competency_clearance.md#45-practice-licenses-and-practice-clearances)).
+  - **Counted in public:** the [Subcore 7-F Public Safety Office](subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) records incidents, injuries, near misses, and outcomes in every field and publishes safety statistics, so that risk is judged on what actually happens. A sentient who reports a danger is protected.
+  - **Inspected before harm:** the [Subcore 7-AA Public Inspection Office](subcore_07.270_public_inspection_office.md#subcore-7-aa-public-inspection-office) inspects for safety and may halt one immediate danger until it is made safe, with every stop reviewed by a forum. It may restrict nothing else.
+
+<a id="412-weighing-both-sides"></a>
+##### 4.1.2 Weighing Both Sides
+
+Decisions weigh the risks of restriction and inaction alongside the risks of acting:
 
 - **Every option carries risk:** the risks of restricting, delaying, and not acting are weighed with the same care as the risks of acting. That includes the freedom, invention, and help that a restriction would cost.
 - **Default under uncertainty:** where the risk cannot yet be known, the default is a reversible step that is monitored, bounded in time, and reviewed, under [§12.1.5 Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle](core_02.020_interaction_interpretation.md#1215-least-restrictive-time-bounded-and-reviewable-constraint-principle) and [**Article XXIII** (*Innovation, Experimentation, and Creative Freedom*)](core_04.030_rights_part_d.md#article-xxiii-innovation-experimentation-and-creative-freedom).
 - **When a halt is allowed:** a halt is allowed only while a credible risk of [Irreversible Harm](definitions/harm_and_proportionality.md#defa16-irreversible-harm) or [Existential Risk](definitions/safety_resilience_emergency.md#defc-s63-existential-risk) to others has not been answered. The halt itself is a restriction under §12.1.5 (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*).
 
-**Who carries the burden:**
+<a id="413-who-carries-the-burden"></a>
+##### 4.1.3 Who Carries the Burden
 
-- **Imposing risk:** whoever exposes others to risk they did not accept must justify it, and the burden grows with severity, irreversibility, dependency concentration, and uncertainty, as §12.1.5 (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) states. Exposing others to risk they did not accept, without that justification, is a wrong even when no harm follows. It is measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk), with the exclusions that entry states.
+Both imposing unaccepted risk on others and restricting others in risk's name carry a binding burden of justification:
+
+- **Imposing risk:** whoever exposes others to risk they did not accept must justify it, and the burden grows with severity, irreversibility, dependency concentration, and uncertainty, as §12.1.5 (*Least-Restrictive, Time-Bounded, and Reviewable Constraint Principle*) states:
+  - Exposing others to risk they did not accept, without that justification, is a wrong even when no harm follows.
+  - It is measured as [Subcore 10-D — LEQU at risk](subcore_10.040_standing_measurement.md#lequ-at-risk), with the exclusions that entry states.
 - **Restricting in risk's name:** whoever restricts others to reduce a risk must show the assessment above and meet [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process), including its Constitutional Collision Record. A claim of risk is never enough on its own. Risk to an authority's convenience, reputation, or control is not a risk to sentients.
 
-**Risk a sentient accepts for themselves:**
+<a id="414-risk-a-sentient-accepts-for-themselves"></a>
+##### 4.1.4 Risk a Sentient Accepts for Themselves
+
+Self-assumed risk remains within personal autonomy except where capacity is absent or others are exposed:
 
 - **Outside this principle:** risk that a sentient knowingly accepts for themselves alone, under [Consent](definitions/agency_consent_expression.md#defp-s12-consent), is theirs to take under [**Article VII** (*Self-Ownership*)](core_04.010_rights_part_b.md#article-vii-self-ownership).
 - **Exceptions:** this does not apply to a [Developing Sentient](definitions/development_family_care.md#defp32-developing-sentient), who is protected under [**Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*)](core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability), or to a sentient who lacks present capacity to accept the risk, who is protected under [**Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*)](core_04.010_rights_part_b.md#article-vii-c-health-crisis-and-involuntary-intervention-floor). It also does not apply where the risk reaches others.
 
-**Rewards:** under the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions), a system fails when surfacing or reducing a risk to others goes unrewarded or is penalized, and when exposing others to risk they did not accept pays.
+<a id="415-rewards"></a>
+##### 4.1.5 Rewards
+
+Under the [Two Fundamental Questions](core_00.000_preamble.md#two-fundamental-questions), a system fails when surfacing or reducing a risk to others goes unrewarded or is penalized, and when exposing others to risk they did not accept pays.
 
 ### 5. Truth (Epistemic Integrity Constraint)
 <details>

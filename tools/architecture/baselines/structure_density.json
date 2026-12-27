@@ -75,10 +75,6 @@
       "snippet": "ungrouped | 8.2 How the Full Chain Fits Together | 1. **Separate the seats for every materially binding act** ([Chapter Six](core_06.000_functional_ind"
     },
     {
-      "key": "core_02.000_values_principles.md::11b20515a7fa",
-      "snippet": "ungrouped | 4.1 Engaging Risk | - **What counts:** risk is assessed as [Risk](definitions/safety_resilience_emergency.md#defc-s65-ri"
-    },
-    {
       "key": "core_02.000_values_principles.md::1dec15f6e1d1",
       "snippet": "ungrouped | 3.1.3 Fair Treatment | - Sentients in similar situations should be treated by the same basic rules."
     },
@@ -109,10 +105,6 @@
     {
       "key": "core_02.000_values_principles.md::c7e3121667d3",
       "snippet": "ungrouped | 3.3 Anti-Degrading Process | - degrading treatment;"
-    },
-    {
-      "key": "core_02.000_values_principles.md::d4218b1fc522",
-      "snippet": "overlong | 4.1 Engaging Risk | - **Watched in public:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#s"
     },
     {
       "key": "core_02.000_values_principles.md::d9740c51d8f6",
@@ -165,10 +157,6 @@
     {
       "key": "core_02.010_values_principles_continuity_aim.md::5c9d34c5e0f8",
       "snippet": "ungrouped | 11.3.2 Consolidation Ceiling Mechanism (Adopter-Tunable) | - sentient opportunity;"
-    },
-    {
-      "key": "core_02.010_values_principles_continuity_aim.md::6b97c6d9153a",
-      "snippet": "ungrouped | 8. Continuity Aim: Introduction | - **Continuity starts from an honest picture:**"
     },
     {
       "key": "core_02.010_values_principles_continuity_aim.md::7b0327b055f2",
@@ -251,24 +239,8 @@
       "snippet": "ungrouped | 14.1 Constitutional No-Bypass Principle | - label;"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::01b5276801eb",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **Only to a backup that can take it:** a backup that is over capacity by its published measure is "
-    },
-    {
       "key": "core_02.040_stewardship_capacity_principles.md::0624ad6e47b6",
       "snippet": "ungrouped | 16.5 Duty to Resist | - **No compliance defense:** No instruction, order, policy, or contract requiring unlawful or uncons"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::0e1ff322e23e",
-      "snippet": "ungrouped | 16.4 Aligned Self-Organization | - Contribution creates no duty, license, or mandate to look for wrongdoing, investigate suspected wr"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::1b6854a42e38",
-      "snippet": "ungrouped | 15.8 Emergency Reserve Roster | - **Only in an emergency:** a call is made only to restore capacity in a declared emergency, a capac"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::1d337b9f213d",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **Until a final ruling:** escalation never stops at a miss. If a backup misses too, the matter goe"
     },
     {
       "key": "core_02.040_stewardship_capacity_principles.md::3b24bd2cfd58",
@@ -279,18 +251,6 @@
       "snippet": "ungrouped | 15.3 Openness Aspiration | - **What it is:** the throughline connecting **Pillar 3**'s two facets — [§15.1 Distributed Understa"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::3cc7f2856385",
-      "snippet": "ungrouped | 15.7 Missed Windows Escalate | - **What stands keeps standing:** the requirement, protection, or duty stays as it was until the rev"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::68054549bbd8",
-      "snippet": "ungrouped | 16.4 Aligned Self-Organization | - inquiry"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::8440b3556c96",
-      "snippet": "ungrouped | 15.7 Missed Windows Escalate | - **First miss, the sentient waits:** the matter escalates as above, and the sentient may not go ahe"
-    },
-    {
       "key": "core_02.040_stewardship_capacity_principles.md::a07d589d6b0e",
       "snippet": "ungrouped | 16.6 Portable Competence | - **Seats stay separate:** Learning another seat's work is not holding that seat. Rotation must not "
     },
@@ -299,16 +259,8 @@
       "snippet": "ungrouped | 15.5.1 Parallelization | - **What can run in parallel:**"
     },
     {
-      "key": "core_02.040_stewardship_capacity_principles.md::b9fe4738d765",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **Heavier consequences:** a second miss on the same matter is presumed to be neglect by the body a"
-    },
-    {
       "key": "core_02.040_stewardship_capacity_principles.md::caa834a69569",
       "snippet": "overlong | 16.6 Portable Competence | - **Understanding across the seams:** Stewards of neighboring functions know enough of each other's "
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::fa28f1577ad7",
-      "snippet": "overlong | 15.7 Missed Windows Escalate | - **In a capacity emergency, the panel first:** where no backup with capacity can begin in time, the"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::010fc45f7ff2",
@@ -317,10 +269,6 @@
     {
       "key": "core_02.050_governance_incentive_application.md::078f2fb70f88",
       "snippet": "ungrouped | 17.6 Standardization | - It does not standardize values, ends, or lawful choices."
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::0aa500428994",
-      "snippet": "overlong | 17.9 Private Primary Roles | - **No rivals:** no sentient holds Primary Roles in two institutions that compete in the same market"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::0bc7197252d7",
@@ -341,10 +289,6 @@
     {
       "key": "core_02.050_governance_incentive_application.md::51ca88b912ca",
       "snippet": "ungrouped | 19.1.2 What Incentives Must Not Do | - anti-constitutional conduct;"
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::888e79a515ad",
-      "snippet": "overlong | 17.9 Private Primary Roles | - **Cooling-off after public service:** a sentient who leaves a public Primary Role takes no Primary"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::88b71618c349",
@@ -369,10 +313,6 @@
     {
       "key": "core_02.050_governance_incentive_application.md::c5d27a75cf23",
       "snippet": "ungrouped | 17.6 Standardization | - Published"
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::cb1dfff0753f",
-      "snippet": "ungrouped | 17.9 Private Primary Roles | - **No rivals:** no sentient holds Primary Roles in two institutions that compete in the same market"
     },
     {
       "key": "core_02.050_governance_incentive_application.md::deede96a3e1b",

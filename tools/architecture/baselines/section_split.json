@@ -3,54 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "core_02.000_values_principles.md::f158345fd240",
-      "snippet": "§4.1 Engaging Risk: 5 groups, 1 run-in"
-    },
-    {
-      "key": "core_02.010_values_principles_continuity_aim.md::6a16fc1867b2",
-      "snippet": "§8 Continuity Aim: Introduction: 3 groups"
-    },
-    {
-      "key": "core_02.010_values_principles_continuity_aim.md::ed8b237eb56e",
-      "snippet": "§11.4 Resource and Dependency Concentration (Adopter-Tunable): 3 groups"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::02a17c5a67b4",
-      "snippet": "§15.2 Institutional Development: 3 groups, 1 run-in"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::12e74ba3fb78",
-      "snippet": "§16.3 Logging the Role, Not the Steward: 4 groups, 1 run-in"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::581a16d0b05c",
-      "snippet": "§16.4 Aligned Self-Organization: 7 groups"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::83695508b3de",
-      "snippet": "§15.7 Missed Windows Escalate: 4 groups, 2 run-in"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::8ce752234f3b",
-      "snippet": "§15.8 Emergency Reserve Roster: 4 groups, 1 run-in"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::b59ad8f9e6a3",
-      "snippet": "§15.6 Default Window: 3 groups"
-    },
-    {
-      "key": "core_02.040_stewardship_capacity_principles.md::c808dcfa9ac7",
-      "snippet": "§15.4 Document at Action: 4 groups"
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::9989b14d9cfa",
-      "snippet": "§17.8 One Public Primary Role: 4 groups, 2 run-in"
-    },
-    {
-      "key": "core_02.050_governance_incentive_application.md::9cdb58788191",
-      "snippet": "§17.9 Private Primary Roles: 6 groups, 4 run-in"
-    },
-    {
       "key": "subcore_02.010_process_monitoring_statistical_process_control.md::56f97705cb85",
       "snippet": "§3.3 Environmental Stress: 3 groups"
     },

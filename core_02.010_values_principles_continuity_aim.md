@@ -69,19 +69,28 @@ Chapter Two, Part B is the constitutional owner of the **Continuity Aim** (share
 | [§11 Market Structure](#11-market-structure) | Can sentients still enter markets, compete, challenge powerful actors, and switch away from them, or has concentration by a few actors closed those doors and drained the system's capacity? |
 | [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) | Before anyone claims a system is compliant, safe, or well governed, has the whole system been checked, including what it depends on and what incentives drive it, and not just one part at one moment? |
 
-**How the Continuity principles work together:**
-- **Continuity starts from an honest picture:**
-  - Every Continuity claim, whether about capacity, resilience, or market structure, rests on what the whole system actually does over time, not on a slogan or a snapshot.
-  - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) states that standard, and it applies to every claim in [§§9–11 Shared-System Capacity through Market Structure](#9-shared-system-capacity).
-  - It builds on the Truth constraint in [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) and [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
-- **Capacity straddles the two aims:** [§9 Shared-System Capacity](#9-shared-system-capacity) is a means toward Flourishing and the substance of Continuity, and it is not a trump card over safety, truth, rights, or ecology.
-- **Resilience and market structure protect capacity:** Resilience keeps it durable; market structure keeps it contestable.
-- **Systemic evaluation checks the whole:**
-  - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) verifies scope, dependency, and incentive alignment before compliance claims stand.
-  - It verifies what §9 Shared-System Capacity, §10 Resilience and Self-Healing Design, and §11 Market Structure describe, and it governs how every Continuity claim is made.
-- **Continuity must not quietly defeat Flourishing:** Where the two collide, they are weighed under [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
+<a id="81-how-the-continuity-principles-work-together"></a>
+#### 8.1 How the Continuity Principles Work Together
 
-**Diagram: Continuity and its principles**
+The four Continuity principles reinforce one another and remain bounded by Flourishing:
+
+- **Evidence and whole-system verification:**
+  - **Continuity starts from an honest picture:**
+    - Every Continuity claim, whether about capacity, resilience, or market structure, rests on what the whole system actually does over time, not on a slogan or a snapshot.
+    - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) states that standard, and it applies to every claim in [§§9–11 Shared-System Capacity through Market Structure](#9-shared-system-capacity).
+    - It builds on the Truth constraint in [§2.1 Non-Negotiable Principle Constraints: Safety and Truth](core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) and [§5 Truth (Epistemic Integrity Constraint)](core_02.000_values_principles.md#5-truth-epistemic-integrity-constraint).
+  - **Systemic evaluation checks the whole:**
+    - [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement) verifies scope, dependency, and incentive alignment before compliance claims stand.
+    - It verifies what §9 Shared-System Capacity, §10 Resilience and Self-Healing Design, and §11 Market Structure describe, and it governs how every Continuity claim is made.
+- **Capacity, protection, and balance with Flourishing:**
+  - **Capacity straddles the two aims:** [§9 Shared-System Capacity](#9-shared-system-capacity) is a means toward Flourishing and the substance of Continuity, and it is not a trump card over safety, truth, rights, or ecology.
+  - **Resilience and market structure protect capacity:** Resilience keeps it durable; market structure keeps it contestable.
+  - **Continuity must not quietly defeat Flourishing:** Where the two collide, they are weighed under [§12 Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process).
+
+<a id="82-diagram-continuity-and-its-principles"></a>
+#### 8.2 Diagram: Continuity and Its Principles
+
+The diagram below shows how the four Continuity principles connect to each other and to Flourishing.
 
 <hr style="border: 0; border-top: 1px solid currentColor;">
 
@@ -1006,7 +1015,8 @@ Concentration is easy to miss in shared infrastructure. A few systems can come t
 - Operative threshold-setting rules live in the Chapter Three (*Foundational Definitions*) definition [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold).
 - The detail on resource maps, flows, allocation, and ecosystem funding is in the implementation text listed for this subsection.
 
-**What adopters must set:**
+<a id="1141-what-adopters-must-set"></a>
+##### 11.4.1 What Adopters Must Set
 
 Adopters must define [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) indicators for resource allocation, dependencies, and ecosystem funding, and act when a threshold is crossed or credibly approached. The indicators must cover:
 - lasting control over how shared resources are allocated;
@@ -1014,19 +1024,24 @@ Adopters must define [Market Concentration Threshold](definitions/markets_incent
 - gatekeeping of the interfaces and access points to shared infrastructure; and
 - concentrated control over how ecosystems are funded and who benefits.
 
-**How adopters must set them:**
+<a id="1142-how-adopters-must-set-them"></a>
+##### 11.4.2 How Adopters Must Set Them
+
+Thresholds must be grounded in actual resource flows and remain open to scrutiny:
 
 - **From real flows:** base the thresholds on the dependency maps and resource-flow records that [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) requires, not on operator labels or one-off transfers.
 - **By context:** thresholds may differ by domain, population size, and dependency density, as in [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable).
 - **Under the same discipline:** the requirement-preservation, substance-over-form, anti-nullification, and high-scrutiny rules of [Market Concentration Threshold](definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold) apply in full. No threshold may be set so high that it never bites, and concentration hidden behind shell, federated, or split-up structures still counts.
 - **In the open:** the thresholds, and the reasons for them, must be written down and open to challenge, in line with [Article V](core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*), which requires resource flows to be visible, checkable, and open to challenge.
 
-**When a threshold is crossed:**
+<a id="1143-when-a-threshold-is-crossed"></a>
+##### 11.4.3 When a Threshold Is Crossed
+
+Crossing a resource or dependency threshold triggers scrutiny alongside existing **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) protections:
 
 - Crossing a threshold calls for high scrutiny and mitigation under [§11.1.1 Concentration Threshold Triggers (Adopter-Tunable)](#1111-concentration-threshold-triggers-adopter-tunable). It is not, by itself, a finding of misconduct ([§11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](#111-market-concentration-threshold-mechanism-adopter-tunable)).
 - Where the same arrangement also falls short of [Article V-A](core_04.000_rights_part_a.md#article-v-a-dependency-mapping-and-resource-flow-transparency) (*Dependency Mapping and Resource-Flow Transparency*) or [Article V-B](core_04.000_rights_part_a.md#article-v-b-cross-system-fairness-and-sustainability) (*Cross-System Fairness and Sustainability*), both apply: concentration scrutiny is added on top of **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) and does not replace it.
 - In system alignment certification, a system that becomes a choke point for dependents who cannot realistically switch is stepped up on those facts under [Subcore 8-B §6.3.5 System Class Scaling and Escalation](subcore_08.020_system_alignment_certification_evaluation.md#635-system-class-scaling-and-escalation) and [Subcore 8-B §3.2 How system class scales every evaluation](subcore_08.020_system_alignment_certification_evaluation.md#32-how-system-class-scales-every-evaluation). A crossed threshold there is further evidence, and a threshold that is unset or set too high does not delay the step-up.
-
 
 Whole-system evaluation of these claims follows [§18 Systemic Evaluation Requirement](core_02.050_governance_incentive_application.md#18-systemic-evaluation-requirement).
 
