@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2687
+# Archived doc_architecture move history: moves 2626–2688
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -134,3 +134,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
   - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
 
 **Two thousand six hundred and eighty-seventh move (Draft Subcore 18-C, 18-D administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and eighty-eighth move (Draft Subcore 18-E administrative openings, custodian, asked in session, 2026-12-27).** Drafted the introductions and selected purpose and role passages in all 19 languages. Recorded source comparisons, partial coverage, and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.

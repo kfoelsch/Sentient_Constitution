@@ -1,0 +1,7 @@
+# Subcore 4-G adoption transition architecture translation drafts
+
+Sections 1, 2, 4, 4.1, 4.2 and 4.3 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Source: `subcore_04.070_adoption_transition_architecture.md`, SHA-256 `76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf`. The current source matches the custodian sign-off in move 2734. The English source controls. Drafts remain unpublished.
+
+See [coverage.json](coverage.json) for hashes. Fluent and fidelity review remain necessary before publication.

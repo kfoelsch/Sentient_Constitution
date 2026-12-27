@@ -1,0 +1,14 @@
+<!-- locale: id -->
+<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- canonical-section-sha256: e10f0a56cbd657b162e38885a710dd7216a9dc24bca1cd0e14304d05cc59ecb9 -->
+<!-- source-title: 4.1 What Exists -->
+<!-- source-anchor: #41-what-exists -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="41-what-exists"></a>
+#### 4.1 Yang Ada
+
+Pemetaan dimulai dengan dua inventaris:
+
+- **Inventaris lembaga:** daftarkan badan pengatur, badan pengadilan lama, regulator, penyedia layanan, serta lembaga privat atau sipil yang memiliki kekuasaan material atas makhluk berindra, diklasifikasikan menurut **CI-8.210** (*Kewajiban lembaga terkait klasifikasi*).
+- **Inventaris sistem dan aset:** daftarkan sistem berdampak tinggi yang ada menurut [Subcore 8-A §4 Menentukan Kelas Sistem](subcore_08.010_system_classification.md#4-finding-the-system-class), tandai sistem dengan indikator kesadaran tepercaya untuk kewajiban pelestarian segera **Pasal XXXIII-D** (*Perwujudan yang Ada, Pelestarian, dan Pengecualian Imbalan Tidak Selaras*).
