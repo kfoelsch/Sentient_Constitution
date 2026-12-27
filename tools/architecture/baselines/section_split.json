@@ -3,54 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_12.010_special_locks.md::2eaf80dc6f1f",
-      "snippet": "§3.7 Care and Stewardship Lock: 8 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::5318405ff194",
-      "snippet": "§3.8 Financial Authority Standing Lock: 12 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::5dde7c4d345f",
-      "snippet": "§3.2 Stakeholder-Participation Standing Lock: 7 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::763c03f8f99c",
-      "snippet": "§3.5 Anti-Constitutional Trust Lock: 7 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::80df59448489",
-      "snippet": "§3.3 Institutional Authority Standing Lock: 13 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::84cbbe21381e",
-      "snippet": "§3.10 Creation Lock: 5 groups"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::84d8d5853237",
-      "snippet": "§3.6 Dissolution Reformation Lock: 11 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::ab7e56f47d77",
-      "snippet": "§3.1 Forum-Service Standing Lock: 6 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::e09b2452ef5c",
-      "snippet": "§3.9 Risk Authority Standing Lock: 13 groups, 2 run-in"
-    },
-    {
-      "key": "subcore_12.010_special_locks.md::f2bb15dc96c8",
-      "snippet": "§3.4 Perjury Standing Lock: 9 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::3727a1287037",
-      "snippet": "§7 Contraction Order: 5 groups, 2 run-in"
-    },
-    {
-      "key": "subcore_12.030_consequence_orders_dissolution.md::892674dd7063",
-      "snippet": "§12 Review, Fairness, and Enforcement: 2 groups"
-    },
-    {
       "key": "subcore_13.010_cross_adopter_checks_remedy_durability.md::bfdb51dd0a3b",
       "snippet": "§4 Remedy-System Durability and Parity: 8 groups"
     },
