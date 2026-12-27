@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2793
+# Archived doc_architecture move history: moves 2626–2794
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -346,3 +346,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and ninety-second move (Add seasonal adjustment to Subcore 17-B, custodian decision, 2026-12-27, changes meaning).** Readings of the cycle gauge are adjusted for the usual pattern of the seasons (§5.2). New §6.4 (*Through the Seasons*) plans adjustable work for local slow seasons and readies money for seasonal need, without changing the total for the year. Committed.
 
 **Two thousand seven hundred and ninety-third move (Tier 3 section_split: clear all 9 entries in Subcore 10-B, 70 → 61, custodian, asked in session, 2026-12-27, layout only).** Split all 9 `SECTION-SPLIT-01` entries in `subcore_10.020_standing_assessment.md` into numbered subsections with lead-in prose (§4.2 → §§4.2.1–4.2.3, §4.4 → §§4.4.1–4.4.3, §6.3 → §§6.3.1–6.3.3, §7.9 → §§7.9.1–7.9.3, §8.3 → §§8.3.1–8.3.3, §9.1 → §§9.1.1–9.1.4, §9.2 → §§9.2.1–9.2.5, §9.3 → §§9.3.1–9.3.6, and §9.4 → §§9.4.1–9.4.7). Also broke overlong bullets and dense reference sentences into sub-bullets across those sections, shrinking `tools/architecture/baselines/structure_density.json` by 23 (1631 → 1608) and `tools/architecture/baselines/reference_density.json` by 3 (466 → 463), shrank `tools/architecture/baselines/section_split.json` (70 → 61), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
+
+**Two thousand seven hundred and ninety-fourth move (Draft Subcore 4-C open and audit-accessible data types, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§1, 2 in all 19 languages. Compared these sections with the signed baseline at move 1998; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.

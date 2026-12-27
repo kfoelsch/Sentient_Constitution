@@ -1,39 +1,44 @@
 # Def.C-I3 سجل انتقال التبنّي
 
-مسودة ترجمة بمساعدة الذكاء الاصطناعي، غير مراجعة. المصدر الإنجليزي `definitions/adoption_and_transition.md`، بصمة SHA-256 `e9ab830b033dc5f5030f6368d485ce4e1a79fc8bd7e2451ec34644680dfe5959`.
+مسودة ترجمة بمساعدة الذكاء الاصطناعي، غير مراجعة. المصدر الإنجليزي `definitions/adoption_and_transition.md`، بصمة SHA-256 `6086c3feb2ac07e9b2b10dbce47cd1d8a3c8a4ce2a20b0d9c0b4d53e82904e97`.
 
 #### Def.C-I3 سجل انتقال التبنّي
 
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- المالك المرجعي: [المادة XXXIII](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*حوكمة انتقال التبنّي والاستمرارية وإعادة تحديد خط الأساس*).
+- المالك المرجعي: [المادة XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*حوكمة انتقال التبنّي والاستمرارية وإعادة تحديد خط الأساس*).
 - مكوّن المجموعة: لا يوجد. هذا المدخل مستقل ضمن نطاق الاستمرارية.
 - المصادر اللاحقة:
-  - [المادة XXXIII-A](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*التبنّي المرحلي واستمرارية أرضية الحقوق*)؛
-  - [**CS-4.350**](../../../../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*حوكمة انتقال التبنّي والدستور وترحيل الأنظمة*)؛
-  - [**CI-4.275**](../../../../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*حوكمة انتقال التبنّي والتطور المؤسسي*)؛ و
-  - [الفصل الخامس عشر §5.6 الطعون في سجلات انتقال التبنّي](../../../../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*كيفية نظر المنتدى في طعن بسجل انتقال التبنّي*).
-- يُقرأ مع: [انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)، و[ميثاق التبنّي](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)، و[بوابة انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)، و[معايير بوابة انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)، و[بدء التشغيل](../../../../definitions/system_certification.md#defc-i18-go-live).
+  - [المادة XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*التبنّي المرحلي واستمرارية أرضية الحقوق*)؛
+  - [**CS-4.350**](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance) (*حوكمة انتقال التبنّي والدستور وترحيل الأنظمة*)؛
+  - [**CI-4.275**](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution) (*حوكمة انتقال التبنّي والتطور المؤسسي*)؛ و
+  - [الفصل الخامس عشر §5.6 الطعون في سجلات انتقال التبنّي](../../../../core_15.000_forum.md#56-contests-of-adoption-transition-records) (15.000 §5.6) (*كيفية نظر المنتدى في طعن بسجل انتقال التبنّي*).
+- يُقرأ مع:
+  - **الانتقال والتسليم:**
+    - [انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition)
+    - [ميثاق التبنّي](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)
+  - **نقاط التحقق والانطلاق:**
+    - [بوابة انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)
+    - [معايير بوابة انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
+    - [بدء التشغيل](../../../../definitions/system_certification.md#defc-i18-go-live).
 - تمييز: سجل انتقال التبنّي ليس الوثيقة التي تتبنى بها هيئة هذا الدستور (وثيقة التبنّي)، ولا [ميثاق التبنّي](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)، الذي يحدد الترتيبات المستقرة بعد انتهاء الانتقال.
 
 </details>
 
 <br>
 
-*بعبارة بسيطة: **سجل انتقال التبنّي** هو السجل المنشور والمستمر لـ[انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition): الخطة المرحلية، والبوابات التي اجتازها المتبنّي والتي لم يجتزها، وسجل بلوغ أرضية الحقوق، والجهات المسؤولة، والسلطة المؤقتة وحدودها، وأي مخارج عند الإخفاق أو إعادة تحديد لخط الأساس. ويحمل أيضًا، مع وسمها بأنها مؤقتة، بيانات الاستعلام التي سيحسمها لاحقًا ميثاق التبنّي. عند بلوغ المتبنّي حالة الاستقرار، يتولى ميثاق التبنّي المهمة ويُغلق سجل الانتقال ويؤرشف مع الحفاظ على تاريخه كاملًا.*
+*بعبارة بسيطة، **سجل انتقال الاعتماد** هو بيان ينشره المعتمد عن تقدم [انتقال الاعتماد](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition). قد تمر مؤسسة واحدة بمراحل تحقق عديدة عند إدخال أنظمة وعمليات جديدة. ويمكن لكل مؤسسة رؤية المراحل المجتازة والمتبقية، وما إذا كانت الخطوة تنتظر المراجعة أو روجعت ولم تستوف الشروط.*
+
+*يعرض السجل أيضًا الخطة المرحلية والتقدم نحو كل حد أدنى للحقوق والمسؤولين وحدود السلطة المؤقتة وأي مخرج أو إعادة تحديد خط الأساس. وتوسم بعض البنود بالمؤقتة حتى يحسمها ميثاق الاعتماد. عند بلوغ الحالة المستقرة يتولى الميثاق الأمر ويغلق السجل ويؤرشف مع حفظ تاريخه.*
 
 - **ماهيته**
   - **داخل النطاق:**
     - **يشمل:** الوثيقة المنشورة التي يحتفظ فيها المتبنّي بسجل [انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition) من تاريخ نفاذ وثيقة تبنّيه حتى بدء مرحلة الاستقرار. ويحتوي على:
-      - الخطة المرحلية ومعايير [بوابة انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)، ونتيجة كل بوابة والأدلة المتحقق منها التي استندت إليها؛
-      - سجل بلوغ أرضية الحقوق: كل مقياس ابتدائي، وفجوة بلوغ مفتوحة، ومسار مؤرخ؛
-      - الجهات المالكة المسؤولة عن انتقال التبنّي وهيئات المراجعة؛
-      - السلطة المؤقتة وحدودها وكل إعادة تفويض أو إعادة تحديد لخط الأساس؛
-      - مخارج الإخفاق التي اتُّخذت؛ و
-      - البيانات المؤقتة التي سيحسمها [ميثاق التبنّي](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter)، مع وسم كل منها بأنها مؤقتة: إسناد سلطة المنتدى، وأمين سجل الأهلية وجهة الاتصال للتحقق من حارس البوابة، ومستويات الثقة الممنوحة.
+      - **الخطة والتقدم:** الخطة المرحلية و[معايير مراحل انتقال الاعتماد](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)، ولكل مؤسسة [مراحل انتقال الاعتماد](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate) المجتازة والمتبقية بما فيها التي لم تراجع بعد، وكل قرار ونتيجته وأدلته المتحقق منها، وسجل بلوغ حد الحقوق بما فيه كل قياس ابتدائي وفجوة مفتوحة ومسار مؤرخ.
+      - **المسؤولية والسلطة:** المسؤولون عن الانتقال وهيئات المراجعة، والسلطة المؤقتة وحدودها وكل إعادة تفويض أو تحديد لخط الأساس، ومخارج الإخفاق المستخدمة.
+      - **البنود المؤقتة:** حتى يحسمها ميثاق الاعتماد، توسم بالمؤقتة [تعيين سلطة المنتدى](../../../../definitions/inter_adopter_relations.md#defc-s111-forum-authority-assignment) وأمين سجل الأهلية وجهة الاتصال لفحص [فحص حارس البوابة](../../../../definitions/inter_adopter_relations.md#defc-s112-gatekeeper-check) وكل [مستوى الثقة](../../../../definitions/inter_adopter_relations.md#defc-s114-level-of-trust) ممنوح. في المرحلة النهائية يؤكدها الميثاق أو يستبدلها ويغلق السجل ويؤرشف. ([ميثاق التبنّي](../../../../definitions/adoption_and_transition.md#defc-i1-adoption-charter))
 
-      عند البوابة النهائية، تؤكد البيانات المؤقتة في ميثاق التبنّي أو تستبدل به، ثم يُغلق سجل انتقال التبنّي ويؤرشف.
     - **القاعدة:** انشر سجل المتبنّي للانتقال ابتداءً من تاريخ نفاذ وثيقة تبنّيه.
     - **ليس دفاعًا:** لا يحل ميثاق التبنّي وحده محل سجل انتقال التبنّي.
   - **خارج النطاق:**
@@ -42,16 +47,17 @@
     - سجل [بدء تشغيل](../../../../definitions/system_certification.md#defc-i18-go-live) نظام جديد أو توسع جوهري؛ أو
     - إعلان تطبيق ذاتي للإشراف، إذ لا يُعد دخولًا في مرحلة ولا دليلًا على اجتياز بوابة ولا تبنّيًا صالحًا.
   - **يعتمد على:** [انتقال التبنّي](../../../../definitions/adoption_and_transition.md#defc-i2-adoption-transition).
-  - ترد القواعد التشغيلية للخطة والبوابات والسجل والسلطة المؤقتة في [المادة XXXIII](../../../../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*حوكمة انتقال التبنّي والاستمرارية وإعادة تحديد خط الأساس*) وموادها الفرعية؛ ولا يقدم هذا المدخل إلا معنى الفصل الثالث ولا ينشئ واجبًا جديدًا.
+  - ترد القواعد التشغيلية للخطة والبوابات والسجل والسلطة المؤقتة في [المادة XXXIII](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining) (*حوكمة انتقال التبنّي والاستمرارية وإعادة تحديد خط الأساس*) وموادها الفرعية؛ ولا يقدم هذا المدخل إلا معنى الفصل الثالث ولا ينشئ واجبًا جديدًا.
 <a id="adoption-transition-record-a"></a>
 - **كيفية القياس والتقييم**
   - **المقياس الأساسي:** [عائلة قياس الاستمرارية](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *هل تستطيع الكائنات الواعية والأنظمة الصمود — بيئيًا وبموثوقية وعبر الإخفاق؟*
 
     **التقييم الأساسي:** قيّم ما إذا كان:
-    1. سجل انتقال التبنّي منشورًا ومحدّثًا منذ نفاذ وثيقة التبنّي، مع تسجيل نتيجة كل بوابة وأدلتها؛
-    2. يبين السجل كل مقياس ابتدائي لأرضية الحقوق وفجوة البلوغ المفتوحة والمسار المؤرخ، وأن السلطة المؤقتة تتقلص مع مرور الوقت في عمليات إعادة التفويض المسجلة؛
-    3. وُسمت البيانات المؤقتة بأنها مؤقتة ولم يُعرض أي منها على أنه محسوم؛ و
-    4. عند البوابة النهائية، أُكدت البيانات المؤقتة في ميثاق التبنّي أو استُبدلت به، وأُغلق سجل انتقال التبنّي وأُرشف، ولم تمر فترة بلا وثيقة منشورة تبين للآخرين كيفية الوصول إلى أمين سجل المتبنّي.
+    1. ينشر السجل ويحدث منذ نفاذ وثيقة الاعتماد.
+    2. يمكن تحديد المراحل المجتازة والمتبقية لكل مؤسسة ونتيجة كل قرار وأدلته المتحقق منها.
+    3. يبين السجل كل قياس ابتدائي وفجوة مفتوحة ومسار مؤرخ لحد الحقوق وتتناقص السلطة المؤقتة بإعادة التفويض المسجلة.
+    4. توسم البنود المؤقتة ولا يعرض أي منها على أنه محسوم.
+    5. في المرحلة النهائية تؤكد البنود أو تستبدل في الميثاق ويغلق السجل ويؤرشف ولم تمر فترة لا توجد فيها وثيقة منشورة تبين كيفية الاتصال بأمين المعتمد.
 <a id="adoption-transition-record-c"></a>
 - **ما يجب أن يتحقق**
   - **الإخفاق الأساسي:**
@@ -64,3 +70,5 @@
     - افتقار بند في السجل إلى مقياس ابتدائي أو مسار مؤرخ؛ أو
     - تجاوز البيانات المؤقتة مدتها المحددة.
   - **الإخفاق الثالث:** أرشفة سجل انتقال التبنّي بطريقة تمحو تاريخ الانتقال أو تخفيه.
+
+---
