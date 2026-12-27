@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2775
+# Archived doc_architecture move history: moves 2626–2776
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -310,3 +310,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and seventy-fourth move (Draft Subcore 7-B public policy office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 4 in all 19 languages. Compared these sections with the signed baseline at move 2007; layout-only splits in move 2745 were checked against that baseline. Updated coverage hashes and the translation tracker. Committed.
 
 **Two thousand seven hundred and seventy-fifth move (State the problems Subcore 17-B fixes, custodian decision, 2026-12-27, wording only).** Subcore 17-B §2 now opens by naming the three budget problems it exists to fix, and pairs each with its fix. No rule changes. Committed.
+
+**Two thousand seven hundred and seventy-sixth move (Tier 3 section_split: clear final 9 Chapter Eight entries — 100% of Chapter Eight now at 0, 91 → 82, custodian, asked in session, 2026-12-27, layout only).** Split all 9 remaining `SECTION-SPLIT-01` entries across Chapter Eight into numbered subsections with lead-in prose (`subcore_08.050_system_certification_record_contents.md` §3.3 → §§3.3.1–3.3.3, §3.4 → §§3.4.1–3.4.3, §3.9 → §§3.9.1–3.9.3; `subcore_08.060_system_alignment_certification_records_recertification.md` §3.2 → §§3.2.1–3.2.3, §4.2 → §§4.2.1–4.2.3, §5.1 → §§5.1.1–5.1.3, §6.1 → §§6.1.1–6.1.2, §6.5 → §§6.5.1–6.5.3; and `subcore_08.070_duties_by_system_class.md` §9.1 → §§9.1.1–9.1.3), bringing **100% of Chapter Eight** (all 7 subcores plus `core_08.000`) to **0** in `SECTION-SPLIT-01`. Also converted three inline-semicolon lists in `subcore_08.050` §3.4.1 to comma-separated lists, shrinking `tools/architecture/baselines/structure_density.json` by 3 (1654 → 1651), shrank `tools/architecture/baselines/section_split.json` (91 → 82), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.

@@ -1,0 +1,21 @@
+<!-- locale: vi -->
+<!-- source-file-sha256: bd6aa37909cd6ad7a971673996f3ee33120cc3a2bd89b36cf1f9c8511bebfae5 -->
+<!-- canonical-section-sha256: 4e5c98bdabdb80ad872ead482380db88fe23fd6759e9510ecc2adebae80a1df6 -->
+<!-- source-title: 4. Three Spending Groups -->
+<!-- source-anchor: #4-three-spending-groups -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="4-three-spending-groups"></a>
+### 4. Ba nhóm chi tiêu
+
+<details>
+<summary><strong><span style="color: #2563eb;">Dẫn chiếu</span></strong></summary>
+
+- Văn bản cấp trên: [Điều III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Sinh tồn và Tiếp cận Thiết yếu*).
+- Đọc cùng: [Tiểu lõi 7-H §6 Cam kết Được bảo vệ Được trả Trước](subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first); [Tiểu lõi 4-H Bảo đảm nhu yếu](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials).
+
+</details>
+
+<br>
+
+*Nói đơn giản: Một số khoản theo nhu cầu, một số chỉ có ích khi ổn định, còn một số có thể chờ đúng lúc. Chỉ nhóm cuối đi ngược chu kỳ kinh tế.*

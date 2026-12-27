@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 136 · Complete 0 · Partial 84 · Recheck 6 · No tracked draft 46
-- Current complete draft units: 15124/68343 (22.1%; heading × language); partial 285, stale 10963, invalid 0, missing 41971, other/duplicate 0
+- Current complete draft units: 15352/68343 (22.5%; heading × language); partial 285, stale 10963, invalid 0, missing 41743, other/duplicate 0
 - Files with source or draft reconciliation flags: 64
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -37,7 +37,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 589/1729 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 494/1102 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 779/1672 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 3 | 0 | 0 | 551/2755 | 2 |
+| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 3 | 0 | 0 | 779/2755 | 2 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 399/3097 | 2 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 1121/1919 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 114/323 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 796 | 15 | 577 | 2209 | 0 |
-| Bengali (bn) | 796 | 15 | 577 | 2209 | 0 |
-| Spanish (es) | 796 | 15 | 577 | 2209 | 0 |
-| Persian (fa) | 796 | 15 | 577 | 2209 | 0 |
-| French (fr) | 796 | 15 | 577 | 2209 | 0 |
-| Hindi (hi) | 796 | 15 | 577 | 2209 | 0 |
-| Indonesian (id) | 796 | 15 | 577 | 2209 | 0 |
-| Japanese (ja) | 796 | 15 | 577 | 2209 | 0 |
-| Korean (ko) | 796 | 15 | 577 | 2209 | 0 |
-| Marathi (mr) | 796 | 15 | 577 | 2209 | 0 |
-| Portuguese (pt) | 796 | 15 | 577 | 2209 | 0 |
-| Russian (ru) | 796 | 15 | 577 | 2209 | 0 |
-| Tamil (ta) | 796 | 15 | 577 | 2209 | 0 |
-| Telugu (te) | 796 | 15 | 577 | 2209 | 0 |
-| Thai (th) | 796 | 15 | 577 | 2209 | 0 |
-| Turkish (tr) | 796 | 15 | 577 | 2209 | 0 |
-| Urdu (ur) | 796 | 15 | 577 | 2209 | 0 |
-| Vietnamese (vi) | 796 | 15 | 577 | 2209 | 0 |
-| Chinese (zh) | 796 | 15 | 577 | 2209 | 0 |
+| Arabic (ar) | 808 | 15 | 577 | 2197 | 0 |
+| Bengali (bn) | 808 | 15 | 577 | 2197 | 0 |
+| Spanish (es) | 808 | 15 | 577 | 2197 | 0 |
+| Persian (fa) | 808 | 15 | 577 | 2197 | 0 |
+| French (fr) | 808 | 15 | 577 | 2197 | 0 |
+| Hindi (hi) | 808 | 15 | 577 | 2197 | 0 |
+| Indonesian (id) | 808 | 15 | 577 | 2197 | 0 |
+| Japanese (ja) | 808 | 15 | 577 | 2197 | 0 |
+| Korean (ko) | 808 | 15 | 577 | 2197 | 0 |
+| Marathi (mr) | 808 | 15 | 577 | 2197 | 0 |
+| Portuguese (pt) | 808 | 15 | 577 | 2197 | 0 |
+| Russian (ru) | 808 | 15 | 577 | 2197 | 0 |
+| Tamil (ta) | 808 | 15 | 577 | 2197 | 0 |
+| Telugu (te) | 808 | 15 | 577 | 2197 | 0 |
+| Thai (th) | 808 | 15 | 577 | 2197 | 0 |
+| Turkish (tr) | 808 | 15 | 577 | 2197 | 0 |
+| Urdu (ur) | 808 | 15 | 577 | 2197 | 0 |
+| Vietnamese (vi) | 808 | 15 | 577 | 2197 | 0 |
+| Chinese (zh) | 808 | 15 | 577 | 2197 | 0 |
 
 ## Published translations and review
 
@@ -318,7 +318,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 342/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
 | [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 152/1444 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
-| [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | partial | 57/589 | [coverage](2026-12-27/ch17b_public_spending_and_economic_cycle/coverage.json) |
+| [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | partial | 285/589 | [coverage](2026-12-27/ch17b_public_spending_and_economic_cycle/coverage.json) |
 
 </details>
 
