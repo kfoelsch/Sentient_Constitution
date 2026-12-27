@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2684
+# Archived doc_architecture move history: moves 2626–2685
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -124,3 +124,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
   - **Additional baseline shrinkage from touched lines:** `section_split` (216 → 214), `reference_density` (501 → 493), `structure_density` (1752 → 1738), `subcore_cite_title` (348 → 347), and `chapter_cite_name` (2565 → 2563).
   - **Implementation consistency tracker (80/80 checked):** applied cleanup to `corpus_forum/cf_15.460_emergency_adjudication.md` (marked Done) and `corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md` (marked Checked; two subcore-migration candidates noted for custodian review: §1 non-delegable governing duties and §6.5 Tier A Emergency 3-day substitution check bound).
   - Refreshed AI corpus indexes (`ai_corpus/indexes/`). `make corpus-markdown-audit` and `make audit-report` pass (191/191). Committed.
+
+**Two thousand six hundred and eighty-fifth move (Subcore 4-G chart: Push 3 leads to Push 5, custodian, asked in session, 2026-12-26, chart only).** In the section 3 chart, the link to Push 5 now comes from Push 3 instead of Push 2, because section 6 says that Push 3 gives every other push its oversight. Push 2 still reaches Push 5 through Push 3, and the direct link from Day 1 stays, because Push 5 runs from the effective date. No operative text changed. Committed.

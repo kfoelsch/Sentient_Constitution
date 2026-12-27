@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2684:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2684_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2684_ARCHIVED_2026-12-27.md) (base commit `7299180d`). Entries retain their original wording.
-
-**Two thousand six hundred and eighty-fifth move (Subcore 4-G chart: Push 3 leads to Push 5, custodian, asked in session, 2026-12-26, chart only).** In the section 3 chart, the link to Push 5 now comes from Push 3 instead of Push 2, because section 6 says that Push 3 gives every other push its oversight. Push 2 still reaches Push 5 through Push 3, and the direct link from Day 1 stays, because Push 5 runs from the effective date. No operative text changed. Committed.
+**Historical moves 2626–2685:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2685_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2685_ARCHIVED_2026-12-27.md) (base commit `6ba158c8db`). Entries retain their original wording.
 
 **Two thousand six hundred and eighty-sixth move (Tier 2 citation baselines cleared: cite_title_in_link and subcore_cite_title, custodian, asked in session, 2026-12-26, no change of meaning).** Cleared two major shrink-only citation baselines across the corpus and resolved all touched-line ripple findings:
   - **`cite_title_in_link` (299 → 0):** ran `tools/cite_title_in_link_audit.py --fix` across 77 files to move trailing glosses into link text and place cites ahead of descriptions (`CITE-TITLE-IN-LINK-01` / `CITE-FIRST-01`).
@@ -1862,5 +1860,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and thirty-third move (Draft Subcore 7-F administrative sections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2.2, 2.3, 3 and 10 in all 19 languages. Compared the renewed signed revision with the current source and found citation-label changes only. Added coverage and draft hashes and updated the tracker. Other headings remain pending. Committed.
 
 **Two thousand seven hundred and thirty-fourth move (Custodian sign-off for Subcore 4-G, custodian decision, 2026-12-27, sign-off only).** The custodian signed off on [Subcore 4-G Adoption Transition Architecture and Operational Pushes](subcore_04.070_adoption_transition_architecture.md#subcore-4-g-adoption-transition-architecture-and-operational-pushes), covering the whole file as of move 2732. Recorded in `tools/architecture/custodian_signoff.json` under SIGN-OFF-MERGE-01 and in the subcore consistency tracker. No rule changed. Committed.
+
+**Two thousand seven hundred and thirty-fifth move (Extend Subcore 7-F translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§2, 2.1, 6.1, 7, 7.1, 9, 9.1 and 9.3 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
 **Next file:** [README.md](README.md)

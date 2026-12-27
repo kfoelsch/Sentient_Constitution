@@ -1,0 +1,23 @@
+<!-- locale: ur -->
+<!-- source-file-sha256: ed110491cf8c5f8654ca6de9d91119dbd23359701e39cb66343cebe12872233a -->
+<!-- canonical-section-sha256: 809926ef32c6acc4fbd8a2b357447dbc995e4eb666bb2a3163becb2f1c606034 -->
+<!-- source-title: 9. Working with the Other Offices -->
+<!-- source-anchor: #9-working-with-the-other-offices -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="9-working-with-the-other-offices"></a>
+### 9. دوسرے دفاتر کے ساتھ کام
+
+<details>
+<summary><strong><span style="color: #2563eb;">حوالے</span></strong></summary>
+
+- اصل حوالہ: [باب ہفتم §7.3 دفاتر](core_07.000_independent_bodies.md#73-the-offices) (7.000 §7.3).
+- ساتھ پڑھیں: [باب ہفتم §3.5 مساوی اور الگ ادارے](core_07.000_independent_bodies.md#35-equal-and-separate-bodies) (7.000 §3.5).
+
+</details>
+
+<br>
+
+*سادہ الفاظ میں، حفاظتی دفتر گنتی کرتا ہے، خطرے کا دفتر فیصلہ کرتا ہے اور شماریات کا دفتر عمومی اعداد رکھتا ہے۔ ہر ایک دوسروں کا شائع شدہ کام استعمال کرتا ہے اور کوئی دوسرے کے ماتحت نہیں۔*
+
+[ذیلی اصل 4-B §5.5 عوامی اداروں کے درمیان اشتراک](subcore_04.020_data_governance_and_control.md#55-sharing-between-public-institutions) میں ہر عوامی ادارے کا عمومی اصول لاگو ہے: دوسرے ادارے شائع شدہ شماریات استعمال کر سکتے ہیں اور کوئی فریق دوسرے کو شناختی ڈیٹا نہیں دیتا جب تک یہ ذیلی اصل کچھ اور نہ کہے۔
