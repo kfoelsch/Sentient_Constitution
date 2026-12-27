@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2722
+# Archived doc_architecture move history: moves 2626–2723
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -204,3 +204,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and twenty-first move (Continue Subcore 8-A classification drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§6 and 8.1–8.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
 
 **Two thousand seven hundred and twenty-second move (Restraint Record created: Def.C-I45 and Subcore 4-G section 11.4, custodian, asked in session, 2026-12-27, changes meaning).** New Chapter Three entry [Def.C-I45 Restraint Record](../definitions/adoption_and_transition.md#defc-i45-restraint-record), registered in its contents table, the Chapter Three compass, and the measurement seeds. Subcore 4-G section 11.4 is now 11.4.1 *Interim Channels*, 11.4.2 *Restraint Records*, and 11.4.3 *Until the Forum Is Ready*. New: each complaint has its own Restraint Record, whoever the plan names to receive complaints opens it on arrival, it also names the restraint duty and enforceability scope, and it is not a violation finding or a Standing Record. Kept: date, subject, interim steps, outcome, the ledger count, no closing for lack of a forum, and referral once a forum is ready. The referral pointer moved from Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) to Chapter Fifteen section 5.1 *Intakes*, where forum cases start. Committed.
+
+**Two thousand seven hundred and twenty-third move (Draft Subcore 8-A Class A–C tests, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.2, 5 and 5.1–5.3 in all 19 languages. Preserved source links and updated coverage and draft hashes. Drafts remain unpublished. Committed.
