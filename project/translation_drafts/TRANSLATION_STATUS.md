@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 133 · Complete 1 · Partial 58 · Recheck 5 · No tracked draft 69
-- Current complete draft units: 9918/59736 (16.6%; heading × language); partial 285, stale 10849, invalid 0, missing 38684, other/duplicate 0
+- Source files: 133 · Complete 2 · Partial 60 · Recheck 5 · No tracked draft 66
+- Current complete draft units: 11514/60325 (19.1%; heading × language); partial 304, stale 10849, invalid 0, missing 37658, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,10 +24,10 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1520 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 5 | 2 | 7 | 190/8569 | 7 |
+| 04 · Chapter Four: Foundational Rights | 14 | 1 | 5 | 2 | 6 | 1254/8569 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 893/1292 | 1 |
-| 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1444 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 2 | 0 | 37 | 513/18411 | 1 |
+| 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 3 | 0 | 36 | 950/19000 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 1 | 0 | 1 | 6 | 646/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 522 | 15 | 571 | 2036 | 0 |
-| Bengali (bn) | 522 | 15 | 571 | 2036 | 0 |
-| Spanish (es) | 522 | 15 | 571 | 2036 | 0 |
-| Persian (fa) | 522 | 15 | 571 | 2036 | 0 |
-| French (fr) | 522 | 15 | 571 | 2036 | 0 |
-| Hindi (hi) | 522 | 15 | 571 | 2036 | 0 |
-| Indonesian (id) | 522 | 15 | 571 | 2036 | 0 |
-| Japanese (ja) | 522 | 15 | 571 | 2036 | 0 |
-| Korean (ko) | 522 | 15 | 571 | 2036 | 0 |
-| Marathi (mr) | 522 | 15 | 571 | 2036 | 0 |
-| Portuguese (pt) | 522 | 15 | 571 | 2036 | 0 |
-| Russian (ru) | 522 | 15 | 571 | 2036 | 0 |
-| Tamil (ta) | 522 | 15 | 571 | 2036 | 0 |
-| Telugu (te) | 522 | 15 | 571 | 2036 | 0 |
-| Thai (th) | 522 | 15 | 571 | 2036 | 0 |
-| Turkish (tr) | 522 | 15 | 571 | 2036 | 0 |
-| Urdu (ur) | 522 | 15 | 571 | 2036 | 0 |
-| Vietnamese (vi) | 522 | 15 | 571 | 2036 | 0 |
-| Chinese (zh) | 522 | 15 | 571 | 2036 | 0 |
+| Arabic (ar) | 606 | 16 | 571 | 1982 | 0 |
+| Bengali (bn) | 606 | 16 | 571 | 1982 | 0 |
+| Spanish (es) | 606 | 16 | 571 | 1982 | 0 |
+| Persian (fa) | 606 | 16 | 571 | 1982 | 0 |
+| French (fr) | 606 | 16 | 571 | 1982 | 0 |
+| Hindi (hi) | 606 | 16 | 571 | 1982 | 0 |
+| Indonesian (id) | 606 | 16 | 571 | 1982 | 0 |
+| Japanese (ja) | 606 | 16 | 571 | 1982 | 0 |
+| Korean (ko) | 606 | 16 | 571 | 1982 | 0 |
+| Marathi (mr) | 606 | 16 | 571 | 1982 | 0 |
+| Portuguese (pt) | 606 | 16 | 571 | 1982 | 0 |
+| Russian (ru) | 606 | 16 | 571 | 1982 | 0 |
+| Tamil (ta) | 606 | 16 | 571 | 1982 | 0 |
+| Telugu (te) | 606 | 16 | 571 | 1982 | 0 |
+| Thai (th) | 606 | 16 | 571 | 1982 | 0 |
+| Turkish (tr) | 606 | 16 | 571 | 1982 | 0 |
+| Urdu (ur) | 606 | 16 | 571 | 1982 | 0 |
+| Vietnamese (vi) | 606 | 16 | 571 | 1982 | 0 |
+| Chinese (zh) | 606 | 16 | 571 | 1982 | 0 |
 
 ## Published translations and review
 
@@ -140,7 +140,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | untracked | 0/342 | — |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | untracked | 0/779 | — |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
-| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/1064 | — |
+| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | complete | 1064/1064 | [coverage](2026-12-27/ch04g_adoption_transition_architecture/coverage.json) |
 
 </details>
 
@@ -157,7 +157,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](../../core_06.000_functional_independence_separation_of_duties.md) | partial · pin changed | 228/475 | [coverage](2026-12-25/ch06_independence/coverage.json) |
-| [SUBCORE 6-A: SEATS AND FUNCTIONAL SEPARATION](../../subcore_06.010_constitutional_lanes.md) | untracked | 0/969 | — |
+| [SUBCORE 6-A: SEATS AND FUNCTIONAL SEPARATION](../../subcore_06.010_constitutional_lanes.md) | partial | 95/969 | [coverage](2026-12-27/ch06a_seats_and_functional_separation/coverage.json) |
 
 </details>
 
@@ -166,12 +166,12 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
 | [CHAPTER SEVEN: INDEPENDENT BODIES](../../core_07.000_independent_bodies.md) | partial · pin changed · 1 unmatched headings | 437/1159 | [coverage](2026-12-25/ch07_independent_bodies/coverage.json) |
-| [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | untracked | 0/437 | — |
-| [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | untracked | 0/874 | — |
-| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/1026 | — |
+| [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | partial | 38/494 | [coverage](2026-12-27/ch07a_electoral_office/coverage.json) |
+| [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | untracked | 0/1045 | — |
+| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/1387 | — |
 | [SUBCORE 7-D: PUBLIC INFORMATION OFFICE](../../subcore_07.040_public_information_office.md) | untracked | 0/380 | — |
 | [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | untracked | 0/627 | — |
-| [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 76/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |
+| [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | partial | 475/836 | [coverage](2026-12-27/ch07f_public_safety_office/coverage.json) |
 | [SUBCORE 7-G: PUBLIC AUDIT OFFICE](../../subcore_07.070_public_audit_office.md) | untracked | 0/342 | — |
 | [SUBCORE 7-H: PUBLIC TAX OFFICE](../../subcore_07.080_public_tax_office.md) | untracked | 0/475 | — |
 | [SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE](../../subcore_07.090_public_disclosure_office.md) | untracked | 0/494 | — |

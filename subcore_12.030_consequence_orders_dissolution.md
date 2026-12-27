@@ -14,7 +14,7 @@
 
 <br>
 
-Subcore 12-C is the constitutional owner of **consequence orders and dissolution procedure**.
+Subcore 12-C is the constitutional owner of **consequence orders against a Chartered Party and the Systems it runs**: when a matter opens, the findings and notice each order needs, the ladder from directed correction to dissolution, emergency containment, and how each order is reviewed.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope

@@ -1,0 +1,16 @@
+<!-- locale: te -->
+<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- canonical-section-sha256: e5765a419d237236b7f3256ecc0c0b96bb725844e97890861818643ff1d79013 -->
+<!-- source-title: 10.3 Closing the Adoption Transition -->
+<!-- source-anchor: #103-closing-the-adoption-transition -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="103-closing-the-adoption-transition"></a>
+#### 10.3 స్వీకరణ మార్పు ముగింపు
+
+చివరి ధృవీకరించిన దశలోనే స్వీకరణ మార్పు ముగుస్తుంది. అప్పుడు:
+
+- తాత్కాలిక నమోదులు, తాత్కాలిక అనుమతులు స్థిరీకరించబడతాయి లేదా భర్తీ చేయబడతాయి;
+- మధ్యంతర అధికారాలు ముగుస్తాయి;
+- [స్వీకరణ చార్టర్](definitions/adoption_and_transition.md#defc-i1-adoption-charter) ప్రచురించబడుతుంది; మరియు
+- [స్వీకరణ మార్పు రికార్డు](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) పూర్తి చరిత్ర చెక్కుచెదరకుండా భద్రపరచబడుతుంది.

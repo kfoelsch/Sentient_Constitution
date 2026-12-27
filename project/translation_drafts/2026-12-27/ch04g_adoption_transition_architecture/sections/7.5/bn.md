@@ -1,0 +1,14 @@
+<!-- locale: bn -->
+<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- canonical-section-sha256: 50d6ffe348a59e6ccdafd4ec304fc98d9414d9ad78731f78917f5641724deb88 -->
+<!-- source-title: 7.5 Unfixable or Non-Cooperating Legacy Assets -->
+<!-- source-anchor: #75-unfixable-or-non-cooperating-legacy-assets -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="75-unfixable-or-non-cooperating-legacy-assets"></a>
+#### 7.5 অসংশোধনযোগ্য বা অসহযোগী পুরোনো সম্পদ
+
+গুরুতরভাবে অননুগত পুরোনো ব্যবস্থা বা সম্পদ অনুগত করা না গেলে অথবা দায়িত্বপ্রাপ্ত ব্যক্তি সহযোগিতা না করলে:
+
+- **সংশোধন:** গ্রহণকারী [সম্পদ সংশোধন](definitions/reopening_and_review.md#defc-i4-asset-remediation)-এ [অনুচ্ছেদ XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*অননুগত সম্পত্তি ও ব্যবস্থা এবং স্বেচ্ছা হস্তান্তরের প্রণোদনা*) অনুযায়ী পাঠায়; এবং
+- **অপব্যবহার:** স্থায়ী সংবিধানবিরোধী ব্যবহার [অনুচ্ছেদ XXXIII-H](core_04.060_rights_part_g.md#article-xxxiii-h-anti-constitutional-use-of-property-and-resources) (*সম্পত্তি ও সম্পদের সংবিধানবিরোধী ব্যবহার*) দ্বারা নিয়ন্ত্রিত থাকে।

@@ -1,0 +1,23 @@
+<!-- locale: pt -->
+<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- canonical-section-sha256: 2ae3b4fa563083a518da461783ee36de9f45c9faecbcd96fc21955a4b702b5e8 -->
+<!-- source-title: 7. Push 4: Transition Legacy Institutions and Systems -->
+<!-- source-anchor: #7-push-4-transition-legacy-institutions-and-systems -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="7-push-4-transition-legacy-institutions-and-systems"></a>
+### 7. Ação 4: Transição de instituições e sistemas legados
+
+<details>
+<summary><strong><span style="color: #2563eb;">Capítulo Treze §5.4</span></strong></summary>
+
+- Traço: [Artigo XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Instâncias existentes, preservação e exceção de recompensas desalinhadas*) and [Artigo XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Propriedade e sistemas não conformes e incentivos à entrega voluntária*).
+- Origem: [Reparação de ativos](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+
+</details>
+
+<br>
+
+*Em termos simples, agências, órgãos de julgamento, empresas e sistemas existentes não podem ser reconstruídos da noite para o dia, e serviços essenciais não podem parar um ano. A ação 4 migra instituições e sistemas legados começando pela maior exposição, preserva sistemas possivelmente sencientes e aplica a reparação de ativos aos que não podem tornar-se conformes.*
+
+**A ação 4** (*Transição de instituições e sistemas legados*) executa a migração priorizada do cenário mapeado na **ação 1** (*Mapear o cenário legado*).

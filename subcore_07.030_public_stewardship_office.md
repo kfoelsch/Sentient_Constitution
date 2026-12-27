@@ -201,31 +201,45 @@ It looks beyond the fifth outlook horizon (100 years) where a risk requires it.
 
 #### 4.3 What the Outlook Covers
 
-Across these horizons, at a minimum the outlook covers:
+Across these horizons, each outlook covers population and economy, nature and critical systems, and long-term obligations and opportunities.
 
-- **Population and the economy:**
-  - **Population and wellbeing:** <!-- structure-density: keep -->
-      - population size, age structure, and movement;
-      - wellbeing, health, and survival-floor access; and
-      - skills and education, and whether they match the work likely to be needed;
-  - **Technology:**
-      - emerging technologies: what they could do, how soon they may be ready, what they may cost, and the risks they bring;
-      - declining technologies: what is replacing them, which assets may be stranded, and which workers and communities will need help through the change;
-  - **Resources:**
-      - resource uses that are rising, and how long supply can keep up;
-      - resource uses that are falling, and what that frees up;
-      - reserves and rates of depletion, substitutes, and the share of each that is reused or recycled;
-  - **Economy:**
-      - cost trends for essentials such as energy, food, housing, key materials, and labor;
-      - economic cycles: where the economy stands in the cycle, and the likely risk, depth, and timing of downturns;
-      - shifts in work and employment, including work taken over by automation; and
-      - the condition of [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), including the aging and replacement of infrastructure;
-- **Nature and critical systems:**
-  - **Ecology:** ecological limits and footprint, as **Article I-B** (*Ecological Footprint and Transparency*) requires to be visible, including climate, biodiversity, soil, and water;
-  - **Critical systems:** the resilience of systems whose failure would be catastrophic or hard to recover from;
-- **What is at stake:**
-  - **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry, using the debt path of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office); and
-  - **Opportunities:** developments that could markedly improve life, and what it would take to reach them.
+<a id="431-population-and-the-economy"></a>
+##### 4.3.1 Population and the Economy
+
+The outlook tracks demographic, technological, resource, and economic conditions:
+
+- **Population and wellbeing:** <!-- structure-density: keep -->
+    - population size, age structure, and movement;
+    - wellbeing, health, and survival-floor access; and
+    - skills and education, and whether they match the work likely to be needed;
+- **Technology:**
+    - emerging technologies: what they could do, how soon they may be ready, what they may cost, and the risks they bring;
+    - declining technologies: what is replacing them, which assets may be stranded, and which workers and communities will need help through the change;
+- **Resources:**
+    - resource uses that are rising, and how long supply can keep up;
+    - resource uses that are falling, and what that frees up;
+    - reserves and rates of depletion, substitutes, and the share of each that is reused or recycled;
+- **Economy:**
+    - cost trends for essentials such as energy, food, housing, key materials, and labor;
+    - economic cycles: where the economy stands in the cycle, and the likely risk, depth, and timing of downturns;
+    - shifts in work and employment, including work taken over by automation; and
+    - the condition of [Productive Capacity](definitions/efficiency_capacity_dependency.md#defc-s24-productive-capacity), including the aging and replacement of infrastructure;
+
+<a id="432-nature-and-critical-systems"></a>
+##### 4.3.2 Nature and Critical Systems
+
+The outlook also tracks ecological limits and critical-system resilience:
+
+- **Ecology:** ecological limits and footprint, as **Article I-B** (*Ecological Footprint and Transparency*) requires to be visible, including climate, biodiversity, soil, and water;
+- **Critical systems:** the resilience of systems whose failure would be catastrophic or hard to recover from;
+
+<a id="433-what-is-at-stake"></a>
+##### 4.3.3 What Is at Stake
+
+Finally, the outlook highlights obligations carried forward to future generations and major opportunities:
+
+- **Obligations to the future:** public debt, unfunded commitments, maintenance left undone, and depleting resources that later generations will carry, using the debt path of [Subcore 7-H Public Tax Office](subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office); and
+- **Opportunities:** developments that could markedly improve life, and what it would take to reach them.
 
 <a id="44-scenarios-and-confidence"></a>
 
@@ -295,20 +309,34 @@ With the guidance, the office publishes the strategic-development list: the tech
 
 #### 6.3 Recession Test
 
-The office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession):
+The office sets and publishes the **recession test** that decides when the economy is in recession, which pauses the fiscal brake under [Subcore 7-H §8 Pause in an Emergency or Recession](subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
 
-- **What it measures:**
-  - **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
-  - **Purchasing power:** the test counts what sentients' incomes can actually buy, not only what they earn. It reads:
-    - **Inflation:** the rise in the cost of living, led by essentials such as food, energy, housing, and care, against wages and benefits;
-    - **Interest rates:** the rise in borrowing costs as they reach households, through mortgage and rent payments and the cost of servicing other debt; and
-    - **Real disposable income:** median income after taxes, essential housing costs, and debt service, adjusted for inflation, so that the two effects are read together;
-  - **The median sentient first:** each measure is read for the median sentient and those below the median. Gains at the top count only after them, so they can never hide a recession that most sentients are living through;
-- **When it changes:**
-  - **Changed on a set rhythm:** the office may change the test at the start of each quarter. It publishes each change, with its reasons, before the quarter begins;
-  - **Emergency changes:** where waiting for the next quarter would leave sentients without the protection of a pause, the office may change the test at once. It publishes the emergency and its reasons, and the change lapses at the start of the next quarter unless the office makes it again as a quarterly change; and
-- **Who applies it:**
-  - **Applied by others:** the Public Tax Office certifies whether the test is met, and the Public Audit Office verifies it.
+<a id="631-what-it-measures"></a>
+##### 6.3.1 What It Measures
+
+The recession test measures lived economic conditions and purchasing power for the median sentient first:
+
+- **More than output:** the test looks at how sentients are actually faring, not at output alone. It combines measures such as employment and lost work, real median income, and hardship and access to the survival floor, drawn from the Public Information Office's statistics;
+- **Purchasing power:** the test counts what sentients' incomes can actually buy, not only what they earn. It reads:
+  - **Inflation:** the rise in the cost of living, led by essentials such as food, energy, housing, and care, against wages and benefits;
+  - **Interest rates:** the rise in borrowing costs as they reach households, through mortgage and rent payments and the cost of servicing other debt; and
+  - **Real disposable income:** median income after taxes, essential housing costs, and debt service, adjusted for inflation, so that the two effects are read together;
+- **The median sentient first:** each measure is read for the median sentient and those below the median. Gains at the top count only after them, so they can never hide a recession that most sentients are living through;
+
+<a id="632-when-it-changes"></a>
+##### 6.3.2 When It Changes
+
+Updates follow a published quarterly rhythm, with a bounded emergency path when waiting would leave sentients unprotected:
+
+- **Changed on a set rhythm:** the office may change the test at the start of each quarter. It publishes each change, with its reasons, before the quarter begins;
+- **Emergency changes:** where waiting for the next quarter would leave sentients without the protection of a pause, the office may change the test at once. It publishes the emergency and its reasons, and the change lapses at the start of the next quarter unless the office makes it again as a quarterly change;
+
+<a id="633-who-applies-it"></a>
+##### 6.3.3 Who Applies It
+
+Certification and independent verification of whether the test is met rest with separate offices:
+
+- **Applied by others:** the Public Tax Office certifies whether the test is met, and the Public Audit Office verifies it.
 
 <a id="64-response-and-follow-up"></a>
 
@@ -385,30 +413,42 @@ Each stewardship plan answers the outlook for the body's own area and the sentie
 
 Plans follow a yearly cascade, so that each layer can respond to the one before it and new information spreads through planning smoothly instead of all at once.
 
-- **The schedule:**
-  - **The three dates:**
-      - **April 1:** the office publishes its Yearly Stewardship Report under §4 (*Long-Term Outlook*), including its review of the previous cycle's plans and reports;
-      - **July 1:** the governing authority, its offices, departments, and agencies, each Independent Body, and every other public body that must plan publish their plans and progress reports in response, and the governing authority publishes its response to the guidance under §6 (*Stewardship Guidance and the Governing Authority's Response*);
-      - **October 1:** every other system or institution of Class C or higher publishes its plan and progress report, in response to both the office's report and the public plans.
-- **How much each body does:**
-  - **Proportional by class:** the planning burden rises with a body's effect on sentients, so it falls most on Class A and least on Class C:
-      - **Class A:**
-          - **Plan:** a full plan covering all five horizons after each full Long-Term Outlook;
-          - **Every year:** an update that shows what changed and why, or confirms that nothing did, and a full progress report; and
-          - **Rating:** rated every year;
-      - **Class B:**
-          - **Plan:** a full plan covering all five horizons after each full Long-Term Outlook;
-          - **Every year:** a progress report, with an update only where something material has changed; and
-          - **Rating:** rated every year;
-      - **Class C:**
-          - **Plan:** a short-form plan in the published template after each full Long-Term Outlook, giving concrete steps for the first and second outlook horizons and a stated direction only where the body chooses;
-          - **Every second planning cycle:** a short progress report, with an update only where something material has changed; and
-          - **Rating:** rated on each plan and report it files;
-      - **Public bodies:** the governing authority and each Independent Body follow the Class A tier. Any other public body follows the tier of its own class, or the Class B tier where it has none.
-- **Starting and adjusting:**
-  - **Phased start:** in the first full cycle after the office's first Long-Term Outlook, public bodies and Class A and Class B systems and institutions plan. Class C systems and institutions join from the second full cycle.
-  - **Setting the dates:** the dates above are defaults. An adopter may move them, but must keep the order and at least one **planning-step interval**, which is three months, between steps.
-  - **Newcomers and changes:** a body that becomes required to plan, by reaching Class C or otherwise, publishes its first plan on its next due date that falls after its **first-plan lead time**, which is six months. A body whose responsibilities change materially updates its plan on its next due date.
+<a id="731-the-schedule"></a>
+##### 7.3.1 The Schedule
+
+The yearly planning cycle runs on three sequential default dates:
+
+- **April 1:** the office publishes its Yearly Stewardship Report under §4 (*Long-Term Outlook*), including its review of the previous cycle's plans and reports;
+- **July 1:** the governing authority, its offices, departments, and agencies, each Independent Body, and every other public body that must plan publish their plans and progress reports in response, and the governing authority publishes its response to the guidance under §6 (*Stewardship Guidance and the Governing Authority's Response*);
+- **October 1:** every other system or institution of Class C or higher publishes its plan and progress report, in response to both the office's report and the public plans.
+
+<a id="732-proportional-by-class"></a>
+##### 7.3.2 Proportional by Class
+
+The planning burden rises with a body's effect on sentients, so it falls most on Class A and least on Class C:
+
+- **Class A:**
+    - **Plan:** a full plan covering all five horizons after each full Long-Term Outlook;
+    - **Every year:** an update that shows what changed and why, or confirms that nothing did, and a full progress report; and
+    - **Rating:** rated every year;
+- **Class B:**
+    - **Plan:** a full plan covering all five horizons after each full Long-Term Outlook;
+    - **Every year:** a progress report, with an update only where something material has changed; and
+    - **Rating:** rated every year;
+- **Class C:**
+    - **Plan:** a short-form plan in the published template after each full Long-Term Outlook, giving concrete steps for the first and second outlook horizons and a stated direction only where the body chooses;
+    - **Every second planning cycle:** a short progress report, with an update only where something material has changed; and
+    - **Rating:** rated on each plan and report it files;
+- **Public bodies:** the governing authority and each Independent Body follow the Class A tier. Any other public body follows the tier of its own class, or the Class B tier where it has none.
+
+<a id="733-starting-and-adjusting"></a>
+##### 7.3.3 Starting and Adjusting
+
+Initial onboarding, adopter date adjustments, and newcomer transitions follow fixed lead times:
+
+- **Phased start:** in the first full cycle after the office's first Long-Term Outlook, public bodies and Class A and Class B systems and institutions plan. Class C systems and institutions join from the second full cycle.
+- **Setting the dates:** the dates above are defaults. An adopter may move them, but must keep the order and at least one **planning-step interval**, which is three months, between steps.
+- **Newcomers and changes:** a body that becomes required to plan, by reaching Class C or otherwise, publishes its first plan on its next due date that falls after its **first-plan lead time**, which is six months. A body whose responsibilities change materially updates its plan on its next due date.
 
 <a id="74-review-and-limits"></a>
 
@@ -556,23 +596,36 @@ The fund has its own budget, protected from the reactions of those the office ad
 
 #### 9.2 Improvement Incentives
 
-The office may offer incentives for technological, ecological, and social improvement that answer priorities in the outlook or risks in the register:
+The office may offer incentives for technological, ecological, and social improvement that answer priorities in the outlook or risks in the register.
 
-- **What it pays for:**
-  - **Forms:** prizes for reaching a published performance target, commitments to pay for each unit of a proven improvement delivered, matching grants, and support for adopting improvements that already exist;
-  - **Examples:**
-      - technological: cleaner or more efficient production, and more resilient critical systems;
-      - ecological: restoration of damaged ecosystems, and a lower footprint under **Article I-B** (*Ecological Footprint and Transparency*);
-      - health: targeted treatments and preventions for specific diseases, such as a treatment that ends a disease, a vaccine, or a cheaper diagnostic, especially for diseases that markets neglect;
-      - social: better public health, wider access to the survival floor, stronger communities, and less exclusion;
-- **Prizes:**
-  - **Prize reserve:**
-      - a published share of the fund, by default at least one-tenth, is set aside for prizes;
-      - money committed to a prize stays in the reserve until the prize is won or its end date passes, even across cycles, so that large prizes for hard targets, such as ending a disease, are credible;
-      - a prize states its target, how a winner is verified, and its amount before it opens, and a winning treatment or prevention must be made available on fair terms to the sentients who need it;
-- **Rules:**
-  - **Outcomes, not favorites:** each incentive pays for a measured result and is open to any sentient, institution, or system that can deliver it, whatever method it uses;
-  - **End dates:** each incentive program states its target, its budget, and an end date no later than the end of its **incentive program term**, which is ten years from when it opens, and is evaluated in public before any renewal.
+<a id="921-what-it-pays-for"></a>
+##### 9.2.1 What It Pays For
+
+Incentives may take several forms across technological, ecological, health, and social domains:
+
+- **Forms:** prizes for reaching a published performance target, commitments to pay for each unit of a proven improvement delivered, matching grants, and support for adopting improvements that already exist;
+- **Examples:**
+    - technological: cleaner or more efficient production, and more resilient critical systems;
+    - ecological: restoration of damaged ecosystems, and a lower footprint under **Article I-B** (*Ecological Footprint and Transparency*);
+    - health: targeted treatments and preventions for specific diseases, such as a treatment that ends a disease, a vaccine, or a cheaper diagnostic, especially for diseases that markets neglect;
+    - social: better public health, wider access to the survival floor, stronger communities, and less exclusion;
+
+<a id="922-prizes"></a>
+##### 9.2.2 Prizes
+
+A dedicated prize reserve keeps multi-cycle targets credible and ensures winning health breakthroughs remain fairly available:
+
+- a published share of the fund, by default at least one-tenth, is set aside for prizes;
+- money committed to a prize stays in the reserve until the prize is won or its end date passes, even across cycles, so that large prizes for hard targets, such as ending a disease, are credible;
+- a prize states its target, how a winner is verified, and its amount before it opens, and a winning treatment or prevention must be made available on fair terms to the sentients who need it;
+
+<a id="923-rules"></a>
+##### 9.2.3 Rules
+
+Incentive programs remain method-neutral and time-bounded:
+
+- **Outcomes, not favorites:** each incentive pays for a measured result and is open to any sentient, institution, or system that can deliver it, whatever method it uses;
+- **End dates:** each incentive program states its target, its budget, and an end date no later than the end of its **incentive program term**, which is ten years from when it opens, and is evaluated in public before any renewal.
 
 <a id="93-public-education-and-advocacy-for-the-long-term"></a>
 
@@ -593,22 +646,40 @@ The office may help the public understand the long-term picture and argue for ac
 
 #### 9.4 Fair Awards and Accountability
 
-Every use of the fund is public, free of conflicts of interest, and judged by its results:
+Every use of the fund is public, free of conflicts of interest, and judged by its results.
 
-- **Who decides:**
-  - **A separate fund board:** the fund is run by a fund board within the office, with its own seats drawn by lot under the same rules as the office's decision seats. The board decides incentive programs and fund shares, and review panels decide research grants under §10 (*Basic Research*).
-  - **A firewall:** no member or staff member who reviews or rates plans under §7 (*Stewardship Plans and Progress Reports*) takes part in any fund decision, and no member or staff member of the fund board takes part in reviewing or rating plans. Neither side may see the other's pending decisions before they are published.
-- **Openness and conflicts:**
-  - Every program, award, recipient, and amount is published.
-  - No member, reviewer, or staff member takes part in a decision that concerns themselves or anyone with whom they have a financial, family, or professional tie.
-- **A cap:**
-  - **A cap per recipient:** so that the fund cannot become a channel for one favored recipient, no single recipient may receive more than a set share of the fund in any outlook cycle:
-      - **The cap:** the adopter publishes the share of the fund in advance. By default it is one-twentieth (5 percent) of the fund for the cycle;
-      - **Counted together:** awards to a recipient and to any body it controls, or that controls it, count toward the same cap;
-      - **Prizes:** a prize won in open competition is paid in full even if it takes the winner over the cap, because its terms were published before anyone competed.
-- **Reporting:**
-  - The office publishes a yearly fund report, with its Yearly Stewardship Report, showing what each program and grant cost and what it achieved.
-  - Each Long-Term Outlook includes an evaluation of how well the fund's spending has served the long-term priorities.
+<a id="941-who-decides"></a>
+##### 9.4.1 Who Decides
+
+Fund allocation is separated from plan review and rating by a dedicated board and strict firewall:
+
+- **A separate fund board:** the fund is run by a fund board within the office, with its own seats drawn by lot under the same rules as the office's decision seats. The board decides incentive programs and fund shares, and review panels decide research grants under §10 (*Basic Research*).
+- **A firewall:** no member or staff member who reviews or rates plans under §7 (*Stewardship Plans and Progress Reports*) takes part in any fund decision, and no member or staff member of the fund board takes part in reviewing or rating plans. Neither side may see the other's pending decisions before they are published.
+
+<a id="942-openness-and-conflicts"></a>
+##### 9.4.2 Openness and Conflicts
+
+All awards are published and recusal applies to any personal, family, financial, or professional tie:
+
+- Every program, award, recipient, and amount is published.
+- No member, reviewer, or staff member takes part in a decision that concerns themselves or anyone with whom they have a financial, family, or professional tie.
+
+<a id="943-cap-per-recipient"></a>
+##### 9.4.3 Cap per Recipient
+
+So that the fund cannot become a channel for one favored recipient, no single recipient may receive more than a set proportion of the fund in any outlook cycle:
+
+- **The cap:** the adopter publishes the share of the fund in advance. By default it is one-twentieth (5 percent) of the fund for the cycle;
+- **Counted together:** awards to a recipient and to any body it controls, or that controls it, count toward the same cap;
+- **Prizes:** a prize won in open competition is paid in full even if it takes the winner over the cap, because its terms were published before anyone competed.
+
+<a id="944-reporting"></a>
+##### 9.4.4 Reporting
+
+The office publishes yearly fund results and evaluates overall performance in each Long-Term Outlook:
+
+- The office publishes a yearly fund report, with its Yearly Stewardship Report, showing what each program and grant cost and what it achieved.
+- Each Long-Term Outlook includes an evaluation of how well the fund's spending has served the long-term priorities.
 
 <a id="95-limits"></a>
 
@@ -686,7 +757,12 @@ Results and data are published openly, except where publication would create a g
 
 #### 10.5 Review of Results
 
-When a grant ends, a review panel drawn by lot rates what the work achieved on a five-point scale of worth:
+When a grant ends, a review panel drawn by lot rates what the work achieved on a five-point scale of worth.
+
+<a id="1051-what-is-rated-and-the-scale"></a>
+##### 10.5.1 What Is Rated and the Scale
+
+Panels rate the real worth of the findings rather than narrow adherence to initial plans:
 
 - **What is rated:** how worthwhile the results are, not how exactly they match the goals stated in the proposal. A sound change of direction is not counted against the work, and a clear negative result that settles a question counts as real worth;
 - **The scale:**
@@ -697,12 +773,22 @@ When a grant ends, a review panel drawn by lot rates what the work achieved on a
   - **Falling short:**
     - **2, limited:** little new knowledge, or methods too weak to rely on;
     - **1, none:** the work was not done, or its results were not reported honestly;
-- **How it is reviewed:**
-  - **Kept light:** the review at the end of a grant is short, based on the researchers' own summary and published outputs;
-  - **A second look:** because the worth of basic research often shows only later, a random sample of grants, together with any grant whose researchers ask, is rated again at the end of the **research look-back period**, which is five years after it ends, and the later rating stands alongside the first;
-- **Fairness:**
-  - **Published and answerable:** every rating is published with its reasons, and the researchers may respond and ask for reconsideration;
-  - **Findings are free:** a rating never rewards or penalizes results for being welcome or unwelcome to any authority, faction, or consensus.
+
+<a id="1052-how-it-is-reviewed"></a>
+##### 10.5.2 How It Is Reviewed
+
+Initial end-of-grant reviews stay lightweight, paired with a later look-back sample:
+
+- **Kept light:** the review at the end of a grant is short, based on the researchers' own summary and published outputs;
+- **A second look:** because the worth of basic research often shows only later, a random sample of grants, together with any grant whose researchers ask, is rated again at the end of the **research look-back period**, which is five years after it ends, and the later rating stands alongside the first;
+
+<a id="1053-fairness"></a>
+##### 10.5.3 Fairness
+
+Every rating is open to response and protected from ideological or institutional bias:
+
+- **Published and answerable:** every rating is published with its reasons, and the researchers may respond and ask for reconsideration;
+- **Findings are free:** a rating never rewards or penalizes results for being welcome or unwelcome to any authority, faction, or consensus.
 
 <a id="106-how-ratings-shape-future-funding"></a>
 

@@ -13,7 +13,7 @@
 
 <br>
 
-Subcore 16-B is the constitutional owner of **tier-default stage targets and outer bounds**.
+Subcore 16-B is the constitutional owner of the **tier-default stage targets and outer bounds**, including the Emergency setting, the length of the prompt-review window, and the timing of matters with restricted evidence.
 
 ### 1. Purpose, Role, and Scope
 

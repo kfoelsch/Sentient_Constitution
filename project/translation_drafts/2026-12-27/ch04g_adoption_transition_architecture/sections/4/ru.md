@@ -1,0 +1,23 @@
+<!-- locale: ru -->
+<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- canonical-section-sha256: d94886052f3573bd2580649c846b335efc9eea9c11233e38ede7411749952766 -->
+<!-- source-title: 4. Push 1: Map the Legacy Landscape -->
+<!-- source-anchor: #4-push-1-map-the-legacy-landscape -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="4-push-1-map-the-legacy-landscape"></a>
+### 4. Направление 1: Составить карту унаследованной среды
+
+<details>
+<summary><strong><span style="color: #2563eb;">Прослеживаемость</span></strong></summary>
+
+- Первоисточник: [Статья XXXIII-C](core_04.060_rights_part_g.md#article-xxxiii-c-rights-floor-attainment-path-priorities-and-measurement) (*Путь достижения минимального уровня прав, приоритеты и измерение*) и [Статья XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Существующие воплощения, сохранение и исключение для несогласованных вознаграждений*).
+- Читать вместе с: [Реестр перехода при принятии](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).
+
+</details>
+
+<br>
+
+*Проще говоря: прежде чем исправлять или заменять прежние учреждения и системы, нужно ясно видеть, что существует, кто обладает реальной властью, где крупнейшие пробелы в минимальном уровне прав и где сообщество соприкасается с внешними юрисдикциями.*
+
+**Направление 1** (*Составить карту унаследованной среды*) создает общую исходную карту, опубликованную в [Реестр перехода при принятии](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record).

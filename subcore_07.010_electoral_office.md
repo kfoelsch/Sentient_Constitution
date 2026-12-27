@@ -414,27 +414,37 @@ A signal goes to the offices that can act on it, under [Subcore 2-A §6 Reading 
 <a id="112-security-incidents-that-could-compromise-the-vote"></a>
 #### 11.2 Security Incidents That Could Compromise the Vote
 
-The office also watches these incidents, per vote and per place, counting near misses beside incidents:
+The office also watches these incidents, per vote and per place, counting near misses beside incidents.
 
-- **Machines and ballots:**
-  - **Voting machines:** cryptographic hash checks that fail before polls open or after they close, network or wireless hardware found in a voting or counting machine, software that differs from the published and tested version, and broken tamper seals, under [§5.3 Checking the Result](#53-checking-the-result);
-  - **Custody:** gaps or breaks in the chain of custody of ballots, machines, and storage media, and numbers of ballots issued, cast, and counted that do not reconcile; and
-  - **Trail and tally:** differences between a machine count and its paper or other durable trail, and between the published ballot and tally data and the certified result.
-- **Roll, voters, and draws:**
-  - **The roll:** access to the roll outside an assigned task, changes to entries that rest on no fact about that sentient and no forum decision, and unexplained clusters of new entries, removals, or changes, under [§4 The Electorate Roll](#4-the-electorate-roll);
-  - **Double and false votes:** the same subject voting more than once, and votes cast in the name of a sentient who did not cast them;
-  - **Secrecy and free choice:** lapses in the secrecy of a vote, and reports of coercion, intimidation, or payment for votes, under [§5.1 Before and During the Vote](#51-before-and-during-the-vote); and
-  - **Draws:** a random source, seed, or pool for a public draw that was altered, predicted in advance, or not published, under [§8 Public Draws](#8-public-draws).
+<a id="1121-machines-ballots-and-custody"></a>
+##### 11.2.1 Machines, Ballots, and Custody
 
-**Every incident reviewed:** a compromised vote is a realistic catastrophic outcome under *Rare and catastrophic events* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires). So, whatever the monitoring class of the process:
+The office monitors voting hardware, custody chains, and count reconciliation:
+
+- **Voting machines:** cryptographic hash checks that fail before polls open or after they close, network or wireless hardware found in a voting or counting machine, software that differs from the published and tested version, and broken tamper seals, under [§5.3 Checking the Result](#53-checking-the-result);
+- **Custody:** gaps or breaks in the chain of custody of ballots, machines, and storage media, and numbers of ballots issued, cast, and counted that do not reconcile; and
+- **Trail and tally:** differences between a machine count and its paper or other durable trail, and between the published ballot and tally data and the certified result.
+
+<a id="1122-roll-voters-and-draws"></a>
+##### 11.2.2 Roll, Voters, and Draws
+
+The office also monitors electorate-roll integrity, voter protections, and public draws:
+
+- **The roll:** access to the roll outside an assigned task, changes to entries that rest on no fact about that sentient and no forum decision, and unexplained clusters of new entries, removals, or changes, under [§4 The Electorate Roll](#4-the-electorate-roll);
+- **Double and false votes:** the same subject voting more than once, and votes cast in the name of a sentient who did not cast them;
+- **Secrecy and free choice:** lapses in the secrecy of a vote, and reports of coercion, intimidation, or payment for votes, under [§5.1 Before and During the Vote](#51-before-and-during-the-vote); and
+- **Draws:** a random source, seed, or pool for a public draw that was altered, predicted in advance, or not published, under [§8 Public Draws](#8-public-draws).
+
+<a id="1123-incident-review-security-details-and-reporting"></a>
+##### 11.2.3 Incident Review, Security Details, and Reporting
+
+A compromised vote is a realistic catastrophic outcome under *Rare and catastrophic events* in [Subcore 2-A §5 What Each Class Requires](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires). So, whatever the monitoring class of the process:
 
 - **On its own:** the office reviews every incident and every serious near miss on its own, without waiting for a statistical signal;
 - **At least Class B methods:** it applies at least the Class B duties of that section to these measures; and
 - **No delay:** a review never delays or replaces the audit under §5.3 (*Checking the Result*) or a challenge under §9 (*Records, Audit, and Challenge*). An incident or signal does not by itself show that a result is wrong: that is decided under §9 (*Records, Audit, and Challenge*).
 
-**Security details:** details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published.
-
-**Reported with its accuracy report:** these results are published with the report under §9 (*Records, Audit, and Challenge*).
+Details that would help someone use a weakness found in a review wait only as *Security weaknesses* in [Chapter Two §5.1 Science-Informed Inquiry and Decision Support](core_02.000_values_principles.md#51-science-informed-inquiry-and-decision-support) allows, and are then published. These results are published with the report under §9 (*Records, Audit, and Challenge*).
 
 ---
 

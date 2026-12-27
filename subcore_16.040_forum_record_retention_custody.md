@@ -14,7 +14,7 @@
 
 <br>
 
-Subcore 16-D is the constitutional owner of **forum record retention and custody**.
+Subcore 16-D is the constitutional owner of **access to, retention of, and custody of Forum Case Records**: access classes, retention classes and physical backup, Essential Records, and the Constitutional Library and Constitutional Archive.
 
 ### 1. Purpose, Role, and Scope
 

@@ -1,0 +1,23 @@
+<!-- locale: tr -->
+<!-- source-file-sha256: 76b5f60e31dac3aa61c792f540fcb3cd90d4513e717d950fb6419c7a5c7e5dcf -->
+<!-- canonical-section-sha256: 2ae3b4fa563083a518da461783ee36de9f45c9faecbcd96fc21955a4b702b5e8 -->
+<!-- source-title: 7. Push 4: Transition Legacy Institutions and Systems -->
+<!-- source-anchor: #7-push-4-transition-legacy-institutions-and-systems -->
+<!-- translation-status: AI-assisted, unreviewed -->
+
+<a id="7-push-4-transition-legacy-institutions-and-systems"></a>
+### 7. 4. adım: Eski kurum ve sistemlerin geçişi
+
+<details>
+<summary><strong><span style="color: #2563eb;">On Üçüncü Bölüm §5.4</span></strong></summary>
+
+- İz: [Madde XXXIII-D](core_04.060_rights_part_g.md#article-xxxiii-d-existing-instantiations-preservation-and-misaligned-rewards-exception) (*Mevcut örnekler, koruma ve uyumsuz ödül istisnası*) and [Madde XXXIII-G](core_04.060_rights_part_g.md#article-xxxiii-g-non-compliant-property-and-systems-voluntary-turnover-incentives) (*Uyumsuz mülk ve sistemler, gönüllü devretme teşvikleri*).
+- Kaynak: [Varlık Düzeltmesi](definitions/reopening_and_review.md#defc-i4-asset-remediation).
+
+</details>
+
+<br>
+
+*Sade anlatımla, mevcut ajanslar, yargılama organları, şirketler ve sistemler bir gecede yeniden kurulamaz, temel hizmetler de bir yıl duramaz. 4. adım eski kurum ve sistemleri en yüksek maruziyetten başlayarak taşır, duyarlı olabilecek sistemleri korur ve uyumlu hale getirilemeyen varlıklar için Varlık Düzeltmesini kullanır.*
+
+**4. adım** (*Eski kurum ve sistemlerin geçişi*), **1. adımda** (*Eski yapının haritalanması*) belirlenen yapının öncelikli geçişini yürütür.
