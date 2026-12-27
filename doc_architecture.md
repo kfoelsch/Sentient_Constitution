@@ -1754,11 +1754,9 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2296–2511:** Archived 2026-12-25 in [archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md](archive/DOC_ARCHITECTURE_MOVES_2296-2511_ARCHIVED_2026-12-25.md) (base commit `38bc5a907`). Entries retain their original wording.
 
-**Historical moves 2481–2632:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2632_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2632_ARCHIVED_2026-12-26.md) (base commit `ef5e93f75`). Entries retain their original wording.
+**Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
 **Historical moves 2626–2631:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2631_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2631_ARCHIVED_2026-12-27.md) (base commit `a96a7f66`). Entries retain their original wording.
-
-**Two thousand six hundred and thirty-third move (Draft Chapter Twenty governance, custodian, asked in session, 2026-12-26).** Drafted all 33 headings of the current English core in 19 languages. Recorded source and draft hashes in the translation tracker. The drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and thirty-fourth move (Draft Subcore 20-A governance disclosure, custodian, asked in session, 2026-12-26).** Drafted all six headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1860,5 +1858,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand six hundred and eighty-first move (Subcore 4-G section 3 chart redrawn to house style, custodian, asked in session, 2026-12-26, layout only).** The five-push chart no longer has crossing links (VIS-CHART-CROSSING-06). The off-ramp now returns through connector circle A, and links already implied by a longer path (Day 1 to Push 3, Push 1 and Push 2 to Push 4, and Push 3 to readiness) are left out. Boxes start with their section numbers, use the shared palette and standard symbols, separate title from content, and share one center axis. The container was removed because links ran through its title; a sentence before the chart says that the pushes run in parallel. No change of meaning. Committed.
 
 **Two thousand six hundred and eighty-second move (Continue Subcore 18-A and 18-B administrative drafts, custodian, asked in session, 2026-12-27).** Added partial financial-administration drafts for Subcore 18-A §4 and Subcore 18-B §§3.2 and 3.3, plus the Subcore 18-B introduction, in all 19 languages. Updated coverage and progress records. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand six hundred and eighty-third move (Continue Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of Subcore 18-A §3.1.1 and Subcore 18-B §1 in all 19 languages. Updated coverage and progress records. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

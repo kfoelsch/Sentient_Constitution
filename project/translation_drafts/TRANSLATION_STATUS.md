@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 19 · Partial 40 · Recheck 0 · No tracked draft 74
-- Current complete draft units: 17860/52478 (34.0%; heading × language); partial 76, stale 2109, invalid 0, missing 32433, other/duplicate 0
+- Current complete draft units: 17860/52478 (34.0%; heading × language); partial 114, stale 2109, invalid 0, missing 32395, other/duplicate 0
 - Files with source or draft reconciliation flags: 37
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 940 | 4 | 111 | 1707 | 0 |
-| Bengali (bn) | 940 | 4 | 111 | 1707 | 0 |
-| Spanish (es) | 940 | 4 | 111 | 1707 | 0 |
-| Persian (fa) | 940 | 4 | 111 | 1707 | 0 |
-| French (fr) | 940 | 4 | 111 | 1707 | 0 |
-| Hindi (hi) | 940 | 4 | 111 | 1707 | 0 |
-| Indonesian (id) | 940 | 4 | 111 | 1707 | 0 |
-| Japanese (ja) | 940 | 4 | 111 | 1707 | 0 |
-| Korean (ko) | 940 | 4 | 111 | 1707 | 0 |
-| Marathi (mr) | 940 | 4 | 111 | 1707 | 0 |
-| Portuguese (pt) | 940 | 4 | 111 | 1707 | 0 |
-| Russian (ru) | 940 | 4 | 111 | 1707 | 0 |
-| Tamil (ta) | 940 | 4 | 111 | 1707 | 0 |
-| Telugu (te) | 940 | 4 | 111 | 1707 | 0 |
-| Thai (th) | 940 | 4 | 111 | 1707 | 0 |
-| Turkish (tr) | 940 | 4 | 111 | 1707 | 0 |
-| Urdu (ur) | 940 | 4 | 111 | 1707 | 0 |
-| Vietnamese (vi) | 940 | 4 | 111 | 1707 | 0 |
-| Chinese (zh) | 940 | 4 | 111 | 1707 | 0 |
+| Arabic (ar) | 940 | 6 | 111 | 1705 | 0 |
+| Bengali (bn) | 940 | 6 | 111 | 1705 | 0 |
+| Spanish (es) | 940 | 6 | 111 | 1705 | 0 |
+| Persian (fa) | 940 | 6 | 111 | 1705 | 0 |
+| French (fr) | 940 | 6 | 111 | 1705 | 0 |
+| Hindi (hi) | 940 | 6 | 111 | 1705 | 0 |
+| Indonesian (id) | 940 | 6 | 111 | 1705 | 0 |
+| Japanese (ja) | 940 | 6 | 111 | 1705 | 0 |
+| Korean (ko) | 940 | 6 | 111 | 1705 | 0 |
+| Marathi (mr) | 940 | 6 | 111 | 1705 | 0 |
+| Portuguese (pt) | 940 | 6 | 111 | 1705 | 0 |
+| Russian (ru) | 940 | 6 | 111 | 1705 | 0 |
+| Tamil (ta) | 940 | 6 | 111 | 1705 | 0 |
+| Telugu (te) | 940 | 6 | 111 | 1705 | 0 |
+| Thai (th) | 940 | 6 | 111 | 1705 | 0 |
+| Turkish (tr) | 940 | 6 | 111 | 1705 | 0 |
+| Urdu (ur) | 940 | 6 | 111 | 1705 | 0 |
+| Vietnamese (vi) | 940 | 6 | 111 | 1705 | 0 |
+| Chinese (zh) | 940 | 6 | 111 | 1705 | 0 |
 
 ## Published translations and review
 
