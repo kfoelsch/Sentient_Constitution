@@ -540,12 +540,19 @@ Institutions may add measures. They may not drop a family.
 
 These rules govern how the ledger measures.
 
-- **Measure what is exercised, not what is on paper:** Policies adopted, training delivered, and forms published are inputs, not attainment.
-- **Fixed denominators:** Population definitions and denominators are set in the starting measure. Changing one requires a versioned change, a parallel run of old and new measures for at least one reporting cycle, publication of both, and retention of the original.
-- **Starting-measure timing:** the plan states, for each domain, the date by which its starting measure is published, no later than the first gate that depends on that domain. A domain whose starting measure is late has status **unmeasured**.
-- **Unmeasured means unattained:** A domain still unmeasured one reporting cycle after its stated measurement date has status **failed**.
-- **Tolerance stated in advance:** The plan states the tolerance band that makes a domain **at risk** and the point at which it becomes **failed**, before results are known.
-- **Privacy:** Publish aggregates with small-cell suppression. Records of individual gap-affected sentients follow data-minimization limits.
+- **What is measured:**
+  - **Measure what is exercised, not what is on paper:** Policies adopted, training delivered, and forms published are inputs, not attainment.
+  - **Fixed denominators:** Population definitions and denominators are set in the starting measure. Changing one requires:
+    - a versioned change;
+    - a parallel run of old and new measures for at least one reporting cycle;
+    - publication of both; and
+    - retention of the original.
+- **When it is measured:**
+  - **Starting-measure timing:** the plan states, for each domain, the date by which its starting measure is published, no later than the first gate that depends on that domain. A domain whose starting measure is late has status **unmeasured**.
+  - **Unmeasured means unattained:** A domain still unmeasured one reporting cycle after its stated measurement date has status **failed**.
+- **How results are judged and published:**
+  - **Tolerance stated in advance:** The plan states the tolerance band that makes a domain **at risk** and the point at which it becomes **failed**, before results are known.
+  - **Privacy:** Publish aggregates with small-cell suppression. Records of individual gap-affected sentients follow data-minimization limits.
 
 <a id="113-enforcement-readiness-declarations"></a>
 #### 11.3 Enforcement-Readiness Declarations

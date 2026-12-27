@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2660
+# Archived doc_architecture move history: moves 2626–2661
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -67,3 +67,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and fifty-ninth move (Separate the Constitutional Constraint tests, custodian, 2026-12-26).** Commit 045b62803 keeps the tests for kinds 4 and 5 separate from kind 2 in [Def.I1.2 Constitutional Constraint](../definitions/corpus_and_authority.md#defi12-constitutional-constraint). This entry records the second change that shared move number 2658.
 
 **Two thousand six hundred and sixtieth move (Close the Chapter Fifteen gap, custodian, asked in session, 2026-12-26).** Renumbered Chapters Sixteen through Twenty-Four as Fifteen through Twenty-Three, carrying their subcores and implementation homes with them. Updated filenames, citations, anchors, registries, audit fixtures, and generated indexes. The chapter subjects, section numbers, and operative rules remain unchanged. Committed.
+
+**Two thousand six hundred and sixty-first move (Move the restriction and disclosure limits into the principles kind, custodian, asked in session, 2026-12-26, changes meaning).** Revises moves 2658 and 2659. In [Def.I1.2 Constitutional Constraint](../definitions/corpus_and_authority.md#defi12-constitutional-constraint), kinds 4 (restriction and limitation) and 5 (epistemic and disclosure) were ranked below Rights Floors, but necessity, proportionality, and the knowledge and disclosure limits are Chapter Two principles. Both are now listed inside kind 2 (*Other principle constraints*), above Rights Floors, so there are five kinds: Safety and Truth; the other principles; Rights Floors; evaluation; and operational and implementation. The two limits on kind 2 now cover them as well: they override an article only where a real conflict remains after integrated reading, and they may not shrink a Rights Floor beyond what Chapter Two expressly allows or cross the absolute floors in §12.1.4. Truth is no longer repeated under the disclosure limits, because it is kind 1. Committed.
