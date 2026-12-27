@@ -28,9 +28,9 @@ Subcore 12-B protective containment and stasis is fully drafted in [Subcore 12-B
 
 Subcore 12-C consequence orders and dissolution is fully drafted in [Subcore 12-C consequence orders and dissolution](2026-12-25/ch12c_consequence_orders_dissolution/README.md).
 
-Subcore 18-A special enforcement is partially drafted in [Subcore 18-A special enforcement](2026-12-26/ch18a_special_enforcement/README.md). The introduction and §§1, 2, 3.1, 3.1.5, 3.1.6, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages. Sections 3.1.1 and 4 have partial drafts.
+Subcore 18-A special enforcement is partially drafted in [Subcore 18-A special enforcement](2026-12-26/ch18a_special_enforcement/README.md). The introduction and §§1, 2, 3.1, 3.1.5, 3.1.6, 3.4, 5.1, and 6 have unreviewed drafts in all 19 languages. Sections 3.1.1 and 4 have partial drafts. §3 includes a partial draft of the shared floors statement.
 
-Subcore 18-B special enforcement procedure is partially drafted in [Subcore 18-B special enforcement procedure](2026-12-26/ch18b_special_enforcement_procedure/README.md). The introduction and §§3.1 and 3.4 have unreviewed drafts in all 19 languages. Sections 1, 3.2, and 3.3 have partial drafts.
+Subcore 18-B special enforcement procedure is partially drafted in [Subcore 18-B special enforcement procedure](2026-12-26/ch18b_special_enforcement_procedure/README.md). The introduction and §§3.1 and 3.4 have unreviewed drafts in all 19 languages. Sections 1, 3.2, and 3.3 have partial drafts. §3 includes a partial draft of the financial remediation scope.
 
 Subcore 18-C domestic violence and coercive control is partially drafted in [Subcore 18-C domestic violence and coercive control](2026-12-27/ch18c_domestic_violence_coercive_control/README.md). The introduction is drafted and §§1 and 2 have partial drafts in all 19 languages.
 

@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2658:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2658_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2658_ARCHIVED_2026-12-27.md) (base commit `3038b3a4`). Entries retain their original wording.
-
-**Two thousand six hundred and fifty-ninth move (Separate the Constitutional Constraint tests, custodian, 2026-12-26).** Commit 045b62803 keeps the tests for kinds 4 and 5 separate from kind 2 in [Def.I1.2 Constitutional Constraint](definitions/corpus_and_authority.md#defi12-constitutional-constraint). This entry records the second change that shared move number 2658.
+**Historical moves 2626–2659:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2659_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2659_ARCHIVED_2026-12-27.md) (base commit `57be3060d`). Entries retain their original wording.
 
 **Two thousand six hundred and sixtieth move (Close the Chapter Fifteen gap, custodian, asked in session, 2026-12-26).** Renumbered Chapters Sixteen through Twenty-Four as Fifteen through Twenty-Three, carrying their subcores and implementation homes with them. Updated filenames, citations, anchors, registries, audit fixtures, and generated indexes. The chapter subjects, section numbers, and operative rules remain unchanged. Committed.
 
@@ -1873,5 +1871,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand seven hundred and seventh move (Tier 3 section_split: clear all remaining Core 18 sections and 5 Chapter Seven sections, 175 → 168, custodian, asked in session, 2026-12-27, layout only).** Split `core_18.000_enforcement.md` §§6 and 8 (clearing 100% of Chapter Eighteen from `SECTION-SPLIT-01`), `subcore_07.030_public_stewardship_office.md` §13, `subcore_07.080_public_tax_office.md` §4, and `subcore_07.090_public_disclosure_office.md` §§5, 6, and 8 into numbered `####` subsections using their existing topic headings. Shrank `tools/architecture/baselines/section_split.json` from 175 to 168 and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Two thousand seven hundred and eighth move (Subcore 4-G sections 9 and 10 split into numbered subsections, custodian, asked in session, 2026-12-27, layout only).** Section 9 now holds 9.1 to 9.3 and section 10 holds 10.1 to 10.3, one for each former list item, and the longer items are now lists. Section headings and anchors are unchanged. No duty changed. Committed.
+
+**Two thousand seven hundred and ninth move (Add Subcore 18-A and 18-B administrative excerpts, custodian, asked in session, 2026-12-27).** Added partial drafts of the 18-A §3 shared floors statement and 18-B §3 financial remediation scope in all 19 languages. Updated coverage and draft hashes. Drafts remain unreviewed and unpublished. Committed.
 
 **Next file:** [README.md](README.md)

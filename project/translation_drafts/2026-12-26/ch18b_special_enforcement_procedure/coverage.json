@@ -645,6 +645,109 @@
           "draft_sha256": "77a0bc94f8e40fceafa07ba2120b93bf2d2dc75e3d0812ea26c2fff5fb44665d"
         }
       }
+    },
+    "3": {
+      "source_title": "3. Money, Assets, and Seizure",
+      "source_anchor": "3-money-assets-and-seizure",
+      "source_section_sha256": "479a5f3516583021d350c67d9b987f95f637acc169c4855b4e9ee952572c69f1",
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/ar.md",
+          "draft_sha256": "c55350320f22d90c2fad95b6a40a94f21266239ab5362a844d2300b9088c66e9"
+        },
+        "bn": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/bn.md",
+          "draft_sha256": "ed15139f2aecf183ff975bcb2860f380b2cddb66d37c56589fd6df37699ddce9"
+        },
+        "es": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/es.md",
+          "draft_sha256": "ba19411588229b9c5e5e643c94b782840ed885b98737b59c127225dc6cf31587"
+        },
+        "fa": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/fa.md",
+          "draft_sha256": "d0a71ab18075cccacf8e1924dac4a685aa5f46c38f1d419fd95a0f96ac89f71d"
+        },
+        "fr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/fr.md",
+          "draft_sha256": "d63ce51214598f0778e26e84e41a066a2eac8307c072c2aa59880422cc9d38de"
+        },
+        "hi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/hi.md",
+          "draft_sha256": "fe2c618eed9c6716a8be4dc9ed9406e32ffb17f5ca159022873574aa8955460a"
+        },
+        "id": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/id.md",
+          "draft_sha256": "7ef1410b6211964732517c7812e68abcce290587db47f6fe37320c948621d53f"
+        },
+        "ja": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/ja.md",
+          "draft_sha256": "e7feaec2c35d4fabab61934af24d6a8fe204d0c99672cf231913cc5e2c05c111"
+        },
+        "ko": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/ko.md",
+          "draft_sha256": "763e5bdc945c153d3150a80bf097bd390009514c821080d4f0297aa7083822c2"
+        },
+        "mr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/mr.md",
+          "draft_sha256": "fe1fa2f7969ae4562aa07b4319ec9b4298ec3fcbd48cf39b88d913e14e1eb719"
+        },
+        "pt": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/pt.md",
+          "draft_sha256": "32b06853dc203c937ed509b9cc10c98055164cf7fd8cedf8419552d4175867b3"
+        },
+        "ru": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/ru.md",
+          "draft_sha256": "377ae89ee1b1ff57168068b1ec85ee51362da45d3d79d52b29bd9a92ba32ef2e"
+        },
+        "ta": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/ta.md",
+          "draft_sha256": "2185975719f174aee61b2980558ee67170ac0f0058bb2a082f11ab6eb35719ff"
+        },
+        "te": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/te.md",
+          "draft_sha256": "717f68ec3402a015ef2a48771ad4463821459570c05405dc6c3a0b738366d554"
+        },
+        "th": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/th.md",
+          "draft_sha256": "7e98fffd86be3432ef352daaae242b236cde1f04c9d51e6a893c53a432e81b97"
+        },
+        "tr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/tr.md",
+          "draft_sha256": "43522e24845becb9ef1294072a25d7f97f6f74bf8b0e5a419e4e16c0d38cd342"
+        },
+        "ur": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/ur.md",
+          "draft_sha256": "320e8a510e03d5ae9c62d60e869f54169c54c2430e06852f93dba960f159c263"
+        },
+        "vi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/vi.md",
+          "draft_sha256": "4df91bd9959fea8c2e0412f8bebb3258da714f0501260d732cfae751ab599af0"
+        },
+        "zh": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/3/zh.md",
+          "draft_sha256": "f267c0fe5939d9cbdd3c5088c13e82b0fedab1774d839cc35ec5690f2d8b25ce"
+        }
+      }
     }
   }
 }

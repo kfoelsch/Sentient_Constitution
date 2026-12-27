@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 0 · Partial 57 · Recheck 5 · No tracked draft 71
-- Current complete draft units: 9367/55803 (16.8%; heading × language); partial 247, stale 10678, invalid 0, missing 35511, other/duplicate 0
+- Current complete draft units: 9348/56240 (16.6%; heading × language); partial 285, stale 10697, invalid 0, missing 35910, other/duplicate 0
 - Files with source or draft reconciliation flags: 57
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,10 +24,10 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 0 | 0 | 8 | 0/3154 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1330 | 0 |
-| 04 · Chapter Four: Foundational Rights | 14 | 0 | 5 | 2 | 7 | 190/7676 | 7 |
+| 04 · Chapter Four: Foundational Rights | 14 | 0 | 5 | 2 | 7 | 190/7790 | 7 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 912/1235 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 1 | 0 | 1 | 228/1330 | 1 |
-| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 456/17974 | 1 |
+| 07 · Chapter Seven: Independent Bodies | 39 | 0 | 1 | 0 | 38 | 456/18202 | 1 |
 | 08 · Chapter Eight: System Alignment Certification | 8 | 0 | 0 | 1 | 7 | 0/4123 | 1 |
 | 09 · Chapter Nine: Institutional Alignment Certification | 7 | 0 | 5 | 0 | 2 | 456/1862 | 5 |
 | 10 · Chapter Ten: Standing Assessment | 7 | 0 | 7 | 0 | 0 | 1121/2755 | 7 |
@@ -38,7 +38,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 779/1615 | 5 |
 | 17 · Chapter Seventeen: Assemblies | 2 | 0 | 2 | 0 | 0 | 741/1064 | 2 |
-| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 399/2869 | 1 |
+| 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 1007/1786 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 95/323 | 2 |
 | 21 · Chapter Twenty-One: Amendment, Ratification, And Procedural Validity | 1 | 0 | 1 | 0 | 0 | 399/684 | 1 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 493 | 13 | 562 | 1869 | 0 |
-| Bengali (bn) | 493 | 13 | 562 | 1869 | 0 |
-| Spanish (es) | 493 | 13 | 562 | 1869 | 0 |
-| Persian (fa) | 493 | 13 | 562 | 1869 | 0 |
-| French (fr) | 493 | 13 | 562 | 1869 | 0 |
-| Hindi (hi) | 493 | 13 | 562 | 1869 | 0 |
-| Indonesian (id) | 493 | 13 | 562 | 1869 | 0 |
-| Japanese (ja) | 493 | 13 | 562 | 1869 | 0 |
-| Korean (ko) | 493 | 13 | 562 | 1869 | 0 |
-| Marathi (mr) | 493 | 13 | 562 | 1869 | 0 |
-| Portuguese (pt) | 493 | 13 | 562 | 1869 | 0 |
-| Russian (ru) | 493 | 13 | 562 | 1869 | 0 |
-| Tamil (ta) | 493 | 13 | 562 | 1869 | 0 |
-| Telugu (te) | 493 | 13 | 562 | 1869 | 0 |
-| Thai (th) | 493 | 13 | 562 | 1869 | 0 |
-| Turkish (tr) | 493 | 13 | 562 | 1869 | 0 |
-| Urdu (ur) | 493 | 13 | 562 | 1869 | 0 |
-| Vietnamese (vi) | 493 | 13 | 562 | 1869 | 0 |
-| Chinese (zh) | 493 | 13 | 562 | 1869 | 0 |
+| Arabic (ar) | 492 | 15 | 563 | 1890 | 0 |
+| Bengali (bn) | 492 | 15 | 563 | 1890 | 0 |
+| Spanish (es) | 492 | 15 | 563 | 1890 | 0 |
+| Persian (fa) | 492 | 15 | 563 | 1890 | 0 |
+| French (fr) | 492 | 15 | 563 | 1890 | 0 |
+| Hindi (hi) | 492 | 15 | 563 | 1890 | 0 |
+| Indonesian (id) | 492 | 15 | 563 | 1890 | 0 |
+| Japanese (ja) | 492 | 15 | 563 | 1890 | 0 |
+| Korean (ko) | 492 | 15 | 563 | 1890 | 0 |
+| Marathi (mr) | 492 | 15 | 563 | 1890 | 0 |
+| Portuguese (pt) | 492 | 15 | 563 | 1890 | 0 |
+| Russian (ru) | 492 | 15 | 563 | 1890 | 0 |
+| Tamil (ta) | 492 | 15 | 563 | 1890 | 0 |
+| Telugu (te) | 492 | 15 | 563 | 1890 | 0 |
+| Thai (th) | 492 | 15 | 563 | 1890 | 0 |
+| Turkish (tr) | 492 | 15 | 563 | 1890 | 0 |
+| Urdu (ur) | 492 | 15 | 563 | 1890 | 0 |
+| Vietnamese (vi) | 492 | 15 | 563 | 1890 | 0 |
+| Chinese (zh) | 492 | 15 | 563 | 1890 | 0 |
 
 ## Published translations and review
 
@@ -140,7 +140,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | untracked | 0/285 | — |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | untracked | 0/456 | — |
 | [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
-| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/741 | — |
+| [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | untracked | 0/855 | — |
 
 </details>
 
@@ -168,13 +168,13 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [CHAPTER SEVEN: INDEPENDENT BODIES](../../core_07.000_independent_bodies.md) | partial · pin changed · 1 unmatched headings | 456/950 | [coverage](2026-12-25/ch07_independent_bodies/coverage.json) |
 | [SUBCORE 7-A: ELECTORAL OFFICE](../../subcore_07.010_electoral_office.md) | untracked | 0/437 | — |
 | [SUBCORE 7-B: PUBLIC POLICY OFFICE — PREDICTING WHAT A POLICY WILL DO](../../subcore_07.020_public_policy_office.md) | untracked | 0/874 | — |
-| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/988 | — |
+| [SUBCORE 7-C: PUBLIC STEWARDSHIP OFFICE — LOOKING AHEAD FOR THOSE NOT YET HERE](../../subcore_07.030_public_stewardship_office.md) | untracked | 0/1026 | — |
 | [SUBCORE 7-D: PUBLIC INFORMATION OFFICE](../../subcore_07.040_public_information_office.md) | untracked | 0/380 | — |
 | [SUBCORE 7-E: PUBLIC RISK OFFICE](../../subcore_07.050_public_risk_office.md) | untracked | 0/627 | — |
 | [SUBCORE 7-F: PUBLIC SAFETY OFFICE](../../subcore_07.060_public_safety_office.md) | untracked | 0/836 | — |
 | [SUBCORE 7-G: PUBLIC AUDIT OFFICE](../../subcore_07.070_public_audit_office.md) | untracked | 0/342 | — |
-| [SUBCORE 7-H: PUBLIC TAX OFFICE](../../subcore_07.080_public_tax_office.md) | untracked | 0/437 | — |
-| [SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE](../../subcore_07.090_public_disclosure_office.md) | untracked | 0/342 | — |
+| [SUBCORE 7-H: PUBLIC TAX OFFICE](../../subcore_07.080_public_tax_office.md) | untracked | 0/475 | — |
+| [SUBCORE 7-I: PUBLIC DISCLOSURE OFFICE](../../subcore_07.090_public_disclosure_office.md) | untracked | 0/494 | — |
 | [SUBCORE 7-J: PUBLIC RESEARCH EVALUATION OFFICE](../../subcore_07.100_public_research_evaluation_office.md) | untracked | 0/399 | — |
 | [SUBCORE 7-K: PUBLIC CREATION AND INVENTION OFFICE](../../subcore_07.110_public_creation_and_invention_office.md) | untracked | 0/342 | — |
 | [SUBCORE 7-L: PUBLIC REMEDY AND RESTORATION OFFICE](../../subcore_07.120_public_remedy_and_restoration_office.md) | untracked | 0/418 | — |
@@ -323,7 +323,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 
 | Source | Status | Current units | Evidence |
 | --- | --- | ---: | --- |
-| [CHAPTER EIGHTEEN: ENFORCEMENT](../../core_18.000_enforcement.md) | partial · pin changed | 114/323 | [coverage](2026-12-26/ch18_enforcement/coverage.json) |
+| [CHAPTER EIGHTEEN: ENFORCEMENT](../../core_18.000_enforcement.md) | partial · pin changed | 95/418 | [coverage](2026-12-26/ch18_enforcement/coverage.json) |
 | [SUBCORE 18-A: SPECIAL ENFORCEMENT](../../subcore_18.010_special_enforcement.md) | partial | 171/437 | [coverage](2026-12-26/ch18a_special_enforcement/coverage.json) |
 | [SUBCORE 18-B: SPECIAL ENFORCEMENT PROCEDURE](../../subcore_18.020_special_enforcement_procedure.md) | partial | 57/399 | [coverage](2026-12-26/ch18b_special_enforcement_procedure/coverage.json) |
 | [SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL](../../subcore_18.030_domestic_violence_and_coercive_control.md) | partial | 19/342 | [coverage](2026-12-27/ch18c_domestic_violence_coercive_control/coverage.json) |
