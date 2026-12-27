@@ -4,8 +4,8 @@ Generated from current English sources and recorded draft coverage. Refresh with
 
 ## At a glance
 
-- Source files: 136 · Complete 0 · Partial 78 · Recheck 5 · No tracked draft 53
-- Current complete draft units: 14022/65113 (21.5%; heading × language); partial 304, stale 11134, invalid 0, missing 39653, other/duplicate 0
+- Source files: 136 · Complete 0 · Partial 79 · Recheck 5 · No tracked draft 52
+- Current complete draft units: 14307/65208 (21.9%; heading × language); partial 304, stale 11134, invalid 0, missing 39463, other/duplicate 0
 - Files with source or draft reconciliation flags: 61
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -24,7 +24,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 01 · Chapter One: Constitutional Map | 1 | 0 | 0 | 0 | 1 | 0/399 | 0 |
 | 02 · Chapter 02, Part A: Purpose And The Flourishing Aim | 8 | 0 | 2 | 0 | 6 | 114/4674 | 0 |
 | 03 · Chapter Three: Foundational Definitions | 4 | 0 | 0 | 0 | 4 | 0/1520 | 0 |
-| 04 · Chapter Four: Foundational Rights | 15 | 0 | 10 | 2 | 3 | 1482/8892 | 8 |
+| 04 · Chapter Four: Foundational Rights | 15 | 0 | 11 | 2 | 2 | 1767/8892 | 8 |
 | 05 · Chapter Five: System And Institutional Charters | 1 | 0 | 1 | 0 | 0 | 874/1292 | 1 |
 | 06 · Chapter Six: Functional Independence And Separation Of Duties | 2 | 0 | 2 | 0 | 0 | 323/1444 | 1 |
 | 07 · Chapter Seven: Independent Bodies | 40 | 0 | 13 | 0 | 27 | 3363/20178 | 3 |
@@ -37,7 +37,7 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 | 14 · Chapter Fourteen: Anti-Constitutional Misconduct Designation | 2 | 0 | 2 | 0 | 0 | 570/1311 | 2 |
 | 15 · Chapter Fifteen: Standards, Routing, And Forum Cases | 3 | 0 | 3 | 0 | 0 | 475/1007 | 3 |
 | 16 · Chapter Sixteen: Forum Families, Escalation, Timely Resolution, And Support | 5 | 0 | 5 | 0 | 0 | 760/1672 | 5 |
-| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 684/1672 | 2 |
+| 17 · Chapter Seventeen: Assemblies | 3 | 0 | 2 | 0 | 1 | 684/1767 | 2 |
 | 18 · Chapter Eighteen: Enforcement | 8 | 0 | 6 | 0 | 2 | 380/2964 | 1 |
 | 19 · Chapter Nineteen: Constitutional Contract, Legitimacy, Authorization, And Stewardship | 8 | 0 | 8 | 0 | 0 | 988/1919 | 8 |
 | 20 · Chapter Twenty: Non-Regression And Substantive Amendment Validity | 2 | 0 | 2 | 0 | 0 | 95/323 | 2 |
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 738 | 16 | 586 | 2087 | 0 |
-| Bengali (bn) | 738 | 16 | 586 | 2087 | 0 |
-| Spanish (es) | 738 | 16 | 586 | 2087 | 0 |
-| Persian (fa) | 738 | 16 | 586 | 2087 | 0 |
-| French (fr) | 738 | 16 | 586 | 2087 | 0 |
-| Hindi (hi) | 738 | 16 | 586 | 2087 | 0 |
-| Indonesian (id) | 738 | 16 | 586 | 2087 | 0 |
-| Japanese (ja) | 738 | 16 | 586 | 2087 | 0 |
-| Korean (ko) | 738 | 16 | 586 | 2087 | 0 |
-| Marathi (mr) | 738 | 16 | 586 | 2087 | 0 |
-| Portuguese (pt) | 738 | 16 | 586 | 2087 | 0 |
-| Russian (ru) | 738 | 16 | 586 | 2087 | 0 |
-| Tamil (ta) | 738 | 16 | 586 | 2087 | 0 |
-| Telugu (te) | 738 | 16 | 586 | 2087 | 0 |
-| Thai (th) | 738 | 16 | 586 | 2087 | 0 |
-| Turkish (tr) | 738 | 16 | 586 | 2087 | 0 |
-| Urdu (ur) | 738 | 16 | 586 | 2087 | 0 |
-| Vietnamese (vi) | 738 | 16 | 586 | 2087 | 0 |
-| Chinese (zh) | 738 | 16 | 586 | 2087 | 0 |
+| Arabic (ar) | 753 | 16 | 586 | 2077 | 0 |
+| Bengali (bn) | 753 | 16 | 586 | 2077 | 0 |
+| Spanish (es) | 753 | 16 | 586 | 2077 | 0 |
+| Persian (fa) | 753 | 16 | 586 | 2077 | 0 |
+| French (fr) | 753 | 16 | 586 | 2077 | 0 |
+| Hindi (hi) | 753 | 16 | 586 | 2077 | 0 |
+| Indonesian (id) | 753 | 16 | 586 | 2077 | 0 |
+| Japanese (ja) | 753 | 16 | 586 | 2077 | 0 |
+| Korean (ko) | 753 | 16 | 586 | 2077 | 0 |
+| Marathi (mr) | 753 | 16 | 586 | 2077 | 0 |
+| Portuguese (pt) | 753 | 16 | 586 | 2077 | 0 |
+| Russian (ru) | 753 | 16 | 586 | 2077 | 0 |
+| Tamil (ta) | 753 | 16 | 586 | 2077 | 0 |
+| Telugu (te) | 753 | 16 | 586 | 2077 | 0 |
+| Thai (th) | 753 | 16 | 586 | 2077 | 0 |
+| Turkish (tr) | 753 | 16 | 586 | 2077 | 0 |
+| Urdu (ur) | 753 | 16 | 586 | 2077 | 0 |
+| Vietnamese (vi) | 753 | 16 | 586 | 2077 | 0 |
+| Chinese (zh) | 753 | 16 | 586 | 2077 | 0 |
 
 ## Published translations and review
 
@@ -139,7 +139,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | [SUBCORE 4-C: OPEN AND AUDIT-ACCESSIBLE DATA TYPES (E, G, O)](../../subcore_04.030_data_types_open_and_audit.md) | partial | 38/171 | [coverage](2026-12-27/ch04c_data_types_open_and_audit/coverage.json) |
 | [SUBCORE 4-D: RESTRICTED AND NON-ACCESSIBLE DATA TYPES (F, H, I, K, N, S)](../../subcore_04.040_data_types_restricted_and_non_accessible.md) | partial | 76/342 | [coverage](2026-12-27/ch04d_data_types_restricted_and_non_accessible/coverage.json) |
 | [SUBCORE 4-E: CREATIVE WORKS AND COMMERCIAL GRANTS (Y, W, U, T)](../../subcore_04.050_data_types_creative_works_and_grants.md) | partial | 114/779 | [coverage](2026-12-27/ch04e_data_types_creative_works_and_grants/coverage.json) |
-| [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | untracked | 0/779 | — |
+| [SUBCORE 4-F: INTEGRITY TRIGGERS AND ENFORCEMENT](../../subcore_04.060_integrity_triggers_enforcement.md) | partial | 285/779 | [coverage](2026-12-27/ch04f_integrity_triggers_enforcement/coverage.json) |
 | [SUBCORE 4-G: ADOPTION TRANSITION ARCHITECTURE AND OPERATIONAL PUSHES](../../subcore_04.070_adoption_transition_architecture.md) | partial · pin changed | 1026/1064 | [coverage](2026-12-27/ch04g_adoption_transition_architecture/coverage.json) |
 | [SUBCORE 4-H: SECURING ESSENTIALS](../../subcore_04.080_securing_essentials.md) | untracked | 0/323 | — |
 
@@ -318,7 +318,7 @@ Expand a chapter to see its files and evidence. **Recheck** means recorded draft
 | --- | --- | ---: | --- |
 | [CHAPTER SEVENTEEN: ASSEMBLIES](../../core_17.000_assemblies.md) | partial · pin changed | 323/722 | [coverage](2026-12-26/ch17_assemblies/coverage.json) |
 | [SUBCORE 17-A: TAXATION](../../subcore_17.010_taxation.md) | partial · pin changed | 361/475 | [coverage](2026-12-26/ch17a_taxation/coverage.json) |
-| [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | untracked | 0/475 | — |
+| [SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE](../../subcore_17.020_public_spending.md) | untracked | 0/570 | — |
 
 </details>
 

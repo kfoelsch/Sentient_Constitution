@@ -724,3 +724,5 @@ Subcore 4-C open and audit-accessible data types is partially drafted in [Subcor
 Subcore 4-D restricted and non-accessible data types is partially drafted in [Subcore 4-D restricted and non-accessible data types](2026-12-27/ch04d_data_types_restricted_and_non_accessible/README.md). Sections 1, 2, 5, 5.1 have unreviewed drafts in all 19 languages. Other headings remain pending.
 
 Subcore 4-E creative works and commercial grants is partially drafted in [Subcore 4-E creative works and commercial grants](2026-12-27/ch04e_data_types_creative_works_and_grants/README.md). Sections 1, 2, 5.3, 5.4, 8.4, 8.6 have unreviewed drafts in all 19 languages. Other headings remain pending.
+
+Subcore 4-F integrity triggers and enforcement is partially drafted in [Subcore 4-F integrity triggers and enforcement](2026-12-27/ch04f_integrity_triggers_enforcement/README.md). Sections 3.4, 3.5, 6, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 8, 8.1, 8.2, 8.3, 8.4 have unreviewed drafts in all 19 languages. Other headings remain pending.
