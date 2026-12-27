@@ -5,7 +5,7 @@ Generated from current English sources and recorded draft coverage. Refresh with
 ## At a glance
 
 - Source files: 133 · Complete 1 · Partial 61 · Recheck 0 · No tracked draft 71
-- Current complete draft units: 14896/52839 (28.2%; heading × language); partial 190, stale 5149, invalid 0, missing 32604, other/duplicate 0
+- Current complete draft units: 14896/52839 (28.2%; heading × language); partial 209, stale 5149, invalid 0, missing 32585, other/duplicate 0
 - Files with source or draft reconciliation flags: 58
 
 A unit is one source heading in one language. Complete drafts are hash-verified and match the current heading. A complete file covers every heading in all 19 languages. Partial drafts do not count as complete. A changed source-file pin can require reconciliation even when individual headings still match.
@@ -49,25 +49,25 @@ A unit is one source heading in one language. Complete drafts are hash-verified 
 
 | Language | Current complete units | Partial | Stale | Missing | Invalid or duplicate |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Arabic (ar) | 784 | 10 | 271 | 1716 | 0 |
-| Bengali (bn) | 784 | 10 | 271 | 1716 | 0 |
-| Spanish (es) | 784 | 10 | 271 | 1716 | 0 |
-| Persian (fa) | 784 | 10 | 271 | 1716 | 0 |
-| French (fr) | 784 | 10 | 271 | 1716 | 0 |
-| Hindi (hi) | 784 | 10 | 271 | 1716 | 0 |
-| Indonesian (id) | 784 | 10 | 271 | 1716 | 0 |
-| Japanese (ja) | 784 | 10 | 271 | 1716 | 0 |
-| Korean (ko) | 784 | 10 | 271 | 1716 | 0 |
-| Marathi (mr) | 784 | 10 | 271 | 1716 | 0 |
-| Portuguese (pt) | 784 | 10 | 271 | 1716 | 0 |
-| Russian (ru) | 784 | 10 | 271 | 1716 | 0 |
-| Tamil (ta) | 784 | 10 | 271 | 1716 | 0 |
-| Telugu (te) | 784 | 10 | 271 | 1716 | 0 |
-| Thai (th) | 784 | 10 | 271 | 1716 | 0 |
-| Turkish (tr) | 784 | 10 | 271 | 1716 | 0 |
-| Urdu (ur) | 784 | 10 | 271 | 1716 | 0 |
-| Vietnamese (vi) | 784 | 10 | 271 | 1716 | 0 |
-| Chinese (zh) | 784 | 10 | 271 | 1716 | 0 |
+| Arabic (ar) | 784 | 11 | 271 | 1715 | 0 |
+| Bengali (bn) | 784 | 11 | 271 | 1715 | 0 |
+| Spanish (es) | 784 | 11 | 271 | 1715 | 0 |
+| Persian (fa) | 784 | 11 | 271 | 1715 | 0 |
+| French (fr) | 784 | 11 | 271 | 1715 | 0 |
+| Hindi (hi) | 784 | 11 | 271 | 1715 | 0 |
+| Indonesian (id) | 784 | 11 | 271 | 1715 | 0 |
+| Japanese (ja) | 784 | 11 | 271 | 1715 | 0 |
+| Korean (ko) | 784 | 11 | 271 | 1715 | 0 |
+| Marathi (mr) | 784 | 11 | 271 | 1715 | 0 |
+| Portuguese (pt) | 784 | 11 | 271 | 1715 | 0 |
+| Russian (ru) | 784 | 11 | 271 | 1715 | 0 |
+| Tamil (ta) | 784 | 11 | 271 | 1715 | 0 |
+| Telugu (te) | 784 | 11 | 271 | 1715 | 0 |
+| Thai (th) | 784 | 11 | 271 | 1715 | 0 |
+| Turkish (tr) | 784 | 11 | 271 | 1715 | 0 |
+| Urdu (ur) | 784 | 11 | 271 | 1715 | 0 |
+| Vietnamese (vi) | 784 | 11 | 271 | 1715 | 0 |
+| Chinese (zh) | 784 | 11 | 271 | 1715 | 0 |
 
 ## Published translations and review
 

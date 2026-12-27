@@ -36,7 +36,7 @@ Subcore 18-C domestic violence and coercive control is partially drafted in [Sub
 
 Subcore 18-D violence risk and survivor safeguards is partially drafted in [Subcore 18-D violence risk and survivor safeguards](2026-12-27/ch18d_violence_risk_survivor_safeguards/README.md). The introduction is drafted and §§1 and 2 have partial drafts in all 19 languages.
 
-Subcore 18-E trauma-informed participation, safe contact, and data protection is partially drafted in [Subcore 18-E trauma-informed participation, safe contact, and data protection](2026-12-27/ch18e_trauma_informed_participation_safe_contact_data_protection/README.md). The introduction is drafted and §1 has partial drafts in all 19 languages.
+Subcore 18-E trauma-informed participation, safe contact, and data protection is partially drafted in [Subcore 18-E trauma-informed participation, safe contact, and data protection](2026-12-27/ch18e_trauma_informed_participation_safe_contact_data_protection/README.md). The introduction is drafted and §§1 and 2 have partial drafts in all 19 languages.
 
 Subcore 20-A non-regression determinations is fully drafted in [Subcore 20-A non-regression determinations](2026-12-26/ch20a_non_regression_determinations/README.md). Drafts remain unreviewed and unpublished.
 

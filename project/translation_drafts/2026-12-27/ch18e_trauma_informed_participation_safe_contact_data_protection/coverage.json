@@ -233,6 +233,109 @@
           "draft_sha256": "d97301fcae9607f6351d582aae10eded91bb4f0896beb797b5590a4d71f7b3f2"
         }
       }
+    },
+    "2": {
+      "source_title": "2. Why Contact and Participation Must Be Safe",
+      "source_anchor": "2-why-contact-and-participation-must-be-safe",
+      "source_section_sha256": "2bb6e39385a01d8aef5993ebf193f6389e1d4373aae0d090956a44a8f338eb3c",
+      "status": "drafted_partial_unreviewed",
+      "locales": {
+        "ar": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ar.md",
+          "draft_sha256": "1e7eb8c5a396d7ed87a28de542801579a0f7f7a5c44742dcc8bad9eb5ecc90c9"
+        },
+        "bn": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/bn.md",
+          "draft_sha256": "b72d3ed602501b795ac9d320164b4b293e371777888a6ca36877905323b0a77b"
+        },
+        "es": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/es.md",
+          "draft_sha256": "2eefe8264399981641e6ada00be8e3b4cafb0b02fcfe36c21e9e771eeb556a71"
+        },
+        "fa": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/fa.md",
+          "draft_sha256": "ff6bf4a8c4b10532cb31838f26ad83cce3b587d91f7de8fff550ae1eca10256d"
+        },
+        "fr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/fr.md",
+          "draft_sha256": "877a84e3e37534aa9892af5f5a2b8eec62f7d012d04524b883cba2857737176e"
+        },
+        "hi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/hi.md",
+          "draft_sha256": "42d0ef6aba16b9ea12b545fb388810146c83f92bbdb5821ccfcc2fd1c8fe92f8"
+        },
+        "id": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/id.md",
+          "draft_sha256": "94c94889591f988a9e3e102c4581ba157a1fb650bfe3780898be4d7fb2d9df0f"
+        },
+        "ja": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ja.md",
+          "draft_sha256": "aa24d06e8a6342d481eb91428032ff0fa8deba5b8160235b936dd29571440b95"
+        },
+        "ko": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ko.md",
+          "draft_sha256": "b6e1f02d20cdff831dbf0b1e1b5e1a02c606f552fbb20c4a146cb136a0c693aa"
+        },
+        "mr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/mr.md",
+          "draft_sha256": "87ecc965cd091b28336ea14e46c00e8581fd4fd3c9ba5cfd639a781201f28ed3"
+        },
+        "pt": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/pt.md",
+          "draft_sha256": "2a5573d49bd120989372c2c8cebc10fb8f6bbe07aa3f677ee933c657aaa2cbe5"
+        },
+        "ru": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ru.md",
+          "draft_sha256": "4bb534e59700a4b54d8ae031a681d231711128eee9ad6c1a8bdd7f6ce923b883"
+        },
+        "ta": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ta.md",
+          "draft_sha256": "22eb679da8cecdc92bc4db77f0cecf4f0b1b91afee8553bc8e8daa6bcc65227e"
+        },
+        "te": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/te.md",
+          "draft_sha256": "c80bd49b7ad30fd98360c6d82f18353f8e4392bc4fef19a4f1f4e17f9c84d9af"
+        },
+        "th": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/th.md",
+          "draft_sha256": "9b0c485c69110952841cece97cce73eead440dad58989c5bd9a9bd2e25849df4"
+        },
+        "tr": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/tr.md",
+          "draft_sha256": "3419f725922e4d3b9f272957f877c8e76f7c56a6165d5992fdfd3f2c8a585069"
+        },
+        "ur": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/ur.md",
+          "draft_sha256": "0606173b8408998efa4d00ab7e072ff76fb124309e43916f6723fe9e38e1322e"
+        },
+        "vi": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/vi.md",
+          "draft_sha256": "87a107a36159ad4759ab2f3adfeb3627e24534af99b64adfd8594a83648de5c2"
+        },
+        "zh": {
+          "status": "drafted_partial_unreviewed",
+          "draft": "sections/2/zh.md",
+          "draft_sha256": "b9d1fb71f0fa3300562c299329203add159121c74071e2b1fd36773adb7dfac8"
+        }
+      }
     }
   }
 }
