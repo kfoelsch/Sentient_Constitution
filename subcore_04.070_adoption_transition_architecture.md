@@ -434,11 +434,26 @@ Transferring a legacy operation into a newly formed entity to dodge the mileston
 
 *In plain terms: paper institutions do not protect anyone if stewards are untrained or sentients do not know how to challenge a bad decision. Before any Rights Floor is declared enforceable, the sentients and culture around it have to be ready to make it work in real life.*
 
-Running alongside all five pushes, the adopter must build and verify practical usability before declaring enforcement readiness under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*):
+Running alongside all five pushes, the adopter must build and verify practical usability before declaring enforcement readiness under [Article XXXIII-B](core_04.060_rights_part_g.md#article-xxxiii-b-restraint-duties-delivery-duties-and-enforcement-readiness) (*Restraint Duties, Delivery Duties, and Enforcement Readiness*).
 
-- **Steward and operator training:** ongoing practical training in restraint duties, due process, accessibility, conflict disclosure, and non-retaliation for staff in the entities covered by **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*).
-- **Public constitutional literacy:** plain-language, accessible guidance showing sentients what rights bind immediately, which delivery duties are currently enforceable, and exactly how to file a challenge, request accommodation, or make a protected report.
-- **Lived-experience verification** (**§11** (*Rights-Floor Attainment Ledger*)): enforcement-readiness checks must compare institutional self-reports against independent audits and lived-experience signals from affected sentients.
+<a id="91-steward-and-operator-training"></a>
+#### 9.1 Steward and Operator Training
+
+Staff in the entities covered by **Push 3** (*Build Constitutional Public Institutions*), **Push 4** (*Transition Legacy Institutions and Systems*), and **Push 5** (*Align New Institutions and Systems from Day One*) receive ongoing practical training in restraint duties, due process, accessibility, conflict disclosure, and non-retaliation.
+
+<a id="92-public-constitutional-literacy"></a>
+#### 9.2 Public Constitutional Literacy
+
+Plain-language, accessible guidance shows sentients:
+
+- what rights bind immediately;
+- which delivery duties are currently enforceable; and
+- exactly how to file a challenge, request accommodation, or make a protected report.
+
+<a id="93-lived-experience-verification"></a>
+#### 9.3 Lived-Experience Verification
+
+Enforcement-readiness checks must compare institutional self-reports against independent audits and lived-experience signals from affected sentients, under **§11** (*Rights-Floor Attainment Ledger*).
 
 <a id="10-verified-gates-off-ramps-and-steady-state-handoff"></a>
 ### 10. Verified Gates, Off-Ramps, and Steady-State Handoff
@@ -455,16 +470,34 @@ Running alongside all five pushes, the adopter must build and verify practical u
 
 *In plain terms: the five pushes do not run forever. Every phase is checked at a public gate backed by verified ledger data; if something stalls, the plan uses a lawful off-ramp instead of pretending all is well; and when the final phase gate passes, the Adoption Charter takes over and the transition ends.*
 
-The five pushes converge at verified phase gates and close only when steady-state constitutional operation takes over:
+The five pushes converge at verified phase gates and close only when steady-state constitutional operation takes over.
 
-- **Gate convergence:** each phase gate under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) checks coordinated progress across all five pushes, ensuring that:
-  - cutovers under **Push 4** (*Transition Legacy Institutions and Systems*) never outrun the staffing from **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and the oversight from **Push 3** (*Build Constitutional Public Institutions*); and
-  - enforcement-readiness declarations follow verified data rather than political pressure.
-- **Off-ramps and re-baselining:** where a push stalls, verification breaks down, or a milestone fails, the adopter uses the lawful off-ramps and re-baselining rules in [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*):
-  - **first:** repair verification;
-  - **then:** adjust dates or owners as needed; and
-  - **never:** lower the target floor or change the starting measure.
-- **Closing the Adoption Transition:** the Adoption Transition closes only at the final verified gate, when provisional entries and provisional clearances are settled or replaced, interim powers sunset, the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) is published, and the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is archived with its complete history intact.
+<a id="101-gate-convergence"></a>
+#### 10.1 Gate Convergence
+
+Each phase gate under [Article XXXIII-A](core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity) (*Phased Adoption and Rights-Floor Continuity*) checks coordinated progress across all five pushes, ensuring that:
+
+- cutovers under **Push 4** (*Transition Legacy Institutions and Systems*) never outrun the staffing from **Push 2** (*Map and Bridge Qualifications onto Constitutional Roles*) and the oversight from **Push 3** (*Build Constitutional Public Institutions*); and
+- enforcement-readiness declarations follow verified data rather than political pressure.
+
+<a id="102-off-ramps-and-re-baselining"></a>
+#### 10.2 Off-Ramps and Re-Baselining
+
+Where a push stalls, verification breaks down, or a milestone fails, the adopter uses the lawful off-ramps and re-baselining rules in [Article XXXIII-F](core_04.060_rights_part_g.md#article-xxxiii-f-failure-off-ramps-re-baselining-and-traceability) (*Failure Off-Ramps, Re-Baselining, and Traceability*):
+
+- **first:** repair verification;
+- **then:** adjust dates or owners as needed; and
+- **never:** lower the target floor or change the starting measure.
+
+<a id="103-closing-the-adoption-transition"></a>
+#### 10.3 Closing the Adoption Transition
+
+The Adoption Transition closes only at the final verified gate, when:
+
+- provisional entries and provisional clearances are settled or replaced;
+- interim powers sunset;
+- the [Adoption Charter](definitions/adoption_and_transition.md#defc-i1-adoption-charter) is published; and
+- the [Adoption Transition Record](definitions/adoption_and_transition.md#defc-i3-adoption-transition-record) is archived with its complete history intact.
 
 <a id="11-rights-floor-attainment-ledger"></a>
 ### 11. Rights-Floor Attainment Ledger
