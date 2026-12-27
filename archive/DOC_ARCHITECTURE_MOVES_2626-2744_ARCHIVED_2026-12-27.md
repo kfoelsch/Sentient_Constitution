@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2743
+# Archived doc_architecture move history: moves 2626–2744
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -246,3 +246,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and forty-second move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§12, 12.1, 12.1.1, 12.1.2, 12.2, 12.2.1, 12.2.2, 12.2.3, 12.3, 12.3.1, 12.3.2 in all 19 languages. Updated coverage hashes and the translation tracker. Other headings remain pending. Committed.
 
 **Two thousand seven hundred and forty-third move (Extend Subcore 4-G adoption transition translations, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§subcore, 3 in all 19 languages. Updated coverage hashes and the translation tracker. All headings are drafted. Committed.
+
+**Two thousand seven hundred and forty-fourth move (Extend Subcore 7-F statistics drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§4.3.2 and 4.6.3 in all 19 languages. Updated coverage hashes and the translation tracker. Section 1 remains partial and other headings remain pending. Committed.
