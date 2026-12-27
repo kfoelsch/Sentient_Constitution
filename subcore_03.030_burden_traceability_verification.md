@@ -174,15 +174,22 @@ Failure to invoke or correctly apply any materially required **Chapter Three** (
 
 Section 4 requires a trace map; this section requires the system to expose enough of itself for that map to be checked in practice.
 
-**Starting from the System Charter or Institutional Charter.** The observability a system must provide starts from what it publicly claims, and is not limited by it:
+<a id="51-starting-from-the-system-charter-or-institutional-charter"></a>
+#### 5.1 Starting from the System Charter or Institutional Charter
+
+The observability a system must provide starts from what it publicly claims, and is not limited by it:
 
 - **System Charter** ([Chapter Five §5.1 What a System Charter States](core_05.000_charters.md#51-what-a-system-charter-states), items 3, 5, and 13): access must reach every in-scope activity and every material dependency the System Charter states, and the System Data Types Record it points to;
 - **Institutional Charter** ([Chapter Five §5.3 What an Institutional Charter Adds](core_05.000_charters.md#53-what-an-institutional-charter-adds)): for an institution, access must reach the institution's own stated items and every System Charter its Institutional Charter holds;
-- **Charter Role Map seats** ([Chapter Five §6.1 What the Seats Are, and Why They Exist](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)): the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map names are among the authorized parties who must be able to check the trace map; and
+- **Charter Role Map seats** ([Chapter Five §6.1 What the Seats Are, and Why They Exist](core_05.000_charters.md#61-what-the-seats-are-and-why-they-exist)): the holders of the Verify-or-Authorize Seat and the Contest Seat that its Charter Role Map names are among the authorized parties who must be able to verify the trace map; and
 - **No narrowing by drafting** ([Chapter Five §9.2 No Quiet Widening of Scope](core_05.000_charters.md#92-no-quiet-widening-of-scope)): a narrower chartered scope does not narrow what must be observable, because observability follows what the system really does and what depends on it.
 
-**Systems must:**
-- **Give enough access to check the trace map:**
+<a id="52-what-systems-must-provide"></a>
+#### 5.2 What Systems Must Provide
+
+Systems must expose usable observability and treat gaps as design failures rather than excuses:
+
+- **Give enough access to verify the trace map:**
   - provide sufficient **observability, instrumentation, and access** to components, data, and interactions to fully satisfy **section 4** — for appropriately authorized or affected parties, with proportionate methods, resources, and access conditions
   - provide access within timeframes that preserve the ability to detect, challenge, and respond to non-compliance
   - structure information so it is complete and usable for verification — not obscured through fragmentation, aggregation, or noise
@@ -191,10 +198,14 @@ Section 4 requires a trace map; this section requires the system to expose enoug
   - treat limitations from system design, architectural opacity, external dependencies, or third-party components as **design failures** to be addressed through modification, constraint, or exclusion, never as exemptions from this requirement
   - treat affected definition parts and any dependent compliance claims as **non-compliant** where full tracing cannot be achieved
 
-**Systems must not:**
-- **Build in or excuse obstacles to checking:**
+<a id="53-what-systems-must-not-do"></a>
+#### 5.3 What Systems Must Not Do
+
+Systems must not build in or rely on practical barriers to independent verification:
+
+- **Build in or excuse obstacles to verification:**
   - rely on components or dependencies that prevent satisfaction of this requirement under **reasonably foreseeable** conditions
-- **Make independent checking hard in practice:**
+- **Make independent verification hard in practice:**
   - impose cost, complexity, delay, access restrictions, or informational conditions that materially impair independent verification
   - rely on **theoretical** verifiability where **practical** verification is not achievable under reasonably foreseeable conditions; where verification is technically possible but not practically achievable, the compliance claims are **non-compliant**
   - require dependence on the system or actor asserting compliance beyond what is strictly necessary
@@ -222,9 +233,13 @@ Section 4 requires a trace map; this section requires the system to expose enoug
 
 *In plain terms: security can narrow how, when, and to whom disclosure or audit happens — it cannot erase the duty to trace, verify, and allow independent checking.*
 
-Section 5 requires observability. **Security, misuse-prevention, and adversarial risk** may justify proportionate limits on disclosure, audit, or verification. Those limits do **not** remove the duties in **sections 4** and **5**.
+Section 5 requires observability. **Security, misuse-prevention, and adversarial risk** may justify proportionate limits on disclosure, audit, or verification. Those limits do **not** remove the duties in **sections 4** and **5**, nor may they replace [Truth (Constitutional Constraint)](definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) or [Safety (Constitutional Constraint)](definitions/safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
 
-**Systems must:**
+<a id="61-permitted-limits-and-requirements"></a>
+#### 6.1 Permitted Limits and Requirements
+
+Security-motivated limits must remain least-restrictive and preserve independent validation:
+
 - apply the **least-restrictive** limit that still addresses foreseeable risk, including exploitation, circumvention, or systemic harm, using methods proportionate to system impact, dependency, and risk
 - preserve the **maximum achievable** independent audit, verification, and challenge rights
 - ensure any limit meets all of these requirements:
@@ -233,7 +248,11 @@ Section 5 requires observability. **Security, misuse-prevention, and adversarial
   - it is **time-limited** where feasible
 - keep **independent validation** independent of the system or actor asserting compliance
 
-**Systems must not:**
+<a id="62-prohibited-uses-of-security-claims"></a>
+#### 6.2 Prohibited Uses of Security Claims
+
+Systems must not use security or confidentiality claims to evade evidence or block verification:
+
 - invoke security, confidentiality, or misuse risk to avoid creating, maintaining, or independently validating materially relevant compliance evidence
 - be designed or structured to predictably block observability, traceability, verifiability, or auditability under reasonably foreseeable conditions
 
@@ -241,6 +260,9 @@ Where a limit blocks meaningful independent validation, the associated complianc
 - no safer validation pathway is reasonably achievable
 - that determination is independently justified and auditable
 - the remaining method preserves sufficient epistemic integrity for compliance determination
+
+<a id="63-cryptography-and-information-type-handling"></a>
+#### 6.3 Cryptography and Information-Type Handling
 
 Cryptography and information-type handling:
 
@@ -280,28 +302,45 @@ Cryptography and information-type handling:
 
 Sections **4** through **6** set trace, observability, and security limits; this section states what evidence must show to meet the burden under **section 3**. The standard scales with [material stake](core_00.000_preamble.md#material-stake) — system impact, dependency, and risk.
 
-**Evidence must:**
-- **Show compliance as the system really runs:**
-  - demonstrate compliance with **Subcores 3-A and 3-B** under the required assessment scope and conditions, including compliant trace artifacts under **section 4** and observability under **section 5**
-  - be generated and assessed under conditions that represent actual system behavior, operation, and impact
-- **Be strong enough to rely on:**
-  - be **observable**, **verifiable**, **complete** relative to required scope, and **sustained** across time
-  - be **sufficient** in rigor proportionate to system impact, dependency, and risk to withstand independent audit and adversarial testing
-  - use **independent validation** where reasonably achievable; absence must be justified under proportionality constraints
-- **Follow the related rules:**
-  - comply with **section 6** constraints on evidence generation, disclosure, and verification, including cryptographic and information-type handling where applicable
-  - where constitutional values or constraints conflict in the same evaluation, remain consistent with [Chapter Two, §12 — Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)
-  - for **empirical**, **predictive**, or **causal** claims material to compliance, classification, or governance, reflect **scientific integrity** where proportionate:
-    - testable or reviewable methods
-    - documented assumptions and limitations
-    - no suppression of null results or failed replications where they bear on decisions
-    - conclusions revisable on new evidence
+<a id="71-compliance-under-actual-conditions"></a>
+#### 7.1 Compliance Under Actual Conditions
 
-**A compliance claim does not meet the burden of proof in section 3 when:**
+Evidence must demonstrate compliance as the system actually runs:
+
+- demonstrate compliance with **Subcores 3-A and 3-B** under the required assessment scope and conditions, including compliant trace artifacts under **section 4** and observability under **section 5**
+- be generated and assessed under conditions that represent actual system behavior, operation, and impact
+
+<a id="72-reliability-and-independent-validation"></a>
+#### 7.2 Reliability and Independent Validation
+
+Evidence must be strong enough to withstand independent audit and adversarial testing:
+
+- be **observable**, **verifiable**, **complete** relative to required scope, and **sustained** across time
+- be **sufficient** in rigor proportionate to system impact, dependency, and risk to withstand independent audit and adversarial testing
+- use **independent validation** where reasonably achievable; absence must be justified under proportionality constraints
+
+<a id="73-related-rules-and-scientific-integrity"></a>
+#### 7.3 Related Rules and Scientific Integrity
+
+Evidence must satisfy related security, collision-resolution, and scientific-integrity standards:
+
+- comply with **section 6** constraints on evidence generation, disclosure, and verification, including cryptographic and information-type handling where applicable
+- where constitutional values or constraints conflict in the same evaluation, remain consistent with [Chapter Two, §12 — Constitutional Collision Resolution Process](core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process)
+- for **empirical**, **predictive**, or **causal** claims material to compliance, classification, or governance, reflect **scientific integrity** where proportionate:
+  - testable or reviewable methods
+  - documented assumptions and limitations
+  - no suppression of null results or failed replications where they bear on decisions
+  - conclusions revisable on new evidence
+
+<a id="74-when-a-compliance-claim-fails-the-burden-of-proof"></a>
+#### 7.4 When a Compliance Claim Fails the Burden of Proof
+
+A compliance claim does not meet the burden of proof in section 3 when:
+
 - the system fails a required definition, or one of its parts, under [Subcore 3-A, §4.1 Core Integrity Conditions](subcore_03.010_definition_structure.md#41-core-integrity-conditions), or is non-compliant under [Subcore 3-B, section 4 — Non-Compliance from Observable System Behavior](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior). Every compliance claim under this Subcore that depends on it fails too;
 - evidence that exists, or that this Subcore requires, is not provided;
 - the proof relies only on stand-in measures or the system's own word, covers only part of what is required, or picks a convenient scope, in a way that would be non-compliant under [Subcore 3-B, section 4](subcore_03.020_definition_integrity.md#4-non-compliance-from-observable-system-behavior) if it were offered as the system's proof; or
-- the evidence is not enough to meet the **Evidence must** requirements above.
+- the evidence is not enough to meet the requirements in [§7.1 Compliance Under Actual Conditions](#71-compliance-under-actual-conditions) through [§7.3 Related Rules and Scientific Integrity](#73-related-rules-and-scientific-integrity).
 
 Where uncertainty prevents definitive demonstration of compliance for materially relevant definition components, apply [Subcore 3-B, §4.5 Uncertainty Integrity and Non-Exploitation Constraint](subcore_03.020_definition_integrity.md#45-uncertainty-integrity-and-non-exploitation-constraint). Where the burden of proof is not satisfied, default to **non-compliant** status.
 

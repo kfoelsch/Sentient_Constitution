@@ -3,50 +3,6 @@
   "note": "Shrink-only backlog (AUDIT-SCOPE-01). Fix a finding, then delete its entry. Do not add entries by hand.",
   "entries": [
     {
-      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::56f97705cb85",
-      "snippet": "§3.3 Environmental Stress: 3 groups"
-    },
-    {
-      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::cbf62ffa5923",
-      "snippet": "§6 Reading the Measures: 2 groups, 2 run-in"
-    },
-    {
-      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::d39faa618550",
-      "snippet": "§7 Comparable Measures and Guardrails: 5 groups, 2 run-in"
-    },
-    {
-      "key": "subcore_02.010_process_monitoring_statistical_process_control.md::e8b826aff470",
-      "snippet": "§5 What Each Class Requires: 9 groups, 4 run-in"
-    },
-    {
-      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::28e5e7f1a9b0",
-      "snippet": "§6 Investigation and Causal Analysis: 2 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::7b0f075bad3a",
-      "snippet": "§7 Independence and Conflicts of Interest: 6 groups, 6 run-in"
-    },
-    {
-      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::c5dbc7254c05",
-      "snippet": "§4 Mandatory and Discretionary Triggers: 3 groups, 1 run-in"
-    },
-    {
-      "key": "subcore_02.020_root_cause_analysis_and_corrective_action.md::d1a6d2d84870",
-      "snippet": "§8 Corrective and Preventive Action: 4 groups, 3 run-in"
-    },
-    {
-      "key": "subcore_03.030_burden_traceability_verification.md::10e2adc02868",
-      "snippet": "§7 Compliance Evidence Standard: 5 groups"
-    },
-    {
-      "key": "subcore_03.030_burden_traceability_verification.md::588cfef1909a",
-      "snippet": "§6 Security-Constrained Observability and Verification Rule: 2 groups"
-    },
-    {
-      "key": "subcore_03.030_burden_traceability_verification.md::a46721824154",
-      "snippet": "§5 Observability of Traceability Requirement: 6 groups"
-    },
-    {
       "key": "subcore_04.010_data_types.md::320adeb3393c",
       "snippet": "§7 Data Classifications: 2 groups"
     },

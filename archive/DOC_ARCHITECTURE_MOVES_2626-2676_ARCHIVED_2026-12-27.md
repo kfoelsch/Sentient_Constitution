@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2675
+# Archived doc_architecture move history: moves 2626–2676
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -95,3 +95,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and seventy-fourth move (Custodian sign-off renewed for Subcore 7-F, custodian, asked in session, 2026-12-26, sign-off record only).** The custodian signed off again on `subcore_07.060_public_safety_office.md`. The renewed sign-off covers the whole file as of move 2673. Recorded in `tools/architecture/custodian_signoff.json` and the subcore consistency tracker. Committed.
 
 **Two thousand six hundred and seventy-fifth move (Subcore 7-F restored to the signed-off list, custodian, asked in session, 2026-12-26, sign-off record only).** Move 2646 took Subcore 7-F off the signed-off list because its text had changed. Move 2674 recorded the custodian's renewed sign-off in the ledger note and the tracker but left the file off that list, so the progress report still counted it as unsigned. It is now listed. Committed.
+
+**Two thousand six hundred and seventy-sixth move (Subcore 4-G owner statement moved to the opening, custodian, asked in session, 2026-12-27, layout only).** The sentence "Subcore 4-G is the constitutional owner of the five-push operational architecture for an Adoption Transition", with the list it introduces, sat inside §1 of `subcore_04.070_adoption_transition_architecture.md`, after the plain-terms gloss. It now stands after the opening widgets and before §1, where OWNER-OPENING-01 places it. No wording changed. The file's entry was removed from the `owner_parity` baseline. Committed.

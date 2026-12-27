@@ -108,20 +108,34 @@ Dangers too severe for an average alone are handled this way:
 
 *In plain terms: many small loads on nature add up to a large one. Each process counts the part it adds, so a small source stays small and a large source cannot hide in the crowd.*
 
-[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share):
+[Environmental stress](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) is the combined load that many sources put on living systems, as **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) describes. Greenhouse gases are one part of it. Each process counts its [Environmental Stress Share](definitions/ecology_and_sustainability.md#defc-s44-environmental-stress-share).
 
-- **Finding the Environmental Stress Share:**
-  - **For each pressure:** multiply the amount the process adds per year by the LEQU that each unit can be expected to cost others over its whole effect
-  - **All pressures together:** add the results across every pressure the process puts on living systems, counting the same harm only once
-  - **Where it lands:** a load on an ecosystem that is already stressed counts at the higher cost it has there
-  - **No splitting:** sources under common control are added together
-- **Products count too:**
-  - **What is added:** whoever extracts, makes, or imports a product also counts what it releases or uses up in ordinary use and disposal, such as the gases from a fuel when it is burned
-  - **Who does not add it:** a seller that only passes the product on counts its own operations, not the product's use
-  - **Counted once in the total:** the user counts the same release in its own Environmental Stress Share. These figures only place each system in a system class, so both may count it, while the total that limits are set on counts it once
-- **What the figure means:**
-  - **No excuse in being one of many:** the Environmental Stress Share counts in full, whether or not stopping this one source would change the outcome
-  - **Not the whole catastrophe:** the Environmental Stress Share takes the place of the worst-outcome rule in [§3.2 Severe Dangers](#32-severe-dangers), unless the process's own amount could by itself bring about the outcome or cross a tipping point
+<a id="331-finding-the-environmental-stress-share"></a>
+##### 3.3.1 Finding the Environmental Stress Share
+
+Each process calculates its Environmental Stress Share across all pressures on living systems:
+
+- **For each pressure:** multiply the amount the process adds per year by the LEQU that each unit can be expected to cost others over its whole effect
+- **All pressures together:** add the results across every pressure the process puts on living systems, counting the same harm only once
+- **Where it lands:** a load on an ecosystem that is already stressed counts at the higher cost it has there
+- **No splitting:** sources under common control are added together
+
+<a id="332-products-count-too"></a>
+##### 3.3.2 Products Count Too
+
+Upstream producers and importers account for ordinary downstream use and disposal:
+
+- **What is added:** whoever extracts, makes, or imports a product also counts what it releases or uses up in ordinary use and disposal, such as the gases from a fuel when it is burned
+- **Who does not add it:** a seller that only passes the product on counts its own operations, not the product's use
+- **Counted once in the total:** the user counts the same release in its own Environmental Stress Share. These figures only place each system in a system class, so both may count it, while the total that limits are set on counts it once
+
+<a id="333-what-the-figure-means-and-per-unit-values"></a>
+##### 3.3.3 What the Figure Means and Per-Unit Values
+
+The Environmental Stress Share applies in full and uses published per-unit figures:
+
+- **No excuse in being one of many:** the Environmental Stress Share counts in full, whether or not stopping this one source would change the outcome
+- **Not the whole catastrophe:** the Environmental Stress Share takes the place of the worst-outcome rule in [§3.2 Severe Dangers](#32-severe-dangers), unless the process's own amount could by itself bring about the outcome or cross a tipping point
 - **The figure per unit:** the Public Risk Office publishes it under [Subcore 7-E §4.2 How It Assesses Risk](subcore_07.050_public_risk_office.md#42-how-it-assesses-risk). Until it does, the Operating Party uses the best published independent estimate and says which.
 
 The same method applies to any other danger that builds up from many sources.
@@ -177,7 +191,12 @@ Each process has a **monitoring class**, set as follows:
 
 *In plain terms: the higher the class, the more is required. Each class includes everything the classes below it require.*
 
-The duties are cumulative. Each class carries every duty of the classes below it:
+The duties are cumulative. Each class carries every duty of the classes below it.
+
+<a id="51-classes-p-l-and-c"></a>
+#### 5.1 Classes P, L, and C
+
+Lower classes progress from ordinary recordkeeping to run charts and published signal rules:
 
 - **Class P:** no monitoring duty under this Subcore. Records of the process that ordinary care needs are kept.
 - **Class L:**
@@ -185,10 +204,13 @@ The duties are cumulative. Each class carries every duty of the classes below it
   - **Review:** look at the counts in time order, on run charts, at each certification and audit, and investigate a sustained rise in harm.
 - **Class C:**
   - **Signal rules:** keep run charts with published rules for what counts as a signal, such as a run of results on one side of the center line or a sustained trend.
-  - **Investigate and fix:** investigate each signal, record its cause and fix, name who carries out the fix and by when, and check whether the fix worked.
+  - **Investigate and fix:** investigate each signal, record its cause and fix, name who carries out the fix and by when, and verify whether the fix worked.
   - **Publish:** publish a summary of signals, causes, and fixes with each certification.
 
-**Control charts and verification:**
+<a id="52-classes-b-and-a-control-charts-and-verification"></a>
+#### 5.2 Classes B and A: Control Charts and Verification
+
+Higher classes add formal control charts, capability reporting, sensitive shift detection, and Public Audit Office verification:
 
 - **Class B:**
   - **Control charts:** keep control charts with stated control limits, stating how the limits were calculated, which signals warrant investigation, and the confidence a finding needs.
@@ -201,21 +223,33 @@ The duties are cumulative. Each class carries every duty of the classes below it
   - **Verified figures:** the Public Audit Office verifies the method and the figures at each certification and audit.
   - **Toward six sigma:** tolerances tighten as the process improves, with the long-term aim of about 3.4 results out of tolerance per million wherever the process can be measured that way. The aim is a direction, not a floor: falling short of it is never by itself a failure under this Subcore.
 
-**Continuous in Systems of Class A, B, and C:** a System of one of these system classes gathers and charts its results continuously, as they arrive, whatever the monitoring class of the process. [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets this duty, and it also covers continuity and security there. The monitoring class still decides which methods, limits, and verification apply.
+<a id="53-continuous-monitoring-in-systems-of-class-a-b-and-c"></a>
+#### 5.3 Continuous Monitoring in Systems of Class A, B, and C
 
-**Rare and catastrophic events:** control charts cannot see events that are too rare to chart. Where §3 (*Measuring a Process's Risk*) finds a realistic irreversible or catastrophic outcome, at any class from L upward:
+A System of Class A, B, or C gathers and charts its results continuously, as they arrive, whatever the monitoring class of the process. [Subcore 8-G Duties by System Class](subcore_08.070_duties_by_system_class.md#subcore-8-g-duties-by-system-class) sets this duty, and it also covers continuity and security there. The monitoring class still decides which methods, limits, and verification apply.
+
+<a id="54-rare-and-catastrophic-events"></a>
+#### 5.4 Rare and Catastrophic Events
+
+Control charts cannot see events that are too rare to chart. Where §3 (*Measuring a Process's Risk*) finds a realistic irreversible or catastrophic outcome, at any class from L upward:
 
 - **Precursors:** track near misses and early warning signs of that outcome, and chart them where the data support it.
 - **Every event:** review every such event and every serious near miss on its own, without waiting for a statistical signal.
 - **At least Class B methods:** apply the Class B duties to the precursors, whatever the process's monitoring class.
 
-**Capacity of public institutions:** a public institution's capacity figures under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
+<a id="55-capacity-of-public-institutions"></a>
+#### 5.5 Capacity of Public Institutions
+
+A public institution's capacity figures under [Chapter Seven §5.1 Capacity Figures and Thresholds](core_07.000_independent_bodies.md#51-capacity-figures-and-thresholds) decide when lent staff, surge funding, and a handover start. So, whatever the monitoring class of its other processes, every public institution:
 
 - **At least Class B methods:** keeps control charts of its capacity figures under the Class B duties, with its [capacity threshold](definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold) and lower alert threshold marked on them;
 - **Trend toward the threshold:** treats a sustained trend toward its capacity threshold as a special-cause signal, investigates it under §6 (*Reading the Measures*) before the threshold is reached, and reports it at once to the Public Backup Office; and
 - **Steadily near the threshold:** treats figures that are in control but stay near or past the threshold as in control but out of tolerance under §6 (*Reading the Measures*), so that the fix goes to staffing or funding, not to the staff who do the work.
 
-**Cadence:** reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Sixteen §5 Review cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence). They are floors: an Operating Party may watch more closely and more often, and never less.
+<a id="56-cadence"></a>
+#### 5.6 Cadence
+
+Reviews under this section follow the certification interval and audit midpoint that the class sets under [Chapter Sixteen §5 Review cadence](core_16.000_forum_families_escalation_timeliness_support.md#review-cadence). They are floors: an Operating Party may watch more closely and more often, and never less.
 
 <a id="6-reading-the-measures"></a>
 ### 6. Reading the Measures
@@ -233,6 +267,9 @@ The duties are cumulative. Each class carries every duty of the classes below it
 
 Where [Subcore 2-B §4 Mandatory and Discretionary Triggers](subcore_02.020_root_cause_analysis_and_corrective_action.md#4-mandatory-and-discretionary-triggers) requires a formal analysis, the Operating Party must follow that procedure alongside the monitoring duties here. A lower monitoring class or the absence of a signal does not excuse a required analysis.
 
+<a id="61-variation-signals-and-out-of-tolerance-processes"></a>
+#### 6.1 Variation, Signals, and Out-of-Tolerance Processes
+
 Each reading leads to one of these responses:
 
 - **Ordinary variation:** results within the control limits, with no signal, need no change to the process on their own. Reacting to each as if it were a signal makes the process worse.
@@ -241,15 +278,21 @@ Each reading leads to one of these responses:
 
 Where no one can find the cause or a fix, the question is published under [§9 Turning Patterns into Research](#9-turning-patterns-into-research).
 
+<a id="62-automatic-routing-to-public-offices"></a>
+#### 6.2 Automatic Routing to Public Offices
+
 A material signal in a public institution's results also goes automatically, in totals, to each office that can act on it:
 
 - **To judge the risk:** the [Subcore 7-E Public Risk Office](subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office), where others may be at risk.
 - **To find the cause:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), where the institution cannot find it or the problem returns.
 - **To update a standard:** the [Subcore 7-S Public Standards Office](subcore_07.190_public_standards_office.md#subcore-7-s-public-standards-office), where a standard, design, or method may be part of the cause.
 
-**Automatic flow:** a System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
+A System or Institution of Class A, B, or C also sends its monitoring results to the Public Audit Office as they arise, under [Subcore 7-G §4.2 Automatic Audit Information](subcore_07.070_public_audit_office.md#42-automatic-audit-information).
 
-**When it becomes a forum matter:** monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:
+<a id="63-when-it-becomes-a-forum-matter"></a>
+#### 6.3 When It Becomes a Forum Matter
+
+Monitoring results go to the Integrity Forum that holds the Operating Party's certification under [Chapter Sixteen §3.5 Integrity Forums](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) with each certification and audit. That forum steps in where any of these holds:
 
 - **Out of tolerance:** the process is in control but out of tolerance at the stated confidence;
 - **Uncorrected:** the cause and fix of a special-cause signal are not published in time;
@@ -272,27 +315,42 @@ The forum finds where the problem lies, whether in staffing, funding, methods, c
 
 *In plain terms: count honestly, compare like with like, and never let a chart stand in for a reviewer's judgment, a required review, or care for the one who was harmed.*
 
-**How to count:** every measure under this Subcore must:
+<a id="71-how-to-count"></a>
+#### 7.1 How to Count
+
+Every measure under this Subcore must:
 
 - define the starting event, the population, and the follow-up period;
 - report both counts and rates, and compare results over equivalent periods at risk;
 - compare like with like, keeping different kinds of activity on separate charts; and
 - distinguish individual sentients from repeated contacts and show missing outcomes separately. Silence, fewer reports, and closed cases do not by themselves show that harm has fallen.
 
-**Guardrails:** these hold at every class:
+<a id="72-what-a-reading-proves"></a>
+#### 7.2 What a Reading Proves
 
-- **What a reading proves:**
-  - **A signal is not a violation:** a statistical signal proves no violation by anyone. Whether a violation occurred is for a forum.
-  - **Stable is not acceptable:** a process in control can still cause unacceptable harm. Sustained harm is examined even within the control limits.
-  - **A steady process does not answer the one harmed:** a result within the limits may be a reason not to change the process. It is never a reason to refuse, delay, or reduce care, an explanation, or remedy for a sentient the process harmed.
-  - **No blame or ranking of individuals:** no measure under this Subcore is used to rank, reward, or blame individual staff. Individual accountability runs through its own procedures.
-- **Thin data and required reviews:**
-  - **Thin data:** where results are too few or too inconsistent for a finding, the Operating Party says so and examines individual cases and near misses directly. Until it has enough data of its own, it may read its figures against comparable processes elsewhere.
-  - **No delay:** no statistical test delays or displaces a required investigation, review, or evaluation.
-- **Honest publication:**
-  - **No gaming:** tolerances are not set, measures not chosen, and data not grouped to make results look better than they are. Doing so fails [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (*Must not*).
-  - **Privacy:** measures are published as non-identifying totals. Detail that could identify a sentient or reveal a protected location is combined or withheld.
-  - **Understandable:** published results are presented in a form affected sentients can understand, under [**Article XX**](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
+At every class, statistical readings carry strict limits on what they can and cannot establish:
+
+- **A signal is not a violation:** a statistical signal proves no violation by anyone. Whether a violation occurred is for a forum.
+- **Stable is not acceptable:** a process in control can still cause unacceptable harm. Sustained harm is examined even within the control limits.
+- **A steady process does not answer the one harmed:** a result within the limits may be a reason not to change the process. It is never a reason to refuse, delay, or reduce care, an explanation, or remedy for a sentient the process harmed.
+- **No blame or ranking of individuals:** no measure under this Subcore is used to rank, reward, or blame individual staff. Individual accountability runs through its own procedures.
+
+<a id="73-thin-data-and-required-reviews"></a>
+#### 7.3 Thin Data and Required Reviews
+
+Sparse figures never block direct case examination or required reviews:
+
+- **Thin data:** where results are too few or too inconsistent for a finding, the Operating Party says so and examines individual cases and near misses directly. Until it has enough data of its own, it may read its figures against comparable processes elsewhere.
+- **No delay:** no statistical test delays or displaces a required investigation, review, or evaluation.
+
+<a id="74-honest-publication"></a>
+#### 7.4 Honest Publication
+
+Published measures must be non-gamed, privacy-preserving, and comprehensible to affected sentients:
+
+- **No gaming:** tolerances are not set, measures not chosen, and data not grouped to make results look better than they are. Doing so fails [Chapter Two §15.2 Institutional Development](core_02.040_stewardship_capacity_principles.md#152-institutional-development) (*Must not*).
+- **Privacy:** measures are published as non-identifying totals. Detail that could identify a sentient or reveal a protected location is combined or withheld.
+- **Understandable:** published results are presented in a form affected sentients can understand, under [**Article XX**](core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
 
 <a id="8-learning-and-competence"></a>
 ### 8. Learning and Competence

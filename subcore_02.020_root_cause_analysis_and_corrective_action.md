@@ -98,20 +98,29 @@ Scale the depth of the inquiry to the harm, risk, and uncertainty. For all other
 
 The Operating Party must open an analysis when any of the following comes to its attention. A plausible connection to its operations is enough to begin. The investigation determines what contributed. No statistical test, referral, or completed violation proceeding is a prerequisite.
 
-**Harm and danger:**
+<a id="41-harm-and-danger"></a>
+#### 4.1 Harm and Danger
+
+Single incidents of serious harm, rights violations, near misses, or security failures require analysis:
 
 - **Death or serious harm:** a death, serious bodily injury, or severe psychological harm that operations caused or may have contributed to.
 - **Rights:** evidence of a material violation of a Rights Floor.
 - **Near miss:** serious harm was narrowly avoided, including when a safeguard failed and only an intervention or chance prevented harm.
 - **Information and security:** a material security, privacy, or data protection failure, even if the full consequences are unknown.
 
-**Recurring or persistent problems:**
+<a id="42-recurring-or-persistent-problems"></a>
+#### 4.2 Recurring or Persistent Problems
+
+Repeated failures, sustained out-of-tolerance performance, or failed prior fixes also trigger analysis:
 
 - **Repeated failures or complaints:** the same failure recurs, or complaints recur about the same problem. Opening the analysis decides nothing about individual responsibility.
 - **Unacceptable results:** performance remains outside the applicable tolerance, even when the process is statistically stable.
 - **Failed correction:** an earlier corrective measure fails to address the cause, the problem returns, or the measure shifts the harm elsewhere.
 
-**Other concerns:** the Operating Party may also open an analysis on an isolated complaint, an early warning, or another credible concern. This discretion applies only where no rule already requires investigation.
+<a id="43-other-concerns"></a>
+#### 4.3 Other Concerns
+
+The Operating Party may also open an analysis on an isolated complaint, an early warning, or another credible concern. This discretion applies only where no rule already requires investigation.
 
 <a id="5-immediate-containment-and-evidence-preservation"></a>
 ### 5. Immediate Containment and Evidence Preservation
@@ -149,13 +158,19 @@ The Operating Party must act as soon as it detects danger or a risk of losing ev
 
 The evaluator reconstructs the sequence of events, hears affected sentients and those who did the work, and tests competing explanations against the evidence. Participation must be safe and proportionate to the impact. Identifying human error alone never completes the analysis.
 
-**Examine each relevant source of failure:**
+<a id="61-sources-of-failure"></a>
+#### 6.1 Sources of Failure
+
+The inquiry examines design, working circumstances, and governance together:
 
 - **Design and dependencies:** process design, equipment, data quality, communication, missing safeguards, and failures in connected systems or external services.
 - **Working circumstances:** staffing, capacity, workload, fatigue, funding, time, training, supervision, retained competence, and individual conduct.
 - **Governance:** incentives, conflicting performance measures, leadership, institutional culture, and rules, including defects in this Constitution.
 
-**Document the reasoning:** distinguish primary and contributing causes, including direct, indirect, delayed, and cumulative effects. State what evidence supports or contradicts each explanation, which plausible alternatives were rejected and why, the level of confidence, and what remains unknown. Where the evidence cannot establish a cause, document the limits and what further evidence could resolve them.
+<a id="62-documenting-the-reasoning"></a>
+#### 6.2 Documenting the Reasoning
+
+The analysis distinguishes primary and contributing causes, including direct, indirect, delayed, and cumulative effects. It states what evidence supports or contradicts each explanation, which plausible alternatives were rejected and why, the level of confidence, and what remains unknown. Where the evidence cannot establish a cause, the evaluator documents the limits and what further evidence could resolve them.
 
 <a id="7-independence-and-conflicts-of-interest"></a>
 ### 7. Independence and Conflicts of Interest
@@ -171,12 +186,18 @@ The evaluator reconstructs the sequence of events, hears affected sentients and 
 
 *In plain terms: whoever made, ran, or approved what failed cannot lead the inquiry into why it failed. Only the smallest operations, Class P and L, may choose their own lead, and even they lose that choice when the failure is serious. From Class C up, every analysis is led from outside the body, by a lead an independent office assigns by lot.*
 
-**Lead evaluator:** every analysis has one lead evaluator, named before the analysis begins. The lead's role, qualifications, and a signed declaration of conflicts are published, and the declaration is updated if anything in it changes. Who names the lead depends on the class of the System or Institution under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) or [Subcore 9-A Institution Class and Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items):
+<a id="71-lead-evaluator"></a>
+#### 7.1 Lead Evaluator
+
+Every analysis has one lead evaluator, named before the analysis begins. The lead's role, qualifications, and a signed declaration of conflicts are published, and the declaration is updated if anything in it changes. Who names the lead depends on the class of the System or Institution under [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification) or [Subcore 9-A Institution Class and Evaluation Items](subcore_09.010_institution_class_evaluation_items.md#subcore-9-a-institution-class-and-evaluation-items):
 
 - **Class C and above:** the lead is always independent and is assigned as this section sets out below. The Operating Party never names it; and
 - **Class P and L:** the Operating Party may name an unconflicted lead from within its own Material Control Line, unless one of the conditions below requires an independent lead.
 
-**Who is conflicted:** a sentient is conflicted, and may not lead, direct, or approve the findings of an analysis, where they:
+<a id="72-who-is-conflicted"></a>
+#### 7.2 Who Is Conflicted
+
+A sentient is conflicted, and may not lead, direct, or approve the findings of an analysis, where they:
 
 - **Took part:** designed, ran, supervised, or approved the operation, decision, or safeguard under review, or set its budget or staffing;
 - **Answer to someone who took part:** report to, or are paid, appraised, or promoted by, a sentient who took part;
@@ -185,24 +206,35 @@ The evaluator reconstructs the sequence of events, hears affected sentients and 
 
 A conflicted sentient may still give evidence and help reconstruct events.
 
-**When a Class P or L lead must be independent:** the lead must be outside the Operating Party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
+<a id="73-when-a-class-p-or-l-lead-must-be-independent"></a>
+#### 7.3 When a Class P or L Lead Must Be Independent
 
-- **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;
-- **Failed correction:** an earlier internal analysis of the same problem was followed by recurrence or a failed correction;
-- **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation);
-- **No one unconflicted inside:** no unconflicted lead is available within the Operating Party;
-- **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted; or
-- **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws the analysis by lot in its published sample of at least one in ten of the other Class P and L analyses opened per year. So that every analysis can be drawn, the Operating Party notifies the office when it opens one, before it names a lead.
+The lead must be outside the Operating Party's [Material Control Line](definitions/governance_architecture.md#defa-s48-material-control-line) where any of these holds:
 
-**How an independent lead is chosen:** whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
+- **Harm, recurrence, and institutional involvement:**
+  - **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;
+  - **Failed correction:** an earlier internal analysis of the same problem was followed by recurrence or a failed correction;
+  - **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation);
+- **Capacity, challenges, and sampling:**
+  - **No one unconflicted inside:** no unconflicted lead is available within the Operating Party;
+  - **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted; or
+  - **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws the analysis by lot in its published sample of at least one in ten of the other Class P and L analyses opened per year. So that every analysis can be drawn, the Operating Party notifies the office when it opens one, before it names a lead.
+
+<a id="74-how-an-independent-lead-is-chosen"></a>
+#### 7.4 How an Independent Lead Is Chosen
+
+Whatever the class, the Operating Party never chooses its own independent lead. It asks the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office), which assigns a lead by lot from its roster after screening for conflicts, or leads the analysis itself, under its [§4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). An independent lead:
 
 - **Sees what it needs:** has the access to information, sites, and staff that an Independent Body has under [Chapter Seven §6.2 Access to Information](core_07.000_independent_bodies.md#62-access-to-information);
 - **Is paid at arm's length:** is paid by the office at its published rate. The Operating Party repays the office's cost and may not withhold or vary it because of the findings; and
 - **Controls the findings:** writes and publishes the findings. The Operating Party may answer, and its answer is published beside them, but it may not edit or delay them.
 
-**Separate from blame:** an evaluator identifies causes and recommends changes. Individual accountability is decided by a separate lawful process. An account given to an evaluator in good faith is not used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, and the facts it describes may still be proved by other evidence.
+<a id="75-separation-from-blame-and-enforcement"></a>
+#### 7.5 Separation from Blame and Enforcement
 
-**Enforcement:** enforcement evaluations always have an independent lead under [Subcore 18-B §5 Root-Cause Evaluation](subcore_18.020_special_enforcement_procedure.md#5-root-cause-evaluation).
+An evaluator identifies causes and recommends changes. Individual accountability is decided by a separate lawful process. An account given to an evaluator in good faith is not used to discipline or penalize the sentient who gave it, except as evidence of deliberate harm or concealment, and the facts it describes may still be proved by other evidence.
+
+Enforcement evaluations always have an independent lead under [Subcore 18-B §5 Root-Cause Evaluation](subcore_18.020_special_enforcement_procedure.md#5-root-cause-evaluation).
 
 <a id="8-corrective-and-preventive-action"></a>
 ### 8. Corrective and Preventive Action
@@ -218,30 +250,47 @@ A conflicted sentient may still give evidence and help reconstruct events.
 
 *In plain terms: each correction needs someone able to make it, a deadline, and a way to tell whether it worked. Corrections at larger or riskier bodies, and a random sample of the rest, are checked by an independent auditor, and only that auditor can declare them fixed.*
 
-The Operating Party must document a corrective and preventive action plan and carry out the measures within its authority.
+<a id="81-action-plan-requirements"></a>
+#### 8.1 Action Plan Requirements
+
+The Operating Party must document a corrective and preventive action plan and carry out the measures within its authority:
 
 - **Match action to cause:** explain what each change addresses, what resources it needs, who is responsible, when it is due, and how effectiveness will be tested. Refer decisions beyond the operator's authority to the body that can make them.
 - **Prevent recurrence:** examine other operations exposed to the same cause and extend applicable safeguards to them. If the cause is uncertain, assign further investigation, maintain interim protection, and specify the next review.
 - **Deadlines:** observe every applicable deadline for protection, reporting, investigation, correction, and review. The plan cannot extend those deadlines or replace a binding order.
 
-**Audit bar:** an independent auditor checks a correction where any of these holds:
+<a id="82-audit-bar"></a>
+#### 8.2 Audit Bar
 
-- **Class C and above:** the correction comes from an analysis at a Class C or higher System or Institution;
-- **Serious harm:** it addresses a cause of serious harm under §7 (*Independence and Conflicts of Interest*);
-- **Replacement:** it replaces a correction that failed;
-- **Ordered or challenged:** a forum ordered it, or upheld a challenge to it; or
-- **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws it by lot in its published sample of at least one in ten of the other Class P and L corrections closed per year.
+An independent auditor verifies a correction where any of these holds:
 
-**Who audits:** the auditor is drawn by lot from the roster under [Subcore 7-T §4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). The auditor is never the lead who recommended the correction, and never a sentient conflicted under §7 (*Independence and Conflicts of Interest*). At Class A and B, the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) also verifies the figures the verdict rests on. The Operating Party repays the cost through the office, as it does for an independent lead.
+- **Class and severity triggers:**
+  - **Class C and above:** the correction comes from an analysis at a Class C or higher System or Institution;
+  - **Serious harm:** it addresses a cause of serious harm under §7 (*Independence and Conflicts of Interest*);
+- **Failure, order, and sampling triggers:**
+  - **Replacement:** it replaces a correction that failed;
+  - **Ordered or challenged:** a forum ordered it, or upheld a challenge to it; or
+  - **Spot check:** the [Subcore 7-T Public Root-Cause Evaluation Office](subcore_07.200_public_root_cause_evaluation_office.md#subcore-7-t-public-root-cause-evaluation-office) draws it by lot in its published sample of at least one in ten of the other Class P and L corrections closed per year.
 
-**What the auditor checks:**
+<a id="83-who-audits"></a>
+#### 8.3 Who Audits
+
+The auditor is drawn by lot from the roster under [Subcore 7-T §4 The Evaluator Roster](subcore_07.200_public_root_cause_evaluation_office.md#4-the-evaluator-roster). The auditor is never the lead who recommended the correction, and never a sentient conflicted under §7 (*Independence and Conflicts of Interest*). At Class A and B, the [Subcore 7-G Public Audit Office](subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) also verifies the figures the verdict rests on. The Operating Party repays the cost through the office, as it does for an independent lead.
+
+<a id="84-what-the-auditor-verifies"></a>
+#### 8.4 What the Auditor Verifies
+
+The independent auditor reviews the plan, completion, effectiveness, and (at higher classes) durability of each correction:
 
 - **Plan check:** before work starts, the auditor confirms that each correction has an owner, a deadline, and an effectiveness test that could show the correction failed. A test that could not show failure goes back to be rewritten;
 - **Completion check:** the auditor confirms the work was done as planned, from documents, site visits, and interviews with staff;
 - **Effectiveness check:** at the planned test date, the auditor re-measures against the baseline under §10 (*Verification of Effectiveness*) and looks for harm shifted elsewhere; and
-- **Durability check:** at Class A and B, the auditor checks again that the improvement held, within a review interval of eighteen months to two years after the correction is verified. A correction that did not hold is failed.
+- **Durability check:** at Class A and B, the auditor verifies again that the improvement held, within a review interval of eighteen months to two years after the correction is verified. A correction that did not hold is failed.
 
-**Audit verdict:** only the auditor may mark an audited correction verified. The verdict is one of these:
+<a id="85-audit-verdict"></a>
+#### 8.5 Audit Verdict
+
+Only the auditor may mark an audited correction verified. The verdict is one of these:
 
 - **Verified:** the correction worked and is closed;
 - **Not yet shown:** the correction stays open, with a new test date that the auditor sets; or
