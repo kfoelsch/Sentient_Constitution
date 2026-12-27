@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2777
+# Archived doc_architecture move history: moves 2626–2778
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -314,3 +314,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand seven hundred and seventy-sixth move (Tier 3 section_split: clear final 9 Chapter Eight entries — 100% of Chapter Eight now at 0, 91 → 82, custodian, asked in session, 2026-12-27, layout only).** Split all 9 remaining `SECTION-SPLIT-01` entries across Chapter Eight into numbered subsections with lead-in prose (`subcore_08.050_system_certification_record_contents.md` §3.3 → §§3.3.1–3.3.3, §3.4 → §§3.4.1–3.4.3, §3.9 → §§3.9.1–3.9.3; `subcore_08.060_system_alignment_certification_records_recertification.md` §3.2 → §§3.2.1–3.2.3, §4.2 → §§4.2.1–4.2.3, §5.1 → §§5.1.1–5.1.3, §6.1 → §§6.1.1–6.1.2, §6.5 → §§6.5.1–6.5.3; and `subcore_08.070_duties_by_system_class.md` §9.1 → §§9.1.1–9.1.3), bringing **100% of Chapter Eight** (all 7 subcores plus `core_08.000`) to **0** in `SECTION-SPLIT-01`. Also converted three inline-semicolon lists in `subcore_08.050` §3.4.1 to comma-separated lists, shrinking `tools/architecture/baselines/structure_density.json` by 3 (1654 → 1651), shrank `tools/architecture/baselines/section_split.json` (91 → 82), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Two thousand seven hundred and seventy-seventh move (Draft Subcore 7-E public risk office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§3, 3.3, 4.4, 5, 5.1, 5.3, 6, 6.1, 6.2, 6.3, 7.3, 8 in all 19 languages. Compared these sections with the signed baseline at move 2178; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+
+**Two thousand seven hundred and seventy-eighth move (Draft Subcore 7-G public audit office, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5, 6, 7 in all 19 languages. Compared these sections with the signed baseline at move 1574; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.

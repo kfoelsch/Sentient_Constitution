@@ -35,9 +35,12 @@ This file is the constitutional owner of definitions on **development, family, a
   - limits on forced separation; and
   - synthetic, hybrid, or operator-controlled creation of new sentients.
 - **Neighboring homes:**
-  - **Ordinary pregnancy and childbirth:** these remain under reproductive autonomy and, after a child exists, developing-sentient care — not Instantiation Consent liability.
+  - **Ordinary pregnancy and childbirth:** these remain under [Reproductive Autonomy](development_family_care.md#defp-s46-reproductive-autonomy) and, after a child exists, [Developing Sentient](development_family_care.md#defp32-developing-sentient) care — not [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) liability (see [Article VIII-C](../core_04.010_rights_part_b.md#article-viii-c-creating-new-sentients) (*Creating New Sentients*)).
   - **Developing sentients:** developing-sentient status, best-interest decisions, and graduated capability live in [**Def.P3** *Developing Sentient, Best-Interest Standard, and Graduated Capability*](development_family_care.md#defp3-developing-sentient-best-interest-standard-and-graduated-capability) under [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*).
-- **Owner floor:** implements [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*), [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*), and [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
+- **Owner floor:** implements:
+  - [Article VIII-A](../core_04.010_rights_part_b.md#article-viii-a-family-and-care-relationships) (*Family and Care Relationships*);
+  - [Article VIII-B](../core_04.010_rights_part_b.md#article-viii-b-reproductive-and-lineage-autonomy) (*Reproductive and Lineage Autonomy*); and
+  - [Article VIII-G](../core_04.010_rights_part_b.md#article-viii-g-non-separation) (*Non-Separation*).
 
 **Topic group members.** This group comprises:
 - [Family and Care Relationships](development_family_care.md#defp-s42-family-and-care-relationships) — relationships of support and intimacy that sentients choose.
@@ -61,12 +64,6 @@ This nested sub-block is the joint home for creation and creator-stewardship def
 - **Article VIII-C** (*Creating New Sentients*);
 - **Article VIII-D** (*Large-Scale Creation*); and
 - **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*).
-
-**Sub-block members.** This sub-block comprises:
-
-- [Derived Sentient](development_family_care.md#defp-s41-derived-sentient) — who was created by derivation;
-- [Instantiation Consent](development_family_care.md#defp-s43-instantiation-consent) — consent and best-interest rules for synthetic, hybrid, or operator-controlled creation of a new sentient; and
-- [Parent-System Relationship](development_family_care.md#defp-s45-parent-system-relationship) — what the creator may and may not do.
 
 ---
 
