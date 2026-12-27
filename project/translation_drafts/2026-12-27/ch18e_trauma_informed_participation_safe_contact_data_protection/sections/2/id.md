@@ -1,5 +1,5 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 3bc4829a2285943dd9fe7df6ac07bfb165c140beb7290b60fab3429d9ea056a7 -->
+<!-- source-file-sha256: 7bf3c281e1e5c9bb588364bc1eac767c5a1523513f7ecc5479d6ab7944fe896f -->
 <!-- canonical-section-sha256: 2bb6e39385a01d8aef5993ebf193f6389e1d4373aae0d090956a44a8f338eb3c -->
 <!-- source-title: 2. Why Contact and Participation Must Be Safe -->
 <!-- source-anchor: #2-why-contact-and-participation-must-be-safe -->
@@ -25,5 +25,5 @@ Makhluk berkesadaran dapat berpindah antara layanan krisis, penyelidik, forum, d
 - Prinsip: [Bab Dua §4 Keselamatan](core_02.000_values_principles.md#4-safety-harm-constraint) dan [§6.1 Koreksi dan Pemulihan](core_02.000_values_principles.md#61-correction-and-remedy).
 - Pasal-Pasal Bab Empat:
   - **Pasal III-A** (*Kelangsungan Hidup*);
-  - **Pasal VII-A** (*Kepemilikan atas Tubuh Sendiri*); and
+  - **Pasal VII-A** (*Kepemilikan atas Tubuh Sendiri*);
   - **Pasal XXVIII-H** (*Catatan Integrasi, Batas Pengungkapan, dan Pencegahan Agregasi*).

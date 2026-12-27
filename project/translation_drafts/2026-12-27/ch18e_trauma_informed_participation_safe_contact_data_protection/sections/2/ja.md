@@ -1,5 +1,5 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 3bc4829a2285943dd9fe7df6ac07bfb165c140beb7290b60fab3429d9ea056a7 -->
+<!-- source-file-sha256: 7bf3c281e1e5c9bb588364bc1eac767c5a1523513f7ecc5479d6ab7944fe896f -->
 <!-- canonical-section-sha256: 2bb6e39385a01d8aef5993ebf193f6389e1d4373aae0d090956a44a8f338eb3c -->
 <!-- source-title: 2. Why Contact and Participation Must Be Safe -->
 <!-- source-anchor: #2-why-contact-and-participation-must-be-safe -->
@@ -25,5 +25,5 @@
 - 原則： [第2章 §4 安全](core_02.000_values_principles.md#4-safety-harm-constraint)および[§6.1 是正と救済](core_02.000_values_principles.md#61-correction-and-remedy).
 - 第4章の条文：
   - **第III-A条** (*生存*);
-  - **第VII-A条** (*身体の自己所有*); and
+  - **第VII-A条** (*身体の自己所有*);
   - **第XXVIII-H条** (*統合記録、開示の境界、集約防止*).

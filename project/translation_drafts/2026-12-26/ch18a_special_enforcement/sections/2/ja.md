@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: ba3755c7060ff091d8e3c07da52b1e8f3dd754718c081af56b0a7293a74c7c56 -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: a7ee18e816ff51b88a1a72f12465fcca17d88a7b71eb525471d57c93f7f90a39 -->
 <!-- source-title: 2. Why Special Enforcement Exists -->
 <!-- source-anchor: #2-why-special-enforcement-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">参照</span></strong></summary>
 
-- 上流：[第十八章 §2 執行が存在する理由](core_17.000_enforcement.md#2-why-enforcement-exists)。
+- 上流：[第十八章 §2 執行が存在する理由](core_18.000_enforcement.md#2-why-enforcement-exists)。
 - 併読：[第XXIX条：確認された違反後の正義](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)。
 
 </details>
@@ -35,7 +35,7 @@
   - [二つの憲法上の目的](core_00.000_preamble.md#two-constitutional-aims)のうち本ファイルが仕える両目的：
     - [繁栄](core_00.000_preamble.md#flourishing)：なお危険な者から有感者を守る。
     - [継続性](core_00.000_preamble.md#continuity)：権利に基づくものの回収により害を修復できる。
-- 第二章の原則：
+- 第二章の原則 (*価値と原則*)：
   - [§3.3 侮辱的手続の禁止](core_02.000_values_principles.md#33-anti-degrading-process)；
   - [§12.1.1 必要性](core_02.020_interaction_interpretation.md#1211-necessity)；
   - [§12.1.3 比例性](core_02.020_interaction_interpretation.md#1213-proportionality)；

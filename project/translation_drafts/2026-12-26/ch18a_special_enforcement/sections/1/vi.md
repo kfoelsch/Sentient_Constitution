@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Truy xuất</span></strong></summary>
 
-- Phía trước: [Chương Mười tám §8 Chuyển đến thi hành đặc biệt](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- Phía trước: [Chương Mười tám §8 Chuyển đến thi hành đặc biệt](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - Đọc cùng: [Tiểu lõi 18-B §1 Mục đích, Vai trò và Phạm vi](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **Vai trò:** Vị trí của tệp này
 
-- Tệp nhận các bước do [Chương Mười tám §8 Chuyển đến thi hành đặc biệt](core_17.000_enforcement.md#8-routing-to-special-enforcement) chuyển đến. Phần còn lại của lệnh theo [Chương Mười tám Thi hành](core_17.000_enforcement.md#chapter-eighteen-enforcement).
-- Tệp bổ sung cho các mục 3 đến 7 của [Chương Mười tám](core_17.000_enforcement.md#chapter-eighteen-enforcement) và không hạ chuẩn. Tệp không thêm loại hệ quả hay mở lại lệnh nào.
+- Tệp nhận các bước do [Chương Mười tám §8 Chuyển đến thi hành đặc biệt](core_18.000_enforcement.md#8-routing-to-special-enforcement) chuyển đến. Phần còn lại của lệnh theo [Chương Mười tám Thi hành](core_18.000_enforcement.md#chapter-eighteen-enforcement).
+- Tệp bổ sung cho các mục 3 đến 7 của [Chương Mười tám Thi hành](core_18.000_enforcement.md#chapter-eighteen-enforcement) và không hạ chuẩn. Tệp không thêm loại hệ quả hay mở lại lệnh nào.
 - Đọc các quy tắc cùng **Điều XXIX** (*Công lý sau vi phạm đã xác minh*) để không bước nào thành trả thù, tàn ác hay trừng phạt lần hai.
 
 Mỗi bước trong tệp áp dụng các nguyên tắc sau:
@@ -35,7 +35,7 @@ Mỗi bước trong tệp áp dụng các nguyên tắc sau:
 
 Tệp nêu cách áp dụng các nguyên tắc khi liên quan tiền, tài sản hoặc vũ lực mà không nhắc lại chúng.
 
-**Phạm vi chương:** Chương bao gồm:
+**Phạm vi tiểu phần:** Chương bao gồm:
 
 - **tiền và thu giữ:** phong tỏa, thu giữ, lấy hay thu hồi tiền, quỹ hoặc tài sản khác, gồm bảo vệ sinh kế của hữu cảm và người phụ thuộc;
 - **nguy cơ bạo lực:** mọi việc dùng hoặc đe dọa dùng vũ lực và thi hành lệnh khi có thể dự liệu hợp lý bạo lực, ưu tiên giảm căng thẳng và chỉ dùng vũ lực cuối cùng;

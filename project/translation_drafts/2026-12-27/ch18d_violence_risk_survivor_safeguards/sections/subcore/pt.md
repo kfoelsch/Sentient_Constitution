@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 8d2f5469d6a10e06cb23d29d2ad7451e564577cc96ff09d5466f0649c9b9ee90 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: b3363f750ced8afa314442df2d06dcc30df8f07ae0d2fa854e5f4a29f279b86f -->
 <!-- source-title: SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS -->
 <!-- source-anchor: #subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Posição no corpus (não normativa): estrutura do arquivo e regras de leitura</span></strong></summary>
 
-> Este arquivo é **parte da Constituição dos Seres Sencientes** e é **vinculante apenas em conjunto** com o restante do núcleo e do subnúcleo, lidos como um só texto. Contém o **Subnúcleo 18-D** sob [Capítulo Dezoito](core_18.000_enforcement.md#chapter-eighteen-enforcement) — salvaguardas constitucionais vinculantes para qualquer ser senciente que busque proteção contra a violência, esteja sob risco crível de violência ou tenha sobrevivido a ela, incluindo abuso doméstico, perseguição, ameaças direcionadas, crimes violentos, tráfico e retaliação. A ordem de leitura, a distinção entre textos vinculantes e de apoio e os metadados da edição do corpus são mantidos em [README.md](README.md).
+> Este arquivo é **parte da Constituição dos Seres Sencientes** e é **vinculante apenas em conjunto** com o restante do núcleo e do subnúcleo, lidos como um só texto. Contém o **Subnúcleo 18-D** sob [Capítulo Dezoito Execução](core_18.000_enforcement.md#chapter-eighteen-enforcement) — salvaguardas constitucionais vinculantes para qualquer ser senciente que busque proteção contra a violência, esteja sob risco crível de violência ou tenha sobrevivido a ela, incluindo abuso doméstico, perseguição, ameaças direcionadas, crimes violentos, tráfico e retaliação. A ordem de leitura, a distinção entre textos vinculantes e de apoio e os metadados da edição do corpus são mantidos em [README.md](README.md).
 >
 > **Origem:** [Capítulo Dezoito: Execução](core_18.000_enforcement.md#chapter-eighteen-enforcement) e [Artigo III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Sobrevivência*).
 > **Destino:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversidade, justiça para pessoas com deficiência e participação sensível ao trauma*).

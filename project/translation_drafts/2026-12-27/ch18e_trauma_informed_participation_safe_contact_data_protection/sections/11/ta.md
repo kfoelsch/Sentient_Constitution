@@ -1,5 +1,5 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 3bc4829a2285943dd9fe7df6ac07bfb165c140beb7290b60fab3429d9ea056a7 -->
+<!-- source-file-sha256: 7bf3c281e1e5c9bb588364bc1eac767c5a1523513f7ecc5479d6ab7944fe896f -->
 <!-- canonical-section-sha256: 54c190740df9dbcbee915cf9bb336f2bb15cfe64293e7f1423f4e21d70b305b8 -->
 <!-- source-title: 11. Training, Evaluation, and Accountability -->
 <!-- source-anchor: #11-training-evaluation-and-accountability -->

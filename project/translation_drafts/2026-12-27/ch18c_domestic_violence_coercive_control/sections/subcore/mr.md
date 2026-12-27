@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">संग्रहातील स्थान (अप्रवर्तनीय): फाइलची रचना आणि वाचनाचे नियम</span></strong></summary>
 
-> ही फाइल **संवेदनशील जीवांच्या संविधानाचा भाग** आहे आणि मुख्य मजकूर व उपखंडाच्या उर्वरित भागासह एकच मजकूर म्हणून वाचल्यावरच **बंधनकारक** आहे. यात **उपखंड 18-C** आहे जो अंतर्गत [अध्याय अठरा](core_18.000_enforcement.md#chapter-eighteen-enforcement) — घरगुती हिंसा, निकट जोडीदाराचा गैरवर्तन, घरातील गैरवर्तन आणि नात्यांतील जबरदस्तीच्या नियंत्रणासाठी बंधनकारक घटनात्मक संरक्षण. वाचनक्रम, बंधनकारक व सहाय्यक मजकुराचे विभाजन आणि संग्रहाच्या आवृत्तीचा मेटाडेटा येथे राखला जातो [README.md](README.md).
+> ही फाइल **संवेदनशील जीवांच्या संविधानाचा भाग** आहे आणि मुख्य मजकूर व उपखंडाच्या उर्वरित भागासह एकच मजकूर म्हणून वाचल्यावरच **बंधनकारक** आहे. यात **उपखंड 18-C** आहे जो अंतर्गत [प्रकरण अठरा: अंमलबजावणी](core_18.000_enforcement.md#chapter-eighteen-enforcement) — घरगुती हिंसा, निकट जोडीदाराचा गैरवर्तन, घरातील गैरवर्तन आणि नात्यांतील जबरदस्तीच्या नियंत्रणासाठी बंधनकारक घटनात्मक संरक्षण. वाचनक्रम, बंधनकारक व सहाय्यक मजकुराचे विभाजन आणि संग्रहाच्या आवृत्तीचा मेटाडेटा येथे राखला जातो [README.md](README.md).
 >
 > **पूर्वस्रोत:** [अध्याय अठरा अंमलबजावणी](core_18.000_enforcement.md#chapter-eighteen-enforcement) आणि [अनुच्छेद आठ](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*कुटुंब, काळजी आणि विकासशील संवेदनशील जीव*).
 > **पुढील संदर्भ:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*नात्यांतील जबरदस्तीचे नियंत्रण, निकट संबंधांतील सत्ता आणि वर्चस्वविरोधी मार्गदर्शन*).

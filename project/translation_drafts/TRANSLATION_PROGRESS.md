@@ -359,6 +359,15 @@ in each locale. Full fresh drafting would involve about
 19 locales, plus link and fidelity review. These are source-word estimates.
 The remaining passages are pending and drafts are unreviewed and unpublished.
 
+## Subcore 18 translation reference refresh (2026-12-27)
+
+Rechecked 18-A through 18-E against their current English revisions.
+The drafted sections changed only in citation labels, citation placement,
+or the 18-A scope label. Updated source and draft hashes, corrected 266
+legacy Chapter 17 link targets in 18-A, and removed stray English list
+conjunctions in 18-C through 18-E. Coverage remains partial where previously
+marked. All drafts remain unreviewed and unpublished.
+
 ## Required evaluation for each source
 
 Before updating a translation, compare the current English source with the

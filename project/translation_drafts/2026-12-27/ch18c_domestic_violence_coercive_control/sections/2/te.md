@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 54c7469aea014c8fb0369ff773124551a434fff2389e25839518a39ad64e5b4c -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: 4951a0b3ee8e064d308c4d45d1cd6877708b1a2de8e1f0b4e07b4203144a412a -->
 <!-- source-title: 2. Why Domestic Violence and Coercive Control Need a Dedicated Floor -->
 <!-- source-anchor: #2-why-domestic-violence-and-coercive-control-need-a-dedicated-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,8 +22,8 @@
 **ఆధారం:**
 
 - ప్రస్తావన: [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad) మరియు [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) (**వికాసం** మరియు **కొనసాగింపు**).
-- రెండవ అధ్యాయం సూత్రాలు: [§4 భద్రత](core_02.000_values_principles.md#4-safety-harm-constraint) మరియు [§7 స్వేచ్ఛ (పరిమిత స్వయంకర్తృత్వం)](core_02.000_values_principles.md#7-freedom-bounded-agency).
+- రెండవ అధ్యాయం సూత్రాలు (*విలువలు మరియు సూత్రాలు*): [§4 భద్రత](core_02.000_values_principles.md#4-safety-harm-constraint) మరియు [§7 స్వేచ్ఛ (పరిమిత స్వయంకర్తృత్వం)](core_02.000_values_principles.md#7-freedom-bounded-agency).
 - నాలుగవ అధ్యాయం అధికరణాలు:
   - **అధికరణం VIII** (*కుటుంబం, సంరక్షణ మరియు అభివృద్ధి చెందుతున్న చైతన్య జీవులు*);
-  - **అధికరణం X-A** (*స్వయంకర్తృత్వం మరియు తారుమారు నుండి స్వేచ్ఛ*); and
+  - **అధికరణం X-A** (*స్వయంకర్తృత్వం మరియు తారుమారు నుండి స్వేచ్ఛ*);
   - **అధికరణం XXVIII-H** (*సమీకరణ రికార్డులు, వెల్లడింపు పరిమితులు మరియు సమీకరణ నిరోధం*).

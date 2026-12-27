@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">पाठ में स्थान (गैर-प्रवर्तनीय): फ़ाइल की संरचना और पढ़ने के नियम</span></strong></summary>
 
-> यह फ़ाइल **संवेदनशील प्राणियों के संविधान का भाग** है और मूल पाठ तथा उपखंड के शेष भाग के साथ एक पाठ के रूप में पढ़े जाने पर ही **बाध्यकारी** है। इसमें **उपखंड 18-C** है जिसके अंतर्गत [अध्याय अठारह](core_18.000_enforcement.md#chapter-eighteen-enforcement) — घरेलू हिंसा, अंतरंग साथी के दुर्व्यवहार, घर के भीतर दुर्व्यवहार और संबंधों में बलपूर्वक नियंत्रण के लिए बाध्यकारी संवैधानिक संरक्षण. पढ़ने का क्रम, बाध्यकारी और सहायक सामग्री का विभाजन तथा पाठ-संस्करण का मेटाडेटा यहाँ रखा जाता है [README.md](README.md).
+> यह फ़ाइल **संवेदनशील प्राणियों के संविधान का भाग** है और मूल पाठ तथा उपखंड के शेष भाग के साथ एक पाठ के रूप में पढ़े जाने पर ही **बाध्यकारी** है। इसमें **उपखंड 18-C** है जिसके अंतर्गत [अध्याय अठारह: प्रवर्तन](core_18.000_enforcement.md#chapter-eighteen-enforcement) — घरेलू हिंसा, अंतरंग साथी के दुर्व्यवहार, घर के भीतर दुर्व्यवहार और संबंधों में बलपूर्वक नियंत्रण के लिए बाध्यकारी संवैधानिक संरक्षण. पढ़ने का क्रम, बाध्यकारी और सहायक सामग्री का विभाजन तथा पाठ-संस्करण का मेटाडेटा यहाँ रखा जाता है [README.md](README.md).
 >
 > **पूर्ववर्ती स्रोत:** [अध्याय अठारह प्रवर्तन](core_18.000_enforcement.md#chapter-eighteen-enforcement) और [अनुच्छेद आठ](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*परिवार, देखभाल और विकासशील संवेदनशील प्राणी*).
 > **अनुवर्ती स्रोत:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*संबंधों में बलपूर्वक नियंत्रण, अंतरंग शक्ति और प्रभुत्व-विरोधी मार्गनिर्देशन*).

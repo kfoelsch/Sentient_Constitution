@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 54c7469aea014c8fb0369ff773124551a434fff2389e25839518a39ad64e5b4c -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: 4951a0b3ee8e064d308c4d45d1cd6877708b1a2de8e1f0b4e07b4203144a412a -->
 <!-- source-title: 2. Why Domestic Violence and Coercive Control Need a Dedicated Floor -->
 <!-- source-anchor: #2-why-domestic-violence-and-coercive-control-need-a-dedicated-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,8 +22,8 @@ Bạo lực gia đình và kiểm soát cưỡng ép kết hợp đe dọa thể
 **Dựa trên:**
 
 - Lời nói đầu: [Bộ tứ Hiến pháp](core_00.000_preamble.md#constitutional-tetrad) và [Hai Mục tiêu Hiến pháp](core_00.000_preamble.md#two-constitutional-aims) (**Phát triển thịnh vượng** và **Tính liên tục**).
-- Nguyên tắc Chương Hai: [§4 An toàn](core_02.000_values_principles.md#4-safety-harm-constraint) và [§7 Tự do (Năng lực hành động có giới hạn)](core_02.000_values_principles.md#7-freedom-bounded-agency).
+- Nguyên tắc Chương Hai (*Giá trị và Nguyên tắc*): [§4 An toàn](core_02.000_values_principles.md#4-safety-harm-constraint) và [§7 Tự do (Năng lực hành động có giới hạn)](core_02.000_values_principles.md#7-freedom-bounded-agency).
 - Các Điều Chương Bốn:
   - **Điều VIII** (*Gia đình, Chăm sóc và các Thực thể có Cảm nhận đang Phát triển*);
-  - **Điều X-A** (*Năng lực hành động và Tự do khỏi Thao túng*); and
+  - **Điều X-A** (*Năng lực hành động và Tự do khỏi Thao túng*);
   - **Điều XXVIII-H** (*Hồ sơ Tích hợp, Ranh giới Tiết lộ và Chống Tổng hợp*).

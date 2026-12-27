@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 8d2f5469d6a10e06cb23d29d2ad7451e564577cc96ff09d5466f0649c9b9ee90 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: b3363f750ced8afa314442df2d06dcc30df8f07ae0d2fa854e5f4a29f279b86f -->
 <!-- source-title: SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS -->
 <!-- source-anchor: #subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">코퍼스 내 위치(비규범): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> 이 파일은 **감각 있는 존재의 헌법의 일부**이며, 핵심 본문 및 하위 핵심의 나머지 부분과 하나의 텍스트로 읽을 때에만 **구속력을 갖는다**. 이 파일은 다음에 속하는 **하위 핵심 18-D**를 담는다. [제18장](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 폭력으로부터 보호를 구하거나, 신빙성 있는 폭력 위험에 처했거나, 폭력에서 생존한 모든 감각 있는 존재를 위한 구속력 있는 헌법적 보호이다. 가정 내 학대, 스토킹, 표적 위협, 폭력 범죄, 인신매매 및 보복을 포함한다. 읽기 순서, 구속 부분과 지원 부분의 구분, 판본 메타데이터는 다음에 관리된다. [README.md](README.md).
+> 이 파일은 **감각 있는 존재의 헌법의 일부**이며, 핵심 본문 및 하위 핵심의 나머지 부분과 하나의 텍스트로 읽을 때에만 **구속력을 갖는다**. 이 파일은 다음에 속하는 **하위 핵심 18-D**를 담는다. [제18장 집행](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 폭력으로부터 보호를 구하거나, 신빙성 있는 폭력 위험에 처했거나, 폭력에서 생존한 모든 감각 있는 존재를 위한 구속력 있는 헌법적 보호이다. 가정 내 학대, 스토킹, 표적 위협, 폭력 범죄, 인신매매 및 보복을 포함한다. 읽기 순서, 구속 부분과 지원 부분의 구분, 판본 메타데이터는 다음에 관리된다. [README.md](README.md).
 >
 > **상위:** [제18장 집행](core_18.000_enforcement.md#chapter-eighteen-enforcement) 및 [제III-A조](core_04.000_rights_part_a.md#article-iii-a-survival) (*생존*).
 > **하위:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*신경다양성, 장애 정의 및 트라우마를 고려한 참여*).

@@ -1,6 +1,6 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Place dans le corpus (non normative) : structure du fichier et règles de lecture</span></strong></summary>
 
-> Ce fichier fait **partie de la Constitution des êtres sensibles** et n’est **contraignant qu’avec** le reste du chapitre principal et du sous-corpus, lus comme un seul texte. Il contient le **Sous-corpus 18-C** au sein du [Chapitre Dix-Huit](core_18.000_enforcement.md#chapter-eighteen-enforcement) — garanties constitutionnelles contraignantes concernant la violence domestique, les abus du partenaire intime, les abus au foyer et le contrôle coercitif relationnel. L’ordre de lecture, la distinction entre textes contraignants et de soutien, et les métadonnées de l’édition du corpus sont maintenus dans [README.md](README.md).
+> Ce fichier fait **partie de la Constitution des êtres sensibles** et n’est **contraignant qu’avec** le reste du chapitre principal et du sous-corpus, lus comme un seul texte. Il contient le **Sous-corpus 18-C** au sein du [Chapitre Dix-Huit Exécution](core_18.000_enforcement.md#chapter-eighteen-enforcement) — garanties constitutionnelles contraignantes concernant la violence domestique, les abus du partenaire intime, les abus au foyer et le contrôle coercitif relationnel. L’ordre de lecture, la distinction entre textes contraignants et de soutien, et les métadonnées de l’édition du corpus sont maintenus dans [README.md](README.md).
 >
 > **En amont :** [Chapitre Dix-Huit Exécution](core_18.000_enforcement.md#chapter-eighteen-enforcement) et [Article VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Famille, soins et êtres sensibles en développement*).
 > **En aval :** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Contrôle coercitif relationnel, pouvoir intime et orientation contre la domination*).

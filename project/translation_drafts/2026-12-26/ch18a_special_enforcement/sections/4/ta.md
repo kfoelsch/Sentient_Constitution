@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: ae008c5d65dd3c16474ce1edb95e7ae11ea0a8f0f9a949752c0ff1e321f95b95 -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: d70ca4ef31501c85d01f3702d87ca020f84e62e2fc4be3fd683c854b9596742c -->
 <!-- source-title: 4. Money, Assets, and Seizure -->
 <!-- source-anchor: #4-money-assets-and-seizure -->
 <!-- translation-status: AI-assisted, unreviewed -->

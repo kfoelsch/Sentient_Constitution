@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 8d2f5469d6a10e06cb23d29d2ad7451e564577cc96ff09d5466f0649c9b9ee90 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: b3363f750ced8afa314442df2d06dcc30df8f07ae0d2fa854e5f4a29f279b86f -->
 <!-- source-title: SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS -->
 <!-- source-anchor: #subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">কর্পাসে অবস্থান (অকার্যকর): ফাইলের গঠন ও পাঠের নিয়ম</span></strong></summary>
 
-> এই ফাইল **সংবেদনশীল সত্তাদের সংবিধানের অংশ** এবং মূল অধ্যায় ও উপকোরের বাকি অংশের সঙ্গে এক পাঠ হিসেবে পড়লেই **কেবল বাধ্যতামূলক**। এতে [অষ্টাদশ অধ্যায়](core_18.000_enforcement.md#chapter-eighteen-enforcement) এর অধীনে **উপকোর 18-D** রয়েছে। সহিংসতা থেকে সুরক্ষা চাওয়া, সহিংসতার বিশ্বাসযোগ্য ঝুঁকিতে থাকা বা তা থেকে বেঁচে যাওয়া প্রত্যেক সংবেদনশীল সত্তার জন্য এতে বাধ্যতামূলক সাংবিধানিক সুরক্ষা রয়েছে। পারিবারিক নির্যাতন, অনুসরণ করে হয়রানি, লক্ষ্যভিত্তিক হুমকি, সহিংস অপরাধ, পাচার ও প্রতিশোধ এর অন্তর্ভুক্ত। পাঠের ক্রম, বাধ্যতামূলক ও সহায়ক অংশের বিভাজন এবং কর্পাস সংস্করণের তথ্য [README.md](README.md) এ সংরক্ষিত।
+> এই ফাইল **সংবেদনশীল সত্তাদের সংবিধানের অংশ** এবং মূল অধ্যায় ও উপকোরের বাকি অংশের সঙ্গে এক পাঠ হিসেবে পড়লেই **কেবল বাধ্যতামূলক**। এতে [অষ্টাদশ অধ্যায় প্রয়োগ](core_18.000_enforcement.md#chapter-eighteen-enforcement) এর অধীনে **উপকোর 18-D** রয়েছে। সহিংসতা থেকে সুরক্ষা চাওয়া, সহিংসতার বিশ্বাসযোগ্য ঝুঁকিতে থাকা বা তা থেকে বেঁচে যাওয়া প্রত্যেক সংবেদনশীল সত্তার জন্য এতে বাধ্যতামূলক সাংবিধানিক সুরক্ষা রয়েছে। পারিবারিক নির্যাতন, অনুসরণ করে হয়রানি, লক্ষ্যভিত্তিক হুমকি, সহিংস অপরাধ, পাচার ও প্রতিশোধ এর অন্তর্ভুক্ত। পাঠের ক্রম, বাধ্যতামূলক ও সহায়ক অংশের বিভাজন এবং কর্পাস সংস্করণের তথ্য [README.md](README.md) এ সংরক্ষিত।
 >
 > **ঊর্ধ্বসূত্র:** [অষ্টাদশ অধ্যায়: প্রয়োগ](core_18.000_enforcement.md#chapter-eighteen-enforcement) ও [অনুচ্ছেদ III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*বেঁচে থাকা*).
 > **নিম্নসূত্র:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*স্নায়ুবৈচিত্র্য, প্রতিবন্ধিতা ন্যায়বিচার ও ট্রমা-সচেতন অংশগ্রহণ*).

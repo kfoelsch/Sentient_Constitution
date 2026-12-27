@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 54c7469aea014c8fb0369ff773124551a434fff2389e25839518a39ad64e5b4c -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: 4951a0b3ee8e064d308c4d45d1cd6877708b1a2de8e1f0b4e07b4203144a412a -->
 <!-- source-title: 2. Why Domestic Violence and Coercive Control Need a Dedicated Floor -->
 <!-- source-anchor: #2-why-domestic-violence-and-coercive-control-need-a-dedicated-floor -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
 **بنیاد:**
 
 - تمہید: [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad) اور [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) (**فلاح** اور **تسلسل**).
-- باب دوم کے اصول: [§4 حفاظت](core_02.000_values_principles.md#4-safety-harm-constraint) اور [§7 آزادی (محدود اختیار)](core_02.000_values_principles.md#7-freedom-bounded-agency).
+- باب دوم کے اصول (*اقدار اور اصول*): [§4 حفاظت](core_02.000_values_principles.md#4-safety-harm-constraint) اور [§7 آزادی (محدود اختیار)](core_02.000_values_principles.md#7-freedom-bounded-agency).
 - باب چہارم کے آرٹیکل:
   - **آرٹیکل VIII** (*خاندان، نگہداشت اور نشوونما پاتی حساس ہستیاں*);
   - **آرٹیکل X-A** (*اختیار اور ہیرا پھیری سے آزادی*)؛ اور

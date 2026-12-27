@@ -1,6 +1,6 @@
 <!-- locale: ar -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 8d2f5469d6a10e06cb23d29d2ad7451e564577cc96ff09d5466f0649c9b9ee90 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: b3363f750ced8afa314442df2d06dcc30df8f07ae0d2fa854e5f4a29f279b86f -->
 <!-- source-title: SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS -->
 <!-- source-anchor: #subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">موضع النص في المتن (غير ملزم): بنية الملف وقواعد القراءة</span></strong></summary>
 
-> هذا الملف **جزء من دستور الكائنات الواعية** وهو **ملزم فقط بالاقتران** مع بقية المتن والفرع عند قراءتهما نصاً واحداً. يتضمن **الفرع 18-D** ضمن [الفصل الثامن عشر](core_18.000_enforcement.md#chapter-eighteen-enforcement) — ضمانات دستورية ملزمة لكل كائن واعٍ يطلب الحماية من العنف أو يواجه خطراً موثوقاً به أو نجا منه، بما في ذلك الإساءة المنزلية والملاحقة والتهديدات الموجهة والجريمة العنيفة والاتجار والانتقام. يُحفظ ترتيب القراءة والفصل بين الملزم والداعم والبيانات الوصفية لطبعة المتن في [README.md](README.md).
+> هذا الملف **جزء من دستور الكائنات الواعية** وهو **ملزم فقط بالاقتران** مع بقية المتن والفرع عند قراءتهما نصاً واحداً. يتضمن **الفرع 18-D** ضمن [الفصل الثامن عشر: التنفيذ](core_18.000_enforcement.md#chapter-eighteen-enforcement) — ضمانات دستورية ملزمة لكل كائن واعٍ يطلب الحماية من العنف أو يواجه خطراً موثوقاً به أو نجا منه، بما في ذلك الإساءة المنزلية والملاحقة والتهديدات الموجهة والجريمة العنيفة والاتجار والانتقام. يُحفظ ترتيب القراءة والفصل بين الملزم والداعم والبيانات الوصفية لطبعة المتن في [README.md](README.md).
 >
 > **المصدر السابق:** [الفصل الثامن عشر: الإنفاذ](core_18.000_enforcement.md#chapter-eighteen-enforcement) و [المادة III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*البقاء*).
 > **الجهة اللاحقة:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*التنوع العصبي والعدالة المتعلقة بالإعاقة والمشاركة المراعية للصدمات*).

@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 8d2f5469d6a10e06cb23d29d2ad7451e564577cc96ff09d5466f0649c9b9ee90 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: b3363f750ced8afa314442df2d06dcc30df8f07ae0d2fa854e5f4a29f279b86f -->
 <!-- source-title: SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS -->
 <!-- source-anchor: #subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">पाठ में स्थान (गैर-प्रवर्तनीय): फ़ाइल की संरचना और पढ़ने के नियम</span></strong></summary>
 
-> यह फ़ाइल **संवेदनशील प्राणियों के संविधान का भाग** है और मूल पाठ तथा उपखंड के शेष भाग के साथ एक पाठ के रूप में पढ़े जाने पर ही **बाध्यकारी** है। इसमें **उपखंड 18-D** है जिसके अंतर्गत [अध्याय अठारह](core_18.000_enforcement.md#chapter-eighteen-enforcement) — हिंसा से संरक्षण माँगने वाले, हिंसा के विश्वसनीय जोखिम में रहने वाले या हिंसा से बचे हर संवेदनशील प्राणी के लिए बाध्यकारी संवैधानिक संरक्षण, जिसमें घरेलू दुर्व्यवहार, पीछा करना, लक्षित धमकियाँ, हिंसक अपराध, तस्करी और प्रतिशोध शामिल हैं. पढ़ने का क्रम, बाध्यकारी और सहायक सामग्री का विभाजन तथा पाठ-संस्करण का मेटाडेटा यहाँ रखा जाता है [README.md](README.md).
+> यह फ़ाइल **संवेदनशील प्राणियों के संविधान का भाग** है और मूल पाठ तथा उपखंड के शेष भाग के साथ एक पाठ के रूप में पढ़े जाने पर ही **बाध्यकारी** है। इसमें **उपखंड 18-D** है जिसके अंतर्गत [अध्याय अठारह: प्रवर्तन](core_18.000_enforcement.md#chapter-eighteen-enforcement) — हिंसा से संरक्षण माँगने वाले, हिंसा के विश्वसनीय जोखिम में रहने वाले या हिंसा से बचे हर संवेदनशील प्राणी के लिए बाध्यकारी संवैधानिक संरक्षण, जिसमें घरेलू दुर्व्यवहार, पीछा करना, लक्षित धमकियाँ, हिंसक अपराध, तस्करी और प्रतिशोध शामिल हैं. पढ़ने का क्रम, बाध्यकारी और सहायक सामग्री का विभाजन तथा पाठ-संस्करण का मेटाडेटा यहाँ रखा जाता है [README.md](README.md).
 >
 > **पूर्ववर्ती स्रोत:** [अध्याय अठारह प्रवर्तन](core_18.000_enforcement.md#chapter-eighteen-enforcement) और [अनुच्छेद III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*जीवित रहना*).
 > **अनुवर्ती स्रोत:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*तंत्रिका विविधता, दिव्यांगता न्याय और आघात-संवेदी भागीदारी*).

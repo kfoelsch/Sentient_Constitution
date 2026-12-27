@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: ba3755c7060ff091d8e3c07da52b1e8f3dd754718c081af56b0a7293a74c7c56 -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: a7ee18e816ff51b88a1a72f12465fcca17d88a7b71eb525471d57c93f7f90a39 -->
 <!-- source-title: 2. Why Special Enforcement Exists -->
 <!-- source-anchor: #2-why-special-enforcement-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">脉络</span></strong></summary>
 
-- 上游：[第十八章 §2 执行存在的理由](core_17.000_enforcement.md#2-why-enforcement-exists)。
+- 上游：[第十八章 §2 执行存在的理由](core_18.000_enforcement.md#2-why-enforcement-exists)。
 - 参见：[第XXIX条：经核实违规后的正义](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)。
 
 </details>
@@ -35,7 +35,7 @@
   - [宪法两大目标](core_00.000_preamble.md#two-constitutional-aims)均由本文件服务：
     - [福祉繁荣](core_00.000_preamble.md#flourishing)：保护有感者免受仍有危险者伤害；
     - [延续性](core_00.000_preamble.md#continuity)：追回应得之物使损害得以修复；
-- 第二章原则：
+- 第二章原则 (*价值与原则*)：
   - [§3.3 防止贬损的程序](core_02.000_values_principles.md#33-anti-degrading-process)；
   - [§12.1.1 必要性](core_02.020_interaction_interpretation.md#1211-necessity)；
   - [§12.1.3 相称性](core_02.020_interaction_interpretation.md#1213-proportionality)；

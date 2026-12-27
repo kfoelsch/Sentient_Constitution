@@ -1,5 +1,5 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 0c49a33eed98f08b107b51e1f59cc8fa7d32b4e497ebc66446fca526aef210bc -->
+<!-- source-file-sha256: b843443c32290c441ec0791e9cf359a06a277a60b464e25bb7fe3d1f930cdfbf -->
 <!-- canonical-section-sha256: 2e1086680c7bcd3bd48482779103b465c1228234ec3011fa1e1a29e81e890253 -->
 <!-- source-title: 3.1 Freezes -->
 <!-- source-anchor: #31-freezes -->

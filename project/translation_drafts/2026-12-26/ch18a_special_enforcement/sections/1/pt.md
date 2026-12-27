@@ -1,6 +1,6 @@
 <!-- locale: pt -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
 
-- Antecedente: [Capítulo Dezoito §8 Encaminhamento à execução especial](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- Antecedente: [Capítulo Dezoito §8 Encaminhamento à execução especial](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - Ler com: [Subnúcleo 18-B §1 Finalidade, função e alcance](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **Função:** lugar deste arquivo:
 
-- Recebe os passos que [Capítulo Dezoito §8 Encaminhamento à execução especial](core_17.000_enforcement.md#8-routing-to-special-enforcement) envia para cá. O restante da ordem permanece sob [Capítulo Dezoito Execução](core_17.000_enforcement.md#chapter-eighteen-enforcement).
-- Acrescenta-se às seções 3 a 7 do [Capítulo Dezoito](core_17.000_enforcement.md#chapter-eighteen-enforcement) e nunca reduz suas exigências. Não acrescenta consequências novas nem reabre ordens.
+- Recebe os passos que [Capítulo Dezoito §8 Encaminhamento à execução especial](core_18.000_enforcement.md#8-routing-to-special-enforcement) envia para cá. O restante da ordem permanece sob [Capítulo Dezoito Execução](core_18.000_enforcement.md#chapter-eighteen-enforcement).
+- Acrescenta-se às seções 3 a 7 do [Capítulo Dezoito Execução](core_18.000_enforcement.md#chapter-eighteen-enforcement) e nunca reduz suas exigências. Não acrescenta consequências novas nem reabre ordens.
 - Suas regras são lidas com o **Artigo XXIX** (*Justiça após violação verificada*), para que nenhum passo se torne vingança, crueldade ou segunda punição.
 
 Cada passo deste arquivo aplica estes princípios:
@@ -35,7 +35,7 @@ Cada passo deste arquivo aplica estes princípios:
 
 Este arquivo indica como esses princípios se aplicam quando há dinheiro, ativos ou força. Não os repete.
 
-**Alcance do capítulo:** abrange:
+**Âmbito do Subnúcleo:** abrange:
 
 - **Dinheiro e apreensão:** congelar, apreender, tomar ou recuperar dinheiro, fundos ou outros ativos, incluindo proteger o necessário à vida de um senciente e de seus dependentes;
 - **Possível violência:** qualquer uso ou ameaça de força física e toda execução de ordem em que a violência seja razoavelmente previsível, priorizando a redução de tensão e a força apenas como último recurso;

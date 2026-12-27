@@ -1,6 +1,6 @@
 <!-- locale: hi -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: ba3755c7060ff091d8e3c07da52b1e8f3dd754718c081af56b0a7293a74c7c56 -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: a7ee18e816ff51b88a1a72f12465fcca17d88a7b71eb525471d57c93f7f90a39 -->
 <!-- source-title: 2. Why Special Enforcement Exists -->
 <!-- source-anchor: #2-why-special-enforcement-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">अनुरेखण</span></strong></summary>
 
-- पूर्ववर्ती: [Chapter Eighteen §2 Why Enforcement Exists](core_17.000_enforcement.md#2-why-enforcement-exists)।
+- पूर्ववर्ती: [Chapter Eighteen §2 Why Enforcement Exists](core_18.000_enforcement.md#2-why-enforcement-exists)।
 - साथ पढ़ें: [Article XXIX: Justice After Verified Violation](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation)।
 
 </details>
@@ -35,7 +35,7 @@
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): दोनों उद्देश्य जिनकी यह फ़ाइल सेवा करती है:
     - [Flourishing](core_00.000_preamble.md#flourishing): प्राणियों को अब भी खतरनाक व्यक्ति से सुरक्षित रखा जाता है;
     - [Continuity](core_00.000_preamble.md#continuity): देय वस्तु की वापसी से हानि सुधरती है;
-- अध्याय दो के सिद्धांत:
+- अध्याय दो के सिद्धांत (*मूल्य और सिद्धांत*):
   - [§3.3 Anti-Degrading Process](core_02.000_values_principles.md#33-anti-degrading-process);
   - [§12.1.1 Necessity](core_02.020_interaction_interpretation.md#1211-necessity);
   - [§12.1.3 Proportionality](core_02.020_interaction_interpretation.md#1213-proportionality);

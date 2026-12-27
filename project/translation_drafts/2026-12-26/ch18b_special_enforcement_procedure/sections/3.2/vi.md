@@ -1,5 +1,5 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 0c49a33eed98f08b107b51e1f59cc8fa7d32b4e497ebc66446fca526aef210bc -->
+<!-- source-file-sha256: b843443c32290c441ec0791e9cf359a06a277a60b464e25bb7fe3d1f930cdfbf -->
 <!-- canonical-section-sha256: 1487dda36f07c25980b794011c01003ab9bb9e968f67019893e4df3331b7c6c3 -->
 <!-- source-title: 3.2 The Protected Minimum -->
 <!-- source-anchor: #32-the-protected-minimum -->

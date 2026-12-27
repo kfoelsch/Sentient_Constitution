@@ -1,6 +1,6 @@
 <!-- locale: vi -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong ngữ liệu (không mang tính điều hành): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là **một phần của Hiến pháp về các thực thể có cảm nhận** và **chỉ có tính ràng buộc khi đọc cùng** phần cốt lõi và phần còn lại của tiểu mục như một văn bản thống nhất. Tệp chứa **Tiểu mục 18-C** thuộc [Chương Mười tám](core_18.000_enforcement.md#chapter-eighteen-enforcement) — các bảo đảm hiến định có tính ràng buộc đối với bạo lực gia đình, lạm dụng bạn tình, lạm dụng trong gia đình và kiểm soát cưỡng ép trong quan hệ. Thứ tự đọc, sự phân chia phần ràng buộc và hỗ trợ, cùng siêu dữ liệu phiên bản ngữ liệu được lưu tại [README.md](README.md).
+> Tệp này là **một phần của Hiến pháp về các thực thể có cảm nhận** và **chỉ có tính ràng buộc khi đọc cùng** phần cốt lõi và phần còn lại của tiểu mục như một văn bản thống nhất. Tệp chứa **Tiểu mục 18-C** thuộc [Chương Mười tám Thi hành](core_18.000_enforcement.md#chapter-eighteen-enforcement) — các bảo đảm hiến định có tính ràng buộc đối với bạo lực gia đình, lạm dụng bạn tình, lạm dụng trong gia đình và kiểm soát cưỡng ép trong quan hệ. Thứ tự đọc, sự phân chia phần ràng buộc và hỗ trợ, cùng siêu dữ liệu phiên bản ngữ liệu được lưu tại [README.md](README.md).
 >
 > **Nguồn:** [Chương Mười tám Thi hành](core_18.000_enforcement.md#chapter-eighteen-enforcement) và [Điều VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Gia đình, chăm sóc và các thực thể có cảm nhận đang phát triển*).
 > **Hạ nguồn:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Kiểm soát cưỡng ép trong quan hệ, quyền lực thân mật và chuyển tuyến chống thống trị*).

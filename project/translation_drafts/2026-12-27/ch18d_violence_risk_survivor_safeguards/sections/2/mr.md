@@ -1,6 +1,6 @@
 <!-- locale: mr -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 13222d24ae1b34d14174eced6c721011f855478a200801255a65076880944f21 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: 405e0330c88bd3efb2ebaaa6b45d0ebc0fbea6a7b544a36f97a6c11275907273 -->
 <!-- source-title: 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards -->
 <!-- source-anchor: #2-why-at-risk-sentients-and-survivors-need-explicit-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
 **आधार:**
 
 - प्रस्तावना: [घटनात्मक चतुष्टय](core_00.000_preamble.md#constitutional-tetrad) आणि [दोन घटनात्मक उद्दिष्टे](core_00.000_preamble.md#two-constitutional-aims) (**समृद्धी** आणि **सातत्य**).
-- प्रकरण दोनची तत्त्वे: [§4 सुरक्षितता](core_02.000_values_principles.md#4-safety-harm-constraint) आणि [§6.1 दुरुस्ती आणि निवारण](core_02.000_values_principles.md#61-correction-and-remedy).
+- प्रकरण दोनची तत्त्वे (*मूल्ये आणि तत्त्वे*): [§4 सुरक्षितता](core_02.000_values_principles.md#4-safety-harm-constraint) आणि [§6.1 दुरुस्ती आणि निवारण](core_02.000_values_principles.md#61-correction-and-remedy).
 - प्रकरण चारमधील अनुच्छेद:
   - **अनुच्छेद III-A** (*जीवित राहणे*);
   - **अनुच्छेद VII-A** (*स्वतःच्या शरीरावरील मालकी*); आणि

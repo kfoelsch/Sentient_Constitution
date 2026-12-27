@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">语料库位置（非规范性）：文件结构与阅读规则</span></strong></summary>
 
-> 本文件是**有感知能力者宪法的一部分**，仅与核心章节及子核心的其余部分作为一个整体阅读时才**具有约束力**。本文件包含以下章节中的**子核心18-C** [第十八章](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 针对家庭暴力、亲密伴侣虐待、家中虐待及关系性胁迫控制的具有约束力的宪法保障。阅读顺序、约束与支持部分的划分及语料库版本元数据保存在 [README.md](README.md).
+> 本文件是**有感知能力者宪法的一部分**，仅与核心章节及子核心的其余部分作为一个整体阅读时才**具有约束力**。本文件包含以下章节中的**子核心18-C** [第十八章 执行](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 针对家庭暴力、亲密伴侣虐待、家中虐待及关系性胁迫控制的具有约束力的宪法保障。阅读顺序、约束与支持部分的划分及语料库版本元数据保存在 [README.md](README.md).
 >
 > **上游：** [第十八章 执行](core_18.000_enforcement.md#chapter-eighteen-enforcement) 和 [第八条](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*家庭、照护与发展中的感知者*).
 > **下游：** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*关系性胁迫控制、亲密权力与反支配转介*).

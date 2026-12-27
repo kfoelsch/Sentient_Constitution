@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Korpustaki yeri (bağlayıcı olmayan): dosya yapısı ve okuma kuralları</span></strong></summary>
 
-> Bu dosya **Duyarlı Varlıklar Anayasasının bir parçasıdır** ve çekirdeğin ve alt çekirdeğin geri kalanıyla tek metin olarak okunduğunda **yalnızca birlikte bağlayıcıdır**. [On Sekizinci Bölüm](core_18.000_enforcement.md#chapter-eighteen-enforcement) altında **Alt Çekirdek 18-C** yer alır. Aile içi şiddet, yakın partner istismarı, ev içi istismar ve ilişkisel zorlayıcı kontrol için bağlayıcı anayasal güvenceleri içerir. Okuma sırası, bağlayıcı ve destekleyici metin ayrımı ve korpus sürümünün üst verileri [README.md](README.md) dosyasında tutulur.
+> Bu dosya **Duyarlı Varlıklar Anayasasının bir parçasıdır** ve çekirdeğin ve alt çekirdeğin geri kalanıyla tek metin olarak okunduğunda **yalnızca birlikte bağlayıcıdır**. [On Sekizinci Bölüm Uygulama](core_18.000_enforcement.md#chapter-eighteen-enforcement) altında **Alt Çekirdek 18-C** yer alır. Aile içi şiddet, yakın partner istismarı, ev içi istismar ve ilişkisel zorlayıcı kontrol için bağlayıcı anayasal güvenceleri içerir. Okuma sırası, bağlayıcı ve destekleyici metin ayrımı ve korpus sürümünün üst verileri [README.md](README.md) dosyasında tutulur.
 >
 > **Üst kaynaklar:** [On Sekizinci Bölüm: Uygulama](core_18.000_enforcement.md#chapter-eighteen-enforcement) ve [Madde VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Aile, bakım ve gelişmekte olan duyarlı varlıklar*).
 > **Alt kaynaklar:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*İlişkisel zorlayıcı kontrol, yakın ilişkilerde güç ve tahakküm karşıtı yönlendirme*).

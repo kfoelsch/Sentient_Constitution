@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: ba3755c7060ff091d8e3c07da52b1e8f3dd754718c081af56b0a7293a74c7c56 -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: a7ee18e816ff51b88a1a72f12465fcca17d88a7b71eb525471d57c93f7f90a39 -->
 <!-- source-title: 2. Why Special Enforcement Exists -->
 <!-- source-anchor: #2-why-special-enforcement-exists -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సూచనల సంబంధం</span></strong></summary>
 
-- పూర్వ సంబంధం: [పద్దెనిమిదవ అధ్యాయం §2 అమలు ఎందుకు అవసరం](core_17.000_enforcement.md#2-why-enforcement-exists).
+- పూర్వ సంబంధం: [పద్దెనిమిదవ అధ్యాయం §2 అమలు ఎందుకు అవసరం](core_18.000_enforcement.md#2-why-enforcement-exists).
 - కలిపి చదవాలి: [అధికరణం XXIX: ధ్రువీకరించిన ఉల్లంఘన తరువాత న్యాయం](core_04.050_rights_part_f.md#article-xxix-justice-after-verified-violation).
 
 </details>
@@ -35,7 +35,7 @@
   - [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims): ఈ పాఠం సేవ చేసే రెండు లక్ష్యాలు
     - [వికాసం](core_00.000_preamble.md#flourishing): ఇంకా ప్రమాదకరంగా ఉన్నవారి నుండి చైతన్యజీవులను కాపాడాలి;
     - [కొనసాగింపు](core_00.000_preamble.md#continuity): రావలసినది తిరిగి పొందడం హానిని సరిచేయడానికి వీలు కల్పిస్తుంది;
-- రెండవ అధ్యాయం సూత్రాలు:
+- రెండవ అధ్యాయం సూత్రాలు (*విలువలు మరియు సూత్రాలు*):
   - [§3.3 అవమానకర ప్రక్రియను నిరోధించడం](core_02.000_values_principles.md#33-anti-degrading-process);
   - [§12.1.1 అవసరం](core_02.020_interaction_interpretation.md#1211-necessity);
   - [§12.1.3 అనుపాతికత](core_02.020_interaction_interpretation.md#1213-proportionality);

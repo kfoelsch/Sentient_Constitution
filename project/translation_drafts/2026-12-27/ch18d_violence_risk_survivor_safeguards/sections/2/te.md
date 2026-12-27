@@ -1,6 +1,6 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 13222d24ae1b34d14174eced6c721011f855478a200801255a65076880944f21 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: 405e0330c88bd3efb2ebaaa6b45d0ebc0fbea6a7b544a36f97a6c11275907273 -->
 <!-- source-title: 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards -->
 <!-- source-anchor: #2-why-at-risk-sentients-and-survivors-need-explicit-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,8 +22,8 @@
 **ఆధారం:**
 
 - ప్రస్తావన: [రాజ్యాంగ చతుష్టయం](core_00.000_preamble.md#constitutional-tetrad) మరియు [రెండు రాజ్యాంగ లక్ష్యాలు](core_00.000_preamble.md#two-constitutional-aims) (**వికాసం** మరియు **కొనసాగింపు**).
-- రెండవ అధ్యాయం సూత్రాలు: [§4 భద్రత](core_02.000_values_principles.md#4-safety-harm-constraint) మరియు [§6.1 దిద్దుబాటు మరియు పరిహారం](core_02.000_values_principles.md#61-correction-and-remedy).
+- రెండవ అధ్యాయం సూత్రాలు (*విలువలు మరియు సూత్రాలు*): [§4 భద్రత](core_02.000_values_principles.md#4-safety-harm-constraint) మరియు [§6.1 దిద్దుబాటు మరియు పరిహారం](core_02.000_values_principles.md#61-correction-and-remedy).
 - నాలుగవ అధ్యాయం అధికరణాలు:
   - **అధికరణం III-A** (*మనుగడ*);
-  - **అధికరణం VII-A** (*శరీరంపై స్వయాధికారం*); and
+  - **అధికరణం VII-A** (*శరీరంపై స్వయాధికారం*);
   - **అధికరణం XXVIII-H** (*సమీకరణ రికార్డులు, వెల్లడింపు పరిమితులు మరియు సమీకరణ నిరోధం*).

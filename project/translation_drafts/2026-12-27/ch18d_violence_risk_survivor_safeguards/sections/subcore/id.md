@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 8d2f5469d6a10e06cb23d29d2ad7451e564577cc96ff09d5466f0649c9b9ee90 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: b3363f750ced8afa314442df2d06dcc30df8f07ae0d2fa854e5f4a29f279b86f -->
 <!-- source-title: SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS -->
 <!-- source-anchor: #subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Penempatan korpus (nonoperatif): struktur berkas dan aturan pembacaan</span></strong></summary>
 
-> Berkas ini adalah **bagian dari Konstitusi Sentien** dan **mengikat hanya bersama** bagian inti dan subinti lainnya, yang dibaca sebagai satu teks. Berkas ini memuat **Subcore 18-D** di bawah [Bab Delapan Belas](core_18.000_enforcement.md#chapter-eighteen-enforcement) — perlindungan konstitusional yang mengikat bagi setiap sentien yang mencari perlindungan dari kekerasan, menghadapi risiko kekerasan yang dapat dipercaya, atau selamat dari kekerasan, termasuk penganiayaan domestik, penguntitan, ancaman terarah, kejahatan kekerasan, perdagangan manusia, dan pembalasan. Urutan baca, pemisahan ketentuan mengikat dan pendukung, serta metadata edisi korpus dipelihara dalam [README.md](README.md).
+> Berkas ini adalah **bagian dari Konstitusi Sentien** dan **mengikat hanya bersama** bagian inti dan subinti lainnya, yang dibaca sebagai satu teks. Berkas ini memuat **Subcore 18-D** di bawah [Bab Delapan Belas Penegakan](core_18.000_enforcement.md#chapter-eighteen-enforcement) — perlindungan konstitusional yang mengikat bagi setiap sentien yang mencari perlindungan dari kekerasan, menghadapi risiko kekerasan yang dapat dipercaya, atau selamat dari kekerasan, termasuk penganiayaan domestik, penguntitan, ancaman terarah, kejahatan kekerasan, perdagangan manusia, dan pembalasan. Urutan baca, pemisahan ketentuan mengikat dan pendukung, serta metadata edisi korpus dipelihara dalam [README.md](README.md).
 >
 > **Hulu:** [Bab Delapan Belas Penegakan](core_18.000_enforcement.md#chapter-eighteen-enforcement) dan [Pasal III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Kelangsungan Hidup*).
 > **Hilir:** [CI-4.220](corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md#ci-4220-neurodiversity-disability-justice-and-trauma-informed-participation) (*Neurodiversitas, keadilan disabilitas, dan partisipasi peka trauma*).

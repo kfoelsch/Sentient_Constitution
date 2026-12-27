@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">코퍼스 내 위치(비규범): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> 이 파일은 **감각 있는 존재의 헌법의 일부**이며, 핵심 본문 및 하위 핵심의 나머지 부분과 하나의 텍스트로 읽을 때에만 **구속력을 갖는다**. 이 파일은 다음에 속하는 **하위 핵심 18-C**를 담는다. [제18장](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 가정폭력, 친밀한 파트너의 학대, 가정 내 학대 및 관계적 강압 통제에 관한 구속력 있는 헌법적 보호이다. 읽기 순서, 구속 부분과 지원 부분의 구분, 코퍼스 판본 메타데이터는 다음에 관리된다. [README.md](README.md).
+> 이 파일은 **감각 있는 존재의 헌법의 일부**이며, 핵심 본문 및 하위 핵심의 나머지 부분과 하나의 텍스트로 읽을 때에만 **구속력을 갖는다**. 이 파일은 다음에 속하는 **하위 핵심 18-C**를 담는다. [제18장 집행](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 가정폭력, 친밀한 파트너의 학대, 가정 내 학대 및 관계적 강압 통제에 관한 구속력 있는 헌법적 보호이다. 읽기 순서, 구속 부분과 지원 부분의 구분, 코퍼스 판본 메타데이터는 다음에 관리된다. [README.md](README.md).
 >
 > **상위:** [제18장 집행](core_18.000_enforcement.md#chapter-eighteen-enforcement) 및 [제VIII조](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*가족, 돌봄 및 발달 중인 존재*).
 > **하위:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*관계적 강압 통제, 친밀한 권력 및 지배 방지 회부*).

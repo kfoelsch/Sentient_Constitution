@@ -1,6 +1,6 @@
 <!-- locale: ru -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Место в корпусе (не имеет нормативной силы): структура файла и правила чтения</span></strong></summary>
 
-> Этот файл — **часть Конституции чувствующих существ** и **обязателен только вместе** с остальной частью основного корпуса и подкорпуса, прочитанными как единый текст. Он содержит **Подкорпус 18-C** в составе [Глава восемнадцатая](core_18.000_enforcement.md#chapter-eighteen-enforcement) — обязательные конституционные гарантии в отношении домашнего насилия, жестокого обращения со стороны интимного партнера, насилия в семье и принудительного контроля в отношениях. Порядок чтения, разделение обязательного и вспомогательного текста и метаданные издания корпуса хранятся в [README.md](README.md).
+> Этот файл — **часть Конституции чувствующих существ** и **обязателен только вместе** с остальной частью основного корпуса и подкорпуса, прочитанными как единый текст. Он содержит **Подкорпус 18-C** в составе [Глава восемнадцатая Исполнение](core_18.000_enforcement.md#chapter-eighteen-enforcement) — обязательные конституционные гарантии в отношении домашнего насилия, жестокого обращения со стороны интимного партнера, насилия в семье и принудительного контроля в отношениях. Порядок чтения, разделение обязательного и вспомогательного текста и метаданные издания корпуса хранятся в [README.md](README.md).
 >
 > **Вышестоящие ссылки:** [Глава восемнадцатая: Исполнение](core_18.000_enforcement.md#chapter-eighteen-enforcement) и [Статья VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Семья, забота и развивающиеся чувствующие существа*).
 > **Нижестоящие ссылки:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Принудительный контроль в отношениях, власть в интимной сфере и направление против доминирования*).

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 13222d24ae1b34d14174eced6c721011f855478a200801255a65076880944f21 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: 405e0330c88bd3efb2ebaaa6b45d0ebc0fbea6a7b544a36f97a6c11275907273 -->
 <!-- source-title: 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards -->
 <!-- source-anchor: #2-why-at-risk-sentients-and-survivors-need-explicit-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
 **அடிப்படை:**
 
 - முன்னுரை: [அரசியலமைப்பின் நான்கமைப்பு](core_00.000_preamble.md#constitutional-tetrad) மற்றும் [இரு அரசியலமைப்பு நோக்கங்கள்](core_00.000_preamble.md#two-constitutional-aims) (**செழிப்பு** மற்றும் **தொடர்ச்சி**).
-- அத்தியாயம் இரண்டின் கொள்கைகள்: [§4 பாதுகாப்பு](core_02.000_values_principles.md#4-safety-harm-constraint) மற்றும் [§6.1 திருத்தமும் நிவாரணமும்](core_02.000_values_principles.md#61-correction-and-remedy).
+- அத்தியாயம் இரண்டின் கொள்கைகள் (*மதிப்புகளும் கொள்கைகளும்*): [§4 பாதுகாப்பு](core_02.000_values_principles.md#4-safety-harm-constraint) மற்றும் [§6.1 திருத்தமும் நிவாரணமும்](core_02.000_values_principles.md#61-correction-and-remedy).
 - அத்தியாயம் நான்கின் உறுப்புரைகள்:
   - **உறுப்புரை III-A** (*உயிர்வாழ்தல்*);
   - **உறுப்புரை VII-A** (*தன் உடலின் மீதான உரிமை*); மேலும்

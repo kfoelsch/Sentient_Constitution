@@ -1,5 +1,5 @@
 <!-- locale: es -->
-<!-- source-file-sha256: 3bc4829a2285943dd9fe7df6ac07bfb165c140beb7290b60fab3429d9ea056a7 -->
+<!-- source-file-sha256: 7bf3c281e1e5c9bb588364bc1eac767c5a1523513f7ecc5479d6ab7944fe896f -->
 <!-- canonical-section-sha256: 2bb6e39385a01d8aef5993ebf193f6389e1d4373aae0d090956a44a8f338eb3c -->
 <!-- source-title: 2. Why Contact and Participation Must Be Safe -->
 <!-- source-anchor: #2-why-contact-and-participation-must-be-safe -->
@@ -25,5 +25,5 @@ Un ser sintiente puede pasar de un servicio de crisis a un investigador, un foro
 - Principios: [Capítulo Dos §4 Seguridad](core_02.000_values_principles.md#4-safety-harm-constraint) y [§6.1 Corrección y Reparación](core_02.000_values_principles.md#61-correction-and-remedy).
 - Artículos del Capítulo Cuatro:
   - **Artículo III-A** (*Supervivencia*);
-  - **Artículo VII-A** (*Autonomía Corporal*); and
+  - **Artículo VII-A** (*Autonomía Corporal*);
   - **Artículo XXVIII-H** (*Registros de Integración, Límites de Divulgación y Prevención de la Agregación*).

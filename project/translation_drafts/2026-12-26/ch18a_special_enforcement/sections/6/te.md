@@ -1,5 +1,5 @@
 <!-- locale: te -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
 <!-- canonical-section-sha256: fb09cb4f716ad0369b75517e8a16251824f12e0ba0943b2f6c192125916bfbee -->
 <!-- source-title: 6. Root-Cause Evaluation -->
 <!-- source-anchor: #6-root-cause-evaluation -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సూచనల సంబంధం</span></strong></summary>
 
-- పూర్వ సంబంధం: [పద్దెనిమిదవ అధ్యాయం §8 ప్రత్యేక అమలుకు పంపడం](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- పూర్వ సంబంధం: [పద్దెనిమిదవ అధ్యాయం §8 ప్రత్యేక అమలుకు పంపడం](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - కలిపి చదవాలి: [ఉపమూలపాఠం 18-B §5 మూలకారణ మూల్యాంకనం](subcore_18.020_special_enforcement_procedure.md#5-root-cause-evaluation).
 
 </details>
@@ -26,6 +26,6 @@
 
 ---
 
-**మునుపటి ఫైలు:** [core_17.000_enforcement.md](core_17.000_enforcement.md)
+**మునుపటి ఫైలు:** [core_17.000_enforcement.md](core_18.000_enforcement.md)
 
 **తదుపరి ఫైలు:** [subcore_18.020_special_enforcement_procedure.md](subcore_18.020_special_enforcement_procedure.md)

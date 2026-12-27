@@ -1,6 +1,6 @@
 <!-- locale: th -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">ตำแหน่งในคลังข้อความ (ไม่ใช่บทบัญญัติ): โครงสร้างไฟล์และกฎการอ่าน</span></strong></summary>
 
-> ไฟล์นี้เป็น**ส่วนหนึ่งของรัฐธรรมนูญแห่งสิ่งมีความรู้สึก** และ**มีผลผูกพันเมื่ออ่านร่วมกันเท่านั้น**กับส่วนหลักและส่วนย่อยที่เหลือเป็นข้อความเดียวกัน ไฟล์นี้มี**อนุบท 18-C** ภายใต้ [บทที่สิบแปด](core_18.000_enforcement.md#chapter-eighteen-enforcement) — หลักประกันตามรัฐธรรมนูญที่มีผลผูกพันสำหรับความรุนแรงในครอบครัว การทารุณกรรมโดยคู่รัก การทารุณกรรมในครัวเรือน และการควบคุมด้วยการบีบบังคับในความสัมพันธ์ ลำดับการอ่าน การแยกส่วนที่ผูกพันกับส่วนสนับสนุน และข้อมูลรุ่นของคลังข้อความอยู่ใน [README.md](README.md).
+> ไฟล์นี้เป็น**ส่วนหนึ่งของรัฐธรรมนูญแห่งสิ่งมีความรู้สึก** และ**มีผลผูกพันเมื่ออ่านร่วมกันเท่านั้น**กับส่วนหลักและส่วนย่อยที่เหลือเป็นข้อความเดียวกัน ไฟล์นี้มี**อนุบท 18-C** ภายใต้ [บทที่สิบแปด การบังคับใช้](core_18.000_enforcement.md#chapter-eighteen-enforcement) — หลักประกันตามรัฐธรรมนูญที่มีผลผูกพันสำหรับความรุนแรงในครอบครัว การทารุณกรรมโดยคู่รัก การทารุณกรรมในครัวเรือน และการควบคุมด้วยการบีบบังคับในความสัมพันธ์ ลำดับการอ่าน การแยกส่วนที่ผูกพันกับส่วนสนับสนุน และข้อมูลรุ่นของคลังข้อความอยู่ใน [README.md](README.md).
 >
 > **ต้นทาง:** [บทที่สิบแปด การบังคับใช้](core_18.000_enforcement.md#chapter-eighteen-enforcement) และ [มาตรา VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*ครอบครัว การดูแล และสิ่งมีความรู้สึกที่กำลังพัฒนา*).
 > **ปลายทาง:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*การควบคุมด้วยการบีบบังคับในความสัมพันธ์ อำนาจในความสัมพันธ์ใกล้ชิด และการส่งต่อเพื่อป้องกันการครอบงำ*).

@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தொகுப்பில் இடம் (நடைமுறை விதி அல்ல): கோப்பு அமைப்பும் வாசிப்பு விதிகளும்</span></strong></summary>
 
-> இக்கோப்பு **உணர்வுள்ள உயிர்களின் அரசியலமைப்பின் ஒரு பகுதி**. மைய உரை மற்றும் துணைப்பிரிவின் எஞ்சிய பகுதிகளுடன் ஒரே உரையாக வாசிக்கப்படும்போது மட்டுமே இது **கட்டுப்படுத்தும்**. இதில் **துணைப்பிரிவு 18-C** உள்ளது, அது [பதினெட்டாம் அத்தியாயம்](core_18.000_enforcement.md#chapter-eighteen-enforcement) — குடும்ப வன்முறை, நெருங்கிய துணையின் துன்புறுத்தல், வீட்டுத் துன்புறுத்தல் மற்றும் உறவுகளில் கட்டாயக் கட்டுப்பாட்டுக்கான பிணைக்கும் அரசியலமைப்புப் பாதுகாப்புகள். வாசிப்பு வரிசை, பிணைக்கும் மற்றும் துணை உரைகளின் பிரிவு, தொகுப்புப் பதிப்பின் மீத்தரவு ஆகியவை இங்கு பராமரிக்கப்படுகின்றன [README.md](README.md).
+> இக்கோப்பு **உணர்வுள்ள உயிர்களின் அரசியலமைப்பின் ஒரு பகுதி**. மைய உரை மற்றும் துணைப்பிரிவின் எஞ்சிய பகுதிகளுடன் ஒரே உரையாக வாசிக்கப்படும்போது மட்டுமே இது **கட்டுப்படுத்தும்**. இதில் **துணைப்பிரிவு 18-C** உள்ளது, அது [அத்தியாயம் பதினெட்டு: அமலாக்கம்](core_18.000_enforcement.md#chapter-eighteen-enforcement) — குடும்ப வன்முறை, நெருங்கிய துணையின் துன்புறுத்தல், வீட்டுத் துன்புறுத்தல் மற்றும் உறவுகளில் கட்டாயக் கட்டுப்பாட்டுக்கான பிணைக்கும் அரசியலமைப்புப் பாதுகாப்புகள். வாசிப்பு வரிசை, பிணைக்கும் மற்றும் துணை உரைகளின் பிரிவு, தொகுப்புப் பதிப்பின் மீத்தரவு ஆகியவை இங்கு பராமரிக்கப்படுகின்றன [README.md](README.md).
 >
 > **மூலம்:** [பதினெட்டாம் அத்தியாயம் அமலாக்கம்](core_18.000_enforcement.md#chapter-eighteen-enforcement) மற்றும் [உறுப்பு எட்டு](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*குடும்பம், பராமரிப்பு மற்றும் வளரும் உணர்வுள்ள உயிர்கள்*).
 > **அடுத்த இணைப்பு:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*உறவுகளில் கட்டாயக் கட்டுப்பாடு, நெருக்க உறவின் அதிகாரம் மற்றும் ஆதிக்கத் தடுப்பு வழிமுறை*).

@@ -1,6 +1,6 @@
 <!-- locale: ja -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">コーパス内の位置づけ（非規範）：ファイル構造と読解規則</span></strong></summary>
 
-> 本ファイルは**感覚ある存在の憲法の一部**であり、コアとサブコアの残りの部分と一体として読んだ場合にのみ**拘束力を持つ**。本ファイルには、次の下に**サブコア18-C**が含まれる。 [第十八章](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 家庭内暴力、親密なパートナーによる虐待、家庭内の虐待、関係における強制的支配に関する拘束力のある憲法上の保障。読解順序、拘束力のある部分と補助部分の区分、コーパスの版のメタデータは次に記載される。 [README.md](README.md).
+> 本ファイルは**感覚ある存在の憲法の一部**であり、コアとサブコアの残りの部分と一体として読んだ場合にのみ**拘束力を持つ**。本ファイルには、次の下に**サブコア18-C**が含まれる。 [第18章 執行](core_18.000_enforcement.md#chapter-eighteen-enforcement) — 家庭内暴力、親密なパートナーによる虐待、家庭内の虐待、関係における強制的支配に関する拘束力のある憲法上の保障。読解順序、拘束力のある部分と補助部分の区分、コーパスの版のメタデータは次に記載される。 [README.md](README.md).
 >
 > **上流：** [第十八章 執行](core_18.000_enforcement.md#chapter-eighteen-enforcement) および [第VIII条](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*家族、ケア、発達途上の感覚ある存在*).
 > **下流：** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*関係における強制的支配、親密な関係の権力、支配防止の振り分け*).

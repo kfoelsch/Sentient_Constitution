@@ -1,6 +1,6 @@
 <!-- locale: bn -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">কর্পাসে অবস্থান (অকার্যকর): ফাইলের গঠন ও পাঠের নিয়ম</span></strong></summary>
 
-> এই ফাইল **সংবেদনশীল সত্তাদের সংবিধানের অংশ** এবং মূল অধ্যায় ও উপকোরের বাকি অংশের সঙ্গে এক পাঠ হিসেবে পড়লেই **কেবল বাধ্যতামূলক**। এতে [অষ্টাদশ অধ্যায়](core_18.000_enforcement.md#chapter-eighteen-enforcement) এর অধীনে **উপকোর 18-C** রয়েছে। এটি পারিবারিক সহিংসতা, অন্তরঙ্গ সঙ্গীর নির্যাতন, গৃহের নির্যাতন ও সম্পর্কের জবরদস্তিমূলক নিয়ন্ত্রণের জন্য বাধ্যতামূলক সাংবিধানিক সুরক্ষা নির্ধারণ করে। পাঠের ক্রম, বাধ্যতামূলক ও সহায়ক অংশের বিভাজন এবং কর্পাস সংস্করণের তথ্য [README.md](README.md) এ সংরক্ষিত।
+> এই ফাইল **সংবেদনশীল সত্তাদের সংবিধানের অংশ** এবং মূল অধ্যায় ও উপকোরের বাকি অংশের সঙ্গে এক পাঠ হিসেবে পড়লেই **কেবল বাধ্যতামূলক**। এতে [অষ্টাদশ অধ্যায় প্রয়োগ](core_18.000_enforcement.md#chapter-eighteen-enforcement) এর অধীনে **উপকোর 18-C** রয়েছে। এটি পারিবারিক সহিংসতা, অন্তরঙ্গ সঙ্গীর নির্যাতন, গৃহের নির্যাতন ও সম্পর্কের জবরদস্তিমূলক নিয়ন্ত্রণের জন্য বাধ্যতামূলক সাংবিধানিক সুরক্ষা নির্ধারণ করে। পাঠের ক্রম, বাধ্যতামূলক ও সহায়ক অংশের বিভাজন এবং কর্পাস সংস্করণের তথ্য [README.md](README.md) এ সংরক্ষিত।
 >
 > **ঊর্ধ্বসূত্র:** [অষ্টাদশ অধ্যায়: প্রয়োগ](core_18.000_enforcement.md#chapter-eighteen-enforcement) ও [অনুচ্ছেদ VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*পরিবার, যত্ন ও বিকাশমান চেতনাসম্পন্ন সত্তা*).
 > **নিম্নসূত্র:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*সম্পর্কে জবরদস্তিমূলক নিয়ন্ত্রণ, অন্তরঙ্গ ক্ষমতা ও আধিপত্যবিরোধী প্রেরণ*).

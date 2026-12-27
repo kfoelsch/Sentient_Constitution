@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 13222d24ae1b34d14174eced6c721011f855478a200801255a65076880944f21 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: 405e0330c88bd3efb2ebaaa6b45d0ebc0fbea6a7b544a36f97a6c11275907273 -->
 <!-- source-title: 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards -->
 <!-- source-anchor: #2-why-at-risk-sentients-and-survivors-need-explicit-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,8 +22,8 @@
 **依据：**
 
 - 序言： [宪法四原则](core_00.000_preamble.md#constitutional-tetrad)和[宪法两项目标](core_00.000_preamble.md#two-constitutional-aims) (**繁荣发展**和**延续性**).
-- 第二章原则： [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint)和[§6.1 纠正与救济](core_02.000_values_principles.md#61-correction-and-remedy).
+- 第二章原则 (*价值与原则*)： [§4 安全](core_02.000_values_principles.md#4-safety-harm-constraint)和[§6.1 纠正与救济](core_02.000_values_principles.md#61-correction-and-remedy).
 - 第四章条款：
   - **第III-A条** (*生存*);
-  - **第VII-A条** (*身体自我所有权*); and
+  - **第VII-A条** (*身体自我所有权*);
   - **第XXVIII-H条** (*整合记录、披露界限和防止聚合*).

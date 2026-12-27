@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2655
+# Archived doc_architecture move history: moves 2626–2656
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -57,3 +57,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand six hundred and fifty-fourth move (Draft Subcore 21-A non-regression determinations, custodian, asked in session, 2026-12-26).** Drafted all nine headings of the current English subcore in 19 languages. Recorded source and draft hashes in the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand six hundred and fifty-fifth move (Plain-language rewrite of the trigger and referral failure, with its stale chapter range corrected, custodian, asked in session, 2026-12-26, wording and citation).** In [Def.I1.1 Authority Stack and Internal Hierarchy](../definitions/corpus_and_authority.md#defi11-authority-stack-and-internal-hierarchy), *What must hold*, rewrote the bullet on treating trigger, referral, or escalation language as a final decision. Its range "Chapters Fourteen through Twenty" was the numbering before the 2026-11-24 consolidation (standing assessment through misconduct designation, per `tools/architecture/chapter_numbers.json`); it now reads Chapters Ten through Fourteen, the same chapters under their current numbers. The rule itself is unchanged. Committed.
+
+**Two thousand six hundred and fifty-sixth move (Record the Authority Stack citation change, custodian, merge preparation, 2026-12-26).** Commit 78598f1e6 expanded the Chapter Two and Chapter Three citation titles in the Authority Stack and restored the shrink-only chapter-cite baseline. Its commit reused move 2652 and omitted its log entry. This entry records that change under the next available number, preserving both decisions.

@@ -1,6 +1,6 @@
 <!-- locale: ko -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">참조</span></strong></summary>
 
-- 상위: [제18장 §8 특별 집행으로의 회부](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- 상위: [제18장 §8 특별 집행으로의 회부](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - 함께 읽기: [서브코어 18-B §1 목적, 역할 및 범위](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **역할:** 이 파일의 위치는 다음과 같다.
 
-- [제18장 §8 특별 집행으로의 회부](core_17.000_enforcement.md#8-routing-to-special-enforcement)가 보내는 조치를 다룬다. 나머지 명령에는 [제18장 집행](core_17.000_enforcement.md#chapter-eighteen-enforcement)이 적용된다.
-- [제18장](core_17.000_enforcement.md#chapter-eighteen-enforcement) 제3절부터 제7절을 보완하며 기준을 낮추지 않는다. 새로운 종류의 결과를 더하거나 명령을 다시 열지 않는다.
+- [제18장 §8 특별 집행으로의 회부](core_18.000_enforcement.md#8-routing-to-special-enforcement)가 보내는 조치를 다룬다. 나머지 명령에는 [제18장 집행](core_18.000_enforcement.md#chapter-eighteen-enforcement)이 적용된다.
+- [제18장 집행](core_18.000_enforcement.md#chapter-eighteen-enforcement) 제3절부터 제7절을 보완하며 기준을 낮추지 않는다. 새로운 종류의 결과를 더하거나 명령을 다시 열지 않는다.
 - 규칙은 **제 XXIX조**(*검증된 위반 이후의 정의*)와 함께 읽어 어떤 조치도 복수, 잔혹행위 또는 두 번째 처벌이 되지 않도록 한다.
 
 이 파일의 각 조치는 다음 원칙을 적용한다.
@@ -35,7 +35,7 @@
 
 이 파일은 돈, 자산 또는 물리력이 관련될 때 원칙이 적용되는 방식을 정하며 원칙을 재서술하지 않는다.
 
-**장의 범위:** 이 장은 다음을 다룬다.
+**하위규범 범위:** 이 장은 다음을 다룬다.
 
 - **돈과 압류:** 돈, 기금 또는 기타 자산의 동결, 압류, 취득 또는 회수와 감응 존재의 생계 및 그에게 의존하는 이들의 보호;
 - **폭력 가능성:** 물리력의 사용이나 위협 및 폭력을 합리적으로 예견할 수 있는 명령 집행. 먼저 긴장을 완화하고 물리력은 최후의 수단으로 쓴다;

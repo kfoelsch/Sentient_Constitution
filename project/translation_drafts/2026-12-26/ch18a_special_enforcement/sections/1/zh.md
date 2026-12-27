@@ -1,6 +1,6 @@
 <!-- locale: zh -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">脉络</span></strong></summary>
 
-- 上游：[第十八章 §8 转交特别执行](core_17.000_enforcement.md#8-routing-to-special-enforcement)。
+- 上游：[第十八章 §8 转交特别执行](core_18.000_enforcement.md#8-routing-to-special-enforcement)。
 - 参见：[子核心18-B §1 目的、作用与范围](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope)。
 
 </details>
@@ -23,8 +23,8 @@
 
 **作用：**本文件的位置如下
 
-- 本文件接收[第十八章 §8 转交特别执行](core_17.000_enforcement.md#8-routing-to-special-enforcement)送来的步骤。命令其余部分仍适用[第十八章 执行](core_17.000_enforcement.md#chapter-eighteen-enforcement)。
-- 本文件补充[第十八章](core_17.000_enforcement.md#chapter-eighteen-enforcement)第3至7节，绝不降低其标准，不增加新的后果类型，也不重启任何命令的审理。
+- 本文件接收[第十八章 §8 转交特别执行](core_18.000_enforcement.md#8-routing-to-special-enforcement)送来的步骤。命令其余部分仍适用[第十八章 执行](core_18.000_enforcement.md#chapter-eighteen-enforcement)。
+- 本文件补充[第十八章 执行](core_18.000_enforcement.md#chapter-eighteen-enforcement)第3至7节，绝不降低其标准，不增加新的后果类型，也不重启任何命令的审理。
 - 规则须结合**第XXIX条**（*经核实违规后的正义*）阅读，确保任何步骤都不成为报复、残酷行为或第二次惩罚。
 
 本文件中的每一步骤均适用以下原则：
@@ -35,7 +35,7 @@
 
 本文件规定涉及金钱、资产或力量时如何适用这些原则，不重述原则。
 
-**本章范围：**本章涵盖
+**分核心范围：**本章涵盖
 
 - **金钱与扣押：**冻结、扣押、取得或追回金钱、资金或其他资产，包括保护有感者及其受扶养者生活所需；
 - **潜在暴力：**任何使用或威胁使用身体力量，以及可合理预见暴力时的命令执行，先缓和紧张，力量仅为最后手段；

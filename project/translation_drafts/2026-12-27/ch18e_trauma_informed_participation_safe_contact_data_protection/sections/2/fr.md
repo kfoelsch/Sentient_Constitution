@@ -1,5 +1,5 @@
 <!-- locale: fr -->
-<!-- source-file-sha256: 3bc4829a2285943dd9fe7df6ac07bfb165c140beb7290b60fab3429d9ea056a7 -->
+<!-- source-file-sha256: 7bf3c281e1e5c9bb588364bc1eac767c5a1523513f7ecc5479d6ab7944fe896f -->
 <!-- canonical-section-sha256: 2bb6e39385a01d8aef5993ebf193f6389e1d4373aae0d090956a44a8f338eb3c -->
 <!-- source-title: 2. Why Contact and Participation Must Be Safe -->
 <!-- source-anchor: #2-why-contact-and-participation-must-be-safe -->
@@ -25,5 +25,5 @@ Un être sensible peut passer d’un service de crise à un enquêteur, un forum
 - Principes : [Chapitre Deux §4 Sécurité](core_02.000_values_principles.md#4-safety-harm-constraint) et [§6.1 Correction et recours](core_02.000_values_principles.md#61-correction-and-remedy).
 - Articles du Chapitre Quatre :
   - **Article III-A** (*Survie*);
-  - **Article VII-A** (*Maîtrise de son propre corps*); and
+  - **Article VII-A** (*Maîtrise de son propre corps*);
   - **Article XXVIII-H** (*Registres d’intégration, limites de divulgation et prévention de l’agrégation*).

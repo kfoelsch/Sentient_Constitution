@@ -1,6 +1,6 @@
 <!-- locale: id -->
-<!-- source-file-sha256: 419d419d63fbffa852ff51895d4a32647a69a6397f5b6283d31bc67fa79b9978 -->
-<!-- canonical-section-sha256: 0d555340825855c1100a0607be14ff304181a04dbf12f4cb08f85fc479b3082e -->
+<!-- source-file-sha256: f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616 -->
+<!-- canonical-section-sha256: e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6 -->
 <!-- source-title: SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL -->
 <!-- source-anchor: #subcore-18-c-domestic-violence-and-coercive-control -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Penempatan korpus (nonoperatif): struktur berkas dan aturan pembacaan</span></strong></summary>
 
-> Berkas ini adalah **bagian dari Konstitusi Sentien** dan **mengikat hanya bersama** bagian inti dan subinti lainnya, yang dibaca sebagai satu teks. Berkas ini memuat **Subcore 18-C** di bawah [Bab Delapan Belas](core_18.000_enforcement.md#chapter-eighteen-enforcement) — perlindungan konstitusional yang mengikat untuk kekerasan dalam rumah tangga, penganiayaan pasangan intim, penganiayaan rumah tangga, dan kendali koersif dalam hubungan. Urutan baca, pemisahan ketentuan mengikat dan pendukung, serta metadata edisi korpus dipelihara dalam [README.md](README.md).
+> Berkas ini adalah **bagian dari Konstitusi Sentien** dan **mengikat hanya bersama** bagian inti dan subinti lainnya, yang dibaca sebagai satu teks. Berkas ini memuat **Subcore 18-C** di bawah [Bab Delapan Belas Penegakan](core_18.000_enforcement.md#chapter-eighteen-enforcement) — perlindungan konstitusional yang mengikat untuk kekerasan dalam rumah tangga, penganiayaan pasangan intim, penganiayaan rumah tangga, dan kendali koersif dalam hubungan. Urutan baca, pemisahan ketentuan mengikat dan pendukung, serta metadata edisi korpus dipelihara dalam [README.md](README.md).
 >
 > **Hulu:** [Bab Delapan Belas Penegakan](core_18.000_enforcement.md#chapter-eighteen-enforcement) dan [Pasal VIII](core_04.010_rights_part_b.md#article-viii-family-care-and-developing-sentients) (*Keluarga, Perawatan, dan Sentien yang Sedang Berkembang*).
 > **Hilir:** [CI-4.245](corpus_institutions/ci_04.245_relational_coercive_control_intimate_power_anti_domination.md#ci-4245-relational-coercive-control-intimate-power-and-anti-domination-routing) (*Kendali Koersif Relasional, Kuasa Intim, dan Pengarahan Anti-Dominasi*).

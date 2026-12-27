@@ -1,6 +1,6 @@
 <!-- locale: ta -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
-- மேல்நிலை: [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- மேல்நிலை: [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - இதனுடன் வாசிக்கவும்: [Subcore 17-B §1 Purpose, Role, and Scope](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **பங்கு:** இக்கோப்பின் இடம்:
 
-- [Chapter Eighteen §8 Routing to Special Enforcement](core_17.000_enforcement.md#8-routing-to-special-enforcement) இங்கு அனுப்பும் நடவடிக்கைகளை இது பெறுகிறது. மீதமுள்ள ஆணை [Chapter Eighteen Enforcement](core_17.000_enforcement.md#chapter-eighteen-enforcement) இன் கீழ் இருக்கும்.
-- [Chapter Eighteen](core_17.000_enforcement.md#chapter-eighteen-enforcement) இன் 3 முதல் 7 வரையிலான பிரிவுகளுடன் இது சேர்கிறது, அவற்றைக் குறைப்பதில்லை. புதிய விளைவு வகையையோ மீண்டும் திறக்கப்படும் ஆணையையோ சேர்ப்பதில்லை.
+- [Chapter Eighteen §8 Routing to Special Enforcement](core_18.000_enforcement.md#8-routing-to-special-enforcement) இங்கு அனுப்பும் நடவடிக்கைகளை இது பெறுகிறது. மீதமுள்ள ஆணை [Chapter Eighteen Enforcement](core_18.000_enforcement.md#chapter-eighteen-enforcement) இன் கீழ் இருக்கும்.
+- [அத்தியாயம் பதினெட்டு: அமலாக்கம்](core_18.000_enforcement.md#chapter-eighteen-enforcement) இன் 3 முதல் 7 வரையிலான பிரிவுகளுடன் இது சேர்கிறது, அவற்றைக் குறைப்பதில்லை. புதிய விளைவு வகையையோ மீண்டும் திறக்கப்படும் ஆணையையோ சேர்ப்பதில்லை.
 - எந்த நடவடிக்கையும் பழிவாங்குதல், கொடுமை அல்லது இரண்டாம் தண்டனையாக மாறாதிருக்க இவ்விதிகளை **உறுப்புரை XXIX** (*சரிபார்க்கப்பட்ட மீறலுக்குப் பிந்தைய நீதி*) உடன் வாசிக்க வேண்டும்.
 
 இக்கோப்பின் ஒவ்வொரு நடவடிக்கையும் இந்நெறிகளைப் பயன்படுத்தும்:
@@ -35,7 +35,7 @@
 
 பணம், சொத்து அல்லது வலிமை தொடர்பானபோது அந்நெறிகள் எவ்வாறு பொருந்துகின்றன என்பதை இக்கோப்பு கூறுகிறது, அவற்றை மீண்டும் கூறுவதில்லை.
 
-**அத்தியாய வரம்பு:** இதில் உள்ளவை:
+**துணைப்பிரிவின் வரம்பு:** இதில் உள்ளவை:
 
 - **பணமும் பறிமுதலும்:** பணம், நிதி அல்லது பிற சொத்துகளை முடக்குதல், பறிமுதல் செய்தல், எடுத்தல் அல்லது மீட்டல், உணர்வுள்ளவர் வாழத் தேவையானதையும் தரப்பைச் சார்ந்தோரையும் பாதுகாப்பது உட்பட.
 - **சாத்திய வன்முறை:** உடல் வலிமையின் பயன்பாடு அல்லது மிரட்டல், வன்முறை நியாயமாக எதிர்பார்க்கப்படும் ஆணை நிறைவேற்றம், முதலில் பதற்றத்தைக் குறைத்தல், கடைசி வழியாக மட்டுமே வலிமை.

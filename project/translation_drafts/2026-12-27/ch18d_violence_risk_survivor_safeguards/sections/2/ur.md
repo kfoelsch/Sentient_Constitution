@@ -1,6 +1,6 @@
 <!-- locale: ur -->
-<!-- source-file-sha256: 57ae2565fd5cb85745ac308770341857ec32d6a262c2dc2071d44255092f4e8e -->
-<!-- canonical-section-sha256: 13222d24ae1b34d14174eced6c721011f855478a200801255a65076880944f21 -->
+<!-- source-file-sha256: 16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f -->
+<!-- canonical-section-sha256: 405e0330c88bd3efb2ebaaa6b45d0ebc0fbea6a7b544a36f97a6c11275907273 -->
 <!-- source-title: 2. Why At-Risk Sentients and Survivors Need Explicit Safeguards -->
 <!-- source-anchor: #2-why-at-risk-sentients-and-survivors-need-explicit-safeguards -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -22,7 +22,7 @@
 **بنیاد:**
 
 - تمہید: [آئینی چہارگانہ](core_00.000_preamble.md#constitutional-tetrad) اور [دو آئینی مقاصد](core_00.000_preamble.md#two-constitutional-aims) (**فلاح** اور **تسلسل**).
-- باب دوم کے اصول: [§4 حفاظت](core_02.000_values_principles.md#4-safety-harm-constraint) اور [§6.1 اصلاح اور تلافی](core_02.000_values_principles.md#61-correction-and-remedy).
+- باب دوم کے اصول (*اقدار اور اصول*): [§4 حفاظت](core_02.000_values_principles.md#4-safety-harm-constraint) اور [§6.1 اصلاح اور تلافی](core_02.000_values_principles.md#61-correction-and-remedy).
 - باب چہارم کے آرٹیکل:
   - **آرٹیکل III-A** (*بقا*);
   - **آرٹیکل VII-A** (*اپنے جسم پر ملکیت*)؛ اور

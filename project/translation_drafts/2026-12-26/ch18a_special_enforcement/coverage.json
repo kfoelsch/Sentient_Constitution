@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_18.010_special_enforcement.md",
-  "source_file_sha256": "72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd",
+  "source_file_sha256": "5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92",
   "comparison_source": {
-    "note": "Partial draft against the current English source revision. Unlisted headings remain pending."
+    "note": "Current source pins refreshed after citation-label and placement changes. Previously drafted wording remains aligned; drafts remain unreviewed."
   },
   "supported_locales": [
     "ar",
@@ -31,309 +31,309 @@
     "subcore": {
       "source_title": "SUBCORE 18-A: SPECIAL ENFORCEMENT",
       "source_anchor": "subcore-18-a-special-enforcement",
-      "source_section_sha256": "0c4b3b2d27070571eaa4310bd8ca9312d1f6283452227cd80ae253255e40958b",
+      "source_section_sha256": "a2083d33c5ce68e61647ce6f445afd15bd31bfe0ada506573d81c2d59f32af44",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ar.md",
-          "draft_sha256": "b65d9fc81f6ae6d833c443260b6b93e45e3884705f35c1f4a038a5d66f28f7be"
+          "draft_sha256": "ccd2742d86ad7b087dd40c5735cd1aa9a0393c2ff716ddcaad8f847fac80a4db"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/bn.md",
-          "draft_sha256": "1ecd51c4ef1c60a351b9354cb3bb96da3e4611255a358ae9bebf8d6f37c7b7a3"
+          "draft_sha256": "aaf25b19fafa17bed98625a3ee4f2ddfd95c032facbfc35fa0f9ec323b2ab397"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/es.md",
-          "draft_sha256": "2740230d575f04662f50742a552aff28e0fef71450b7e78fa06a9d2a21b7f679"
+          "draft_sha256": "94ae5b1c3c7ee00e6b78538ebdb10ca2914ed05c90346e577399e8b046238f07"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/fa.md",
-          "draft_sha256": "f14f6c77de6356f7bcccb86d42377390b84dae8bd31c4e58e2b8f03b94ad65a7"
+          "draft_sha256": "edc282e41866b2226ce914bd9de9f391267389fa26663870ee6480c1f201bcb4"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/fr.md",
-          "draft_sha256": "8989ae64bf88def61e2d6383192c06f8d13d8ab40ef40ccc8120e89c5d77cbe6"
+          "draft_sha256": "ddb8aa3d5c381b272f22aefc0dc4413e103450be7fb64798b709253318959228"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/hi.md",
-          "draft_sha256": "349d3114ab04d2461e3f58d859c0f7e6b212ef0be74d1f61d98689b08c53f52b"
+          "draft_sha256": "17817b2bad5385166fbb85572b01a8ec972486411569cdd0b730b4950f7759c5"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/id.md",
-          "draft_sha256": "cf181ff5f7dd98372da6d77620f41a4a236c2a977801e48ecb70e8c64ea4b838"
+          "draft_sha256": "861c895928e941180bc2f9ac720a3a9c54dfc32a6bd07b915435b9ecc258dc9d"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ja.md",
-          "draft_sha256": "d9d663e98d2424fd98133132a8c50211efaf1071aea86b952e0943062ab22600"
+          "draft_sha256": "5bb5e7a56682e064dd6ba28b40ddedeb30e1e3785b7a0aef54cc5ace1e88b276"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ko.md",
-          "draft_sha256": "fdac1ea7f9a1aec9d45edeba7658fdcdd7c4254bd95b4925fa94a7481833041c"
+          "draft_sha256": "5672a7dbde145f115e6010753a591656c0d113e75da4311f73a4e75fc57765ff"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/mr.md",
-          "draft_sha256": "977db173c1931fc5939734d8b2c0fc04c4cab408a45cd015c2820c7983eceab5"
+          "draft_sha256": "f172c923c8101fafba02e08dc749bf2e49a3c7660a2afcb98dca554e496e7ab2"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/pt.md",
-          "draft_sha256": "8c49795022fb403c4455431665b10d3c202be1bc642f1cb4b8dfa11fd1344945"
+          "draft_sha256": "127deb2e0ea38d29b13b7932145c8478e792f5eb7408c872cf73cca6f79e64ba"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ru.md",
-          "draft_sha256": "1318ac6000daf782fe2fddd2095c6edbfb178960d237dc6c8a83f518c85a8799"
+          "draft_sha256": "a26bf8b6b2c2d01528d82cb27344743af8db80bd3ef2ac482914212cdf5d2c4f"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ta.md",
-          "draft_sha256": "9173b046b8d5dea07c5356a490b35641be509f919b590293d3a9e4902ed0b083"
+          "draft_sha256": "1500e9b7628e721ba196572eb802055b76f49e39388c67ce5fb86c76b9123905"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/te.md",
-          "draft_sha256": "65a4e845ee9e9820fa9e1be1a817aaeb95133a2b8eed87dd49ccc1e6e4a1550f"
+          "draft_sha256": "841222b0ca7859b8c8b5a53357ad184aba807a031489843dd7e30b488fa7a1af"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/th.md",
-          "draft_sha256": "6cdbce51082286f1ece6ef493ec4d0ca01fc170c0f142fa1dc2e95f158dcf4bb"
+          "draft_sha256": "ac6b0f2b5d1bee20f51d4d2061ef2e9f23e3df2d5a8aaab136a6cc6a5fd8fc54"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/tr.md",
-          "draft_sha256": "c91610a9bb715519c3cb5e4dbbd48f9892894a889beb7cc36033c3ec1bd60026"
+          "draft_sha256": "9746fc41b8cabe1f8c9fd6484168dd338513adca84f610299a4056329e6714c7"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/ur.md",
-          "draft_sha256": "0e7547f94e7801c7ece4849c4e70162d470e45cb7e76658911b8b5c48c96ede2"
+          "draft_sha256": "4efe1b01cdfc0075d6ad7750e614cd4e0a4e2c5983247e94b0b3c904a876963d"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/vi.md",
-          "draft_sha256": "3f5a9d718205c8b89bf840490844b43c6349f587257d9c8c3c45dce761255dd2"
+          "draft_sha256": "7fb97fd0c5a00e60504f21d938bb4f62222bcfd582b16633d7aeeb081d1e5eea"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/subcore/zh.md",
-          "draft_sha256": "ea95c1b71ca21f900fcf453c753df2516e3d94291d91eb2eee1aa86f4bd842ed"
+          "draft_sha256": "0afdba2349051c02b38e9c906fe9d5b3bf9e6580928ca9a4c240240253d80fd2"
         }
       }
     },
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba",
+      "source_section_sha256": "e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/ar.md",
-          "draft_sha256": "f21d0a3bb514fd3cbc3b6efba854d2433640f71c7f747d9d316af7bc8e49d9da"
+          "draft_sha256": "9c5c582d549fd3a7945866615a65bc25c4ff21b19800e39a13feddfec09a1266"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/bn.md",
-          "draft_sha256": "61810a8d1e41094f0591a1408589f53f2bc9326d7fd2ba01c571bd864474d1ac"
+          "draft_sha256": "ae96e6dca7147b858d4d3e896936b9b4deebe74cccfe5f3549616d12408ee41a"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/es.md",
-          "draft_sha256": "ce4e8f8f9e5c0c6368ce56c2cb8c8424ab4c36afa8d90bae42bf28497d65637d"
+          "draft_sha256": "cf559e71d41095099491edd51fe98189329ea0d33f76fbd9e227f471841004ae"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/fa.md",
-          "draft_sha256": "d03ea213661855c52c59cb0db877e35e063aa0a0ea01361d0d519d531daa5612"
+          "draft_sha256": "66c7e067860408bd50e3e0887393df13790f5f910d5334f28ee531eb89213a24"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/fr.md",
-          "draft_sha256": "ff99d9544006133b29761587c4d329a03af1dc610672de4566fb0d4a107e9d7d"
+          "draft_sha256": "5d57778b9c596297ae6ead1d3ab4fe1899ae44fca7dcdb224977fa203a0f2d58"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/hi.md",
-          "draft_sha256": "78944ba17704461d6208750775bfd092d8b356c588502d39eef195b60447abe4"
+          "draft_sha256": "8e51822deb23e607cba4006a2a6209ffa9b4b934cdf0b720dbc946eb095eb395"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/id.md",
-          "draft_sha256": "fdefb8ceb86e72043d73d006a88dc07bd7aaba58178f84f304e3215b4a331457"
+          "draft_sha256": "c8edf2a86ee710dd3131c0f1d9bbf2a19a5d3f718f4ba4c19fea35d3a5834087"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/ja.md",
-          "draft_sha256": "ae7a4f7ad7388792c3a2fcdb6335f6e89bc73df0b228f8e2b421919aaa243e04"
+          "draft_sha256": "5217302d57010589aef72fe403c30e2ec97c4fee301e7491d4270136c883a25b"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/ko.md",
-          "draft_sha256": "cc9ffdb5685a01ddc9ee97b55efa5d06a6438e456e6d285c04ea7131973d4dd6"
+          "draft_sha256": "ac94a4fa50b3fc021e9dd2a19ba6e0144111c45e1af7c019bb3833296660fb7f"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/mr.md",
-          "draft_sha256": "aaabb38d4b29bb09b7efb1a08b0637316055861372748c5b2641d6b825f99b86"
+          "draft_sha256": "2007bf9d418cc4220b6c81d9e25bc5ea8648be04dd197be35a5e8b2887068444"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/pt.md",
-          "draft_sha256": "91ec68e2bc1a0310dfc4ebf5c44f026419064116f1c78d7f0a65bdeb75036417"
+          "draft_sha256": "da68d72d312fd1f473550449a7000d97386da97ed31685f2756e91075d142844"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/ru.md",
-          "draft_sha256": "2c12a795f85caf704bb1f6e4cf463d6188441fe04e172d14129430593b6233f2"
+          "draft_sha256": "8c6fcd2ff27f674e337af4b7d4b0cdcae63a3831dbd0bcfd9c3e24b75944e0e7"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/ta.md",
-          "draft_sha256": "b4a7f42bcdbec6430f06540cd2964d8a2e3384a97f1e745612078be87a5eaccd"
+          "draft_sha256": "3394c78fbf5f79ee77eff6e1d108444a3b639733ece26ed129edcbdcbe0dda5a"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/te.md",
-          "draft_sha256": "ff1cb1498990c1be29a3f9b43c6a8a02be858660151f3c0b90834877c330a851"
+          "draft_sha256": "154debeef800784107e229ad2aac47190cda9779e081914c56234634c09ee8da"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/th.md",
-          "draft_sha256": "d5d0e7d1425c5a0aa68f2bceae45906472ce10c23ef07f84f8f60e773ad8e12e"
+          "draft_sha256": "fda701ecd77d0c47d79f21e4242d91eaf67b7d25326aa3cc083e081fd3532c3c"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/tr.md",
-          "draft_sha256": "0e4161888f2abff323812607a1965a75a0c5a59bbcca3c6d591fe06791c1322a"
+          "draft_sha256": "211e88cc5b2d05fe88b5f2de5ff10ea33a8b85ebecfd09a89c92bd887fe51094"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/ur.md",
-          "draft_sha256": "4d83430486b1544198050ca67cc57ff1b7d4ee212631c4ccdbec48468a5dce1c"
+          "draft_sha256": "6d1314e02de1a3776093dd8304f412db2cefddcf4c7074436dabd46f60377054"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/vi.md",
-          "draft_sha256": "8310c19568e152b229a4777f67122cfd0a99fee38244c4dee533433694eceaa5"
+          "draft_sha256": "3776aadf7b92e9565161e0f1350c98788a6db9aee9c272a051cefd24f7ad013d"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/1/zh.md",
-          "draft_sha256": "c0f0b00694d45c12ce942106f3c5eaa45ae806148da2a9707c555c41aec2e94e"
+          "draft_sha256": "c85cabe682d7aff22e35f5d7c10bc8f9de48528058be4483c3e5a28dd37687a4"
         }
       }
     },
     "2": {
       "source_title": "2. Why Special Enforcement Exists",
       "source_anchor": "2-why-special-enforcement-exists",
-      "source_section_sha256": "ba3755c7060ff091d8e3c07da52b1e8f3dd754718c081af56b0a7293a74c7c56",
+      "source_section_sha256": "a7ee18e816ff51b88a1a72f12465fcca17d88a7b71eb525471d57c93f7f90a39",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/ar.md",
-          "draft_sha256": "66d745a4fe23da0d19d8a2eb6790255a35ef6cee31247edec8fd898af527c00a"
+          "draft_sha256": "319a70207233f2c9ccd164ba6dc35f411df1b042451018d2061f3841e9bd2951"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/bn.md",
-          "draft_sha256": "3ef9664922134019c49864400e622324ee06a4dcb60efc00a9ac750944d3fec3"
+          "draft_sha256": "4dcfa573d5d1aa10a37e7840f6e6bc38cd7f3d58d5bb67357d26c5f7471b6740"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/es.md",
-          "draft_sha256": "5ef8cbce0ad5b1ff628297a1d9359bdc92913b9f1b5d962a8f2fce0dea1f9439"
+          "draft_sha256": "3281bff3a16ab9b261ab67b3c57af6ab7be0d232acdf5d0957a1530e7b0f5a4f"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/fa.md",
-          "draft_sha256": "da72d552ee5c5b965469c859555b3c87fcad2cda098dcfed04bd6111882035c0"
+          "draft_sha256": "13c5a11c67dd133c6b4358a3aaf4b4ab4a71367a75fda861e57098b14768a460"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/fr.md",
-          "draft_sha256": "82dcceaf7681c2ae5e876048ba3c6072ed1bad0f8661e7e01924406ec180e526"
+          "draft_sha256": "8ff3e5f06b60b07a58c63ec9bcc6fe498252c58010520662c6e554bf81c7d8bd"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/hi.md",
-          "draft_sha256": "bfd98d509bc02dbb51d7c0c8d6675b42786f6f0af6633c89e8e51dbc352e7ba7"
+          "draft_sha256": "0ea0cb42f86dd3260978ad31c8580e404cbb176b26341ee929194b2c0661b978"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/id.md",
-          "draft_sha256": "287d696e1f33f560ab9ba43247ca3fd50d4fc2ba8934ee11c5e6da1d4d3c65f2"
+          "draft_sha256": "1d28d6a7a1eae62e04a9b79bf508395977fdb999af1f2f6f06ac62a4efd85032"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/ja.md",
-          "draft_sha256": "5a61e6f8391172d1684ab0f4fadb93cd82148f81c598cf64996439b4fc0cdf7b"
+          "draft_sha256": "b484d50752e20eda1c2b0e599691721b52cdb10dcbefd46a8ce1e8b19d2304aa"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/ko.md",
-          "draft_sha256": "4dde3e4765349fe0d4de6e8d4347959df50adb73237d2abb5d17f1718a226a9c"
+          "draft_sha256": "06a5716eb00999d0a089a17f6a79680243aa1fb7777a083b07c7cc48ebd9b18a"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/mr.md",
-          "draft_sha256": "1d6145df188b28762308c3d76d2d08b9c12c0ca0d93c503eb5f78615051e96f7"
+          "draft_sha256": "f26dc3ac6843193a44dad518bbd2ee4172505930bd44f9a715c6d5f937e4ae58"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/pt.md",
-          "draft_sha256": "812b4a9247fde6faa035deb7365db651496e04ad222b6a4a722a8f70cf9ddce6"
+          "draft_sha256": "7de3b731c69440be73735f07d28cb7d53a392ed1bf295a17c5957a7a7b076ec7"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/ru.md",
-          "draft_sha256": "a2737ac874ceb3d3ccec6f6db529817a6742feaf6845ca3055ee97a8dcce4641"
+          "draft_sha256": "848a704629de54bb073a185f296d0ecf16188eba3d3a3deee4938324d8ecd73c"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/ta.md",
-          "draft_sha256": "3074455617b5c7bb2257db506ae1fc6176504704e9a7dced81e8058444318f90"
+          "draft_sha256": "a87f6332a7fcd5b79509ae16fa3727cb42cc74851ecaa72b4503dd608f73f9a8"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/te.md",
-          "draft_sha256": "7c3ea2c9652fd9346a06ff53a93c63ece98aa5d6b55fc3a52efed28cd4f2a7f8"
+          "draft_sha256": "764ed5a2e68ec5164eb37cb73fd75214fcca2e0503931461e7533a6f573cf9ad"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/th.md",
-          "draft_sha256": "467d552c968e541c77f79689b25ba4b533561624ea0ba80ffab4a028e61afd46"
+          "draft_sha256": "d5553b9812affa37eaa681a281b87dbec92e65d63c479ea7d0e8e0a9226b978f"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/tr.md",
-          "draft_sha256": "919d91682dc496e2ae428b0ce84df404e9ed0c4180f365e3a904f0acae9dd98b"
+          "draft_sha256": "9b92b28032ed5d83720a92630107af1c81d447f731f711110f1ddc1412094ac8"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/ur.md",
-          "draft_sha256": "3ef87f30e20db1d95f2a077453125f8a6ad7ad3e9d57d796b94641932c10d0e3"
+          "draft_sha256": "1c286d9f009dcf812782be409a9125510c12ee2d3b08fcd192a104fd1d79f677"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/vi.md",
-          "draft_sha256": "4563ab0f6c718b1a1f776dadffadcb16ba4f60d40cbb0603369cf11045fc95f8"
+          "draft_sha256": "1a0d4cb090b5eb33debaa0bbe9e82217f7360f9e6bce18fdcdeec4de2d01010b"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/2/zh.md",
-          "draft_sha256": "a3c1bfe9beab92962212626add2b9ef1535ff7a3800959ecff675a8a297df24f"
+          "draft_sha256": "542fa59ce81710b9b46db818c3a75863a3a37f594d2cbf9c1232be12f25c83f7"
         }
       }
     },
@@ -346,97 +346,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/ar.md",
-          "draft_sha256": "6266fee4512f05b4b644824334c5fa3d7d303a2c28e5adb21334fa34df5b3724"
+          "draft_sha256": "f823e2dc824e8dec8a7eeda90810c510d6fc699e07c5406a8ff6e48dc57c3d95"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/bn.md",
-          "draft_sha256": "4496efc45041d26f99c49c69c298c708ab6c32ab8c8f7c0e9fa40ce737b24816"
+          "draft_sha256": "142bc8ec9edc251ed61ef0ff9a0e11fd94b62b16a7cf5d9ea980c3eb94bdbec3"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/es.md",
-          "draft_sha256": "6e30aa5647f848f3c695697976b80a3b13013e7a13e3787b4154f704e6282ed5"
+          "draft_sha256": "29511a814f9c3f43a3a4742641461f179895ea257ffdb10da8114d70ff01fb83"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/fa.md",
-          "draft_sha256": "b0b714a0a3196db8684671cf3bff22aaecfeddf5f6dc28e267f0c1383b3fce0b"
+          "draft_sha256": "7379c6b9dbb3c25d3d3af8c82114696f96c54e58bf22cf72979ea75f32c160a4"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/fr.md",
-          "draft_sha256": "e6bc231d509116eb1b31b720998fec43267afa552f7ff04dd3d8ee10390f5397"
+          "draft_sha256": "5cc6fa3c718134069e617305523904f556f689eb810f8d40dc4293ba174c3a78"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/hi.md",
-          "draft_sha256": "32bab03bb80795a075539d07c143db06b7b4a2dbbe9c2af92a26afba3b2047e2"
+          "draft_sha256": "14ac6bac1e8433e947e9b054bdeacfc326b05166bd03114d72b47f6499db1709"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/id.md",
-          "draft_sha256": "451e39768b1e4c5c2f205e78f4d24eaf5998fc0805808f5973701e5aef191132"
+          "draft_sha256": "6c7d8725a0a17c6e29ceed08704de9b93d9ed8581aa6b5f8c3b2bd768d02c604"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/ja.md",
-          "draft_sha256": "436ff9120dcba4c96d005c043ff96ecacf4d59112cb6d6288b44c1f7703967b4"
+          "draft_sha256": "ae129e545ac735ac8e6dfafcd6c162a412aca12c4c03211563451fb4b3fe57ef"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/ko.md",
-          "draft_sha256": "bb7b51a1b739327ca4fd20bf1f7cb29364f0b7fefaf9d722d93cc81b8c3fb551"
+          "draft_sha256": "b812566c00f4130c0570c3a7c1cb891eb07ab27aa9fd599e5e77a648fd655a29"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/mr.md",
-          "draft_sha256": "53a1bc0a76de56febe9125fc42387183a881aec27fcadc4b6d93d37865164b31"
+          "draft_sha256": "13d0b427f21689dfeb654761db6d80bded49d905f40736f3a1e9eec1901cde17"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/pt.md",
-          "draft_sha256": "929038460c9298f6aef5144d64be28a907bac82e84c78c189196f7f18a993723"
+          "draft_sha256": "3e3a97b7656e39c596fc75adbb10df28d34fb1d51d222055621bedfc11016fb5"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/ru.md",
-          "draft_sha256": "5489d02d390910160590fd855c34eeb1ddecdc8e4e8732d808922f03ec9d9d2a"
+          "draft_sha256": "1c772f40941e3e97425e47b14c921bd24415c0f402cd7b14c9fe1862283ac354"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/ta.md",
-          "draft_sha256": "5003867f41806f3f6ecc9fb70852d09678d8e80fd61854f8340cf746e6a89559"
+          "draft_sha256": "6f7cfc9561f907b37146c5190eae9ba8aae332bd98bd0805ba3bcce5d166ee66"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/te.md",
-          "draft_sha256": "452f021917d1f09d0a8dd0d1c99222b135daa1452a250eca3da4a22aaf1b8077"
+          "draft_sha256": "fd35d47e1e3757046728b10702a7292a8df3280700cdfa02d8b0132e98e9a709"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/th.md",
-          "draft_sha256": "9c0bc08df980257fa5bc266ef1b7360e02c94d1768c9fb4dda20ca3c9f5981e4"
+          "draft_sha256": "0521824aaf7aae23f182200280f9a1abc6a2e9afa447c9258eaebb09e073edae"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/tr.md",
-          "draft_sha256": "1cf0467323e94f3e25189aaf8ace2b60551204b18b9aa899db47db28a4ded283"
+          "draft_sha256": "186ec839283423e47bdc1980bd0322745ba1a6630a17beac12f0c51313865b8d"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/ur.md",
-          "draft_sha256": "a8c73a303519e8d27939caafd342f9ae04de48036dea3c449a0c4b10c8250e8a"
+          "draft_sha256": "ba1e5a5ffba93da62afb62bb6ab182021245e730658844ad4217d65cd934549a"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/vi.md",
-          "draft_sha256": "db4acd7ad93db4aa846e72559f361798a5570a593779bc59135ca8955da4713e"
+          "draft_sha256": "8a670a7241627d0e02cc3c7e236944d993a712e3119b13a57dc15bb96749772c"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.4/zh.md",
-          "draft_sha256": "cc89a972a6a0282ff01592291ef004f278abd0631c5b7ea6fab440584a03060a"
+          "draft_sha256": "54eecf1533c190beaac446cfc6866d000cf1680751b3c2a09c321a028e7853ab"
         }
       }
     },
@@ -449,97 +449,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/ar.md",
-          "draft_sha256": "2bd24eed213406dd6cba5518603c48749a0b5d396a53c1c37cdfe95a4c8db838"
+          "draft_sha256": "88cf3daa6e6e04c20b40df85396b084fead4709ce9cb7e4b3c70fe40bb106a5b"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/bn.md",
-          "draft_sha256": "d7a7fb5d5663902c9afd781ee947fa853c6c2c96ba9acb71a447c9b987ce0ed6"
+          "draft_sha256": "7b35bc48120fac9e9a8a6e7dc1af136cd0121a99e868b69c03a2f3b834f46f61"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/es.md",
-          "draft_sha256": "c4de47165cc782fc4c2f1768c7976c712ef55b44b384b8e9514540b28d5aabc9"
+          "draft_sha256": "536cea6be274edd1a0bfe8ea3cea03bc6f88d7b059759f31eee780a2d36087da"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/fa.md",
-          "draft_sha256": "7a64df9b1c64ae8f45d63893006fb66ca3d4ced471a84ec09bba8ca9bd752680"
+          "draft_sha256": "08d6d01ee87ba7e18218680a429e4da0c707daf9666c5089b92f84f4bc784992"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/fr.md",
-          "draft_sha256": "eb556106f21e7639fd3e1cfe51a2de0fb4a3064926b9741d0d264f2db177c96f"
+          "draft_sha256": "0aeb8f90d8fa371f7a4a9d0cdacc5fef4b6b5a722b184583e59f67acd288efe2"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/hi.md",
-          "draft_sha256": "94ceaa8302494abdef4d548f1e8221cb9980b165d4429055d81f3da5058bd8af"
+          "draft_sha256": "6a1ed20e835c1ec261980c394bab45ecb8971b56c5801bfc0dff8ffddb7eb47d"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/id.md",
-          "draft_sha256": "b1fdc24be86e12d2e3a8a6122a7448d30dd551bcc3e9a909cb605622298d79d0"
+          "draft_sha256": "cc07f6359336195768c49a8810aaeab59bcaa4397ac6103539bccae8ee1f4e02"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/ja.md",
-          "draft_sha256": "9f7a7efc1ff7bda7641eb5f210ae4c853d2839fc6f2f04d5848f37db72717ca8"
+          "draft_sha256": "eb3de36f8aaee770b4be5dfc538f29f693e8a09094c4276fad2ef346a9bd1996"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/ko.md",
-          "draft_sha256": "c373479dce4e6bf897d1b122522683da52f97a7c16e7ea97c4721bed673b2ba3"
+          "draft_sha256": "a06f53a601c1d46d113513490cd3cb7f5972253338ddcb09ade3319b03558082"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/mr.md",
-          "draft_sha256": "a16354d6dd77be21f71fe1a4ce028c49b1be70362a0b27e1c0fdffe1a5950e12"
+          "draft_sha256": "b1ac6472c4196040a118f32eed20946ba76955d2c7426f8844544c45dddb3e0e"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/pt.md",
-          "draft_sha256": "1a79813a9460f64855f90f93d4c1a4fa1068d6a51d0dd45c6a8843dee1b129c9"
+          "draft_sha256": "def9f529465d42050a8d4ebac4fe4858d2a2e187ca851814a0c6839224e0857f"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/ru.md",
-          "draft_sha256": "0e81a7b9f6bca3cb823b8c8ebcf4a382a68303ec1f5b05b53c8c661d5510223d"
+          "draft_sha256": "a4f43b952988ed4c44a7ec1cbc64ffef2f2d0906ec67de0783ca7088acdd7421"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/ta.md",
-          "draft_sha256": "18927a7858caf9e6f9a362f658661b5d5101f29abc67d99b1bd8b5ae449a9471"
+          "draft_sha256": "37e51d68f7ac318656e82c430570f9daa4e8457bc2976bbd721ce176587bd5a2"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/te.md",
-          "draft_sha256": "118dde6f41ce742eaed6ef6bb156385110be8bf1957cc77c00fa85b6422c9d8c"
+          "draft_sha256": "777b1f73bc9d3e6f41120446cc350f8bd47e917a4ed57b614029164f80fa2cca"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/th.md",
-          "draft_sha256": "cebaef57068a961b66c9902bcd7d0933318bf0723dcc4fae52a5e6d9973b95c2"
+          "draft_sha256": "3355b257192577548de0747e40717f3cc777da85fa1f9126f5d7177c743dbf6c"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/tr.md",
-          "draft_sha256": "a7a49b5d4ae5603c9cf3c4d88f7e65e8e971233d5a866465cb5e8e4f6908ab3f"
+          "draft_sha256": "ab6a362398f83d089dfd015ef08cd21e724fba667c784991648309e51c72e74e"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/ur.md",
-          "draft_sha256": "cc59bec8a67279125db179646387ceba8390f9640249c2f8823b932a86e2965d"
+          "draft_sha256": "f1c3858a4e410d531520b835077540994289b2a85420decd5d61e35e266d0563"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/vi.md",
-          "draft_sha256": "9ff62cdc532ab0263f55f4d2415c71e2107bf22d890ca0cc674f64b97f449ac2"
+          "draft_sha256": "fde27b9ec24447d280a6a0df53156f83a2e65cc273832e58bf7c318526ab9537"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/5.1/zh.md",
-          "draft_sha256": "c48fdfedbcfd98e929db36ff27d485216fb69dfed43cd0fd23e0d6ea081d8a2d"
+          "draft_sha256": "a35434e998e097dd42493b02cb1c166334a818785377b9f7792a540d33754f38"
         }
       }
     },
@@ -552,97 +552,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ar.md",
-          "draft_sha256": "22cb5711a0179c8da25614c8a8e01d799eddb6cd9a6197da70ed8d73fc4e45fb"
+          "draft_sha256": "792f8a15bfbf8042866f635ab890d4b1ba49e56d88777035f99d92bd8baf737f"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/bn.md",
-          "draft_sha256": "9b486849eefce7eac6349cf1dad1d01ddacaa779e3ed94f015aedffcd2081a0b"
+          "draft_sha256": "2d661029039340a6ad1ddc800d6e58afc1e8410cef397e5470fa9355ceaff7df"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/es.md",
-          "draft_sha256": "d7f99833011bd3f2b5668400cc12e0ecbe3d4403c78af12451256fd1b7fd69ea"
+          "draft_sha256": "a85ed425cb1243f107780300d9563437e4248e34599320ef1660c79f7225d47e"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/fa.md",
-          "draft_sha256": "18f65ed7ee0853e56d8d243f7fd5c87e269521ccde0906bf5b5abb6c6e148aad"
+          "draft_sha256": "990dfa00e507344405188bc7f89bcf074e659bbb0198c8c4ea1ae54ff610453e"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/fr.md",
-          "draft_sha256": "06e3f9d1d4fd65ef673eb31f1d95b4b4a1a143be7f6722f4abbcc51de56c103c"
+          "draft_sha256": "aded81a6706d1d99fd253424040388fb747ea2358d68cccb1933cda0cd2560c0"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/hi.md",
-          "draft_sha256": "661bf2a5b0115af7b5315fd8faccda0420beeb94c07291bfceb56c487018548c"
+          "draft_sha256": "84e35e123dcc7a0ee30d1886999124fa6767fc772bc2fdbf12654432cef105f3"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/id.md",
-          "draft_sha256": "261a58719e8d9d1376d6e64527bfc7c5e1ac2db04ddeef53d70abeb7f8261bdf"
+          "draft_sha256": "090cac13a32f768161c4ad08cba89d06b9a28a94d774bdaf281bdc3b67678ee6"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ja.md",
-          "draft_sha256": "9fda73235e6cecb2c98a7dda904a9e5d19863c67d34d8219f1c565feeedd3f00"
+          "draft_sha256": "a118061973ab33241c5bd64b321a4e99c264e812a21351d173fa7c831d4fc6c9"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ko.md",
-          "draft_sha256": "dd81f018099b6a6b9ae2d225f2c512078d96ec7efb07e53947a265fdeb989df2"
+          "draft_sha256": "a92880ede50f3dde76b884ed251367fea958d45198eddc0fe3cc1b79c5e4358c"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/mr.md",
-          "draft_sha256": "4cad93b85e87bd1a9ddc7f70e8bf15ac510c9cd1a9aa1ef232d6509ea68632d7"
+          "draft_sha256": "31a8ea63caa60ac9d0c7f8a8e64208fb995b8a44441691454f7fe8ed4fefafb8"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/pt.md",
-          "draft_sha256": "5761816794f53a485e003ed24fd1b2698bf6d53eb95d25741632fdf03ae81373"
+          "draft_sha256": "447504f556a4c0db6e014568fe69ea93467b311acb76e76eb0e28d3613674669"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ru.md",
-          "draft_sha256": "a69ceef7777334eda9bc72863f139ec37ab79f5f651a9cf8c7195104471fc8ad"
+          "draft_sha256": "144cc9933333e5d98a5c0e9fe2bdc66a097468a1b7df7b8555c8cdf801495490"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ta.md",
-          "draft_sha256": "2d821975c98d6b6ac325a52dea4a3ebc7908f1f206fae2cc9a56d3bffc06ef56"
+          "draft_sha256": "ee98ca84cb014bc3b59e7cacc506c10426e39264fada21cd4d49b449625b46dc"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/te.md",
-          "draft_sha256": "a2c0fd38a8c2f04da56ca0fc6864673d8b7b2d2218fc313f336ac9f3d3affad2"
+          "draft_sha256": "7b10f1648c0d804b3d7cf9efcc4a96f7590979867677d4968ebee708bd0cb345"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/th.md",
-          "draft_sha256": "1d04a19abe7304c102eebd03a62928b35dfe24ed8e181b65e548d000aaa3615c"
+          "draft_sha256": "61152300307588d0c735c6021d47f8d30809414d5a8210098128440b151561f3"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/tr.md",
-          "draft_sha256": "5db1b7e35780588661db388e15a281e8b4ad89407cd56a34efff45586c01186e"
+          "draft_sha256": "2b363194092ef65e745628833d6813be403d610e6f3f65002d0a13355d75f524"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/ur.md",
-          "draft_sha256": "936dac4cb201682619432c1124c2c0e5ec255621f8525ad61696bb36a4eb39d3"
+          "draft_sha256": "a2cf4bd46ba7b2f0522ec9db66be5cd91e286888ae96c4a0bd4578d1adc93a91"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/vi.md",
-          "draft_sha256": "c7d4ab89733145d5446b78358c30b6a44ade0537d50941958256c40b22180060"
+          "draft_sha256": "47755a274b47e46bf7347e2fc9d69532efeafdfcf7765325044ca09d865dfe74"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/6/zh.md",
-          "draft_sha256": "c961622b7610f91e0383f9453469e8a555001986c6133bfe1465d96b4b4017aa"
+          "draft_sha256": "4f448e4ae081add7408b9370d9a6961072873910be8a247e475d1e11a5eac22f"
         }
       }
     },
@@ -655,97 +655,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/ar.md",
-          "draft_sha256": "e657f77e39781187ac53c46fe87ce94c5959aaaf560728e4741759a7db9449cb"
+          "draft_sha256": "9ef36f565b5618c71b8896b0041e03b51274a9a88d82265588c3d626f85d0407"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/bn.md",
-          "draft_sha256": "43d18a3837e32a453187c125aa61ba92bc7115448d470f6595db8a2c97d765fe"
+          "draft_sha256": "132119c2e7a69e3b3cc3f797303a41b5adde811d8535fb69019a952532fed826"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/es.md",
-          "draft_sha256": "e23772550565b69b256b3b6fae4d6618bf7fd6908c28fd01e7e072f9cacfd550"
+          "draft_sha256": "0cb577625be57c99dcdac14df573773a6deb0af24a19009298d84d6516747cb9"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/fa.md",
-          "draft_sha256": "21f3f13ff4b741df8ae14728e70c3fe7f64232004a9ededaf510855b0a5a0aac"
+          "draft_sha256": "1903c4eef738ac44c8e014c59a7e8a719ed5076dae8b23d7877f4272b804ca7c"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/fr.md",
-          "draft_sha256": "f02d5c6ebb7067c417d155eadc3b3b3e3aee58698511d17d852fec18c70ad888"
+          "draft_sha256": "cf630880e051df85548c8b830d73dbb58941dcdf56dff3d8855ebb16639ab51d"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/hi.md",
-          "draft_sha256": "ab560b1a13e23de23a45bf3a7ea08cc8737870b311eea67d846c7eada652139b"
+          "draft_sha256": "59e9ff08dd223b46d4604b306a25638ed989f96177cc83b843e4409cd71c9023"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/id.md",
-          "draft_sha256": "185ca91ec218a68e8e92e4d904bfb2da41eeac98b1f8fad9d5314f640eead95c"
+          "draft_sha256": "e63b2f16fb3229754fbc602df6b2136e1d3b37d014e2cfd3103b4717e3d185c6"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/ja.md",
-          "draft_sha256": "c5791881d17755d8ee5fd54d6c0402bd92a90c84249509635993452fcd03a706"
+          "draft_sha256": "40043856f6707972e6e46efe99b89e629ee2cc4ea736d71c4f9c8559aaecc320"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/ko.md",
-          "draft_sha256": "fa0a87c227d9a49703b6f182c40dd16711120ebf25c8801ee74193d86be8e1e9"
+          "draft_sha256": "50aee3d14a1ed232eec0869bb3febc1f259bdabc970fd7bb395abf128c7e88bf"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/mr.md",
-          "draft_sha256": "201e262d7ddee6fefd4169115c1c10c510c174015afca8992be8680856dd290a"
+          "draft_sha256": "685a0c62e34795e701f7992e0cc4856a7fac5f44ccdf0dafc252fbad648bfae8"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/pt.md",
-          "draft_sha256": "e9909070988b6bf63d3ddba72f00cee0d16d4c772e15e31554ff4126af26cc94"
+          "draft_sha256": "d4e6793e7c6da4a4fe8dbcba9329e71b698700169a3e7fd8dd6ee78cbe351ec1"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/ru.md",
-          "draft_sha256": "078bd47ceba9ba9bce73c53574bb582b907784bb94145af42bcc1d10b3c14b1c"
+          "draft_sha256": "55647cb976680b39b4069978dd6473ac5724f97b60ba90a57f8782365230f232"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/ta.md",
-          "draft_sha256": "18a041e9f3c8b9e59eacc81c6546130077c74e8372bfbe118bd1ad07e4e0cc05"
+          "draft_sha256": "4487d0ad3dfd66479f4799a81707659257398b1411356419c0c0cdfa8d43039d"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/te.md",
-          "draft_sha256": "ed2977c22e8fb13ff9c31b22fe1b9a178fb9d5a98e1b1ffdd2ca701b15082bed"
+          "draft_sha256": "f82bec18597e4b0d7d70bea9716367d75b75c65778e362b6df4c39cf06f4f6df"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/th.md",
-          "draft_sha256": "7ab65473270db5a93a08bd37c89cdc9e5cc9374af3d48f3db9d92dc9ba272fd2"
+          "draft_sha256": "2abbdf2305379444643e7ba243ab2a202e37848bd520fa3fc85f29ac23fe3784"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/tr.md",
-          "draft_sha256": "2361fa67d5e71d25c4295fd610a8750cdd55d5a92150b9bc3c42720c0fb99d20"
+          "draft_sha256": "db403df044b0db829d2f4b25054cc036c079a80e92d8f9000c70c7c02a44cba8"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/ur.md",
-          "draft_sha256": "af917f1603700dc7017f959e9feec38fbe576343b7b148af1e6fa9627ff15f30"
+          "draft_sha256": "a7d8fdc50041985b2cd4c184deae1bee9aaae72592216d60c51f0f141b6a3a8f"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/vi.md",
-          "draft_sha256": "97ecb9256f0361595ff3b809124673ad746da9963ebec11f250494238f85dab2"
+          "draft_sha256": "87de3124fb5c2db9a2d85a1288a8016f786aa6e1baa9795dba93d53b6b6d8985"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.5/zh.md",
-          "draft_sha256": "f4072c73ea3519426fa2c115d25d5020700b579c643ba8f1fba91879eebdf4e5"
+          "draft_sha256": "7f4516c191cff5bcc883b0b671e1703b6732f83566cec53b7c72a52693e48b9b"
         }
       }
     },
@@ -758,97 +758,97 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/ar.md",
-          "draft_sha256": "ef9b502c4402b311e356fcc3e2958959ffe5a1c442eb7299687896fa1a9447cd"
+          "draft_sha256": "40677c89363749985b62660389d86084b4d9a148d8aa4f139dc1adbb955ebcbe"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/bn.md",
-          "draft_sha256": "9c8dd787e94d5844b68801df58c450636a243a2d80182a5a56b035e78a9c77e1"
+          "draft_sha256": "83be0f9caa9e717d8f548d45a6650ede69385fd4688fd08e979fcd748e4b3a6e"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/es.md",
-          "draft_sha256": "bb432156599a3c0e2bb29c604db7d234a780114e4067c49a6cbb3f3466c77bd9"
+          "draft_sha256": "bd1102d29e8da6e73575b3b95fbfb30cbb156fb55a88557d9260bf51a6347104"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/fa.md",
-          "draft_sha256": "9f72b353f9b46e3afef5a2fdcdc29a2715d5b4a4e7263a5a71aac13247fbe427"
+          "draft_sha256": "42aa6d673037e440253dd6fe7335940736065f76b5014752001513f25e392874"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/fr.md",
-          "draft_sha256": "781febb0d216ef398bc9afa6f4a7732a9eca1b5242191147c7ba9eac2faf8135"
+          "draft_sha256": "5c2730bc7f9f8bf4cb5ad9d95fc60c2e6638959e12420f9d944f8334e611764c"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/hi.md",
-          "draft_sha256": "f762fd8952d504a3f502d0306ded5b5554d8229778e996fb7ba9df6ec64c6ef2"
+          "draft_sha256": "0f2669ea7f64071d600abeccc9f31a7426e0638aff3bf327aaa1b556337b437c"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/id.md",
-          "draft_sha256": "ba40faddfc389c31bc003125296d26498f048b83191665a5c12d4a06409d8630"
+          "draft_sha256": "a365fd49dc528403b0fa18bea78c4f4c90f440cc5e9fd9efa9164aa7073d1d90"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/ja.md",
-          "draft_sha256": "3515f52ca1ace20ddf79f3f0fbe1e55b781cc3bba70fb7035eb59d380b75ee03"
+          "draft_sha256": "57f4191d0416559110a03e4f2f4fd1f604b44fff449c179d618781801687a9c6"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/ko.md",
-          "draft_sha256": "7a1efd16df178c3f5cd1cc6da141caab8f57dfc16e87afd31f368bf9e45188b5"
+          "draft_sha256": "08ac5d6a718d28026b47dd1f5bd573aa4187ffc19049d6539e2e6b56c8f3608b"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/mr.md",
-          "draft_sha256": "32fdc958d0642e461027402c292cbcae1ec4299c12ced0ba0c8b40dc37c3cb2e"
+          "draft_sha256": "402f4aae3835aad2edd2bce2b02c975c366830b7995d42e88812af12e101f684"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/pt.md",
-          "draft_sha256": "8d7e346e9a01bb649c9b547f1ab65f024f3398d5b8cb3d60ee8cc45874932212"
+          "draft_sha256": "cb55507e57336ff4a62af21d51bdfa9c511ea8ddd3e7812a4bea0733b3f19469"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/ru.md",
-          "draft_sha256": "29db2b188a4f60c14e7c5faa7d300ee421eb299df2c1afc6b6fa8c73df21c317"
+          "draft_sha256": "3b292446e880adf7ddaa808082408bb37bb23c2b0e06590ee2c6ce35f3ee2984"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/ta.md",
-          "draft_sha256": "038a3f80677bab3a94d87ea2435217c715515c4d4db2ce5d74c69d73bbcaac17"
+          "draft_sha256": "85e905faa4ead3f05a04a25c0237e425127998a6f358a2e187f53523e5b593ae"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/te.md",
-          "draft_sha256": "6fbd90d2a3dd69ddcb71b046c86036240930ae3ec094cd5c6ce99088e084136d"
+          "draft_sha256": "fe3c1117945527cbe5603c39e7650da519173ad82970d274c609a8dc9e2ba4fc"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/th.md",
-          "draft_sha256": "fa34d3e56fa3c3afe7014ba0f9f2ef8be9ea3ffabfdd27c3b63d7eb187a5f12d"
+          "draft_sha256": "9dcb8f43bd27d0a8e238405c75f718d6974e0b4ac44c0321da98531b5c538a21"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/tr.md",
-          "draft_sha256": "7fb3a524f202265e1fcd800a69e988f2550c5e7c2985b5ec5bc62283079536c9"
+          "draft_sha256": "ef6f45729d3ebbdb30521d17bf698463a84c136de442c57a2c410266cc156368"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/ur.md",
-          "draft_sha256": "48781b0fa56ec5a2230c7d4ca2464b38a0b495f89386a803944ea72817ecf048"
+          "draft_sha256": "cba56231223945f89310d5bc127219a79f95110043a55aebe2244005c250cd55"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/vi.md",
-          "draft_sha256": "c6d91931c23b41ff8aadb05b3f7bde1116dc38f976db1b12831979293141c90c"
+          "draft_sha256": "d006acd53723053736cf90c32524db2dd8c6b87f140afdb7d1f264b446eb1830"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1.6/zh.md",
-          "draft_sha256": "8028d4fc9dc7d96eaac153d16e8249c5693800e711cdbf037d4ed0844e38e585"
+          "draft_sha256": "b119298b53c52a703d8c19e3516d01946bfaf01a55d3345f4577930f15f7d38c"
         }
       }
     },
@@ -861,200 +861,200 @@
         "ar": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/ar.md",
-          "draft_sha256": "071d97fdb8cedb267f6b9b7fd93850345663d79c0d9dd2694771c0e6399d5f5f"
+          "draft_sha256": "7ae56ae797354a3eca0be3aed7207598bc3cda02cade8c83bbfa1f6d0919fe77"
         },
         "bn": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/bn.md",
-          "draft_sha256": "d7738568fbb9c4b68e72cb421b8af8ebd27be56f94ca9363e8c8b8fadf8b21e2"
+          "draft_sha256": "da6b24b8ec1e4074ab3fd5067ea713c6972802fcb01ffb2fab0511e3daff741f"
         },
         "es": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/es.md",
-          "draft_sha256": "50efbd77d08418e0305cdab09917b4600a48727817724e7699713f1a14f4042e"
+          "draft_sha256": "658f0bdd29e2c613bb9b6fb7e286b623da9f0c53a6eeb992fa2a8a8d8d8705a2"
         },
         "fa": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/fa.md",
-          "draft_sha256": "12e187d0e95af9d62be25719968610836b9118f0b194da50b6d3bf29826dcc0d"
+          "draft_sha256": "3297243a9598c76e9ef339a5e73cb2c92e75f722065ab40c9f5f1b4c2c34022b"
         },
         "fr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/fr.md",
-          "draft_sha256": "6288a09dff963116b7242060459115e1393ce136fc45f77f9aec59e4a92ae976"
+          "draft_sha256": "95997c26370f3418f7cab33d343a94072f5caddccd7a35a33fada52aee5960d2"
         },
         "hi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/hi.md",
-          "draft_sha256": "e72be1c7dffe9d87a17c57bec115792835e691c720991f7751339e89e20aa536"
+          "draft_sha256": "2710c5b29ef57e375f83b0982707819d3a01fdfddb65479524429c960c0d8c39"
         },
         "id": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/id.md",
-          "draft_sha256": "b23e422b6367a5fa8e1e35ffb3b4d17c18fd2cf1613830a36856dc6f19e510b5"
+          "draft_sha256": "fe63c553ff459044ff8c811f05c7841e6a635d976808ca09f84496d1ba6189f0"
         },
         "ja": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/ja.md",
-          "draft_sha256": "fd1a2cf6c3fb0c005221cb543d930bf43949215ba91ac581798919b6387f99d4"
+          "draft_sha256": "1b8b2ebba4fce53be6ef6582364221f74a1cf786e28d3b351cbeecf546cc0f15"
         },
         "ko": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/ko.md",
-          "draft_sha256": "e31418c9d9561ccd8cc1dbaafff0de738dfed985467e9346136452ab67223859"
+          "draft_sha256": "82be2842c4ae919f0656c496edc0d440aaa1c99d981d980eb2b60764b4168f55"
         },
         "mr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/mr.md",
-          "draft_sha256": "ed67fbb9e1b06d276df9f217cc2c77b23af9981fc9a5a9eeab7f53d336a9e9fd"
+          "draft_sha256": "0eb6279f926dd91f4d78c3af90d5f6f8aee794130b85ed4ad5db558c8742a21e"
         },
         "pt": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/pt.md",
-          "draft_sha256": "2efe58be6a6c4b00006b82ed2a3ed5411c0906761b68c07a04dbb40c86d258be"
+          "draft_sha256": "f0b61c7343bb0d53f740c0a7f4b40fffc924476af4898eb516cb30b52eb2631f"
         },
         "ru": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/ru.md",
-          "draft_sha256": "bd8dd1afaf128dcc954cf22ab947d336097f8c00143ca8cf4392c4917cbeb326"
+          "draft_sha256": "6a2240f55e4c4a426aa635d67ec98ed184c4de669207a91ccf18d59a38fe82ce"
         },
         "ta": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/ta.md",
-          "draft_sha256": "cd5d4f8a4bf2b78bcc816e4c9cb03165c84557c4c0f65ca9290931705c8c1c01"
+          "draft_sha256": "f9b96575f44d25f792a5a5cd21be51cf3704d90418d56fbfc9b5cf5ff9e61ced"
         },
         "te": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/te.md",
-          "draft_sha256": "9825c27fa769971001a329bc2c6e237a9b947ba8a2c971ad6ac74d9dd04b9dfc"
+          "draft_sha256": "e660a681e646a40c671e590d7e0d663d03057667a97a36ac2234b2f3a2eea6bb"
         },
         "th": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/th.md",
-          "draft_sha256": "435ef3c8f60368903b55cf0da44b0e282a40d6b628d6dfe23f0b87f4c73881e4"
+          "draft_sha256": "ba5d3328223e72b042ad7001db79b40655d8c0983e2596e44dd3ac58fb907f63"
         },
         "tr": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/tr.md",
-          "draft_sha256": "f6bb584d0deeb98a29b3342e076a680b886e2fc50ba2bd1aaf51c599aad372dd"
+          "draft_sha256": "8ce27b3ec597252aaac086125bc2ac8993846e512f634ce65405b512633be7a2"
         },
         "ur": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/ur.md",
-          "draft_sha256": "9127271b873f5f2041011045758444886f43f3f39a76559ebcfdbe9d6b348d4a"
+          "draft_sha256": "3806514e662cfc7d276b37de2598a586855612fd69978cda2cf1f1e852a6acae"
         },
         "vi": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/vi.md",
-          "draft_sha256": "0df14a2f25b2ed5e535103b5897dc623fe521b47fe8106ba2702be15ee42bf70"
+          "draft_sha256": "bec4311ccd6e6d8ebdcf7d77dc61a6ef99d4ce09753ff128d596852e98e04094"
         },
         "zh": {
           "status": "drafted_unreviewed",
           "draft": "sections/3.1/zh.md",
-          "draft_sha256": "99bf2591c8f065984f4a390ab6f9f401cc4ca0536c520ff72f2ff26afcce09c5"
+          "draft_sha256": "b74103ab5862def600b96e274ea5e24a24d7aa0515be2fd9267f9ebd08e2f9e8"
         }
       }
     },
     "4": {
       "source_title": "4. Money, Assets, and Seizure",
       "source_anchor": "4-money-assets-and-seizure",
-      "source_section_sha256": "ae008c5d65dd3c16474ce1edb95e7ae11ea0a8f0f9a949752c0ff1e321f95b95",
+      "source_section_sha256": "d70ca4ef31501c85d01f3702d87ca020f84e62e2fc4be3fd683c854b9596742c",
       "status": "drafted_partial_unreviewed",
       "locales": {
         "ar": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/ar.md",
-          "draft_sha256": "cef4374aadf4e5af4b081cbf6bda8244dd313cad2df15dec2bc909afefafe3fe"
+          "draft_sha256": "986a3c3186366f2849bdbb75d9c020457f5348eed2575c567b55fa7113206c7e"
         },
         "bn": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/bn.md",
-          "draft_sha256": "4fbe5c1ca6e19826736ee535116f35729b7c420352a5b4042c8beabe29649fa2"
+          "draft_sha256": "5d714b076f1b8c1dbcb40649b5b179ae60e379417e3ad2bae1800c27a36a4d8e"
         },
         "es": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/es.md",
-          "draft_sha256": "9f7a1520c72834e325df070a88273b85d9e4916e2786994eefda0cae8b162815"
+          "draft_sha256": "a4962cf133b25f40d81a8953d1aa1005c3f6240f878c300cdb19959f435b8917"
         },
         "fa": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/fa.md",
-          "draft_sha256": "d7e2bc4895fe1151861a3635bcc9ede59f78ce20f14b1956966c026860b6685c"
+          "draft_sha256": "428e73177eaaca6d2def0c3cb39ef129c5312c47615a8eb627c56327518cde97"
         },
         "fr": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/fr.md",
-          "draft_sha256": "124387c50393e13f039f162648e034eb2cca2188fb85d80fb3f47ee74731c554"
+          "draft_sha256": "df71436d324b1d77eedf38c0639abbdbbe1b2b818410d56db65180eee7fe1b6b"
         },
         "hi": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/hi.md",
-          "draft_sha256": "e03febd2a7d68a6722a74a730c5d9862a37f5fd30a668ac5a5c08023f56f6913"
+          "draft_sha256": "d23119d0c7cb24b48340eea769341ed74b31cd139b27d7e25bf5a092886f650e"
         },
         "id": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/id.md",
-          "draft_sha256": "f43593a25e92a97e22c3099077e32cec112ac3b3f9f24d1d97c49b7b9f6f692c"
+          "draft_sha256": "4ccd9516690e316280446643cd917e99653400c138dd617db064f521d03cf6b3"
         },
         "ja": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/ja.md",
-          "draft_sha256": "8c32c35ef8f68a205b36da2a7d8c07adb3f1634d858124c8f3ec5d708f41f7de"
+          "draft_sha256": "ab05fe22926c60f7e174b3ba552d06249af312e194820be33c013252bd7e4cfa"
         },
         "ko": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/ko.md",
-          "draft_sha256": "6629ca90067fcac64117c6c0042ee66f83bddf095163b8e1d9ebf1bea2132b90"
+          "draft_sha256": "5d2138cf05f26899819c77b6e784db124a2fd2be33af24a05454d6115ae9e6c7"
         },
         "mr": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/mr.md",
-          "draft_sha256": "f546d55bc0cb6990ba8794694cf0f76a98836ac334526ad0d9c8e03a65eacf23"
+          "draft_sha256": "8ac9b9eabd53838c5ae8433408b7fb64475a09e6148ce0cf050af78a4ee1369a"
         },
         "pt": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/pt.md",
-          "draft_sha256": "ae13d37b5d0dd59faaee9616df408b883379446d37bd277fbc03ff037c3e275c"
+          "draft_sha256": "b6694430c47f96d92da55797141fee162600829b87955c85970c69605616ffb1"
         },
         "ru": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/ru.md",
-          "draft_sha256": "d9ccf83a6883ea151493b03067ce8d10e1c9a7a9122d508baaca921531dd35de"
+          "draft_sha256": "91532c37baf927b32c7aac805466ba5b3262818a9db5e7b19243e3e9c19d5836"
         },
         "ta": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/ta.md",
-          "draft_sha256": "4ce1e4b1d381396b156e07e36cbd96f523597a598dddd2db900ea052c4d6c698"
+          "draft_sha256": "e988d9d400542e0121d93d6abb9641f145153840c3883f2fe8f8735f417ec9b0"
         },
         "te": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/te.md",
-          "draft_sha256": "3d2d1826785cd86fcf96bbcf9888bee9e9e9829196e793942725b7d74cd89901"
+          "draft_sha256": "518f54173aecd9985e8c4b273e74c2d6f543765ee26e9ef157fee19e48f20e51"
         },
         "th": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/th.md",
-          "draft_sha256": "c74c562816ea7390a2906bd52be8a0e72123f0f055130cb135c102f58c80aa71"
+          "draft_sha256": "c3ec21e18c1c7f9da2e5f16357b51054e6b2a9c65479014138f9d3184780e2bb"
         },
         "tr": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/tr.md",
-          "draft_sha256": "9fe17c27e2ff8c465033579940bc6d1a5fffac09b0ffd5cbf33913771ee71af4"
+          "draft_sha256": "be8fe2191c1136bfcd8dbe8ce21b70f47b1c015b69d059f8fcd7fc9f1507d64b"
         },
         "ur": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/ur.md",
-          "draft_sha256": "e37c67311f9a5023a96853f8ca45f86924c7d1fece7be25928a950bac92c66be"
+          "draft_sha256": "3f3ab65c4e06d084b6e65fe2987f6acfebc6400246dfbbe07bc3d35cb4e3a090"
         },
         "vi": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/vi.md",
-          "draft_sha256": "a791bb35e0a5185c5455dc0c981399a5d85d5aa267e8b10e8e7a315e7ae77725"
+          "draft_sha256": "327ffa73886d3df086844830e3c23a835fd141583e53d9bc0c1a30ee1d91ce62"
         },
         "zh": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/4/zh.md",
-          "draft_sha256": "544c442a96100b70361b030f4850643306e5b4a2318f45c922cbed99f69b2292"
+          "draft_sha256": "ba79565a1907dfc4e559c925e56496f0e51c9c10980a98b1b3a5237ea571467f"
         }
       }
     },
@@ -1067,97 +1067,97 @@
         "ar": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/ar.md",
-          "draft_sha256": "eb8e41d8f039341c1b54273711795a4b659d6ba01f404518771626317233a6f0"
+          "draft_sha256": "469ee23e45d361d4789d2a69c451056b9306560e2bf6aa8f790f4dcbd570cc9c"
         },
         "bn": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/bn.md",
-          "draft_sha256": "1b260642dd05d8542f3ea8f59c5c0de77cca69de3cc55e4c67b2d548d79eec08"
+          "draft_sha256": "d5c05b6b75bfe3acc046e1f6359e32981d823b9565d7b77b69c9f941039e3690"
         },
         "es": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/es.md",
-          "draft_sha256": "4f2fd1ba6acc03e40455376b64bb4ec390b9fa212add07362c19fabb61213d70"
+          "draft_sha256": "3e560e049459735db69da3519d4f9fd28c06f717ec57890cbaf50c8dea3073ef"
         },
         "fa": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/fa.md",
-          "draft_sha256": "87292fc0744b70b0ae9d821d967e8afdb13eeade20dba2cd2d21f55cb5c43e2d"
+          "draft_sha256": "553827aaa468cb95b677a21b14aa2d730a53382719b5725294cce8d5666834ea"
         },
         "fr": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/fr.md",
-          "draft_sha256": "0f7438b9c922ce14bb29975fe97c583105f3c13fc1e7f43b451c5e349018e719"
+          "draft_sha256": "36a54feec3b95d65c03dcbf6e3a2961cd855264cec6d487deab6c61f51022e92"
         },
         "hi": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/hi.md",
-          "draft_sha256": "3e6351d43ccdfe795beef012e43fc9b57b8270f90334b1000121b354616d444d"
+          "draft_sha256": "9715847987dc8512b660eed3b3537852aee327a5db065a0a83e618d4a62989d3"
         },
         "id": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/id.md",
-          "draft_sha256": "03821f6f5a7caf496c02f5ddf84fc877a830f9afa646cf4648318bae9f479b97"
+          "draft_sha256": "556105579309d2dbfebfb20d6c3bb6662236227436eefd14c218cc6304be2de7"
         },
         "ja": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/ja.md",
-          "draft_sha256": "f62c0c29fa6c0bfa820a64c71997b574b5ab7fab19a1ad8f4dd31f02effd0967"
+          "draft_sha256": "04f4ac3d05a7022425aa981f79ebf4ceb377906040f2b15835b2d0c6025578d8"
         },
         "ko": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/ko.md",
-          "draft_sha256": "b640e4136e325e477bfdfe279b6492deb34df9e646f6f10f2f69010b515adf78"
+          "draft_sha256": "fb72f7919b35f1ba6e492b825674ac966ca0ba3e80950a001714bee2bdde3bb0"
         },
         "mr": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/mr.md",
-          "draft_sha256": "5c99231e0d674a6245d65e76b383fbd335812ee1e026e29ae1ed9dcd34ab6fe6"
+          "draft_sha256": "c758de3b9c7cd884ce0932c0b33347b38922aa1b38ec6fae1ae8386d1428c75b"
         },
         "pt": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/pt.md",
-          "draft_sha256": "7afda63ee5d1f607f14b863c204a389f2bd6a3b85f4426b039fd131a6d457766"
+          "draft_sha256": "7e094a6eeae2aaaa1655f7da893e8a796f41deed38e3ec04d629c67f914df2b2"
         },
         "ru": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/ru.md",
-          "draft_sha256": "bb836853e28ff4d7966be233a75d853f774199c216e66dc9c78c1a441b24aec5"
+          "draft_sha256": "e8bc885eb1c8f825aae629e088bb3a43f192b784bffa83efc97a4f05b82b9c30"
         },
         "ta": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/ta.md",
-          "draft_sha256": "5ae38051df42e013ab85dc419dec5277de1eb57b9e459167ea760fd11769de64"
+          "draft_sha256": "3bc9e52fc4dbd0508393c5791a9c3d7fc144e83443e8f7385ed562cdad8d44d4"
         },
         "te": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/te.md",
-          "draft_sha256": "3c0bd580b09bfe0e11f9262c013e108da25a5e94c34d111083c2449d4bfbd33e"
+          "draft_sha256": "1ee3881d98a707d7466f36bfea02b6a29707acb5a595ffe8037da0a6af02eada"
         },
         "th": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/th.md",
-          "draft_sha256": "f8a04faddfcdb9778699478dc9522056994f4f4cb671d9b2f54ec3b9cc6c3da6"
+          "draft_sha256": "9eb73e6350a6bcf42e53404572a20ea1fdfa5416a5a6d275726d6a30048ae8e1"
         },
         "tr": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/tr.md",
-          "draft_sha256": "fd1b94801b8fafbcf13cf40ce10944c2bd5222396769a4f36c68a9f8148128fd"
+          "draft_sha256": "c393526bea76837c1f1ca686d291fefba50bd7a6457d167cd13e66994789523d"
         },
         "ur": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/ur.md",
-          "draft_sha256": "0d5312ccada5ea0b5629b2299f69013582c98cdb2c14586e78acf60d3d66c546"
+          "draft_sha256": "6487386c1f702812216ad6d8d492f769408880a152abaad1f111f56daf7cf02a"
         },
         "vi": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/vi.md",
-          "draft_sha256": "b9f80f9b6fb9e4750db2e20e4f3bc205a0d89fcc518556c8f748e1a8e91b4195"
+          "draft_sha256": "20fe5ac9d5210748bcb04fcf7f4228f07a8b21c32b2bc4003711eb1fd6e1c9b9"
         },
         "zh": {
           "status": "drafted_partial_unreviewed",
           "draft": "sections/3.1.1/zh.md",
-          "draft_sha256": "9e49bdd41fabbc74c3bf7f44fdc163812fb9a5b92fb6ac1849b32d3893b40ead"
+          "draft_sha256": "1449d93bb1db9f07310410433fbff25409957ca654199eaf991299b0c7241f94"
         }
       }
     }

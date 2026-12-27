@@ -1,6 +1,6 @@
 <!-- locale: tr -->
-<!-- source-file-sha256: 72fa09b8b297f24160cabcf7a48009e0069c22748a3bcf9bb4629fcdd8a0badd -->
-<!-- canonical-section-sha256: 922febd64599d33bda8065b3bfb50638489c61c6d29c094a5f865a4cb3c384ba -->
+<!-- source-file-sha256: 5e98aca1faf5d12534088dbf89b9ba6b220c47180f8a672e5cb827f1f68a9b92 -->
+<!-- canonical-section-sha256: e98ab6e99ce9daa3978c6055e2750ed5d4a7f74331081f46e2771f75cd05f697 -->
 <!-- source-title: 1. Purpose, Role, and Scope -->
 <!-- source-anchor: #1-purpose-role-and-scope -->
 <!-- translation-status: AI-assisted, unreviewed -->
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz sürme</span></strong></summary>
 
-- Ön bağlantı: [On sekizinci Bölüm §8 Özel Uygulamaya Yönlendirme](core_17.000_enforcement.md#8-routing-to-special-enforcement).
+- Ön bağlantı: [On sekizinci Bölüm §8 Özel Uygulamaya Yönlendirme](core_18.000_enforcement.md#8-routing-to-special-enforcement).
 - Birlikte okuyun: [Alt çekirdek 18-B §1 Amaç, Rol ve Kapsam](subcore_18.020_special_enforcement_procedure.md#1-purpose-role-and-scope).
 
 </details>
@@ -23,8 +23,8 @@
 
 **Rol:** bu dosyanın yeri:
 
-- [On sekizinci Bölüm §8 Özel Uygulamaya Yönlendirme](core_17.000_enforcement.md#8-routing-to-special-enforcement)nin buraya gönderdiği adımları alır. Kararın geri kalanı [On sekizinci Bölüm Uygulama](core_17.000_enforcement.md#chapter-eighteen-enforcement) kapsamında kalır.
-- [On sekizinci Bölüm](core_17.000_enforcement.md#chapter-eighteen-enforcement)ün 3 ila 7. kısımlarına eklenir ve gereklerini asla azaltmaz. Yeni sonuç türü eklemez ve kararları yeniden açmaz.
+- [On sekizinci Bölüm §8 Özel Uygulamaya Yönlendirme](core_18.000_enforcement.md#8-routing-to-special-enforcement)nin buraya gönderdiği adımları alır. Kararın geri kalanı [On sekizinci Bölüm Uygulama](core_18.000_enforcement.md#chapter-eighteen-enforcement) kapsamında kalır.
+- [On Sekizinci Bölüm Uygulama](core_18.000_enforcement.md#chapter-eighteen-enforcement)ün 3 ila 7. kısımlarına eklenir ve gereklerini asla azaltmaz. Yeni sonuç türü eklemez ve kararları yeniden açmaz.
 - Kuralları **XXIX Maddesi** (*Doğrulanmış İhlal Sonrası Adalet*) ile okunur. Böylece hiçbir adım intikam, zulüm veya ikinci bir cezaya dönüşmez.
 
 Bu dosyadaki her adım şu ilkeleri uygular:
@@ -35,7 +35,7 @@ Bu dosyadaki her adım şu ilkeleri uygular:
 
 Bu dosya para, varlık veya güç söz konusu olduğunda ilkelerin nasıl uygulandığını belirtir. İlkeleri tekrarlamaz.
 
-**Bölümün kapsamı:** şunları içerir:
+**Alt Çekirdeğin kapsamı:** şunları içerir:
 
 - **Para ve el koyma:** para, fon veya diğer varlıkların dondurulması, alınması ya da geri kazanılması, duyarlı varlığın ve ona bağımlı olanların yaşam için ihtiyaçlarının korunması dahil;
 - **Olası şiddet:** fiziksel gücün her türlü kullanımı veya tehdidi ve şiddetin makul biçimde öngörülebildiği her karar uygulaması, önce gerilimi azaltarak ve güce yalnızca son çare olarak başvurarak;
