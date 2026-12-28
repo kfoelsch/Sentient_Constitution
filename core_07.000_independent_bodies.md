@@ -233,28 +233,28 @@ The chart shows the ten office categories of [§8.3 The Offices](#83-the-offices
 %%{init: {"flowchart": {"nodeSpacing": 80, "rankSpacing": 60}}}%%
 flowchart TB
     PL["<b>§8.3.5 Planning</b><br/>&nbsp;<br/>Backup<br/>Policy<br/>Stewardship"]
+    LN["<b>§8.3.2 Living Needs</b><br/>&nbsp;<br/>Education<br/>Essentials Supply<br/>Health<br/>Housing<br/>Support and Care"]
     FI["<b>§8.3.1 Finance</b><br/>&nbsp;<br/>Compensation<br/>Contracting<br/>Financial Supervision<br/>Monetary<br/>Reserve<br/>Tax"]
-    RI["<b>§8.3.6 Records and Information</b><br/>&nbsp;<br/>Archives<br/>Creation and Invention<br/>Data Protection<br/>Disclosure<br/>Information"]
+    SV["<b>§8.3.9 Services to Sentients</b><br/>&nbsp;<br/>Advocate<br/>Consular and Treaty<br/>Electoral<br/>Refuge and Civil Registry<br/>Remedy and Restoration"]
     RS["<b>§8.3.7 Resilience</b><br/>&nbsp;<br/>Ecology<br/>Emergency Management<br/>Infrastructure"]
     OV["<b>§8.3.4 Oversight</b><br/>&nbsp;<br/>Audit<br/>Exceptional Powers Review<br/>Inspection<br/>Safety"]
-    SV["<b>§8.3.9 Services to Sentients</b><br/>&nbsp;<br/>Advocate<br/>Consular and Treaty<br/>Electoral<br/>Refuge and Civil Registry<br/>Remedy and Restoration"]
-    LN["<b>§8.3.2 Living Needs</b><br/>&nbsp;<br/>Education<br/>Essentials Supply<br/>Health<br/>Housing<br/>Support and Care"]
-    TE["<b>§8.3.10 Technical</b><br/>&nbsp;<br/>Research Evaluation<br/>Risk<br/>Root-Cause Evaluation<br/>Standards"]
-    SE["<b>§8.3.8 Security</b><br/>&nbsp;<br/>Defense Readiness<br/>External Intelligence<br/>Internal Intelligence"]
+    RI["<b>§8.3.6 Records and Information</b><br/>&nbsp;<br/>Archives<br/>Creation and Invention<br/>Data Protection<br/>Disclosure<br/>Information"]
     MW["<b>§8.3.3 Markets and Work</b><br/>&nbsp;<br/>Labor<br/>Market Integrity<br/>Registry and Licensing"]
+    SE["<b>§8.3.8 Security</b><br/>&nbsp;<br/>Defense Readiness<br/>External Intelligence<br/>Internal Intelligence"]
+    TE["<b>§8.3.10 Technical</b><br/>&nbsp;<br/>Research Evaluation<br/>Risk<br/>Root-Cause Evaluation<br/>Standards"]
     DO[["<b>Defense Office</b><br/>&nbsp;<br/>Outside this chapter:<br/>commands the forces and<br/>answers to the national assembly"]]
+    PL ---|"skills, supplies,<br/>and outlook"| LN
     PL ---|"forecasts, pay,<br/>and staffing"| FI
-    PL ---|"measures for<br/>decisions"| RI
-    FI ---|"funding and<br/>contracts"| RS
+    PL ---|"policy and<br/>treaties"| SV
+    LN ---|"supplies and<br/>emergencies"| RS
+    LN ---|"inspections<br/>and safety"| OV
     FI ---|"accounts to<br/>verify"| OV
-    RI ---|"figures to<br/>verify"| OV
-    RI ---|"rolls, registers,<br/>and records"| SV
-    RS ---|"supplies and<br/>emergencies"| LN
-    OV ---|"inspections<br/>and safety"| LN
-    OV ---|"risks, causes,<br/>and standards"| TE
+    SV ---|"remedies for<br/>harm found"| OV
+    SV ---|"rolls, registers,<br/>and records"| RI
+    OV ---|"workplace<br/>inspections"| MW
     OV ---|"review of<br/>exceptional powers"| SE
-    LN ---|"work and<br/>supply"| MW
-    TE ---|"license findings<br/>and standards"| MW
+    OV ---|"risks, causes,<br/>and standards"| TE
+    RI ---|"data and<br/>evidence"| TE
     SE -.-|"threat and<br/>readiness findings"| DO
     style FI fill:#1e293b,stroke:#16a34a,color:#ffffff
     style RS fill:#1e293b,stroke:#16a34a,color:#ffffff
