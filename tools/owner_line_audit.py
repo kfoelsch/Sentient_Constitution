@@ -153,7 +153,7 @@ def strip_markup(line: str) -> str:
 
 LABEL_RE = re.compile(r"^(?:\*\*[A-Z][A-Za-z -]*:\*\*\s*)")
 CLAIM_HEAD_RE = re.compile(
-    r"^(The Preamble|Chapter [A-Za-z-]+(?:, Part [A-Z],?)?|Subcore \d+-[A-Z]+)\s+is the constitutional owner of\b"
+    r"^(The Preamble|Chapter [A-Za-z-]+(?:, Part [A-Z],?)?|Subcore \d+-[A-Z]+|(?:Public )?[A-Z][A-Za-z -]* Office)\s+is the constitutional owner of\b"
 )
 
 
@@ -233,7 +233,8 @@ def check_core(rel: str, text: str, subcore_id: str | None = None) -> list[str]:
         plain = strip_markup(line).strip()
         chapter, part = chapter_and_part(name, text)
         if name.startswith("subcore_"):
-            head = f"Subcore {subcore_id}" if subcore_id else "Subcore"
+            head = (subcore_id if subcore_id and subcore_id.endswith(" Office")
+                    else f"Subcore {subcore_id}" if subcore_id else "Subcore")
             if not re.match(re.escape(head) + r"(?:\s|,|$)", plain):
                 findings.append(f"{rel}:{number}: OWNER-OPENING-01: the line must start '{head}' for {name}")
         elif chapter == 0:
@@ -275,7 +276,7 @@ def check_core(rel: str, text: str, subcore_id: str | None = None) -> list[str]:
 # The institution files (the Chapter Seven Independent Bodies, Subcores 7-A
 # to 7-AN) are never grandfathered: their owner line must sit at the opening,
 # after the Corpus placement widget and before section 1 (OWNER-OPENING-01).
-INSTITUTION_RE = re.compile(r"^subcore_07\.\d{3}_")
+INSTITUTION_RE = re.compile(r"^subcore_07\.(?:\d{3}|[a-z]+)_")
 
 # The only check_core finding the owner_parity baseline may hold: a subcore
 # file that has no claim yet. A claim that exists but is misplaced or malformed
@@ -492,9 +493,9 @@ def subcore_ids(root: Path) -> dict[str, str]:
     registry = root / "tools/architecture/chapter_numbers.json"
     if not registry.is_file():
         return {}
-    return {row["destination_file"]: row["display_id"][1:]
+    return {row["destination_file"]: row.get("office_title") or row["display_id"][1:]
             for row in json.loads(registry.read_text(encoding="utf-8"))["chapters"]
-            if row.get("layer") == "SUBCORE" and row.get("display_id", "").startswith("S")}
+            if row.get("layer") == "SUBCORE" and (row.get("office_title") or row.get("display_id", "").startswith("S"))}
 
 
 def audit(root: Path, *, shrink: bool = False) -> list[str]:

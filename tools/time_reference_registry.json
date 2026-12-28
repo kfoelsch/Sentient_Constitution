@@ -239,8 +239,20 @@
       "owner": "Subcore 7-B §9"
     },
     {
-      "name": "stewardship term",
-      "owner": "Subcore 7-C §3"
+      "name": "independent body term",
+      "owner": "Subcore 19-D §7.5"
+    },
+    {
+      "name": "between-seats break",
+      "owner": "Subcore 19-D §7.5"
+    },
+    {
+      "name": "leadership term",
+      "owner": "Subcore 19-D §7.5"
+    },
+    {
+      "name": "executive term",
+      "owner": "Chapter Seventeen §6"
     },
     {
       "name": "outlook horizon",
@@ -301,6 +313,10 @@
     {
       "name": "deployment confirmation window",
       "owner": "Subcore 18-G §4.2"
+    },
+    {
+      "name": "defense commissioner term",
+      "owner": "Subcore 18-G §4.3"
     },
     {
       "name": "upkeep notice period",

@@ -762,7 +762,7 @@ This Article sets out the decriminalization floor for adult consensual sexual se
   - [Chapter Eighteen §4 Who Carries Out Binding Orders](core_18.000_enforcement.md#4-who-carries-out-binding-orders) (18.000 §4);
   - [Subcore 18-A §4 Money, Assets, and Seizure](subcore_18.010_special_enforcement.md#4-money-assets-and-seizure);
   - [Subcore 18-F §6 Authorization in Advance](subcore_18.060_exceptional_powers_oversight.md#6-authorization-in-advance); and
-  - [Subcore 7-AA §5 Entry and Its Limits](z_subcore_offices/subcore_07.270_public_inspection_office.md#5-entry-and-its-limits).
+  - [Public Inspection Office §5 Entry and Its Limits](z_subcore_offices/subcore_07.oversight_inspection.md#5-entry-and-its-limits).
 - Read with: [**Article XVIII-E**](core_04.030_rights_part_d.md#article-xviii-e-inspection-of-institutions-and-systems) (*Inspection of Institutions and Systems*), its counterpart for institutions; **Article VII-A** (*Self-Ownership of Body*); **Article VII-B** (*Self-Ownership of Mind*); **Article XI-D** (*Right of Silence*).
 
 </details>
@@ -873,7 +873,7 @@ A [Warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant) is
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: Principles: [Chapter Two §7.1 Limitation Discipline](core_02.000_values_principles.md#71-limitation-discipline) (2.000 §7.1), through [**Article VII-F**](#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
-- Downstream: [Subcore 7-Z §6 The Healthy Homes Program](z_subcore_offices/subcore_07.260_public_housing_office.md#6-the-healthy-homes-program).
+- Downstream: [Public Housing Office §6 The Healthy Homes Program](z_subcore_offices/subcore_07.living_housing.md#6-the-healthy-homes-program).
 - Read with: [**Article VII-G**](#article-vii-g-warrants-and-how-searches-are-carried-out) (*Warrants and How Searches Are Carried Out*).
 
 </details>
@@ -902,7 +902,7 @@ Entry for upkeep is not a search, and it needs none of the three reasons in **Ar
   - **What the notice says:** the work, the time, and any potentially hazardous materials that will be used or disturbed, such as pesticides, solvents, or lead dust. It explains what they could do to those who live there, including animals, and how to stay safe.
   - **Active hazards:** where a hazard could harm someone or spread before the usual notice runs out, the notice may be shorter, but only by as much as the hazard requires. It says why, and is still given at least the active-hazard notice period ahead (by default, 24 hours). Anything that cannot wait that long is urgent damage.
   - **The resident may waive it:** a resident may agree in writing to shorter notice, or to none, for a particular job, and may change their mind until the work starts. The waiver is never a term of a lease or a condition of getting repairs. It does not cover other residents or the facts about hazardous materials.
-  - **Whole buildings and areas:** treatment arranged for many homes at once, as under [Subcore 7-Z §6 The Healthy Homes Program](z_subcore_offices/subcore_07.260_public_housing_office.md#6-the-healthy-homes-program), follows the same terms in each home.
+  - **Whole buildings and areas:** treatment arranged for many homes at once, as under [Public Housing Office §6 The Healthy Homes Program](z_subcore_offices/subcore_07.living_housing.md#6-the-healthy-homes-program), follows the same terms in each home.
 - **What the resident may do:**
   - **Take part:** the resident may be present, may ask for another reasonable time, and may ask for a safer method where the work could harm someone living there.
   - **Refuse:** if the resident refuses, a forum may order needed work. No one forces entry for planned upkeep without that order.

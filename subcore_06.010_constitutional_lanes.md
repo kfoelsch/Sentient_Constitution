@@ -320,7 +320,7 @@ Every temporary departure must meet these limits:
 Any use of [Temporary Continuity Authority](z_subcore_definitions/safety_resilience_emergency.md#defc-s55-temporary-continuity-authority) under this section is strictly bounded to containment, continuity, and restoration of ordinary governance:
 
 - **No lasting power:** using temporary continuity authority to concentrate power for the long term or permanently redesign this Constitution or any institution is non-compliant.
-- **Assemblies and elections protected:** under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), temporary continuity authority may never suspend an uncompromised assembly, extend any assembly or executive term, change the draw for sitting members, or postpone an election without Electoral Office certification under [Subcore 7-A §6 Emergencies](z_subcore_offices/subcore_07.010_electoral_office.md#6-emergencies).
+- **Assemblies and elections protected:** under [Chapter Seventeen §8 Emergencies](core_17.000_assemblies.md#8-emergencies), temporary continuity authority may never suspend an uncompromised assembly, extend any assembly or executive term, change the draw for sitting members, or postpone an election without Electoral Office certification under [Electoral Office §6 Emergencies](z_subcore_offices/subcore_07.services_electoral.md#6-emergencies).
 
 #### 6.2 When Landscape Response May Start
 
@@ -658,7 +658,7 @@ This subsection sets out the non-forum investigative, security-support, and enfo
 Fact-finding and protective-security roles are separated from charging, adjudication, and coercive command:
 
 - **Investigators** develop, preserve, analyze, and explain facts. They may recommend referral, closure, remediation, or further lawful process, but they do not decide charges, sanctions, final liability, final constitutional meaning, or final standing effects.
-- **Exceptional Powers Review Office (ERO):** this Independent Body investigates the conduct of every exceptional-powers body, including enforcement, under [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office). It has the same limits as other investigators.
+- **Exceptional Powers Review Office (ERO):** this Independent Body investigates the conduct of every exceptional-powers body, including enforcement, under [Exceptional Powers Review Office](z_subcore_offices/subcore_07.oversight_exceptional_powers_review.md#exceptional-powers-review-office). It has the same limits as other investigators.
 - **Independent security-support providers:**
   - **May:** protect sentients, evidence, official records, facilities, or forum access, assess security risk, advise on stabilization, and support lawful protective measures.
   - **Must not become:**

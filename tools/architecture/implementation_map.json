@@ -753,7 +753,7 @@
       "why": "Subcore files have no Core home of their own; landscape triage, containment, replacement, and restoration engineering are carried out in the systems subversion-response file."
     },
     {
-      "file": "z_subcore_offices/subcore_07.090_public_disclosure_office.md",
+      "file": "z_subcore_offices/subcore_07.records_disclosure.md",
       "heading": "4. What It Collects",
       "owners": [
         "CJS-3.110"
@@ -761,7 +761,7 @@
       "why": "Subcore files have no Core home of their own; the influence-contact record and its measures are parsed in the joint structure's oversight operations file."
     },
     {
-      "file": "z_subcore_offices/subcore_07.100_public_research_evaluation_office.md",
+      "file": "z_subcore_offices/subcore_07.technical_research_evaluation.md",
       "heading": "1. Purpose, Role, and Scope",
       "owners": [
         "CI-4.270"
@@ -769,7 +769,7 @@
       "why": "Subcore files have no Core home of their own; institutions' local duties for publication, peer review, replication, and evidence stewardship are carried out in the institutions implementation file."
     },
     {
-      "file": "z_subcore_offices/subcore_07.110_public_creation_and_invention_office.md",
+      "file": "z_subcore_offices/subcore_07.records_creation_and_invention.md",
       "heading": "6. Open-Licensing Fee Schedules",
       "owners": [
         "CI-4.265"
@@ -777,7 +777,7 @@
       "why": "Subcore files have no Core home of their own; institutions' duties for innovation reward, disclosure, and open-licensing fees are carried out in the institutions implementation file."
     },
     {
-      "file": "z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md",
+      "file": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md",
       "heading": "1. Purpose, Role, and Scope",
       "owners": [
         "CI-18.210"
@@ -785,7 +785,7 @@
       "why": "Subcore files have no Core home of their own; institutions' remedy systems and redress capacity are carried out in the institutions implementation file."
     },
     {
-      "file": "z_subcore_offices/subcore_07.120_public_remedy_and_restoration_office.md",
+      "file": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md",
       "heading": "6. Remedy-Parity Reporting, Backlog Tracking, and Anti-Monopoly Coordination",
       "owners": [
         "CF-15.445"

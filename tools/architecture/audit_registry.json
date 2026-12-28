@@ -1284,6 +1284,16 @@
       "category": "tests",
       "run": "auto",
       "writes": false
+    },
+    "office-naming-audit": {
+      "category": "layout",
+      "run": "auto",
+      "writes": false
+    },
+    "office-naming-audit-test": {
+      "category": "tests",
+      "run": "auto",
+      "writes": false
     }
   }
 }

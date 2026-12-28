@@ -133,17 +133,21 @@ This file is the constitutional owner of definitions on **systems, institutions,
 
 **Topic group members.** This group comprises:
 - **Core systems, processes, and boundaries:**
-  - [Institution](systems_institutions_charters.md#defc-s95-institution) — a durable holder of authority or of an organized role, defined by function and continuing through turnover of its occupants;
-  - [Process](systems_institutions_charters.md#defc-s97-process) — a repeatable sequence of steps, decisions, records, clocks, or handoffs by which a duty is carried out, judged as part of its system;
-  - [System](systems_institutions_charters.md#defc-s98-system) — structured technical, organizational, and governance components producing effects on sentients, environments, or other systems;
-  - [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) — functional scope defined by material impact and dependency rather than formal or jurisdictional limits;
-  - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity) — accuracy and stability in boundary definition against manipulation or silent exclusion.
+  - *Entities and processes:*
+    - [Institution](systems_institutions_charters.md#defc-s95-institution) — a durable holder of authority or of an organized role, defined by function and continuing through turnover of its occupants;
+    - [Process](systems_institutions_charters.md#defc-s97-process) — a repeatable sequence of steps, decisions, records, clocks, or handoffs by which a duty is carried out, judged as part of its system; and
+    - [System](systems_institutions_charters.md#defc-s98-system) — structured technical, organizational, and governance components producing effects on sentients, environments, or other systems.
+  - *Functional boundaries:*
+    - [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) — functional scope defined by material impact and dependency rather than formal or jurisdictional limits; and
+    - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity) — accuracy and stability in boundary definition against manipulation or silent exclusion.
 - **Charters and role maps:**
-  - [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) — the reference a System Charter or Institutional Charter uses to name another published document or provision instead of copying it, which must resolve to the current published version;
-  - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) — the published, versioned placement of seats kept with a System Charter or Institutional Charter, naming who may hold each seat, who substitutes, and the independent route;
-  - [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter) — the founding document by which a political community authorizes those who govern it, adopted with recorded assent;
-  - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) — the published, amendable scope document of an institution that runs more than one system, holding their System Charters and the reason it runs them;
-  - [System Charter](systems_institutions_charters.md#defc-s911-system-charter) — the published, amendable scope document of one system, stating what it claims authority to do, subject to scheduled alignment review.
+  - *Founding and scope documents:*
+    - [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter) — the founding document by which a political community authorizes those who govern it, adopted with recorded assent;
+    - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) — the published, amendable scope document of an institution that runs more than one system, holding their System Charters and the reason it runs them; and
+    - [System Charter](systems_institutions_charters.md#defc-s911-system-charter) — the published, amendable scope document of one system, stating what it claims authority to do, subject to scheduled alignment review.
+  - *Pointers and seat placement:*
+    - [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) — the reference a System Charter or Institutional Charter uses to name another published document or provision instead of copying it, which must resolve to the current published version; and
+    - [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) — the published, versioned placement of seats kept with a System Charter or Institutional Charter, naming who may hold each seat, who substitutes, and the independent route.
 - **Lock-in failure:**
   - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in) — conditions where exit or corrective action is foreclosed, negating meaningful agency or contestability.
 
@@ -259,11 +263,13 @@ This file is the constitutional owner of definitions on **systems, institutions,
 - **What it is**
   - **In scope:**
     - **Covers:** The published, versioned placement of seats, named in or kept with a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter) (or published on its own, where a Class P adopter chooses to publish one), for the materially binding acts taken within the chartered scope. For each seat it states:
-      - the acts and scope for which the seat placement applies;
-      - the offices or roles eligible to hold the seat, and the stewards currently authorized to hold them;
-      - every permitted merged-hosting arrangement and its independence safeguard;
-      - each deputy or substitute who may act in the seat, including for an absent, excluded, captured, or conflicted holder, and the independent route when no qualified substitute is available; and
-      - the version, the effective date, and the change history.
+      - *Scope, holders, and merged-hosting safeguards:*
+        - the acts and scope for which the seat placement applies;
+        - the offices or roles eligible to hold the seat, and the stewards currently authorized to hold them; and
+        - every permitted merged-hosting arrangement and its independence safeguard.
+      - *Substitution, independent routing, and versioning:*
+        - each deputy or substitute who may act in the seat, including for an absent, excluded, captured, or conflicted holder, and the independent route when no qualified substitute is available; and
+        - the version, the effective date, and the change history.
     - **Rule:** Publish versioned seat placements and the information listed here for materially binding acts within the chartered scope.
     - **Not a defense:** An unversioned role list does not establish a Charter Role Map.
   - **Out of scope:**
@@ -276,11 +282,13 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility for use of authority.
 
     **Primary assessment:** Take a materially binding act within the chartered scope and test whether:
-    1. the act can be traced to the version of the map in force when it was taken, and each seat's holder was listed for it;
-    2. the verify-or-authorize, record, and contest seats resolve to offices outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the party whose act it is;
-    3. each placed office and substitute is live, qualified, and unconflicted on the act;
-    4. the change history shows who changed the map, under what authority, and when; and
-    5. an unplaced, vacant, or conflicted seat was logged and routed to the substitute or independent route, not to the requester.
+    - *Traceability, independence, and live qualification:*
+      1. the act can be traced to the version of the map in force when it was taken, and each seat's holder was listed for it;
+      2. the verify-or-authorize, record, and contest seats resolve to offices outside the [Material Control Line](governance_architecture.md#defa-s48-material-control-line) of the party whose act it is; and
+      3. each placed office and substitute is live, qualified, and unconflicted on the act.
+    - *Change history and vacancy routing:*
+      4. the change history shows who changed the map, under what authority, and when; and
+      5. an unplaced, vacant, or conflicted seat was logged and routed to the substitute or independent route, not to the requester.
   - **Secondary measure:** [Material Control Line](governance_architecture.md#defa-s48-material-control-line) and [Auditability](transparency_and_audit.md#defo11-auditability) — co-measures that test who actually directs a seat placement.
 
     **Secondary assessment:** When evaluating the primary trace, identify any actor that shapes a seat placement without holding the authority to change it, and evaluate the map by where authority actually sits.
@@ -338,11 +346,13 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - **Rule:** Identify the System or Institution that holds or must hold the applicable System Charter or Institutional Charter under the conditions listed here.
     - **Not a defense:** A name alone does not establish a chartered party.
   - **Out of scope:**
-    - a Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published a System Charter or Institutional Charter and is not required to. It is not a Chartered Party until it publishes. The rules on forming apply to it all the same, and so does the consequence procedure in [Subcore 12-C Consequence Orders and Dissolution](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) on a verified trigger carrying the required risk finding;
-    - a sentient who holds an office in a Chartered Party. The holder is a steward of the office, and a failure by the holder lands on that office, not on the Chartered Party;
-    - an office, forum, or governing board inside a Chartered Party, which is one of its seats and not the party itself;
-    - a political community that adopts a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter), which is a different document; and
-    - any license or gate on forming. Naming a Chartered Party grants no permission and withholds none.
+    - *Unchartered Class P parties and individual seats:*
+      - a Class P [Operating Party](materiality_and_scrutiny.md#defo-i7-operating-party) that has not published a System Charter or Institutional Charter and is not required to. It is not a Chartered Party until it publishes. The rules on forming apply to it all the same, and so does the consequence procedure in [Subcore 12-C Consequence Orders and Dissolution](../subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) on a verified trigger carrying the required risk finding;
+      - a sentient who holds an office in a Chartered Party. The holder is a steward of the office, and a failure by the holder lands on that office, not on the Chartered Party; and
+      - an office, forum, or governing board inside a Chartered Party, which is one of its seats and not the party itself.
+    - *Political communities and formation gates:*
+      - a political community that adopts a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter), which is a different document; and
+      - any license or gate on forming. Naming a Chartered Party grants no permission and withholds none.
 <a id="chartered-party-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — used alongside any other relevant measures to assess responsibility for use of authority.
@@ -529,12 +539,14 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. an Institutional Charter exists where [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) requires one, or the Institution's single System Charter is identified as covering both;
-    2. every System the Institution operates, stewards, or materially controls has a System Charter in force that the Institutional Charter includes or resolves to, with none missing and none out of date;
-    3. the portfolio rationale is specific enough to test: each System can be traced to the Institution's stated purpose, and a System with no stated reason is a finding;
-    4. the Institution's own purpose, limits, and amendment authority match its class, dependency, and risk;
-    5. observed behavior shows the Institution operating only the Systems the Institutional Charter lists, within the scope each System Charter states; and
-    6. the Institution's record-opening authority and record custodian are separate seats outside the Institution's own [Material Control Line](governance_architecture.md#defa-s48-material-control-line) for records in which the Institution is the subject.
+    - *Existence, portfolio coverage, and rationale:*
+      1. an Institutional Charter exists where [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) requires one, or the Institution's single System Charter is identified as covering both;
+      2. every System the Institution operates, stewards, or materially controls has a System Charter in force that the Institutional Charter includes or resolves to, with none missing and none out of date; and
+      3. the portfolio rationale is specific enough to test: each System can be traced to the Institution's stated purpose, and a System with no stated reason is a finding.
+    - *Limits, observed scope, and independent record seats:*
+      4. the Institution's own purpose, limits, and amendment authority match its class, dependency, and risk;
+      5. observed behavior shows the Institution operating only the Systems the Institutional Charter lists, within the scope each System Charter states; and
+      6. the Institution's record-opening authority and record custodian are separate seats outside the Institution's own [Material Control Line](governance_architecture.md#defa-s48-material-control-line) for records in which the Institution is the subject.
 <a id="institutional-charter-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -763,18 +775,19 @@ This file is the constitutional owner of definitions on **systems, institutions,
 - **What it is**
   - **In scope:**
     - **Covers:** The published, amendable scope document for one [System](systems_institutions_charters.md#defc-s98-system), including a business or other stewarded organizational form that is itself a System. A System Charter states:
-      - claimed purpose;
-      - in-scope activities;
-      - material out-of-scope limits;
-      - affected communities or dependencies where material;
-      - amendment authority;
-      - the [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), or a [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) to the published document that is the Charter Role Map;
-      - the **record-opening authority** and **record custodian** for [Standing Records](standing.md#defa312-standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](systems_institutions_charters.md#defc-s93-chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
-      - where [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
-
-      Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter): one document covers both. It supports institutional creation under [System Creation](collective_choice_and_association.md#defp-s25-system-creation) and [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five System and Institutional Charters](../core_05.000_charters.md#chapter-five-system-and-institutional-charters). Under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md) incorporation discipline, operational mechanics route to:
-      - [CI-6.205](../z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend); and
-      - [CI-6.215](../z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise).
+      - *Purpose, scope, dependencies, and amendment:*
+        - claimed purpose;
+        - in-scope activities;
+        - material out-of-scope limits; and
+        - affected communities or dependencies where material, together with amendment authority.
+      - *Role map, Standing-Record custody, and binding-choice pointers:*
+        - the [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map), or a [Charter Pointer](systems_institutions_charters.md#defc-s91-charter-pointer) to the published document that is the Charter Role Map;
+        - the **record-opening authority** and **record custodian** for [Standing Records](standing.md#defa312-standing-record) concerning the chartered scope and the systems it stewards, which the [Charter Role Map](systems_institutions_charters.md#defc-s92-charter-role-map) carries as its entries for Standing Records ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)), together with the independent route that applies when the [Chartered Party](systems_institutions_charters.md#defc-s93-chartered-party) is itself the subject ([Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority)); and
+        - where [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) admission scope applies, [Charter Pointers](systems_institutions_charters.md#defc-s91-charter-pointer) to the published decision-sequence, weighting, and rights-collision-record rules that carry that substance (for institutions, commonly the **CI-4.205 §1** (*Stakeholder Oversight, Notification, and Binding-Governance Pathway Integrity*) participation-window / decision-path materials and the **CI-4.205 §2** (*Anti-Concentration and Participation-Legitimacy Safeguards*) weighting publication file).
+      Where an Institution operates, stewards, or materially controls exactly one System that needs a System Charter, that System Charter names the Institution as steward and also serves as the Institution's [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter): one document covers both. It supports institutional creation under [System Creation](collective_choice_and_association.md#defp-s25-system-creation) and [Business Creation](collective_choice_and_association.md#defp-s22-business-creation) by making operated scope reviewable without narrowing those floors. A System Charter is required at Class L or higher and voluntary at Class P. The duty to publish a System Charter, its minimum contents, and its amendment and review rules are stated in [Chapter Five System and Institutional Charters](../core_05.000_charters.md#chapter-five-system-and-institutional-charters).
+      - *Operational mechanics under [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md):*
+        - [CI-6.205](../z_corpus_institutions/ci_06.205_institutional_design_separation_of_powers.md#ci-6205-institutional-design-separation-of-powers-and-authority-custody) (*Institutional design, separation of powers, and authority custody*) (adopt and amend); and
+        - [CI-6.215](../z_corpus_institutions/ci_06.215_oversight_assurance_controls_evidence.md#ci-6215-oversight-assurance-controls-and-evidence) (*Oversight, assurance, controls, and evidence*) (supervise).
     - **Rule:** Publish and maintain the amendable scope document for one System with the contents listed here.
     - **Not a defense:** A descriptive label alone does not establish a System Charter.
   - **Out of scope:**
@@ -786,14 +799,16 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate whether:
-    1. a governing System Charter exists where [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) requires one (a System of Class L or higher, or a Class P System whose operator asserts constitutional compliance);
-    2. stated purpose and in-scope / out-of-scope limits are specific enough to test against observed operation;
-    3. reviews are held on the class cadence, and amendment records match class, dependency, and risk;
-    4. observed behavior, dependency, and impact remain within chartered scope — or material mismatch is disclosed and routed to amendment, recertification, or reopening;
-    5. System Charter claims do not understate [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) defined by [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
-    6. where binding stakeholder choice is in admission scope, the System Charter points to usable published process rules rather than treating its text as a substitute for [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice); and
-    7. the named record-opening authority and record custodian are separate seats, resolve to offices outside the [Chartered Party](systems_institutions_charters.md#defc-s93-chartered-party)'s own [Material Control Line](governance_architecture.md#defa-s48-material-control-line) for Standing Records in which the entity is the subject, and the independent route under [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) is live:
-       - A System Charter that leaves any of them unnamed fails this item, and its Chartered Party cannot issue valid Standing Records for the affected scope until it is resolved ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
+    - *Existence, specificity, review cadence, and observed scope:*
+      1. a governing System Charter exists where [Chapter Five §3 When System and Institutional Charters Are Required](../core_05.000_charters.md#3-when-system-and-institutional-charters-are-required) requires one (a System of Class L or higher, or a Class P System whose operator asserts constitutional compliance);
+      2. stated purpose and in-scope / out-of-scope limits are specific enough to test against observed operation;
+      3. reviews are held on the class cadence, and amendment records match class, dependency, and risk; and
+      4. observed behavior, dependency, and impact remain within chartered scope — or material mismatch is disclosed and routed to amendment, recertification, or reopening.
+    - *Boundary integrity, stakeholder-choice pointers, and record custody:*
+      5. System Charter claims do not understate [System Boundaries](systems_institutions_charters.md#defc-s99-system-boundaries) defined by [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+      6. where binding stakeholder choice is in admission scope, the System Charter points to usable published process rules rather than treating its text as a substitute for [Def.P2 Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice); and
+      7. the named record-opening authority and record custodian are separate seats, resolve to offices outside the [Chartered Party](systems_institutions_charters.md#defc-s93-chartered-party)'s own [Material Control Line](governance_architecture.md#defa-s48-material-control-line) for Standing Records in which the entity is the subject, and the independent route under [Subcore 10-B §7 Record Custody and Opening Authority](../subcore_10.020_standing_assessment.md#7-record-custody-and-opening-authority) is live:
+         - A System Charter that leaves any of them unnamed fails this item, and its Chartered Party cannot issue valid Standing Records for the affected scope until it is resolved ([Chapter Five §6 The Charter Role Map and Standing-Record Custody](../core_05.000_charters.md#6-the-charter-role-map-and-standing-record-custody)).
 <a id="system-charter-c"></a>
 - **What must hold**
   - **Primary failure:**
@@ -844,15 +859,15 @@ This file is the constitutional owner of definitions on **systems, institutions,
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Compare exit costs and frictions against:
-    - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) depth;
-    - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact); and
-    - [Feasibility](harm_and_proportionality.md#defa-i3-feasibility).
-
-    In doing so:
-    - distinguish structural barriers from ordinary transaction costs;
-    - apply interoperability, portability, and exit-integrity requirements as specified in incorporated implementation text; and
-    - apply Burden of Justification and Constraint requirements to any justified limitation.
+    **Primary assessment:**
+    - *Compare exit costs and frictions against:*
+      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) depth;
+      - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact); and
+      - [Feasibility](harm_and_proportionality.md#defa-i3-feasibility).
+    - *In doing so:*
+      - distinguish structural barriers from ordinary transaction costs;
+      - apply interoperability, portability, and exit-integrity requirements as specified in incorporated implementation text; and
+      - apply Burden of Justification and Constraint requirements to any justified limitation.
   - **Secondary measure:** [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), [Consent](agency_consent_expression.md#defp-s12-consent), and [Contestability](accountability_and_redress.md#defa-s17-contestability) — co-measures that show whether foreclosure has become material.
 
     **Secondary assessment:** When evaluating the primary trace, apply [Article XXIV](../core_04.030_rights_part_d.md#article-xxiv-interoperability-portability-and-exit-integrity) (*Interoperability, Portability, and Exit Integrity*) where incorporated implementation assigns exit-integrity duties.

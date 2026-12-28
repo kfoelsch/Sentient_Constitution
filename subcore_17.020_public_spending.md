@@ -6,8 +6,8 @@
 > This file is **part of the Sentient Constitution**: a [subcore](z_subcore_definitions/corpus_and_authority.md#subcore) file attached to [Chapter Seventeen Assemblies](core_17.000_assemblies.md#chapter-seventeen-assemblies), with the same force as that chapter, binding only together with the core and the rest of the subcore, read as one text. It is **Subcore 17-B**, which follows Subcore 17-A. It was added on 2026-12-27.
 >
 > **Upstream:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (*Adopts the budget*); [Article III-A](core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*).
-> **Read with:** [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office), for the figures, the debt ceiling, and the order in which money is paid; [Subcore 7-C §6.3 Recession Test](z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test), for the tests that set the marks on the economic gauges.
-> **Downstream:** [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](z_subcore_offices/subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve); [Subcore 7-Q §5 Countercyclical Restoration Engine and Reserve](z_subcore_offices/subcore_07.170_public_ecology_office.md#5-countercyclical-restoration-engine-and-reserve); [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); and adopted implementation text that divides the figures here among the tiers.
+> **Read with:** [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office), for the figures, the debt ceiling, and the order in which money is paid; [Public Stewardship Office §6.3 Recession Test](z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test), for the tests that set the marks on the economic gauges.
+> **Downstream:** [Public Infrastructure Office §5 Countercyclical Spending Throttle and Reserve](z_subcore_offices/subcore_07.resilience_infrastructure.md#5-countercyclical-spending-throttle-and-reserve); [Public Ecology Office §5 Countercyclical Restoration Engine and Reserve](z_subcore_offices/subcore_07.resilience_ecology.md#5-countercyclical-restoration-engine-and-reserve); [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office); and adopted implementation text that divides the figures here among the tiers.
 
 </details>
 
@@ -37,8 +37,8 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 **Role:** Where it sits:
 
 - **The assembly decides:** [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) gives each assembly its budget. This file sets the frame, and the assembly chooses what to fund within it.
-- **The offices measure:** [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the figures and the gauges, and [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
-- **The debt ceiling still holds:** [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](z_subcore_offices/subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake) limits debt. This file limits neither debt nor taxes.
+- **The offices measure:** [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) certifies the figures and the gauges, and [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) verifies them.
+- **The debt ceiling still holds:** [Public Tax Office §7 The Debt Ceiling and the Fiscal Brake](z_subcore_offices/subcore_07.finance_tax.md#7-the-debt-ceiling-and-the-fiscal-brake) limits debt. This file limits neither debt nor taxes.
 
 **Subcore scope:** This Subcore covers:
 
@@ -56,7 +56,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 
 - **Set what is owed:** the Rights Floors stay in [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), and no rule here lowers them;
 - **Set taxes:** [Subcore 17-A Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation) governs them; or
-- **Set interest rates or the supply of money:** these stay with [Subcore 7-AL Public Archives Office](z_subcore_offices/subcore_07.380_public_archives_office.md#subcore-7-al-public-archives-office).
+- **Set interest rates or the supply of money:** these stay with [Public Archives Office](z_subcore_offices/subcore_07.records_archives.md#public-archives-office).
 
 **Adopters without an economy of their own:** an adopter with no territory, or whose members earn their living elsewhere, applies the spending groups to its own budget. It may leave out the range, the gauges, and the reserve by a published statement of why they do not fit.
 
@@ -67,7 +67,7 @@ Subcore 17-B is the constitutional owner of **how much the public spends, when, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Two §11 Market Structure](core_02.010_values_principles_continuity_aim.md#11-market-structure) (2.010 §11).
-- Read with: [Subcore 7-H §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
+- Read with: [Public Tax Office §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.finance_tax.md#8-pause-in-an-emergency-or-recession).
 
 </details>
 
@@ -105,7 +105,7 @@ Evidence on how much extra spending helps in a slump is mixed. These rules there
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
-- Read with: [Subcore 7-H §7.2 How Debt Is Measured](z_subcore_offices/subcore_07.080_public_tax_office.md#72-how-debt-is-measured).
+- Read with: [Public Tax Office §7.2 How Debt Is Measured](z_subcore_offices/subcore_07.finance_tax.md#72-how-debt-is-measured).
 
 </details>
 
@@ -116,7 +116,7 @@ Evidence on how much extra spending helps in a slump is mixed. These rules there
 <a id="31-a-quarter-to-a-half"></a>
 #### 3.1 A Quarter to a Half
 
-The **spending range** is one quarter to one half of trend output, as [Subcore 7-H §7.2 How Debt Is Measured](z_subcore_offices/subcore_07.080_public_tax_office.md#72-how-debt-is-measured) measures it:
+The **spending range** is one quarter to one half of trend output, as [Public Tax Office §7.2 How Debt Is Measured](z_subcore_offices/subcore_07.finance_tax.md#72-how-debt-is-measured) measures it:
 
 - **All tiers together:** the range covers the spending of every tier of an adopter as one total. Implementation text says how the tiers coordinate, and what part each one answers for.
 - **Trend, not the year's output:** spending is compared with what the economy produces in a normal year, so that a slump does not make spending look too high, or a boom too low.
@@ -155,7 +155,7 @@ The range is judged at the close of each fiscal year:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III](core_04.000_rights_part_a.md#article-iii-survival-and-essential-access) (*Survival and Essential Access*).
-- Read with: [Subcore 7-H §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first); [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials).
+- Read with: [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first); [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials).
 
 </details>
 
@@ -170,7 +170,7 @@ Every line of a public budget belongs to one of three groups:
 
 - **Essentials** follow need, whatever the economy is doing. They are:
   - what sentients are owed under [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights), and the supply of essentials under [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials);
-  - every commitment ahead of *Everything else* in the payment order of [Subcore 7-H §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first); and
+  - every commitment ahead of *Everything else* in the payment order of [Public Tax Office §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.finance_tax.md#6-protected-commitments-paid-first); and
   - urgent work that prevents harm to sentients or a loss that cannot be undone.
 - **Steady work** grows with trend output. It is spending that loses much of its value when it stops and starts, such as research, upkeep, monitoring, and the staff who keep public services running.
 - **Adjustable spending** moves against the economy. It is everything that can wait without harm, such as new building projects, grants, and purchases that can be made a little sooner or later.
@@ -182,7 +182,7 @@ The groups are assigned in the open:
 
 - **Shown in the budget:** each budget shows the group of every line, with the reason for each line called an essential or steady work. A line with no reason given is adjustable.
 - **Judged by what it does:** a line is sorted by what would happen if it waited, never by its name or by who receives it.
-- **Checked:** [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) checks the sorting once in every [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and publishes each line it finds in the wrong group. The assembly moves the line or answers in public.
+- **Checked:** [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) checks the sorting once in every [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle), and publishes each line it finds in the wrong group. The assembly moves the line or answers in public.
 
 <a id="5-the-economic-gauges"></a>
 ### 5. The Economic Gauges
@@ -190,8 +190,8 @@ The groups are assigned in the open:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-C §6.3 Recession Test](z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test).
-- Read with: [Subcore 7-H §5 Forecasts and Certified Figures](z_subcore_offices/subcore_07.080_public_tax_office.md#5-forecasts-and-certified-figures).
+- Upstream: [Public Stewardship Office §6.3 Recession Test](z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test).
+- Read with: [Public Tax Office §5 Forecasts and Certified Figures](z_subcore_offices/subcore_07.finance_tax.md#5-forecasts-and-certified-figures).
 
 </details>
 
@@ -209,9 +209,9 @@ Each gauge is one continuous measure of how far an economy is from its normal st
 
 The same three marks give every gauge its scale:
 
-- **Recession mark:** the point where the recession test of [Subcore 7-C §6.3 Recession Test](z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test) is just met.
+- **Recession mark:** the point where the recession test of [Public Stewardship Office §6.3 Recession Test](z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test) is just met.
 - **Normal mark:** the point where the economy is at its trend and the median sentient is faring as well as the trend would bring.
-- **Boom mark:** the point where the boom test of [Subcore 7-C §6.3.4 The Boom Test](z_subcore_offices/subcore_07.030_public_stewardship_office.md#634-the-boom-test) is just met.
+- **Boom mark:** the point where the boom test of [Public Stewardship Office §6.3.4 The Boom Test](z_subcore_offices/subcore_07.planning_stewardship.md#634-the-boom-test) is just met.
 
 The marks are names for points, not separate states. Where this Constitution says that the economy is in recession, it means that the National Economic Gauge is at or below the recession mark. Where that is true only of a Regional Economic Gauge, the region is in recession.
 
@@ -221,9 +221,9 @@ The marks are names for points, not separate states. Where this Constitution say
 Every gauge is read by the same rules, and no reading is chosen:
 
 - **Separate hands:** no assembly or executive decides the reading. Three offices do, each its own part:
-  - [Subcore 7-C Public Stewardship Office](z_subcore_offices/subcore_07.030_public_stewardship_office.md#subcore-7-c-public-stewardship-office--looking-ahead-for-those-not-yet-here) sets the formula and the marks;
-  - [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office) certifies the reading each quarter; and
-  - [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies it.
+  - [Public Stewardship Office](z_subcore_offices/subcore_07.planning_stewardship.md#public-stewardship-office) sets the formula and the marks;
+  - [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office) certifies the reading each quarter; and
+  - [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) verifies it.
 - **The median sentient first:**
   - **Above the normal mark:** the gauge follows the weakest of output, work, and median income, so that gains at the top alone never read as a boom.
   - **Below it:** the gauge gives most weight to how the median sentient and those below the median are faring.
@@ -244,7 +244,7 @@ Three things follow the setting of the National Economic Gauge. The table shows 
 | **Stabilization reserve** | Pays out fastest | Fills slowly | Fills fastest |
 | **Debt brake, when debt is over the ceiling** | Off | Fully on | Fully on |
 
-Beyond the outer marks, each stays at the level shown for that mark. The debt brake is the fiscal brake of [Subcore 7-H §7 The Debt Ceiling and the Fiscal Brake](z_subcore_offices/subcore_07.080_public_tax_office.md#7-the-debt-ceiling-and-the-fiscal-brake), and [Subcore 7-H §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) says how its strength is set.
+Beyond the outer marks, each stays at the level shown for that mark. The debt brake is the fiscal brake of [Public Tax Office §7 The Debt Ceiling and the Fiscal Brake](z_subcore_offices/subcore_07.finance_tax.md#7-the-debt-ceiling-and-the-fiscal-brake), and [Public Tax Office §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.finance_tax.md#8-pause-in-an-emergency-or-recession) says how its strength is set.
 
 **What does not follow it:** essentials follow need at every point on any gauge, and steady work grows with trend output.
 
@@ -275,7 +275,7 @@ Adjustable spending follows the gauges unless the assembly decides otherwise for
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article III-C](core_04.000_rights_part_a.md#article-iii-c-labor-and-economic-floor) (*Labor and Economic Floor*).
-- Read with: [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list); [Subcore 7-P §5 Countercyclical Spending Throttle and Reserve](z_subcore_offices/subcore_07.160_public_infrastructure_office.md#5-countercyclical-spending-throttle-and-reserve).
+- Read with: [Subcore 4-H §7 The Needed-Work List](subcore_04.080_securing_essentials.md#7-the-needed-work-list); [Public Infrastructure Office §5 Countercyclical Spending Throttle and Reserve](z_subcore_offices/subcore_07.resilience_infrastructure.md#5-countercyclical-spending-throttle-and-reserve).
 
 </details>
 
@@ -314,7 +314,7 @@ Extra spending can push prices up further when goods are scarce. Where high infl
 - **Money goes to the shortage:** adjustable spending speeds up only for work that eases what is scarce, such as growing food, producing energy, or building homes.
 - **General spending waits:** other adjustable spending stays at its normal level. It returns to the formula by degrees as prices settle.
 
-The Public Stewardship Office publishes what counts as high inflation with the tests of [Subcore 7-C §6.3 Recession Test](z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test).
+The Public Stewardship Office publishes what counts as high inflation with the tests of [Public Stewardship Office §6.3 Recession Test](z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test).
 
 <a id="64-through-the-seasons"></a>
 #### 6.4 Through the Seasons
@@ -335,7 +335,7 @@ Work and need rise and fall with the seasons, even in a steady economy. The gaug
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Article VI-C](core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*); [Article I-A](core_04.000_rights_part_a.md#article-i-a-environmental-preconditions-and-ecological-integrity) (*Environmental Preconditions and Ecological Integrity*); [Chapter Seventeen §4 Dividing Work Between Tiers](core_17.000_assemblies.md#4-dividing-work-between-tiers) (17.000 §4).
-- Read with: [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials); [Subcore 7-Q §4 Ecological Monitoring and Restoration Shelf](z_subcore_offices/subcore_07.170_public_ecology_office.md#4-ecological-monitoring-and-restoration-shelf); [Subcore 7-D Public Information Office](z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
+- Read with: [Subcore 4-H Securing Essentials](subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials); [Public Ecology Office §4 Ecological Monitoring and Restoration Shelf](z_subcore_offices/subcore_07.resilience_ecology.md#4-ecological-monitoring-and-restoration-shelf); [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office).
 
 </details>
 
@@ -385,7 +385,7 @@ This part of the money goes where the environment most needs protection and repa
   - **Those who caused it pay:** the cost of repair is recovered from them wherever it can be. Repair does not wait for that, so the public may pay first and collect afterward.
   - **No reward for neglect:** new damage that a region allowed or failed to act on adds nothing to its amount. Its sentients still receive every essential.
 - **Across borders:** damage that spreads is counted where it does harm. The money may be spent in the region it comes from, where that is the best way to stop it.
-- **Who measures:** [Subcore 7-Q Public Ecology Office](z_subcore_offices/subcore_07.170_public_ecology_office.md#subcore-7-q-public-ecology-office) supplies the figures from its public register, and [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
+- **Who measures:** [Public Ecology Office](z_subcore_offices/subcore_07.resilience_ecology.md#public-ecology-office) supplies the figures from its public register, and [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) verifies them.
 
 Urgent action to stop harm that cannot be undone is an essential under section 4, and never waits for a regional amount.
 
@@ -410,7 +410,7 @@ The formula is applied on these terms:
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Seventeen §3 What Assemblies Decide](core_17.000_assemblies.md#3-what-assemblies-decide) (17.000 §3).
-- Read with: [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office); [Subcore 7-H §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession).
+- Read with: [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office); [Public Tax Office §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.finance_tax.md#8-pause-in-an-emergency-or-recession).
 
 </details>
 
@@ -438,7 +438,7 @@ The reserve fills until it reaches its target, and then the money has other uses
 - **Target:** by default, one tenth of trend output for all tiers together, which is a rough starting figure. It covers extra spending of one twentieth of trend output in each of two fiscal years.
 - **Until it is full:** it fills at the full reserve flow. Being close to the target never slows it.
 - **Once it is full:** the money that would have filled it is **spare money**, and is used in this order:
-  1. **Debt:** it pays down the tier's public debt until that debt is below four fifths of the tier's part of the debt ceiling, the level at which [Subcore 7-H §7.3 Early Warning](z_subcore_offices/subcore_07.080_public_tax_office.md#73-early-warning) begins.
+  1. **Debt:** it pays down the tier's public debt until that debt is below four fifths of the tier's part of the debt ceiling, the level at which [Public Tax Office §7.3 Early Warning](z_subcore_offices/subcore_07.finance_tax.md#73-early-warning) begins.
   2. **More saving, above the normal mark:** the reserve goes on filling past its target, by default at half the reserve flow. The other half pays down more debt, or is saved too if none is left. Taxes are not lowered then, because that would push a busy economy further.
   3. **Lower taxes, at or below the normal mark:** the spare money, and any balance above the target, may lower taxes under [Subcore 17-A §4.8 How Taxes Are Lowered](subcore_17.010_taxation.md#48-how-taxes-are-lowered).
 
@@ -459,9 +459,9 @@ The reserve is opened by that gauge, not by a vote:
   - **Essentials:** they are paid before any money is set aside, and may draw faster than the reserve flow where need requires it.
   - **Debt over the ceiling:** while public debt is above the debt ceiling, money that would fill the reserve brings debt down instead.
 - **Its place among other money:**
-  - **Before borrowing:** borrowing under [Subcore 7-H §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) covers only what the reserve flow cannot. An office with a countercyclical reserve of its own draws on that one first.
-  - **Kept safe:** [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, apart from the emergency response reserve of [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It is never lent, pledged, or spent on anything else.
-  - **The same standard as other reserves:** it follows [Subcore 7-AN §5.2.6 One Standard for Every Public Reserve](subcore_07.400_independent_body_requirements.md#526-one-standard-for-every-public-reserve).
+  - **Before borrowing:** borrowing under [Public Tax Office §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.finance_tax.md#8-pause-in-an-emergency-or-recession) covers only what the reserve flow cannot. An office with a countercyclical reserve of its own draws on that one first.
+  - **Kept safe:** [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office) holds it in the tier's name, apart from the emergency response reserve of [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It is never lent, pledged, or spent on anything else.
+  - **The same standard as other reserves:** it follows [Subcore 7-A §5.2.6 One Standard for Every Public Reserve](subcore_07.010_independent_body_requirements.md#526-one-standard-for-every-public-reserve).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge
@@ -469,8 +469,8 @@ The reserve is opened by that gauge, not by a vote:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Subcore 7-AN §7.4 Audit and Challenge](subcore_07.400_independent_body_requirements.md#74-audit-and-challenge) (S7-AN §7.4).
-- Read with: [Subcore 7-D Public Information Office](z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office).
+- Upstream: [Subcore 7-A §7.4 Audit and Challenge](subcore_07.010_independent_body_requirements.md#74-audit-and-challenge) (Subcore 7-A §7.4).
+- Read with: [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office).
 
 </details>
 
@@ -484,7 +484,7 @@ These rules are answered for as follows:
   - **Each quarter:** the readings and setting of every gauge, and each reserve's balance and draws;
   - **Each fiscal year:** total public spending against the range, by tier and by group, with each regional amount, the formula behind it, and what was spent; and
   - **Each funding cycle:** how well the timing worked, with how late each turn in the economy was seen, whether projects started on time, and who found work.
-- **Learning from it:** [Subcore 7-B Public Policy Office](z_subcore_offices/subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do) evaluates these results, and the assembly answers its findings when it next sets the formula of section 6.
+- **Learning from it:** [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office) evaluates these results, and the assembly answers its findings when it next sets the formula of section 6.
 - **Who can challenge:** any sentient affected may challenge a certified figure or reading, the group given to a budget line, a missing review under section 3, a draw on the reserve, or a regional amount. A challenge to an office's or an assembly's act goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), and a challenge to the evidence goes to a [Technical Forum Domain](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains).
 - **While a challenge is heard:** the certified setting stays in force, and essentials go on being paid.
 

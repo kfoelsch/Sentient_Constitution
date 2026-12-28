@@ -36,7 +36,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - Canonical owner: [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover) (19.000 §8) (*funding cycle of public institutions*).
 - Cluster component: none.
 - Read with:
-  - [Subcore 7-AN §5 Protected Funding](../subcore_07.400_independent_body_requirements.md#5-protected-funding) (S7-AN §5), and
+  - [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding) (Subcore 7-A §5), and
   - [Subcore 19-G Public Function Handover](../subcore_19.070_public_function_handover.md#subcore-19-g-public-function-handover).
 
 </details>
@@ -52,7 +52,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - **Not a defense:** An arbitrary accounting period does not establish the adopter’s funding cycle.
   - **Out of scope:**
     - the start date of the fiscal year, which adopted implementation text sets;
-    - the amount of any funding floor or reserve, which [Subcore 7-AN §5 Protected Funding](../subcore_07.400_independent_body_requirements.md#5-protected-funding) and adopted text set —
+    - the amount of any funding floor or reserve, which [Subcore 7-A §5 Protected Funding](../subcore_07.010_independent_body_requirements.md#5-protected-funding) and adopted text set —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
   - The rule is stated in [Chapter Nineteen §8 Continuity of Public Functions and Handover](../core_19.000_governance.md#8-continuity-of-public-functions-and-handover); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
@@ -122,10 +122,10 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Canonical owner: [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds) (S7-AN §6.1).
+- Canonical owner: [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds) (Subcore 7-A §6.1).
 - Cluster component: none.
 - Read with:
-  - [Subcore 7-AN §6 Emergency Capacity and Surge](../subcore_07.400_independent_body_requirements.md#6-emergency-capacity-and-surge) (S7-AN §6), and
+  - [Subcore 7-A §6 Emergency Capacity and Surge](../subcore_07.010_independent_body_requirements.md#6-emergency-capacity-and-surge) (Subcore 7-A §6), and
   - [Subcore 19-G §4 Starting a Handover](../subcore_19.070_public_function_handover.md#4-starting-a-handover).
 
 </details>
@@ -140,11 +140,11 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - **Rule:** Treat an institution as over capacity only by its published, verified capacity threshold, never by a claim made for the occasion.
     - **Not a defense:** A threshold set, changed, or left unpublished to start, prolong, or avoid a surge or handover does not establish that the institution is, or is not, over capacity.
   - **Out of scope:**
-    - the method and the figures for each institution, which [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds) and adopted text set;
+    - the method and the figures for each institution, which [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds) and adopted text set;
     - the staffing alert thresholds that the Public Backup Office sets for its own staffing view —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
-  - The rule is stated in [Subcore 7-AN §6.1 Capacity Figures and Thresholds](../subcore_07.400_independent_body_requirements.md#61-capacity-figures-and-thresholds); this entry gives only the meaning of the term.
+  - The rule is stated in [Subcore 7-A §6.1 Capacity Figures and Thresholds](../subcore_07.010_independent_body_requirements.md#61-capacity-figures-and-thresholds); this entry gives only the meaning of the term.
 <a id="capacity-threshold-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
@@ -165,7 +165,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 17-B §5 The Economic Gauges](../subcore_17.020_public_spending.md#5-the-economic-gauges).
-- Upstream: [Subcore 7-C §6.3 Recession Test](../z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test).
+- Upstream: [Public Stewardship Office §6.3 Recession Test](../z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
   - [Regional Economic Gauge](efficiency_capacity_dependency.md#defc-i47-regional-economic-gauge), and
@@ -214,7 +214,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Canonical owner: [Subcore 17-B §5.4 What Follows a Regional Gauge](../subcore_17.020_public_spending.md#54-what-follows-a-regional-gauge).
-- Upstream: [Subcore 7-C §6.3 Recession Test](../z_subcore_offices/subcore_07.030_public_stewardship_office.md#63-recession-test).
+- Upstream: [Public Stewardship Office §6.3 Recession Test](../z_subcore_offices/subcore_07.planning_stewardship.md#63-recession-test).
 - Cluster component: none. This entry stands alone in the Continuity band.
 - Read with:
   - [National Economic Gauge](efficiency_capacity_dependency.md#defc-i46-national-economic-gauge), and
@@ -356,12 +356,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
       - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity); and
       - [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
 
-    **Secondary assessment:** When evaluating the primary trace, test whether any of the following would preserve the same constitutional outcomes with less burden:
-    - simplification;
-    - consolidation;
-    - automation;
-    - clarification; or
-    - removal of unnecessary steps.
+    **Secondary assessment:** When evaluating the primary trace, test whether simplification, consolidation, automation, clarification, or removal of unnecessary steps would preserve the same constitutional outcomes with less burden.
   - Reducing avoidable burden is not a ground for narrowing:
     - Rights-Floor protections;
     - audit; or
@@ -415,13 +410,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - **What it is**
   - **In scope:**
     - **Covers:** the stewardship duty — **co-equal with harm prevention** — to actively find and reduce [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden) and unproductive friction in governed systems, consistent with Chapter Two §12.3 (*Minimization of Avoidable Burden*) and with [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden), [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity), and [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency).
-    - **Rule:** methods include:
-      - simplifying;
-      - consolidating;
-      - automating;
-      - clarifying; or
-      - removing unnecessary steps.
-      The duty applies **only** among options that already satisfy:
+    - **Rule:** methods include simplifying, consolidating, automating, clarifying, or removing unnecessary steps. The duty applies **only** among options that already satisfy:
       - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
       - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
       - the Chapter Four Rights Floor; and
@@ -446,10 +435,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
       - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection); and
       - [Contestability](accountability_and_redress.md#defa-s17-contestability).
 
-    **Secondary assessment:** When evaluating the primary trace, distinguish burden reduction from:
-    - Rights-Floor erosion;
-    - reductions in proportionate audit or [Contestability](accountability_and_redress.md#defa-s17-contestability); and
-    - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) framed as efficiency.
+    **Secondary assessment:** When evaluating the primary trace, distinguish burden reduction from Rights-Floor erosion, reductions in proportionate audit or [Contestability](accountability_and_redress.md#defa-s17-contestability), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) framed as efficiency.
 <a id="burden-reduction-duty-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** pursuing or defending lower burden by narrowing:
@@ -498,13 +484,15 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **In scope:**
     - **Covers:** the ratio of constitutionally aligned outcomes achieved to the resources consumed to achieve them.
     - **Rule:** evaluate this ratio under full functional scope and under [Chapter Two §19.1.5 Constitutional Outcome Claims Discipline](../core_02.050_governance_incentive_application.md#1915-constitutional-outcome-claims-discipline) instrumental-claims discipline. Resources in the denominator include:
-      - sentient time;
-      - attention;
-      - effort;
-      - coordination;
-      - materials;
-      - infrastructure; and
-      - energy (electricity, fuel, and cognate inputs).
+      - *Sentient time and coordination:*
+        - sentient time;
+        - attention;
+        - effort;
+        - coordination;
+      - *Physical resources and energy:*
+        - materials;
+        - infrastructure; and
+        - energy (electricity, fuel, and cognate inputs).
     - **Not a defense:** raw speed, administrative convenience, utilization, revenue, market share, headcount, or cost-cutting metrics do not establish constitutional efficiency by themselves.
   - **Out of scope:** raw speed, administrative convenience, utilization, revenue, market share, headcount, or cost-cutting metrics not claimed as constitutional efficiency — those are ordinary operational proxies, not this outcome-per-resource ratio.
 <a id="constitutional-efficiency-a"></a>
@@ -517,29 +505,24 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 
     **Time returned:** Distinguish time saved on a task from time the sentient regains control over. Count only the latter as time returned. If other required work fills all the time saved, the sentient regains no time for their own use. Where control over the time is unknown, report it as unknown.
   - **Secondary measure:** co-measures that can defeat efficiency even when throughput or utilization metrics improve:
-    - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-    - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-    - [Burden-Reduction Duty](efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty); and
-    - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection).
+    - *Capacity and burden:*
+      - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+      - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+    - *Burden reduction and harm selection:*
+      - [Burden-Reduction Duty](efficiency_capacity_dependency.md#defc-s22-burden-reduction-duty); and
+      - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection).
 
     **Secondary assessment:** When evaluating the primary trace, read with:
-    - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity);
-    - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
-    - [Necessity](harm_and_proportionality.md#defa-i6-necessity); and
-    - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection).
+    - *Capacity and proportionality:*
+      - [Productive Capacity](efficiency_capacity_dependency.md#defc-s24-productive-capacity);
+      - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
+    - *Necessity and harm selection:*
+      - [Necessity](harm_and_proportionality.md#defa-i6-necessity); and
+      - [Harm Minimization (Tradeoff Selection)](harm_and_proportionality.md#defa-i5-harm-minimization-tradeoff-selection).
   - Short-horizon gains do not satisfy compliance when they foreseeably produce medium- or long-horizon violations under [Subcore 8-B §4.3 Time-Consistency Constraint](../subcore_08.020_system_alignment_certification_evaluation.md#43-time-consistency-constraint).
-  - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where proxies substitute for constitutional outcomes, including:
-    - raw throughput;
-    - utilization;
-    - headcount;
-    - revenue;
-    - latency; or
-    - comparable proxies.
+  - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where proxies substitute for constitutional outcomes, including raw throughput, utilization, headcount, revenue, latency, or comparable proxies.
 
-    **Tertiary assessment:** Apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) when those proxies substitute for outcomes — including when the score is:
-    - cooked;
-    - preserved; or
-    - designed to look good while underlying constitutional outcomes stay deficient.
+    **Tertiary assessment:** Apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) when those proxies substitute for outcomes — including when the score is cooked, preserved, or designed to look good while underlying constitutional outcomes stay deficient.
 <a id="constitutional-efficiency-c"></a>
 - **What must hold**
   - **Primary failure:** efficiency claims relying on proxies materially divergent from constitutional outcomes remain invalid until corrected under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation) and Subcore 3-C — including cost-cutting or speed metrics that diverge from constitutional outcomes while any of the following narrow:
@@ -580,11 +563,13 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
       - contribution;
       - capability development; and
       - access needed for participation in socially valuable activity, including:
-        - essential resources;
-        - safe environments;
-        - training;
-        - interoperability; and
-        - fiscal or social supports.
+        - *Resources, safety, and training:*
+          - essential resources;
+          - safe environments;
+          - training;
+        - *Interoperability and supports:*
+          - interoperability; and
+          - fiscal or social supports.
     - **Rule:** productive capacity must preserve:
       - [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing);
       - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency); and
@@ -600,32 +585,28 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 
     **Primary assessment:** Assess whether governing structures enable substantive participation and contribution — not only output metrics.
   - **Secondary measure:** other measures that can show capacity is failing even when output numbers look steady:
-    - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
-    - [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency);
-    - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
-    - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
-    - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
+    - *Burden, efficiency, and compensation:*
+      - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden);
+      - [Constitutional Efficiency](efficiency_capacity_dependency.md#defc-s23-constitutional-efficiency);
+      - [Fair Compensation](labor_and_economic_floor.md#defc13-fair-compensation);
+    - *Environment and safety:*
+      - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions); and
+      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
 
-    **Secondary assessment:** When evaluating the primary trace, align with each secondary co-measure. Detect schemes that degrade actual capacity, including:
-    - proxy-driven schemes;
-    - conditional access; or
-    - coercive incentives.
-  - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where the following substitute for substantive participation:
-    - proxy-driven schemes;
-    - conditional access; or
-    - coercive incentives.
+    **Secondary assessment:** When evaluating the primary trace, align with each secondary co-measure. Detect schemes that degrade actual capacity, including proxy-driven schemes, conditional access, or coercive incentives.
+  - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where proxy-driven schemes, conditional access, or coercive incentives substitute for substantive participation.
 
-    **Tertiary assessment:** Where operators rely on output metrics or conditional-access schemes, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence). Distinguish durable productive capacity from:
-    - proxy throughput; or
-    - coercive dependency.
+    **Tertiary assessment:** Where operators rely on output metrics or conditional-access schemes, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence). Distinguish durable productive capacity from proxy throughput or coercive dependency.
 <a id="productive-capacity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** systems or policies that deny, distort, or capture productive capacity by imposing:
-    - exploitative dependency;
-    - artificial scarcity;
-    - coercion;
-    - under-investment; or
-    - contribution turned into exploitation, dependency, or abuse —
+    - *Exploitation, scarcity, and coercion:*
+      - exploitative dependency;
+      - artificial scarcity;
+      - coercion;
+    - *Under-investment and extractive contribution:*
+      - under-investment; or
+      - contribution turned into exploitation, dependency, or abuse —
     including nominal output or access metrics while [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), safety, or non-coercive choice is degraded; and throughput or comparable proxies that no longer track real participation and contribution capacity.
   - **Secondary failure:** preserving nominal output or access metrics while materially degrading:
     - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
@@ -698,12 +679,14 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 <a id="shared-system-capacity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** claimed capacity improvements that materially degrade:
-    - wellbeing;
-    - meaningful agency;
-    - dignity;
-    - ecological integrity;
-    - contestability; or
-    - constitutional review —
+    - *Wellbeing, agency, and dignity:*
+      - wellbeing;
+      - meaningful agency;
+      - dignity;
+    - *Ecology, contestability, and review:*
+      - ecological integrity;
+      - contestability; or
+      - constitutional review —
     including throughput, scale, or funding claims that do not preserve durable, contestable ability to achieve constitutionally aligned outcomes.
   - **Secondary failure:** capacity asserted with no checkable link to a constitutional outcome under Subcores 3-A to 3-C.
   - **Tertiary failure:** capacity used to justify:
@@ -767,16 +750,17 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 - **What it is**
   - **In scope:**
     - **Covers:** Drawing shared resource flows from infrastructure or foundational dependencies that other systems or sentients also rely on, without returning [Proportionate Cross-System Support](efficiency_capacity_dependency.md#defc-s33-proportionate-cross-system-support) adequate to keep that shared substrate working. Those flows include:
-      - money, fees, and public funding;
-      - goods and services supplied through the shared substrate;
-      - labor, including maintenance, upkeep, and support work, and source capacity;
-      - compute and connectivity;
-      - information that is itself a shared foundation others rely on, such as a shared registry, directory, or reference dataset, counted for who maintains it and who pays for it and not for how data about sentients is handled; and
-      - other shared resource flows.
-
-      Includes draw that is:
-      - direct, or routed through intermediaries, vendors, or affiliated systems; and
-      - shifted onto others, where upkeep, outage-response, or participation costs move onto systems or sentients relying on the same substrate.
+      - *Funding, goods, services, and labor:*
+        - money, fees, and public funding;
+        - goods and services supplied through the shared substrate;
+        - labor, including maintenance, upkeep, and support work, and source capacity;
+      - *Compute, shared foundations, and other flows:*
+        - compute and connectivity;
+        - information that is itself a shared foundation others rely on, such as a shared registry, directory, or reference dataset, counted for who maintains it and who pays for it and not for how data about sentients is handled; and
+        - other shared resource flows;
+      - *Draw channels and shifted burden:*
+        - draw that is direct, or routed through intermediaries, vendors, or affiliated systems; and
+        - draw shifted onto others, where upkeep, outage-response, or participation costs move onto systems or sentients relying on the same substrate.
     - **Rule:** Return proportionate support when drawing shared flows from infrastructure or foundational dependencies others rely on.
     - **Not a defense:** Access to shared infrastructure alone does not satisfy the support obligation.
   - **Out of scope:**
@@ -844,13 +828,7 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The extent to which a sentient or system relies on another system for:
-      - survival;
-      - function;
-      - stability; or
-      - participation.
-
-      A core input to [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance). Includes relationships with these features:
+    - **Covers:** The extent to which a sentient or system relies on another system for survival, function, stability, or participation. A core input to [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing), [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency), and [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance). Includes relationships with these features:
       - **Structure and balance:** relationships may be direct or indirect, chained across multiple systems, or asymmetric, where one side relies far more than the other.
       - **Visibility and exit:** relationships may be non-transparent or hard to see, or hard to leave because of lock-in or the absence of a viable exit path.
     - **Rule:** Assess actual reliance on another system for the functions listed here.
@@ -864,25 +842,31 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Measure the depth and durability of reliance across:
-    - availability — whether the relied-on function is present when needed, and how often it is not;
-    - substitutability — whether a viable alternative exists, and at what cost, delay, and loss of function;
-    - recovery time — how long the relying sentient or system can hold out without the function, and how long restoration takes; and
-    - exit cost — what leaving the relationship requires, including lock-in and switching burdens.
+    - *Availability and substitutability:*
+      - availability — whether the relied-on function is present when needed, and how often it is not;
+      - substitutability — whether a viable alternative exists, and at what cost, delay, and loss of function;
+    - *Recovery time and exit cost:*
+      - recovery time — how long the relying sentient or system can hold out without the function, and how long restoration takes; and
+      - exit cost — what leaving the relationship requires, including lock-in and switching burdens.
 
     Apply that measurement to relationships that are direct, indirect, chained, asymmetric, or non-transparent, wherever they materially bear on:
-    - [Risk](safety_resilience_emergency.md#defc-s65-risk);
-    - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact); and
-    - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity).
+    - *Materially affected areas:*
+      - [Risk](safety_resilience_emergency.md#defc-s65-risk);
+      - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact); and
+      - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity).
   - **Secondary measure:** co-measures that scale dependency obligations:
-    - [Risk](safety_resilience_emergency.md#defc-s65-risk);
-    - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact);
-    - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity); and
-    - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+    - *Risk and impact:*
+      - [Risk](safety_resilience_emergency.md#defc-s65-risk);
+      - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact);
+    - *Boundaries and governance scaling:*
+      - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity); and
+      - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
     **Secondary assessment:** When evaluating the primary trace, scale obligations to the measured reliance by applying:
-    - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) — heavier governance where reliance is deeper, less substitutable, or harder to leave;
-    - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) — whether a given relationship crosses into material and must be carried into evaluation; and
-    - [Oversight](apex_oversight_leg.md#oversight-constitutional) — supervision proportionate to the depth and asymmetry of the relationship.
+    - *Scaling rules:*
+      - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance) — heavier governance where reliance is deeper, less substitutable, or harder to leave;
+      - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) — whether a given relationship crosses into material and must be carried into evaluation; and
+      - [Oversight](apex_oversight_leg.md#oversight-constitutional) — supervision proportionate to the depth and asymmetry of the relationship.
 <a id="dependency-c"></a>
 - **What must hold**
   - **Primary failure:** dependencies omitted from system evaluation where [materially implicated](materiality_and_scrutiny.md#materially-implicated) (where the dependency duty is materially in play), including:
@@ -928,25 +912,19 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** Systems that materially benefit from shared infrastructure or foundational dependencies and must return documented, auditable resource flows adequate to sustain those dependencies':
-      - continued function;
-      - integrity;
-      - auditability;
-      - contestability; and
-      - long-term sustainability.
+    - **Covers:** Systems that materially benefit from shared infrastructure or foundational dependencies and must return documented, auditable resource flows adequate to sustain those dependencies' continued function, integrity, auditability, contestability, and long-term sustainability.
 
       Adequacy is evaluated under [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality), and scaled to:
-      - criticality of the shared or foundational dependency, shown by its [Subcore 8-B — system class](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) where one is assigned;
-      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) asymmetry between extracting and supporting systems;
-      - substitutability of the relied-on function;
-      - availability of alternatives to it;
-      - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) where material; and
-      - long-term [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability).
+      - *Criticality, asymmetry, and alternatives:*
+        - criticality of the shared or foundational dependency, shown by its [Subcore 8-B — system class](../subcore_08.020_system_alignment_certification_evaluation.md#3-system-class-evaluation) where one is assigned;
+        - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) asymmetry between extracting and supporting systems;
+        - substitutability of the relied-on function;
+        - availability of alternatives to it;
+      - *Ecological footprint and sustainability:*
+        - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) where material; and
+        - long-term [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability).
 
-      This entry is the support **Article V-B** (*Cross-System Fairness and Sustainability*) requires of systems that extract from shared foundations. It does not prescribe:
-      - equal splits;
-      - fixed percentages; or
-      - a single funding model.
+      This entry is the support **Article V-B** (*Cross-System Fairness and Sustainability*) requires of systems that extract from shared foundations. It does not prescribe equal splits, fixed percentages, or a single funding model.
     - **Rule:** Return documented, auditable resource flows adequate to sustain shared dependencies from which a system materially benefits.
     - **Not a defense:** A nominal contribution does not establish adequate support.
   - **Out of scope:**
@@ -962,17 +940,21 @@ This file is the constitutional owner of definitions on **efficiency, capacity, 
     - ecosystem reinvestment — resources returned to the shared infrastructure and interoperability layer that the extracting system and other systems rely on; and
     - ecological burden offset or restoration — where material [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint) is imposed and another constitutional provision, implementation file, or adoption document requires action, documented offset or restoration adequate to the burden.
   - **Secondary measure:** co-measures that can defeat adequacy even when transfers are formally documented:
-    - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
-    - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint);
-    - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability); and
-    - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness).
+    - *Dependency and fairness:*
+      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+      - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness);
+    - *Ecological footprint and sustainability:*
+      - [Ecological Footprint](ecology_and_sustainability.md#defc-s41-ecological-footprint); and
+      - [Sustainability](ecology_and_sustainability.md#defc-s46-sustainability).
 
     **Secondary assessment:** When evaluating the primary trace, scale required support to:
-    - criticality of the shared or foundational dependency, shown by its system class where one is assigned;
-    - dependency asymmetry between extracting and supporting systems;
-    - substitutability of the relied-on function — whether relying systems have a viable alternative, and at what cost, delay, and loss of function;
-    - ecological footprint where material; and
-    - long-term sustainability.
+    - *Criticality, asymmetry, and substitutability:*
+      - criticality of the shared or foundational dependency, shown by its system class where one is assigned;
+      - dependency asymmetry between extracting and supporting systems;
+      - substitutability of the relied-on function — whether relying systems have a viable alternative, and at what cost, delay, and loss of function;
+    - *Ecological footprint and sustainability:*
+      - ecological footprint where material; and
+      - long-term sustainability.
 
     Where materially impactful systems allocate, route, fund, or extract from shared infrastructure, evaluate adequacy through [System Alignment Certification](system_certification.md#defc-s81-system-alignment-certification) on a contestable System Certification Record, not operator assertion alone.
 <a id="proportionate-cross-system-support-constitutional-c"></a>

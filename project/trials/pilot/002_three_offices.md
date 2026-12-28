@@ -4,7 +4,7 @@
 
 ## Request and evidence
 
-The reader found the [original explanation](https://github.com/kfoelsch/Sentient_Constitution/blob/c6f4af3137e683ecf86ce76ecbf8fef99fbd1860/subcore_07.060_public_safety_office.md#1-purpose-role-and-scope) disjointed. The steward checked the [Public Information Office](../../../z_subcore_offices/subcore_07.040_public_information_office.md) and [Public Risk Office](../../../z_subcore_offices/subcore_07.050_public_risk_office.md) roles. Removing subcore numbers from the citations failed the citation-label check. The steward retained the labels and moved both references to the end.
+The reader found the [original explanation](https://github.com/kfoelsch/Sentient_Constitution/blob/c6f4af3137e683ecf86ce76ecbf8fef99fbd1860/subcore_07.oversight_safety.md#1-purpose-role-and-scope) disjointed. The steward checked the [Public Information Office](../../../z_subcore_offices/subcore_07.records_information.md) and [Public Risk Office](../../../z_subcore_offices/subcore_07.technical_risk.md) roles. Removing subcore numbers from the citations failed the citation-label check. The steward retained the labels and moved both references to the end.
 
 [Move 1560](https://github.com/kfoelsch/Sentient_Constitution/commit/800d75298bbd0b6684fcc39281297a27aabbec77) delivered the following explanation, followed by the two links:
 

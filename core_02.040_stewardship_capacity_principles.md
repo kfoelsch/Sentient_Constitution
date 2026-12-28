@@ -784,7 +784,7 @@ Every missed window is published, never counted against an affected sentient, an
 
 - **Initiation, publication, and protection:**
   - **Anyone affected may start it:** escalation does not wait for a complaint, but any affected sentient, and any institution that oversees the late one, may send the matter to the backup.
-  - **Published:** each missed window is logged as a defect of the responsible body that missed it, with its reasons, and published. Where the log or the figures behind it are disputed, the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office) verifies them.
+  - **Published:** each missed window is logged as a defect of the responsible body that missed it, with its reasons, and published. Where the log or the figures behind it are disputed, the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office) verifies them.
   - **Never carried by the sentient affected:** the delay never counts against a sentient whose matter waits, and never shortens a window that sentient has.
 - **Accountability and patterns:**
   - **Answered for:** each miss is reviewed for its cause. Where a forum finds neglect, deliberate delay, or other misconduct, standing consequences follow for the responsible body and for the role holders responsible for the miss:

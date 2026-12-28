@@ -136,11 +136,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
     - **use it here to ask:** whether oversight still works under gaming, scale, coordination, and deliberate misuse, not only under ordinary or lab conditions.
 
-    **Primary assessment:** include the strategies that could plausibly emerge given the system's incentives, access, and capabilities, read with [Risk](safety_resilience_emergency.md#defc-s65-risk) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), covering:
-    - misuse;
-    - coordination;
-    - scaling; and
-    - adaptive response.
+    **Primary assessment:** include the strategies that could plausibly emerge given the system's incentives, access, and capabilities, read with [Risk](safety_resilience_emergency.md#defc-s65-risk) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), covering misuse, coordination, scaling, and adaptive response.
 <a id="adversarial-scaled-and-exploited-conditions-c"></a>
 - **What must hold**
   - **Primary failure:** It is non-compliant to leave these conditions unevaluated where they are relevant, above all where that understates [Risk](safety_resilience_emergency.md#defc-s65-risk) or hides [System Capture](capture_and_resistance.md#defc-s102-system-capture). That includes using any of these in place of real pressure, scale, coordination, or deliberate exploitation:
@@ -232,8 +228,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
     - how systems are typed and assigned a class, which belongs to Subcore 8-A and its implementation rules.
 <a id="classification-scaled-governance-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the depth of oversight and the burden of verification match the system's real stake, impact, dependency, and risk, not a low class it gave itself.
 
     **Primary assessment:**
     - **which class counts:** the system's real class under the implementation rules, read with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity);
@@ -315,8 +310,7 @@ This file is the constitutional owner of definitions on **materiality and scruti
 <a id="heightened-scrutiny-a"></a>
 <a id="high-scrutiny-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
-    - **use it here to ask:** whether the harder review actually happened and can be checked by outsiders, not only whether it was announced.
+  - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Use it here to ask whether the harder review actually happened and can be checked by outsiders, not only whether it was announced.
 
     **Primary assessment:** confirm from the Act Record that:
     - the burden sat with the actor;
@@ -587,28 +581,32 @@ Implication can exist without misalignment. Misalignment always implies material
 | **Owners** | [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality); **Article XV-A** (*Non-Capture Structure*); **Article XIX** (*System Lifecycle, Environments, and Reversibility*); **Article I-D** (*Existential Risk and Ecological Recovery Capacity*) |
 
   - **Out of scope:** this entry does not govern:
-    - how duties scale to material stake, which stays with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
-    - the duties themselves, which stay with their owners in the table above;
-    - operational procedures for insider reporting and classification challenges, which live in [Subcore 8-A §§8.4–9](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing);
-    - operational procedures for small businesses, which live in [Subcore 9-A §8 Small Businesses: Routine Decisions and Policy-Once Rule](../subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule);
-    - whether work counts as contribution, which stays with [Subcore 10-D Standing Measurement](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it); or
-    - any approval or license: a materiality finding classifies duties and grants no permission.
+    - *Scaling, underlying duties, and insider reporting:*
+      - how duties scale to material stake, which stays with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
+      - the duties themselves, which stay with their owners in the table above;
+      - operational procedures for insider reporting and classification challenges, which live in [Subcore 8-A §§8.4–9](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing);
+    - *Small businesses, contribution scoring, and permissions:*
+      - operational procedures for small businesses, which live in [Subcore 9-A §8 Small Businesses: Routine Decisions and Policy-Once Rule](../subcore_09.010_institution_class_evaluation_items.md#8-small-businesses-routine-decisions-and-policy-once-rule);
+      - whether work counts as contribution, which stays with [Subcore 10-D Standing Measurement](../subcore_10.040_standing_measurement.md#subcore-10-d-standing-measurement--question-2-how-good-or-bad-was-it); or
+      - any approval or license: a materiality finding classifies duties and grants no permission.
 <a id="domain-specific-materiality-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?* Check that the answer in each domain rests on what the Operating Party actually does, decides, holds, and affects, written down where others can verify it.
 
     **Primary assessment:** Walk through the nine domains based on real effects — never size, headcount, popularity, or legal label — and record each answer with a reason. For an Operating Party plainly below every line, one short written statement explaining why it is below every line is enough. Apply these six core rules across all nine domains:
-    - **One yes is enough:** crossing any single domain makes the act or Operating Party material; a "no" in one domain never cancels a "yes" in another.
-    - **A practice license settles Safety:** a technical forum finding requiring a practice license ([Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](../subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)) settles materiality under Safety (at least Class L). A practice clearance alone does not, and being Class L never requires a license or clearance.
-    - **Count related operations and shared-system strain together:**
-      - Add together Operating Parties run from one center of practical control or operating parts of one service (funding alone, shared premises/vendors, overlapping membership, or shared joint-practice charters do not merge them unless a funder can direct or override the activity).
-      - Where many Operating Parties press on an already stressed shared river, market, or network, judge each by the meaningful share it adds rather than in isolation.
-    - **Lower the line for vulnerable sentients and irreversible harm:** every threshold sits lower when those affected are developing, dependent, or unable to leave; for [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), a believable causal route is enough even if unlikely.
-    - **Ordinary community activity and burden:**
-      - Giving, making, teaching, caring, hosting, and sharing are expected to sit below every line unless a specific crossing is named (or a rule in [Subcore 8-A §10 Ordinary Application Examples](../subcore_08.010_system_classification.md#10-ordinary-application-examples) creates a presumption).
-      - The Operating Party carries the burden of showing it is below the line ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)); persistent doubt triggers [Materiality under Uncertainty](materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty).
-      - Insiders who spot a crossing report it under [Subcore 8-A §8.4 Insider Reporting of a Domain Crossing](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing).
-    - **Core sets no numbers; adopter numbers are guides only:** adopting documents may publish numeric thresholds with reasons as evidence, never set above what the domain question implies and never overriding real facts.
+    - *Trigger, licensing, and aggregation rules:*
+      - **One yes is enough:** crossing any single domain makes the act or Operating Party material; a "no" in one domain never cancels a "yes" in another.
+      - **A practice license settles Safety:** a technical forum finding requiring a practice license ([Subcore 11-A §4.6 Practice License, Practice Clearance, and Joint Professional Practice](../subcore_11.010_recency_competency_clearance.md#46-practice-license-practice-clearance-and-joint-professional-practice)) settles materiality under Safety (at least Class L). A practice clearance alone does not, and being Class L never requires a license or clearance.
+      - **Count related operations and shared-system strain together:**
+        - Add together Operating Parties run from one center of practical control or operating parts of one service (funding alone, shared premises/vendors, overlapping membership, or shared joint-practice charters do not merge them unless a funder can direct or override the activity).
+        - Where many Operating Parties press on an already stressed shared river, market, or network, judge each by the meaningful share it adds rather than in isolation.
+    - *Vulnerability, community activity, and numeric guides:*
+      - **Lower the line for vulnerable sentients and irreversible harm:** every threshold sits lower when those affected are developing, dependent, or unable to leave; for [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), a believable causal route is enough even if unlikely.
+      - **Ordinary community activity and burden:**
+        - Giving, making, teaching, caring, hosting, and sharing are expected to sit below every line unless a specific crossing is named (or a rule in [Subcore 8-A §10 Ordinary Application Examples](../subcore_08.010_system_classification.md#10-ordinary-application-examples) creates a presumption).
+        - The Operating Party carries the burden of showing it is below the line ([Subcore 3-C §3 Exclusive Enforcement and Burden Allocation](../subcore_03.030_burden_traceability_verification.md#3-exclusive-enforcement-and-burden-allocation)); persistent doubt triggers [Materiality under Uncertainty](materiality_and_scrutiny.md#defo-s18-materiality-under-uncertainty).
+        - Insiders who spot a crossing report it under [Subcore 8-A §8.4 Insider Reporting of a Domain Crossing](../subcore_08.010_system_classification.md#84-insider-reporting-of-a-domain-crossing).
+      - **Core sets no numbers; adopter numbers are guides only:** adopting documents may publish numeric thresholds with reasons as evidence, never set above what the domain question implies and never overriding real facts.
   - **Secondary measure:** [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint) and [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) — test whether a "below the line" answer holds only because activity was split across entities or judged apart from a stressed shared system.
 
     **Secondary assessment:** Ask whether the same activity, counted with commonly controlled Operating Parties and shared-system strain, would cross any domain line.
@@ -729,12 +727,11 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Primary measure:** Integrative Materiality, through [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). This entry supplies the signal that a protected condition has dropped.
 
     **Primary assessment:** when judging whether a protected condition has really dropped — as opposed to ordinary statistical noise or a brief blip — use ongoing trend-detection methods such as **statistical process control (SPC)** (control charts, trend and variance monitoring, and change-point detection) against published baselines, and include effects of scale and system-wide effects under [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) and [Risk](safety_resilience_emergency.md#defc-s65-risk).
-  - **Secondary measure:**
+  - **Secondary measure:** (use these to ask whether proxies are hiding a decline):
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality)
     - [Risk](safety_resilience_emergency.md#defc-s65-risk)
     - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence)
-    - **use them here to ask:** whether proxies are hiding a decline.
 
     **Secondary assessment:** alongside the primary assessment, apply [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) where metrics hide material degradation.
 <a id="material-degradation-c"></a>
@@ -789,18 +786,12 @@ Implication can exist without misalignment. Misalignment always implies material
 - **How to measure and assess**
   - **Primary measure:** Integrative Materiality, through [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). This entry supplies the reach and severity of effects that Materiality classifies.
 
-    **Primary assessment:** trace how far, how large, and how severe the effects are for the whole system, including:
-    - direct effects;
-    - indirect effects;
-    - delayed effects;
-    - cumulative effects; and
-    - consequences across systems.
-  - **Secondary measure:**
+    **Primary assessment:** trace how far, how large, and how severe the effects are for the whole system, including direct, indirect, delayed, cumulative, and cross-system consequences.
+  - **Secondary measure:** (use these to ask whether looking only at pieces understates the effects):
     - [Harm](harm_and_proportionality.md#defa15-harm)
     - [Risk](safety_resilience_emergency.md#defc-s65-risk)
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality)
     - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency)
-    - **use them here to ask:** whether looking only at pieces understates the effects.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality), [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), and spread across systems that would change the material classification.
 <a id="material-impact-c"></a>
@@ -857,12 +848,11 @@ Implication can exist without misalignment. Misalignment always implies material
     - rare but severe (tail) outcomes;
     - how fast [Harm](harm_and_proportionality.md#defa15-harm) can arrive; and
     - how irreversible that harm can be.
-  - **Secondary measure:**
+  - **Secondary measure:** (use these to ask whether tail or systemic paths to harm were ignored):
     - [Harm](harm_and_proportionality.md#defa15-harm)
     - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm)
     - [Risk](safety_resilience_emergency.md#defc-s65-risk)
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint)
-    - **use them here to ask:** whether tail or systemic paths to harm were ignored.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), [Risk](safety_resilience_emergency.md#defc-s65-risk), and [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) that would change the material-risk classification.
 <a id="material-risk-c"></a>
@@ -937,11 +927,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - **use it here to ask:** whether calling something "not material" only works because the pieces were judged separately, while the connected whole would count as material;
     - **for an event affecting a sentient:** include downstream effects that travel through dependency, not only the immediate hit on that sentient.
 
-    **Secondary assessment:** alongside the primary assessment, ask whether the classification would change if the pieces were looked at together instead of one by one, including:
-    - isolation;
-    - aggregation;
-    - dependency; and
-    - for an event, downstream effects on other sentients or systems that depend on the affected sentient or on what the event disrupted.
+    **Secondary assessment:** alongside the primary assessment, ask whether the classification would change if the pieces were looked at together instead of one by one, including isolation, aggregation, dependency, and, for an event, downstream effects on other sentients or systems that depend on the affected sentient or on what the event disrupted.
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) and [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint), for cases where boundary games, avoided aggregation, or proxy metrics defeat an honest materiality analysis.
 
     **Tertiary assessment:** where operators lean on:
@@ -1006,12 +992,11 @@ Implication can exist without misalignment. Misalignment always implies material
     - splitting;
     - avoiding aggregation; and
     - boundary games.
-  - **Secondary measure:**
+  - **Secondary measure:** (use these to ask whether materiality was manipulated, or gamed through proxies):
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality)
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
     - [Auditability](transparency_and_audit.md#defo11-auditability)
     - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence)
-    - **use them here to ask:** whether materiality was manipulated, or gamed through proxies.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality), [Auditability](transparency_and_audit.md#defo11-auditability), and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) that would hide effects that are material taken together.
 <a id="materiality-integrity-constraint-c"></a>
@@ -1061,12 +1046,11 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Primary measure:** Integrative Materiality, through [Materiality](materiality_and_scrutiny.md#defo-s16-materiality). This entry supplies the cautious default for when materiality cannot be ruled out.
 
     **Primary assessment:** default to caution when you cannot rule materiality out, including when [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm) remains plausible.
-  - **Secondary measure:**
+  - **Secondary measure:** (use these to ask whether the uncertainty calls for a cautious classification):
     - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact)
     - [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk)
     - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm)
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint)
-    - **use them here to ask:** whether the uncertainty calls for a cautious classification.
 
     **Secondary assessment:** alongside the primary assessment, include the paths through [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact), [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk), and [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) that would call for a cautious default classification.
 <a id="materiality-under-uncertainty-c"></a>
@@ -1112,12 +1096,7 @@ Implication can exist without misalignment. Misalignment always implies material
     - **Covers:** a material gap between a proxy and the reality it claims to stand for. It includes:
       - the gap itself; and
       - conduct, design, reporting, or incentives that improve, keep up, or manipulate the proxy while the reality underneath stays poor, gets worse, or goes unmeasured.
-    - **What counts as a proxy:**
-      - metrics;
-      - model signals;
-      - formal class;
-      - compliance indicators; and
-      - administrative shorthand.
+    - **What counts as a proxy:** metrics, model signals, formal class, compliance indicators, and administrative shorthand.
     - **What a proxy may claim to stand for:** rights, risks, burdens, harms, capabilities, and outcomes.
     - **Rule:** proxies must stay in line with the reality they stand for when the whole system is running, including when incentives or design would otherwise cook the score.
   - **Out of scope:** this entry does not govern:
@@ -1146,23 +1125,25 @@ Implication can exist without misalignment. Misalignment always implies material
       - narrative substitution.
 
     A metric is not reliable when it cannot be traced to observed material outcomes, or when incentives predictably pull it away from them.
-  - **Secondary measure:**
-    - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint)
-    - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
-    - [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint)
-    - [Auditability](transparency_and_audit.md#defo11-auditability)
-    - **use them here to ask:** whether proxy integrity has failed even though the reported indicators look stable.
+  - **Secondary measure:** (use these to ask whether proxy integrity has failed even though the reported indicators look stable):
+    - *Truth and auditability:*
+      - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint)
+      - [Auditability](transparency_and_audit.md#defo11-auditability)
+    - *Materiality and integrity:*
+      - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality)
+      - [Materiality Integrity Constraint](materiality_and_scrutiny.md#defo-s17-materiality-integrity-constraint)
 
     **Secondary assessment:** alongside the primary assessment, and together with [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Auditability](transparency_and_audit.md#defo11-auditability), look for:
-    - **who is missing or selected:**
-      - selection effects;
-      - boundary manipulation; and
-      - missing populations;
-    - **how the system reacts:**
-      - feedback loops;
-      - gaming incentives; and
-      - adversarial adaptation; and
-    - **what good local numbers hide:** harms that add up across the whole system.
+    - *Distortion patterns:*
+      - **who is missing or selected:**
+        - selection effects;
+        - boundary manipulation; and
+        - missing populations;
+      - **how the system reacts:**
+        - feedback loops;
+        - gaming incentives; and
+        - adversarial adaptation; and
+      - **what good local numbers hide:** harms that add up across the whole system.
   - **Tertiary measure:** [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), and Rights-Floor outcomes, where proxies stand in for what sentients actually experience.
 
     **Tertiary assessment:** where proxies stand in for outcome measures, trace them to [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing), [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), or what the Rights Floor delivers, and tell lasting constitutional outcomes apart from proxy throughput.

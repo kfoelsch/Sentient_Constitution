@@ -143,7 +143,7 @@ Measurements must remain traceable to those aims and to the rights protections e
 
 #### 2.2 Public Measurement
 
-The [Subcore 7-D Public Information Office](z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) is the primary public measurer of constitutional results. It maps evidence of real outcomes to these measurement categories and to the principles they serve, as its operating rules require. Its measurement does not displace the shared standards or forum roles in [§3.1 Using Measurements in Governance](#31-using-measurements-in-governance).
+The [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office) is the primary public measurer of constitutional results. It maps evidence of real outcomes to these measurement categories and to the principles they serve, as its operating rules require. Its measurement does not displace the shared standards or forum roles in [§3.1 Using Measurements in Governance](#31-using-measurements-in-governance).
 
 #### 2.3 Measurement Categories
 

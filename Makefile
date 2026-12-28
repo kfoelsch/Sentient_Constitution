@@ -1075,6 +1075,8 @@ REGRESSION_TARGETS = \
 	adopted-implementation-anatomy-audit \
 	owner-line-audit \
 	owner-line-audit-test \
+	office-naming-audit \
+	office-naming-audit-test \
 	omac-list-audit \
 	omac-list-audit-test \
 	adopted-implementation-filename-audit \
@@ -1330,3 +1332,10 @@ ai-corpus-help:
 
 .PHONY: section-split-audit section-split-audit-list section-split-audit-test heading-format-audit heading-format-audit-test
 .PHONY: long-bullet-list-audit long-bullet-list-audit-test custodian-signoff-audit support-docs-inventory gate-qualified-audit gate-qualified-audit-test pending-tests-audit pending-tests-audit-test
+
+.PHONY: office-naming-audit office-naming-audit-test
+office-naming-audit:
+	$(PYTHON) tools/office_naming_audit.py --root .
+
+office-naming-audit-test:
+	$(PYTHON) tools/test_office_naming_audit.py

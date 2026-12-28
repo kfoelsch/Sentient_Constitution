@@ -1273,6 +1273,9 @@
     },
     "cite-title-in-link-audit": {
       "scope": "corpus"
+    },
+    "office-naming-audit": {
+      "scope": "corpus"
     }
   }
 }

@@ -91,9 +91,10 @@ Within the matters assigned to its tier under section 4, an assembly:
 
 - **Makes general rules:** enacts binding general rules that implement, and never narrow, this Constitution. These include the limits that [Article I-D](core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*) requires on environmental stress.
 - **Sets tax policy:** decides the tier's tax policy by general rule: what is taxed, at what rates, and with what exemptions and credits, read with [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). No tax is levied except by an assembly's general rule, and each tier taxes only within its matters under section 4. Every tax meets [Subcore 17-A — Taxation](subcore_17.010_taxation.md#subcore-17-a-taxation): the tests of a fair and simple tax, the barred tax designs, the enforcement limits, and the rights of those who owe tax.
-- **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
+- **Adopts the budget:** adopts the tier's budget and its public revenue, read with [CI-4.210](z_corpus_institutions/ci_04.210_public_revenue_fees_recurring_charges_billing_integrity.md#ci-4210-public-revenue-fees-recurring-charges-and-billing-integrity) (*Public Revenue, Fees, Recurring Charges, and Billing Integrity*). Each tier adopts its own budget. Revenue is assessed and collected, and public debt is kept below the debt ceiling, under [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office).
 - **Times and balances its spending:** aims to keep public spending within the spending range in normal years, moves it with the economic gauges, and balances it between regions, under [Subcore 17-B Public Spending and the Economic Cycle](subcore_17.020_public_spending.md#subcore-17-b-public-spending-and-the-economic-cycle).
 - **Chooses and oversees the executive:** chooses the tier's executive under section 6, questions it, holds inquiries, and may remove it.
+- **Chooses and oversees the Defense Commissioner:** where an adopter keeps defense forces, the national assembly elects the civilian who commands them, and may remove that civilian, under [Subcore 18-G §4.3 The Defense Commissioner](subcore_18.070_defense.md#43-the-defense-commissioner).
 - **Gives the polity's assent:** gives the polity's assent to adoption or amendment where [Chapter Twenty-One §12 Ratification and Adoption](core_21.000_amendment_ratification.md#12-ratification-and-adoption) calls for it.
 - **Declares, confirms, and revokes emergencies:** under section 8.
 
@@ -146,7 +147,9 @@ Each tier has an executive, under these rules:
 - **Chosen by the assembly:** the executive at each tier (local, regional, and national) is chosen directly by that tier's assembly.
 - **Answerable to it:** the executive answers the assembly's questions, appears before its inquiries, and carries out its rules and budget.
 - **Removable by it:** the assembly may remove the executive by a vote of no confidence. The vote need not name a replacement. The assembly chooses the replacement within one week, and until then the outgoing executive acts only as caretaker for routine business.
-- **Term:** an executive serves for up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
+- **Term:** an executive serves for one **executive term** of up to 5 years from being chosen, whether chosen at the start or as a replacement after a vote of no confidence.
+- **One more term:** the assembly may choose the same sentient for one further term, consecutive or not. No sentient serves in the executive of the same tier for more than two terms in all.
+- **No command of the defense forces:** the executive does not command the defense forces. They answer to the national assembly through the Defense Commissioner, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
 - **Separate seats:** the executive initiates and carries out acts; recording and challenge stay in separate seats under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
 
 <a id="7-community-referendums"></a>
@@ -177,7 +180,7 @@ The table names each type, who declares it, and the powers it may unlock:
 
 | Type | Examples | Who declares | Powers it may unlock | Renewal tier |
 | --- | --- | --- | --- | --- |
-| War or armed attack | Invasion, missile or drone strike, attack on a border region | National executive only | Mobilize defense forces; requisition goods and property with compensation; restrict access to combat zones; protect critical infrastructure; control export of military goods; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 1 |
+| War or armed attack | Invasion, missile or drone strike, attack on a border region | National executive only | Ask the Defense Commissioner to mobilize the defense forces under [Subcore 18-G §4.2 Deployment](subcore_18.070_defense.md#42-deployment); requisition goods and property with compensation; restrict access to combat zones; protect critical infrastructure; control export of military goods; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 1 |
 | Insurrection | Armed rebellion, coup attempt, armed seizure of a public body | Executive of the affected tier; national if more than one region | Deploy security forces under civilian command; protect assemblies, forums, and election bodies; curfews in named areas | Tier 1 |
 | System attack or autonomous-system failure | Cyberattack, a high-autonomy system acting outside its bounds, mass system compromise | Tier where the system sits; national if it crosses regions | Isolate or shut down systems; suspend a system's autonomy; preserve evidence; require operator disclosure | Tier 1 |
 | Natural disaster | Earthquake, flood, wildfire, storm, volcanic eruption | Lowest affected tier; a higher tier joins when asked or when the lower tier's capacity is exceeded | Evacuation orders; requisition shelter, transport, and supplies with compensation; emergency procurement entered in the Act Record; caps on price gouging; mutual aid; emergency production orders under §8.5 (*Emergency Production Orders*) | Tier 2 |
@@ -205,7 +208,7 @@ A declaration lapses unless the assembly confirms it in time, and the renewal ti
 Two emergencies start and end by published figures, so *Declared, then confirmed* in §8.2 (*Declaring and Confirming*) and *Revocable by the assembly* in §8.8 (*Ending, Challenge, and Afterward*) do not apply to them:
 
 - **Capacity emergencies:** an *Institutional breakdown* emergency that begins because no backup in a matter's escalation chain has capacity is declared automatically when its published trigger is met, needs no confirmation, cannot be revoked by the assembly while the trigger holds, and ends automatically when capacity is restored, under [Chapter Sixteen §7.3 Starting and Ending a Capacity Emergency](core_16.000_forum_families_escalation_timeliness_support.md#73-starting-and-ending-a-capacity-emergency).
-- **Automatic health emergencies:** a *Public health emergency* is declared automatically, for the tier matching the spread or the affected area, when the Public Health Office certifies that a published threshold is crossed under [Subcore 7-Y §5 Emergency Thresholds](z_subcore_offices/subcore_07.250_public_health_office.md#5-emergency-thresholds):
+- **Automatic health emergencies:** a *Public health emergency* is declared automatically, for the tier matching the spread or the affected area, when the Public Health Office certifies that a published threshold is crossed under [Public Health Office §5 Emergency Thresholds](z_subcore_offices/subcore_07.living_health.md#5-emergency-thresholds):
   - **No confirmation needed:** the declaration needs no confirmation, cannot be revoked while the threshold holds, and ends when the office certifies the exit threshold met; and
   - **Ordinary route stays open:** the tier may still declare one in the ordinary way before a threshold is crossed.
 
@@ -281,10 +284,10 @@ Every tier that may declare an emergency keeps an **emergency response reserve**
 
 Each tier builds and protects its emergency response reserve as follows:
 
-- **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the rules of [Subcore 7-AN §5.2.6 One Standard for Every Public Reserve](subcore_07.400_independent_body_requirements.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
+- **Held apart and never raided:** the [Public Reserve Office](z_subcore_offices/subcore_07.finance_reserve.md#public-reserve-office) holds it in the tier's name, under the rules of [Subcore 7-A §5.2.6 One Standard for Every Public Reserve](subcore_07.010_independent_body_requirements.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
 - **Three-year minimum, five-year target:** it holds at least the **emergency reserve minimum**, which is three funding cycles of the tier's expected response costs. Its published target is, by default, five funding cycles of those costs. The tier may set a higher target, never a lower one;
 - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Subcore 7-AN §5.2.2 Building and Restoring the Reserve](subcore_07.400_independent_body_requirements.md#522-building-and-restoring-the-reserve) sets for an Independent Body's reserve.
+- **Built month by month:** it reaches the minimum and the target by monthly contributions, on the schedule that [Subcore 7-A §5.2.2 Building and Restoring the Reserve](subcore_07.010_independent_body_requirements.md#522-building-and-restoring-the-reserve) sets for an Independent Body's reserve.
 
 <a id="862-unlocking-it"></a>
 ##### 8.6.2 Unlocking It
@@ -293,7 +296,7 @@ Access to the reserve follows the type of emergency while leaving the Independen
 
 - **Automatic emergencies:** an automatic health emergency unlocks it at once, with no vote;
 - **Declared emergencies:** a declaration unlocks what the response needs until the assembly must confirm it, and confirmation unlocks the rest. If the declaration lapses or is revoked, no new draw is made, and costs already owed are still paid; and
-- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Subcore 7-AN §6.3 Paying for a Surge](subcore_07.400_independent_body_requirements.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
+- **Other reserves:** an Independent Body pays for its own surge from its own reserve under [Subcore 7-A §6.3 Paying for a Surge](subcore_07.010_independent_body_requirements.md#63-paying-for-a-surge), and a forum under [Chapter Sixteen §7.5 What an Institutional Emergency Also Unlocks](core_16.000_forum_families_escalation_timeliness_support.md#75-what-an-institutional-emergency-also-unlocks). A tier may never draw on those reserves.
 
 <a id="863-spending-it-and-when-it-runs-out"></a>
 ##### 8.6.3 Spending It and When It Runs Out
@@ -303,7 +306,7 @@ Draws stay open, bounded to the response, and backed by refill and higher-tier s
 - **On the response only:** it pays for the type's powers and for what they owe to sentients, such as rescue, shelter, supplies, care, support during isolation, production orders, and compensation for what is requisitioned;
 - **In the open:** each draw is published as it is made, with its amount, purpose, and payee, and the Public Audit Office audits them all afterward;
 - **Restored:** an emergency may draw it below the minimum. Once the emergency ends, it is refilled to its target by monthly contributions on a published schedule; and
-- **When it runs out:** the response continues. The tier funds the rest at once, and may borrow under [Subcore 7-H §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession). A higher tier helps from its own reserve where the lower tier cannot pay.
+- **When it runs out:** the response continues. The tier funds the rest at once, and may borrow under [Public Tax Office §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.finance_tax.md#8-pause-in-an-emergency-or-recession). A higher tier helps from its own reserve where the lower tier cannot pay.
 
 <a id="87-what-is-never-allowed"></a>
 #### 8.7 What Is Never Allowed
@@ -318,7 +321,7 @@ No emergency, however grave, unlocks these, and an election may be postponed onl
   - censorship, except narrow, time-limited operational secrets;
   - extending any assembly or executive term, or changing the draw for sitting members; and
   - postponing an election, except as *Elections* below allows.
-- **Elections:** an election may be postponed only during mass displacement (including displacement caused by war or invasion), or an infrastructure or system failure, that makes a fair election impossible in the affected area. The Electoral Office, not the executive, certifies whether it does, under [Subcore 7-A §6 Emergencies](z_subcore_offices/subcore_07.010_electoral_office.md#6-emergencies).
+- **Elections:** an election may be postponed only during mass displacement (including displacement caused by war or invasion), or an infrastructure or system failure, that makes a fair election impossible in the affected area. The Electoral Office, not the executive, certifies whether it does, under [Electoral Office §6 Emergencies](z_subcore_offices/subcore_07.services_electoral.md#6-emergencies).
   - Sitting members hold over only until the postponed election.
   - The election is held within 90 days after the emergency ends, and the draws for the upper assemblies resume with it.
   - A **Constitutional** forum may review any postponement.
@@ -360,11 +363,11 @@ Every member of an assembly, elected or drawn by lot, is paid by formula, not by
 
 A member's pay has three parts:
 
-- **Cash part:** at least the wage earned at the sixty-sixth percentile of wage earners in the area the assembly serves, as published by the [Subcore 7-D Public Information Office](z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office). This floor applies to the cash part alone, before the bond part is counted.
+- **Cash part:** at least the wage earned at the sixty-sixth percentile of wage earners in the area the assembly serves, as published by the [Public Information Office](z_subcore_offices/subcore_07.records_information.md#public-information-office). This floor applies to the cash part alone, before the bond part is counted.
 - **Bond part:** public bonds of the tier the assembly serves, with a face value equal to the cash part.
 - **Outcome part:** an amount equal to one quarter of the cash part, held back and paid after the member leaves office under §10.3 (*The Outcome Part*).
 
-The Public Information Office's figures are verified by the [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), and the pay is paid by the [Subcore 7-H Public Tax Office](z_subcore_offices/subcore_07.080_public_tax_office.md#subcore-7-h-public-tax-office).
+The Public Information Office's figures are verified by the [Public Audit Office](z_subcore_offices/subcore_07.oversight_audit.md#public-audit-office), and the pay is paid by the [Public Tax Office](z_subcore_offices/subcore_07.finance_tax.md#public-tax-office).
 
 <a id="102-the-bond-part"></a>
 #### 10.2 The Bond Part
@@ -390,8 +393,8 @@ The outcome part is paid when the member leaves office, according to real median
 
 A member who holds the polity's debt could favor creditors over everyone else: high interest, low spending, or resisting borrowing in a real emergency. These rules hold that stake in balance:
 
-- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four (*Foundational Rights*), or any payment that keeps a sentient at the survival floor, to protect bondholders, under Subcore 7-H §7.6 (*What the Brake Never Does*).
-- **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Subcore 7-H §8 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
+- **The Rights Floor:** no act may cut the Rights Floor of Chapter Four (*Foundational Rights*), or any payment that keeps a sentient at the survival floor, to protect bondholders, under Public Tax Office §7.6 (*What the Brake Never Does*).
+- **Emergency borrowing:** the fiscal brake pauses in a declared emergency or a recession under Public Tax Office §8 (*Pause in an Emergency or Recession*), so the room kept below the debt ceiling can be used.
 - **Ordinary lives:** the outcome part rewards members only when median income holds up.
 
 <a id="11-foreign-affairs-treaties-and-diplomatic-service"></a>
@@ -401,8 +404,8 @@ A member who holds the polity's debt could favor creditors over everyone else: h
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [§4 Dividing Work Between Tiers](#4-dividing-work-between-tiers); [§5 How Assemblies Decide](#5-how-assemblies-decide); [§6 Executives](#6-executives).
-- Downstream: [Subcore 7-O Public Consular and Treaty Office](z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office).
-- Read with: [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000); [Subcore 7-B Public Policy Office](z_subcore_offices/subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do); [Subcore 7-I Public Disclosure Office](z_subcore_offices/subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
+- Downstream: [Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office).
+- Read with: [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders) (22.000); [Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office); [Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md#public-disclosure-office).
 
 </details>
 
@@ -422,17 +425,17 @@ The national executive conducts foreign policy and diplomatic negotiations, subj
 - **Influence and conflict disclosure:** diplomatic officials and negotiators are covered by:
   - [Article XVI-A](core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Influence-Contact and Lobbying Boundaries*);
   - [Article XVI-B](core_04.020_rights_part_c.md#article-xvi-b-conflicts-of-interest-gifts-and-benefits) (*Conflicts of Interest, Gifts, and Benefits*); and
-  - the public register of [Subcore 7-I Public Disclosure Office](z_subcore_offices/subcore_07.090_public_disclosure_office.md#subcore-7-i-public-disclosure-office).
+  - the public register of [Public Disclosure Office](z_subcore_offices/subcore_07.records_disclosure.md#public-disclosure-office).
 
 <a id="112-treaties-and-international-agreements"></a>
 #### 11.2 Treaties and International Agreements
 
 No treaty or binding international agreement binds the polity unless it meets all of the following:
 
-- **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the Public Consular and Treaty Office ([Subcore 7-O](z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) for independent review.
-- **Pre-ratification evaluation:** before the national assembly votes, the Public Policy Office ([Subcore 7-B](z_subcore_offices/subcore_07.020_public_policy_office.md#subcore-7-b-public-policy-office--predicting-what-a-policy-will-do)) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
+- **No secret treaties:** the full text of every negotiated treaty or binding international agreement is published before ratification. Narrow, time-limited operational annexes (such as defense deployment coordinates) may be withheld from public release only on the operational-secrecy standard of [§8 Emergencies](#8-emergencies), and must still be disclosed in full to the national assembly's oversight members and to the Public Consular and Treaty Office ([Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office)) for independent review.
+- **Pre-ratification evaluation:** before the national assembly votes, the Public Policy Office ([Public Policy Office](z_subcore_offices/subcore_07.planning_policy.md#public-policy-office)) publishes an evaluation of the agreement's material effects, and the agreement is screened against the Chapter Four Rights Floor and [Chapter Twenty-Two Expansion, Supremacy, and External Legal Orders](core_22.000_expansion_supremacy.md#chapter-twenty-two-expansion-supremacy-and-external-legal-orders).
 - **Assembly ratification:** an ordinary binding international agreement requires ratification by a majority of the national assembly. Any treaty or agreement that touches Chapter Four (*Foundational Rights*) rights, defense commitments, territorial or jurisdictional authority, or long-term binding obligations requires two-thirds of the national assembly under [§5 How Assemblies Decide](#5-how-assemblies-decide).
-- **Public registration** ([Subcore 7-O](z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)): every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the Public Consular and Treaty Office.
+- **Public registration** ([Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office)): every ratified agreement, reservation, amendment, and notice of withdrawal is entered in the public Treaty and External-Obligations Register kept by the Public Consular and Treaty Office.
 - **Rights Floor preserved:** no treaty or executive agreement may narrow the Chapter Four Rights Floor or bypass [Chapter Twenty Non-Regression and Substantive Amendment Validity](core_20.000_non_regression.md#chapter-twenty-non-regression-and-substantive-amendment-validity). Where an external obligation conflicts with this Constitution, [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation) governs.
 
 <a id="113-consular-protection-abroad"></a>
@@ -440,7 +443,7 @@ No treaty or binding international agreement binds the polity unless it meets al
 
 A polity adopter owes covered sentients abroad neutral, non-discriminatory consular protection and travel or identity credentials:
 
-- **Insulated from executive retaliation:** consular protection, travel and identity credentials, assistance to detained or displaced sentients abroad, and external-law conflict documentation are administered by the independent Public Consular and Treaty Office ([Subcore 7-O](z_subcore_offices/subcore_07.150_public_consular_and_treaty_office.md#subcore-7-o-public-consular-and-treaty-office)) so that no executive may withhold protection or credentials from political opponents, dissenters, or disfavored groups.
+- **Insulated from executive retaliation:** consular protection, travel and identity credentials, assistance to detained or displaced sentients abroad, and external-law conflict documentation are administered by the independent Public Consular and Treaty Office ([Public Consular and Treaty Office](z_subcore_offices/subcore_07.services_consular_and_treaty.md#public-consular-and-treaty-office)) so that no executive may withhold protection or credentials from political opponents, dissenters, or disfavored groups.
 - **External-prohibition safeguards:** where a foreign legal order threatens a covered sentient for a [Protected Characteristic](z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics) or constitutionally protected conduct, both the diplomatic service and the Public Consular and Treaty Office apply the exposure-risk and non-assistance protections of [Chapter Twenty-Two §5.3 Conflict Disclosure and Mitigation](core_22.000_expansion_supremacy.md#53-conflict-disclosure-and-mitigation).
 
 <a id="12-statistical-process-control-in-assemblies"></a>
@@ -449,7 +452,7 @@ A polity adopter owes covered sentients abroad neutral, non-discriminatory consu
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
-- Read with: [Subcore 7-G §4 What It Verifies](z_subcore_offices/subcore_07.070_public_audit_office.md#4-what-it-verifies).
+- Read with: [Public Audit Office §4 What It Verifies](z_subcore_offices/subcore_07.oversight_audit.md#4-what-it-verifies).
 
 </details>
 

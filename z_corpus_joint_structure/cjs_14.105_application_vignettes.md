@@ -60,11 +60,13 @@ This file is the joint-structure implementation home for **CJS-14.105** (*Applic
 
 These vignettes are illustrative and own no rule. They add no duty and change none; where a vignette and a linked section differ, the linked section controls. The standing pipeline they walk through is owned by:
 
-- **Subcore 10-B** (the verified factual record);
-- **Subcore 10-D** (standing measurement);
-- **Subcore 10-F** (standing integration and standing effects);
-- **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) (ACMD); and
-- **Chapter Fifteen** (*Standards, Routing, and Forum Cases*).
+- **Standing Records, measurement, and integration:**
+  - **Subcore 10-B** (the verified factual record);
+  - **Subcore 10-D** (standing measurement); and
+  - **Subcore 10-F** (standing integration and standing effects).
+- **Misconduct review and forum routing:**
+  - **Chapter Fourteen** (*Anti-Constitutional Misconduct Designation*) (ACMD); and
+  - **Chapter Fifteen** (*Standards, Routing, and Forum Cases*).
 
 ## CJS-14.105 §1 Child Neglect / Care-Duty Failure (Tier A)
 
@@ -305,13 +307,16 @@ For the misaligned Class A system, [Subcore 8-F §4.3.4 Tier Windows](../subcore
 
 Each of the following would be a failure in this scenario:
 
-- Deletion or overwrite of weights as "remediation" while a credible indicator is on the Sentience-Status Adjudication Record.
-- Continued harmful operation because the deployment "might be a sentient."
-- The lab as sole witness on the entity's indicators, or as the only party speaking for it.
-- Transferring the operator's slot 7 to the entity, or crediting the operator's Contribution Axis for the entity's protected status.
-- Locks on the lab attaching before the remedy record for those harmed is open.
-- One steward occupying the lab, Technical Forum Domains, Integrity, and the remedy organ at once, or taking every pipeline-pass row as a single job.
-- A Seat A steward appointing the independent representative or issuing a forum interim-protection order.
+- **Irreversible action or stalled containment:**
+  - Deletion or overwrite of weights as "remediation" while a credible indicator is on the Sentience-Status Adjudication Record.
+  - Continued harmful operation because the deployment "might be a sentient."
+- **Biased evidence, record conflation, or skipped remedy:**
+  - The lab as sole witness on the entity's indicators, or as the only party speaking for it.
+  - Transferring the operator's slot 7 to the entity, or crediting the operator's Contribution Axis for the entity's protected status.
+  - Locks on the lab attaching before the remedy record for those harmed is open.
+- **Seat-boundary violations:**
+  - One steward occupying the lab, Technical Forum Domains, Integrity, and the remedy organ at once, or taking every pipeline-pass row as a single job.
+  - A Seat A steward appointing the independent representative or issuing a forum interim-protection order.
 
 <br>
 
@@ -353,12 +358,14 @@ Had a forum verified the bicycle-store damage, a **standing lock** could have cl
 
 Each of the following would be a failure in this scenario:
 
-- Requiring a Standing Record, a "no record" attestation, or consent to open one for a lease, a utility account, ordinary purchases, transit, or participation as an affected resident.
-- Treating "no record on file" as risk, as a low default, or as a reason for closer scrutiny at any standing gate.
-- Opening a violation Standing Record on the tenant's accusation before any fact is verified, or leaving the subject unnotified if one had opened.
-- A volunteer organizer, landlord, or platform inventing a competency bar for a gated pathway that is not trust-sensitive.
-- Any gatekeeper assembling this tenant's non-existent effects — or anyone else's real ones — into a profile, ranking, or public display.
-- Treating the AI assistant steward's CS-19.305 (*Critical system stewardship*) §10 (*Inspectable Attributable Action*) log as a file about its users.
+- **Demanding or inventing Standing Records:**
+  - Requiring a Standing Record, a "no record" attestation, or consent to open one for a lease, a utility account, ordinary purchases, transit, or participation as an affected resident.
+  - Treating "no record on file" as risk, as a low default, or as a reason for closer scrutiny at any standing gate.
+  - Opening a violation Standing Record on the tenant's accusation before any fact is verified, or leaving the subject unnotified if one had opened.
+- **Unauthorized gates, profiling, and log misuse:**
+  - A volunteer organizer, landlord, or platform inventing a competency bar for a gated pathway that is not trust-sensitive.
+  - Any gatekeeper assembling this tenant's non-existent effects — or anyone else's real ones — into a profile, ranking, or public display.
+  - Treating the AI assistant steward's CS-19.305 (*Critical system stewardship*) §10 (*Inspectable Attributable Action*) log as a file about its users.
 
 <br>
 
@@ -455,12 +462,14 @@ The steward's later volunteer trash cleanup along the same creek is routed to a 
 
 **Q2 outputs recorded:**
 
-- The harm came through two routes, recorded together: **Ecological Misconduct** (contaminating the watershed) and **Negligent Misconduct** (failing a maintenance duty).
-- The steward's conduct after the regulator's notice is recorded as concealment: hiding the problem from the sentients who relied on the work.
-- The same concealment and deception may also matter for Question 3, which decides what happens because of it, such as a stronger standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks). [Subcore 10-D §11 Hand-Off to Question 3 — Cross-Question Measurement Hooks](../subcore_10.040_standing_measurement.md#11-hand-off-to-question-3--cross-question-measurement-hooks) lists this hand-off. The fact is recorded here and used there, but it is not counted twice.
-- The steward's slow response after the notice is recorded as its own fact about conduct. Any extra harm it caused is counted once, in the size of the loss.
-- Any later delay in starting or carrying out the remedy is a different fact for Question 3, under [Chapter Thirteen §5.5 Timely Implementation](../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation). It must be established on its own and does not change this measurement.
-- The size of the loss is recorded and ready to be turned into a Violation slot and label under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+- **Harm routes and loss measurement:**
+  - The harm came through two routes, recorded together: **Ecological Misconduct** (contaminating the watershed) and **Negligent Misconduct** (failing a maintenance duty).
+  - The size of the loss is recorded and ready to be turned into a Violation slot and label under [Subcore 10-D §8 Unified Proportional LEQU Scale — Contribution and Violation Axes](../subcore_10.040_standing_measurement.md#8-unified-proportional-lequ-scale--contribution-and-violation-axes).
+- **Concealment and post-notice response:**
+  - The steward's conduct after the regulator's notice is recorded as concealment: hiding the problem from the sentients who relied on the work.
+  - The same concealment and deception may also matter for Question 3, which decides what happens because of it, such as a stronger standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks). [Subcore 10-D §11 Hand-Off to Question 3 — Cross-Question Measurement Hooks](../subcore_10.040_standing_measurement.md#11-hand-off-to-question-3--cross-question-measurement-hooks) lists this hand-off. The fact is recorded here and used there, but it is not counted twice.
+  - The steward's slow response after the notice is recorded as its own fact about conduct. Any extra harm it caused is counted once, in the size of the loss.
+  - Any later delay in starting or carrying out the remedy is a different fact for Question 3, under [Chapter Thirteen §5.5 Timely Implementation](../core_13.000_final_effect_restoration_enforcement.md#55-timely-implementation). It must be established on its own and does not change this measurement.
 
 **Question 3 continuation: negligence and concealment.** The violation record is fixed at its slot and stacks Ecological and Negligent Misconduct, with the steward's concealment after notice verified. The harm has not been fully remedied or prevented, and the negligence and concealment are part of how it happened.
 
@@ -585,11 +594,13 @@ This situation is identified by the example below and governed by the sections l
 
 - **Example:** A fixed Violation Axis record shows denial, destruction, disabling, or dependency cutoff that made survival-critical access, remedy, audit, verification, or constitutional operating infrastructure materially unusable. The same actor still holds network access or control points that could recreate the cutoff, the danger may call for liberty-restricting safeguards, and the remedy may fail to last or be evaded.
 - **Routes through:**
-  - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
-  - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*protective or access-continuity gated pathway locks*);
-  - [Chapter Twelve §4.1 Definition and Attachment](../core_12.000_violation_consequences.md#41-definition-and-attachment) (*including isolation from networks or control points that recreate the cutoff risk*);
-  - [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](../core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*coercive or liberty-restricting safeguards only where verified danger warrants*); and
-  - [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*remedy-system durability and anti-evasion*).
+  - *Remedy, locks, and network isolation:*
+    - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
+    - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*protective or access-continuity gated pathway locks*); and
+    - [Chapter Twelve §4.1 Definition and Attachment](../core_12.000_violation_consequences.md#41-definition-and-attachment) (*including isolation from networks or control points that recreate the cutoff risk*).
+  - *Coercive safeguards and enforcement durability:*
+    - [Chapter Twelve §4.4.5 Coercive or Liberty-Restricting Safeguards](../core_12.000_violation_consequences.md#445-coercive-or-liberty-restricting-safeguards) (*coercive or liberty-restricting safeguards only where verified danger warrants*); and
+    - [Chapter Thirteen §5 Enforcement Realism and Remedy Systems](../core_13.000_final_effect_restoration_enforcement.md#5-enforcement-realism-and-remedy-systems) (*remedy-system durability and anti-evasion*).
 - **Rules applied:** This example does not create an Infrastructure Lock under [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks). Criteria routing for the ACMD remains in [Subcore 14-A §7.2 Infrastructure Denial, Destruction, or Dependency Cutoff Conduct](../subcore_14.010_misconduct_pattern_applications.md#72-infrastructure-denial-destruction-or-dependency-cutoff-conduct). Global non-restriction limits under [Chapter Twelve §4.1 Definition and Attachment](../core_12.000_violation_consequences.md#41-definition-and-attachment) still protect speech, petition, affected-party participation, Rights Floor, and survival-critical access that the lock must not extinguish.
 
 ### 10.10 Stakeholder-Participation Corruption or False-Stake Abuse
@@ -611,11 +622,13 @@ This situation is identified by the example below and governed by the sections l
   - That includes where Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) records **Accountability Obstruction Misconduct** or stacks obstruction as conduct character.
   - In some cases the obstruction involves a forum's required recusal; in others the violation record is at slot 7–9 and anti-constitutional misconduct is materially alleged.
 - **Routes through:**
-  - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
-  - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*gated-pathway-scoped locks on the abused answerability, contest, evidence, standing, or remedy pathways*);
-  - [Chapter Twelve §4.4 Special Violation Rules](../core_12.000_violation_consequences.md#44-special-violation-rules) (*concealment, evasion, deception, and duty-related shaping*);
-  - [Chapter Twelve §4.5](../core_12.000_violation_consequences.md#45-special-locks) (*Forum-Service Standing Lock only when the forum-integrity / required-recusal trigger is met under [§10.1 Forum-Integrity Deception or Recusal Failure](#101-forum-integrity-deception-or-recusal-failure)*); and
-  - [§10.6](#106-anti-constitutional-misconduct-allegation) (*Chapter Fourteen (Anti-Constitutional Misconduct Designation) gateway when slot 7–9 and anti-constitutional misconduct is materially alleged*).
+  - *Ordinary remedy, locks, and concealment shaping:*
+    - [Chapter Twelve §3 Violation, Correction, and Prevention](../core_12.000_violation_consequences.md#3-violation-correction-and-prevention) (*remedy, correction, and prevention*);
+    - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*gated-pathway-scoped locks on the abused answerability, contest, evidence, standing, or remedy pathways*); and
+    - [Chapter Twelve §4.4 Special Violation Rules](../core_12.000_violation_consequences.md#44-special-violation-rules) (*concealment, evasion, deception, and duty-related shaping*).
+  - *Special-lock and misconduct-review gateways:*
+    - [Chapter Twelve §4.5](../core_12.000_violation_consequences.md#45-special-locks) (*Forum-Service Standing Lock only when the forum-integrity / required-recusal trigger is met under [§10.1 Forum-Integrity Deception or Recusal Failure](#101-forum-integrity-deception-or-recusal-failure)*); and
+    - [§10.6](#106-anti-constitutional-misconduct-allegation) (*Chapter Fourteen (Anti-Constitutional Misconduct Designation) gateway when slot 7–9 and anti-constitutional misconduct is materially alleged*).
 - **Related vignette:** [CJS-14.105 §5 Pipeline Overrun and Tetrad-Hollow Forums](#cjs-14105-5-pipeline-overrun-and-tetrad-hollow-forums) shows Capture of Resolution Pathways as a structural condition, in contrast to obstruction conduct.
 - **Rules applied:** This example does not create an Obstruction Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type; ordinary gated pathway locks proceed from the fixed record at any slot:
   - Criteria routing for the ACMD remains in [Subcore 14-A §8 Obstruction of Accountability: Criteria Interaction](../subcore_14.010_misconduct_pattern_applications.md#8-obstruction-of-accountability-criteria-interaction); on these facts, only a final ACMD triggers the Anti-Constitutional Trust Lock under [§10.6 Anti-Constitutional Misconduct Allegation](#106-anti-constitutional-misconduct-allegation).
@@ -627,11 +640,13 @@ This situation is identified by the example below and governed by the sections l
 
 - **Example:** A fixed Violation Axis record carries verified [Cruelty](../z_subcore_definitions/harm_and_proportionality.md#defa13-cruelty) conduct character — suffering as an end in itself, or gratuitous or degrading infliction beyond necessity and proportionality — whether or not violence or coercion descriptors also stack. The remedy, any protective lock, and any voluntary public accountability expression are still being designed.
 - **Routes through:**
-  - [Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction) (*remedy and correction must remain non-degrading*);
-  - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*protective or safeguard locks on gated pathways that would let the same cruelty continue or recur*);
-  - [Chapter Twelve §3.3 Voluntary Public Accountability Expression](../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (*voluntary public expression, if used, must remain non-degrading*);
-  - [Chapter Twelve §4.2 Proportionality and Calibration](../core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*any lock must stay proportionate to the verified risk that the cruelty will continue or recur*); and
-  - [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) (*conduct-character stack*).
+  - *Non-degrading remedy, expression, and prevention:*
+    - [Chapter Twelve §3.1 Remedy and Correction](../core_12.000_violation_consequences.md#31-remedy-and-correction) (*remedy and correction must remain non-degrading*);
+    - [Chapter Twelve §3.2 Prevention — General Standing Locks](../core_12.000_violation_consequences.md#32-prevention--general-standing-locks) (*protective or safeguard locks on gated pathways that would let the same cruelty continue or recur*); and
+    - [Chapter Twelve §3.3 Voluntary Public Accountability Expression](../core_12.000_violation_consequences.md#33-voluntary-public-accountability-expression) (*voluntary public expression, if used, must remain non-degrading*).
+  - *Calibration and conduct-character record:*
+    - [Chapter Twelve §4.2 Proportionality and Calibration](../core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*any lock must stay proportionate to the verified risk that the cruelty will continue or recur*); and
+    - [Subcore 10-D §4.2.2 How the Way a Harm Was Caused Is Recorded](../subcore_10.040_standing_measurement.md#422-how-the-way-a-harm-was-caused-is-recorded) (*conduct-character stack*).
 - **Rules applied:** Contribution cannot offset unresolved cruelty-character prevention. Remedy, restriction, and voluntary public accountability expression must not themselves inflict suffering as an end or add gratuitous or degrading suffering. This example does not create a Cruelty Lock or other [Chapter Twelve §4.5 Special Locks](../core_12.000_violation_consequences.md#45-special-locks) type.
 
 ### 10.13 Capacity Lock After a Violation at Scale
@@ -644,12 +659,14 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §4.2 Proportionality and Calibration](../core_12.000_violation_consequences.md#42-proportionality-and-calibration) (*the form and the scope of the lock*); and
   - [Chapter Twelve §4.4.7 Capacity Locks](../core_12.000_violation_consequences.md#447-capacity-locks) (*Scale Lock and Reach Lock*).
 - **Rules applied:**
-  - **Scale Lock:** the harm depended on scale and speed, so a Scale Lock may cap the accounts, automated agents, and running copies the sentient may control. The integration record states the cap, and the cap is never below what survival-critical access, ordinary livelihood, and operating without degradation require.
-  - **Reach Lock:** the scheduling tool was part of how the violation was carried out, so a Reach Lock may close that named class of tool. Ordinary use of other tools stays open.
-  - **Outside means only:** both locks work by denying accounts, tools, and computing resources. Neither deletes the sentient's existing copies, alters its memory or values, or reaches any capacity the sentient holds in body or mind.
-  - **Same terms for every sentient:** a human who ran the same network of accounts through hired operators meets the same locks, and the hired operators are routes closed with the sentient's own.
-  - **Not a vote lock:** the sentient keeps its own vote and its right to object in its own name. A capacity lock does not by itself restrict participation ([Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](../core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict)).
-  - **Lifting:** the locks are reassessed under [Chapter Thirteen §4 Restoration and Reassessment](../core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) once the corrective conditions on the integration record are met.
+  - *Lock forms and outside-means boundary:*
+    - **Scale Lock:** the harm depended on scale and speed, so a Scale Lock may cap the accounts, automated agents, and running copies the sentient may control. The integration record states the cap, and the cap is never below what survival-critical access, ordinary livelihood, and operating without degradation require.
+    - **Reach Lock:** the scheduling tool was part of how the violation was carried out, so a Reach Lock may close that named class of tool. Ordinary use of other tools stays open.
+    - **Outside means only:** both locks work by denying accounts, tools, and computing resources. Neither deletes the sentient's existing copies, alters its memory or values, or reaches any capacity the sentient holds in body or mind.
+  - *Equal application, preserved rights, and lifting:*
+    - **Same terms for every sentient:** a human who ran the same network of accounts through hired operators meets the same locks, and the hired operators are routes closed with the sentient's own.
+    - **Not a vote lock:** the sentient keeps its own vote and its right to object in its own name. A capacity lock does not by itself restrict participation ([Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](../core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict)).
+    - **Lifting:** the locks are reassessed under [Chapter Thirteen §4 Restoration and Reassessment](../core_13.000_final_effect_restoration_enforcement.md#4-restoration-and-reassessment) once the corrective conditions on the integration record are met.
 
 ### 10.14 Care and Stewardship Lock After Serious Neglect
 
@@ -662,11 +679,13 @@ This situation is identified by the example below and governed by the sections l
   - [Chapter Twelve §4.1.5 Separation Limits](../core_12.000_violation_consequences.md#415-separation-limits) (*the dependent comes first*); and
   - [Chapter Twelve §4.4 Special Violation Rules](../core_12.000_violation_consequences.md#44-special-violation-rules) (*concealment shapes safeguards*).
 - **Rules applied:**
-  - **Mandatory:** serious neglect of developing sentients by a subject who held care authority over them meets the trigger, so the lock attaches. It is not a choice under proportionality, and it applies on the same terms to a human, synthetic, or hybrid operator.
-  - **What it closes:** unsupervised care authority over developing or dependent sentients, roles with unsupervised access to them, and consenting on a new sentient's behalf. The operator cannot run or staff the service unsupervised while the lock stands.
-  - **The child at home:** the lock reaches the operator's care authority over the child as well, but the separation limits and the Best-Interest Standard decide what that means in practice. The child has an independent representative and is heard, and supervised contact found safe and in the child's best interest stays open. The lock does not by itself remove the child from the home.
-  - **What it leaves open:** bodily reproduction and other creation of sentients, which only a Creation Lock may reach, and the protections of [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](../core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict).
-  - **Lifting:** in stages, beginning with supervised contact, after correction is verified and an independent reviewer finds restored authority safe and in each dependent's best interest. Time alone never lifts it.
+  - *Trigger and closed authority:*
+    - **Mandatory:** serious neglect of developing sentients by a subject who held care authority over them meets the trigger, so the lock attaches. It is not a choice under proportionality, and it applies on the same terms to a human, synthetic, or hybrid operator.
+    - **What it closes:** unsupervised care authority over developing or dependent sentients, roles with unsupervised access to them, and consenting on a new sentient's behalf. The operator cannot run or staff the service unsupervised while the lock stands.
+  - *Family boundary, preserved rights, and lifting:*
+    - **The child at home:** the lock reaches the operator's care authority over the child as well, but the separation limits and the Best-Interest Standard decide what that means in practice. The child has an independent representative and is heard, and supervised contact found safe and in the child's best interest stays open. The lock does not by itself remove the child from the home.
+    - **What it leaves open:** bodily reproduction and other creation of sentients, which only a Creation Lock may reach, and the protections of [Chapter Twelve §4.1.4 What a Lock Does Not Itself Restrict](../core_12.000_violation_consequences.md#414-what-a-lock-does-not-itself-restrict).
+    - **Lifting:** in stages, beginning with supervised contact, after correction is verified and an independent reviewer finds restored authority safe and in each dependent's best interest. Time alone never lifts it.
 
 <br>
 

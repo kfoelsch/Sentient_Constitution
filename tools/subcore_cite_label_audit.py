@@ -55,7 +55,7 @@ from corpus_paths import binding_corpus_scope  # noqa: E402
 
 BASELINE_NAME = "subcore_cite_title"
 LINK_RE = re.compile(r"\[((?:[^\[\]]|\[[^\]]*\])*)\]\(([^)\s]+)\)")
-TARGET_RE = re.compile(r"(?:^|/)(subcore_(\d\d)\.\d+_[a-z0-9_]+\.md)(?:#|$)")
+TARGET_RE = re.compile(r"(?:^|/)(subcore_(\d\d)\.(?:\d+|[a-z]+)_[a-z0-9_]+\.md)(?:#|$)")
 SKIP_LINE_RE = re.compile(r"^\s*(\*\*(Previous|Next) file:\*\*|#{1,6} )")
 GLOSS_AFTER_RE = re.compile(r"^[\s*_]*\(\*[A-Z0-9][^*]*?\*\)")
 
@@ -69,7 +69,9 @@ def display_labels(root: Path) -> dict[str, str]:
             continue
         dest = row.get("destination_file", "")
         disp = row.get("display_id", "")
-        if dest and disp.startswith("S"):
+        if dest and row.get("office_title"):
+            out[Path(dest).name] = row["office_title"]
+        elif dest and disp.startswith("S"):
             out[Path(dest).name] = "Subcore " + disp[1:]
     return out
 
@@ -80,6 +82,8 @@ def _plain(text: str) -> str:
 
 def _is_named_subcore_cite(line: str, match: re.Match[str], label: str) -> bool:
     """Return True if a Subcore N-X link carries a title (aligned with SECTION-CITE-NAME-01)."""
+    if not label.startswith("Subcore "):
+        return True
     text_plain = _plain(match.group(1))
     # Only check bare file-level links whose text is exactly "Subcore N-X".
     if text_plain != label:

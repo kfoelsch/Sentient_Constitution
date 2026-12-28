@@ -275,7 +275,7 @@ As a general floor (not a system-class eligibility test), participants must be a
 - Upstream: [Subcore 8-A System Classification](subcore_08.010_system_classification.md#subcore-8-a-system-classification).
 - Read with:
   - [Subcore 2-A Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#5-what-each-class-requires);
-  - [Subcore 7-G §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.070_public_audit_office.md#42-automatic-audit-information); and
+  - [Public Audit Office §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.oversight_audit.md#42-automatic-audit-information); and
   - [System Alignment Certification](z_subcore_definitions/system_certification.md#defc-s81-system-alignment-certification).
 
 </details>
@@ -297,7 +297,7 @@ Each kind of auditing does work the others cannot:
 - **Active auditing** asks what the numbers miss: whether the system's governance, intervention, and recovery plans hold up in practice, and whether the passive tools themselves work.
 - **Internal auditing** finds problems early, and external auditors may see all of its findings. It never takes the place of an audit that must be independent.
 
-**To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Subcore 7-G §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.070_public_audit_office.md#42-automatic-audit-information).
+**To the Public Audit Office:** monitoring results and audit findings, internal and external, flow automatically to that office, under [Public Audit Office §4.2 Automatic Audit Information](z_subcore_offices/subcore_07.oversight_audit.md#42-automatic-audit-information).
 
 <a id="71-monitoring"></a>
 #### 7.1 Monitoring

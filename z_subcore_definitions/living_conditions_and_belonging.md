@@ -48,12 +48,14 @@ This file is the constitutional owner of definitions on **living conditions and 
 - **What it is**
   - **In scope:**
     - **Covers:** The Rights-Floor concept limiting market-structured commodification of essential shelter and operating environments where commodification pressure at scale materially implicates the [Article III-A](../core_04.000_rights_part_a.md#article-iii-a-survival) (*Survival*) survival-floor. It applies under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion). Covered environments include:
-      - physical dwellings;
-      - healthy food;
-      - clean water and air;
-      - substrate hosting;
-      - compute tenancy; and
-      - comparable substrate-agnostic arrangements.
+      - *Physical survival environments:*
+        - physical dwellings;
+        - healthy food; and
+        - clean water and air.
+      - *Synthetic and substrate environments:*
+        - substrate hosting;
+        - compute tenancy; and
+        - comparable substrate-agnostic arrangements.
     - **Rule:** Apply the Rights-Floor limit where market-structured commodification materially implicates survival-floor access.
     - **Not a defense:** Voluntary exchange above the survival floor does not by itself meet the essential-environment access criteria.
   - **Out of scope:** ordinary voluntary-exchange mechanics operating above the survival-floor and outside essential-environment-access scope.
@@ -137,16 +139,16 @@ This file is the constitutional owner of definitions on **living conditions and 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor concept covering community-level continuity for communities with durable historical connection to particular territory, ecosystem, or comparable substrate-context, where that connection is materially implicated in community continuity. Covered continuity domains are:
-      - language;
-      - cultural practice;
-      - governance practice; and
-      - knowledge transmission, including community-custodial traditional, ecological, and technical knowledge.
-
-      The floor is:
-      - community-anchored — distinct from but complementary to the individual-level protections of [Article VI-C](../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and [Language, Culture, and Heritage](living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage);
-      - substrate-agnostic under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); and
-      - capability-functional — triggered by material implication of community continuity, not by a category label.
+    - **Covers:** The Rights-Floor concept covering community-level continuity for communities with durable historical connection to particular territory, ecosystem, or comparable substrate-context, where that connection is materially implicated in community continuity:
+      - *Covered continuity domains:*
+        - language;
+        - cultural practice;
+        - governance practice; and
+        - knowledge transmission, including community-custodial traditional, ecological, and technical knowledge.
+      - *Floor character:*
+        - community-anchored — distinct from but complementary to the individual-level protections of [Article VI-C](../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination) (*Nondiscrimination*) and [Language, Culture, and Heritage](living_conditions_and_belonging.md#defc-s12-language-culture-and-heritage);
+        - substrate-agnostic under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); and
+        - capability-functional — triggered by material implication of community continuity, not by a category label.
 
       Route territorial-continuity interactions to **Article I-A** (*Environmental Preconditions and Ecological Integrity*) (ecosystem / precondition integrity) and to [Chapter Twenty-Three Incorporation](../core_23.000_incorporation.md) (adopter-jurisdiction discipline). This entry does not adjudicate historical territorial claims or create a restitution mandate.
     - **Rule:** Protect community continuity where a durable historical connection to territory, ecosystem, or comparable substrate-context is materially implicated.
@@ -159,21 +161,20 @@ This file is the constitutional owner of definitions on **living conditions and 
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Test whether the decision or framing materially implicates community-level continuity of language, cultural practice, governance practice, or knowledge transmission under capability-functional criteria. Reject category-label framings as a substitute, in both directions:
-    - inclusive — "not indigenous, so out of scope"; and
-    - exclusive — "indigenous, so protected without showing material implication".
-
-    Then apply:
-    - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) to policies that produce unequal effects on community continuity; and
-    - [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) under **Article VI-C** (*Nondiscrimination*) to any displacement, narrowing, or burden on the community-continuity floor.
-
-    Routing and read-with:
-    - Route territorial-continuity questions:
-      - to **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
-      - where adopter-jurisdiction determinations of historical territorial claims are at stake, also to [Chapter Twenty-Three](../core_23.000_incorporation.md) §2 (*Custody, Editions, and Operative Effect*), §3 (*Safeguards*), and §4 (*Adoption Framing and Scope of Authority*), without this entry making the adjudication.
-    - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty (*Non-Regression*) non-regression](../core_20.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
-    - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) applies where community-continuity transmission across generations is materially implicated.
-    - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
+    **Primary assessment:** Test whether the decision or framing materially implicates community-level continuity of language, cultural practice, governance practice, or knowledge transmission under capability-functional criteria:
+    - *Reject category-label framings as a substitute, in both directions:*
+      - inclusive — "not indigenous, so out of scope"; and
+      - exclusive — "indigenous, so protected without showing material implication".
+    - *Apply unequal-impact and limitations tests:*
+      - [Protected Characteristic Proxying and Unequal Impact](community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact) to policies that produce unequal effects on community continuity; and
+      - [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) under **Article VI-C** (*Nondiscrimination*) to any displacement, narrowing, or burden on the community-continuity floor.
+    - *Routing and read-with:*
+      - Route territorial-continuity questions:
+        - to **Article I-A** (*Environmental Preconditions and Ecological Integrity*); and
+        - where adopter-jurisdiction determinations of historical territorial claims are at stake, also to [Chapter Twenty-Three](../core_23.000_incorporation.md) §2 (*Custody, Editions, and Operative Effect*), §3 (*Safeguards*), and §4 (*Adoption Framing and Scope of Authority*), without this entry making the adjudication.
+      - If an adopter already recognizes indigenous or comparable community-continuity rights, apply [Chapter Twenty (*Non-Regression*) non-regression](../core_20.000_non_regression.md). This entry does not create that recognition; non-regression only prevents the adopter from rolling it back.
+      - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility) applies where community-continuity transmission across generations is materially implicated.
+      - [Natural Systems Standing](sentience_and_personhood.md#defp-i8-natural-systems-standing) applies where the community-to-ecosystem relationship is materially implicated.
 <a id="indigenous-continuity-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** either condition applies
@@ -221,19 +222,14 @@ This file is the constitutional owner of definitions on **living conditions and 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor concept recognizing cultural-identity characteristics as protected-characteristic specializations under the Chapter Four (*Foundational Rights*) nondiscrimination discipline, covering:
-      - language;
-      - cultural affiliation;
-      - heritage;
-      - traditions; and
-      - comparable cultural-identity characteristics.
-
-      Protection extends to:
-      - language use, including minority and heritage languages;
-      - cultural practice and observance;
-      - heritage transmission across generations;
-      - participation in the shared systems that sustain cultural and heritage continuity; and
-      - communication modalities that function as language-equivalents under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+    - **Covers:** The Rights-Floor concept recognizing cultural-identity characteristics as protected-characteristic specializations under the Chapter Four (*Foundational Rights*) nondiscrimination discipline, covering language, cultural affiliation, heritage, traditions, and comparable cultural-identity characteristics. Protection extends to:
+      - *Language, practice, and transmission:*
+        - language use, including minority and heritage languages;
+        - cultural practice and observance; and
+        - heritage transmission across generations.
+      - *Shared systems and equivalent modalities:*
+        - participation in the shared systems that sustain cultural and heritage continuity; and
+        - communication modalities that function as language-equivalents under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
     - **Rule:** Apply the Chapter Four (*Foundational Rights*) nondiscrimination discipline to the cultural-identity characteristics listed here.
     - **Not a defense:** A general preference without a protected-characteristic stake does not establish this floor.
   - **Out of scope:**
@@ -244,12 +240,14 @@ This file is the constitutional owner of definitions on **living conditions and 
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Look past the label to what the rule actually does, including protected-characteristic proxying — for example, language restrictions dressed up as operational, interoperability, or platform-consolidation rules that still deny language use or cultural practice. Calling the goal "homogenization" does not by itself meet the [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) tests **Article VI-C** (*Nondiscrimination*) requires, including when that framing rests on:
-    - efficiency;
-    - info-sphere integrity;
-    - interoperability;
-    - platform consolidation;
-    - accessibility cost; or
-    - translation burden.
+    - *System and platform framings:*
+      - efficiency;
+      - info-sphere integrity;
+      - interoperability; or
+      - platform consolidation.
+    - *Cost and translation framings:*
+      - accessibility cost; or
+      - translation burden.
   - **Secondary measure:** other measures that can show cultural and heritage continuity is failing even when individual-level protection looks satisfied:
     - [Intergenerational Responsibility](ecology_and_sustainability.md#defc-s45-intergenerational-responsibility); and
     - [Indigenous Continuity](living_conditions_and_belonging.md#defc-s11-indigenous-continuity).
@@ -317,12 +315,14 @@ This file is the constitutional owner of definitions on **living conditions and 
 - **What it is**
   - **In scope:**
     - **Covers:** The affirmative access floor for bodily-maintenance and healthcare services necessary to preserve life, function, and dignity, applied under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) across materially relevant physical bodies and substrates. The floor covers:
-      - preventive care;
-      - acute care;
-      - chronic care;
-      - maintenance care;
-      - mental-health care; and
-      - processing and substrate maintenance for synthetic sentients.
+      - *Physical and ongoing care:*
+        - preventive care;
+        - acute care;
+        - chronic care; and
+        - maintenance care.
+      - *Mental-health and synthetic care:*
+        - mental-health care; and
+        - processing and substrate maintenance for synthetic sentients.
 
       The floor is structurally parallel to the food, water, and shelter access floors of **Article III-A** (*Survival*).
     - **Rule:** Provide the affirmative access floor for services necessary to preserve life, function, and dignity without substrate exclusion.
@@ -338,15 +338,17 @@ This file is the constitutional owner of definitions on **living conditions and 
     - re-routing to non-equivalent services; and
     - administrative opacity that leaves the basis of a denial unrecoverable.
   - **Secondary measure:** co-measures that can defeat access even when formal eligibility exists:
-    - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness);
-    - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics);
-    - [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing); and
-    - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
+    - *Co-measures:*
+      - [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness);
+      - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics);
+      - [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing); and
+      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
 
     **Secondary assessment:** When evaluating the primary trace, apply:
-    - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) to gating mechanisms whose effect falls along protected-characteristic lines;
-    - **Article VII-A** (*Self-Ownership of Body*) non-intrusion where access is conditioned on terms the sentient may refuse; and
-    - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*) where mental-health care access and involuntary intervention are both materially in issue.
+    - *Assessment application:*
+      - [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) and [Substantive Fairness](community_and_fairness.md#defp-s35-substantive-fairness) to gating mechanisms whose effect falls along protected-characteristic lines;
+      - **Article VII-A** (*Self-Ownership of Body*) non-intrusion where access is conditioned on terms the sentient may refuse; and
+      - **Article VII-C** (*Health Crisis and Involuntary-Intervention Floor*) where mental-health care access and involuntary intervention are both materially in issue.
 
     Substrate-agnostic: substrate maintenance for synthetic sentients cannot be excluded on taxonomy grounds.
 <a id="bodily-maintenance-access-constitutional-c"></a>
@@ -390,16 +392,16 @@ This file is the constitutional owner of definitions on **living conditions and 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The Rights-Floor concept covering procedural and substantive stability of essential shelter and operating-environment relationships. Covered arrangements include:
-      - physical dwelling;
-      - substrate hosting;
-      - compute tenancy; and
-      - comparable substrate-agnostic arrangements for synthetic and hybrid sentients.
-
-      Eviction, displacement, or termination of a covered relationship must:
-      - be based on a concrete, case-specific reason about that sentient under [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness);
-      - reach the sentient with meaningful notice and contest opportunity; and
-      - satisfy [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+    - **Covers:** The Rights-Floor concept covering procedural and substantive stability of essential shelter and operating-environment relationships:
+      - *Covered arrangements:*
+        - physical dwelling;
+        - substrate hosting;
+        - compute tenancy; and
+        - comparable substrate-agnostic arrangements for synthetic and hybrid sentients.
+      - *Procedural and substantive eviction safeguards:* Eviction, displacement, or termination of a covered relationship must:
+        - be based on a concrete, case-specific reason about that sentient under [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness);
+        - reach the sentient with meaningful notice and contest opportunity; and
+        - satisfy [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
 
       Occupancy Continuity also encompasses environments that are safe, clean, and pleasant to the senses — free from hazards, contamination, and conditions that materially degrade sensory experience or bodily integrity.
     - **Rule:** Protect procedural and substantive stability of essential shelter and operating-environment relationships.
@@ -557,28 +559,27 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     - technical portability issues handled under systemic lock-in rules.
 <a id="movement-and-relocation-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether movement is real in effect — not denied by:
-    - paperwork;
-    - delay-to-exhaust; or
-    - credentialing that functions as exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether movement is real in effect — not denied by paperwork, delay-to-exhaust, or credentialing that functions as exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
 
     **Primary assessment:** Reach substantive effect — detecting denial through bureaucratic, administrative, or allocation-gating mechanisms functioning as denial-by-proxy, delay regimes designed to exhaust claimants, and credentialing regimes functioning as exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
-    - Apply:
-      - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
-      - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
-      - narrow tailoring; and
-      - least-restrictive-effective approach.
-    - Apply [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) to any distinction.
-    - Do not exclude sentients by group label or demographic category instead of judging each sentient under [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
-    - If someone is refused entry for:
-      - anti-constitutional conduct;
-      - constitutional hostility; or
-      - documented contempt or repudiation of the constitutional community,
-      check that the reason is:
-        - backed by evidence;
-        - still true now; and
-        - actually one of those refusal reasons — not a made-up label.
-    - Particular-adopter refusal still satisfies [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) when recognition remains real under cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting); the refusal itself must still meet [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
+    - *Limitations, nondiscrimination, and individualized review:*
+      - Apply:
+        - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+        - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
+        - narrow tailoring; and
+        - least-restrictive-effective approach.
+      - Apply [Protected Characteristics](community_and_fairness.md#defp-s33-protected-characteristics) to any distinction.
+      - Do not exclude sentients by group label or demographic category instead of judging each sentient under [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
+    - *Refusal verification and recognition continuity:*
+      - If someone is refused entry for:
+        - anti-constitutional conduct;
+        - constitutional hostility; or
+        - documented contempt or repudiation of the constitutional community,
+        check that the reason is:
+          - backed by evidence;
+          - still true now; and
+          - actually one of those refusal reasons — not a made-up label.
+      - Particular-adopter refusal still satisfies [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) when recognition remains real under cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting); the refusal itself must still meet [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness).
 <a id="movement-and-relocation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** denial or material degradation of movement where the substantive effect defeats the floor, regardless of formal framing.
@@ -761,26 +762,25 @@ How regimes recognize each other across borders — the forms, handoffs, and pro
     Climate making a place unlivable, without a showing that the origin regime is materially non-compliant, is not this definition's refuge predicate. Whether an adopter treats that displacement as a reason to grant refuge is owned at [Article XXV-B](../core_04.040_rights_part_e.md#xxiii-b-climate-unlivability-refuge-adopter-decided) (*Climate-unlivability refuge (adopter-decided)*) and does not expand or shrink this definition.
 <a id="refuge-from-non-compliance-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether refuge tracks:
-    - real non-compliance; and
-    - fair receiving-regime process —
-    not the origin regime's self-description or capacity used as pretext.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether refuge tracks real non-compliance and fair receiving-regime process — not the origin regime's self-description or capacity used as pretext.
 
     **Primary assessment:** Identify non-compliance in the originating regime by substantive effect — detecting denial-by-proxy, durable Rights-Floor degradation, and structurally coercive environments, not by the originating regime's formal self-description.
-    - Evaluate the receiving regime's duty under:
-      - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
-      - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
-      - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); and
-      - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
-    - Receiving-regime capacity constraints are subject to [Feasibility](harm_and_proportionality.md#defa-i3-feasibility) but may not be used as pretext for:
-      - exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
-      - blanket refusals that never look at the individual sentient's case.
-    - Apply cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting) to instrumentally coerced or weaponized mass outflows and particular-adopter refusal.
-    - Assess whether granting refuge would materially undermine the receiving regime's constitutional integrity where the claimant carries documented:
-      - anti-constitutional conduct;
-      - constitutional hostility; or
-      - contempt or repudiation of the constitutional community.
-    - Refusal for those documented reasons remains subject to [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) and does not violate [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) when origin-primary or shared / federation backup recognition remains real.
+    - *Receiving-regime duty, capacity, and outflow rules:*
+      - Evaluate the receiving regime's duty under:
+        - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+        - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality);
+        - [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness); and
+        - [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).
+      - Receiving-regime capacity constraints are subject to [Feasibility](harm_and_proportionality.md#defa-i3-feasibility) but may not be used as pretext for:
+        - exclusion contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion); or
+        - blanket refusals that never look at the individual sentient's case.
+      - Apply cluster [recognition vs hosting](#movement-refuge-recognition-vs-hosting) to instrumentally coerced or weaponized mass outflows and particular-adopter refusal.
+    - *Constitutional-integrity refusal and procedural safeguards:*
+      - Assess whether granting refuge would materially undermine the receiving regime's constitutional integrity where the claimant carries documented:
+        - anti-constitutional conduct;
+        - constitutional hostility; or
+        - contempt or repudiation of the constitutional community.
+      - Refusal for those documented reasons remains subject to [Procedural Fairness](community_and_fairness.md#defp-s31-procedural-fairness) and does not violate [Non-Statelessness](living_conditions_and_belonging.md#defp-s52-non-statelessness) when origin-primary or shared / federation backup recognition remains real.
 <a id="refuge-from-non-compliance-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** refusal of refuge contrary to [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion).

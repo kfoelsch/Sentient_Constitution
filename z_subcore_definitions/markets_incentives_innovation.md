@@ -64,16 +64,18 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - **What it is**
   - **In scope:**
     - **Covers:** The adopter-set early-warning trigger for high scrutiny, intervention, or structural remedy before consolidation produces the impairments in [Chapter Two §11.3.1 Consolidation Risk (Pre-Lock-In Impairment)](../core_02.010_values_principles_continuity_aim.md#1131-consolidation-risk-pre-lock-in-impairment).
-      - **Duty to set and act:** Adopters must define domain-specific consolidation ceilings, following evidence about how the domain actually works, with distinct horizontal and vertical triggers where material. They must activate high scrutiny, intervention, or structural remedy when a ceiling is crossed or credibly approached.
-      - **What a ceiling must account for:** dependency density, switching costs, lock-in, practical substitutes, and, where materially relevant, ecological burden concentration or control over environmental preconditions.
-      - **Presumption on crossing:** Crossing an adopted ceiling creates a rebuttable presumption of non-compliance and triggers high scrutiny.
-      - **Rebuttal:** The presumption may be rebutted only with clear, reviewable evidence that:
-        - the consolidation is necessary, proportionate, and consistent with the evidence duties of [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md), and any scale benefit traces to constitutional outcomes;
-        - the consolidation does not materially degrade contestability, Rights-Floor protections, labor mobility, fair bargaining, ecological integrity, interoperability, exit, or constitutional accountability; and
-        - where feasible, the rebuttal includes time bounds, periodic revalidation, and analysis of less-consolidating alternatives.
-      - **Remedies:** Remedies for crossing a ceiling must be proportionate and may include merger limits, acquisition standstill, and structural separation, drawn from **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog**.
-      - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify the Chapter Two §11 (*Market Structure*) requirements, the [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), or the Chapter Two §11.2 (*Pro-Competition and Anti-Domination*) discipline.
-      - **Working terms:** the horizontal and vertical trigger lists are in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
+      - *Setting ceilings and crossing presumptions:*
+        - **Duty to set and act:** Adopters must define domain-specific consolidation ceilings, following evidence about how the domain actually works, with distinct horizontal and vertical triggers where material. They must activate high scrutiny, intervention, or structural remedy when a ceiling is crossed or credibly approached.
+        - **What a ceiling must account for:** dependency density, switching costs, lock-in, practical substitutes, and, where materially relevant, ecological burden concentration or control over environmental preconditions.
+        - **Presumption on crossing:** Crossing an adopted ceiling creates a rebuttable presumption of non-compliance and triggers high scrutiny.
+        - **Rebuttal:** The presumption may be rebutted only with clear, reviewable evidence that:
+          - the consolidation is necessary, proportionate, and consistent with the evidence duties of [Subcore 3-C — Burden of Proof, Traceability, and Verification](../subcore_03.030_burden_traceability_verification.md), and any scale benefit traces to constitutional outcomes;
+          - the consolidation does not materially degrade contestability, Rights-Floor protections, labor mobility, fair bargaining, ecological integrity, interoperability, exit, or constitutional accountability; and
+          - where feasible, the rebuttal includes time bounds, periodic revalidation, and analysis of less-consolidating alternatives.
+      - *Remedies, anti-nullification, and working terms:*
+        - **Remedies:** Remedies for crossing a ceiling must be proportionate and may include merger limits, acquisition standstill, and structural separation, drawn from **CJS-3.125 §11.2 — Anti-domination conduct and remediation catalog**.
+        - **Anti-nullification:** Ceilings may vary by domain and jurisdiction, but may not be set so high, measured so narrowly, or enforced so weakly that they nullify the Chapter Two §11 (*Market Structure*) requirements, the [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold), or the Chapter Two §11.2 (*Pro-Competition and Anti-Domination*) discipline.
+        - **Working terms:** the horizontal and vertical trigger lists are in **CJS-3.125 §11.3 — Consolidation ceiling-setting discipline (adopter-tunable)**.
     - **Rule:** Use the adopter-set early-warning trigger before consolidation produces the listed impairments.
     - **Not a defense:** Lawful scale below the adopted ceiling does not establish the trigger.
   - **Out of scope:** lawful scale, integration, or a temporary innovation lead below an adopted ceiling, and the market concentration threshold itself, which [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) covers.
@@ -128,23 +130,26 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - **What it is**
   - **In scope:**
     - **Covers:** The operational trigger for when material concentration in a covered domain requires high scrutiny, intervention, or structural remedy.
-      - **Covered domains:** jurisdictional authority, capability, markets, platforms, infrastructure, labor, suppliers, data, compute, credentialing, access to capital, control of resources, and the information sphere.
-      - **Adopter tuning:** Adopters may tune the threshold to context.
-      - **Principle-layer owner:** [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
-      - **Controlling principles:** The threshold remains subject to:
-        - [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (non-concentration rule) and [Chapter Two §11.2 Pro-Competition and Anti-Domination](../core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (pro-competition and anti-domination discipline);
-        - [Chapter Two §11.3 Consolidation Ceiling](../core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (consolidation-ceiling trigger).
-      - **Duty to set and act:** Adopters must define concentration indicators and thresholds, and must activate mitigation when a threshold is crossed or credibly approached.
-      - **Requirement preservation:** No adopter-set threshold may sit above the point at which material concentration would predictably degrade wellbeing, agency, dignity, or ecological integrity for other sentients. A threshold above that point is non-compliant whatever the justification, including efficiency, competitiveness, productive capacity, scale economies, or emergency.
-      - **Substance over form:** Thresholds judge substantive concentration, not the number of legal entities. Federated structures, shell entities, interlocking directorates, cross-platform integration, information-sphere control, capture of high-autonomy stewardship under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), and comparable indirection count where they produce concentrated material effect. Aggregating through federated structures to evade a threshold is non-compliant.
-      - **High scrutiny:** When concentration materially touches one of these Articles, that Article's tougher standards apply even when the ordinary threshold has not been crossed:
-        - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*);
-        - **Article XVII-A** (*Reliability and Trustworthiness Baseline*); or
-        - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
-      - **Working terms:** the indicators and how review applies them are in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
-      - **Rights-layer pointer:** [Article V](../core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*).
-      - **Anti-nullification:** Adopter-tunable does not mean adopter-optional. Adopter-tunable thresholds and ceilings cannot nullify the Chapter Two §11 (*Market Structure*) requirements against concentration that predictably degrades wellbeing, agency, dignity, or ecological integrity. Under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation), the failures listed under *What must hold* are nullifications.
-      - **Application:** This definition applies across substrates and jurisdictions.
+      - *Scope, tuning, and controlling principles:*
+        - **Covered domains:** jurisdictional authority, capability, markets, platforms, infrastructure, labor, suppliers, data, compute, credentialing, access to capital, control of resources, and the information sphere.
+        - **Adopter tuning:** Adopters may tune the threshold to context.
+        - **Principle-layer owner:** [Chapter Two §11.1 Market Concentration Threshold Mechanism (Adopter-Tunable)](../core_02.010_values_principles_continuity_aim.md#111-market-concentration-threshold-mechanism-adopter-tunable).
+        - **Controlling principles:** The threshold remains subject to:
+          - [Chapter Two §11 Market Structure](../core_02.010_values_principles_continuity_aim.md#11-market-structure) (non-concentration rule) and [Chapter Two §11.2 Pro-Competition and Anti-Domination](../core_02.010_values_principles_continuity_aim.md#112-pro-competition-and-anti-domination) (pro-competition and anti-domination discipline);
+          - [Chapter Two §11.3 Consolidation Ceiling](../core_02.010_values_principles_continuity_aim.md#113-consolidation-ceiling) (consolidation-ceiling trigger).
+      - *Duties, requirement preservation, and substance over form:*
+        - **Duty to set and act:** Adopters must define concentration indicators and thresholds, and must activate mitigation when a threshold is crossed or credibly approached.
+        - **Requirement preservation:** No adopter-set threshold may sit above the point at which material concentration would predictably degrade wellbeing, agency, dignity, or ecological integrity for other sentients. A threshold above that point is non-compliant whatever the justification, including efficiency, competitiveness, productive capacity, scale economies, or emergency.
+        - **Substance over form:** Thresholds judge substantive concentration, not the number of legal entities. Federated structures, shell entities, interlocking directorates, cross-platform integration, information-sphere control, capture of high-autonomy stewardship under **Article XVII-E** (*High-Autonomy Systems and Tool-Mediated Process Integrity*), and comparable indirection count where they produce concentrated material effect. Aggregating through federated structures to evade a threshold is non-compliant.
+        - **High scrutiny:** When concentration materially touches one of these Articles, that Article's tougher standards apply even when the ordinary threshold has not been crossed:
+          - **Article I-D** (*Existential Risk and Ecological Recovery Capacity*);
+          - **Article XVII-A** (*Reliability and Trustworthiness Baseline*); or
+          - **Article XXVII-A** (*Security, Intelligence, and Covert-Power Limits*).
+      - *Working terms, rights pointer, anti-nullification, and application:*
+        - **Working terms:** the indicators and how review applies them are in **CJS-3.125 §11.1 — Market concentration threshold-setting discipline (adopter-tunable)**.
+        - **Rights-layer pointer:** [Article V](../core_04.000_rights_part_a.md#article-v-resource-allocation-dependencies-and-ecosystem-funding) (*Resource Allocation, Dependencies, and Ecosystem Funding*).
+        - **Anti-nullification:** Adopter-tunable does not mean adopter-optional. Adopter-tunable thresholds and ceilings cannot nullify the Chapter Two §11 (*Market Structure*) requirements against concentration that predictably degrades wellbeing, agency, dignity, or ecological integrity. Under [Chapter Two §12.2.4 Proxy-Divergence Invalidation](../core_02.020_interaction_interpretation.md#1224-proxy-divergence-invalidation), the failures listed under *What must hold* are nullifications.
+        - **Application:** This definition applies across substrates and jurisdictions.
     - **Rule:** Apply high scrutiny, intervention, or structural remedy when the operational trigger is met in a covered domain.
     - **Not a defense:** Firm size or a temporary innovation lead alone does not establish the trigger.
   - **Out of scope:** ordinary firm size, temporary innovation lead, or lawful scale below the operational trigger for high scrutiny.
@@ -153,26 +158,30 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
 
     **Primary assessment:** Measure real concentration, consolidation, and lasting domination risk, not just the formal number of entities. Include indirect arrangements that produce concentrated power:
-    - **Entity indirection:** federated structures and shell entities.
-    - **Control and governance:** interlocking directorates and common control.
-    - **Consolidation:** repeated acquisitions and cross-platform integration.
-    - **Infrastructure and dependency:** control of essential infrastructure, labor markets dominated by one or a few employers, and control through supplier dependency.
-    - **Gatekeeping:** capture of data or interfaces, compute chokepoints, capital-access gatekeeping, and information-sphere control.
+    - *Entity structure and consolidation:*
+      - **Entity indirection:** federated structures and shell entities.
+      - **Control and governance:** interlocking directorates and common control.
+      - **Consolidation:** repeated acquisitions and cross-platform integration.
+    - *Infrastructure, labor, and gatekeeping:*
+      - **Infrastructure and dependency:** control of essential infrastructure, labor markets dominated by one or a few employers, and control through supplier dependency.
+      - **Gatekeeping:** capture of data or interfaces, compute chokepoints, capital-access gatekeeping, and information-sphere control.
   - **Secondary measure:** Use these co-measures:
-    - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure);
-    - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence);
-    - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
-    - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity).
+    - *Co-measures:*
+      - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure);
+      - [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence);
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability); and
+      - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity).
 
     These co-measures can defeat threshold discipline even when nominal tests appear satisfied.
 
     **Secondary assessment:**
-    - **Understated concentration:** Apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) when a regime uses measures that foreseeably understate concentration.
-    - **Stress conditions:** Consider [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
-    - **Heightened standards:** Apply the relevant article's higher standards regardless of the ordinary threshold when concentration materially implicates:
-      - [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
-      - [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*); or
-      - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
+    - *Assessment application:*
+      - **Understated concentration:** Apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) when a regime uses measures that foreseeably understate concentration.
+      - **Stress conditions:** Consider [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+      - **Heightened standards:** Apply the relevant article's higher standards regardless of the ordinary threshold when concentration materially implicates:
+        - [Article I-D](../core_04.000_rights_part_a.md#article-i-d-existential-risk-and-ecological-recovery-capacity) (*Existential Risk and Ecological Recovery Capacity*);
+        - [Article XVII-A](../core_04.030_rights_part_d.md#article-xvii-a-reliability-and-trustworthiness-baseline) (*Reliability and Trustworthiness Baseline*); or
+        - [Article XXVII-A](../core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*).
 <a id="market-concentration-threshold-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** Under the anti-nullification rule above, it is non-compliant to:
@@ -223,22 +232,20 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - **What it is**
   - **In scope:**
     - **Covers:** The constitutional rules for how the following **market-structuring arrangements** must preserve contestable participation:
-      - markets;
-      - platforms;
-      - labor arrangements;
-      - resource flows;
-      - access to data and compute;
-      - credentialing;
-      - access to capital;
-      - information-sphere gatekeeping; and
-      - similar arrangements.
+      - *Markets, platforms, and labor:*
+        - markets;
+        - platforms; and
+        - labor arrangements.
+      - *Resources, data, and compute:*
+        - resource flows;
+        - access to data and compute; and
+        - credentialing.
+      - *Capital, information, and comparable arrangements:*
+        - access to capital;
+        - information-sphere gatekeeping; and
+        - similar arrangements.
 
-      This includes:
-      - meaningful substitutes;
-      - workable exit;
-      - fair entry and re-entry;
-      - bargaining without coercion; and
-      - reviewable access to essential or high-dependency infrastructure.
+      This includes meaningful substitutes, workable exit, fair entry and re-entry, bargaining without coercion, and reviewable access to essential or high-dependency infrastructure.
 
       Lawful scale, integration, or a temporary advantage from genuine innovation is not prohibited by itself.
     - **Rule:** Preserve contestable participation in the market-structuring arrangements listed here.
@@ -275,11 +282,13 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - **Scope:** where joint invocation is met, the Accountability home for contingent settlement forms and the integrity overlay that governs unfair edges in those structures.
 
 **Topic group members.** This group comprises:
-- [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) — the genus: a right to a payout that depends on an uncertain future event outside the claim itself.
-- [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) — a kind of Contingent Claim: external-event settlement venues.
-- [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance) — a kind of Contingent Claim: chance-based payouts.
-- [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) — the integrity overlay for non-public or role-based edges in staking, trading, settlement, or influence over those structures.
-- [Settlement Source](markets_incentives_innovation.md#defa-s65-settlement-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
+- **Contingent settlement forms:**
+  - [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) — the genus: a right to a payout that depends on an uncertain future event outside the claim itself.
+  - [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market) — a kind of Contingent Claim: external-event settlement venues.
+  - [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance) — a kind of Contingent Claim: chance-based payouts.
+- **Integrity and settlement-source controls:**
+  - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) — the integrity overlay for non-public or role-based edges in staking, trading, settlement, or influence over those structures.
+  - [Settlement Source](markets_incentives_innovation.md#defa-s65-settlement-source) — whoever or whatever decides whether and how those structures settle; [Capture of Resolution Pathways (named form)](capture_and_resistance.md#capture-of-resolution-pathways) — the System Capture form addressing bias in those sources.
 
 *Measurements (family routing):* Measured under the Accountability measurement family and Timeliness measurement family. Find the concrete measures on [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim), [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market), [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance), [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage), and [Settlement Source](markets_incentives_innovation.md#defa-s65-settlement-source) below.
 
@@ -355,11 +364,13 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
 - **What it is**
   - **In scope:**
     - **Covers:** A [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim) venue that matches counterparties, sets prices, or pays out based on how an external event resolves. Includes:
-      - prediction-style event markets;
-      - event-settlement systems;
-      - insurance pools;
-      - health plans; and
-      - other structures where payment depends on a future event the parties do not control.
+      - *Event markets and settlement systems:*
+        - prediction-style event markets; and
+        - event-settlement systems.
+      - *Insurance, health, and external-event pools:*
+        - insurance pools;
+        - health plans; and
+        - other structures where payment depends on a future event the parties do not control.
     - **Rule:** Assess venues that match, price, or settle contingent claims on external events under the safeguards listed here.
     - **Not a defense:** An ordinary bilateral sale does not by itself constitute an event-contract market.
   - **Out of scope:** ordinary bilateral contract, fixed-price sale, or non-market pool with no external-event settlement venue.
@@ -578,22 +589,24 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether invention rewards stay real contribution rewards — not lasting lock-up of repair, reuse, research, or public-interest use.
 
     **Primary assessment:** Evaluate innovation-reward claims in this sequence:
-    1. **Identify the actual contribution:** Assess development burden, disclosure sufficiency, and public benefit. Reward requires a real contribution and enough disclosure for independent understanding, audit, and later implementation — subject only to justified temporary limits.
-    2. **Separate attribution from exclusion:** A claimant may keep credit, provenance, and recognition after any exclusion term ends. These interests do not by themselves justify control over repair, reuse, compatibility, research, education, migration, or public-interest implementation.
-    3. **Test necessity and proportionality:** Ask whether exclusivity is needed at all. Ask whether the same or greater public benefit could come through less-restrictive reward tools. Any exclusion must be narrow, time-bounded, and reviewable under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
-    4. **Scale to context:** Adjust analysis for:
-       - **the system:** its class and the [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) others have on it;
-       - **market power:** coordination power and the burden on interoperability; and
-       - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
+    - *Contribution, attribution, and proportionality:*
+      1. **Identify the actual contribution:** Assess development burden, disclosure sufficiency, and public benefit. Reward requires a real contribution and enough disclosure for independent understanding, audit, and later implementation — subject only to justified temporary limits.
+      2. **Separate attribution from exclusion:** A claimant may keep credit, provenance, and recognition after any exclusion term ends. These interests do not by themselves justify control over repair, reuse, compatibility, research, education, migration, or public-interest implementation.
+      3. **Test necessity and proportionality:** Ask whether exclusivity is needed at all. Ask whether the same or greater public benefit could come through less-restrictive reward tools. Any exclusion must be narrow, time-bounded, and reviewable under [Necessity](harm_and_proportionality.md#defa-i6-necessity) and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality).
+    - *Context scaling, non-monopoly tools, and presumptions:*
+      4. **Scale to context:** Adjust analysis for:
+         - **the system:** its class and the [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) others have on it;
+         - **market power:** coordination power and the burden on interoperability; and
+         - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
 
-       The stronger the dependency, leverage, or irreversibility, the stronger the presumption against exclusion.
-    5. **Prefer non-monopoly mechanisms:** Use prize, levy, pooled-license, public-buyout, compulsory-access, or similar tools where exclusivity would predictably create lock-in, anti-competitive warehousing, or material harm to:
-       - **systems:** Class A, Class B, or Class C systems, or survival-critical domains; or
-       - **shared foundations:** standards-setting functions or foundational knowledge.
-    6. **Apply rebuttable presumptions:** Strong exclusion faces a rebuttable presumption against it for:
-       - **what sentients need to live:** medicines, public-health essentials, and survival-critical infrastructure;
-       - **what others build on:** foundational scientific knowledge and core interoperability standards; and
-       - **what keeps the system honest:** constitutional safety, audit, or compliance mechanisms.
+         The stronger the dependency, leverage, or irreversibility, the stronger the presumption against exclusion.
+      5. **Prefer non-monopoly mechanisms:** Use prize, levy, pooled-license, public-buyout, compulsory-access, or similar tools where exclusivity would predictably create lock-in, anti-competitive warehousing, or material harm to:
+         - **systems:** Class A, Class B, or Class C systems, or survival-critical domains; or
+         - **shared foundations:** standards-setting functions or foundational knowledge.
+      6. **Apply rebuttable presumptions:** Strong exclusion faces a rebuttable presumption against it for:
+         - **what sentients need to live:** medicines, public-health essentials, and survival-critical infrastructure;
+         - **what others build on:** foundational scientific knowledge and core interoperability standards; and
+         - **what keeps the system honest:** constitutional safety, audit, or compliance mechanisms.
 <a id="innovation-reward-and-anti-enclosure-c"></a>
 <a id="innovation-reward-and-anti-enclosure-class-scaled-exclusion-analysis-c"></a>
 <a id="innovation-reward-and-anti-enclosure-anti-enclosure-non-compliance-c"></a>
@@ -743,9 +756,7 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
   - **Out of scope:** ordinary pay or targets that do not predictably shape how stewards, operators, or system parts behave.
 <a id="incentive-alignment-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?*
-    - **use it here to ask:** whether payoffs, targets, and governance signals still push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture;
-    - **why it matters:** this is the measurement form of the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions) (see [What Systems Reward](../core_00.000_preamble.md#what-systems-reward)).
+  - **Primary measure:** [Accountability measurement family](apex_accountability_leg.md#measuring-accountability) — *Do reward structures, market power, and answerability keep duties real?* Use it here to ask whether payoffs, targets, and governance signals still push toward real constitutional outcomes, not toward proxy scores, loopholes, or capture. This is the measurement form of the [Two Fundamental Questions](../core_00.000_preamble.md#two-fundamental-questions) (see [What Systems Reward](../core_00.000_preamble.md#what-systems-reward)).
 
     **Primary assessment:** Assess alignment across delayed and aggregated effects, not only immediate or local outputs — including effects on:
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
@@ -869,14 +880,16 @@ The [shared governance rule](governance_architecture.md#governance-architecture-
       - **evidence, not odds:** treat prices and odds as market signals only, not by themselves as proof of truth or compliance, and use the same evidence standards as other high-impact decisions; and
     - **limits on exposure and misuse:** limit how much concentration, leverage, and exposure any actor can take on, scaled to how vulnerable sentients and the wider system are, and check for misuse under coordination and at high scale.
   - **Secondary measure:** three further checks on fair play. Any of them can show that settlement is still misaligned, even when the design controls in [Chapter Two §19.5 Contingent Claims, Games of Chance, and Event-Contract Markets](../core_02.050_governance_incentive_application.md#195-contingent-claims-games-of-chance-and-event-contract-markets) look satisfied:
-    - [Risk](safety_resilience_emergency.md#defc-s65-risk);
-    - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways); and
-    - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage).
+    - *Fair-play overlays:*
+      - [Risk](safety_resilience_emergency.md#defc-s65-risk);
+      - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways); and
+      - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage).
 
     **Secondary assessment:** When checking the primary measure, ask whether these overlays still show misalignment:
-    - outcome-manipulation [Risk](safety_resilience_emergency.md#defc-s65-risk);
-    - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways); or
-    - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) or other privileged-information pathways.
+    - *Assessment check:*
+      - outcome-manipulation [Risk](safety_resilience_emergency.md#defc-s65-risk);
+      - [Capture of Resolution Pathways](capture_and_resistance.md#capture-of-resolution-pathways); or
+      - [Insider Advantage](markets_incentives_innovation.md#defa-s64-insider-advantage) or other privileged-information pathways.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when settlement structures within [Contingent Claim](markets_incentives_innovation.md#defa-s61-contingent-claim), [Game of Chance](markets_incentives_innovation.md#defa-s63-game-of-chance), or [Event-Contract Market](markets_incentives_innovation.md#defa-s62-event-contract-market):

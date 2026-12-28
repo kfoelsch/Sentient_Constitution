@@ -76,7 +76,7 @@ A binding vote is only as fair as its rules. If adopters could each decide what 
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - Upstream: [Chapter Nineteen §6.2 Records, Gates, and Method Neutrality](core_19.000_governance.md#62-records-gates-and-method-neutrality) (19.000 §6.2).
-- Read with: [Subcore 7-A §5 Running and Counting Votes](z_subcore_offices/subcore_07.010_electoral_office.md#5-running-and-counting-votes).
+- Read with: [Electoral Office §5 Running and Counting Votes](z_subcore_offices/subcore_07.services_electoral.md#5-running-and-counting-votes).
 
 </details>
 
@@ -97,7 +97,7 @@ Rules and area boundaries must be published in advance and set independently of 
   - electorate or weighting model; and
   - quorum or threshold logic.
   They should identify the method for recording assent before the decision event where feasible.
-- **Voting areas:** Where a vote is counted by area, the area lines are set by a published rule before the vote is called. The Electoral Office draws them under [Subcore 7-A §5 Running and Counting Votes](z_subcore_offices/subcore_07.010_electoral_office.md#5-running-and-counting-votes); no candidate, party, assembly, or executive that competes in the vote draws them.
+- **Voting areas:** Where a vote is counted by area, the area lines are set by a published rule before the vote is called. The Electoral Office draws them under [Electoral Office §5 Running and Counting Votes](z_subcore_offices/subcore_07.services_electoral.md#5-running-and-counting-votes); no candidate, party, assembly, or executive that competes in the vote draws them.
 
 <a id="32-checks-and-gates"></a>
 

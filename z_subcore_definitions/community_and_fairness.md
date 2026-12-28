@@ -120,7 +120,7 @@ This file is the constitutional owner of definitions on **community and fairness
   - [Self-Determination](agency_consent_expression.md#defp44-self-determination)
   - [Chapter Nineteen §6.1 Entitlement and Eligibility](../core_19.000_governance.md#61-entitlement-and-eligibility)
   - [Subcore 19-C §6 Joining the Electorate](../subcore_19.030_voting_entitlement.md#6-joining-the-electorate)
-  - [Subcore 7-A §4 The Electorate Roll](../z_subcore_offices/subcore_07.010_electoral_office.md#4-the-electorate-roll)
+  - [Electoral Office §4 The Electorate Roll](../z_subcore_offices/subcore_07.services_electoral.md#4-the-electorate-roll)
 
 </details>
 
@@ -134,7 +134,7 @@ This file is the constitutional owner of definitions on **community and fairness
     - **Rule:** Rights Floors and applicable cooperative norms cover the sentients this Constitution governs.
     - **Community and electorate:** The electorate is the part of the community that may vote. Belonging to the community does not depend on being in the electorate.
       - **Residence period:** A sentient enters the electorate for **governance voting** after one continuous year in the community, under [Subcore 19-C §6 Joining the Electorate](../subcore_19.030_voting_entitlement.md#6-joining-the-electorate). The wait delays no other right.
-      - **Electorate roll:** The Electoral Office keeps the roll and counts the residence period, under [Subcore 7-A §4 The Electorate Roll](../z_subcore_offices/subcore_07.010_electoral_office.md#4-the-electorate-roll). The roll records who may vote, not who belongs to the community.
+      - **Electorate roll:** The Electoral Office keeps the roll and counts the residence period, under [Electoral Office §4 The Electorate Roll](../z_subcore_offices/subcore_07.services_electoral.md#4-the-electorate-roll). The roll records who may vote, not who belongs to the community.
     - **Not a defense:** A private membership list does not define constitutional community membership. Neither does an unfinished residence period or a missing entry on the electorate roll.
   - **Out of scope:** private clubs, brands, guest lists, or other social circles that are not the set of sentients this Constitution actually governs.
 <a id="constitutional-community-a"></a>
