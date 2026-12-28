@@ -354,6 +354,7 @@ A draw that does not fill a seat, such as one that picks a sample for audit or a
 The two rounds are the **randomizer draw**, which picks the drawers, and the **selection draw**, which fills the seat. Each has two sides that work at the same time and apart. One side gives each entry number a code, by chance. The other side draws codes, by chance, from an identical set. An entry is chosen only when the two results are put together:
 
 - **Entry numbers, not names:** the body that certifies a pool gives each entrant a private entry number and publishes the list of numbers, without names, before the draw. No one who takes part in the draw is told whose number is whose;
+- **Seat not named:** no drawer is told which seat is being filled until both results are opened. A drawer's stakes are screened from what they disclosed when they joined the pool, so the screening does not name the seat;
 - **Randomizer draw, picking the drawers:**
   - **The two sides:** the Electoral Office gives the codes, and an Integrity registrar draws them;
   - **The pool of drawers:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body. It has a published minimum size, large enough that no one could realistically reach its members in advance. Whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out; and
@@ -371,35 +372,42 @@ The two rounds are the **randomizer draw**, which picks the drawers, and the **s
 These rules hold in both the randomizer draw and the selection draw:
 
 - **Chance, not choice:**
-  - **Physical method:** codes are given and drawn by a published physical method, tested before use, such as well-mixed tokens drawn from a container; and
+  - **Physical method:** codes are given and drawn by a published physical method, tested before use, such as well-mixed tokens drawn from a container;
+  - **Tamper-proof tokens:** inspectors who serve on neither side and belong to no body that takes part confirm that the tokens match in size, weight, and feel, and that no container favors any of them. Several sets are sealed after inspection, and the set each side uses is picked by lot just before the draw. The tokens used are inspected again afterward; and
   - **No picking:** no one chooses, looks for, or puts back a code; and
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
+  - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
   - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public; and
   - **Watched, with a delay:** independent observers stay with each side from start to seal, under the same bar on contact. Each room is recorded, and the recordings are released once both results are opened.
 
 <a id="84-the-drawing-rooms"></a>
 #### 8.4 The Drawing Rooms
 
-*In plain terms: no signal can get in or out of the rooms, and phones and other devices are handed in at the door.*
+*In plain terms: no signal can get in or out of the rooms, they are searched for hidden devices, and phones and other devices are handed in at the door.*
 
-Each side draws in its own room, and these rules hold in both the randomizer draw and the selection draw:
+Each side draws in its own room, which shares no wall, window, or air duct with the other, and these rules hold in both the randomizer draw and the selection draw:
 
 - **Shielded rooms:** each room is built as a Faraday cage, which blocks radio and other wireless signals. The shielding is tested just before the draw, and no cable or other link carries a signal out of the room or into it;
+- **Searched and sealed:** inspectors who serve on neither side search each room for hidden devices, then seal it until the draw starts;
 - **No electronic devices:** everyone who enters, observers included, hands in every electronic device at the door and gets it back once both results are sealed. Only the draw's own recording equipment stays in the room; and
 - **Bodies and needed devices:** a medical or assistive device stays with the sentient who needs it, and a sentient who runs on electronic hardware may serve. In both cases, any link to the outside is switched off or blocked, and its absence is verified, without inspecting anyone's thoughts or private data.
 
 <a id="85-who-takes-part-and-when-a-draw-fails"></a>
 #### 8.5 Who Takes Part, and When a Draw Fails
 
-*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, and a draw that goes wrong is held again from the start.*
+*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, drawers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
 
 These rules cover the bodies and groups that take part, and a draw that goes wrong:
 
-- **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
-- **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
-- **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
-- **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, or the two sets of codes do not match, the draw is void. It is held again from the randomizer draw, with new groups, and the reason is published.
+- **Who takes part:**
+  - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
+  - **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
+  - **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
+- **Afterward:**
+  - **No reward:** for a published period after the draw, no drawer may take a job, contract, gift, or other benefit from a sentient they helped seat, or from that sentient's new body;
+  - **Protected reporting:** a drawer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
+  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, the tokens fail the second inspection, or the two sets of codes do not match, the draw is void. It is held again from the randomizer draw, with new groups, and the reason is published.
 
 <a id="86-what-is-published"></a>
 #### 8.6 What Is Published

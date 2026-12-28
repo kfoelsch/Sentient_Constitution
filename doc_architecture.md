@@ -1759,9 +1759,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2824:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2824_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2824_ARCHIVED_2026-12-28.md) (base commit `ccc9cbd3`). Entries retain their original wording.
-
-**Two thousand eight hundred and twenty-fifth move (Draft protected-reporting definitions, custodian, asked in session, 2026-12-27).** Added Def.A-S2, Def.A-S2.1 and Def.A-S2.2 in all 19 languages after checking the signed baseline. Verified source links and draft hashes, and refreshed the definition tracker. Drafts await independent review and remain unpublished. Committed.
+**Historical moves 2813–2825:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2825_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2825_ARCHIVED_2026-12-28.md) (base commit `f76115ba`). Entries retain their original wording.
 
 **Two thousand eight hundred and twenty-sixth move (Extend signed Subcore 17-B spending drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts in all 19 languages for the verified signed spending headings, including §§1–8 and selected subsections. Other headings remain pending. Updated coverage and the tracker. Drafts remain unpublished. Committed.
 
@@ -1864,5 +1862,14 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and seventy-third move (Break remaining 64 unsigned overlong list items across 38 files — STRUCTURE-DENSITY-01 Batch 2, antigravity, asked in session, 2026-12-28; layout only).** Broke all remaining 64 overlong (>70-word) list items in unsigned files into concise lead bullets with sub-bullets (plus split [subcore_16.040_forum_record_retention_custody.md](subcore_16.040_forum_record_retention_custody.md) §5 into §§5.1–5.2 to satisfy both `STRUCTURE-DENSITY-01` and `SECTION-SPLIT-01`), preserving every duty, citation, threshold, and scope without touching any custodian-signed-off file. Shrunk `tools/architecture/baselines/structure_density.json` by 65 entries (1330 → 1265; overlong items 197 → 133, leaving **0** unsigned overlong items across the entire repository) and `tools/architecture/baselines/reference_density.json` by 10 entries (389 → 379) with zero new baseline keys added; refreshed AI corpus indexes; verified `make audit-report` passes 193/193.
 
 **Two thousand eight hundred and seventy-fourth move (Shield the drawing rooms and take in electronic devices during public draws, custodian decision, asked in the project thread, 2026-12-28).** In [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md), the new §8.4 *The Drawing Rooms* adds two duties that hold in both the randomizer draw and the selection draw. **Shielded rooms** requires each room to be a Faraday cage, tested just before the draw. **No electronic devices** requires everyone who enters to hand in their devices until both results are sealed. **Bodies and needed devices** was added with them so that neither duty shuts out a sentient who relies on a medical or assistive device or who runs on electronic hardware: the outside link is cut, and the sentient may still serve. A failure of either duty makes the draw void. The old §§8.4 and 8.5 are now §§8.5 and 8.6, and their links moved with them.
+
+**Two thousand eight hundred and seventy-fifth move (Add five more safeguards to public draws, custodian decision, asked in the project thread, 2026-12-28).** In [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md) §§8.2 to 8.5, these new duties hold in both the randomizer draw and the selection draw:
+- **Tamper-proof tokens:** independent inspectors confirm that tokens and containers favor no code, the set used is picked by lot from several sealed sets, and the tokens are inspected again afterward.
+- **Seat not named:** drawers learn which seat they filled only when the results are opened.
+- **Searched and sealed:** each room is searched for hidden devices and sealed until the draw starts.
+- **Fixed times and separate rooms:** both sides start and hand over at the same published times, and their rooms share no wall, window, or air duct.
+- **No reward and protected reporting:** for a published period, drawers take no benefit from those they helped seat or their new body, and they can report any approach under Protected Reporting.
+
+A draw is also void where the tokens fail the second inspection.
 
 **Next file:** [README.md](README.md)
