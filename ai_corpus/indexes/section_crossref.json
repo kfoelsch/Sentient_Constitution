@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-28T12:23:31+00:00",
+  "generated_at": "2026-12-28T12:30:42+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -3402,7 +3402,7 @@
 [218,"#81-which-draws","8.1 Which Draws"],
 [218,"#83-the-three-draws","8.3 The Three Draws"],
 [218,"#831-the-location-draw","8.3.1 The Location Draw"],
-[218,"#86-certifying-the-facility","8.6 Certifying the Facility"],
+[218,"#861-the-on-site-team","8.6.1 The On-Site Team"],
 [218,"#87-who-takes-part-and-when-a-draw-fails","8.7 Who Takes Part, and When a Draw Fails"],
 [218,"#88-tampering-with-a-draw","8.8 Tampering with a Draw"],
 [218,"#9-records-audit-and-challenge","9. Records, Audit, and Challenge"],

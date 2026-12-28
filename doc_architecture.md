@@ -1759,9 +1759,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2838:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2838_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2838_ARCHIVED_2026-12-28.md) (base commit `38f3481a`). Entries retain their original wording.
-
-**Two thousand eight hundred and thirty-ninth move (Extend signed-baseline translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 3-A definition structure and component requirements §§4; Subcore 7-O public consular and treaty office §§4; Subcore 7-P public infrastructure office §§5, 6; Subcore 7-Q public ecology office §§5. Verified current heading hashes, signed-baseline comparisons and draft hashes. Only unchanged text and citation remaps are included. Changed operative text remains pending renewed sign-off. Drafts are unreviewed and unpublished. Committed.
+**Historical moves 2813–2839:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2839_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2839_ARCHIVED_2026-12-28.md) (base commit `8cf57450`). Entries retain their original wording.
 
 **Two thousand eight hundred and fortieth move (Extend signed definition translation drafts, custodian, asked in session, 2026-12-27).** Added unreviewed drafts for Def.C-I45, Def.C-S10, Def.C-S10.3, Def.P-S3 in all 19 languages. Checked current source hashes against signed baselines and verified citation targets and draft hashes. Updated the definition tracker. Published translations remain unchanged. Committed.
 
@@ -1873,5 +1871,9 @@ A draw is also void where the tokens fail the second inspection.
 **Two thousand eight hundred and eighty-eighth move (Have each public draw pick the whole crew for the next one, custodian decision, asked in the project thread, 2026-12-28).** The custodian decided that each draw should pick both the drawers and the observers, from one pool. [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md) §8.3 now gives each of the three draws its own crew of two drawing groups and two observer groups, picked by the draw before it: location, then randomizer, then selection, which picks the crew for the next sitting's location draw.
 
 This replaces the three observer sets of move 2887. It also ends the part that Electoral Office staff and the Integrity registrar had as the two sides of the first two draws, so [Subcore 10-B](subcore_10.020_standing_assessment.md) §9.2.2 no longer lists public draws among the registrar's duties. To make the chain work, §8.3 adds spares, a bar on serving in two crews in a sitting or in a row, and a rule that a crew's names stay sealed until it must set out or start. Subcore 7-A §§8.4 and 8.7 and [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md) §4.2 match.
+
+**Two thousand eight hundred and eighty-ninth move (Secure the recording equipment for public draws, and pick the first crew, custodian decision, asked in the project thread, 2026-12-28).** [Subcore 7-A](z_subcore_offices/subcore_07.010_electoral_office.md) §8.6 is split into three subsections, and §8.6.2 now requires three independent recorders in each room for each draw, with no wireless parts. They are kept sealed and logged between draws. The recordings are sealed with the results and held in three places until they are released and compared. Under §8.7, a draw is void where all three recorders in a room fail, so one broken device does not force a new draw. An altered recording is tampering, which already voids a draw once verified.
+
+§8.3 also closes a gap: the very first sitting had no earlier draw to pick its crew. A one-time draw run by the Public Audit Office now picks it, with an independent auditor as the other side.
 
 **Next file:** [README.md](README.md)

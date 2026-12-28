@@ -370,7 +370,8 @@ Every seat is filled by three draws, one after the other. Each uses the method o
   - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row; and
   - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
 - **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes:
-  - **Order:** the location draw picks the crew for the randomizer draw, which picks the crew for the selection draw, which picks the crew for the next sitting's location draw; and
+  - **Order:** the location draw picks the crew for the randomizer draw, which picks the crew for the selection draw, which picks the crew for the next sitting's location draw;
+  - **The very first sitting:** a one-time draw by the same method, run by the Public Audit Office, picks the crew for the first location draw. Its staff are one side, and an independent auditor from outside it is the other. Where that office is not yet seated, a second independent auditor takes its part; and
   - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must set out or start.
 
 <a id="831-the-location-draw"></a>
@@ -433,12 +434,33 @@ Each side draws in its own room, which shares no wall, window, or air duct with 
 <a id="86-certifying-the-facility"></a>
 #### 8.6 Certifying the Facility
 
-*In plain terms: every location has its own auditors and technical staff. They certify that the building and the drawing tools are secure before a draw begins and again after it ends, and without both certificates the draw does not count.*
+*In plain terms: every location has its own auditors and technical staff. They certify that the building and the drawing tools are secure, and that the recorders can be trusted, before a draw begins and again after it ends, and without both certificates the draw does not count.*
 
-Every drawing facility has an on-site team of auditors and technical staff:
+Every drawing facility has an on-site team that certifies its rooms, tools, and recording equipment, as the three subsections below set out.
 
-- **Two roles, two signatures:** technical staff of the facility test and search it. Auditors sent by the Public Audit Office watch each step and repeat some of the tests themselves. Each role signs separately, and neither may sign for the other. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it;
-- **Kept apart from the draw:** no one on the team may serve on a side, have a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, or be in a drawing room during a draw. Auditors are moved between facilities by lot, so that none stays long enough to grow close to the local staff;
+<a id="861-the-on-site-team"></a>
+##### 8.6.1 The On-Site Team
+
+The team has auditors and technical staff:
+
+- **Two roles, two signatures:** technical staff of the facility test and search it. Auditors sent by the Public Audit Office watch each step and repeat some of the tests themselves. Each role signs separately, and neither may sign for the other. Where the Public Audit Office takes part in the draw, or the seat is its own, the auditors come from an independent auditor outside it; and
+- **Kept apart from the draw:** no one on the team may serve on a side, have a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, or be in a drawing room during a draw. Auditors are moved between facilities by lot, so that none stays long enough to grow close to the local staff.
+
+<a id="862-recording-equipment"></a>
+##### 8.6.2 Recording Equipment
+
+Recordings let anyone check a draw afterward, so the equipment is secured as closely as the drawing tools:
+
+- **Three in each room:** each room has three recorders for each draw, and no two depend on each other. One failure, or one altered recording, then does not lose the evidence;
+- **Simple devices:** a recorder has no wireless parts and does nothing but record;
+- **Locked away:** between draws, recorders are kept sealed at the facility, with a log of everyone who handles them; and
+- **Recordings sealed at once:** the recordings are sealed with the results. One from each room goes to the Public Archives Office, one goes to the Public Audit Office, and one stays sealed at the facility. All three are kept until they are released and compared.
+
+<a id="863-certificates-before-and-after"></a>
+##### 8.6.3 Certificates Before and After
+
+The team certifies the facility both before and after each draw:
+
 - **Before the draw:**
   - **Every facility ready:** each facility that could be picked is certified before the location is announced, so that the preparations do not show which one it will be; and
   - **Certified again on the day:** the facility in use is certified again just before the draw begins, covering the shielding, the search of the rooms, the drawing tools, the recording equipment, and the seals; and
@@ -465,7 +487,10 @@ These rules cover the bodies and groups that take part, and a draw that goes wro
 - **Afterward:**
   - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new body;
   - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
-  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, a facility certificate is missing or refused, or the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified, the draw is void. It is held again from the location draw, with new crews, and the reason is published.
+  - **Void draw:** a void draw is held again from the location draw, with new crews, and the reason is published. A draw is void where:
+    - **A safeguard fails:** a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, or all three recorders in a room fail;
+    - **A certificate is missing:** a facility certificate is missing or refused; or
+    - **The draw cannot be trusted:** the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified.
 
 <a id="88-tampering-with-a-draw"></a>
 #### 8.8 Tampering with a Draw
