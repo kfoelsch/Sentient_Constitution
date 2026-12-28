@@ -1301,7 +1301,7 @@ This subsection adds no duty to audit: the duty and its timing are in that revie
 
 ##### 9.2.2 What the Integrity Registrar Does
 
-The Integrity registrar handles audit intake, access-class registration, non-adjudicative referrals, and its part in public draws:
+The Integrity registrar handles audit intake, access-class registration, and non-adjudicative referrals:
 
 - **Intake and receipts:**
   - It receives the result with the audited party, the period and scope covered, the method, the date, who commissioned and paid for the audit, any tie between the auditor and the audited party, the findings, and the audited party's response.
@@ -1311,7 +1311,6 @@ The Integrity registrar handles audit intake, access-class registration, non-adj
   - It tags each official record by access class under [Subcore 16-D §3 Access Classes](subcore_16.040_forum_record_retention_custody.md#3-access-classes) and keeps a register. A result is public by default. A restriction is justified under that section and leaves a path to later review.
   - It passes any finding that shows a possible crossing of a line in [Domain-Specific Materiality](z_subcore_definitions/materiality_and_scrutiny.md#defo-s11-domain-specific-materiality), diverted or hidden funds or resources, an undisclosed conflict, or a misaligned reward to the intake triage body for routing under **CF-15.415 §4** (*Intake Triage Body*), without judging it.
   - It tells the **Integrity** forums handling a certification, validation, or recertification of the audited party that a result has been lodged, so the System or Institutional Certification Record can cite it.
-- **Public draws:** it draws the codes in the location draw and the randomizer draw for each seat filled by lot, except a seat in an Integrity Forum, under [Subcore 7-A §8.3 The Three Draws](z_subcore_offices/subcore_07.010_electoral_office.md#83-the-three-draws).
 
 <a id="923-what-the-integrity-registrar-does-not-do"></a>
 

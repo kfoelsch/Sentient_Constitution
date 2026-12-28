@@ -320,16 +320,14 @@ The office's duties under the register are:
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Upstream: [Chapter Seven §3 What Makes a Body Independent](../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3).
-- Read with:
-  - [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules); and
-  - [Subcore 10-B §9.2 Integrity Registrar](../subcore_10.020_standing_assessment.md#92-integrity-registrar).
+- Upstream: [Chapter Seven §4 Appointment by Sortition](../core_07.000_independent_bodies.md#4-appointment-by-sortition) (7.000 §4).
+- Read with: [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules).
 
 </details>
 
 <br>
 
-*In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. The place and both groups are themselves picked by the same kind of lottery beforehand, so no one knows where to go or whom to bribe.*
+*In plain terms: when a public seat is filled by lottery, one group gives every candidate a secret code and another group, which cannot talk to the first, draws the winning code. The place, the groups, and those who watch them are themselves picked by the same kind of lottery beforehand, so no one knows where to go or whom to bribe.*
 
 The office runs every public draw that fills a seat, as the nine subsections below set out.
 
@@ -359,9 +357,21 @@ Each draw has two sides that work at the same time and apart. One side gives eac
 <a id="83-the-three-draws"></a>
 #### 8.3 The Three Draws
 
-*In plain terms: the first draw picks the place, the second picks the sentients who will do the drawing and those who will watch, and the third fills the seat.*
+*In plain terms: the first draw picks the place, the second picks the sentients who will fill the seat's draw, and the third fills the seat. Each draw also picks, from one shared pool, everyone who will draw and watch in the next one.*
 
-Every seat is filled by three draws, one after the other. Each uses the method of [§8.2 How Each Draw Works](#82-how-each-draw-works).
+Every seat is filled by three draws, one after the other. Each uses the method of [§8.2 How Each Draw Works](#82-how-each-draw-works), and each has its own crew, picked by the draw before it:
+
+- **One pool:**
+  - **Who is in it:** drawers and observers come from one pool of sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body;
+  - **Size:** the pool has a published minimum size, large enough that no one could realistically reach its members in advance; and
+  - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
+- **One crew for each draw:**
+  - **Who is in a crew:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three;
+  - **New every time:** no one serves in more than one crew in a sitting, or in two crews in a row; and
+  - **Spares:** each draw also picks spares, in order, who step in where someone must be left out or cannot serve, or where a void draw must be held again; and
+- **Each draw picks the next crew:** after its own result, each crew draws the next crew in the same way, with a separate set of codes:
+  - **Order:** the location draw picks the crew for the randomizer draw, which picks the crew for the selection draw, which picks the crew for the next sitting's location draw; and
+  - **Kept sealed:** the results that name a crew stay unopened with the Public Archives Office until that crew must set out or start.
 
 <a id="831-the-location-draw"></a>
 ##### 8.3.1 The Location Draw
@@ -370,36 +380,25 @@ The **location draw** picks the drawing facility where the other two draws are h
 
 - **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
 - **Holding the draw:**
-  - **The two sides:** the Electoral Office gives each facility a code, and an Integrity registrar draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named;
-  - **Where:** this draw is held at the facility used for the sitting before; and
-  - **Observers:** this draw has its own set of observers, picked by the randomizer draw of the sitting before;
+  - **The two sides:** the coding group gives each facility a code, and the picking group draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named; and
+  - **Where:** this draw is held at the facility used for the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
-- **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the observers and drawers must set out. Only then are they opened and the facility announced.
+- **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the next crew must set out. Only then are they opened and the facility announced.
 
 <a id="832-the-randomizer-draw"></a>
 ##### 8.3.2 The Randomizer Draw
 
-The **randomizer draw** picks the sentients who will do the drawing and the observers who will watch them:
-
-- **The two sides:** the Electoral Office gives the codes, and an Integrity registrar draws them;
-- **The pool of drawers and observers:**
-  - **Who is in it:** it holds sentients who agreed to serve, from many institutions and from the public, with no more than a published share from any one body;
-  - **Size:** it has a published minimum size, large enough that no one could realistically reach its members in advance; and
-  - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
-- **The result:** the first codes drawn form the coding group, the next form the picking group, and the rest form three sets of observers. Each drawing group, and each set's group for one side, has a published size of at least three; and
-- **A new set of observers for every draw:** each set has two groups, one for each side, and watches one draw only. No one serves in more than one set:
-  - **This sitting:** the first set watches the selection draw that follows; and
-  - **The next sitting:** the second set watches its location draw, and the third watches its randomizer draw, because those two draws come before new observers can be picked. In the same way, this draw is watched by the set picked for it in the sitting before.
+The **randomizer draw** picks the crew for the selection draw, just before that draw starts, so that no one knows in advance who will help to fill the seat. The coding group gives each member of the pool a code, and the picking group draws the codes of the new crew.
 
 <a id="833-the-selection-draw"></a>
 ##### 8.3.3 The Selection Draw
 
 The **selection draw** fills the seat:
 
-- **Straight after:** it begins as soon as the randomizer draw has named the two groups;
+- **Straight after:** it begins as soon as the randomizer draw has named its crew;
 - **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat;
-- **Observers:** this draw has its own set of observers, just picked by the randomizer draw; and
-- **Strata:** where the draw is stratified, each stratum has its own set of codes.
+- **Strata:** where the draw is stratified, each stratum has its own set of codes; and
+- **Last of the sitting:** where a sitting has more than one selection draw, only the last one picks the crew for the next sitting.
 
 <a id="84-keeping-the-two-groups-apart"></a>
 #### 8.4 Keeping the Two Groups Apart
@@ -416,8 +415,8 @@ These rules hold in all three draws:
 - **Secrecy until both results are sealed:**
   - **No contact:** from the moment a side or group is named until both results are sealed, it has no contact with the other one or with anyone outside the room, except in a medical or safety emergency, which is recorded;
   - **Fixed times:** both sides start at the same published time and hand over their sealed results at the same published time. Neither is told when the other has finished;
-  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for the location draw, at the time set in [§8.3.1 The Location Draw](#831-the-location-draw)); and
-  - **Watched, with a delay:** observers drawn by lot under [§8.3.2 The Randomizer Draw](#832-the-randomizer-draw) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
+  - **Sealed before opened:** each side seals its result and hands it to the Public Archives Office, which opens neither until it holds both, and then opens both together in public (for a facility or a new crew, at the time set in [§8.3 The Three Draws](#83-the-three-draws)); and
+  - **Watched, with a delay:** the crew's observers under [§8.3 The Three Draws](#83-the-three-draws) stay with each side from start to seal, under the same bar on contact. They may stop the draw to report a fault, but may not touch the drawing tools or speak to the drawers about the codes. Each room is recorded, and the recordings are released once both results are opened.
 
 <a id="85-the-drawing-rooms"></a>
 #### 8.5 The Drawing Rooms
@@ -450,23 +449,23 @@ Every drawing facility has an on-site team of auditors and technical staff:
 <a id="87-who-takes-part-and-when-a-draw-fails"></a>
 #### 8.7 Who Takes Part, and When a Draw Fails
 
-*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing groups, drawers and observers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
+*In plain terms: no body helps to fill its own seats, the most sensitive seats get their own drawing crews, drawers and observers cannot be rewarded afterward, and a draw that goes wrong is held again from the start.*
 
 These rules cover the bodies and groups that take part, and a draw that goes wrong:
 
 - **Who takes part:**
   - **Oath first:** everyone who takes part in a draw first swears or affirms the oath of office under [Article XV-D](../core_04.020_rights_part_c.md#article-xv-d-oath-of-office-and-stewardship) (*Oath of Office and Stewardship*). No one who has not sworn may take part, and a sentient who declines is left out with no other penalty:
-    - **Who swears:** the drawers, the observers, the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility), the Integrity registrar, and the staff of the Electoral Office, the Public Archives Office, or any body that takes their part;
+    - **Who swears:** the drawers, the observers, the on-site team of [§8.6 Certifying the Facility](#86-certifying-the-facility), and the staff of the Electoral Office, the Public Archives Office, or any body that takes their part;
     - **When:** drawers and observers swear when they join the pool, and everyone else before their first work on a draw;
     - **What it makes them:** taking part is a public office for the purpose of that oath. It is not a [Primary Role](../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role), so it does not bar anyone from the job they already hold; and
     - **Candidates:** they swear before they enter the pool, under [Chapter Seven §4.1 Entering the Pool](../core_07.000_independent_bodies.md#41-entering-the-pool). The same holds for every pool from which a public seat is filled, except that an elected member already sworn for the seat they hold need not swear again to enter;
-  - **No one runs its own draw:** where a seat to be filled is in the Electoral Office, an Integrity Forum, or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
-  - **Sharing groups:** the same two groups may fill all the seats in one sitting of draws. Small adopters may share a pool of drawers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
-  - **Fresh groups for the most sensitive seats:** each draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has two groups of its own; and
+  - **No one runs its own draw:** where a seat to be filled is in the Electoral Office or the Public Archives Office, the Public Audit Office takes that body's part in the draw;
+  - **Sharing a crew:** the same crew may fill all the seats in one sitting of draws. Small adopters may share one pool of drawers and observers under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
+  - **A crew of its own for the most sensitive seats:** each selection draw for an Integrity Forum, the Electoral Office, or the Public Audit Office has its own crew, also picked by the randomizer draw; and
 - **Afterward:**
   - **No reward:** for a published period after the draw, no drawer or observer may take a job, contract, gift, or other benefit from a sentient seated by that draw, or from that sentient's new body;
   - **Protected reporting:** a drawer or observer who is offered anything, threatened, or pressed about a draw can report it under [Protected Reporting](../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), before, during, or after the draw; and
-  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, a facility certificate is missing or refused, or the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified, the draw is void. It is held again from the location draw, with new groups, and the reason is published.
+  - **Void draw:** if a seal is broken, a bar on contact or devices is not kept, a room's shielding fails, a facility certificate is missing or refused, or the two sets of codes do not match, someone who took part had not sworn the oath, or tampering is verified, the draw is void. It is held again from the location draw, with new crews, and the reason is published.
 
 <a id="88-tampering-with-a-draw"></a>
 #### 8.8 Tampering with a Draw
