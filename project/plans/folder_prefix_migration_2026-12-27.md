@@ -1,6 +1,6 @@
 # Folder migration plan: move the constitutional folders to the end of the list
 
-**Status:** plan only, 2026-12-27. No folder has moved. The custodian chose the `z_` prefix and asked for this plan; carrying it out needs the custodian's go-ahead. This is process support: it binds no one and changes no rule.
+**Status:** carried out in moves 2854 to 2862 (tools first, folders in move 2861, translations in move 2862) and checked in move 2863. The text below is the plan as written on 2026-12-27, before any folder moved. The custodian authorized the translation step in section 6 for link paths and fingerprints only. This is process support: it binds no one and changes no rule.
 
 **Procedure used:** [Structural Migrations](../procedures/structural_migration_procedure.md), with the base-commit comparisons and separate translation commit from [Renumbering Chapters](chapter_renumbering_procedure.md) §§3 and 4. Neither procedure covers folder renames, so the additions are marked **added** below.
 

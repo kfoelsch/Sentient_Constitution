@@ -433,7 +433,7 @@ adopted-implementation-filename-audit-test:
 	$(PYTHON) tools/test_adopted_implementation_filename_audit.py
 
 # Snapshot obligations before a rewrite tranche, then compare after.
-# Usage: make obligation-snapshot PATHS="corpus_forum/cf_10_*.md"
+# Usage: make obligation-snapshot PATHS="z_corpus_forum/cf_15.4*.md"
 obligation-snapshot:
 	$(PYTHON) tools/obligation_inventory_diff.py --root . --snapshot $(OBLIGATION_SNAPSHOT) --paths $(PATHS)
 

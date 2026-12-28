@@ -21,6 +21,10 @@ from functools import lru_cache
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from corpus_paths import DEFINITIONS_DIR  # noqa: E402
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_MANIFEST = ROOT / "translations" / "review_status.json"
@@ -182,6 +186,17 @@ def all_source_mappings() -> dict[str, str]:
     return {name: next(iter(sources)) for name, sources in mappings.items()}
 
 
+def english_source_path(relative: Path) -> Path:
+    """Map a path inside a locale folder to its English source.
+
+    Locale folders keep their own ``definitions/`` name; the English
+    definition files live in ``DEFINITIONS_DIR``.
+    """
+    if relative.parts[0] == "definitions":
+        relative = Path(DEFINITIONS_DIR, *relative.parts[1:])
+    return ROOT / relative
+
+
 def translation_pairs(locale: str | None = None) -> tuple[list[Pair], list[str]]:
     global_map = all_source_mappings()
     pairs: list[Pair] = []
@@ -191,10 +206,10 @@ def translation_pairs(locale: str | None = None) -> tuple[list[Pair], list[str]]
         for path in sorted(directory.rglob("*.md")):
             if path.parent != directory:
                 relative = path.relative_to(directory)
-                source_path = ROOT / relative
+                source_path = english_source_path(relative)
                 translated = path.relative_to(ROOT).as_posix()
                 if source_path.is_file():
-                    pairs.append(Pair(directory.name, translated, relative.as_posix()))
+                    pairs.append(Pair(directory.name, translated, source_path.relative_to(ROOT).as_posix()))
                 else:
                     unmapped.append(translated)
                 continue

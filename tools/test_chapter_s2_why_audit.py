@@ -6,6 +6,7 @@ from __future__ import annotations
 import unittest
 
 from chapter_s2_why_audit import in_scope, scan_text
+from corpus_paths import OFFICES_DIR
 
 GOOD = (
     "### 1. Purpose, Role, and Scope\n\nText.\n\n"
@@ -54,6 +55,7 @@ class ChapterS2WhyTests(unittest.TestCase):
     def test_scope(self) -> None:
         self.assertTrue(in_scope("core_05.000_x.md"))
         self.assertTrue(in_scope("subcore_03.010_x.md"))
+        self.assertTrue(in_scope(f"{OFFICES_DIR}/subcore_07.010_x.md"))
         self.assertFalse(in_scope("core_05.010_x.md"))
         self.assertFalse(in_scope("core_00.000_preamble.md"))
         self.assertFalse(in_scope("core_02.000_values_principles.md"))
