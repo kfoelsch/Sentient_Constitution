@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2816
+# Archived doc_architecture move history: moves 2813–2817
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -11,3 +11,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and fifteenth move (Split Chapter Thirteen disclosure translations, custodian, asked in session, 2026-12-27).** Reused the earlier §3.1 translations in separate drafts for §§3.1.1–3.1.2 across 19 languages. Checked the signed baseline and updated citation titles and the tracker. The changed §3.1.3 remains pending. Drafts remain unreviewed and unpublished. Committed.
 
 **Two thousand eight hundred and sixteenth move (Draft consular and contracting office translations, custodian, asked in session, 2026-12-27).** Added Subcore 7-O §2 and 7-R §§2 and 6 in all 19 languages. Checked the historical signed administrative text and citation or layout changes. Other changed text remains pending. Updated coverage and the tracker. Drafts are unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and seventeenth move (Reconcile citation titles in translation drafts, custodian, asked in session, 2026-12-27).** Updated verified citation-title changes across Chapters 13–17 and 21–23 in all 19 languages. Chapter 22 §5.2 also replaces an Urdu paragraph in the Arabic draft. Preserved older pins for substantive changes, refreshed coverage hashes, and updated the tracker. Drafts remain unreviewed and unpublished. Committed.
