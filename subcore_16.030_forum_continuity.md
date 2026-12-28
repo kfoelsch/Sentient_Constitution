@@ -48,11 +48,13 @@ An outage, a capture, or a staffing collapse can stop a forum just when harm is 
 
 Emergency forum operation must preserve, to the greatest feasible extent:
 
-- baseline challenge rights;
-- access to emergency relief;
-- reviewability of coercive or materially rights-affecting action;
-- auditability of emergency decisions;
-- a path back to ordinary independent adjudication.
+- *Contest and urgent relief:*
+  - baseline challenge rights;
+  - access to emergency relief; and
+  - reviewability of coercive or materially rights-affecting action.
+- *Auditability and return to ordinary review:*
+  - auditability of emergency decisions; and
+  - a path back to ordinary independent adjudication.
 
 Emergency simplification must not become a pretext to extinguish contestability.
 
@@ -63,21 +65,25 @@ Emergency simplification must not become a pretext to extinguish contestability.
 
 Continuity mode may activate only on documented findings such as:
 
-- inability to constitute lawful independent panels at ordinary scale;
-- physical or digital infrastructure outage materially impairing filing, record access, hearing, or publication;
-- emergency incapacity or absence of required judicial or administrative personnel;
-- credible capture or compromise indicators affecting ordinary routing or decision security;
-- family-level capture activation under **CF-15.425 §5.8** (*Family-Level Capture Activation*);
-- overlapping crisis conditions that make ordinary scheduling constitutionally inadequate for emergency matters.
+- *Capacity, staffing, and infrastructure disruption:*
+  - inability to constitute lawful independent panels at ordinary scale;
+  - physical or digital infrastructure outage materially impairing filing, record access, hearing, or publication; and
+  - emergency incapacity or absence of required judicial or administrative personnel.
+- *Capture, compromise, and overlapping crisis:*
+  - credible capture or compromise indicators affecting ordinary routing or decision security;
+  - family-level capture activation under **CF-15.425 §5.8** (*Family-Level Capture Activation*); and
+  - overlapping crisis conditions that make ordinary scheduling constitutionally inadequate for emergency matters.
 
 Activation records must state:
 
-- the trigger condition;
-- affected forum family or families;
-- expected scope and duration;
-- what rights-protective functions must continue without interruption;
-- who authorized activation;
-- when independent review will occur.
+- *Trigger, scope, and continuity floor:*
+  - the trigger condition;
+  - affected forum family or families;
+  - expected scope and duration; and
+  - what rights-protective functions must continue without interruption.
+- *Authorization and review:*
+  - who authorized activation; and
+  - when independent review will occur.
 
 Shared expiry, reauthorization, restoration, and closure-evidence requirements follow [**CS-4.345**](z_corpus_systems/cs_04.345_design_testing_verification_deployment.md#cs-4345-system-lifecycle) (*System lifecycle*), where constitutional-system continuity is implicated. Forum activation records add the **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) routing and family-specific adjudication details listed here.
 
@@ -88,12 +94,14 @@ Shared expiry, reauthorization, restoration, and closure-evidence requirements f
 
 In any degraded or emergency mode, the system must preserve at minimum:
 
-- intake for urgent matters;
-- emergency interim-relief authority;
-- routing or triage sufficient to identify Rights-Floor, [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), and safety-critical cases;
-- record preservation and chain of custody under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
-- a way to challenge emergency orders;
-- a path to restore ordinary forum review when feasible.
+- *Urgent intake, relief, and triage:*
+  - intake for urgent matters;
+  - emergency interim-relief authority; and
+  - routing or triage sufficient to identify Rights-Floor, [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), and safety-critical cases.
+- *Records, challenge, and restoration:*
+  - record preservation and chain of custody under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - a way to challenge emergency orders; and
+  - a path to restore ordinary forum review when feasible.
 
 ### 6. Temporary Quorum and Provisional Authority
 
@@ -137,12 +145,14 @@ If the emergency condition includes credible capture, concealment, or compromise
 
 Family-capture continuity applies when **CF-15.425 §5.8** (*Family-Level Capture Activation*) activation displaces a forum family as a whole or materially limits its ordinary control over intake, panel formation, merits adjudication, questions for ruling, appeal, publication, record custody, emergency relief, or restoration. The continuity record must state:
 
-- the affected forum family and functions;
-- the backup family, external reviewer, or Constitutional certification path responsible for activation oversight;
-- which urgent matters remain available for intake and emergency relief;
-- how evidence, filings, timestamps, panel-formation records, recusal records, publication records, and emergency orders are preserved outside the compromised chain;
-- what ordinary matters are frozen, transferred, narrowed to emergency handling, or held for restoration review;
-- when activation status will be reviewed and what evidence is needed for restoration.
+- *Scope, oversight, and urgent intake:*
+  - the affected forum family and functions;
+  - the backup family, external reviewer, or Constitutional certification path responsible for activation oversight; and
+  - which urgent matters remain available for intake and emergency relief.
+- *Record custody, docket posture, and restoration:*
+  - how evidence, filings, timestamps, panel-formation records, recusal records, publication records, and emergency orders are preserved outside the compromised chain;
+  - what ordinary matters are frozen, transferred, narrowed to emergency handling, or held for restoration review; and
+  - when activation status will be reviewed and what evidence is needed for restoration.
 
 During family-capture continuity, the displaced family must not control record custody, emergency prioritization, public communications about the activation, or restoration findings. It may provide administrative assistance under safeguards set by the independent activation authority; that assistance must be logged and reviewable. Restricted-evidence handling must preserve contestability as far as lawful and feasible, and must not become a route for the compromised chain to hide the basis for activation or restoration.
 
@@ -159,11 +169,13 @@ Restoration from family-capture continuity requires independent findings that th
 
 Where capacity is insufficient for normal operations, forums must prioritize:
 
-- matters involving imminent loss of life or irreversible harm;
-- [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) needs likely to become impossible if delayed;
-- [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window**;
-- inability-to-form and anti-self-judging cases that block lawful merits adjudication;
-- matters where delay would predictably extinguish practical remedy.
+- *Imminent harm, perishable evidence, and coercive measures:*
+  - matters involving imminent loss of life or irreversible harm;
+  - [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation) needs likely to become impossible if delayed; and
+  - [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#prompt-review) (*Prompt review*): detention, seizure, exclusion, or comparable coercive measures needing review inside the **prompt-review window**.
+- *Blocked adjudication and expiring remedies:*
+  - inability-to-form and anti-self-judging cases that block lawful merits adjudication; and
+  - matters where delay would predictably extinguish practical remedy.
 
 The triage rule must be published in plain language accessible to everyday sentients.
 
@@ -190,12 +202,14 @@ Continuation beyond the published window requires reasoned reauthorization.
 
 When the triggering condition subsides, the system must enter a restoration mode that includes:
 
-- return to ordinary panel-formation and routing rules;
-- review of emergency orders that materially affected rights or structure, and a final ruling on each preliminary ruling of an emergency panel within the matter's own tier window, counted from restoration, under [Chapter Sixteen §7.4 Emergency Panels](core_16.000_forum_families_escalation_timeliness_support.md#74-emergency-panels);
-- publication or reconstruction of delayed records;
-- correction of continuity-period docket inaccuracies;
-- remediation for continuity failures that materially harmed parties;
-- assessment of whether fallback actions exceeded lawful scope.
+- *Ordinary operations and emergency-order review:*
+  - return to ordinary panel-formation and routing rules;
+  - review of emergency orders that materially affected rights or structure, and a final ruling on each preliminary ruling of an emergency panel within the matter's own tier window, counted from restoration, under [Chapter Sixteen §7.4 Emergency Panels](core_16.000_forum_families_escalation_timeliness_support.md#74-emergency-panels); and
+  - assessment of whether fallback actions exceeded lawful scope.
+- *Records, dockets, and remediation:*
+  - publication or reconstruction of delayed records;
+  - correction of continuity-period docket inaccuracies; and
+  - remediation for continuity failures that materially harmed parties.
 
 ### 12. Non-Compliant Emergency Patterns
 
@@ -204,13 +218,15 @@ When the triggering condition subsides, the system must enter a restoration mode
 
 The following are presumptively non-compliant unless clearly justified and corrected:
 
-- indefinite emergency forum mode without reauthorization;
-- emergency quorum use that concentrates durable control;
-- loss of docket identity or chain of custody under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
-- emergency orders with no later review path;
-- continuity activation used to bypass recusal, anti-self-judging, or publication obligations;
-- family-capture restoration controlled by the displaced or compromised family;
-- restoration without retrospective review of materially impactful emergency decisions.
+- *Unchecked duration and control concentration:*
+  - indefinite emergency forum mode without reauthorization;
+  - emergency quorum use that concentrates durable control; and
+  - continuity activation used to bypass recusal, anti-self-judging, or publication obligations.
+- *Record loss, unreviewed orders, and compromised restoration:*
+  - loss of docket identity or chain of custody under [Evidence Preservation](z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation);
+  - emergency orders with no later review path;
+  - family-capture restoration controlled by the displaced or compromised family; and
+  - restoration without retrospective review of materially impactful emergency decisions.
 
 <a id="13-reserve-substitute-and-surge-capacity"></a>
 ### 13. Reserve, Substitute, and Surge Capacity
@@ -235,12 +251,14 @@ The following are presumptively non-compliant unless clearly justified and corre
 
 Each forum family must maintain published reserve-capacity rules sufficient to reduce capture, deadlock, and operational failure. Those rules must address:
 
-- substitute or reserve adjudicators qualified to serve when ordinary members are unavailable, recused, incapacitated, or overloaded;
-- temporary cross-region, cross-district, or cross-division assistance within the same forum family;
-- lawful access to backup-forum activation where independence or composition failure prevents ordinary service;
-- surge staffing for foreseeable spikes in urgent filings, waves of classification challenges after a class line moves or an Operating Party on a shared system is reclassified, mass-harm events, election-period disputes, institutional-failure cascades, or comparable stress conditions;
-- training, competency-refresh, and readiness requirements for reserve personnel;
-- succession-effective administrative support for filing, records custody, scheduling, publication, and other materially binding forum-operation lanes.
+- *Adjudicator substitution and backup activation:*
+  - substitute or reserve adjudicators qualified to serve when ordinary members are unavailable, recused, incapacitated, or overloaded;
+  - temporary cross-region, cross-district, or cross-division assistance within the same forum family; and
+  - lawful access to backup-forum activation where independence or composition failure prevents ordinary service.
+- *Surge staffing, readiness, and administrative continuity:*
+  - surge staffing for foreseeable spikes in urgent filings, waves of classification challenges after a class line moves or an Operating Party on a shared system is reclassified, mass-harm events, election-period disputes, institutional-failure cascades, or comparable stress conditions;
+  - training, competency-refresh, and readiness requirements for reserve personnel; and
+  - succession-effective administrative support for filing, records custody, scheduling, publication, and other materially binding forum-operation lanes.
 
 For the **Constitutional** forum family, reserve capacity must include the constitutional-review reserve roster required by [Subcore 15-B §8 Review-Body Assignment and the Constitutional Review Panel](subcore_15.020_forum_case_seats_contest_routing.md#8-review-body-assignment-and-the-constitutional-review-panel) for manifest-constitutional-error review. That roster must be maintained as review readiness, not as a separate forum family or general appellate body.
 

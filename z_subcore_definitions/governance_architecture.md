@@ -21,30 +21,35 @@ This file is the constitutional owner of definitions on **governance architectur
 - **Principle-layer interface:** read with [Chapter Two §16.4 Aligned Self-Organization](../core_02.040_stewardship_capacity_principles.md#164-aligned-self-organization). That principle explains how sentient-initiated and community-initiated constitutional work receives a real procedural path without allowing incumbents to monopolize initiative or review. It is not a grant of governing, enforcement, coercive, or decision-making authority and is not an additional definition in this group.
 
 **Topic group members.** This group comprises:
-- **Core governance and structural design:**
-  - [Decentralization](governance_architecture.md#defa-s42-decentralization) — placement of authority at the least centralized scale that can satisfy binding requirements.
-  - [Governance](governance_architecture.md#defa-s43-governance) — structures, rules, and processes by which systems are directed and held accountable.
-  - [Standardization](governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
-- **Binding acts and records:**
-  - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
-  - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
+- **Governance, binding acts, and market controls:**
+  - *Core governance and structural design:*
+    - [Decentralization](governance_architecture.md#defa-s42-decentralization) — placement of authority at the least centralized scale that can satisfy binding requirements.
+    - [Governance](governance_architecture.md#defa-s43-governance) — structures, rules, and processes by which systems are directed and held accountable.
+    - [Standardization](governance_architecture.md#defa-s410-standardization) — the default of one common, published, openly available form for terms, interfaces, procedures, and like cases wherever no binding reason supports variation.
+  - *Binding acts and records:*
+    - [Materially Binding Act](governance_architecture.md#defa-s33-materially-binding-act) — an attributable act under constitutional, adopted, or delegated authority that materially creates, changes, confirms, suspends, or ends a right, duty, status, standing, permission, allocation, record, or operating state, and that others must follow or may rely on as settled.
+    - [Materially Binding Act Record](governance_architecture.md#defa-s34-materially-binding-act-record) — the attributable, versioned official record for a materially binding act; short form: **Act Record**.
+  - *Market concentration controls:*
+    - [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
+    - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) — operational trigger for high scrutiny when material concentration reaches problematic levels.
+    - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure) — principle-layer discipline for contestable productive conditions.
 - **Covered bodies, influence, and integrity:**
-  - [Covered Body](governance_architecture.md#defa-s41-covered-body) — an organized body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
-  - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-F has occurred in or around a covered body; it starts an independent investigation and is not a finding.
-  - [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
-  - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
-  - [Material Control Line](governance_architecture.md#defa-s48-material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
-  - [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
-- **Market concentration controls:**
-  - [Consolidation Ceiling](markets_incentives_innovation.md#defa-s51-consolidation-ceiling) — adopter-set early-warning trigger whose crossing presumes non-compliance until rebutted.
-  - [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) — operational trigger for high scrutiny when material concentration reaches problematic levels.
-  - [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure) — principle-layer discipline for contestable productive conditions.
+  - *Covered bodies and triggers:*
+    - [Covered Body](governance_architecture.md#defa-s41-covered-body) — an organized body that exercises decision, adjudicative, or interpretive authority over others and that **Article XV** (*Non-Capture and Integrity of Office*) covers: every forum, every Stakeholder System Participation body, and the appointing authorities and adopting institutions that seat and remove their members.
+    - [Integrity Trigger](governance_architecture.md#defa-s45-integrity-trigger) — a report or sign, stating its basis, that corruption, capture, concealment, or a like category named in Subcore 4-F has occurred in or around a covered body; it starts an independent investigation and is not a finding.
+    - [Public Figure](governance_architecture.md#defa-s49-public-figure) — a sentient who holds or has held public office, a Primary Role, or a seat in a covered body, or is a candidate for one, or who is widely known to the public, such as a celebrity.
+  - *Interested parties, influence, and control lines:*
+    - [Interested Party](governance_architecture.md#defa-s46-interested-party) — for a particular matter, a sentient, institution, or system with a material stake in the outcome, and anyone, or any system, acting for it or inside its Material Control Line.
+    - [Major Influencer](governance_architecture.md#defa-s47-major-influencer) — an interested party whose spending or staff to influence covered bodies passes a threshold set in Subcore 7-I; its major-influencer record is an Essential Record.
+    - [Material Control Line](governance_architecture.md#defa-s48-material-control-line) — the real chain of practical power that can materially affect a required seat's independent judgment or action on a particular act.
 - **Required seats and roles:**
-  - [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.
-  - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
-  - [Primary Role](governance_architecture.md#defa-s35-primary-role) — a seat or office that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others.
-  - [Record Seat](governance_architecture.md#defa-s37-record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
-  - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
+  - *Operational and authorization seats:*
+    - [Initiating Seat](governance_architecture.md#defa-s32-initiating-seat) — the role that requests, proposes, operates, claims, or otherwise begins a particular act.
+    - [Verify-or-Authorize Seat](governance_architecture.md#defa-s39-verify-or-authorize-seat) — the role that checks evidence and authority against the governing standard and determines whether the act may proceed.
+    - [Primary Role](governance_architecture.md#defa-s35-primary-role) — a seat or office that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others.
+  - *Record and contest seats:*
+    - [Record Seat](governance_architecture.md#defa-s37-record-seat) — the role that enters, amends, holds, preserves, and publishes the official record of the determination.
+    - [Contest Seat](governance_architecture.md#defa-s31-contest-seat) — the role that receives and reviews a challenge, orders correction or limits where authorized, and routes issues outside its authority.
 
 *Measurements (family routing):* Measured under the Accountability measurement family. Find the concrete measures on [Material Control Line](governance_architecture.md#defa-s48-material-control-line), [Interested Party](governance_architecture.md#defa-s46-interested-party), the four seat definitions, [Market Structure](markets_incentives_innovation.md#defa-s53-market-structure), and [Market Concentration Threshold](markets_incentives_innovation.md#defa-s52-market-concentration-threshold) below.
 
@@ -63,15 +68,18 @@ This file is the constitutional owner of definitions on **governance architectur
 
 The [shared governance rule](#governance-architecture-decentralization-and-concentration) sets the group’s scope and joint invocation conditions for all three parts of this group.
 
-- [Contest Seat](#defa-s31-contest-seat)
-- [Initiating Seat](#defa-s32-initiating-seat)
-- [Materially Binding Act](#defa-s33-materially-binding-act)
-- [Materially Binding Act Record](#defa-s34-materially-binding-act-record)
-- [Primary Role](#defa-s35-primary-role)
-- [Record Custodian](#defa-s36-record-custodian)
-- [Record Seat](#defa-s37-record-seat)
-- [Record-Opening Authority](#defa-s38-record-opening-authority)
-- [Verify-or-Authorize Seat](#defa-s39-verify-or-authorize-seat)
+- **Four-seat architecture:**
+  - [Contest Seat](#defa-s31-contest-seat)
+  - [Initiating Seat](#defa-s32-initiating-seat)
+  - [Record Seat](#defa-s37-record-seat)
+  - [Verify-or-Authorize Seat](#defa-s39-verify-or-authorize-seat)
+- **Binding acts and primary roles:**
+  - [Materially Binding Act](#defa-s33-materially-binding-act)
+  - [Materially Binding Act Record](#defa-s34-materially-binding-act-record)
+  - [Primary Role](#defa-s35-primary-role)
+- **Record custody and opening:**
+  - [Record Custodian](#defa-s36-record-custodian)
+  - [Record-Opening Authority](#defa-s38-record-opening-authority)
 
 ---
 
@@ -351,11 +359,13 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 - **What it is**
   - **In scope:**
     - **Covers:** A seat or office in an institution that decides, reviews, audits, certifies, or oversees matters on others' behalf, or exercises binding authority over others. It includes:
-      - a seat in an assembly, a forum panel, or an Independent Body;
-      - an executive office;
-      - a certifier, auditor, or reviewer seat;
-      - a verify-or-authorize, record, or contest seat; and
-      - a standing advisory seat whose advice a rule requires the decider to follow or answer.
+      - *Governing and executive seats:*
+        - a seat in an assembly, a forum panel, or an Independent Body; and
+        - an executive office.
+      - *Assurance, four-seat, and binding advisory seats:*
+        - a certifier, auditor, or reviewer seat;
+        - a verify-or-authorize, record, or contest seat; and
+        - a standing advisory seat whose advice a rule requires the decider to follow or answer.
     - **Rule:** Apply the definition to institutional seats exercising the listed authority over others.
     - **Not a defense:** Ordinary employment without such authority does not establish a Primary Role.
   - **Out of scope:** Ordinary employment that exercises no such authority, volunteer work, and one-off service drawn by lot for a single matter are not Primary Roles. A role held only as part of another Primary Role in the same institution, such as a committee seat within one's own assembly, is part of that role and not a second one.
@@ -607,16 +617,19 @@ The short form for **Materially Binding Act Record** in this Constitution is **A
 
 The [shared governance rule](#governance-architecture-decentralization-and-concentration) sets the group’s scope and joint invocation conditions for all three parts of this group.
 
-- [Covered Body](#defa-s41-covered-body)
-- [Decentralization](#defa-s42-decentralization)
-- [Governance](#defa-s43-governance)
-- [Independence](#defa-s44-independence)
-- [Integrity Trigger](#defa-s45-integrity-trigger)
-- [Interested Party](#defa-s46-interested-party)
-- [Major Influencer](#defa-s47-major-influencer)
-- [Material Control Line](#defa-s48-material-control-line)
-- [Public Figure](#defa-s49-public-figure)
-- [Standardization](#defa-s410-standardization)
+- **Governance and structural design:**
+  - [Decentralization](#defa-s42-decentralization)
+  - [Governance](#defa-s43-governance)
+  - [Standardization](#defa-s410-standardization)
+- **Covered bodies, independence, and triggers:**
+  - [Covered Body](#defa-s41-covered-body)
+  - [Independence](#defa-s44-independence)
+  - [Integrity Trigger](#defa-s45-integrity-trigger)
+  - [Public Figure](#defa-s49-public-figure)
+- **Interests, influence, and control lines:**
+  - [Interested Party](#defa-s46-interested-party)
+  - [Major Influencer](#defa-s47-major-influencer)
+  - [Material Control Line](#defa-s48-material-control-line)
 
 ---
 
@@ -702,12 +715,14 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - **What it is**
   - **In scope:**
     - **Covers:** Put decision authority at the least centralized and smallest scale that can still satisfy every binding evaluation requirement. These include:
-      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
-      - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
-      - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact);
-      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance); and
-      - system-wide evaluation.
+      - *Constitutional constraints and materiality:*
+        - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
+        - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); and
+        - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact).
+      - *Dependency, scaling, and system-wide review:*
+        - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+        - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance); and
+        - system-wide evaluation.
     - **Rule:** Place decision authority at the least centralized and smallest scale that satisfies all binding evaluation requirements.
     - **Not a defense:** Routine task assignment alone does not establish decision-authority placement.
   - **Out of scope:** ordinary team task assignment or local operations detail with no decision-authority placement stake.
@@ -782,11 +797,13 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
   - A claimed Governance arrangement remains in scope for evaluation when it seeks to seize, displace, bypass, or materially obstruct authority assigned through a valid constitutional authorization pathway. This rule does not prohibit challenge, review, amendment, replacement, or emergency action carried out through constitutionally authorized challenge, review, amendment, replacement, or emergency pathways.
   - **Primary failure:**
     - Governance arrangements that materially:
-      - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](accountability_and_redress.md#defa-s17-contestability), or [Accountability](apex_accountability_leg.md#accountability);
-      - produce or entrench [System Capture](capture_and_resistance.md#defc-s102-system-capture) without mitigation when such capture is materially prohibited;
-      - normalize permanent emergency;
-      - suppress correction; or
-      - entrench capture while preserving procedure only in name.
+      - *Defeat oversight and accountability:*
+        - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](accountability_and_redress.md#defa-s17-contestability), or [Accountability](apex_accountability_leg.md#accountability); or
+        - suppress correction.
+      - *Entrench capture or permanent emergency:*
+        - produce or entrench [System Capture](capture_and_resistance.md#defc-s102-system-capture) without mitigation when such capture is materially prohibited;
+        - normalize permanent emergency; or
+        - entrench capture while preserving procedure only in name.
     - a Governance label or formal structure that has no real effect in the situation being evaluated.
     - attempting to seize, displace, bypass, or materially obstruct constitutionally assigned authority, even when the attempted subversion does not succeed.
 
@@ -1066,11 +1083,13 @@ The [shared governance rule](#governance-architecture-decentralization-and-conce
 - **What it is**
   - **In scope:**
     - **Covers:** For a particular act, the set of sentients, offices, systems, or governing bodies connected through practical power that could materially affect a required seat's independent judgment or action. The power may be direct or indirect, formal or informal, and may include authority or leverage to:
-      - direct, approve, veto, or override the outcome;
-      - select or suppress evidence, or alter the governing standard for the act;
-      - reward, penalize, remove, or replace a seat holder because of the act;
-      - control access, resources, credentials, funding, data, or systems in a way that can affect the act; or
-      - prevent or materially delay routing, challenge, record preservation, correction, or remedy.
+      - *Direct outcomes, standards, and seat holders:*
+        - direct, approve, veto, or override the outcome;
+        - select or suppress evidence, or alter the governing standard for the act; and
+        - reward, penalize, remove, or replace a seat holder because of the act.
+      - *Control resources or obstruct process:*
+        - control access, resources, credentials, funding, data, or systems in a way that can affect the act; or
+        - prevent or materially delay routing, challenge, record preservation, correction, or remedy.
 
       A Material Control Line may run upward, downward, or across formal reporting structures, including through affiliates, contractors, funding relationships, technical administration, proxies, or automated systems.
     - **Rule:** Trace practical power that could materially affect a required seat’s independent judgment or action for the particular act.
