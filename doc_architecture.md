@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2807:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2807_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2807_ARCHIVED_2026-12-27.md) (base commit `5a557d782c`). Entries retain their original wording.
-
-**Two thousand eight hundred and eighth move (Name the National and Regional Economic Gauges, custodian decision, 2026-12-27, changes meaning).** Changes move 2770. The cycle gauge of Subcore 17-B §5 is now the National Economic Gauge, and each region has a Regional Economic Gauge with the same formula and marks. The national gauge sets how much a national tier spends and saves and the strength of the debt brake. The regional gauges set where adjustable spending goes, and a region's own adjustable spending and reserve (new §5.4). *Moving Against the Economy Is the Default* is now §5.5. Added Def.C-I46 and Def.C-I47 to Chapter Three. Updated Chapter Seventeen §3, Subcores 7-C, 7-H, 7-P, 7-Q, and 7-U, and CI-7.210. Committed.
+**Historical moves 2626–2808:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2808_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2808_ARCHIVED_2026-12-27.md) (base commit `78912e7d90`). Entries retain their original wording.
 
 **Two thousand eight hundred and ninth move (Reconcile Subcore 4-G translation pins, custodian, asked in session, 2026-12-27).** Reconciled 55 headings across 19 languages against the signed baseline and the navigation-only change to §12.3.2. Section 12.2.2 changed substantively and retains its earlier pin for review. Updated the translation tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and fifty-sixth move (Prepare fixed corpus paths, custodian, asked in session, 2026-12-28).** Replaced fixed implementation and definition folder names in the footer chain, selected indexes, generators, and audits with the shared path names. The current layout and reader-facing text remain unchanged. This is preparation only: the remaining migration work and folder moves are still outstanding.
 
 **Two thousand eight hundred and fifty-seventh move (Preserve router audit coverage for the folder migration, custodian, asked in session, 2026-12-28).** Switched the router's implementation folder list to the shared path names. A disposable trial of the planned layout showed that the audit otherwise read only the router file; with this change it reads the same 62 files as before. No corpus folder or translation moved.
+
+**Two thousand eight hundred and fifty-eighth move (Prepare router index output and reference audit paths, custodian, asked in session, 2026-12-28).** Updated the router audit and generated-index descriptions to use the shared joint-structure folder name, and the corpus-reference audit to use the shared implementation folder names. Their output is unchanged on the present layout. The folder migration and its translation update remain outstanding.
 
 **Next file:** [README.md](README.md)
