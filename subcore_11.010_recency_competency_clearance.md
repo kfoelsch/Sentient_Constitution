@@ -107,6 +107,8 @@ Illustrative weights at whole-year ages (exact day counts may differ slightly):
 | 45 | 0.044 |
 | 50+ | none (historical only) |
 
+The same default formula, with no stricter rule, sets how unused contribution credit fades under [Chapter Eleven §4.6 Contribution Credit](core_11.000_contribution_consequences.md#46-contribution-credit).
+
 The system applies the weight to each contribution separately. After 50 years, a contribution remains in the historical record but supplies no current clearance weight. Continuing or maintained contribution may be evidenced by current Standing Records rather than treated as a single old event. No recency rule applies to unresolved violation: passage of time alone does not correct, remedy, supersede, or resolve it.
 
 When a contribution or its currentness inputs are contested, the system must still assemble and preserve the automatic calculation, route the contest for authorized review, and keep the result inspectable. Contest does not erase the historical contribution record.

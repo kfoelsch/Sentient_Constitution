@@ -69,7 +69,7 @@ Public Essentials Supply Office is the constitutional owner of the **Public Esse
   - help comes before the fix, under [Subcore 4-H §6 No One Waits for Supply](../subcore_04.080_securing_essentials.md#6-no-one-waits-for-supply); and
   - no single supplier can cut a place off without another way being ready;
 - **Fairness:**
-  - what the office funds is given by need, under a rule published in advance, and never by wealth, status, connections, political favor, or past contribution; and
+  - what the office funds is given by need, under a rule published in advance, and never by wealth, status, connections, political favor, or past contribution. The one exception is contribution credit used for [advanced education](../z_subcore_definitions/development_family_care.md#defp-i13-advanced-education) under [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit); and
   - anyone able to supply may compete for its contracts on the same terms, new entrants included.
 
 <a id="2-why-the-public-essentials-supply-office-exists"></a>
@@ -266,7 +266,7 @@ The office secures treatment places on these terms:
 The office secures places to learn on these terms:
 
 - **Every age:** it covers early learning, schooling, trades, retraining, and learning later in life.
-- **Any path:** schools, cooperatives, community groups, home learners, and self-paced programs may all be backed. A provider that receives money meets [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*), and charges learners nothing for basic education.
+- **Any path:** schools, cooperatives, community groups, home learners, and self-paced programs may all be backed. A provider that receives money meets [Article IV-A](../core_04.000_rights_part_a.md#article-iv-a-equal-educational-access) (*Equal Educational Access*), and charges learners nothing for [foundational education](../z_subcore_definitions/development_family_care.md#defp-i12-foundational-education).
 - **Teachers and support:** a place counts only if it has teachers, and the help a disabled learner needs to take part as an equal.
 - **No say in teaching:** money never depends on what is taught beyond the Rights Floor, on the views of a provider, or on test results. [Public Education Office](subcore_07.living_education.md#public-education-office) gives guidance and tests, and does not decide who is funded.
 

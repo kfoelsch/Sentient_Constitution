@@ -17,6 +17,8 @@ This file is the constitutional owner of definitions on **development, family, a
 |---|---|
 | Def.P-S4 | Family, Care, Reproductive Autonomy, and Instantiation |
 | Def.P3 | Developing Sentient, Best-Interest Standard, and Graduated Capability |
+| Def.P-I12 | Foundational Education |
+| Def.P-I13 | Advanced Education |
 
 ---
 
@@ -715,6 +717,96 @@ See **Anti-Segmentation Principle**.
     - a youth seat filled by a sentient outside the window, or left empty while an eligible candidate is available;
     - a test that uses calendar age, instantiation date, or a substrate lifespan table in place of developing status; or
     - a youth seat used to cap the number of young or developing sentients on an organized body, or to discount the holder's voice.
+
+---
+
+<a id="foundational-education"></a>
+
+### Def.P-I12 Foundational Education
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
+- Cluster component: none.
+- Read with:
+  - [Advanced Education](development_family_care.md#defp-i13-advanced-education), and
+  - [Educational Agency](agency_consent_expression.md#defp41-educational-agency).
+
+</details>
+
+<br>
+
+*In plain terms: **foundational education** is everything from early childhood through the end of high school, or its equal for any substrate, at whatever age a sentient takes it. Everyone is owed it, free.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** Learning from early childhood through the end of upper secondary school, or its equal for any substrate. It includes catching up later in life and the retraining that **Article IV-C** (*Lifelong and Adaptive Learning and Contestability*) guarantees.
+    - **Rule:** Every sentient is owed foundational education, free of charge and at whatever age they take it. Contribution credit has no place in it.
+    - **Not a defense:** A learner's age, a missed year, or an unusual path does not move learning out of foundational education.
+  - **Out of scope:**
+    - learning after upper secondary school, which [Advanced Education](development_family_care.md#defp-i13-advanced-education) covers; and
+    - what is taught, which this entry does not decide.
+  - **Depends on:** none.
+<a id="foundational-education-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
+
+    **Primary assessment:** Evaluate whether:
+    1. every learner can reach and finish it without paying;
+    2. those who missed part of it can take it up later; and
+    3. the end point matches the skills of upper secondary school, whatever the program is called.
+<a id="foundational-education-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a learner charged for foundational education or turned away from it;
+    - a place given or refused because of contribution credit; or
+    - part of upper secondary school relabeled as advanced so that it can be charged for or rationed.
+
+---
+
+
+<a id="advanced-education"></a>
+
+### Def.P-I13 Advanced Education
+
+<details>
+<summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
+
+- Upstream: [Article IV](../core_04.000_rights_part_a.md#article-iv-right-to-sentient-centered-education) (*Right to Sentient-Centered Education*).
+- Cluster component: none.
+- Read with:
+  - [Foundational Education](development_family_care.md#defp-i12-foundational-education),
+  - [Publicly Supplied](efficiency_capacity_dependency.md#defc-i48-publicly-supplied), and
+  - [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit).
+
+</details>
+
+<br>
+
+*In plain terms: **advanced education** is what comes after high school: trade certificates, college, university, and research training.*
+
+- **What it is**
+  - **In scope:**
+    - **Covers:** Learning after the end of upper secondary school, or its equal for any substrate, such as trade certificates, college, university, and research training.
+    - **Rule:** Where advanced education is [Publicly Supplied](efficiency_capacity_dependency.md#defc-i48-publicly-supplied) and places are short, contribution credit may be used among those who meet the entry standard, under [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit).
+    - **Not a defense:** Credit does not stand in for meeting an entry standard.
+  - **Out of scope:**
+    - [Foundational Education](development_family_care.md#defp-i12-foundational-education), including catching up and guaranteed retraining at any age; and
+    - any practice license or clearance the learning leads to, which has its own rules.
+  - **Depends on:** [Foundational Education](development_family_care.md#defp-i12-foundational-education).
+<a id="advanced-education-a"></a>
+- **How to measure and assess**
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?*
+
+    **Primary assessment:** Evaluate whether:
+    1. entry standards are published, fair, and the same with or without credit; and
+    2. places kept open to those without credit are really open.
+<a id="advanced-education-c"></a>
+- **What must hold**
+  - **Primary failure:**
+    - a sentient admitted below the entry standard because of credit; or
+    - guaranteed retraining treated as advanced education so that it can be refused.
 
 ---
 

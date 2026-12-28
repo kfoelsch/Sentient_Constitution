@@ -69,7 +69,7 @@ Public Housing Office is the constitutional owner of **the public watch over hou
 - **A home:**
   - a sentient without shelter can ask for a safe place to stay at any hour, and gets one without first having to prove they deserve it;
   - a sentient at risk of losing a home can get help before it is lost; and
-  - homes and help the office funds are given by a rule published in advance, based on need, and never by wealth, status, connections, or political favor;
+  - homes and help the office funds are given by a rule published in advance, based on need, and never by wealth, status, connections, or political favor. Among homes beyond that need, contribution credit may be used under §5.3 (*Enough Homes at a Cost Sentients Can Bear*);
 - **A healthy home:**
   - treatment under the Healthy Homes Program costs the resident nothing; and
   - reporting a pest, radon, bad air, or another hazard never leads to blame, eviction, or a higher rent; and
@@ -235,6 +235,7 @@ The office funds homes that others build, buy, repair, or run, on these terms:
   - **Mixed and connected:** it does not concentrate poor households in one place, or fund homes cut off from work, care, learning, and transport.
 - **How they are supplied:**
   - **Open buying:** providers are chosen in the open under §8 (*Working with Other Bodies*), and publicly funded homes meet the published standards for safe, healthy, accessible homes.
+  - **Who comes next:** need always comes first. Where sentients wait for a home beyond that need, such as a preferred area, a larger home, or a transfer, contribution credit may be used under [Chapter Eleven §4.6 Contribution Credit](../core_11.000_contribution_consequences.md#46-contribution-credit).
   - **By the supply ladder:** it measures supply, chooses how far to step in, and lists the building, repair, and other work it needs under [Subcore 4-H Securing Essentials](../subcore_04.080_securing_essentials.md#subcore-4-h-securing-essentials).
 
 <a id="6-the-healthy-homes-program"></a>
