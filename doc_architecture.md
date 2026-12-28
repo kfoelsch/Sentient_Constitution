@@ -1760,16 +1760,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2874:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2874_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2874_ARCHIVED_2026-12-28.md) (base commit `2932bf1cc`). Entries retain their original wording.
-
-**Two thousand eight hundred and seventy-fifth move (Add five more safeguards to public draws, custodian decision, asked in the project thread, 2026-12-28).** In [Subcore 7-A](z_subcore_offices/subcore_07.services_electoral.md) §§8.2 to 8.5, these new duties hold in both the randomizer draw and the selection draw:
-- **Tamper-proof tokens:** independent inspectors confirm that tokens and containers favor no code, the set used is picked by lot from several sealed sets, and the tokens are inspected again afterward.
-- **Seat not named:** drawers learn which seat they filled only when the results are opened.
-- **Searched and sealed:** each room is searched for hidden devices and sealed until the draw starts.
-- **Fixed times and separate rooms:** both sides start and hand over at the same published times, and their rooms share no wall, window, or air duct.
-- **No reward and protected reporting:** for a published period, drawers take no benefit from those they helped seat or their new body, and they can report any approach under Protected Reporting.
-
-A draw is also void where the tokens fail the second inspection.
+**Historical moves 2813–2875:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2875_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2875_ARCHIVED_2026-12-28.md) (base commit `e15fe3989`). Entries retain their original wording.
 
 **Two thousand eight hundred and seventy-sixth move (Add a location draw that picks the facility for each public draw, custodian proposal, asked in the project thread, 2026-12-28).** A **location draw** now comes before the randomizer draw and the selection draw, so the procedure is a three-round blind draw with six blind sides. In [Subcore 7-A](z_subcore_offices/subcore_07.services_electoral.md) the new §8.3 *The Three Draws* sets it out. New duties: each region keeps a drawing facility to one published standard, in its capital unless the adopter publishes another place; the Electoral Office and an Integrity registrar assign each sitting of draws to a facility by the same blind method, for local, regional, and national seats alike; a facility is left out where the seat serves its own region; the choice is announced only when observers and drawers must set out; and an adopter with fewer than three facilities shares them. A void draw starts again from the location draw. §8.2 became §§8.2 and 8.3, and the old §§8.3 to 8.6 are now §§8.4 to 8.7, with their links. Matching edits: Chapter Seven §3.3.2, Subcore 19-D §§5.1 and 6.1, Subcore 10-B §9.2.2, Subcore 7-G §8, and Subcore 7-AL §7.2.
 
