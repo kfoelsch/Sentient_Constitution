@@ -145,7 +145,9 @@ The lead forum coordinates the certification sequence while the record holder ma
 
 *In plain terms: what the Technical, Sentient, Institutional, and Constitutional Forums each contribute to a system certification. The Integrity lead and the Environment role are stated in Subcore 8-D itself.*
 
-Each family's role is bounded as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) states; the Integrity role is in [Subcore 8-D §3.1.3 Integrity Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#313-integrity-forums) and the Environment role in [Subcore 8-D §3.1.4 Environment Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#314-environment-forums).
+Each family's role is bounded as [Subcore 8-D §3.1 Forum Supervision and Component Roles](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#31-forum-supervision-and-component-roles) states.
+
+The Integrity role is in [Subcore 8-D §3.1.3 Integrity Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#313-integrity-forums) and the Environment role in [Subcore 8-D §3.1.4 Environment Forums](subcore_08.040_system_alignment_certification_forum_process_outcomes.md#314-environment-forums).
 
 <a id="41-technical-forums"></a>
 

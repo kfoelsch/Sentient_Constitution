@@ -121,7 +121,12 @@ It is a compliance line, not a stage target. At the Emergency setting it stays a
 
 **Interim relief.** Tier A matters must not wait for full merits before lawful interim protection, evidence preservation, or gated-pathway-scoped safeguards where delay would compound dependency-vulnerable harm.
 
-**Institution mirror.** Remedy systems under [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability), **CI-18.210** (*Remedy systems and institutional redress capacity*), and **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*) must publish compatible intake and acknowledgment windows; forum delay must not be used to defeat institution-side redress duties. The same systems must publish the lock-to-remedy figures **CF-15.445 §5** (*Metric Registry and Reporting Taxonomy*) requires so a tripped [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire is visible from outside the starved body.
+**Institution mirror.** Remedy systems must publish compatible intake and acknowledgment windows, and forum delay must not be used to defeat institution-side redress duties:
+
+- [Chapter Thirteen §5.2 Remedy-System Durability](core_13.000_final_effect_restoration_enforcement.md#52-remedy-system-durability) and **CI-18.210** (*Remedy systems and institutional redress capacity*);
+- **CI-4.205** (*Transparency, participation, and accessible challenge and service pathways*).
+
+The same systems must publish the lock-to-remedy figures **CF-15.445 §5** (*Metric Registry and Reporting Taxonomy*) requires so a tripped [Chapter Twelve §3.4 Remedy Parity and Lock Preconditions](core_12.000_violation_consequences.md#34-remedy-parity-and-lock-preconditions) tripwire is visible from outside the starved body.
 
 Domain-scale walkthroughs with milestone illustrations: [Chapters Ten – Fifteen application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes).
 

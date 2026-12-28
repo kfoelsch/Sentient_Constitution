@@ -15,7 +15,9 @@ This page is the non-operative navigation home for the Forums layer. The substan
 - **Support, stress, and section families:**
   - How forensic support, investigation interfaces, and specialist chambers assist without capturing the forum
   - How performance, accessibility, records, staffing, continuity, fallback, and emergency adjudication keep hearings usable under stress
-  - Section families **CF-0.410** (*Scope, authority, and boundary rules*) and **CF-15.405** (*Forum formation, forum-structure mapping, and chamber structure*)–**CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*) carry the detail (**CF-2** (*reserved family ID*) is unused — routing lives in the registry annex). Expand **Forums index** below when you need a specific file.
+  - Section families carry the detail (**CF-2** (*reserved family ID*) is unused — routing lives in the registry annex; expand **Forums index** below when you need a specific file):
+    - **CF-0.410** (*Scope, authority, and boundary rules*);
+    - **CF-15.405** (*Forum formation, forum-structure mapping, and chamber structure*)–**CF-15.470** (*Forum staffing, reserve capacity, shared administration, structural review, and structural records*).
 
 **Does not:**
 

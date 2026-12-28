@@ -214,7 +214,12 @@ The three subsections below apply the existing Chapter Fourteen (*Anti-Constitut
 
 *In plain terms: “click here to give up your core rights” clauses — buried in employment, platform, or service terms — are not a lawful way to silence audits, challenges, or appeals, and convenience alone is never a good enough excuse.*
 
-The following patterns are **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. They are stated here so that **purported waiver** and **pseudo-contract** devices are not mistaken for ordinary compliance disputes alone. [§4.1.1 Rights-Floor Waiver Conduct](#411-rights-floor-waiver-conduct) through [§4.1.3 Post-Employment Mobility-Restriction Conduct](#413-post-employment-mobility-restriction-conduct) state the three patterns; [§4.1.4 Non-Binding Effect](#414-non-binding-effect) and [§4.1.5 Criteria Routing](#415-criteria-routing) apply to all three.
+The following patterns are **anti-constitutional misconduct within this file’s scope** when verified under [Subcore 10-B §4.5 Verified-Input Gate](subcore_10.020_standing_assessment.md#45-verified-input-gate), on evidence that meets the verification standards of **Subcores 3-A to 3-C**, and assessed through the **Chapter Fourteen section 5** criteria for possible anti-constitutional misconduct designation. They are stated here so that **purported waiver** and **pseudo-contract** devices are not mistaken for ordinary compliance disputes alone.
+
+Structure of this subsection:
+
+- [§4.1.1 Rights-Floor Waiver Conduct](#411-rights-floor-waiver-conduct) through [§4.1.3 Post-Employment Mobility-Restriction Conduct](#413-post-employment-mobility-restriction-conduct): the three patterns;
+- [§4.1.4 Non-Binding Effect](#414-non-binding-effect) and [§4.1.5 Criteria Routing](#415-criteria-routing): rules applying to all three.
 
 <a id="411-rights-floor-waiver-conduct"></a>
 
@@ -1907,7 +1912,7 @@ It routes evaluation of the umbrella pattern into the existing ACMD criteria and
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §6 Non-Compliant Deployment with a Credible Sentience Indicator (Tier A)](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-6-non-compliant-deployment-with-a-credible-sentience-indicator-tier-a) and [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (including the Tier A non-compliant deployment with a credible sentience indicator vignette and the Question 3 routing patterns).
 
 **Previous file:** [core_14.000_misconduct_designation.md](core_14.000_misconduct_designation.md)
 

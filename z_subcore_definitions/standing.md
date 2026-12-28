@@ -706,7 +706,9 @@ See **Anti-Segmentation Principle**.
     - use **opaque** or **undisclosed standing** criteria;
     - use unverified allegations, provisional labels, or forum-phase material as adverse standing inputs;
     - use records that merge distinct subjects, scopes, record spans, or review statuses, or that place both axes in one Standing Record;
-    - use **netting**, **averaging**, offsetting, or substitution that displaces **Subcore 10-F §4** (*Automatic Integration, Review, and Continuity*) or **Chapter Eleven §3** (*Contribution Consequences*) through **Chapter Thirteen §3** (*Final Standing Effect*) or verified-input rules;
+    - use **netting**, **averaging**, offsetting, or substitution that displaces verified-input rules or:
+      - **Subcore 10-F §4** (*Automatic Integration, Review, and Continuity*);
+      - **Chapter Eleven §3** (*Contribution Consequences*) through **Chapter Thirteen §3** (*Final Standing Effect*);
     - use positive recognition or contribution credit to erase unresolved violations;
     - impose a restrictive **standing effect** broader, less reviewable, or less time-bounded than Article **XXIX** allows; or
     - apply a standing effect that suspends, waives, extinguishes, or reduces Rights-Floor minimums where Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) and Article **XXIX** forbid it, including:

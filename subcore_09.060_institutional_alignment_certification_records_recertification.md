@@ -535,7 +535,9 @@ When an Institution has a **governance violation**, review of each System in its
 
 *In plain terms: an Institutional Certification Record only works if sentients can push back when it is wrong. A challenge has to be real: able to reopen review, pause reliance, and reach the forum with authority over the point in dispute. A complaints box that changes nothing does not count.*
 
-This section covers **Phase VI, Operate** challenges to an Institutional Certification Record. Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) apply—including [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) and [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) below. This section states what is specific to an Institution and summarizes the rest.
+This section covers **Phase VI, Operate** challenges to an Institutional Certification Record. Reading Institution for system and the Institution's governing authority for operator, the rules of [Subcore 8-F §5 Challenging a Certification](subcore_08.060_system_alignment_certification_records_recertification.md#5-challenging-a-certification) apply.
+
+That includes [Subcore 8-F §5.1 When the Path Opens](subcore_08.060_system_alignment_certification_records_recertification.md#51-when-the-path-opens) and [Subcore 8-F §5.2 Contestability Paths](subcore_08.060_system_alignment_certification_records_recertification.md#52-contestability-paths) below. This section states what is specific to an Institution and summarizes the rest.
 
 In short, as Subcore 8-F §5 Challenging a Certification states it:
 

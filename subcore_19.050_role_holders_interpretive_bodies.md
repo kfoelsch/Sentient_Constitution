@@ -84,7 +84,11 @@ Who holds a role decides how power is used. If role criteria, removal pathways, 
 
 *In plain terms: every institution must publish clear, public rules for who can hold each role — what qualifies someone, what disqualifies them, who steps in if they leave, when they must rotate off for independence, and how they can be removed with fair process. Gatekeeping cannot be arbitrary or hidden.*
 
-This section states institutional owner duties: each institution must publish role criteria, qualification and disqualification standards, succession coverage, rotation or cooling-off rules where needed for independence, and a removal pathway with due process. Role assignment must not rely on arbitrary gatekeeping. Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency bar and clearance only after checking for a controlling general or special standing lock under [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [§4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
+This section states institutional owner duties: each institution must publish role criteria, qualification and disqualification standards, succession coverage, rotation or cooling-off rules where needed for independence, and a removal pathway with due process. Role assignment must not rely on arbitrary gatekeeping.
+
+Every role decision must apply the relevant [Chapter Eleven §3.2 Competency Bars and Clearances](core_11.000_contribution_consequences.md#32-competency-bars-and-clearances) competency bar and clearance only after checking for a controlling general or special standing lock:
+
+- [Chapter Twelve §3.2 Prevention — General Standing Locks](core_12.000_violation_consequences.md#32-prevention--general-standing-locks) and [Chapter Twelve §4.5 Special Locks](core_12.000_violation_consequences.md#45-special-locks).
 
 **Independent Bodies.** For a decision seat in an Independent Body, the role criteria and qualification standards published under this section are the competency gate for the draw under [Chapter Seven §4 Appointment by Sortition](core_07.000_independent_bodies.md#4-appointment-by-sortition). Everyone who passes the competency gate and clears the conflict screen enters the pool, and the seat is filled by lot, not by choice among them.
 

@@ -56,7 +56,7 @@ Core home: 03
 
 This file is the joint-structure implementation home for **CJS-3.115 §3** (*Audit process home*). The auditability and reconstructability annex of **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) is in [cjs_03.110_oversight_operations.md](cjs_03.110_oversight_operations.md#cjs-3110-3-oversight-auditability-and-reconstructability-terms-annex).
 
-*In plain terms: this is the shared audit-process home for systems, institutions, and forums — what auditing is, why we do it, how we do it, and when. The Rights Floor stays in **Article XVIII** (*Audit, Transparency, and Independent Verification*); the machine-facing checklists live in the **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit process home*)–**CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*) OP annexes.*
+*In plain terms: this is the shared audit-process home for systems, institutions, and forums — what auditing is, why we do it, how we do it, and when. The Rights Floor stays in **Article XVIII** (*Audit, Transparency, and Independent Verification*); the machine-facing checklists live in the **CJS-3.110** (*Oversight Leg Operations (oDef.2–oDef.6)*) OP annexes.*
 
 ## Purpose, Role, and Scope
 

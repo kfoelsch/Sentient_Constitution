@@ -424,7 +424,7 @@ Descriptors and attachments are limited in these ways:
 
 ---
 
-*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes): [CJS-14.105 §10 Question 3 Routing Patterns](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-10-question-3-routing-patterns) and the Question 3 continuations of [CJS-14.105 §8 Riparian cooperative restoration](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) and [CJS-14.105 §9 Watershed steward negligence](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement).
+*Worked examples (they add no rule):* [CJS-14.105 Application vignettes](z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-application-vignettes) (including the Question 3 routing patterns and the Question 3 continuations of the riparian cooperative restoration and watershed-steward negligence vignettes).
 
 **Previous file:** [subcore_10.050_integration_record_processing_order.md](subcore_10.050_integration_record_processing_order.md)
 

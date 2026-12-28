@@ -368,7 +368,9 @@ The following limits also apply:
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests. Protected interests include wellbeing-related resources under **Article III-A** (*Survival*), ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*), and the [Info-Sphere](privacy_and_information.md#defp-i5-info-sphere) under **Article XXII** (*Info-Sphere Integrity*). **Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit.
+    - **Covers:** The point at which a sentient's or collective's freedom of action must yield because it causes verifiable harm to another sentient's protected interests (**Article XII-C** (*Collective Harm Boundary and Enforcement Interface*) states this limit):
+      - ecological conditions under **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and wellbeing-related resources under **Article III-A** (*Survival*);
+      - the [Info-Sphere](privacy_and_information.md#defp-i5-info-sphere) under **Article XXII** (*Info-Sphere Integrity*).
     - **Rule:** Freedom of action must yield where it causes verifiable harm to protected interests under the stated conditions.
     - **Not a defense:** A claim of collective freedom does not override the protected interests.
   - **Out of scope:** Offense or preference alone, without a [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact) pathway, is not collective harm.

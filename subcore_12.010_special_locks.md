@@ -567,7 +567,9 @@ The lock is mandatory once its trigger is met, and it applies on the same terms 
 It closes care authority and unsupervised access without barring safe supervised contact or bodily reproduction:
 
 - **Gated pathway:**
-  - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient, under **Article VIII-A** (*Family and Care Relationships*), **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*), and **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
+  - care, guardianship, stewardship, or parent-system authority over a developing or dependent sentient under:
+    - **Article VIII-A** (*Family and Care Relationships*) and **Article VIII-E** (*Derived Sentients and the Parent-System Relationship*);
+    - **Article VIII-F** (*Developing Sentients, Best-Interest, and Graduated Capability*);
   - roles that carry unsupervised access to developing or dependent sentients; and
   - consenting on a new sentient's behalf under the Chapter Three (*Foundational Definitions*) definition of [*Instantiation Consent*](z_subcore_definitions/development_family_care.md#defp-s43-instantiation-consent).
 - **Does not by itself restrict:**

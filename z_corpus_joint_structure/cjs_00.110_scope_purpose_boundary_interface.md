@@ -81,7 +81,9 @@ This file is the joint-structure implementation home for **CJS-0.110** (*Scope, 
   - joint structural expectations and integration interfaces that apply when two or more implementation layers materially interact;
   - **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*): the shared implementation-corpus contract other layers cite;
 - **Identifiers, oDef, and routing:**
-  - section-identifier, **Def.*** / **oDef** home, and parse-mechanics rules for this corpus (**CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) through **CJS-3.140 §14** (*Operational Clusters*) in [cjs_03.140_odef_parse_mechanics.md](cjs_03.140_odef_parse_mechanics.md));
+  - section-identifier, **Def.*** / **oDef** home, and parse-mechanics rules for this corpus:
+    - **CJS-0.110 §1** (*Section Identifiers and Article References*);
+    - **CJS-3.140 §13** (*Operational Structure and Subsection-Local Terminology*) through **CJS-3.140 §14** (*Operational Clusters*) in [cjs_03.140_odef_parse_mechanics.md](cjs_03.140_odef_parse_mechanics.md);
   - reusable joint operational definitions (**oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23));
   - cross-implementation topic routing and domain-specific joint rules:
     - **CJS-0.105 §1** (*Cross-File Routing*) and **CJS-23.110** (*Specific joint interlocks*);
@@ -224,7 +226,7 @@ Where to put a definition:
 
 <br>
 
-*In plain terms: every implementation file (**CJS**, **CS**, **CI**, **CF**) cites this section as the shared starting rulebook — honor constitutional meaning, stay in assigned scope, route cross-layer topics through **[CJS-0.105 §1 Cross-File Routing](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)**, meet combined-satisfaction and [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) duties under [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) and [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer), satisfy domain-specific joint rules in **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*)–**CJS-6.105 §11** (*Classification Alignment for Supervised Scope*), and never weaken core requirements or Rights Floors.*
+*In plain terms: every implementation file (**CJS**, **CS**, **CI**, **CF**) cites this section as the shared starting rulebook — honor constitutional meaning, stay in assigned scope, route cross-layer topics through **[CJS-0.105 §1 Cross-File Routing](cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)**, meet combined-satisfaction and [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) duties under Chapter Two (*Values and Principles*), satisfy the domain-specific joint rules on support, hosting, and classification, and never weaken core requirements or Rights Floors.*
 
 This subsection is the shared starting contract those layers point to instead of copying long boilerplate.
 

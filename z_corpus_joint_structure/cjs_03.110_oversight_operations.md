@@ -24,9 +24,11 @@
 
 Core home: 03
 
-This file is the joint-structure implementation home for **Oversight leg (CJS-3.110 §2 (*Oversight: Reflexive Transparency and Accountability Terms*)–CJS-3.110 §6 (*Oversight: Integrity Assurance and Resilience Operations*) / oDef.2–oDef.6)**. It holds the **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) annex; the related **CJS-3.115 §3** (*Audit process home*) is in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3).
+This file is the joint-structure implementation home for **Oversight leg (CJS-3.110 §2 (*Oversight: Reflexive Transparency and Accountability Terms*)–CJS-3.110 §6 (*Oversight: Integrity Assurance and Resilience Operations*) / oDef.2–oDef.6)**.
 
 *In plain terms: These clusters carry the **Oversight** leg into working terms: making a system explain itself, keeping enough record to reconstruct what happened, scaling who may see what, verifying claims independently, and keeping assurance itself resilient. They must be read together, because one strong control cannot rescue a weak link elsewhere.*
+
+It holds the **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*) annex; the related **CJS-3.115 §3** (*Audit process home*) is in [cjs_03.115_audit_process.md](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3).
 
 ## Purpose, Role, and Scope
 
@@ -298,7 +300,7 @@ Transparency, audit, and verification-integrity duties
 
 <br>
 
-*In plain terms: this is the machine-facing auditability checklist for **CJS-3.110 §3 (*Oversight: Auditability and Reconstructability Terms (Annex)*) and CJS-3.115 §3** (*Audit Process Home (oDef.3)*). Start at the **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** for what / why / how / when.*
+*In plain terms: this is the machine-facing auditability checklist for **CJS-3.110 §3** (*Oversight: Auditability and Reconstructability Terms (Annex)*). Start at the **[CJS-3.115 §3 audit process home](cjs_03.115_audit_process.md#cjs-3115-3-audit-process-home-odef3)** for what / why / how / when.*
 
 The guidepost **oDef** rules below are the compliance checklist for the process home. They do not replace the what / why / how / when guide. Access levels and audit-output disclosure continue in **CJS-3.110 §4** (*Oversight: Transparency Levels and Audit-Access Terms*); independent claim verification continues in **CJS-3.110 §5** (*Oversight: Independent Verification and Claim-Integrity Terms*).
 
