@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T15:17:14+00:00",
+  "generated_at": "2026-12-28T15:34:36+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -5538,20 +5538,20 @@
       ]
     },
     "z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md": {
-      "total_lines": 872,
+      "total_lines": 1018,
       "sections": [
-        {"header":"CS-8.320: System Alignment Certification Illustrations","level":1,"line_start":1,"line_end":872,"anchor":null},
+        {"header":"CS-8.320: System Alignment Certification Illustrations","level":1,"line_start":1,"line_end":1018,"anchor":null},
         {"header":"CS-8.320 §2 Illustrative System Class Profiles","level":2,"line_start":72,"line_end":85,"anchor":"#cs-8320-1-purpose-role-and-scope"},
         {"header":"CS-8.320 §3 Reclassification","level":2,"line_start":86,"line_end":95,"anchor":null},
-        {"header":"CS-8.320 §4 Illustrative Whole-System Application by System Class","level":2,"line_start":96,"line_end":212,"anchor":null},
-        {"header":"CS-8.320 §5 Illustrative Data-Handling Application by System Class","level":2,"line_start":213,"line_end":282,"anchor":null},
-        {"header":"CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class","level":2,"line_start":283,"line_end":364,"anchor":null},
-        {"header":"CS-8.320 §7 Illustrative Educational-Capability Application by System Class","level":2,"line_start":365,"line_end":450,"anchor":null},
-        {"header":"CS-8.320 §8 Illustrative Cross-System Support Application by System Class","level":2,"line_start":451,"line_end":537,"anchor":null},
-        {"header":"CS-8.320 §9 Illustrative Nondiscrimination Application by System Class","level":2,"line_start":538,"line_end":620,"anchor":null},
-        {"header":"CS-8.320 §10 Illustrative Accessibility Application by System Class","level":2,"line_start":621,"line_end":707,"anchor":null},
-        {"header":"CS-8.320 §11 Illustrative Trustworthiness Application by System Class","level":2,"line_start":708,"line_end":819,"anchor":null},
-        {"header":"CS-8.320 §12 Illustrative Institution Walkthroughs","level":2,"line_start":820,"line_end":872,"anchor":null}
+        {"header":"CS-8.320 §4 Illustrative Whole-System Application by System Class","level":2,"line_start":96,"line_end":236,"anchor":null},
+        {"header":"CS-8.320 §5 Illustrative Data-Handling Application by System Class","level":2,"line_start":237,"line_end":318,"anchor":null},
+        {"header":"CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class","level":2,"line_start":319,"line_end":419,"anchor":null},
+        {"header":"CS-8.320 §7 Illustrative Educational-Capability Application by System Class","level":2,"line_start":420,"line_end":523,"anchor":null},
+        {"header":"CS-8.320 §8 Illustrative Cross-System Support Application by System Class","level":2,"line_start":524,"line_end":626,"anchor":null},
+        {"header":"CS-8.320 §9 Illustrative Nondiscrimination Application by System Class","level":2,"line_start":627,"line_end":727,"anchor":null},
+        {"header":"CS-8.320 §10 Illustrative Accessibility Application by System Class","level":2,"line_start":728,"line_end":832,"anchor":null},
+        {"header":"CS-8.320 §11 Illustrative Trustworthiness Application by System Class","level":2,"line_start":833,"line_end":965,"anchor":null},
+        {"header":"CS-8.320 §12 Illustrative Institution Walkthroughs","level":2,"line_start":966,"line_end":1018,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_19.305_critical_system_stewardship.md": {
