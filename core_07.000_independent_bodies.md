@@ -393,6 +393,8 @@ The offices in this category are:
 - **External Intelligence Office** ([External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office)): assesses threats from outside the adopter using open sources only. *Works with:* Risk, Consular and Treaty, Disclosure, Internal Intelligence, Defense Readiness, and the Defense Office.
 - **Internal Intelligence Office** ([Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office)): investigates spying, sabotage, and hostile infiltration on facts about conduct, with a forum's approval for each covert measure, and sets vetting standards and gives security advice to public bodies. *Works with:* External Intelligence, Exceptional Powers Review, Data Protection, Remedy and Restoration.
 
+**The Defense Office is not listed here.** It commands the defense forces, so the national assembly directs it, elects its Defense Commissioner, and may remove the Commissioner at any time. An Independent Body is free of all three, under [§3 What Makes a Body Independent](#3-what-makes-a-body-independent), and an armed force that no assembly could direct or dismiss would be a danger to everyone. Its rules are in [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
+
 <a id="839-services-to-sentients"></a>
 ##### 8.3.9 Services to Sentients
 
