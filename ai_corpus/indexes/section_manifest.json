@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T12:00:52+00:00",
+  "generated_at": "2026-12-28T12:06:33+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -5285,16 +5285,16 @@
       ]
     },
     "z_corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md": {
-      "total_lines": 279,
+      "total_lines": 322,
       "sections": [
-        {"header":"CJS-23.110: Specific Joint Interlocks and Shared Abstractions","level":1,"line_start":1,"line_end":279,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":68,"line_end":93,"anchor":null},
-        {"header":"CJS-23.110 §1 Hybrid Delegated Authority (Delegated Binding Bodies)","level":2,"line_start":94,"line_end":147,"anchor":"#cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies"},
-        {"header":"CJS-23.110 §1.1 Composition Minimum","level":3,"line_start":120,"line_end":134,"anchor":null},
-        {"header":"CJS-23.110 §1.2 Attachment Publication","level":3,"line_start":135,"line_end":147,"anchor":null},
-        {"header":"CJS-23.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model)","level":2,"line_start":148,"line_end":193,"anchor":null},
-        {"header":"CJS-23.110 §4 Class-Scaled Seat Staffing and Competency Redundancy","level":2,"line_start":194,"line_end":228,"anchor":null},
-        {"header":"CJS-23.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing","level":2,"line_start":229,"line_end":279,"anchor":null}
+        {"header":"CJS-23.110: Specific Joint Interlocks and Shared Abstractions","level":1,"line_start":1,"line_end":322,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":71,"line_end":98,"anchor":null},
+        {"header":"CJS-23.110 §1 Hybrid Delegated Authority (Delegated Binding Bodies)","level":2,"line_start":99,"line_end":161,"anchor":"#cjs-21-mandatory-hybrid-authority-composition-delegated-binding-bodies"},
+        {"header":"CJS-23.110 §1.1 Composition Minimum","level":3,"line_start":125,"line_end":145,"anchor":null},
+        {"header":"CJS-23.110 §1.2 Attachment Publication","level":3,"line_start":146,"line_end":161,"anchor":null},
+        {"header":"CJS-23.110 §3 Cross-Implementation Trust Integrity (Joint Operation Model)","level":2,"line_start":162,"line_end":220,"anchor":null},
+        {"header":"CJS-23.110 §4 Class-Scaled Seat Staffing and Competency Redundancy","level":2,"line_start":221,"line_end":264,"anchor":null},
+        {"header":"CJS-23.110 §5 Shared Procedural Abstractions for Delegated Bodies and Forum Routing","level":2,"line_start":265,"line_end":322,"anchor":null}
       ]
     },
     "z_corpus_joint_structure/cjs_reader_guide.md": {
@@ -5439,18 +5439,18 @@
       ]
     },
     "z_corpus_systems/cs_04.345_design_testing_verification_deployment.md": {
-      "total_lines": 433,
+      "total_lines": 488,
       "sections": [
-        {"header":"CS-4.345: System Lifecycle","level":1,"line_start":1,"line_end":433,"anchor":null},
-        {"header":"CS-4.345 §2 Personal, Isolated, and Experimental Systems","level":2,"line_start":102,"line_end":110,"anchor":"#cs-4345-1-purpose-role-and-scope"},
-        {"header":"CS-4.345 §3 Creative, Entertainment, and Expressive Systems","level":2,"line_start":111,"line_end":123,"anchor":null},
-        {"header":"CS-4.345 §4 Misclassification and Evasion","level":2,"line_start":124,"line_end":142,"anchor":null},
-        {"header":"CS-4.345 §5 Step-Up to Higher-Impact Systems","level":2,"line_start":143,"line_end":165,"anchor":null},
-        {"header":"CS-4.345 §6 Experimental Substrate Features and Systems","level":2,"line_start":166,"line_end":188,"anchor":null},
-        {"header":"CS-4.345 §7 Non-Experimental Systems","level":2,"line_start":189,"line_end":272,"anchor":null},
-        {"header":"CS-4.345 §8 Governance Continuity, Crisis Communications, and Exercises (High-Impact Systems)","level":2,"line_start":273,"line_end":338,"anchor":null},
-        {"header":"CS-4.345 §9 Self-Healing and Recovery-Path Integrity","level":2,"line_start":339,"line_end":386,"anchor":null},
-        {"header":"CS-4.345 §10 Recertification, Regression Testing, and Certification Defects","level":2,"line_start":387,"line_end":433,"anchor":null}
+        {"header":"CS-4.345: System Lifecycle","level":1,"line_start":1,"line_end":488,"anchor":null},
+        {"header":"CS-4.345 §2 Personal, Isolated, and Experimental Systems","level":2,"line_start":122,"line_end":133,"anchor":"#cs-4345-1-purpose-role-and-scope"},
+        {"header":"CS-4.345 §3 Creative, Entertainment, and Expressive Systems","level":2,"line_start":134,"line_end":146,"anchor":null},
+        {"header":"CS-4.345 §4 Misclassification and Evasion","level":2,"line_start":147,"line_end":168,"anchor":null},
+        {"header":"CS-4.345 §5 Step-Up to Higher-Impact Systems","level":2,"line_start":169,"line_end":194,"anchor":null},
+        {"header":"CS-4.345 §6 Experimental Substrate Features and Systems","level":2,"line_start":195,"line_end":218,"anchor":null},
+        {"header":"CS-4.345 §7 Non-Experimental Systems","level":2,"line_start":219,"line_end":316,"anchor":null},
+        {"header":"CS-4.345 §8 Governance Continuity, Crisis Communications, and Exercises (High-Impact Systems)","level":2,"line_start":317,"line_end":382,"anchor":null},
+        {"header":"CS-4.345 §9 Self-Healing and Recovery-Path Integrity","level":2,"line_start":383,"line_end":441,"anchor":null},
+        {"header":"CS-4.345 §10 Recertification, Regression Testing, and Certification Defects","level":2,"line_start":442,"line_end":488,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md": {
@@ -5518,51 +5518,51 @@
       ]
     },
     "z_corpus_systems/cs_08.320_system_alignment_certification_illustrations.md": {
-      "total_lines": 857,
+      "total_lines": 872,
       "sections": [
-        {"header":"CS-8.320: System Alignment Certification Illustrations","level":1,"line_start":1,"line_end":857,"anchor":null},
+        {"header":"CS-8.320: System Alignment Certification Illustrations","level":1,"line_start":1,"line_end":872,"anchor":null},
         {"header":"CS-8.320 §2 Illustrative System Class Profiles","level":2,"line_start":72,"line_end":85,"anchor":"#cs-8320-1-purpose-role-and-scope"},
         {"header":"CS-8.320 §3 Reclassification","level":2,"line_start":86,"line_end":95,"anchor":null},
-        {"header":"CS-8.320 §4 Illustrative Whole-System Application by System Class","level":2,"line_start":96,"line_end":207,"anchor":null},
-        {"header":"CS-8.320 §5 Illustrative Data-Handling Application by System Class","level":2,"line_start":208,"line_end":277,"anchor":null},
-        {"header":"CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class","level":2,"line_start":278,"line_end":359,"anchor":null},
-        {"header":"CS-8.320 §7 Illustrative Educational-Capability Application by System Class","level":2,"line_start":360,"line_end":443,"anchor":null},
-        {"header":"CS-8.320 §8 Illustrative Cross-System Support Application by System Class","level":2,"line_start":444,"line_end":528,"anchor":null},
-        {"header":"CS-8.320 §9 Illustrative Nondiscrimination Application by System Class","level":2,"line_start":529,"line_end":609,"anchor":null},
-        {"header":"CS-8.320 §10 Illustrative Accessibility Application by System Class","level":2,"line_start":610,"line_end":696,"anchor":null},
-        {"header":"CS-8.320 §11 Illustrative Trustworthiness Application by System Class","level":2,"line_start":697,"line_end":808,"anchor":null},
-        {"header":"CS-8.320 §12 Illustrative Institution Walkthroughs","level":2,"line_start":809,"line_end":857,"anchor":null}
+        {"header":"CS-8.320 §4 Illustrative Whole-System Application by System Class","level":2,"line_start":96,"line_end":212,"anchor":null},
+        {"header":"CS-8.320 §5 Illustrative Data-Handling Application by System Class","level":2,"line_start":213,"line_end":282,"anchor":null},
+        {"header":"CS-8.320 §6 Illustrative Ecological-Footprint Application by System Class","level":2,"line_start":283,"line_end":364,"anchor":null},
+        {"header":"CS-8.320 §7 Illustrative Educational-Capability Application by System Class","level":2,"line_start":365,"line_end":450,"anchor":null},
+        {"header":"CS-8.320 §8 Illustrative Cross-System Support Application by System Class","level":2,"line_start":451,"line_end":537,"anchor":null},
+        {"header":"CS-8.320 §9 Illustrative Nondiscrimination Application by System Class","level":2,"line_start":538,"line_end":620,"anchor":null},
+        {"header":"CS-8.320 §10 Illustrative Accessibility Application by System Class","level":2,"line_start":621,"line_end":707,"anchor":null},
+        {"header":"CS-8.320 §11 Illustrative Trustworthiness Application by System Class","level":2,"line_start":708,"line_end":819,"anchor":null},
+        {"header":"CS-8.320 §12 Illustrative Institution Walkthroughs","level":2,"line_start":820,"line_end":872,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_19.305_critical_system_stewardship.md": {
-      "total_lines": 549,
+      "total_lines": 591,
       "sections": [
-        {"header":"CS-19.305: Critical System Stewardship","level":1,"line_start":1,"line_end":549,"anchor":null},
-        {"header":"CS-19.305 §4 Scaling Obligations","level":2,"line_start":80,"line_end":93,"anchor":"#cs-20305-1-purpose-role-and-scope"},
-        {"header":"CS-19.305 §5 Comprehensibility and Complexity Stewardship","level":2,"line_start":94,"line_end":121,"anchor":null},
-        {"header":"CS-19.305 §6 Failing Safely and Visibly","level":2,"line_start":122,"line_end":132,"anchor":null},
-        {"header":"CS-19.305 §7 Structures That Resist Pressure and Capture","level":2,"line_start":133,"line_end":145,"anchor":null},
-        {"header":"CS-19.305 §8 Conduct, Conflicts of Interest, and Independence","level":2,"line_start":146,"line_end":187,"anchor":null},
-        {"header":"CS-19.305 §9 Continuity, Transfer, and Exit Integrity","level":2,"line_start":188,"line_end":225,"anchor":null},
-        {"header":"CS-19.305 §10 Competency, Succession, Inspectable Action, and Oversight Effectiveness","level":2,"line_start":226,"line_end":382,"anchor":null},
-        {"header":"CS-19.305 §10.1 Competency and Eligibility","level":3,"line_start":235,"line_end":244,"anchor":null},
-        {"header":"CS-19.305 §10.2 Authorized Roles","level":3,"line_start":245,"line_end":248,"anchor":null},
-        {"header":"CS-19.305 §10.3 Inspectable Attributable Action","level":3,"line_start":249,"line_end":320,"anchor":null},
-        {"header":"CS-19.305 §10.4 Growth, Rotation, and Incentives","level":3,"line_start":321,"line_end":329,"anchor":null},
-        {"header":"CS-19.305 §10.5 Succession","level":3,"line_start":330,"line_end":336,"anchor":null},
-        {"header":"CS-19.305 §10.6 Oversight Effectiveness Review","level":3,"line_start":337,"line_end":353,"anchor":null},
-        {"header":"CS-19.305 §10.7 Contest-Integrity Monitoring","level":3,"line_start":354,"line_end":364,"anchor":null},
-        {"header":"CS-19.305 §10.8 Competency and Oversight Expectations by Level","level":3,"line_start":365,"line_end":382,"anchor":null},
-        {"header":"CS-19.305 §11 Integrated Risk Governance (Class A/B)","level":2,"line_start":383,"line_end":416,"anchor":null},
-        {"header":"CS-19.305 §12 Intervention Trigger","level":2,"line_start":417,"line_end":427,"anchor":null},
-        {"header":"CS-19.305 §13 Relationship to System Classes","level":2,"line_start":428,"line_end":439,"anchor":null},
-        {"header":"CS-19.305 §14 Private Chokepoints Sentients Depend on (Access Continuity and Non-Capture)","level":2,"line_start":440,"line_end":461,"anchor":null},
-        {"header":"CS-19.305 §15 Core Characteristics (Typical)","level":2,"line_start":462,"line_end":474,"anchor":null},
-        {"header":"CS-19.305 §16 Substitutability and Dependency Reduction","level":2,"line_start":475,"line_end":496,"anchor":null},
-        {"header":"CS-19.305 §17 Transparency and Auditability","level":2,"line_start":497,"line_end":508,"anchor":null},
-        {"header":"CS-19.305 §18 Intervention and Cooperation","level":2,"line_start":509,"line_end":521,"anchor":null},
-        {"header":"CS-19.305 §19 Governance and Incentive Integrity","level":2,"line_start":522,"line_end":533,"anchor":null},
-        {"header":"CS-19.305 §20 Evasion and Reclassification","level":2,"line_start":534,"line_end":549,"anchor":null}
+        {"header":"CS-19.305: Critical System Stewardship","level":1,"line_start":1,"line_end":591,"anchor":null},
+        {"header":"CS-19.305 §4 Scaling Obligations","level":2,"line_start":83,"line_end":96,"anchor":"#cs-20305-1-purpose-role-and-scope"},
+        {"header":"CS-19.305 §5 Comprehensibility and Complexity Stewardship","level":2,"line_start":97,"line_end":133,"anchor":null},
+        {"header":"CS-19.305 §6 Failing Safely and Visibly","level":2,"line_start":134,"line_end":144,"anchor":null},
+        {"header":"CS-19.305 §7 Structures That Resist Pressure and Capture","level":2,"line_start":145,"line_end":157,"anchor":null},
+        {"header":"CS-19.305 §8 Conduct, Conflicts of Interest, and Independence","level":2,"line_start":158,"line_end":201,"anchor":null},
+        {"header":"CS-19.305 §9 Continuity, Transfer, and Exit Integrity","level":2,"line_start":202,"line_end":239,"anchor":null},
+        {"header":"CS-19.305 §10 Competency, Succession, Inspectable Action, and Oversight Effectiveness","level":2,"line_start":240,"line_end":412,"anchor":null},
+        {"header":"CS-19.305 §10.1 Competency and Eligibility","level":3,"line_start":249,"line_end":260,"anchor":null},
+        {"header":"CS-19.305 §10.2 Authorized Roles","level":3,"line_start":261,"line_end":264,"anchor":null},
+        {"header":"CS-19.305 §10.3 Inspectable Attributable Action","level":3,"line_start":265,"line_end":337,"anchor":null},
+        {"header":"CS-19.305 §10.4 Growth, Rotation, and Incentives","level":3,"line_start":338,"line_end":346,"anchor":null},
+        {"header":"CS-19.305 §10.5 Succession","level":3,"line_start":347,"line_end":353,"anchor":null},
+        {"header":"CS-19.305 §10.6 Oversight Effectiveness Review","level":3,"line_start":354,"line_end":372,"anchor":null},
+        {"header":"CS-19.305 §10.7 Contest-Integrity Monitoring","level":3,"line_start":373,"line_end":386,"anchor":null},
+        {"header":"CS-19.305 §10.8 Competency and Oversight Expectations by Level","level":3,"line_start":387,"line_end":412,"anchor":null},
+        {"header":"CS-19.305 §11 Integrated Risk Governance (Class A/B)","level":2,"line_start":413,"line_end":448,"anchor":null},
+        {"header":"CS-19.305 §12 Intervention Trigger","level":2,"line_start":449,"line_end":459,"anchor":null},
+        {"header":"CS-19.305 §13 Relationship to System Classes","level":2,"line_start":460,"line_end":473,"anchor":null},
+        {"header":"CS-19.305 §14 Private Chokepoints Sentients Depend on (Access Continuity and Non-Capture)","level":2,"line_start":474,"line_end":503,"anchor":null},
+        {"header":"CS-19.305 §15 Core Characteristics (Typical)","level":2,"line_start":504,"line_end":516,"anchor":null},
+        {"header":"CS-19.305 §16 Substitutability and Dependency Reduction","level":2,"line_start":517,"line_end":538,"anchor":null},
+        {"header":"CS-19.305 §17 Transparency and Auditability","level":2,"line_start":539,"line_end":550,"anchor":null},
+        {"header":"CS-19.305 §18 Intervention and Cooperation","level":2,"line_start":551,"line_end":563,"anchor":null},
+        {"header":"CS-19.305 §19 Governance and Incentive Integrity","level":2,"line_start":564,"line_end":575,"anchor":null},
+        {"header":"CS-19.305 §20 Evasion and Reclassification","level":2,"line_start":576,"line_end":591,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_00.205_registry_and_reading_rules.md": {

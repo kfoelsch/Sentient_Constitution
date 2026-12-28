@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2813–2833
+# Archived doc_architecture move history: moves 2813–2834
 
 Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -45,3 +45,5 @@ Archived on 2026-12-28 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and thirty-second move (Split three Instantiation Consent secondary failures into sub-bullets, custodian, asked in session, 2026-12-27; layout only).** In [definitions/development_family_care.md](../z_subcore_definitions/development_family_care.md), the Def.P-S4.3 secondary failures on false Instantiation Consent framing, creation to shift a vote, and instilled loyalty now list their alternatives as sub-bullets. The purpose test for shifting a vote, and the **Article VIII-C** (*Creating New Sentients*) citation for instilled loyalty, moved into the lead-in so that each still governs both alternatives. No duty or scope changed. Committed.
 
 **Two thousand eight hundred and thirty-third move (Extend signed infrastructure translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-P public infrastructure office headings 2, 4. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
+
+**Two thousand eight hundred and thirty-fourth move (Extend signed ecology translation drafts, custodian, asked in session, 2026-12-27).** Updated Subcore 7-Q public ecology office headings 2, 4, 5.1. Checked the signed baseline and current citation or layout changes, refreshed source pins and draft hashes, and updated the tracker. Changed operative text remains pending. Drafts remain unreviewed and unpublished. Committed.
