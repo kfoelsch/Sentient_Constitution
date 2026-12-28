@@ -302,9 +302,9 @@ Binding home: [Subcore 10-D §6.2.5 Gaming a Constitutional Process](../subcore_
 
 **Method.** `x = reach × years × share of control × depth ÷ 80`. The 80 is the display column of [§1](#1-one-unit). State a low, central, and high depth. If the estimates fall in different slots, follow the slot-boundary rule of [Subcore 10-D §6.2.1](../subcore_10.040_standing_measurement.md#621-slot-assignment-and-character-separation).
 
-**Proposed depth values (awaiting custodian approval; not measured).** These are starting judgments for an adopter to test and replace with evidence:
+**Reference depth values (approved by the custodian, 2026-12-28; judgments, not measurements).** An adopter may start from these, and should test them and replace them with evidence:
 
-| Kind of body | Proposed depth | Why |
+| Kind of body | Reference depth | Why |
 |---|---|---|
 | Decides liberty, survival, basic rights, or the meaning of this Constitution, such as forums, enforcement bodies, and amendment processes | **2%** | One wrong decision can take away a life's freedom or safety, though most sentients never face one |
 | Makes general rules, controls public money, or checks those who do, such as assemblies, the Electoral Office, and audit bodies | **1%** | Reaches daily life broadly but seldom deeply |
@@ -356,6 +356,6 @@ At 1% depth, full control of a body reaches `s` = 7 at 8,000 sentient-years, suc
 
 | Date | Version | Note |
 |---|---|---|
-| 2026-12-28 | v0.3 | §6.5 gaming a constitutional process: method, proposed depth values awaiting custodian approval, and worked examples W15–W18. Binding home Subcore 10-D §6.2.5. |
+| 2026-12-28 | v0.3 | §6.5 gaming a constitutional process: method, reference depth values of 2%, 1%, and 0.2% (approved by the custodian), and worked examples W15–W18. Binding home Subcore 10-D §6.2.5. |
 | 2026-09-10 | v0.2 | §6.4 standard contribution measures (adopter-set schedules): six-step method, re-baselining rule, W14 worked schedule (litter pickup, 100 m restoration unit, 0.5 ha land recovery); two must-not-happen rows. Binding home Subcore 10-D §4.1. |
 | 2026-09-09 | v0.1 | Initial reference method: one shared LEQU unit; lifespan-equivalent without fixed mortality; harm on these substrates; Article III-A food/water equivalent for energy, hosting, weights, and saved-state checkpoints; six-step method; worked assignments W1–W13. Cannot narrow core. Does not drop **pre-release**. |

@@ -537,7 +537,7 @@ Knowingly gaming a constitutional process puts others at risk by turning public 
   - **What is not gaming:** an honest error, dissent, lawful campaigning, or a good-faith challenge; and
   - **A small number excuses nothing:** a small community gives a small number. That does not make the conduct lawful, and it does not prevent a lock that attaches at any slot.
 
-A reference method, worked examples, and proposed depth values are in [LEQU_CALIBRATION_REFERENCE.md §6.5](implementation/LEQU_CALIBRATION_REFERENCE.md#65-gaming-a-constitutional-process) (*process support; cannot assign a live record*).
+A reference method, worked examples, and reference depth values are in [LEQU_CALIBRATION_REFERENCE.md §6.5](implementation/LEQU_CALIBRATION_REFERENCE.md#65-gaming-a-constitutional-process) (*process support; cannot assign a live record*).
 
 ### 7. Constitutional Inputs to Axis Assignment
 
