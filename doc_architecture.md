@@ -1760,11 +1760,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
-**Historical moves 2813–2888:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2888_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2888_ARCHIVED_2026-12-28.md) (base commit `43eda8f5`). Entries retain their original wording.
-
-**Two thousand eight hundred and eighty-ninth move (Secure the recording equipment for public draws, and pick the first crew, custodian decision, asked in the project thread, 2026-12-28).** [Subcore 7-A](z_subcore_offices/subcore_07.services_electoral.md) §8.6 is split into three subsections, and §8.6.2 now requires three independent recorders in each room for each draw, with no wireless parts. They are kept sealed and logged between draws. The recordings are sealed with the results and held in three places until they are released and compared. Under §8.7, a draw is void where all three recorders in a room fail, so one broken device does not force a new draw. An altered recording is tampering, which already voids a draw once verified.
-
-§8.3 also closes a gap: the very first sitting had no earlier draw to pick its crew. A one-time draw run by the Public Audit Office now picks it, with an independent auditor as the other side.
+**Historical moves 2813–2889:** Archived 2026-12-28 in [archive/DOC_ARCHITECTURE_MOVES_2813-2889_ARCHIVED_2026-12-28.md](archive/DOC_ARCHITECTURE_MOVES_2813-2889_ARCHIVED_2026-12-28.md) (base commit `32e020ec`). Entries retain their original wording.
 
 **Two thousand eight hundred and ninetieth move (Draw from other localities and regions when qualified candidates are scarce, custodian decision, asked in the project thread, 2026-12-28).** In [core_07.000_independent_bodies.md](core_07.000_independent_bodies.md) the thin-pool rules and *Other methods* move out of §4.2 into a new §4.3 *When Candidates Are Scarce*, and *Once Drawn* becomes §4.4. The new section opens the pool for any seat that is not an assembly seat to other localities in the same region, and then to other regions, when a wider call has not filled it. A candidate from elsewhere joins only after agreeing to take on the duties of the seat and to relocate if its work requires it. They meet the same competency gate, oath, and conflict screen as local candidates. *Other methods* may now rely on a small pool only where it is still too small after this step.
 
@@ -1873,5 +1869,7 @@ Every citation of a moved section now names Subcore 7-AN. The lettering follows 
 **Two thousand nine hundred and thirty-seventh move (Chapter Four Part C sign-off renewed, custodian, asked in the project thread, 2026-12-28; wording and record only).** In `core_04.020_rights_part_c.md`, two citations that repeated the linked title in parentheses after the renaming of move 2919 now appear once. No rule changed. The custodian renewed sign-off for `core_04.020_rights_part_c.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
 
 **Two thousand nine hundred and thirty-eighth move (Chapter Five sign-off renewed, custodian, asked in the project thread, 2026-12-28; record only).** The custodian renewed sign-off for `core_05.000_charters.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
+
+**Two thousand nine hundred and thirty-ninth move (Chapter Four Part D sign-off renewed, custodian, asked in the project thread, 2026-12-28; wording and record only).** In `core_04.030_rights_part_d.md`, one citation that repeated the linked title in parentheses after the renaming of move 2919 now appears once. No rule changed. The custodian renewed sign-off for `core_04.030_rights_part_d.md`, covering the whole file as of this move, after reviewing its rule changes since December 26.
 
 **Next file:** [README.md](README.md)
