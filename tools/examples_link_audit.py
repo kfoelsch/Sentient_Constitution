@@ -19,6 +19,8 @@ and the ``corpus_*`` subfiles.
 
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 import json
 import posixpath
@@ -129,7 +131,7 @@ def anchors_of(path: Path) -> set[str]:
 
 
 def corpus_files(root: Path) -> list[Path]:
-    paths = list(root.glob("definitions/*.md")) + list(root.glob("subcore_*.md")) + list(root.glob("core_*.md")) + list(root.glob("corpus_*.md")) + list(root.glob("corpus_*/*.md"))
+    paths = list(root.glob("definitions/*.md")) + numbered_subcore_paths(root) + list(root.glob("core_*.md")) + list(root.glob("corpus_*.md")) + list(root.glob("corpus_*/*.md"))
     return sorted(paths)
 
 
@@ -164,7 +166,7 @@ def audit(root: Path, registry: dict) -> list[str]:
             required.setdefault(core_name, set()).add(example)
             if core_name not in linked:
                 findings.append(f"{example}: no link back to {core_name}, which it is registered to illustrate")
-    for path in sorted([*root.glob("core_*.md"), *root.glob("subcore_*.md")]):
+    for path in sorted([*root.glob("core_*.md"), *numbered_subcore_paths(root)]):
         name = path.name
         lines = path.read_text(encoding="utf-8").split("\n")
         trace, outside = split_widgets(lines)

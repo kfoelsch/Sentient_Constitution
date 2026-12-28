@@ -33,6 +33,8 @@ Coverage (implementation files in no unit) is reported, not gated, while the rol
 
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 import glob
 import json
@@ -132,7 +134,7 @@ def opening_stack(lines: list[str], heading_index: int) -> tuple[list[tuple[int,
 def corpus_files(root: Path) -> list[Path]:
     return sorted(
         list(root.glob("core_*.md"))
-        + list(root.glob("subcore_*.md"))
+        + numbered_subcore_paths(root)
         + list(root.glob("definitions/*.md"))
         + list(root.glob("corpus_*.md"))
         + list(root.glob("corpus_*/*.md"))

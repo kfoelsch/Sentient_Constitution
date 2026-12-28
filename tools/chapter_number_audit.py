@@ -6,6 +6,8 @@ enforce all registry, file, and home invariants, including historical findings.
 """
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 import audit_baseline
 import json
@@ -166,7 +168,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     # chapter number in the link label or its adjacent dotted citation survived
     # the 2026 consolidation in ordinary prose, outside the original Trace-only
     # check, so inspect all local Markdown links in the binding corpus.
-    candidates = list(root.glob("core_*.md")) + list(root.glob("subcore_*.md")) + list(root.glob("definitions/*.md"))
+    candidates = list(root.glob("core_*.md")) + numbered_subcore_paths(root) + list(root.glob("definitions/*.md"))
     for folder in PREFIX_DIR.values():
         candidates.extend((root / folder).glob("*.md"))
     for path in candidates:
@@ -217,7 +219,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     )
     range_candidates: list[Path] = (
         list(root.glob("core_*.md"))
-        + list(root.glob("subcore_*.md")) + list(root.glob("definitions/*.md"))
+        + numbered_subcore_paths(root) + list(root.glob("definitions/*.md"))
         + list(root.glob("corpus_*.md"))
     )
     for folder in PREFIX_DIR.values():
@@ -245,7 +247,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
     # D13: named core chapter/part links in Trace widgets carry the source
     # file's registry number and, where present, the linked section suffix.
     trace_findings = []
-    candidates = [*root.glob("core_*.md"), *root.glob("subcore_*.md")]
+    candidates = [*root.glob("core_*.md"), *numbered_subcore_paths(root)]
     for folder in PREFIX_DIR.values():
         candidates.extend((root / folder).glob("*.md"))
     for path in candidates:

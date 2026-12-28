@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2803:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2803_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2803_ARCHIVED_2026-12-27.md) (base commit `c97693b9d0`). Entries retain their original wording.
-
-**Two thousand eight hundred and fourth move (Draft Subcore 2-B root cause analysis and corrective action, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5 in all 19 languages. Compared these sections with the signed baseline at move 1977; changed operative text remains pending. Updated coverage hashes and the translation tracker. Committed.
+**Historical moves 2626–2804:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2804_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2804_ARCHIVED_2026-12-27.md) (base commit `13f078d00d`). Entries retain their original wording.
 
 **Two thousand eight hundred and fifth move (Swap the reserve and regional sections of Subcore 17-B, custodian decision, 2026-12-27, wording only).** *Balancing Spending Between Regions* is now Subcore 17-B §7, and *The Stabilization Reserve* is §8, just before *Records, Audit, and Challenge*. Updated the links in Subcores 7-H, 7-P, 7-Q, and 7-U. No rule changes. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and fifty-second move (Tier 3 structure_density overlong-prose COMPLETE: split all 69 unsigned overlong prose paragraphs across 41 files — 100% of unsigned overlong prose now at 0, structure_density 1467 → 1398, reference_density 401 → 396, custodian, asked in session, 2026-12-27, layout only).** Split all 69 overlong (>100-word) prose paragraphs across all 41 unsigned files at natural sentence boundaries (and converted the 104-word packed cross-reference paragraph in `corpus_systems/cs_19.305_critical_system_stewardship.md` into a 2-group bulleted list), shrinking `tools/architecture/baselines/structure_density.json` by 69 (1467 → 1398; overlong prose paragraphs 89 → 20, leaving only 20 in signed-off files) and `tools/architecture/baselines/reference_density.json` by 5 (401 → 396) with zero new entries added to either baseline, and refreshed AI corpus indexes. No duty, scope, or signed-off file changed. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Two thousand eight hundred and fifty-third move (Extend section-split coverage, custodian, asked in session, 2026-12-28).** Extended SECTION-SPLIT-01 and its audit to the full binding corpus, matching the audit scope registry. The 121 newly checked files have no findings; the shrink-only baseline remains unchanged. Added a test covering definitions and implementation files.
+
+**Two thousand eight hundred and fifty-fourth move (Prepare shared corpus paths, custodian, asked in session, 2026-12-28).** Centralized the current implementation and definition directory names and added shared numbered-subcore discovery that can include a separate office folder. Updated several audits and navigation tools to use it, and made the audit-scope gate fail when an implementation, definitions, or office family is missing or empty. Added tests for the guard and a separate office folder. No folder has moved; the remaining migration preparation is not complete.
 
 **Next file:** [README.md](README.md)

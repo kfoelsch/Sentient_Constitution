@@ -21,6 +21,8 @@ is not expected to link them. The exit status is always 0.
 
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 import json
 import posixpath
@@ -105,7 +107,7 @@ def build(root: Path) -> dict:
                 "text": "\n".join(lines),
             }
     all_core: dict[str, dict] = {}
-    for path in sorted([*root.glob("core_*.md"), *root.glob("subcore_*.md")]):
+    for path in sorted([*root.glob("core_*.md"), *numbered_subcore_paths(root)]):
         lines = path.read_text(encoding="utf-8").split("\n")
         all_core[path.name] = {"links": links_in(lines), "text": "\n".join(lines)}
     rows = []

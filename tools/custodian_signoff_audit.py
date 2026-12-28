@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 import json
 import re
@@ -75,7 +77,7 @@ def collect_layers(root: Path) -> dict[str, list[Path]]:
     core = sorted(root.glob("core_*.md"))
     defs_dir = root / "definitions"
     definitions = sorted(defs_dir.glob("*.md")) if defs_dir.is_dir() else []
-    subcore = sorted(root.glob("subcore_*.md"))
+    subcore = numbered_subcore_paths(root)
     corpus: list[Path] = []
     for hub in CORPUS_HUBS:
         p = root / hub

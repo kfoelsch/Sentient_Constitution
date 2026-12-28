@@ -3,6 +3,8 @@
 
 from __future__ import annotations
 
+from corpus_paths import numbered_subcore_paths
+
 import argparse
 import json
 import re
@@ -24,7 +26,7 @@ REFERENCE_RE = re.compile(
 
 
 def source_files(root: Path) -> list[Path]:
-    paths = [*root.glob("core_*.md"), *root.glob("subcore_*.md")]
+    paths = [*root.glob("core_*.md"), *numbered_subcore_paths(root)]
     for folder in ("corpus_joint_structure", "corpus_systems", "corpus_institutions", "corpus_forum"):
         paths.extend((root / folder).glob("*.md"))
     return sorted(p for p in paths if p.is_file())

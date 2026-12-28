@@ -52,12 +52,24 @@ ADOPTED_IMPLEMENTATION_WRAPPERS = (
     "corpus_joint_structure.md",
 )
 
+FORUM_DIR = "corpus_forum"
+INSTITUTIONS_DIR = "corpus_institutions"
+JOINT_STRUCTURE_DIR = "corpus_joint_structure"
+SYSTEMS_DIR = "corpus_systems"
+DEFINITIONS_DIR = "definitions"
+OFFICES_DIR = "."
+
 ADOPTED_IMPLEMENTATION_SUBDIRS = (
-    "corpus_joint_structure",
-    "corpus_systems",
-    "corpus_institutions",
-    "corpus_forum",
+    JOINT_STRUCTURE_DIR, SYSTEMS_DIR, INSTITUTIONS_DIR, FORUM_DIR,
 )
+
+
+def missing_corpus_families(root: Path) -> list[str]:
+    """Report empty or missing binding families instead of silently dropping them."""
+    families = [(name, "*.md") for name in (*ADOPTED_IMPLEMENTATION_SUBDIRS, DEFINITIONS_DIR)]
+    families.append((OFFICES_DIR, "subcore_07.*.md"))
+    return [f"{name}/{pattern}" for name, pattern in families
+            if not any(p.is_file() for p in (root / name).glob(pattern))]
 
 SUPPORT_DOCS = ("doc_architecture.md", "README.md")
 
@@ -78,9 +90,17 @@ def adopted_implementation_subfiles(root: Path) -> list[str]:
 SUBCORE_GLOB = "subcore_*.md"
 
 
+def numbered_subcore_paths(root: Path) -> list[Path]:
+    """Numbered subcore files, including offices when they live in a folder."""
+    paths = list(root.glob(SUBCORE_GLOB))
+    if OFFICES_DIR != ".":
+        paths.extend((root / OFFICES_DIR).glob("subcore_07.*.md"))
+    return sorted(p for p in paths if p.is_file())
+
+
 def subcore_files(root: Path) -> list[str]:
     """Binding subcore files (TIER-PLACE-01): same force as the core, kept at the root."""
-    return [path.name for path in sorted(root.glob(SUBCORE_GLOB)) if path.is_file()] + [path.relative_to(root).as_posix() for path in sorted((root / "definitions").glob("*.md")) if path.is_file()]
+    return [path.relative_to(root).as_posix() for path in numbered_subcore_paths(root)] + [path.relative_to(root).as_posix() for path in sorted((root / DEFINITIONS_DIR).glob("*.md")) if path.is_file()]
 
 
 def binding_corpus_scope(root: Path, *, include_support_docs: bool = False) -> list[str]:

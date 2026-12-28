@@ -92,6 +92,8 @@ def static_check() -> int:
 
     reg = json.loads(REGISTRY.read_text(encoding="utf-8"))
     problems: list[str] = []
+    for family in corpus_paths.missing_corpus_families(ROOT):
+        problems.append(f"binding corpus family missing or empty: {family}")
     wanted = set(audit_targets())
     for t in sorted(wanted - set(reg["targets"])):
         problems.append(f"{t}: audit target is not classified in audit_scope_registry.json")
@@ -114,7 +116,7 @@ def static_check() -> int:
                  "subcore_03.030_burden_traceability_verification.md"}
     ch5_glob = sorted([p.name for p in ROOT.glob("core_03.*.md")]
                       + [p.name for p in ROOT.glob("subcore_03.*.md") if p.name not in mechanics]
-                      + [p.relative_to(ROOT).as_posix() for p in (ROOT / "definitions").glob("*.md")])
+                      + [p.relative_to(ROOT).as_posix() for p in (ROOT / corpus_paths.DEFINITIONS_DIR).glob("*.md")])
     if ch5_glob != sorted(ch5_paths.CH5_ALL):
         problems.append(f"ch5_paths.CH5_ALL differs from the Chapter Three definition files on disk: {sorted(set(ch5_glob) ^ set(ch5_paths.CH5_ALL))}")
 
