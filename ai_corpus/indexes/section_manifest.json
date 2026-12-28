@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T21:13:39+00:00",
+  "generated_at": "2026-12-28T21:30:23+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -2953,7 +2953,7 @@
         {"header":"3.2 The Covered Bodies","level":4,"line_start":110,"line_end":122,"anchor":"#32-the-covered-bodies"},
         {"header":"4. Civilian Command","level":3,"line_start":123,"line_end":169,"anchor":"#4-civilian-command"},
         {"header":"4.1 A Named, Accountable Authority","level":4,"line_start":139,"line_end":151,"anchor":"#41-a-named-accountable-authority"},
-        {"header":"4.2 No Self-Tasking","level":4,"line_start":152,"line_end":160,"anchor":"#42-no-self-tasking"},
+        {"header":"4.2 Priorities and Tasking","level":4,"line_start":152,"line_end":160,"anchor":"#42-priorities-and-tasking"},
         {"header":"4.3 Unlawful Orders","level":4,"line_start":161,"line_end":169,"anchor":"#43-unlawful-orders"},
         {"header":"5. The Oversight Panel","level":3,"line_start":170,"line_end":226,"anchor":"#5-the-oversight-panel"},
         {"header":"5.1 Who Sits","level":4,"line_start":186,"line_end":195,"anchor":"#51-who-sits"},
@@ -2980,9 +2980,9 @@
       ]
     },
     "subcore_18.070_defense.md": {
-      "total_lines": 282,
+      "total_lines": 283,
       "sections": [
-        {"header":"SUBCORE 18-G: DEFENSE","level":1,"line_start":2,"line_end":282,"anchor":"#subcore-18-g-defense"},
+        {"header":"SUBCORE 18-G: DEFENSE","level":1,"line_start":2,"line_end":283,"anchor":"#subcore-18-g-defense"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":21,"line_end":53,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Defense Has Its Own Subcore","level":3,"line_start":54,"line_end":75,"anchor":"#2-why-defense-has-its-own-subcore"},
         {"header":"3. Mission and Limits","level":3,"line_start":76,"line_end":110,"anchor":"#3-mission-and-limits"},
@@ -2996,11 +2996,11 @@
         {"header":"4.2 Deployment","level":4,"line_start":158,"line_end":169,"anchor":"#42-deployment"},
         {"header":"4.3 The Defense Commissioner","level":4,"line_start":170,"line_end":181,"anchor":"#43-the-defense-commissioner"},
         {"header":"5. Service","level":3,"line_start":182,"line_end":203,"anchor":"#5-service"},
-        {"header":"6. Readiness and Procurement","level":3,"line_start":204,"line_end":236,"anchor":"#6-readiness-and-procurement"},
-        {"header":"6.1 Judging Need and Readiness","level":4,"line_start":220,"line_end":228,"anchor":"#61-judging-need-and-readiness"},
-        {"header":"6.2 Buying and Transferring Arms","level":4,"line_start":229,"line_end":236,"anchor":"#62-buying-and-transferring-arms"},
-        {"header":"7. Oversight","level":3,"line_start":237,"line_end":257,"anchor":"#7-oversight"},
-        {"header":"8. Statistical Process Control","level":3,"line_start":258,"line_end":282,"anchor":"#8-statistical-process-control"}
+        {"header":"6. Readiness and Procurement","level":3,"line_start":204,"line_end":237,"anchor":"#6-readiness-and-procurement"},
+        {"header":"6.1 Judging Need and Readiness","level":4,"line_start":220,"line_end":229,"anchor":"#61-judging-need-and-readiness"},
+        {"header":"6.2 Buying and Transferring Arms","level":4,"line_start":230,"line_end":237,"anchor":"#62-buying-and-transferring-arms"},
+        {"header":"7. Oversight","level":3,"line_start":238,"line_end":258,"anchor":"#7-oversight"},
+        {"header":"8. Statistical Process Control","level":3,"line_start":259,"line_end":283,"anchor":"#8-statistical-process-control"}
       ]
     },
     "subcore_19.010_governance_disclosure.md": {

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-28T21:10:50+00:00",
+  "generated_at": "2026-12-28T21:30:23+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -2296,7 +2296,7 @@
 [92,"#32-the-covered-bodies","3.2 The Covered Bodies"],
 [92,"#4-civilian-command","4. Civilian Command"],
 [92,"#41-a-named-accountable-authority","4.1 A Named, Accountable Authority"],
-[92,"#42-no-self-tasking","4.2 No Self-Tasking"],
+[92,"#42-priorities-and-tasking","4.2 Priorities and Tasking"],
 [92,"#43-unlawful-orders","4.3 Unlawful Orders"],
 [92,"#5-the-oversight-panel","5. The Oversight Panel"],
 [92,"#51-who-sits","5.1 Who Sits"],

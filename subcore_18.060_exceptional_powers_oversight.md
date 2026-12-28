@@ -131,7 +131,7 @@ These covered bodies are named now, each for the exceptional powers it holds:
 
 <br>
 
-*In plain terms: every covered body has a named civilian in charge who answers to the assembly. None of them decides its own targets or orders itself into action.*
+*In plain terms: covered bodies have accountable civilian oversight. The Internal Intelligence Office sets its own priorities, and its panel oversees without commanding it.*
 
 Command is set under the three subsections below.
 
@@ -146,14 +146,14 @@ Each covered body answers to one civilian authority:
   - **For the defense forces:** the commanding authority is the Defense Commissioner, elected and removed by the national assembly under [Subcore 18-G §4.3 The Defense Commissioner](subcore_18.070_defense.md#43-the-defense-commissioner); and
   - **For every other covered body:** the commanding authority is an office within the executive, removed as [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) provides.
 
-The Exceptional Powers Review Office, the Internal Intelligence Office, and the External Intelligence Office are Independent Bodies and take no direction from the executive or the Defense Commissioner about their work or their findings. For them, the oversight panel of §5 (*The Oversight Panel*) takes the place of a commanding authority.
+The Exceptional Powers Review Office, the Internal Intelligence Office, and the External Intelligence Office are Independent Bodies and take no direction from the executive or the Defense Commissioner about their work or their findings. Their oversight panels under §5 (*The Oversight Panel*) oversee them and do not command them.
 
-<a id="42-no-self-tasking"></a>
-#### 4.2 No Self-Tasking
+<a id="42-priorities-and-tasking"></a>
+#### 4.2 Priorities and Tasking
 
-A covered body acts on tasks it is given, not tasks it sets for itself:
+A covered body acts on tasks it is given, except that the Internal Intelligence Office sets its own priorities and initiates work under them:
 
-- **Published priorities:** the commanding authority sets the covered body's standing priorities in writing, and publishes them except for details whose release would put a sentient or a lawful operation at risk;
+- **Published priorities:** the commanding authority sets the covered body's standing priorities in writing, except that the Internal Intelligence Office sets its own. The priorities are published except for details whose release would put a sentient or a lawful operation at risk;
 - **Each operation traceable:** every operation traces to a published priority, a forum order, or an emergency recorded under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action); and
 - **No hidden budget:** every source of the covered body's money is in the budget the assembly adopts. A covered body may not fund itself from seized assets, fees, sales, or gifts.
 
@@ -178,14 +178,14 @@ No member of a covered body may carry out an order that breaks the Articles on f
 
 <br>
 
-*In plain terms: each assembly that commands a covered body seats a panel that can see everything the covered body does, including its secrets. Members who sit in opposition and members drawn by lot sit on it, so that the governing majority cannot keep it quiet.*
+*In plain terms: assemblies seat panels that can see what covered bodies do, including their secrets. Each intelligence office has its own panel. Members who sit in opposition and members drawn by lot sit on the panels, so that the governing majority cannot keep them quiet.*
 
 Assembly oversight is set under the four subsections below.
 
 <a id="51-who-sits"></a>
 #### 5.1 Who Sits
 
-Each assembly whose executive or Defense Commissioner commands a covered body seats one Exceptional Powers Oversight Panel for all of them:
+Each assembly whose executive or Defense Commissioner commands a covered body seats one Exceptional Powers Oversight Panel for all of the covered bodies it commands. The assembly that receives each intelligence office's reports under §5.4 (*One Reporting Line for the Security Offices*) seats a separate panel for that office. Each intelligence office's panel has its own published competency test suited to that office's work. For this section, the External Intelligence Office is treated as a covered body only for panel oversight; this gives it no exceptional power. Every panel is seated on these terms:
 
 - **Assembly members:** members of the assembly, with at least half the assembly seats held by members outside the governing majority, and the chair held by one of them;
 - **Members drawn by lot:** at least one third of the seats are filled by lot from sentients who pass the panel's published competency test, under [Subcore 19-D Sortition Integrity](subcore_19.040_sortition_integrity.md#subcore-19-d-sortition-integrity);
@@ -218,7 +218,7 @@ The panel watches and reports; it does not command:
 The Defense Office, the [Defense Readiness Office](z_subcore_offices/subcore_07.security_defense_readiness.md#defense-readiness-office), the [External Intelligence Office](z_subcore_offices/subcore_07.security_external_intelligence.md#external-intelligence-office), and the [Internal Intelligence Office](z_subcore_offices/subcore_07.security_internal_intelligence.md#internal-intelligence-office) all report in the same way:
 
 - **To the national assembly:** each reports straight to the national assembly, or, where an adopter has no national tier, to the assembly of its highest tier. None of them reports to the executive, and none reports through another:
-  - **Same report, same time:** each publishes a yearly report and sends urgent findings to the whole assembly when they arise. Protected details go to the oversight panel in full, under §8 (*Act Records and Expiring Secrecy*); and
+  - **Same report, same time:** each publishes a yearly report and sends urgent findings to the whole assembly when they arise. Protected details go in full to the oversight panel for that office, under §8 (*Act Records and Expiring Secrecy*); and
   - **Answers questions:** the head of each office answers the assembly's questions, and answers the panel's where the matter is protected.
 - **Reporting is not control:** the assembly may question, inquire, and publish its view. It may not tell the three Independent Bodies what to find, whom to investigate, or how to rate. Only the Defense Office also acts on the assembly's votes, under [Subcore 18-G §4 Command and Deployment](subcore_18.070_defense.md#4-command-and-deployment).
 - **Copies to the executive:** the executive may receive a report it needs for its own work, at the same time as the assembly and never before it.
@@ -242,7 +242,7 @@ Intrusive steps are approved on these terms:
 - **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any use of force that is planned rather than immediate is authorized in advance by a forum, never by the covered body or its commanding authority;
   - **Searches and seizures:** entering a home, or searching or taking what belongs to a sentient, also meets [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). The forum's approval for it is a [warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant);
 - **What the request shows:** each request shows the facts, the authority, why less intrusive means will not do, how long the measure lasts, and who it reaches;
-- **Emergencies:** where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows, and the measure ends unless a forum confirms it within the prompt-review window; and
+- **Emergencies:** where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows, and the measure ends unless a forum confirms it within the prompt-review window. The Internal Intelligence Office obtains advance forum approval for every covert measure, including in an emergency; and
 - **Repeated emergencies:** where a covered body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*), the oversight panel publishes the finding and the covered body may not act first until a forum restores the shortcut.
 
 <a id="7-independent-review"></a>
