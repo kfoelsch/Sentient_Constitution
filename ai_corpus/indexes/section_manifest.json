@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T15:52:03+00:00",
+  "generated_at": "2026-12-28T16:17:46+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -4606,25 +4606,25 @@
       ]
     },
     "z_subcore_definitions/efficiency_capacity_dependency.md": {
-      "total_lines": 996,
+      "total_lines": 978,
       "sections": [
-        {"header":"DEFINITIONS: EFFICIENCY CAPACITY DEPENDENCY","level":1,"line_start":2,"line_end":996,"anchor":"#definitions-efficiency-capacity-dependency"},
+        {"header":"DEFINITIONS: EFFICIENCY CAPACITY DEPENDENCY","level":1,"line_start":2,"line_end":978,"anchor":"#definitions-efficiency-capacity-dependency"},
         {"header":"Contents","level":3,"line_start":14,"line_end":30,"anchor":null},
         {"header":"Def.C-I17 Funding Cycle","level":3,"line_start":31,"line_end":72,"anchor":"#funding-cycle"},
         {"header":"Def.C-I33 Portfolio","level":3,"line_start":73,"line_end":119,"anchor":"#portfolio"},
         {"header":"Def.C-I44 Capacity Threshold","level":3,"line_start":120,"line_end":161,"anchor":"#capacity-threshold"},
         {"header":"Def.C-I46 National Economic Gauge","level":3,"line_start":162,"line_end":210,"anchor":"#national-economic-gauge"},
         {"header":"Def.C-I47 Regional Economic Gauge","level":3,"line_start":211,"line_end":260,"anchor":"#regional-economic-gauge"},
-        {"header":"Def.C-S2 Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty","level":3,"line_start":261,"line_end":720,"anchor":"#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty"},
-        {"header":"Def.C-S2.1 Avoidable Burden","level":4,"line_start":296,"line_end":390,"anchor":"#avoidable-burden"},
-        {"header":"Def.C-S2.2 Burden-Reduction Duty","level":4,"line_start":391,"line_end":469,"anchor":"#burden-reduction-duty-constitutional"},
-        {"header":"Def.C-S2.3 Constitutional Efficiency","level":4,"line_start":470,"line_end":563,"anchor":"#constitutional-efficiency"},
-        {"header":"Def.C-S2.4 Productive Capacity","level":4,"line_start":564,"line_end":643,"anchor":"#productive-capacity-constitutional"},
-        {"header":"Def.C-S2.5 Shared-System Capacity","level":4,"line_start":644,"line_end":720,"anchor":"#shared-system-capacity-constitutional"},
-        {"header":"Def.C-S3 Dependency and Cross-System Support","level":3,"line_start":721,"line_end":996,"anchor":"#dependency-and-cross-system-support-semi-independent"},
-        {"header":"Def.C-S3.1 Cross-System Extraction","level":4,"line_start":743,"line_end":814,"anchor":"#cross-system-extraction"},
-        {"header":"Def.C-S3.2 Dependency","level":4,"line_start":815,"line_end":899,"anchor":"#dependency"},
-        {"header":"Def.C-S3.3 Proportionate Cross-System Support","level":4,"line_start":900,"line_end":996,"anchor":"#proportionate-cross-system-support-constitutional"}
+        {"header":"Def.C-S2 Constitutional Efficiency, Productive Capacity, Avoidable Burden, and Burden-Reduction Duty","level":3,"line_start":261,"line_end":703,"anchor":"#constitutional-efficiency-productive-capacity-avoidable-burden-and-burden-reduction-duty"},
+        {"header":"Def.C-S2.1 Avoidable Burden","level":4,"line_start":296,"line_end":385,"anchor":"#avoidable-burden"},
+        {"header":"Def.C-S2.2 Burden-Reduction Duty","level":4,"line_start":386,"line_end":455,"anchor":"#burden-reduction-duty-constitutional"},
+        {"header":"Def.C-S2.3 Constitutional Efficiency","level":4,"line_start":456,"line_end":546,"anchor":"#constitutional-efficiency"},
+        {"header":"Def.C-S2.4 Productive Capacity","level":4,"line_start":547,"line_end":624,"anchor":"#productive-capacity-constitutional"},
+        {"header":"Def.C-S2.5 Shared-System Capacity","level":4,"line_start":625,"line_end":703,"anchor":"#shared-system-capacity-constitutional"},
+        {"header":"Def.C-S3 Dependency and Cross-System Support","level":3,"line_start":704,"line_end":978,"anchor":"#dependency-and-cross-system-support-semi-independent"},
+        {"header":"Def.C-S3.1 Cross-System Extraction","level":4,"line_start":726,"line_end":798,"anchor":"#cross-system-extraction"},
+        {"header":"Def.C-S3.2 Dependency","level":4,"line_start":799,"line_end":883,"anchor":"#dependency"},
+        {"header":"Def.C-S3.3 Proportionate Cross-System Support","level":4,"line_start":884,"line_end":978,"anchor":"#proportionate-cross-system-support-constitutional"}
       ]
     },
     "z_subcore_definitions/force_and_coercion.md": {
@@ -4867,28 +4867,28 @@
       ]
     },
     "z_subcore_definitions/safety_resilience_emergency.md": {
-      "total_lines": 1132,
+      "total_lines": 1130,
       "sections": [
-        {"header":"DEFINITIONS: SAFETY RESILIENCE EMERGENCY","level":1,"line_start":2,"line_end":1132,"anchor":"#definitions-safety-resilience-emergency"},
+        {"header":"DEFINITIONS: SAFETY RESILIENCE EMERGENCY","level":1,"line_start":2,"line_end":1130,"anchor":"#definitions-safety-resilience-emergency"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
         {"header":"Def.C-I25 Interim Protection","level":3,"line_start":28,"line_end":75,"anchor":"#interim-protection"},
         {"header":"Def.C-I42 Urgent Protection","level":3,"line_start":76,"line_end":123,"anchor":"#urgent-protection"},
-        {"header":"Def.C-S5 Emergency and Contingency Cluster","level":3,"line_start":124,"line_end":483,"anchor":"#emergency-and-contingency-semi-independent"},
-        {"header":"Def.C-S5.1 Constitutional Emergency and Contingency","level":4,"line_start":164,"line_end":223,"anchor":"#constitutional-emergency-and-contingency"},
-        {"header":"Def.C-S5.2 Emergency and Contingency","level":4,"line_start":224,"line_end":286,"anchor":"#emergency-and-contingency-constitutional"},
-        {"header":"Def.C-S5.3 Emergency Pre-Deliberation Action (Binding Collective Choice)","level":4,"line_start":287,"line_end":346,"anchor":"#emergency-pre-deliberation-action-binding-collective-choice"},
-        {"header":"Def.C-S5.4 Stakeholder Emergency and Contingency","level":4,"line_start":347,"line_end":415,"anchor":"#stakeholder-emergency-and-contingency"},
-        {"header":"Def.C-S5.5 Temporary Continuity Authority","level":4,"line_start":416,"line_end":483,"anchor":"#temporary-continuity-authority"},
-        {"header":"Def.C-S6 Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing","level":3,"line_start":484,"line_end":1132,"anchor":"#resilience-safety-reversibility-self-healing-and-systemic-harm-cluster"},
-        {"header":"Def.C-S6.1 Cascading Failure","level":4,"line_start":512,"line_end":569,"anchor":"#cascading-failure"},
-        {"header":"Def.C-S6.2 Environmental Preconditions","level":4,"line_start":570,"line_end":634,"anchor":"#environmental-preconditions-constitutional"},
-        {"header":"Def.C-S6.3 Existential Risk","level":4,"line_start":635,"line_end":693,"anchor":"#existential-risk"},
-        {"header":"Def.C-S6.4 Reversibility","level":4,"line_start":694,"line_end":759,"anchor":"#reversibility-constitutional"},
-        {"header":"Def.C-S6.5 Risk","level":4,"line_start":760,"line_end":821,"anchor":"#risk"},
-        {"header":"Def.C-S6.6 Risk Evaluation","level":4,"line_start":822,"line_end":881,"anchor":"#risk-evaluation"},
-        {"header":"Def.C-S6.7 Safety (Constitutional Constraint)","level":4,"line_start":882,"line_end":955,"anchor":"#safety-constraint"},
-        {"header":"Def.C-S6.8 Self-Healing","level":4,"line_start":956,"line_end":1037,"anchor":"#self-healing-constitutional"},
-        {"header":"Def.C-S6.9 Wellbeing","level":4,"line_start":1038,"line_end":1132,"anchor":"#wellbeing"}
+        {"header":"Def.C-S5 Emergency and Contingency Cluster","level":3,"line_start":124,"line_end":493,"anchor":"#emergency-and-contingency-semi-independent"},
+        {"header":"Def.C-S5.1 Constitutional Emergency and Contingency","level":4,"line_start":166,"line_end":225,"anchor":"#constitutional-emergency-and-contingency"},
+        {"header":"Def.C-S5.2 Emergency and Contingency","level":4,"line_start":226,"line_end":290,"anchor":"#emergency-and-contingency-constitutional"},
+        {"header":"Def.C-S5.3 Emergency Pre-Deliberation Action (Binding Collective Choice)","level":4,"line_start":291,"line_end":352,"anchor":"#emergency-pre-deliberation-action-binding-collective-choice"},
+        {"header":"Def.C-S5.4 Stakeholder Emergency and Contingency","level":4,"line_start":353,"line_end":425,"anchor":"#stakeholder-emergency-and-contingency"},
+        {"header":"Def.C-S5.5 Temporary Continuity Authority","level":4,"line_start":426,"line_end":493,"anchor":"#temporary-continuity-authority"},
+        {"header":"Def.C-S6 Resilience, Safety, Reversibility, Self-Healing, Cascading Failure, Existential Risk, Environmental Preconditions, and Wellbeing","level":3,"line_start":494,"line_end":1130,"anchor":"#resilience-safety-reversibility-self-healing-and-systemic-harm-cluster"},
+        {"header":"Def.C-S6.1 Cascading Failure","level":4,"line_start":522,"line_end":576,"anchor":"#cascading-failure"},
+        {"header":"Def.C-S6.2 Environmental Preconditions","level":4,"line_start":577,"line_end":635,"anchor":"#environmental-preconditions-constitutional"},
+        {"header":"Def.C-S6.3 Existential Risk","level":4,"line_start":636,"line_end":694,"anchor":"#existential-risk"},
+        {"header":"Def.C-S6.4 Reversibility","level":4,"line_start":695,"line_end":751,"anchor":"#reversibility-constitutional"},
+        {"header":"Def.C-S6.5 Risk","level":4,"line_start":752,"line_end":816,"anchor":"#risk"},
+        {"header":"Def.C-S6.6 Risk Evaluation","level":4,"line_start":817,"line_end":876,"anchor":"#risk-evaluation"},
+        {"header":"Def.C-S6.7 Safety (Constitutional Constraint)","level":4,"line_start":877,"line_end":954,"anchor":"#safety-constraint"},
+        {"header":"Def.C-S6.8 Self-Healing","level":4,"line_start":955,"line_end":1035,"anchor":"#self-healing-constitutional"},
+        {"header":"Def.C-S6.9 Wellbeing","level":4,"line_start":1036,"line_end":1130,"anchor":"#wellbeing"}
       ]
     },
     "z_subcore_definitions/sentience_and_personhood.md": {
@@ -4939,23 +4939,23 @@
       ]
     },
     "z_subcore_definitions/stewardship_and_trust.md": {
-      "total_lines": 1008,
+      "total_lines": 1021,
       "sections": [
-        {"header":"DEFINITIONS: STEWARDSHIP AND TRUST","level":1,"line_start":2,"line_end":1008,"anchor":"#definitions-stewardship-and-trust"},
+        {"header":"DEFINITIONS: STEWARDSHIP AND TRUST","level":1,"line_start":2,"line_end":1021,"anchor":"#definitions-stewardship-and-trust"},
         {"header":"Contents","level":3,"line_start":14,"line_end":27,"anchor":null},
-        {"header":"Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity","level":3,"line_start":28,"line_end":720,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
-        {"header":"Def.C3.1 Distributed Understanding","level":4,"line_start":118,"line_end":213,"anchor":"#distributed-understanding-constitutional"},
-        {"header":"Def.C3.2 Institutional Development","level":4,"line_start":214,"line_end":308,"anchor":"#institutional-development-constitutional"},
-        {"header":"Def.C3.3 Openness Aspiration","level":4,"line_start":309,"line_end":382,"anchor":"#openness-aspiration-constitutional"},
-        {"header":"Def.C3.4 Review and Correction Duty","level":4,"line_start":383,"line_end":438,"anchor":"#review-and-correction-duty-constitutional"},
-        {"header":"Def.C3.5 Short-Horizon Governance Failure","level":4,"line_start":439,"line_end":498,"anchor":"#short-horizon-governance-defect"},
-        {"header":"Def.C3.6 Stewardship","level":4,"line_start":499,"line_end":572,"anchor":"#stewardship-constitutional"},
-        {"header":"Def.C3.7 Stewardship Failure","level":4,"line_start":573,"line_end":649,"anchor":"#stewardship-defect"},
-        {"header":"Def.C3.8 Strategic Stewardship Obligation","level":4,"line_start":650,"line_end":720,"anchor":"#strategic-stewardship-obligation-constitutional"},
-        {"header":"Def.C4 Trust and Trustworthiness","level":3,"line_start":721,"line_end":1008,"anchor":"#trust-and-trustworthiness-cluster"},
-        {"header":"Def.C4.1 Trust","level":4,"line_start":779,"line_end":821,"anchor":"#trust"},
-        {"header":"Def.C4.2 Trust Degradation and Misleading Reliance","level":4,"line_start":822,"line_end":933,"anchor":"#trust-degradation-and-misleading-reliance"},
-        {"header":"Def.C4.3 Trustworthiness","level":4,"line_start":934,"line_end":1008,"anchor":"#trustworthiness"}
+        {"header":"Def.C3 Stewardship, Governance Discipline, and Shared-System Capacity","level":3,"line_start":28,"line_end":722,"anchor":"#stewardship-governance-discipline-and-shared-system-capacity-cluster"},
+        {"header":"Def.C3.1 Distributed Understanding","level":4,"line_start":125,"line_end":213,"anchor":"#distributed-understanding-constitutional"},
+        {"header":"Def.C3.2 Institutional Development","level":4,"line_start":214,"line_end":304,"anchor":"#institutional-development-constitutional"},
+        {"header":"Def.C3.3 Openness Aspiration","level":4,"line_start":305,"line_end":378,"anchor":"#openness-aspiration-constitutional"},
+        {"header":"Def.C3.4 Review and Correction Duty","level":4,"line_start":379,"line_end":434,"anchor":"#review-and-correction-duty-constitutional"},
+        {"header":"Def.C3.5 Short-Horizon Governance Failure","level":4,"line_start":435,"line_end":496,"anchor":"#short-horizon-governance-defect"},
+        {"header":"Def.C3.6 Stewardship","level":4,"line_start":497,"line_end":566,"anchor":"#stewardship-constitutional"},
+        {"header":"Def.C3.7 Stewardship Failure","level":4,"line_start":567,"line_end":650,"anchor":"#stewardship-defect"},
+        {"header":"Def.C3.8 Strategic Stewardship Obligation","level":4,"line_start":651,"line_end":722,"anchor":"#strategic-stewardship-obligation-constitutional"},
+        {"header":"Def.C4 Trust and Trustworthiness","level":3,"line_start":723,"line_end":1021,"anchor":"#trust-and-trustworthiness-cluster"},
+        {"header":"Def.C4.1 Trust","level":4,"line_start":776,"line_end":818,"anchor":"#trust"},
+        {"header":"Def.C4.2 Trust Degradation and Misleading Reliance","level":4,"line_start":819,"line_end":941,"anchor":"#trust-degradation-and-misleading-reliance"},
+        {"header":"Def.C4.3 Trustworthiness","level":4,"line_start":942,"line_end":1021,"anchor":"#trustworthiness"}
       ]
     },
     "z_subcore_definitions/system_certification.md": {

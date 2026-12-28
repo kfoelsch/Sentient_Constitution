@@ -125,25 +125,27 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 
 **Semi-independent context** (component definitions may still operate outside joint-invocation scope):
 
-- **Joint invocation:** where emergency frameworks, constitutional or stakeholder emergency routing, or pre-deliberation binding action is material.
-- **Triggers:** invocation requires:
-  - **Grave conditions:** imminent or manifest grave harm or systemic failure; or
-  - **Other qualifying events:** comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure).
-- **Scope:** where joint invocation is met, temporary deviation from ordinary rules during exigent conditions.
-- **Invocation discipline:** every emergency measure must be:
-  - time-limited;
-  - documented;
-  - subject to [Oversight](apex_oversight_leg.md#oversight-constitutional) and independent review; and
-  - reversible or restorable where feasible under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
-- **Owner floor:** implements [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
-- **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden):
-  - **Safety and review:**
-    - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
-    - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); and
-    - [Contestability](accountability_and_redress.md#defa-s17-contestability) and audit.
-  - **Authorization:**
-    - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice); and
-    - the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
+- **Invocation, triggers, and scope:**
+  - **Joint invocation:** where emergency frameworks, constitutional or stakeholder emergency routing, or pre-deliberation binding action is material.
+  - **Triggers:** invocation requires:
+    - **Grave conditions:** imminent or manifest grave harm or systemic failure; or
+    - **Other qualifying events:** comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure).
+  - **Scope:** where joint invocation is met, temporary deviation from ordinary rules during exigent conditions.
+- **Discipline, owner floor, and floor protection:**
+  - **Invocation discipline:** every emergency measure must be:
+    - time-limited;
+    - documented;
+    - subject to [Oversight](apex_oversight_leg.md#oversight-constitutional) and independent review; and
+    - reversible or restorable where feasible under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
+  - **Owner floor:** implements [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); procedural cadence, continuation burdens, and restoration sequencing are owned there, and binding stakeholder-choice resolution by [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+  - **Floor protection:** does not authorize pretextual or indefinite invocation to bypass the following floors. Any continuation must meet the documented reauthorization burden in [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden):
+    - **Safety and review:**
+      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
+      - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint); and
+      - [Contestability](accountability_and_redress.md#defa-s17-contestability) and audit.
+    - **Authorization:**
+      - [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice); and
+      - the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
 
 **Topic group members.** This group comprises:
 - **Emergency frameworks:**
@@ -249,17 +251,17 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **What it is**
   - **In scope:**
     - **Covers:** Temporary deviation from ordinary operating or governance rules in response to grave exigent conditions.
-    - **Triggers:**
-      - imminent or manifest grave harm or systemic failure; or
-      - comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure).
-    - **Layers:**
-      - use [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where the emergency affects authorization of governing authority itself; and
-      - use [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) where it affects materially rights-affecting procedure within an already-authorized system, institution, or bounded decision domain.
+      - **Triggers:**
+        - imminent or manifest grave harm or systemic failure; or
+        - comparable exigent conditions or external events qualifying under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure).
+      - **Layers:**
+        - use [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where the emergency affects authorization of governing authority itself; and
+        - use [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency) where it affects materially rights-affecting procedure within an already-authorized system, institution, or bounded decision domain.
     - **Rule:** Under [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden), each measure must:
-      - carry a default expiry, a predefined independent review cadence, and explicit restoration and rollback conditions; and
-      - obtain documented reauthorization to continue beyond default expiry or the restore-challenge window, showing continuing necessity, proportionality, and absence of a less-restrictive feasible alternative.
+      - carry a default expiry, a predefined independent review cadence, and explicit restoration and rollback conditions;
+      - obtain documented reauthorization to continue beyond default expiry or the restore-challenge window, showing continuing necessity, proportionality, and absence of a less-restrictive feasible alternative; and
+      - satisfy **invocation discipline**: measures must be time-limited, documented, subject to [Oversight](apex_oversight_leg.md#oversight-constitutional) and independent review, and reversible or restorable where feasible under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
     - **Not a defense:** an emergency label does not displace the listed Safety, Truth, contestability, audit, or constitutional-authorization floors.
-    - **Invocation discipline:** measures must be time-limited, documented, subject to [Oversight](apex_oversight_leg.md#oversight-constitutional) and independent review, and reversible or restorable where feasible under [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
   - **Depends on:** [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), [Necessity](harm_and_proportionality.md#defa-i6-necessity), and [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) — constitutive bounds under **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*). Emergency deviation must:
     - be necessary under Safety and Truth; and
     - satisfy ongoing necessity and proportionality discipline.
@@ -269,12 +271,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Evaluate each emergency invocation as follows:
-    - apply [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Necessity](harm_and_proportionality.md#defa-i6-necessity);
-    - preserve [Contestability](accountability_and_redress.md#defa-s17-contestability) and retrospective [Auditability](transparency_and_audit.md#defo11-auditability);
-    - treat force-majeure claims under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure);
-    - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
-    - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Nineteen (*Governance and Legitimacy*) owner requirements; and
-    - owner-layer governance implementation appears in designated implementation text and must not narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
+    - *Proportionality, contestability, and force majeure:*
+      - apply [Proportionality](harm_and_proportionality.md#defa-i7-proportionality) and [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+      - preserve [Contestability](accountability_and_redress.md#defa-s17-contestability) and retrospective [Auditability](transparency_and_audit.md#defo11-auditability);
+      - treat force-majeure claims under [Force Majeure](accountability_and_redress.md#defa-s110-force-majeure);
+    - *Cadence, binding choice, and implementation floor:*
+      - procedural cadence, continuation burdens, and restoration / rollback sequencing are owned by [Chapter Sixteen §6 Emergency Measures and Continuation Burden](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden);
+      - where emergency facts affect binding collective choice, apply [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice), and Chapter Nineteen (*Governance and Legitimacy*) owner requirements; and
+      - owner-layer governance implementation appears in designated implementation text and must not narrow [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) or [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint).
 <a id="emergency-and-contingency-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** pretextual or indefinite emergency or contingency invocation to bypass [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint), [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint), required [Contestability](accountability_and_redress.md#defa-s17-contestability), audit, [Foundational Constitutional Choice](corpus_and_authority.md#defi-i7-foundational-constitutional-choice), or the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer).
@@ -324,13 +328,15 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Verify that the action:
-    - is minimal;
-    - is time-limited;
-    - is documented;
-    - is independently reviewable;
-    - is reversible or restorable where feasible;
-    - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice), **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*), and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
-    - where the same facts touch the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer), also applies [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency).
+    - *Bounds and reviewability:*
+      - is minimal;
+      - is time-limited;
+      - is documented;
+      - is independently reviewable;
+    - *Restoration and constitutional-layer overlap:*
+      - is reversible or restorable where feasible;
+      - preserves the later deliberation, notice, challenge, participation-restoration, and record duties required by [Stakeholder Emergency and Contingency](safety_resilience_emergency.md#defc-s54-stakeholder-emergency-and-contingency), [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice), **Chapter Sixteen §6** (*Emergency Measures and Continuation Burden*), and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice); and
+      - where the same facts touch the [Constitutional Contract Layer](corpus_and_authority.md#defi-i4-constitutional-contract-layer), also applies [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency).
 <a id="emergency-pre-deliberation-action-binding-collective-choice-c"></a>
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
@@ -394,19 +400,23 @@ This file is the constitutional owner of definitions on **safety, resilience, an
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
     **Primary assessment:** Verify that the measure:
-    - stays within an already-authorized governance structure;
-    - identifies affected stakeholders where feasible;
-    - records deferred participation or access;
-    - restores or reopens stakeholder-participation pathways on the [Chapter Sixteen §6 restore-challenge windows](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); and
-    - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
+    - *Authorization and stakeholder tracking:*
+      - stays within an already-authorized governance structure;
+      - identifies affected stakeholders where feasible;
+      - records deferred participation or access;
+    - *Restoration and pre-deliberation binding decisions:*
+      - restores or reopens stakeholder-participation pathways on the [Chapter Sixteen §6 restore-challenge windows](../core_16.000_forum_families_escalation_timeliness_support.md#6-emergency-measures-and-continuation-burden); and
+      - where material disagreement requires binding decision before ordinary deliberation can occur, applies [Emergency Pre-Deliberation Action (Binding Collective Choice)](safety_resilience_emergency.md#defc-s53-emergency-pre-deliberation-action-binding-collective-choice) together with [Binding Stakeholder Choice](collective_choice_and_association.md#defp2-binding-stakeholder-choice) and [Chapter Nineteen §6.3 Decision-Resolution Requirements for Binding Stakeholder Choice](../core_19.000_governance.md#63-decision-resolution-requirements-for-binding-stakeholder-choice).
 <a id="stakeholder-emergency-and-contingency-c"></a>
 - **What must hold**
   - **Primary failure:** The following are non-compliant:
-    - symbolic consultation offered as sufficient;
-    - suppressing challenge after stabilization;
-    - deferring participation indefinitely;
-    - emergency weighting or representation converted into a standing model; or
-    - stakeholder-system process substituted for [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where authorization of governing authority is implicated.
+    - *Participation and challenge suppression:*
+      - symbolic consultation offered as sufficient;
+      - suppressing challenge after stabilization;
+      - deferring participation indefinitely;
+    - *Permanent emergency distortion or layer substitution:*
+      - emergency weighting or representation converted into a standing model; or
+      - stakeholder-system process substituted for [Constitutional Emergency and Contingency](safety_resilience_emergency.md#defc-s51-constitutional-emergency-and-contingency) where authorization of governing authority is implicated.
 
 ---
 
@@ -550,10 +560,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - [System Boundary Integrity](systems_institutions_charters.md#defc-s910-system-boundary-integrity); and
     - [Reversibility](safety_resilience_emergency.md#defc-s64-reversibility).
 
-    **Secondary assessment:** When evaluating the primary trace, include factors that would allow amplification beyond the originating system:
-    - dependency mapping;
-    - boundary integrity; and
-    - reversibility limits.
+    **Secondary assessment:** When evaluating the primary trace, include dependency mapping, boundary integrity, and reversibility limits that would allow amplification beyond the originating system.
 <a id="cascading-failure-c"></a>
 - **What must hold**
   - **Primary failure:** systems fail to identify, prevent, or mitigate cascading pathways that should have been revealed by:
@@ -590,12 +597,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **What it is**
   - **In scope:**
     - **Covers:** the biophysical and living-system conditions on which sentient survival and [Wellbeing](safety_resilience_emergency.md#defc-s69-wellbeing) depend, including:
-      - stable climate;
-      - functioning ecosystems;
-      - clean air and water;
-      - healthy soil;
-      - biodiversity-supporting habitats; and
-      - the Earth's regenerative capacity.
+      - *Climate, ecosystems, and air and water:*
+        - stable climate;
+        - functioning ecosystems;
+        - clean air and water;
+      - *Soil, habitats, and regeneration:*
+        - healthy soil;
+        - biodiversity-supporting habitats; and
+        - the Earth's regenerative capacity.
     - **Rule:** these conditions are protected under **Article I-A** (*Environmental Preconditions and Ecological Integrity*) and evaluated systemically with:
       - [Harm](harm_and_proportionality.md#defa15-harm);
       - [Risk](safety_resilience_emergency.md#defc-s65-risk);
@@ -606,22 +615,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **How to measure and assess**
   - **Primary measure:** [Flourishing measurement family](apex_flourishing_aim.md#measuring-flourishing-preamble-measurement-family) and [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Are sentients sustained in life, safety, and access to essentials?* / *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Include ecological effects that are:
-    - direct;
-    - indirect;
-    - delayed;
-    - cumulative; or
-    - cross-system.
+    **Primary assessment:** Include direct, indirect, delayed, cumulative, or cross-system ecological effects.
   - **Secondary measure:** co-measures that can defeat preconditions even when local compliance appears satisfied:
     - [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity);
     - [Harm](harm_and_proportionality.md#defa15-harm);
     - [Risk](safety_resilience_emergency.md#defc-s65-risk); and
     - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 
-    **Secondary assessment:** When evaluating the primary trace, apply [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity). Local or nominal compliance is not sufficient where environmental harm is material as:
-    - externalized harm;
-    - aggregated harm; or
-    - long-horizon harm.
+    **Secondary assessment:** When evaluating the primary trace, apply [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Ecological Integrity](ecology_and_sustainability.md#defc-s42-ecological-integrity). Local or nominal compliance is not sufficient where environmental harm is material as externalized, aggregated, or long-horizon harm.
 <a id="environmental-preconditions-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** degrading the living-system conditions this entry protects — climate, ecosystems, clean air and water, soil, habitat, or Earth's ability to regenerate — in violation of **Article I-A** (*Environmental Preconditions and Ecological Integrity*), including ecological branding that does not protect those conditions.
@@ -713,25 +714,16 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **What it is**
   - **In scope:**
     - **Covers:** the capacity to roll back, bound, contain, or restore states and commitments within feasible limits.
-    - **Rule:** how much reversibility is required scales with:
+    - **Rule:** how much reversibility is required scales across technical, organizational, social, and ecological dimensions — consistent with [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint) — with:
       - the risk of [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm);
       - the depth of [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) relationships; and
       - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact).
-      This applies across relevant dimensions, consistent with [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint):
-      - technical;
-      - organizational;
-      - social; and
-      - ecological.
   - **Out of scope:** ordinary temporary changes that remain readily undoable with no material [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), or [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact) stake.
 <a id="reversibility-constitutional-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Assess recovery and containment under:
-    - normal conditions;
-    - degraded conditions; and
-    - adversarial conditions.
-    Include implications for:
+    **Primary assessment:** Assess recovery and containment under normal, degraded, and adversarial conditions. Include implications for:
     - [Risk](safety_resilience_emergency.md#defc-s65-risk);
     - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm); and
     - [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure).
@@ -797,15 +789,18 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - delayed or deferred realization; and
     - [Systemic Materiality](capture_and_resistance.md#defc-s104-systemic-materiality) where relevant.
   - **Secondary measure:** co-measures that scale risk assessment and management obligations:
-    - [Harm](harm_and_proportionality.md#defa15-harm);
-    - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
-    - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
-    - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
+    - *Harm and materiality:*
+      - [Harm](harm_and_proportionality.md#defa15-harm);
+      - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
+    - *Dependency and safety:*
+      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency); and
+      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint).
 
     **Secondary assessment:** When evaluating the primary trace, apply:
-    - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
-    - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance); and
-    - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
+    - *Core safeguards:*
+      - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
+      - [Classification-Scaled Governance](materiality_and_scrutiny.md#defo-i5-classification-scaled-governance); and
+      - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality).
 <a id="risk-c"></a>
 - **What must hold**
   - **Primary failure:** [Risk](safety_resilience_emergency.md#defc-s65-risk) excluded from assessment where materially implicated.
@@ -922,12 +917,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
        - systemic risk; or
        - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm).
   - **Secondary measure:** co-measures that can defeat safety even when nominal controls exist:
-    - [Harm](harm_and_proportionality.md#defa15-harm);
-    - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm);
-    - [Risk](safety_resilience_emergency.md#defc-s65-risk);
-    - [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk);
-    - [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure); and
-    - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions).
+    - *Harm and risk:*
+      - [Harm](harm_and_proportionality.md#defa15-harm);
+      - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm);
+      - [Risk](safety_resilience_emergency.md#defc-s65-risk);
+    - *Material risk, cascades, and preconditions:*
+      - [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk);
+      - [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure); and
+      - [Environmental Preconditions](safety_resilience_emergency.md#defc-s62-environmental-preconditions).
 
     **Secondary assessment:** When evaluating the primary trace, include materially implicated [Harm](harm_and_proportionality.md#defa15-harm), [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), [Risk](safety_resilience_emergency.md#defc-s65-risk), [Material Risk](materiality_and_scrutiny.md#defo-s15-material-risk), and [Cascading Failure](safety_resilience_emergency.md#defc-s61-cascading-failure) pathways that would defeat the Ontological component.
   - **Tertiary measure:** [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — where safety claims rest on classification, metrics, or proxies that no longer track material harm pathways.
@@ -937,11 +934,13 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **What must hold**
   - A system satisfies **Safety (Constitutional Constraint)** only if it prevents, limits, and contains harm under the Ontological component across normal, degraded, and adversarial conditions.
   - **Primary failure:**
-    - preventable harm;
-    - inadequate containment;
-    - impermissible safety–utility tradeoffs against tail or systemic risk — including expected-value tradeoffs that relax protective requirements where tail, systemic, or irreversible harm rises;
-    - comfort or convenience framing that does not prevent, limit, or contain harm;
-    - safety as purely nominal.
+    - *Uncontained harm and impermissible tradeoffs:*
+      - preventable harm;
+      - inadequate containment;
+      - impermissible safety–utility tradeoffs against tail or systemic risk — including expected-value tradeoffs that relax protective requirements where tail, systemic, or irreversible harm rises;
+    - *Non-protective framing:*
+      - comfort or convenience framing that does not prevent, limit, or contain harm;
+      - safety as purely nominal.
   - **Secondary failure:** preserving safety indicators while materially increasing [Harm](harm_and_proportionality.md#defa15-harm), [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm), or systemic propagation inconsistent with the Ontological component.
   - **Tertiary failure:**
     - treating classification or proxy satisfaction as dispositive where [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) or material [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) is observable; or
@@ -981,17 +980,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 
 - **What it is**
   - **In scope:**
-    - **Covers:** a property of constitutional compliance under disturbance — a system's capacity to detect, contain, and restore constitutional operation after:
-      - disturbance;
-      - fault;
-      - degradation; or
-      - constraint violation.
-      It includes:
-      - early detection of fault or degradation;
-      - bounded containment of blast radius;
-      - intended and disclosed degradation paths;
-      - safe-failure preference under uncertainty; and
-      - proportionate restoration that preserves the Chapter Four Rights Floor.
+    - **Covers:** a property of constitutional compliance under disturbance — a system's capacity to detect, contain, and restore constitutional operation after disturbance, fault, degradation, or constraint violation. It includes:
+      - *Detection, containment, and degradation:*
+        - early detection of fault or degradation;
+        - bounded containment of blast radius;
+        - intended and disclosed degradation paths;
+      - *Safe failure and restoration:*
+        - safe-failure preference under uncertainty; and
+        - proportionate restoration that preserves the Chapter Four Rights Floor.
     - **Rule:** Automatic recovery must not mask the root cause, suppress evidence, silently narrow the Rights Floor, expand authority beyond pre-fault limits, or bypass Contestability or audit channels. If recovery closes a defective condition, keep the root-cause obligation open.
   - **Depends on** these constitutive bounds — recovery outside them is not Self-Healing within the meaning of this Constitution:
     - [Safety (Constitutional Constraint)](safety_resilience_emergency.md#defc-s67-safety-constitutional-constraint);
@@ -1017,12 +1013,14 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 <a id="self-healing-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** automatic recovery that:
-    - masks root cause;
-    - suppresses evidence;
-    - silently narrows the Chapter Four Rights Floor;
-    - expands authority beyond the pre-fault envelope;
-    - bypasses [Contestability](accountability_and_redress.md#defa-s17-contestability) or audit channels; or
-    - operationally closes a defective condition without an open root-cause obligation under **Article XXI** (*Root Cause Analysis and Adaptive Response*).
+    - *Masking and rights erosion:*
+      - masks root cause;
+      - suppresses evidence;
+      - silently narrows the Chapter Four Rights Floor;
+    - *Overreach and bypassed review:*
+      - expands authority beyond the pre-fault envelope;
+      - bypasses [Contestability](accountability_and_redress.md#defa-s17-contestability) or audit channels; or
+      - operationally closes a defective condition without an open root-cause obligation under **Article XXI** (*Root Cause Analysis and Adaptive Response*).
   - **Secondary failure:** treating Self-Healing as:
     - a substitute for governance; or
     - justification to reduce [Auditability](transparency_and_audit.md#defo11-auditability), [Transparency](transparency_and_audit.md#defo17-transparency), or stewardship obligations under [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment).
@@ -1062,13 +1060,15 @@ This file is the constitutional owner of definitions on **safety, resilience, an
 - **What it is**
   - **In scope:**
     - **Covers:** the condition in which sentients and the systems they depend on maintain the functional, environmental, and relational integrity required to support:
-      - continued existence;
-      - stable operation across physical, cognitive, emotional, social, and environmental domains, including:
-        - cognitive, emotional, and relational integrity under [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm); and
-        - freedom from patterned [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying) that materially degrades those conditions;
-      - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and participation;
-      - sustained viability of supporting systems and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) relationships; and
-      - conditions that materially affect these states, directly or indirectly, through system interactions, dependencies, or environments.
+      - *Existence, stability, and agency:*
+        - continued existence;
+        - stable operation across physical, cognitive, emotional, social, and environmental domains, including:
+          - cognitive, emotional, and relational integrity under [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm); and
+          - freedom from patterned [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying) that materially degrades those conditions;
+        - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) and participation;
+      - *Supporting systems and material interactions:*
+        - sustained viability of supporting systems and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) relationships; and
+        - conditions that materially affect these states, directly or indirectly, through system interactions, dependencies, or environments.
     - **Rule:** A system satisfies **Wellbeing** only if it preserves or improves the Ontological conditions under full functional system conditions.
   - **Out of scope:** ordinary mood, satisfaction, or engagement talk with no material continuity stake for sentients or the systems they depend on.
 <a id="wellbeing-measurements"></a>
@@ -1094,9 +1094,7 @@ This file is the constitutional owner of definitions on **safety, resilience, an
     - Agency:
       - [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency).
 
-    **Secondary assessment:** When evaluating the primary trace, include each secondary co-measure where materially implicated, including:
-    - emotional, social, or relational effects under [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm); and
-    - patterned unwanted conduct or hostile-environment effects under [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying).
+    **Secondary assessment:** When evaluating the primary trace, include each secondary co-measure where materially implicated, including emotional, social, or relational effects under [Psychological Harm](harm_and_proportionality.md#defa17-psychological-harm) and patterned unwanted conduct or hostile-environment effects under [Harassment and Bullying](harm_and_proportionality.md#defa14-harassment-and-bullying).
   - **Tertiary measure:** [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence) — integrity check where operators rely on proxies, metrics, or self-report.
 
     **Tertiary assessment:** Where operators rely on proxies, metrics, or self-report, apply [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence). Distinguish durable constitutional outcomes from:

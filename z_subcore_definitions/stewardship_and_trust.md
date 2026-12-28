@@ -59,38 +59,45 @@ This file is the constitutional owner of definitions on **stewardship and trust*
 **Dependent cluster context** (joint invocation under admission scope):
 
 - **Admission scope:** matters that materially implicate any of:
-  - principle-layer ordering (stewardship → governance → capacity);
-  - institutional or systemic stewardship duties;
-  - defective incentive structures;
-  - capacity claims resting on governance or incentive structure;
-  - distributed-understanding obligations;
-  - failures of foresight or proportionality affecting:
-    - ecological integrity;
-    - safety; or
-    - Rights-Floor integrity; or
-  - long- versus short-horizon constitutional alignment.
+  - *Ordering, stewardship, incentives, and capacity:*
+    - principle-layer ordering (stewardship → governance → capacity);
+    - institutional or systemic stewardship duties;
+    - defective incentive structures;
+    - capacity claims resting on governance or incentive structure;
+  - *Understanding, foresight, and time horizon:*
+    - distributed-understanding obligations;
+    - failures of foresight or proportionality affecting:
+      - ecological integrity;
+      - safety; or
+      - Rights-Floor integrity; or
+    - long- versus short-horizon constitutional alignment.
 
   Outside that cluster's scope, [Governance](governance_architecture.md#defa-s43-governance), [Shared-System Capacity](efficiency_capacity_dependency.md#defc-s25-shared-system-capacity), or [Strategic Stewardship Obligation](stewardship_and_trust.md#defc38-strategic-stewardship-obligation) may operate alone.
 - **Scope:** where admission scope is met, the joint-invocation home for principle-layer stewardship and capacity discipline where any of the following are materially interdependent:
-  - stewardship orientation;
-  - [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding);
-  - [Institutional Development](stewardship_and_trust.md#defc32-institutional-development);
-  - [Openness Aspiration](stewardship_and_trust.md#defc33-openness-aspiration);
-  - [Strategic Stewardship Obligation](stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
-  - [Short-Horizon Governance Failure](stewardship_and_trust.md#defc35-short-horizon-governance-failure);
-  - [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure);
-  - [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty); and
-  - capacity claims implicating:
-    - long- versus short-horizon tradeoffs;
-    - incentive structure; or
-    - capacity assertions.
+  - *Stewardship, understanding, and institutional learning:*
+    - stewardship orientation;
+    - [Distributed Understanding](stewardship_and_trust.md#defc31-distributed-understanding);
+    - [Institutional Development](stewardship_and_trust.md#defc32-institutional-development);
+    - [Openness Aspiration](stewardship_and_trust.md#defc33-openness-aspiration);
+  - *Obligations and failures:*
+    - [Strategic Stewardship Obligation](stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
+    - [Short-Horizon Governance Failure](stewardship_and_trust.md#defc35-short-horizon-governance-failure);
+    - [Stewardship Failure](stewardship_and_trust.md#defc37-stewardship-failure);
+  - *Review and capacity claims:*
+    - [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty); and
+    - capacity claims implicating:
+      - long- versus short-horizon tradeoffs;
+      - incentive structure; or
+      - capacity assertions.
 - **Anti-bypass:** separating these compartments is non-compliant where the split only looks compliant on paper, hides stewardship failures, or undercuts stewardship discipline, distributed understanding, or lasting constitutional alignment:
-  - governance-form;
-  - capacity-metric;
-  - disclosure-summary;
-  - CSR-narrative;
-  - compliance-artifact; or
-  - short-horizon efficiency or incentive questions.
+  - *Form, metrics, and disclosures:*
+    - governance-form;
+    - capacity-metric;
+    - disclosure-summary;
+  - *Narratives, compliance artifacts, and short-horizon incentives:*
+    - CSR-narrative;
+    - compliance-artifact; or
+    - short-horizon efficiency or incentive questions.
 
 See **Anti-Segmentation Principle**.
 
@@ -145,11 +152,7 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The community-facing facet of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): workable opportunities for materially affected sentients to learn how shared systems that affect them operate, with understanding scaled by:
-      - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality); and
-      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) —
-
-      supporting:
+    - **Covers:** The community-facing facet of **Pillar 3** (competence at scale) under [Chapter Two §15 Stewardship in Depth](../core_02.040_stewardship_capacity_principles.md#15-stewardship-in-depth): workable opportunities for materially affected sentients to learn how shared systems that affect them operate, with understanding scaled by [Materiality](materiality_and_scrutiny.md#defo-s16-materiality) and [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency), supporting:
       - informed participation;
       - stewardship; and
       - [Contestability](accountability_and_redress.md#defa-s17-contestability).
@@ -160,11 +163,13 @@ See **Anti-Segmentation Principle**.
         - uncertainties; and
         - materially relevant effects.
       - **Supply:** What [Chapter Two §16 Consequential Stewardship](../core_02.040_stewardship_capacity_principles.md#16-consequential-stewardship-the-steward-role) must supply to make that access workable:
-        - documentation;
-        - education;
-        - [Transparency](transparency_and_audit.md#defo17-transparency);
-        - role pathways; and
-        - comprehensibility stewardship.
+        - *Information and learning:*
+          - documentation;
+          - education;
+          - [Transparency](transparency_and_audit.md#defo17-transparency);
+        - *Role pathways and comprehensibility:*
+          - role pathways; and
+          - comprehensibility stewardship.
 
         The obligation stands whether or not every sentient uses every path.
       - **Online public baseline:** Where lawful online infrastructure exists, the access includes the online [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure), including its paywall prohibition and maximum-feasible public-substitute rule. [Transparency](transparency_and_audit.md#defo17-transparency) and [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure) govern that baseline; **[Subcore 4-A Data Types](../subcore_04.010_data_types.md#subcore-4-a-data-types) and [CS-4.305](../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*Information types and handling*)** (*Data Classifications*) implements it as **Type O** data.
@@ -190,12 +195,7 @@ See **Anti-Segmentation Principle**.
     - [Transparency](transparency_and_audit.md#defo17-transparency); and
     - [Accessibility](community_and_fairness.md#defp-i1-accessibility).
 
-    **Secondary assessment:** When evaluating the primary trace, scale depth, format, and timing to:
-    - material impact;
-    - dependency; and
-    - adversarial conditions —
-
-    without defeating practical comprehension.
+    **Secondary assessment:** When evaluating the primary trace, scale depth, format, and timing to material impact, dependency, and adversarial conditions without defeating practical comprehension.
 <a id="distributed-understanding-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** understanding withheld, obscured, or made practically unusable without:
@@ -256,11 +256,13 @@ See **Anti-Segmentation Principle**.
         - that monitoring is paired with **documented investigation and correction** when indicators warrant; and
         - its depth scales with the risk the process puts on others, under [Subcore 2-A Process Monitoring and Statistical Process Control](../subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control).
       - **Scale and presentation:** The discipline is scaled to:
-        - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
-        - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
-        - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
-        - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
-        - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden) —
+        - *Impact and dependency:*
+          - [Materiality](materiality_and_scrutiny.md#defo-s16-materiality);
+          - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+        - *Proportionality and burden limits:*
+          - [Necessity](harm_and_proportionality.md#defa-i6-necessity);
+          - [Proportionality](harm_and_proportionality.md#defa-i7-proportionality); and
+          - [Avoidable Burden](efficiency_capacity_dependency.md#defc-s21-avoidable-burden) —
 
         and is presented in **sentient-understandable** form where this chapter and **Chapter Four** (*Foundational Rights*) assign comprehension or transparency duties, read with [Article XX](../core_04.030_rights_part_d.md#article-xx-comprehensibility-and-complexity-stewardship) (*Comprehensibility and Complexity Stewardship*).
     - **Not a defense:** Monitoring at a lower depth than the process's class requires under **Subcore 2-A**, or monitoring that flags indicators without investigation and correction.
@@ -281,13 +283,7 @@ See **Anti-Segmentation Principle**.
     - [Verifiability](transparency_and_audit.md#defo18-verifiability); and
     - [Auditability](transparency_and_audit.md#defo11-auditability).
 
-    **Secondary assessment:** When evaluating the primary trace, scale depth, frequency, and format to:
-    - material impact;
-    - dependency;
-    - necessity and proportionality; and
-    - avoidable burden —
-
-    without defeating practical comprehension.
+    **Secondary assessment:** When evaluating the primary trace, scale depth, frequency, and format to material impact, dependency, necessity and proportionality, and avoidable burden without defeating practical comprehension.
 <a id="institutional-development-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** institutional learning treated as met by:
@@ -478,11 +474,13 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](apex_constitutional_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Include:
-    - uncorrected [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence);
-    - permanent-emergency normalization;
-    - deferred safeguard maintenance;
-    - incentive structures rewarding throughput over outcomes; and
-    - governance that treats short-horizon value as sufficient without [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty) revalidation.
+    - *Proxy divergence and emergency normalization:*
+      - uncorrected [Proxy Divergence](materiality_and_scrutiny.md#defo-s19-proxy-divergence);
+      - permanent-emergency normalization;
+      - deferred safeguard maintenance;
+    - *Incentive distortion and missing revalidation:*
+      - incentive structures rewarding throughput over outcomes; and
+      - governance that treats short-horizon value as sufficient without [Review and Correction Duty](stewardship_and_trust.md#defc34-review-and-correction-duty) revalidation.
 
     Distinguish bounded, time-limited emergency measures that satisfy **Necessity**, **Proportionality**, and applicable Chapter Four (*Foundational Rights*) safeguards from defects that persist without correction paths.
 <a id="short-horizon-governance-defect-constitutional-c"></a>
@@ -536,18 +534,14 @@ See **Anti-Segmentation Principle**.
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](apex_constitutional_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
-    **Primary assessment:** Distinguish stewardship from governance form, documentation, consultation theater, or single-metric optimization. Assess:
-    - foresight;
-    - correction;
-    - participation pathways;
-    - incentive design; and
-    - repair velocity.
-
-    Assess each across effects that are:
-    - delayed;
-    - cumulative;
-    - systemic; and
-    - intergenerational.
+    **Primary assessment:** Distinguish stewardship from governance form, documentation, consultation theater, or single-metric optimization. Assess each of the following across delayed, cumulative, systemic, and intergenerational effects:
+    - *Foresight, correction, and participation:*
+      - foresight;
+      - correction;
+      - participation pathways;
+    - *Incentives and repair:*
+      - incentive design; and
+      - repair velocity.
   - **Secondary measure:** other measures that spell out the duties of stewards and operators who have material influence:
     - [Strategic Stewardship Obligation](stewardship_and_trust.md#defc38-strategic-stewardship-obligation);
     - [Governance](governance_architecture.md#defa-s43-governance);
@@ -598,23 +592,27 @@ See **Anti-Segmentation Principle**.
 
 - **What it is**
   - **In scope:**
-    - **Covers:** A material failure of:
-      - stewardship;
-      - strategy;
-      - incentive design;
-      - monitoring;
-      - correction;
-      - disclosure; or
-      - governance responsibility —
-
-      that foreseeably permits:
-      - constitutional misalignment;
-      - Rights-Floor degradation;
-      - ecological harm;
-      - safety risk;
-      - truth degradation;
-      - capture; or
-      - avoidable systemic harm.
+    - **Covers:** A material failure that foreseeably permits constitutional or systemic harm:
+      - *Failed duties (any of):*
+        - *Stewardship, strategy, and incentives:*
+          - stewardship;
+          - strategy;
+          - incentive design;
+        - *Monitoring, correction, disclosure, and governance:*
+          - monitoring;
+          - correction;
+          - disclosure; or
+          - governance responsibility;
+      - *Foreseeably permitted harms (any of):*
+        - *Alignment, rights, and ecological or safety harms:*
+          - constitutional misalignment;
+          - Rights-Floor degradation;
+          - ecological harm;
+          - safety risk;
+        - *Truth, capture, and systemic harms:*
+          - truth degradation;
+          - capture; or
+          - avoidable systemic harm.
     - **Rule:** The failure must be material and foreseeably permit one or more of the harms listed above.
     - **Not a defense:** Documentation or committee form cannot establish functional stewardship when material failure remains.
   - **Out of scope:**
@@ -625,17 +623,20 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](apex_constitutional_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Identify defects by substantive effect and reasonably available evidence, not by whether a policy exists on paper. Include:
-    - known-risk neglect;
-    - incentive misalignment;
-    - uncorrected proxy divergence;
-    - inadequate monitoring;
-    - denial of observable misalignment;
-    - under-resourced safeguards;
-    - captured review;
-    - chronic delay;
-    - deferred safeguard maintenance;
-    - throughput-over-outcomes incentive structures; and
-    - short-horizon governance that defeats durable constitutional duties.
+    - *Risk, incentive, and proxy failures:*
+      - known-risk neglect;
+      - incentive misalignment;
+      - uncorrected proxy divergence;
+      - inadequate monitoring;
+    - *Denial, under-resourcing, capture, and delay:*
+      - denial of observable misalignment;
+      - under-resourced safeguards;
+      - captured review;
+      - chronic delay;
+    - *Deferred maintenance and short-horizon governance:*
+      - deferred safeguard maintenance;
+      - throughput-over-outcomes incentive structures; and
+      - short-horizon governance that defeats durable constitutional duties.
 <a id="stewardship-defect-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** maintaining a stewardship posture that materially fails the strategic stewardship obligation after risks, misalignment, or harmful incentives are reasonably foreseeable.
@@ -673,14 +674,16 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** The duty of systems, institutions, operators, and stewards with material or durable influence to govern, in a way that preserves constitutional alignment over time, which includes:
-      - strategy;
-      - incentives;
-      - resources;
-      - dependencies;
-      - ecological effects;
-      - safety risks;
-      - Rights-Floor impacts; and
-      - long-horizon consequences.
+      - *Strategy, incentives, resources, and dependencies:*
+        - strategy;
+        - incentives;
+        - resources;
+        - dependencies;
+      - *Ecological, safety, rights, and long-horizon consequences:*
+        - ecological effects;
+        - safety risks;
+        - Rights-Floor impacts; and
+        - long-horizon consequences.
     - **Rule:** Actors with material or durable influence must govern strategy and its consequences to preserve constitutional alignment over time.
     - **Not a defense:** Ordinary short-horizon planning without material or durable influence does not establish this obligation.
   - **Out of scope:** ordinary short-horizon operational planning with no material or durable influence stake under this stewardship duty.
@@ -689,21 +692,20 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) and [Constitutional Performance measurement family](apex_constitutional_performance.md#measuring-constitutional-performance) — *Can sentients and systems endure — ecologically, dependably, and across failure?* / *Are constitutional outcomes delivered efficiently without pointless waste?*
 
     **Primary assessment:** Evaluate:
-    - foresight;
-    - incentive design;
-    - revalidation;
-    - monitoring;
-    - correction;
-    - transparency;
-    - contingency planning;
-    - allocation of responsibility; and
-    - time-bounded correction plans when misalignment is observable.
+    - *Foresight, incentives, and revalidation:*
+      - foresight;
+      - incentive design;
+      - revalidation;
+    - *Monitoring, correction, and transparency:*
+      - monitoring;
+      - correction;
+      - transparency;
+    - *Contingency, responsibility, and correction plans:*
+      - contingency planning;
+      - allocation of responsibility; and
+      - time-bounded correction plans when misalignment is observable.
 
-    Stewardship must account for cumulative, delayed, systemic, ecological, and intergenerational effects, and must update when evidence shows:
-    - misalignment;
-    - capture;
-    - proxy divergence; or
-    - material under-performance.
+    Stewardship must account for cumulative, delayed, systemic, ecological, and intergenerational effects, and must update when evidence shows misalignment, capture, proxy divergence, or material under-performance.
 <a id="strategic-stewardship-obligation-constitutional-c"></a>
 - **What must hold**
   - **Primary failure:** strategic planning, governance, or operational control that:
@@ -748,12 +750,7 @@ See **Anti-Segmentation Principle**.
   - whether trust and trustworthiness requirements must be evaluated together.
 
   Outside that cluster's scope, supporting definitions in other clusters may apply without importing this cluster's full joint-invocation discipline.
-- **Scope:** where admission scope is met, the canonical O/M/A/C home for:
-  - **Trust**;
-  - **Trustworthiness**; and
-  - **Trust Degradation and Misleading Reliance** —
-
-  and the joint-invocation home for justified reliance and demonstrable system reliability where coordination, participation, or oversight materially rests on:
+- **Scope:** where admission scope is met, the canonical O/M/A/C home for **Trust**, **Trustworthiness**, and **Trust Degradation and Misleading Reliance** — and the joint-invocation home for justified reliance and demonstrable system reliability where coordination, participation, or oversight materially rests on:
   - represented behavior;
   - limits;
   - uncertainty treatment; and
@@ -844,28 +841,34 @@ See **Anti-Segmentation Principle**.
 - **What it is**
   - **In scope:**
     - **Covers:** Evaluation conditions in which material reliance is at stake for decisions, continued participation, or [Oversight](apex_oversight_leg.md#oversight-constitutional), where that reliance rests on represented:
-      - capability;
-      - risk;
-      - intent;
-      - limits;
-      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [standing](standing.md#defa38-participant-standing); or
-      - cross-implementation assurance.
+      - *Capability, risk, intent, and limits:*
+        - capability;
+        - risk;
+        - intent;
+        - limits;
+      - *Dependency, standing, and cross-implementation assurance:*
+        - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+        - [standing](standing.md#defa38-participant-standing); or
+        - cross-implementation assurance.
     - **Rule:** Assess material reliance using evidence of representation, behavior, omissions, verification, challenge, dependency, exit, and correction together.
       - **Included contexts:** contexts where trust degradation is reasonably detectable, or where prevention of misleading reliance is required, including:
-        - subscription;
-        - billing;
-        - system, standing, or risk classification that others rely on;
-        - compliance claims, certifications, or attestations;
-        - gated pathways controlling access, privilege, or eligibility;
-        - stewardship claims and published stewardship posture; and
-        - adjudication-support systems or records that shape reliance on outcomes.
+        - *Commercial, classification, and compliance contexts:*
+          - subscription;
+          - billing;
+          - system, standing, or risk classification that others rely on;
+          - compliance claims, certifications, or attestations;
+        - *Gated pathways, stewardship, and adjudication support:*
+          - gated pathways controlling access, privilege, or eligibility;
+          - stewardship claims and published stewardship posture; and
+          - adjudication-support systems or records that shape reliance on outcomes.
       - **Observable pattern families used to detect trust erosion:**
-        - misrepresentation of capability, risk, or intent;
-        - inconsistency between behavior and disclosed function;
-        - accumulation of unresolved failures, inaccuracies, or harms;
-        - erosion of ability to verify, challenge, or exit; and
-        - material omission needed for informed understanding.
+        - *Misrepresentation, inconsistency, and accumulated failures:*
+          - misrepresentation of capability, risk, or intent;
+          - inconsistency between behavior and disclosed function;
+          - accumulation of unresolved failures, inaccuracies, or harms;
+        - *Verification erosion and material omission:*
+          - erosion of ability to verify, challenge, or exit; and
+          - material omission needed for informed understanding.
     - **Not a defense:** Ordinary disappointment, disclosed uncertainty, and fair marketing without misrepresentation do not establish misleading reliance.
   - **Out of scope:**
     - ordinary disappointment;
@@ -876,39 +879,44 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
 
     **Primary assessment:** First confirm this entry actually applies — material reliance is at stake under the scope above. Then evaluate under these requirements together:
-    - **Representation-behavior consistency:** check that what the system says matches what it actually does, using [Verifiability](transparency_and_audit.md#defo18-verifiability) evidence — not claims alone.
-    - **Omission and contextual completeness:** check whether sentients get what they need to decide wisely, including:
-      - material facts left out; and
-      - enough surrounding context to understand what is being relied on.
-    - **Verification, challenge, dependency, and exit:** integrate:
-      - practical [Verifiability](transparency_and_audit.md#defo18-verifiability);
-      - practical [Contestability](accountability_and_redress.md#defa-s17-contestability);
-      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) conditions; and
-      - exit conditions under [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in).
-    - **Ongoing misalignment:** harms or inaccuracies that pile up or stay unresolved and change whether continued reliance is justified.
-    - **Attribution and correction:** support:
-      - attribution of causes along an [Accountability](apex_accountability_leg.md#accountability) answerability chain; and
-      - proportionate correction aligned with root causes and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) where systems are assessed under adopted implementation requirements on trust and reliability.
-    - **External detectability, independent verification, and stressed-condition effectiveness:** supporting capabilities must be:
-      - [Verifiability](transparency_and_audit.md#defo18-verifiability)-grounded (externally detectable and independently validated); and
-      - effective under normal, degraded, and adversarial conditions.
-    - **Proportional intensity scaling:** [Proportional](harm_and_proportionality.md#defa-i7-proportionality) intensity must scale with:
-      - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact);
-      - stakeholder [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm) risk from failure; and
-      - reliance on system outputs for decision-making.
-    - **Trust-erosion pattern mapping:** map each materially present pattern through:
-      - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity);
-      - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
-      - [Transparency](transparency_and_audit.md#defo17-transparency);
-      - [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
-      - [Contestability](accountability_and_redress.md#defa-s17-contestability);
-      - [Auditability](transparency_and_audit.md#defo11-auditability);
-      - [Verifiability](transparency_and_audit.md#defo18-verifiability);
-      - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
-      - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in);
-      - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation); and
-      - applicable adopted implementation expectations on trust and verification.
+    - *Consistency, completeness, verification, and ongoing misalignment:*
+      - **Representation-behavior consistency:** check that what the system says matches what it actually does, using [Verifiability](transparency_and_audit.md#defo18-verifiability) evidence — not claims alone.
+      - **Omission and contextual completeness:** check whether sentients get what they need to decide wisely, including:
+        - material facts left out; and
+        - enough surrounding context to understand what is being relied on.
+      - **Verification, challenge, dependency, and exit:** integrate:
+        - practical [Verifiability](transparency_and_audit.md#defo18-verifiability);
+        - practical [Contestability](accountability_and_redress.md#defa-s17-contestability);
+        - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency) conditions; and
+        - exit conditions under [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in).
+      - **Ongoing misalignment:** harms or inaccuracies that pile up or stay unresolved and change whether continued reliance is justified.
+    - *Attribution, detectability, scaling, and pattern mapping:*
+      - **Attribution and correction:** support:
+        - attribution of causes along an [Accountability](apex_accountability_leg.md#accountability) answerability chain; and
+        - proportionate correction aligned with root causes and [Redress and Remediation](accountability_and_redress.md#defa-s119-redress-and-remediation) where systems are assessed under adopted implementation requirements on trust and reliability.
+      - **External detectability, independent verification, and stressed-condition effectiveness:** supporting capabilities must be:
+        - [Verifiability](transparency_and_audit.md#defo18-verifiability)-grounded (externally detectable and independently validated); and
+        - effective under normal, degraded, and adversarial conditions.
+      - **Proportional intensity scaling:** [Proportional](harm_and_proportionality.md#defa-i7-proportionality) intensity must scale with:
+        - [Material Impact](materiality_and_scrutiny.md#defo-s14-material-impact);
+        - stakeholder [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+        - [Irreversible Harm](harm_and_proportionality.md#defa16-irreversible-harm) risk from failure; and
+        - reliance on system outputs for decision-making.
+      - **Trust-erosion pattern mapping:** map each materially present pattern through:
+        - *Truth, transparency, and trustworthiness:*
+          - [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity);
+          - [Truth (Constitutional Constraint)](truth_and_publication.md#defo28-truth-constitutional-constraint);
+          - [Transparency](transparency_and_audit.md#defo17-transparency);
+          - [Trustworthiness](stewardship_and_trust.md#defc43-trustworthiness);
+        - *Contestability, auditability, and verifiability:*
+          - [Contestability](accountability_and_redress.md#defa-s17-contestability);
+          - [Auditability](transparency_and_audit.md#defo11-auditability);
+          - [Verifiability](transparency_and_audit.md#defo18-verifiability);
+        - *Dependency, lock-in, coercion, and implementation expectations:*
+          - [Dependency](efficiency_capacity_dependency.md#defc-s32-dependency);
+          - [Systemic Lock-In](systems_institutions_charters.md#defc-s912-systemic-lock-in);
+          - [Coercion and Manipulation](agency_consent_expression.md#defp-s11-coercion-and-manipulation); and
+          - applicable adopted implementation expectations on trust and verification.
   - **Secondary measure:** [Auditability](transparency_and_audit.md#defo11-auditability) and [Accountability](apex_accountability_leg.md#accountability) — co-measures for reconstructable records and an attributable answerability chain when trust degrades.
 
     **Secondary assessment:** When evaluating the primary trace, ask whether degradation can be:
@@ -953,14 +961,16 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - **Covers:** reliability of system behavior relative to stated properties, demonstrated through observable and verifiable conduct over time across normal, degraded, and stressed conditions, sufficient to justify [Trust](stewardship_and_trust.md#defc41-trust).
     - **Rule:** assess the following together where materially relevant:
-      - evidentiary basis grounded in observable behavior and [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action);
-      - psychological safety conditions enabling [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
-      - transparent, auditable, and contestable methodology;
-      - class-scaled assessment for non-**Class P** systems;
-      - informed consent and non-coercive participation pathways;
-      - defined scope boundaries for justified reliance;
-      - continuous behavioral revalidation; and
-      - incentive alignment sustaining rather than degrading reliability.
+      - *Evidence, safety, methodology, and class scaling:*
+        - evidentiary basis grounded in observable behavior and [Attributable Action](accountability_and_redress.md#defa-s12-attributable-action);
+        - psychological safety conditions enabling [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency);
+        - transparent, auditable, and contestable methodology;
+        - class-scaled assessment for non-**Class P** systems;
+      - *Consent, scope, revalidation, and incentives:*
+        - informed consent and non-coercive participation pathways;
+        - defined scope boundaries for justified reliance;
+        - continuous behavioral revalidation; and
+        - incentive alignment sustaining rather than degrading reliability.
     - **Not a defense:** prior performance, reputation, or unverifiable intent alone cannot replace current independent evidence.
   - **Out of scope:** reputation, scale, endorsement, or history as social or commercial facts not offered as demonstrated reliability for justified reliance.
 <a id="trustworthiness-a"></a>
@@ -968,15 +978,18 @@ See **Anti-Segmentation Principle**.
   - **Primary measure:** [Oversight measurement family](apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Can sentients see, verify, and rely on what systems represent?*
 
     **Primary assessment:** Ask whether the system is trustworthy under the joint evidence requirements below where they matter. Judge by current behavior that can be observed and verified — not by claims, reputation, or past performance alone:
-    - evidentiary basis and temporal consistency;
-    - psychological safety and substantive agency;
-    - modeling, methodology, and [Contestability](accountability_and_redress.md#defa-s17-contestability);
-    - class-scaled assessment under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*);
-    - consent and non-coercive participation;
-    - justified reliance scope boundaries;
-    - continuous revalidation;
-    - decision-usable transparency; and
-    - [Auditability](transparency_and_audit.md#defo11-auditability) with independent verification.
+    - *Evidence, safety, methodology, and class scaling:*
+      - evidentiary basis and temporal consistency;
+      - psychological safety and substantive agency;
+      - modeling, methodology, and [Contestability](accountability_and_redress.md#defa-s17-contestability);
+      - class-scaled assessment under CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*);
+    - *Consent, scope, and revalidation:*
+      - consent and non-coercive participation;
+      - justified reliance scope boundaries;
+      - continuous revalidation;
+    - *Transparency and independent verification:*
+      - decision-usable transparency; and
+      - [Auditability](transparency_and_audit.md#defo11-auditability) with independent verification.
   - **Secondary measure:** [Trust](stewardship_and_trust.md#defc41-trust), [Auditability](transparency_and_audit.md#defo11-auditability), [Transparency](transparency_and_audit.md#defo17-transparency), [Epistemic Integrity](truth_and_publication.md#defo21-epistemic-integrity), and [Meaningful Agency](agency_consent_expression.md#defp-s14-meaningful-agency) — co-measures that can defeat trustworthiness even when reputation or history appear favorable.
 
     **Secondary assessment:** When evaluating the primary trace, include degradation that would defeat justified reliance under:
