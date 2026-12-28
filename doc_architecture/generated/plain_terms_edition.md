@@ -3370,7 +3370,7 @@ every independent body says in public how much work it can carry, and gets help 
 
 #### 7. Information, Openness, and Accountability
 
-an independent body protects the personal data it sees, can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
+an independent body sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.
 
 [Source](../../core_07.000_independent_bodies.md#7-information-openness-and-accountability)
 

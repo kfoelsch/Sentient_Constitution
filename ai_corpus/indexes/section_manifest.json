@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T15:13:01+00:00",
+  "generated_at": "2026-12-28T15:17:14+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -648,26 +648,26 @@
       ]
     },
     "core_07.000_independent_bodies.md": {
-      "total_lines": 414,
+      "total_lines": 415,
       "sections": [
-        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":414,"anchor":"#chapter-seven-independent-bodies"},
+        {"header":"CHAPTER SEVEN: INDEPENDENT BODIES","level":1,"line_start":2,"line_end":415,"anchor":"#chapter-seven-independent-bodies"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":76,"line_end":92,"anchor":"#1-purpose-role-and-scope"},
         {"header":"2. Why Independent Bodies Exist","level":3,"line_start":93,"line_end":120,"anchor":"#2-why-independent-bodies-exist"},
         {"header":"3. What Makes a Body Independent","level":3,"line_start":121,"line_end":150,"anchor":"#3-what-makes-a-body-independent"},
         {"header":"4. Appointment by Sortition","level":3,"line_start":151,"line_end":178,"anchor":"#4-appointment-by-sortition"},
         {"header":"5. Protected Funding","level":3,"line_start":179,"line_end":189,"anchor":"#5-protected-funding"},
         {"header":"6. Emergency Capacity and Surge","level":3,"line_start":190,"line_end":196,"anchor":"#6-emergency-capacity-and-surge"},
-        {"header":"7. Information, Openness, and Accountability","level":3,"line_start":197,"line_end":207,"anchor":"#7-information-openness-and-accountability"},
-        {"header":"8. The Bodies This Constitution Creates","level":3,"line_start":208,"line_end":414,"anchor":"#8-the-bodies-this-constitution-creates"},
-        {"header":"8.1 How the Bodies Connect","level":4,"line_start":222,"line_end":299,"anchor":"#81-how-the-bodies-connect"},
-        {"header":"8.2 The Forum Families","level":4,"line_start":300,"line_end":317,"anchor":"#82-the-forum-families"},
-        {"header":"8.3 The Offices","level":4,"line_start":318,"line_end":414,"anchor":"#83-the-offices"},
-        {"header":"8.3.1 Services to Sentients","level":5,"line_start":323,"line_end":342,"anchor":"#831-services-to-sentients"},
-        {"header":"8.3.2 Information Services","level":5,"line_start":343,"line_end":356,"anchor":"#832-information-services"},
-        {"header":"8.3.3 Governance and Oversight","level":5,"line_start":357,"line_end":374,"anchor":"#833-governance-and-oversight"},
-        {"header":"8.3.4 Finance","level":5,"line_start":375,"line_end":388,"anchor":"#834-finance"},
-        {"header":"8.3.5 Technical","level":5,"line_start":389,"line_end":401,"anchor":"#835-technical"},
-        {"header":"8.3.6 Infrastructure and Ecology","level":5,"line_start":402,"line_end":414,"anchor":"#836-infrastructure-and-ecology"}
+        {"header":"7. Information, Openness, and Accountability","level":3,"line_start":197,"line_end":208,"anchor":"#7-information-openness-and-accountability"},
+        {"header":"8. The Bodies This Constitution Creates","level":3,"line_start":209,"line_end":415,"anchor":"#8-the-bodies-this-constitution-creates"},
+        {"header":"8.1 How the Bodies Connect","level":4,"line_start":223,"line_end":300,"anchor":"#81-how-the-bodies-connect"},
+        {"header":"8.2 The Forum Families","level":4,"line_start":301,"line_end":318,"anchor":"#82-the-forum-families"},
+        {"header":"8.3 The Offices","level":4,"line_start":319,"line_end":415,"anchor":"#83-the-offices"},
+        {"header":"8.3.1 Services to Sentients","level":5,"line_start":324,"line_end":343,"anchor":"#831-services-to-sentients"},
+        {"header":"8.3.2 Information Services","level":5,"line_start":344,"line_end":357,"anchor":"#832-information-services"},
+        {"header":"8.3.3 Governance and Oversight","level":5,"line_start":358,"line_end":375,"anchor":"#833-governance-and-oversight"},
+        {"header":"8.3.4 Finance","level":5,"line_start":376,"line_end":389,"anchor":"#834-finance"},
+        {"header":"8.3.5 Technical","level":5,"line_start":390,"line_end":402,"anchor":"#835-technical"},
+        {"header":"8.3.6 Infrastructure and Ecology","level":5,"line_start":403,"line_end":415,"anchor":"#836-infrastructure-and-ecology"}
       ]
     },
     "core_08.000_system_alignment_certification_evaluation.md": {

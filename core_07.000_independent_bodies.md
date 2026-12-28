@@ -196,10 +196,11 @@ An Independent Body publishes how much work it can carry. When an emergency or a
 <a id="7-information-openness-and-accountability"></a>
 ### 7. Information, Openness, and Accountability
 
-*In plain terms: an independent body protects the personal data it sees, can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.*
+*In plain terms: an independent body sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.*
 
 An Independent Body is free from control, but not from scrutiny. The full rules are in [Subcore 7-AN §7 Information, Openness, and Accountability](subcore_07.400_independent_body_requirements.md#7-information-openness-and-accountability):
 
+- **Data types:** all the data it handles is typed under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types), by what the data is for and what it lets someone do. The type decides who may see the data, how it is stored, and whether it may be passed on. Public oversight records (**Type O**) are open to everyone, for example, while personal data (**Type I**) is restricted;
 - **Information:** it can obtain what its duties need, and never turns data gathered for statistics against anyone it describes;
 - **Openness:** it publishes its decisions with their reasons and votes, and corrects its errors in public; and
 - **Accountability:** independent auditors check it, no one in it may profit from its work, and anyone its acts affect may challenge them before a forum that is not itself involved.

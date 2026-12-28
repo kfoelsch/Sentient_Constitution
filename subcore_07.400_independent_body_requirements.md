@@ -443,9 +443,9 @@ A surge that continues past three consecutive independent reviews shows that the
 <a id="7-information-openness-and-accountability"></a>
 ### 7. Information, Openness, and Accountability
 
-*In plain terms: an Independent Body protects the personal data it sees, can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.*
+*In plain terms: an Independent Body sorts its data by type, so that public records stay open and personal data stays protected. It can demand the facts its job needs, works and decides in the open, corrects its mistakes in public, and answers to outside auditors and to anyone it harms.*
 
-Every Independent Body named under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) meets every subsection below, in addition to the rest of the standard requirements.
+Every Independent Body named under [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) meets every subsection below, in addition to the rest of the standard requirements. All the data it handles is typed under [Subcore 4-A Data Types](subcore_04.010_data_types.md#subcore-4-a-data-types), and the type decides who may see the data, how it is stored, and whether it may be passed on. The subsections below add to those rules and never loosen them.
 
 <a id="71-information-handling-and-privacy"></a>
 #### 7.1 Information Handling and Privacy
