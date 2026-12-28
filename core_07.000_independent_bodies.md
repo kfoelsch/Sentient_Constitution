@@ -222,28 +222,49 @@ For the forum families, the guarantees are stated here. Each office entry also n
 <a id="81-how-the-bodies-connect"></a>
 #### 8.1 How the Bodies Connect
 
-The chart groups the offices by subject for navigation. Lines show selected working relationships, not authority. Each office’s duties and working relationships are in [§8.3 The Offices](#83-the-offices).
+The chart shows the ten office categories of [§8.3 The Offices](#83-the-offices), with the offices of each in alphabetical order. The categories only help readers find an office. They give no office authority over another. Each line shows the main thing two categories exchange, and lighter links are left off to keep the chart readable. Each office's own links are under *Works with:* in that section.
 
 ```mermaid
 flowchart TB
-    FINANCE["Finance<br/>Compensation<br/>Contracting<br/>Financial Supervision<br/>Monetary<br/>Reserve<br/>Tax"]
-    LIVING["Living Needs<br/>Education<br/>Essentials Supply<br/>Health<br/>Housing<br/>Support and Care"]
-    MARKETS["Markets and Work<br/>Labor<br/>Market Integrity<br/>Registry and Licensing"]
-    OVERSIGHT["Oversight<br/>Audit<br/>Exceptional Powers Review<br/>Inspection<br/>Safety"]
-    PLANNING["Planning<br/>Backup<br/>Policy<br/>Stewardship"]
-    RECORDS["Records and Information<br/>Archives<br/>Creation and Invention<br/>Data Protection<br/>Disclosure<br/>Information"]
-    RESILIENCE["Resilience<br/>Ecology<br/>Emergency Management<br/>Infrastructure"]
-    SECURITY["Security<br/>External Intelligence"]
-    SERVICES["Services to Sentients<br/>Advocate<br/>Consular and Treaty<br/>Electoral<br/>Refuge and Civil Registry<br/>Remedy and Restoration"]
-    TECHNICAL["Technical<br/>Research Evaluation<br/>Risk<br/>Root-Cause Evaluation<br/>Standards"]
-    PLANNING --- TECHNICAL
-    PLANNING --- RESILIENCE
-    RECORDS --- SERVICES
-    OVERSIGHT --- MARKETS
-    FINANCE --- RESILIENCE
-    TECHNICAL --- LIVING
-    SECURITY --- OVERSIGHT
+    FI["§8.3.1 Finance<br/><br/>Compensation<br/>Contracting<br/>Financial Supervision<br/>Monetary<br/>Reserve<br/>Tax"]
+    RS["§8.3.7 Resilience<br/><br/>Ecology<br/>Emergency Management<br/>Infrastructure"]
+    PL["§8.3.5 Planning<br/><br/>Backup<br/>Policy<br/>Stewardship"]
+    LN["§8.3.2 Living Needs<br/><br/>Education<br/>Essentials Supply<br/>Health<br/>Housing<br/>Support and Care"]
+    RI["§8.3.6 Records and Information<br/><br/>Archives<br/>Creation and Invention<br/>Data Protection<br/>Disclosure<br/>Information"]
+    MW["§8.3.3 Markets and Work<br/><br/>Labor<br/>Market Integrity<br/>Registry and Licensing"]
+    TE["§8.3.10 Technical<br/><br/>Research Evaluation<br/>Risk<br/>Root-Cause Evaluation<br/>Standards"]
+    SV["§8.3.9 Services to Sentients<br/><br/>Advocate<br/>Consular and Treaty<br/>Electoral<br/>Refuge and Civil Registry<br/>Remedy and Restoration"]
+    OV["§8.3.4 Oversight<br/><br/>Audit<br/>Exceptional Powers Review<br/>Inspection<br/>Safety"]
+    SE["§8.3.8 Security<br/><br/>Defense Readiness (planned)<br/>External Intelligence<br/>Internal Intelligence (planned)"]
+    DO[["Defense Office (planned)<br/><br/>Outside this chapter:<br/>an executive office,<br/>not an Independent Body"]]
+    FI ---|"funding and<br/>contracts"| RS
+    FI ---|"forecasts, pay,<br/>and staffing"| PL
+    RS ---|"supplies and<br/>emergencies"| LN
+    PL ---|"measures for<br/>decisions"| RI
+    LN ---|"work and<br/>supply"| MW
+    LN ---|"evidence and<br/>standards"| TE
+    RI ---|"data and<br/>evidence"| TE
+    RI ---|"rolls, registers,<br/>and records"| SV
+    TE ---|"risks, causes,<br/>and standards"| OV
+    OV ---|"review of<br/>exceptional powers"| SE
+    SE -.-|"threat and<br/>readiness findings"| DO
+    style FI fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style RS fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style PL fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style LN fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style RI fill:#1e293b,stroke:#2563eb,color:#ffffff
+    style MW fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style TE fill:#1e293b,stroke:#16a34a,color:#ffffff
+    style SV fill:#1e293b,stroke:#0f766e,color:#ffffff
+    style OV fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style SE fill:#1e293b,stroke:#ea580c,color:#ffffff
+    style DO fill:#1e293b,stroke:#64748b,color:#ffffff
 ```
+
+Boxes marked *planned* name offices whose rules are not yet part of this Constitution. Until they are, the name alone gives them no power or duty:
+
+- **Internal Intelligence and Defense Readiness:** two planned Independent Bodies, kept apart from the External Intelligence Office and from each other.
+- **Defense Office:** the planned name for the civilian office of the executive that commands the defense forces under [Subcore 18-G §4.1 Command](subcore_18.070_defense.md#41-command).
 
 Three offices serve every Independent Body, so the chart does not draw their link to each Independent Body:
 

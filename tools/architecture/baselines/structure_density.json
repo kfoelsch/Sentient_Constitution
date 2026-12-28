@@ -3279,8 +3279,40 @@
       "snippet": "ungrouped | Def.O1.8 Verifiability | - **detectable from outside:** behavior can be detected and measured from outside before independent"
     },
     {
-      "key": "z_subcore_offices/subcore_07.services_electoral.md::e0c187771ffb",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every sentient who meets the entitlement rules is on the roll, and can see and correct its own ent"
+      "key": "z_subcore_offices/subcore_07.finance_contracting.md::116d2c9f0bb3",
+      "snippet": "overlong | 5. Past-Performance Ledger and New-Entrant Fairness | - **Beneficial ownership and anti-phoenixing:** drawing on the beneficial-ownership and control"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.finance_contracting.md::3ed7641ed31d",
+      "snippet": "ungrouped | 7. Working with Other Bodies | - **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contract"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.finance_contracting.md::532dbc95485f",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every material public contract is competed openly on scoring weights published before bids open, w"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.finance_tax.md::62e186994464",
+      "snippet": "ungrouped | 9. Working with the Other Offices | - **The Public Audit Office:** verifies the office's certified figures and its payments in order und"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.finance_tax.md::759736cf9c3a",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no p"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.finance_tax.md::9f5d84dc7757",
+      "snippet": "ungrouped | 6.1 Raising the Money | - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Sc"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.finance_tax.md::a1507632191a",
+      "snippet": "ungrouped | 10. Records, Audit, and Challenge | - **Public trail:** its forecasting and certification methods, published before it uses them, and ea"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.living_health.md::c2f870d1537f",
+      "snippet": "ungrouped | 4.1 What It Watches | - **Disease:** infectious disease, outbreaks, and resistance to treatment;"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.oversight_audit.md::b5d3f8d4fe43",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - no institution can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure "
     },
     {
       "key": "z_subcore_offices/subcore_07.planning_policy.md::09e74525443b",
@@ -3319,28 +3351,12 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - the outlook and guidance are public, with their evidence and confidence;"
     },
     {
-      "key": "z_subcore_offices/subcore_07.records_information.md::b1ba39597d1f",
-      "snippet": "ungrouped | 7. Office of the Census | - **Design:** publishes in advance the population, reference date, questions, collection methods, ac"
+      "key": "z_subcore_offices/subcore_07.records_creation_and_invention.md::203cb24e5afe",
+      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** everything the office registers or decides stays open and machine-readable, subj"
     },
     {
-      "key": "z_subcore_offices/subcore_07.oversight_audit.md::b5d3f8d4fe43",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - no institution can start, end, or avoid a duty, or gain funds, promotions, or powers, on a figure "
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::62e186994464",
-      "snippet": "ungrouped | 9. Working with the Other Offices | - **The Public Audit Office:** verifies the office's certified figures and its payments in order und"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::759736cf9c3a",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - only an assembly sets a tax, and the office applies the rules the same way for everyone, with no p"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::9f5d84dc7757",
-      "snippet": "ungrouped | 6.1 Raising the Money | - **Steps switch on:** it switches on steps of the standby tax schedule of §7.4 (*The Standby Tax Sc"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.finance_tax.md::a1507632191a",
-      "snippet": "ungrouped | 10. Records, Audit, and Challenge | - **Public trail:** its forecasting and certification methods, published before it uses them, and ea"
+      "key": "z_subcore_offices/subcore_07.records_creation_and_invention.md::99fc0f4eef5d",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - expressive registration is voluntary and never required to hold copyright-like rights or attributi"
     },
     {
       "key": "z_subcore_offices/subcore_07.records_disclosure.md::380930ef3d09",
@@ -3351,44 +3367,8 @@
       "snippet": "ungrouped | 10. Records, Audit, and Challenge | - **Public trail:** its methods, filing calendar, reconciliations, flags, referrals, and corrections"
     },
     {
-      "key": "z_subcore_offices/subcore_07.technical_research_evaluation.md::09a472c6b673",
-      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** its priority rules, evaluation methods, replication calls, conflict disclosures,"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.technical_research_evaluation.md::f8e6d92adaa5",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every evaluation is published with its confidence rung, evidence, contrary findings, conflict disc"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.records_creation_and_invention.md::203cb24e5afe",
-      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** everything the office registers or decides stays open and machine-readable, subj"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.records_creation_and_invention.md::99fc0f4eef5d",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - expressive registration is voluntary and never required to hold copyright-like rights or attributi"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md::358604fb6a31",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - ordered remedies and restitution are tracked through to actual delivery without shifting administr"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md::8a74942904db",
-      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributio"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.services_consular_and_treaty.md::1a1ad38ace50",
-      "snippet": "overlong | 4. Consular Protection and Travel Credentials | - **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.services_consular_and_treaty.md::a123e3bd4d0a",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - travel and identity credentials and consular assistance abroad are provided on equal published rul"
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.resilience_infrastructure.md::5e497dd73fd9",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - safety-critical maintenance and project planning run steadily in all phases of the economic cycle "
-    },
-    {
-      "key": "z_subcore_offices/subcore_07.resilience_infrastructure.md::d551aad8203a",
-      "snippet": "ungrouped | 5.2 Graduated Countercyclical Throttle | - **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators "
+      "key": "z_subcore_offices/subcore_07.records_information.md::b1ba39597d1f",
+      "snippet": "ungrouped | 7. Office of the Census | - **Design:** publishes in advance the population, reference date, questions, collection methods, ac"
     },
     {
       "key": "z_subcore_offices/subcore_07.resilience_ecology.md::812ee5ba54da",
@@ -3399,20 +3379,40 @@
       "snippet": "ungrouped | 1. Purpose, Role, and Scope | - ecological monitoring, urgent irreversible-threshold intervention, and multi-year upkeep of alread"
     },
     {
-      "key": "z_subcore_offices/subcore_07.finance_contracting.md::116d2c9f0bb3",
-      "snippet": "overlong | 5. Past-Performance Ledger and New-Entrant Fairness | - **Beneficial ownership and anti-phoenixing:** drawing on the beneficial-ownership and control"
+      "key": "z_subcore_offices/subcore_07.resilience_infrastructure.md::5e497dd73fd9",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - safety-critical maintenance and project planning run steadily in all phases of the economic cycle "
     },
     {
-      "key": "z_subcore_offices/subcore_07.finance_contracting.md::3ed7641ed31d",
-      "snippet": "ungrouped | 7. Working with Other Bodies | - **The Public Infrastructure Office and Public Ecology Office:** runs open bidding, tracks contract"
+      "key": "z_subcore_offices/subcore_07.resilience_infrastructure.md::d551aad8203a",
+      "snippet": "ungrouped | 5.2 Graduated Countercyclical Throttle | - **Verified economic-slack triggers:** the throttle responds smoothly to verified slack indicators "
     },
     {
-      "key": "z_subcore_offices/subcore_07.finance_contracting.md::532dbc95485f",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every material public contract is competed openly on scoring weights published before bids open, w"
+      "key": "z_subcore_offices/subcore_07.services_consular_and_treaty.md::1a1ad38ace50",
+      "snippet": "overlong | 4. Consular Protection and Travel Credentials | - **No compelled disclosure:** consular case files are **Type I** (*Personal Data*), with travel and"
     },
     {
-      "key": "z_subcore_offices/subcore_07.living_health.md::c2f870d1537f",
-      "snippet": "ungrouped | 4.1 What It Watches | - **Disease:** infectious disease, outbreaks, and resistance to treatment;"
+      "key": "z_subcore_offices/subcore_07.services_consular_and_treaty.md::a123e3bd4d0a",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - travel and identity credentials and consular assistance abroad are provided on equal published rul"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.services_electoral.md::e0c187771ffb",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every sentient who meets the entitlement rules is on the roll, and can see and correct its own ent"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md::358604fb6a31",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - ordered remedies and restitution are tracked through to actual delivery without shifting administr"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.services_remedy_and_restoration.md::8a74942904db",
+      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** aggregate delivery rates, disbursement turnaround times, backlog age distributio"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.technical_research_evaluation.md::09a472c6b673",
+      "snippet": "ungrouped | 8. Records, Audit, and Challenge | - **Public trail:** its priority rules, evaluation methods, replication calls, conflict disclosures,"
+    },
+    {
+      "key": "z_subcore_offices/subcore_07.technical_research_evaluation.md::f8e6d92adaa5",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - every evaluation is published with its confidence rung, evidence, contrary findings, conflict disc"
     }
   ]
 }
