@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_manifest.schema.json",
-  "generated_at": "2026-12-28T14:22:08+00:00",
+  "generated_at": "2026-12-28T14:26:05+00:00",
   "files": {
     "core_00.000_preamble.md": {
       "total_lines": 205,
@@ -1980,34 +1980,34 @@
       ]
     },
     "subcore_09.010_institution_class_evaluation_items.md": {
-      "total_lines": 499,
+      "total_lines": 504,
       "sections": [
-        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":499,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
+        {"header":"SUBCORE 9-A: INSTITUTION CLASS AND EVALUATION ITEMS","level":1,"line_start":2,"line_end":504,"anchor":"#subcore-9-a-institution-class-and-evaluation-items"},
         {"header":"1. Purpose, Role, and Scope","level":3,"line_start":19,"line_end":45,"anchor":null},
         {"header":"2. Why the Tests Are the Same for Every Adopter","level":3,"line_start":46,"line_end":78,"anchor":null},
         {"header":"3. Institution Class Factors","level":3,"line_start":79,"line_end":112,"anchor":"#3-institution-class-factors"},
-        {"header":"4. The Eight Evaluation Items","level":3,"line_start":113,"line_end":239,"anchor":"#4-the-eight-evaluation-items"},
+        {"header":"4. The Eight Evaluation Items","level":3,"line_start":113,"line_end":240,"anchor":"#4-the-eight-evaluation-items"},
         {"header":"4.1 The Eight Core Items","level":4,"line_start":129,"line_end":224,"anchor":"#41-the-eight-core-items"},
         {"header":"4.1.1 Institutional Charter, Portfolio, Authority, and Rewards","level":5,"line_start":135,"line_end":159,"anchor":"#411-institutional-charter-portfolio-authority-and-rewards"},
         {"header":"4.1.2 Role Map and System Currency","level":5,"line_start":160,"line_end":173,"anchor":"#412-role-map-and-system-currency"},
         {"header":"4.1.3 Office-Holder Standing and Authenticity","level":5,"line_start":174,"line_end":202,"anchor":"#413-office-holder-standing-and-authenticity"},
         {"header":"4.1.4 The Institution's Own Institutional Duties","level":5,"line_start":203,"line_end":224,"anchor":"#414-the-institutions-own-institutional-duties"},
-        {"header":"4.2 Systemic Risk and Data Handling","level":4,"line_start":225,"line_end":239,"anchor":"#42-systemic-risk-and-data-handling"},
-        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":240,"line_end":317,"anchor":"#5-rights-floor-and-domain-triggers"},
-        {"header":"5.1 Environment and Durable Products","level":4,"line_start":258,"line_end":270,"anchor":"#51-environment-and-durable-products"},
-        {"header":"5.2 Survival, Safety, and Education","level":4,"line_start":271,"line_end":289,"anchor":"#52-survival-safety-and-education"},
-        {"header":"5.3 Resources, Fairness, and Access","level":4,"line_start":290,"line_end":305,"anchor":"#53-resources-fairness-and-access"},
-        {"header":"5.4 Reliability","level":4,"line_start":306,"line_end":317,"anchor":"#54-reliability"},
-        {"header":"6. Classification as Steward","level":3,"line_start":318,"line_end":371,"anchor":"#6-classification-as-steward"},
-        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":372,"line_end":399,"anchor":"#7-stewardship-criticality-levels"},
-        {"header":"8. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":400,"line_end":429,"anchor":"#8-small-businesses-routine-decisions-and-policy-once-rule"},
-        {"header":"9. Published Domain Map","level":3,"line_start":430,"line_end":499,"anchor":"#9-published-domain-map"},
-        {"header":"9.1 What the Map Is For","level":4,"line_start":445,"line_end":449,"anchor":"#91-what-the-map-is-for"},
-        {"header":"9.2 Entries to Publish","level":4,"line_start":450,"line_end":499,"anchor":"#92-entries-to-publish"},
-        {"header":"9.2.1 Land, Resources, and Building","level":5,"line_start":456,"line_end":465,"anchor":"#921-land-resources-and-building"},
-        {"header":"9.2.2 Energy, Transport, and Industry","level":5,"line_start":466,"line_end":475,"anchor":"#922-energy-transport-and-industry"},
-        {"header":"9.2.3 Health, Information, and Money","level":5,"line_start":476,"line_end":485,"anchor":"#923-health-information-and-money"},
-        {"header":"9.2.4 Learning and Services","level":5,"line_start":486,"line_end":499,"anchor":"#924-learning-and-services"}
+        {"header":"4.2 Systemic Risk and Data Handling","level":4,"line_start":225,"line_end":240,"anchor":"#42-systemic-risk-and-data-handling"},
+        {"header":"5. Rights-Floor and Domain Triggers","level":3,"line_start":241,"line_end":322,"anchor":"#5-rights-floor-and-domain-triggers"},
+        {"header":"5.1 Environment and Durable Products","level":4,"line_start":259,"line_end":271,"anchor":"#51-environment-and-durable-products"},
+        {"header":"5.2 Survival, Safety, and Education","level":4,"line_start":272,"line_end":292,"anchor":"#52-survival-safety-and-education"},
+        {"header":"5.3 Resources, Fairness, and Access","level":4,"line_start":293,"line_end":309,"anchor":"#53-resources-fairness-and-access"},
+        {"header":"5.4 Reliability","level":4,"line_start":310,"line_end":322,"anchor":"#54-reliability"},
+        {"header":"6. Classification as Steward","level":3,"line_start":323,"line_end":376,"anchor":"#6-classification-as-steward"},
+        {"header":"7. Stewardship Criticality Levels","level":3,"line_start":377,"line_end":404,"anchor":"#7-stewardship-criticality-levels"},
+        {"header":"8. Small Businesses: Routine Decisions and Policy-Once Rule","level":3,"line_start":405,"line_end":434,"anchor":"#8-small-businesses-routine-decisions-and-policy-once-rule"},
+        {"header":"9. Published Domain Map","level":3,"line_start":435,"line_end":504,"anchor":"#9-published-domain-map"},
+        {"header":"9.1 What the Map Is For","level":4,"line_start":450,"line_end":454,"anchor":"#91-what-the-map-is-for"},
+        {"header":"9.2 Entries to Publish","level":4,"line_start":455,"line_end":504,"anchor":"#92-entries-to-publish"},
+        {"header":"9.2.1 Land, Resources, and Building","level":5,"line_start":461,"line_end":470,"anchor":"#921-land-resources-and-building"},
+        {"header":"9.2.2 Energy, Transport, and Industry","level":5,"line_start":471,"line_end":480,"anchor":"#922-energy-transport-and-industry"},
+        {"header":"9.2.3 Health, Information, and Money","level":5,"line_start":481,"line_end":490,"anchor":"#923-health-information-and-money"},
+        {"header":"9.2.4 Learning and Services","level":5,"line_start":491,"line_end":504,"anchor":"#924-learning-and-services"}
       ]
     },
     "subcore_09.020_institutional_alignment_certification_evaluation.md": {
@@ -5101,14 +5101,14 @@
       ]
     },
     "z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md": {
-      "total_lines": 433,
+      "total_lines": 457,
       "sections": [
-        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":433,"anchor":null},
-        {"header":"CJS-0.105 §1: Cross-File Routing","level":2,"line_start":75,"line_end":176,"anchor":"#cross-file-routing"},
-        {"header":"Maintainer-Only Detail: Authoritative Topic Router","level":3,"line_start":127,"line_end":176,"anchor":"#cjs-01-topic-router-stable-ids"},
-        {"header":"CJS-0.105 §2: Joint Structure Registry","level":2,"line_start":177,"line_end":226,"anchor":null},
-        {"header":"CJS-0.105 §3: Stable Identifiers, Edition Alignment, and Drafting Notes","level":2,"line_start":227,"line_end":282,"anchor":null},
-        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":283,"line_end":433,"anchor":null}
+        {"header":"CJS-0.105: Registry and Reading Rules","level":1,"line_start":1,"line_end":457,"anchor":null},
+        {"header":"CJS-0.105 §1: Cross-File Routing","level":2,"line_start":80,"line_end":186,"anchor":"#cross-file-routing"},
+        {"header":"Maintainer-Only Detail: Authoritative Topic Router","level":3,"line_start":137,"line_end":186,"anchor":"#cjs-01-topic-router-stable-ids"},
+        {"header":"CJS-0.105 §2: Joint Structure Registry","level":2,"line_start":187,"line_end":236,"anchor":null},
+        {"header":"CJS-0.105 §3: Stable Identifiers, Edition Alignment, and Drafting Notes","level":2,"line_start":237,"line_end":294,"anchor":null},
+        {"header":"CJS-0.105 §4: Time-Window Names","level":2,"line_start":295,"line_end":457,"anchor":null}
       ]
     },
     "z_corpus_joint_structure/cjs_00.110_scope_purpose_boundary_interface.md": {
@@ -5280,13 +5280,13 @@
       ]
     },
     "z_corpus_joint_structure/cjs_23.105_drafting_contracts.md": {
-      "total_lines": 136,
+      "total_lines": 146,
       "sections": [
-        {"header":"CJS-23.105: Drafting Contracts and Owner-to-CJS Seam","level":1,"line_start":1,"line_end":136,"anchor":null},
-        {"header":"Purpose, Role, and Scope","level":2,"line_start":32,"line_end":39,"anchor":null},
-        {"header":"CJS-23.105 §7: Intentional Overlap (Non-Duplication Discipline)","level":2,"line_start":40,"line_end":59,"anchor":null},
-        {"header":"CJS-23.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail)","level":2,"line_start":60,"line_end":136,"anchor":null},
-        {"header":"CJS-23.105 §8.1 Implementation Boundary (Primary Owner to CJS Seam)","level":3,"line_start":101,"line_end":136,"anchor":null}
+        {"header":"CJS-23.105: Drafting Contracts and Owner-to-CJS Seam","level":1,"line_start":1,"line_end":146,"anchor":null},
+        {"header":"Purpose, Role, and Scope","level":2,"line_start":35,"line_end":42,"anchor":null},
+        {"header":"CJS-23.105 §7: Intentional Overlap (Non-Duplication Discipline)","level":2,"line_start":43,"line_end":65,"anchor":null},
+        {"header":"CJS-23.105 §8: Two-Layer Definition Contract (Binding Abstraction + Owner Detail)","level":2,"line_start":66,"line_end":146,"anchor":null},
+        {"header":"CJS-23.105 §8.1 Implementation Boundary (Primary Owner to CJS Seam)","level":3,"line_start":107,"line_end":146,"anchor":null}
       ]
     },
     "z_corpus_joint_structure/cjs_23.110_specific_joint_interlocks.md": {
@@ -5317,15 +5317,15 @@
       ]
     },
     "z_corpus_systems/cs_00.305_registry_and_reading_rules.md": {
-      "total_lines": 230,
+      "total_lines": 247,
       "sections": [
-        {"header":"CS-0.305: Systems Registry and Identifier Rules","level":1,"line_start":1,"line_end":230,"anchor":null},
-        {"header":"Systems Identifier and Article-Reference Rules","level":2,"line_start":60,"line_end":94,"anchor":null},
-        {"header":"Systems Registry (Stable Section Families)","level":2,"line_start":95,"line_end":114,"anchor":null},
-        {"header":"Systems Domain Routing (Integrator Annex)","level":2,"line_start":115,"line_end":230,"anchor":null},
-        {"header":"Domain Topic Owner Map (CS-D)","level":3,"line_start":152,"line_end":182,"anchor":null},
-        {"header":"Systems Overlap Discipline","level":3,"line_start":183,"line_end":206,"anchor":null},
-        {"header":"Systems Read-with Pointers","level":3,"line_start":207,"line_end":230,"anchor":null}
+        {"header":"CS-0.305: Systems Registry and Identifier Rules","level":1,"line_start":1,"line_end":247,"anchor":null},
+        {"header":"Systems Identifier and Article-Reference Rules","level":2,"line_start":60,"line_end":99,"anchor":null},
+        {"header":"Systems Registry (Stable Section Families)","level":2,"line_start":100,"line_end":119,"anchor":null},
+        {"header":"Systems Domain Routing (Integrator Annex)","level":2,"line_start":120,"line_end":247,"anchor":null},
+        {"header":"Domain Topic Owner Map (CS-D)","level":3,"line_start":162,"line_end":192,"anchor":null},
+        {"header":"Systems Overlap Discipline","level":3,"line_start":193,"line_end":223,"anchor":null},
+        {"header":"Systems Read-with Pointers","level":3,"line_start":224,"line_end":247,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_00.310_scope_purpose_identifier_rules.md": {
@@ -5336,17 +5336,17 @@
       ]
     },
     "z_corpus_systems/cs_04.305_information_types_and_handling.md": {
-      "total_lines": 154,
+      "total_lines": 167,
       "sections": [
-        {"header":"CS-4.305: Information Types and Handling","level":1,"line_start":2,"line_end":154,"anchor":null},
-        {"header":"CS-4.305 §8 System Data Types Record Governance","level":2,"line_start":23,"line_end":154,"anchor":null},
-        {"header":"8.1 Own the System Data Types Record","level":3,"line_start":44,"line_end":61,"anchor":"#81-own-the-system-data-types-record"},
-        {"header":"8.2 Disclose the System Data Types Record","level":3,"line_start":62,"line_end":76,"anchor":"#82-disclose-the-system-data-types-record"},
-        {"header":"8.3 Audit the System Data Types Record","level":3,"line_start":77,"line_end":101,"anchor":"#83-audit-the-system-data-types-record"},
-        {"header":"8.4 Challenge the System Data Types Record","level":3,"line_start":102,"line_end":112,"anchor":"#84-challenge-the-system-data-types-record"},
-        {"header":"8.5 Update the System Data Types Record","level":3,"line_start":113,"line_end":127,"anchor":"#85-update-the-system-data-types-record"},
-        {"header":"8.6 Correct the System Data Types Record","level":3,"line_start":128,"line_end":140,"anchor":"#86-correct-the-system-data-types-record"},
-        {"header":"8.7 Default uncertain System Data Types Record fields","level":3,"line_start":141,"line_end":154,"anchor":"#87-default-uncertain-system-data-types-record-fields"}
+        {"header":"CS-4.305: Information Types and Handling","level":1,"line_start":2,"line_end":167,"anchor":null},
+        {"header":"CS-4.305 §8 System Data Types Record Governance","level":2,"line_start":23,"line_end":167,"anchor":null},
+        {"header":"8.1 Own the System Data Types Record","level":3,"line_start":46,"line_end":63,"anchor":"#81-own-the-system-data-types-record"},
+        {"header":"8.2 Disclose the System Data Types Record","level":3,"line_start":64,"line_end":78,"anchor":"#82-disclose-the-system-data-types-record"},
+        {"header":"8.3 Audit the System Data Types Record","level":3,"line_start":79,"line_end":104,"anchor":"#83-audit-the-system-data-types-record"},
+        {"header":"8.4 Challenge the System Data Types Record","level":3,"line_start":105,"line_end":117,"anchor":"#84-challenge-the-system-data-types-record"},
+        {"header":"8.5 Update the System Data Types Record","level":3,"line_start":118,"line_end":135,"anchor":"#85-update-the-system-data-types-record"},
+        {"header":"8.6 Correct the System Data Types Record","level":3,"line_start":136,"line_end":151,"anchor":"#86-correct-the-system-data-types-record"},
+        {"header":"8.7 Default uncertain System Data Types Record fields","level":3,"line_start":152,"line_end":167,"anchor":"#87-default-uncertain-system-data-types-record-fields"}
       ]
     },
     "z_corpus_systems/cs_04.315_comprehensibility_complexity_stewardship.md": {
@@ -5359,19 +5359,19 @@
       ]
     },
     "z_corpus_systems/cs_04.320_justice_safeguards_restitution_rehabilitation.md": {
-      "total_lines": 250,
+      "total_lines": 267,
       "sections": [
-        {"header":"CS-4.320: Justice Safeguards, Restitution, and Rehabilitation","level":1,"line_start":1,"line_end":250,"anchor":null},
+        {"header":"CS-4.320: Justice Safeguards, Restitution, and Rehabilitation","level":1,"line_start":1,"line_end":267,"anchor":null},
         {"header":"CS-4.320 §2 Scope and Trigger","level":2,"line_start":59,"line_end":67,"anchor":"#cs-4320-1-purpose-role-and-scope"},
-        {"header":"CS-4.320 §3 Mandatory Validation Record","level":2,"line_start":68,"line_end":83,"anchor":null},
-        {"header":"CS-4.320 §4 Class-Scaled Assurance Requirements","level":2,"line_start":84,"line_end":100,"anchor":null},
-        {"header":"CS-4.320 §5 Least-Restrictive, Time-Bounded, and Restoration Rules","level":2,"line_start":101,"line_end":111,"anchor":null},
-        {"header":"CS-4.320 §6 Prohibited Retaliatory Forms","level":2,"line_start":112,"line_end":120,"anchor":null},
-        {"header":"CS-4.320 §7 Voluntary Public Accountability Expression","level":2,"line_start":121,"line_end":131,"anchor":null},
-        {"header":"CS-4.320 §8 Metrics and Oversight","level":2,"line_start":132,"line_end":153,"anchor":null},
-        {"header":"CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls","level":2,"line_start":154,"line_end":180,"anchor":null},
-        {"header":"CS-4.320 §10 Proportional Compliance Templates (Class-Scaled)","level":2,"line_start":181,"line_end":217,"anchor":null},
-        {"header":"CS-4.320 §11 Lived-Condition Minimums, Continuity, and Re-Entry Alignment","level":2,"line_start":218,"line_end":250,"anchor":null}
+        {"header":"CS-4.320 §3 Mandatory Validation Record","level":2,"line_start":68,"line_end":86,"anchor":null},
+        {"header":"CS-4.320 §4 Class-Scaled Assurance Requirements","level":2,"line_start":87,"line_end":107,"anchor":null},
+        {"header":"CS-4.320 §5 Least-Restrictive, Time-Bounded, and Restoration Rules","level":2,"line_start":108,"line_end":118,"anchor":null},
+        {"header":"CS-4.320 §6 Prohibited Retaliatory Forms","level":2,"line_start":119,"line_end":127,"anchor":null},
+        {"header":"CS-4.320 §7 Voluntary Public Accountability Expression","level":2,"line_start":128,"line_end":143,"anchor":null},
+        {"header":"CS-4.320 §8 Metrics and Oversight","level":2,"line_start":144,"line_end":165,"anchor":null},
+        {"header":"CS-4.320 §9 Cross-Jurisdiction Execution and Anti-Evasion Controls","level":2,"line_start":166,"line_end":192,"anchor":null},
+        {"header":"CS-4.320 §10 Proportional Compliance Templates (Class-Scaled)","level":2,"line_start":193,"line_end":229,"anchor":null},
+        {"header":"CS-4.320 §11 Lived-Condition Minimums, Continuity, and Re-Entry Alignment","level":2,"line_start":230,"line_end":267,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_04.325_adaptive_sustainability_ecosystem_resilience.md": {
@@ -5394,18 +5394,18 @@
       ]
     },
     "z_corpus_systems/cs_04.330_decentralized_continuity_partition_resilience.md": {
-      "total_lines": 223,
+      "total_lines": 230,
       "sections": [
-        {"header":"CS-4.330: Decentralized Continuity and Partition Resilience","level":1,"line_start":1,"line_end":223,"anchor":null},
-        {"header":"CS-4.330 §2 Continuity Modes and Rights-Floor Invariants","level":2,"line_start":62,"line_end":76,"anchor":"#cs-4330-1-purpose-role-and-scope"},
-        {"header":"CS-4.330 §3 Local-First Governance Execution under Disconnection","level":2,"line_start":77,"line_end":92,"anchor":null},
-        {"header":"CS-4.330 §4 Partition-Safe Decision Constraints","level":2,"line_start":93,"line_end":107,"anchor":null},
-        {"header":"CS-4.330 §5 Offline Audit Integrity and Reconciliation","level":2,"line_start":108,"line_end":122,"anchor":null},
-        {"header":"CS-4.330 §6 Decentralized Trust Anchor and Credential Continuity","level":2,"line_start":123,"line_end":155,"anchor":null},
-        {"header":"6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards","level":3,"line_start":137,"line_end":155,"anchor":null},
-        {"header":"CS-4.330 §7 Performance and Reliability under Decentralized Operation","level":2,"line_start":156,"line_end":164,"anchor":null},
-        {"header":"CS-4.330 §8 Rejoin, De-Escalation, and Anti-Normalization","level":2,"line_start":165,"line_end":179,"anchor":null},
-        {"header":"CS-4.330 §9 Self-Healing under Decentralized Continuity","level":2,"line_start":180,"line_end":223,"anchor":null}
+        {"header":"CS-4.330: Decentralized Continuity and Partition Resilience","level":1,"line_start":1,"line_end":230,"anchor":null},
+        {"header":"CS-4.330 §2 Continuity Modes and Rights-Floor Invariants","level":2,"line_start":67,"line_end":81,"anchor":"#cs-4330-1-purpose-role-and-scope"},
+        {"header":"CS-4.330 §3 Local-First Governance Execution under Disconnection","level":2,"line_start":82,"line_end":97,"anchor":null},
+        {"header":"CS-4.330 §4 Partition-Safe Decision Constraints","level":2,"line_start":98,"line_end":112,"anchor":null},
+        {"header":"CS-4.330 §5 Offline Audit Integrity and Reconciliation","level":2,"line_start":113,"line_end":127,"anchor":null},
+        {"header":"CS-4.330 §6 Decentralized Trust Anchor and Credential Continuity","level":2,"line_start":128,"line_end":160,"anchor":null},
+        {"header":"6.1 Threshold Recovery and Emergency Trust-Anchor Rotation Safeguards","level":3,"line_start":142,"line_end":160,"anchor":null},
+        {"header":"CS-4.330 §7 Performance and Reliability under Decentralized Operation","level":2,"line_start":161,"line_end":171,"anchor":null},
+        {"header":"CS-4.330 §8 Rejoin, De-Escalation, and Anti-Normalization","level":2,"line_start":172,"line_end":186,"anchor":null},
+        {"header":"CS-4.330 §9 Self-Healing under Decentralized Continuity","level":2,"line_start":187,"line_end":230,"anchor":null}
       ]
     },
     "z_corpus_systems/cs_04.335_resource_allocation_funding_stewardship.md": {
@@ -5618,13 +5618,13 @@
       ]
     },
     "z_corpus_institutions/ci_04.215_resource_stewardship_incentive_integrity.md": {
-      "total_lines": 116,
+      "total_lines": 120,
       "sections": [
-        {"header":"CI-4.215: Resource Stewardship and Incentive Integrity","level":1,"line_start":1,"line_end":116,"anchor":null},
-        {"header":"CI-4.215 §1: Continuity Planning and Consequence Interface","level":2,"line_start":71,"line_end":82,"anchor":null},
-        {"header":"CI-4.215 §2: High-Impact Governance Continuity and Exercises","level":2,"line_start":83,"line_end":93,"anchor":null},
-        {"header":"CI-4.215 §3: Class-Aligned Fiscal Orientation","level":2,"line_start":94,"line_end":99,"anchor":null},
-        {"header":"CI-4.215 §4: Local Alignment Duties","level":2,"line_start":100,"line_end":116,"anchor":null}
+        {"header":"CI-4.215: Resource Stewardship and Incentive Integrity","level":1,"line_start":1,"line_end":120,"anchor":null},
+        {"header":"CI-4.215 §1: Continuity Planning and Consequence Interface","level":2,"line_start":73,"line_end":84,"anchor":null},
+        {"header":"CI-4.215 §2: High-Impact Governance Continuity and Exercises","level":2,"line_start":85,"line_end":95,"anchor":null},
+        {"header":"CI-4.215 §3: Class-Aligned Fiscal Orientation","level":2,"line_start":96,"line_end":103,"anchor":null},
+        {"header":"CI-4.215 §4: Local Alignment Duties","level":2,"line_start":104,"line_end":120,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.220_neurodiversity_disability_justice_trauma_informed_participation.md": {
@@ -5681,12 +5681,12 @@
       ]
     },
     "z_corpus_institutions/ci_04.255_commons_cooperatives_mutual_aid_non_market_governance.md": {
-      "total_lines": 126,
+      "total_lines": 135,
       "sections": [
-        {"header":"CI-4.255: Commons, Cooperatives, Mutual Aid, and Non-Market Community Governance","level":1,"line_start":1,"line_end":126,"anchor":null},
-        {"header":"CI-4.255 §1: Purpose, Role, and Scope","level":2,"line_start":51,"line_end":67,"anchor":null},
-        {"header":"CI-4.255 §2: Why Commons and Mutual-Aid Pathways Matter","level":2,"line_start":68,"line_end":80,"anchor":null},
-        {"header":"CI-4.255 §3: Institutional Interfaces and Local Duties","level":2,"line_start":81,"line_end":126,"anchor":null}
+        {"header":"CI-4.255: Commons, Cooperatives, Mutual Aid, and Non-Market Community Governance","level":1,"line_start":1,"line_end":135,"anchor":null},
+        {"header":"CI-4.255 §1: Purpose, Role, and Scope","level":2,"line_start":51,"line_end":69,"anchor":null},
+        {"header":"CI-4.255 §2: Why Commons and Mutual-Aid Pathways Matter","level":2,"line_start":70,"line_end":82,"anchor":null},
+        {"header":"CI-4.255 §3: Institutional Interfaces and Local Duties","level":2,"line_start":83,"line_end":135,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_04.260_place_based_stewardship_indigenous_continuity_consultation.md": {
@@ -5800,17 +5800,17 @@
       ]
     },
     "z_corpus_institutions/ci_08.210_classification_linked_institutional_obligations.md": {
-      "total_lines": 248,
+      "total_lines": 259,
       "sections": [
-        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":248,"anchor":null},
-        {"header":"CI-8.210 §1: Formation Proportionality","level":2,"line_start":87,"line_end":107,"anchor":null},
-        {"header":"CI-8.210 §2: Published Industry and Domain Mapping","level":2,"line_start":108,"line_end":118,"anchor":null},
-        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":119,"line_end":148,"anchor":null},
-        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":149,"line_end":167,"anchor":null},
-        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":168,"line_end":194,"anchor":null},
-        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":195,"line_end":213,"anchor":null},
-        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":214,"line_end":226,"anchor":null},
-        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":227,"line_end":248,"anchor":null}
+        {"header":"CI-8.210: Classification-Linked Institutional Obligations","level":1,"line_start":1,"line_end":259,"anchor":null},
+        {"header":"CI-8.210 §1: Formation Proportionality","level":2,"line_start":90,"line_end":110,"anchor":null},
+        {"header":"CI-8.210 §2: Published Industry and Domain Mapping","level":2,"line_start":111,"line_end":121,"anchor":null},
+        {"header":"CI-8.210 §3: Delegated Subunits, Institutional Design Class, and Attachment Discipline","level":2,"line_start":122,"line_end":155,"anchor":null},
+        {"header":"CI-8.210 §3.1: Identification and Competence","level":2,"line_start":156,"line_end":174,"anchor":null},
+        {"header":"CI-8.210 §3.2: Authority Composition","level":2,"line_start":175,"line_end":203,"anchor":null},
+        {"header":"CI-8.210 §3.3: Rotating Authority: Attachment Bounds","level":2,"line_start":204,"line_end":222,"anchor":null},
+        {"header":"CI-8.210 §3.4: Home-Based Authority: Term and Renewal","level":2,"line_start":223,"line_end":235,"anchor":null},
+        {"header":"CI-8.210 §4: Survival Floors, Voluntary Exchange, and Markets (**Article III-A** (*Survival*) Interface)","level":2,"line_start":236,"line_end":259,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_12.210_institutional_failure_dissolution.md": {
@@ -5848,16 +5848,16 @@
       ]
     },
     "z_corpus_institutions/ci_18.210_remedy_systems_institutional_redress_capacity.md": {
-      "total_lines": 172,
+      "total_lines": 186,
       "sections": [
-        {"header":"CI-18.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":172,"anchor":null},
+        {"header":"CI-18.210: Remedy Systems and Institutional Redress Capacity","level":1,"line_start":1,"line_end":186,"anchor":null},
         {"header":"CI-18.210 §1: Purpose, Role, and Scope","level":2,"line_start":65,"line_end":86,"anchor":null},
         {"header":"CI-18.210 §2: Why Remedy Capacity Exists","level":2,"line_start":87,"line_end":99,"anchor":null},
         {"header":"CI-18.210 §3: Capacity, Funding, and Succession","level":2,"line_start":100,"line_end":112,"anchor":null},
-        {"header":"CI-18.210 §4: Durability, Backlog, and Publication","level":2,"line_start":113,"line_end":127,"anchor":null},
-        {"header":"CI-18.210 §5: High-Impact Remedy Domains","level":2,"line_start":128,"line_end":142,"anchor":null},
-        {"header":"CI-18.210 §6: Standards Interface and Accountability Routing","level":2,"line_start":143,"line_end":150,"anchor":null},
-        {"header":"CI-18.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":151,"line_end":172,"anchor":null}
+        {"header":"CI-18.210 §4: Durability, Backlog, and Publication","level":2,"line_start":113,"line_end":129,"anchor":null},
+        {"header":"CI-18.210 §5: High-Impact Remedy Domains","level":2,"line_start":130,"line_end":146,"anchor":null},
+        {"header":"CI-18.210 §6: Standards Interface and Accountability Routing","level":2,"line_start":147,"line_end":158,"anchor":null},
+        {"header":"CI-18.210 §7: Remedy Parity and Capacity-Failure Interface","level":2,"line_start":159,"line_end":186,"anchor":null}
       ]
     },
     "z_corpus_institutions/ci_19.205_appointment_competency_rotation_removal.md": {
@@ -5898,19 +5898,19 @@
       ]
     },
     "z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md": {
-      "total_lines": 307,
+      "total_lines": 323,
       "sections": [
-        {"header":"CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":307,"anchor":null},
-        {"header":"CF-15.405 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":87,"anchor":null},
-        {"header":"CF-15.405 §2 Why Forum Structure Exists","level":2,"line_start":88,"line_end":101,"anchor":null},
-        {"header":"CF-15.405 §3 Core Structural Rule","level":2,"line_start":102,"line_end":130,"anchor":null},
-        {"header":"CF-15.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":131,"line_end":154,"anchor":null},
-        {"header":"CF-15.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":155,"line_end":172,"anchor":null},
-        {"header":"CF-15.405 §6 Minimum Structural Availability by Family","level":2,"line_start":173,"line_end":192,"anchor":null},
-        {"header":"CF-15.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":193,"line_end":223,"anchor":null},
-        {"header":"CF-15.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":224,"line_end":250,"anchor":null},
-        {"header":"CF-15.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":251,"line_end":274,"anchor":null},
-        {"header":"CF-15.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":275,"line_end":307,"anchor":null}
+        {"header":"CF-15.405: Forum Formation, Forum-Structure Mapping, and Chamber Structure","level":1,"line_start":1,"line_end":323,"anchor":null},
+        {"header":"CF-15.405 §1 Purpose, Role, and Scope","level":2,"line_start":70,"line_end":91,"anchor":null},
+        {"header":"CF-15.405 §2 Why Forum Structure Exists","level":2,"line_start":92,"line_end":105,"anchor":null},
+        {"header":"CF-15.405 §3 Core Structural Rule","level":2,"line_start":106,"line_end":134,"anchor":null},
+        {"header":"CF-15.405 §4 Family-to-Forum-Structure Translation Map","level":2,"line_start":135,"line_end":158,"anchor":null},
+        {"header":"CF-15.405 §5 Family Distinction and Non-Collapse Rule","level":2,"line_start":159,"line_end":176,"anchor":null},
+        {"header":"CF-15.405 §6 Minimum Structural Availability by Family","level":2,"line_start":177,"line_end":196,"anchor":null},
+        {"header":"CF-15.405 §7 Chamber Creation, Identification, and Family Boundary","level":2,"line_start":197,"line_end":227,"anchor":null},
+        {"header":"CF-15.405 §8 Chamber Authority Composition and Service Mechanics","level":2,"line_start":228,"line_end":266,"anchor":null},
+        {"header":"CF-15.405 §9 Chamber Appeals, Review, and Routing Limits","level":2,"line_start":267,"line_end":290,"anchor":null},
+        {"header":"CF-15.405 §10 Specialist and Technical Chamber Discipline","level":2,"line_start":291,"line_end":323,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md": {
@@ -6058,29 +6058,29 @@
       ]
     },
     "z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md": {
-      "total_lines": 474,
+      "total_lines": 486,
       "sections": [
-        {"header":"CF-15.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility","level":1,"line_start":1,"line_end":474,"anchor":null},
-        {"header":"CF-15.445 §1 Purpose, Role, and Scope","level":2,"line_start":85,"line_end":104,"anchor":null},
-        {"header":"CF-15.445 §2 Why Forum Performance and Accessibility Matter","level":2,"line_start":105,"line_end":118,"anchor":null},
-        {"header":"CF-15.445 §3 Core Rule","level":2,"line_start":119,"line_end":131,"anchor":null},
-        {"header":"CF-15.445 §4 Urgency-Scaled Service Requirements (Notice through Remediation Closure)","level":2,"line_start":132,"line_end":222,"anchor":null},
-        {"header":"CF-15.445 §4.1 Purpose and Owner Boundary","level":3,"line_start":147,"line_end":163,"anchor":null},
-        {"header":"CF-15.445 §4.2 Service Lifecycle Traceability","level":3,"line_start":164,"line_end":175,"anchor":null},
-        {"header":"CF-15.445 §4.3 Minimum Urgency Categories","level":3,"line_start":176,"line_end":204,"anchor":null},
-        {"header":"CF-15.445 §4.4 Cross-Layer Requirements and Escalation","level":3,"line_start":205,"line_end":222,"anchor":null},
-        {"header":"CF-15.445 §5 Metric Registry and Reporting Taxonomy","level":2,"line_start":223,"line_end":275,"anchor":null},
-        {"header":"CF-15.445 §5.1 Stage Targets and Outer Bounds","level":3,"line_start":245,"line_end":250,"anchor":null},
-        {"header":"CF-15.445 §5.2 Publication Timeliness","level":3,"line_start":251,"line_end":269,"anchor":null},
-        {"header":"CF-15.445 §5.3 Restricted-Evidence Timing","level":3,"line_start":270,"line_end":275,"anchor":null},
-        {"header":"CF-15.445 §6 Performance Thresholds and Alerts","level":2,"line_start":276,"line_end":310,"anchor":null},
-        {"header":"CF-15.445 §7 Required Remediation Actions for Threshold Crossings","level":2,"line_start":311,"line_end":338,"anchor":null},
-        {"header":"CF-15.445 §8 Forum-Performance Review Cadence","level":2,"line_start":339,"line_end":373,"anchor":null},
-        {"header":"CF-15.445 §8.1 Assurance Scenarios","level":3,"line_start":353,"line_end":373,"anchor":null},
-        {"header":"CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability","level":2,"line_start":374,"line_end":413,"anchor":null},
-        {"header":"CF-15.445 §10 Contest-Integrity Monitoring Interface","level":2,"line_start":414,"line_end":427,"anchor":null},
-        {"header":"CF-15.445 §11 Non-Compliant Performance Patterns","level":2,"line_start":428,"line_end":443,"anchor":null},
-        {"header":"CF-15.445 §12 Lived Conditions during Restriction and Re-Entry Alignment (Cross-Layer)","level":2,"line_start":444,"line_end":474,"anchor":null}
+        {"header":"CF-15.445: Forum Performance, Backlog Requirements, Publication Timeliness, and Accessibility","level":1,"line_start":1,"line_end":486,"anchor":null},
+        {"header":"CF-15.445 §1 Purpose, Role, and Scope","level":2,"line_start":85,"line_end":109,"anchor":null},
+        {"header":"CF-15.445 §2 Why Forum Performance and Accessibility Matter","level":2,"line_start":110,"line_end":123,"anchor":null},
+        {"header":"CF-15.445 §3 Core Rule","level":2,"line_start":124,"line_end":136,"anchor":null},
+        {"header":"CF-15.445 §4 Urgency-Scaled Service Requirements (Notice through Remediation Closure)","level":2,"line_start":137,"line_end":234,"anchor":null},
+        {"header":"CF-15.445 §4.1 Purpose and Owner Boundary","level":3,"line_start":152,"line_end":171,"anchor":null},
+        {"header":"CF-15.445 §4.2 Service Lifecycle Traceability","level":3,"line_start":172,"line_end":183,"anchor":null},
+        {"header":"CF-15.445 §4.3 Minimum Urgency Categories","level":3,"line_start":184,"line_end":212,"anchor":null},
+        {"header":"CF-15.445 §4.4 Cross-Layer Requirements and Escalation","level":3,"line_start":213,"line_end":234,"anchor":null},
+        {"header":"CF-15.445 §5 Metric Registry and Reporting Taxonomy","level":2,"line_start":235,"line_end":287,"anchor":null},
+        {"header":"CF-15.445 §5.1 Stage Targets and Outer Bounds","level":3,"line_start":257,"line_end":262,"anchor":null},
+        {"header":"CF-15.445 §5.2 Publication Timeliness","level":3,"line_start":263,"line_end":281,"anchor":null},
+        {"header":"CF-15.445 §5.3 Restricted-Evidence Timing","level":3,"line_start":282,"line_end":287,"anchor":null},
+        {"header":"CF-15.445 §6 Performance Thresholds and Alerts","level":2,"line_start":288,"line_end":322,"anchor":null},
+        {"header":"CF-15.445 §7 Required Remediation Actions for Threshold Crossings","level":2,"line_start":323,"line_end":350,"anchor":null},
+        {"header":"CF-15.445 §8 Forum-Performance Review Cadence","level":2,"line_start":351,"line_end":385,"anchor":null},
+        {"header":"CF-15.445 §8.1 Assurance Scenarios","level":3,"line_start":365,"line_end":385,"anchor":null},
+        {"header":"CF-15.445 §9 Governance Disclosure Fields, Supporting Records, Accessibility, and Challenge-Pathway Usability","level":2,"line_start":386,"line_end":425,"anchor":null},
+        {"header":"CF-15.445 §10 Contest-Integrity Monitoring Interface","level":2,"line_start":426,"line_end":439,"anchor":null},
+        {"header":"CF-15.445 §11 Non-Compliant Performance Patterns","level":2,"line_start":440,"line_end":455,"anchor":null},
+        {"header":"CF-15.445 §12 Lived Conditions during Restriction and Re-Entry Alignment (Cross-Layer)","level":2,"line_start":456,"line_end":486,"anchor":null}
       ]
     },
     "z_corpus_forum/cf_15.450_forum_continuity.md": {

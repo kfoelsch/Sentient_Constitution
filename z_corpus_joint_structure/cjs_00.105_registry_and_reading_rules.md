@@ -65,7 +65,12 @@ The joint-structure layer (**CJS**) coordinates shared interfaces among four imp
 - **CI** — [corpus_institutions.md](../corpus_institutions.md)
 - **CF** — [corpus_forum.md](../corpus_forum.md)
 
-Scope, boundary, and the shared implementation-corpus contract live in **CJS-0.110 §0** (*Purpose, Role, and Scope*), **CJS-0.110 §1** (*Section Identifiers and Article References*), and **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*) in [cjs_00.110_scope_purpose_boundary_interface.md](cjs_00.110_scope_purpose_boundary_interface.md). How to enter the layer: [joint-structure reader guide](cjs_reader_guide.md).
+Scope, boundary, and the shared implementation-corpus contract live in [cjs_00.110_scope_purpose_boundary_interface.md](cjs_00.110_scope_purpose_boundary_interface.md):
+
+- **CJS-0.110 §0** (*Purpose, Role, and Scope*) and **CJS-0.110 §1** (*Section Identifiers and Article References*);
+- **CJS-0.110 §3** (*Shared Implementation-Corpus Preamble Contract*).
+
+How to enter the layer: [joint-structure reader guide](cjs_reader_guide.md).
 
 - **CJS-0.105 §1** — cross-file routing: human path in the [non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md); maintainer table in this file.
 - **CJS-0.105 §2** — the joint-structure family registry, with the purpose and entry point for each family.
@@ -114,7 +119,12 @@ If a matter triggers more than one cross-layer topic, apply **every** triggered 
 
 **When joint obligations apply**
 
-Applicability, combined satisfaction, and the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule for jointly applicable incorporated obligations live in [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations) and [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer). This section supplies the human path and authoritative maintainer table that identify *which* implementation files the facts require ([non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md); authoritative row table: **CJS-0.105 §1** (*Cross-File Routing*)). Domain-specific joint rules: **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*)–**CJS-6.105 §11** (*Classification Alignment for Supervised Scope*).
+Applicability, combined satisfaction, and the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule for jointly applicable incorporated obligations live in [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) and [Chapter Two §14.4.4 Combined Satisfaction of Jointly Applicable Incorporated Obligations](../core_02.030_constitutional_interpretation.md#1444-combined-satisfaction-of-jointly-applicable-incorporated-obligations).
+
+This section supplies the human path and authoritative maintainer table that identify *which* implementation files the facts require:
+
+- [non-binding support index: topic router reader index](../doc_architecture/generated/topic_router_reader_index.md) and **CJS-0.105 §1** (*Cross-File Routing*) (authoritative row table);
+- **CJS-6.105 §9** (*Boundary between Support Roles and Merits Decisions*) through **CJS-6.105 §11** (*Classification Alignment for Supervised Scope*): domain-specific joint rules.
 
 **Topic finder**
 
@@ -262,7 +272,9 @@ For sequential reading, follow the previous and next links from the [Joint Struc
 
 **Implementation-label citation hygiene**
 
-When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) clusters, adopters must keep those references traceable and must not use implementation text to weaken them. The [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule between adopted implementation standards on the same risk remains in [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
+When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Library (oDef)](cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) through [CJS-3.135 Integrative Cross-Leg Operations (oDef.22–oDef.23)](cjs_03.135_integrative_operations.md#cjs-3135-integrative-cross-leg-operations-odef22odef23) clusters, adopters must keep those references traceable and must not use implementation text to weaken them.
+
+The [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) rule between adopted implementation standards on the same risk remains in [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
 
 <details>
 <summary><strong><span style="color: #2563eb;">Reader guidance (non-operative): maintainer and drafting notes</span></strong></summary>
@@ -352,7 +364,12 @@ When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Li
 | **Audit midpoint** | interval | The audit that falls half-way between certification passes | Review cadence |
 | **Audit advance allowance** | interval | How far an institution may move its own audit earlier | Review cadence |
 
-**B. The response window and the resolution window** (owners: [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) and [Chapter Five §8 When a Holder Fails the Formation Check](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check); [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution))
+**B. The response window and the resolution window**
+
+Owners:
+
+- [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) and [Chapter Five §8 When a Holder Fails the Formation Check](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check);
+- [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution).
 
 | Name | Kind | What it times | Set in |
 |---|---|---|---|
@@ -420,9 +437,16 @@ Each borrows a column's figures and none is a tier classification. The urgency c
 
 Where the duty is review of a measure already in force, it runs inside the **prompt-review window**. Where it is intake or evidence preservation, it runs inside the **intake target**. Where it is notice, notice comes with the measure or inside the **restore-challenge window**. Where it is a duty to update a classification or data-types record, the update is due inside the **intake target** of the system's class, counted from when changed conditions are recognized, and the System Certification Record is also checked on the system's **certification interval**.
 
-Where owner text says a "reasonable" period or timeframe, it means **14 days**, the Tier B outer bound (the forum response time for a Tier B matter), whatever class or stewardship level the operator or system holds, in three uses: data deletion in **Article II-E** (*Data Handling and Network Dependency*), the recovery property of a Class C steward in CS-19.305 (*Critical system stewardship*), and the Class L intervention timeframe in CS-8.305 (*System classification machinery*) and Subcore 8-A (*System Classification*).
+Where owner text says a "reasonable" period or timeframe, it means **14 days**, the Tier B outer bound (the forum response time for a Tier B matter), whatever class or stewardship level the operator or system holds, in three uses:
 
-The sandbox step-up in **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and CS-4.345 (*System lifecycle*), and the reauthorization-transition start in CS-4.335 (*Resource allocation and funding stewardship*), take the outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P), and 14 days where the system holds no class. The Review and Correction Duty runs on the tier-appropriate windows.
+- **Article II-E** (*Data Handling and Network Dependency*): data deletion;
+- **CS-19.305** (*Critical system stewardship*): the recovery property of a Class C steward;
+- **CS-8.305** (*System classification machinery*) and **Subcore 8-A** (*System Classification*): the Class L intervention timeframe.
+
+The outer bound of the Tier that matches the system's class (7 days for Class A, 14 for B, 30 for C, 60 for L, 90 for P, and 14 days where the system holds no class) applies to two processes (while the Review and Correction Duty runs on the tier-appropriate windows):
+
+- **Article XXIII-C** (*Step-Up to Higher-Obligation Regimes*) and **CS-4.345** (*System lifecycle*): the sandbox step-up;
+- **CS-4.335** (*Resource allocation and funding stewardship*): the reauthorization-transition start.
 
 Three uses stay open on purpose, each for a stated reason: the Timeliness aim in **Article V** (*Resource Allocation, Dependencies, and Ecosystem Funding*) states a principle and sets no deadline; the prompt verified remediation that may support **Diligence** in Subcore 10-D is a standing factor and not a deadline; and the good-faith drafting carve-out in Chapter Fourteen (*Anti-Constitutional Misconduct Designation*) is already bounded by "before constitutional effect", so a number would widen or narrow a defense to misconduct. Under the usage rule above, none of them implies a tier, setting, or window, and none excuses delay.
 
