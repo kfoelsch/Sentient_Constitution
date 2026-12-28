@@ -369,7 +369,10 @@ Every seat is filled by three draws, one after the other. Each uses the method o
 The **location draw** picks the drawing facility where the other two draws are held, so that no one can prepare a place in advance:
 
 - **Facilities:** each region keeps a drawing facility, in its capital unless the adopter publishes another place. All facilities meet the same published standard, are certified under [§8.6 Certifying the Facility](#86-certifying-the-facility), and each serves local, regional, and national seats alike. An adopter with fewer than three facilities shares them with other adopters under [Chapter Seven §3.8 Scaling and Shared Bodies](../core_07.000_independent_bodies.md#38-scaling-and-shared-bodies);
-- **The two sides:** the Electoral Office gives each facility a code, and an Integrity registrar draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named. This draw is held at the facility used for the sitting before;
+- **Holding the draw:**
+  - **The two sides:** the Electoral Office gives each facility a code, and an Integrity registrar draws the code of the one to be used. Each sitting of draws is assigned by number, and the seats it will fill are not named;
+  - **Where:** this draw is held at the facility used for the sitting before; and
+  - **Observers:** two groups of observers, one for each side, watch this draw. They were picked by the randomizer draw of the sitting before;
 - **Not at home:** where a seat serves one region, or a place within it, that region's facility is left out; and
 - **Announced late:** both sealed results stay with the Public Archives Office, unopened, until the observers and drawers must set out. Only then are they opened and the facility announced.
 
@@ -384,7 +387,7 @@ The **randomizer draw** picks the sentients who will do the drawing and the obse
   - **Size:** it has a published minimum size, large enough that no one could realistically reach its members in advance; and
   - **Who is left out:** whoever is a candidate in the selection draw, or has a [material stake](../core_00.000_preamble.md#material-stake) in a seat to be filled, is left out;
 - **The result:** the first codes drawn form the coding group, the next form the picking group, and the next form two groups of observers, one for each side. Each group has a published size of at least three; and
-- **Observers for the early draws:** the location draw and the randomizer draw come before these observers are picked, so they are watched by two groups of observers that the randomizer draw of the sitting before picked for them.
+- **Observers for this draw:** the two groups who watched the location draw also watch this one, because the new observers have not been picked yet.
 
 <a id="833-the-selection-draw"></a>
 ##### 8.3.3 The Selection Draw
@@ -392,7 +395,8 @@ The **randomizer draw** picks the sentients who will do the drawing and the obse
 The **selection draw** fills the seat:
 
 - **Straight after:** it begins as soon as the randomizer draw has named the two groups;
-- **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat; and
+- **The two sides:** the coding group gives each candidate's entry number a code, and the picking group draws one code for each open seat;
+- **Observers:** the two groups of observers just picked by the randomizer draw watch this draw, one for each side; and
 - **Strata:** where the draw is stratified, each stratum has its own set of codes.
 
 <a id="84-keeping-the-two-groups-apart"></a>
