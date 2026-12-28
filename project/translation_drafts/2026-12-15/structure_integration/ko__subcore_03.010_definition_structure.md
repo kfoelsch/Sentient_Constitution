@@ -32,7 +32,7 @@ Source: subcore_03.010_definition_structure.md; commit da1576d8d; SHA-256 6e4882
 > - **Subcore 3-B** — 정의의 무결성, 회피, 비준수 ([Subcore 3-B](../../../../subcore_03.020_definition_integrity.md#subcore-3-b-definition-integrity-evasion-and-non-compliance)).
 > - **Subcore 3-C** — 입증 책임, 정의 추적 가능성, 관찰 가능성, 보안 한도 아래의 검증, 검증 접근성 ([입증 책임, 추적 가능성, 검증](../../../../subcore_03.030_burden_traceability_verification.md#subcore-3-c-burden-of-proof-traceability-and-verification)).
 > - **제3장과 하위헌법 3-D부터 3-O** — 측정, 평가, 준수에 공통되는 어휘다. 각 목적과 다리에 하나의 정점 파일([하위헌법 3-D](../../../../subcore_03.040_apex_accountability_leg.md#subcore-3-d-accountability-tetrad-leg)부터 3-I), 각 띠에 하나의 파일([하위헌법 3-K](../../../../subcore_03.070_band_accountability.md#subcore-3-k-accountability-definitions)부터 3-J)이 있다. 읽기 순서와 지도는 [Chapter Three compass](../../../../core_03.000_definitions_home.md#6-compass-and-definition-map).
-> - **CJS** — 구현 간 용어의 운영 정의 ([CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) 운영 클러스터 라이브러리). Chapter Three의 정전상 거처를 적용하며 재정의하지 않는다. **CS**, **CI**, **CF**의 분야 분류체계와 프로토콜에도 같은 규칙이 적용된다.
+> - **CJS** — 구현 간 용어의 운영 정의 ([CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef) 운영 클러스터 라이브러리). Chapter Three의 정전상 거처를 적용하며 재정의하지 않는다. **CS**, **CI**, **CF**의 분야 분류체계와 프로토콜에도 같은 규칙이 적용된다.
 >
 > 추가 안내:
 > - **재배치 금지 규칙:** 정의 범위를 넘어서는 절차 흐름, 집행 장치, 분류 체계를 이 장에 흡수해서는 안 된다.

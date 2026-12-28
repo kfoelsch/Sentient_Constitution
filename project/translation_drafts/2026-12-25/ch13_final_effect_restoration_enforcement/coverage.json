@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_13.000_final_effect_restoration_enforcement.md",
-  "source_file_sha256": "ea3ce70528b6d8db718f2ce4c6bca991fdab472eb8a8f2fb1c765ff72c228267",
+  "source_file_sha256": "f69c2366419a456b98822547f86fd76219929bf8bd392be861949abcdb9bd680",
   "comparison_source": {
     "note": "Scoped citation-title reconciliations were checked against the historical source and current text. Changed operative headings retain their original pins for review. The current whole file has not been re-signed."
   },
@@ -550,7 +550,7 @@
     "3.2": {
       "source_title": "3.2 Plain Statement of Effect and Burden",
       "source_anchor": "32-plain-statement-of-effect-and-burden",
-      "source_section_sha256": "ede7ee7df1f1a968b9a187f7fcb377d23de23bf3ecd67c99494cd9dba82a29a6",
+      "source_section_sha256": "9dcf11037a189e6ebcdc4e4cae18c768f197a3e9aca2b94fb121ac7ec75a3ba7",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1276,7 +1276,7 @@
     "5": {
       "source_title": "5. Enforcement Realism and Remedy Systems",
       "source_anchor": "5-enforcement-realism-and-remedy-systems",
-      "source_section_sha256": "8a06e92d8ee759516055f6268335c46fd87043102643e1ecce471aebb362f0f9",
+      "source_section_sha256": "c7809e40bc85e910d00e290362d50a620726aaf2ac9470fc4e481cc290566818",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1482,7 +1482,7 @@
     "5.2": {
       "source_title": "5.2 Remedy-System Durability",
       "source_anchor": "52-remedy-system-durability",
-      "source_section_sha256": "fc3001c18953a8dd4e50bd2b4b47d9f74f65bccbda353c3450b962e501c64b33",
+      "source_section_sha256": "50f26dffb50fb02e30f4f40183b088eea05e886de9f595a7703c12d343f6d43b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1791,7 +1791,7 @@
     "5.5": {
       "source_title": "5.5 Timely Implementation",
       "source_anchor": "55-timely-implementation",
-      "source_section_sha256": "ee84f68e5dcb0d8779e6a399c7ad99268a1dc2ff6929f34f8263c6cd8b412448",
+      "source_section_sha256": "bab11c2f3664712d9e7c6e7df704351e11e2ddda6b9d812b5e8354ff767f8451",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

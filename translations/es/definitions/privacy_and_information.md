@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/privacy_and_information.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/privacy_and_information.md)
 
 # Privacy And Information
 

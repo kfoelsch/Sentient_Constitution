@@ -91,7 +91,7 @@
 **评议所族系**是本文书**监督**那些轨道的首要制度。它们有别于已颁布规则的例行执行行政。
 
 <a id="dispute-sequencing"></a>
-**争议顺序。** 在已获授权系统、机构或有界决定域内部，普通争议先走已公布的[受影响方的系统参与](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)质疑与正当程序路径。若该路径产出仍被争议的结果、缺失、被俘获，或不能合法给予所需救济，本章按**第 2 节**依首要利害路由该事项。**廉正**、**技术评议所领域**、**环境**与**宪法**在那是首要利害时是默认牵头族系 — 不是跳过顺序的例外。未完成的内部过程、穷尽标签，或主张内部审查未完成，不得拖延那些牵头、挪走其实体，或吃掉 **Article XXV-C**（《及时解决与反拖延底线》）时钟。当拖延会实质危及权利、证据、独立或实践恢复时，直接通路仍可用。
+**争议顺序。** 在已获授权系统、机构或有界决定域内部，普通争议先走已公布的[受影响方的系统参与](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)质疑与正当程序路径。若该路径产出仍被争议的结果、缺失、被俘获，或不能合法给予所需救济，本章按**第 2 节**依首要利害路由该事项。**廉正**、**技术评议所领域**、**环境**与**宪法**在那是首要利害时是默认牵头族系 — 不是跳过顺序的例外。未完成的内部过程、穷尽标签，或主张内部审查未完成，不得拖延那些牵头、挪走其实体，或吃掉 **Article XXV-C**（《及时解决与反拖延底线》）时钟。当拖延会实质危及权利、证据、独立或实践恢复时，直接通路仍可用。
 
 ```mermaid
 flowchart TD
@@ -484,7 +484,7 @@ flowchart TD
 - 可比**生态****实体**。
 - 这包括**第八章**测量、**第六章**权利底线执行或**第五章**（*生态完整性*、*环境先决条件*）依赖该项认定的**模式**或**系统性**生态失败。
 
-**代表性提交。** 其首要利害为[自然系统轨迹](../../definitions/sentience_and_personhood.md#natural-systems-standing)或生态完整性的案件，可以由已公布代表 — 受影响共同体、原住民延续持有者或指定监护人 — 为生命支持系统自身利益打开。这不使该系统成为感知者。代表的任命、回避与公布住在 [`corpus_forum.md`](../../corpus_forum.md)（**CF-5**（《路由操作、移送、认证与代表性对待》）），且必须**实施，而非收窄**本底线。
+**代表性提交。** 其首要利害为[自然系统轨迹](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing)或生态完整性的案件，可以由已公布代表 — 受影响共同体、原住民延续持有者或指定监护人 — 为生命支持系统自身利益打开。这不使该系统成为感知者。代表的任命、回避与公布住在 [`corpus_forum.md`](../../corpus_forum.md)（**CF-5**（《路由操作、移送、认证与代表性对待》）），且必须**实施，而非收窄**本底线。
 
 **示例事项。** 本族系包括对下列事项的质疑：
 - 生态完整性或环境先决条件基线与违约；
@@ -790,7 +790,7 @@ flowchart TD
 - 上游：[Article XXV-C](core_06_rights_part_d.md)（*及时、高效且公正的底线*）；[README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)；[Article XIII-B](core_06_rights_part_c.md)（*质疑与救济通路*）；[Article XXIV-D](core_06_rights_part_d.md)（*延续纪律*）；[§5](#5-escalation-and-certification)（*升级与认证时钟与之交互*）。
 - 下游：[§7](#7-forum-support-before-during-and-after-review)（*检查、取证与跟进支持*）；[§5](#interim-protection)（*临时保护*）；[corpus_forum.md](../../corpus_forum.md)（**CF-11.3.1**（《目标窗口与时限底线》））；[corpus_institutions.md](../../corpus_institutions.md)（**CI-8**（《可及路径》））；[第八至十一章应用 vignettes](../../core_10.005_application_vignettes.md)；[Article XXIV-D](core_06_rights_part_d.md)（*与默认恢复质疑窗口相同的外限*）。
 - 四元腿：**及时性**（横断执行）；**参与**与**监督**（可及收件与已公布里程碑）。首要宗旨：**繁盛**与**延续**。
-- 一并阅读：及时性测量族（*及时解决以及反拖延与解决路径纪律*）；[实质性认定](definitions/materiality_and_scrutiny.md#materiality-determination)；[及时解决](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)；[解决路径俘获](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)；[宪法效率](../../core_05.040_band_continuity.md#constitutional-efficiency)。
+- 一并阅读：及时性测量族（*及时解决以及反拖延与解决路径纪律*）；[实质性认定](definitions/materiality_and_scrutiny.md#materiality-determination)；[及时解决](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional)；[解决路径俘获](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)；[宪法效率](../../core_05.040_band_continuity.md#constitutional-efficiency)。
 - 尽责管理入口（非操作性）：有约束力的下一步声明：[操作性尽责管理声明（Article XXV-C）](core_06_rights_part_d.md)。支持性指针不得收窄它。
 
 </details>
@@ -798,9 +798,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [及时解决](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [及时解决](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [实质性认定](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [解决路径俘获](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [解决路径俘获](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [宪法效率](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -823,7 +823,7 @@ flowchart TD
       - 依赖不对称设置中的参与障碍伤害；
       - 最终第八章**违规轴 s = 7、8 或 9** 影响槽位审查；或
       - 适用处的相匹配**第十章**指定。
-    - 期望：合法**临时保护**必须在不等待完整实体的情况下可用；收件、确认与证据保全必须在**数日**内开始，而不是数周，除非[不可抗力](../../definitions/accountability_and_redress.md#force-majeure-constitutional)或有记载的安全约束阻止。
+    - 期望：合法**临时保护**必须在不等待完整实体的情况下可用；收件、确认与证据保全必须在**数日**内开始，而不是数周，除非[不可抗力](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional)或有记载的安全约束阻止。
   - **层级 B — 实质权利影响，非迫近**
     - 伤害范围：现在要紧的实质权利、轨迹或机构伤害，但尚非层级 A 紧急程度的急性持续伤害。
     - 例子：
@@ -877,7 +877,7 @@ flowchart TD
   - 设计来耗尽主张者的拖延制度；
   - 自我制造的拖延、程序叠层、评议所挑选，或用于在没有里程碑正当化的情况下延长解决的记录碎片化；
   - 把指控当作经核实轨迹输入以换取时间（[第八章 §3.1](core_08_standing_assessment.md#verified-inputs-for-standing)）；
-  - 通过拖延、不透明或解决者偏私的[解决路径俘获](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)；
+  - 通过拖延、不透明或解决者偏私的[解决路径俘获](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)；
   - 违背第一章 [§12.2 宪法效率](core_01_c_stewardship_capacity_principles.md) 的效率主张，它们：
     - 跳过事实核对；
     - 惩罚错误一方；

@@ -23,7 +23,7 @@
 - पूर्ववर्ती आधार: [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad) — विशेषकर **निगरानी** और **जवाबदेही**; [भौतिक हित](core_00_preamble.md#material-stake); [अध्याय एक §17.1 साझा संरक्षकता मानक](core_01_c_stewardship_capacity_principles.md#171-shared-stewardship-standard); [अध्याय एक §18 संरक्षकता-अनुशासन के अधीन शासन](core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [अनुच्छेद XVI](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification) (*लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन*)।
 - उपखंड: [§1](#1-purpose-scope-and-owner-boundary); [§2](#2-four-seat-constitutional-requirement); [§3](#3-independence-conflict-and-control-lines); [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§6](#6-proportional-scaling-and-merged-hosting); [§7](#7-emergency-and-urgent-action); [§8](#8-act-records-and-attributable-handoffs); [§9](#9-relationship-to-later-processes)।
 - अनुवर्ती: [अध्याय आठ](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [अध्याय नौ](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [अध्याय बारह](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [अध्याय तेरह](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); ऊपर नामित निर्दिष्ट कार्यान्वयन-पाठ।
-- साथ पढ़ें: [अध्याय एक §19.3 असंरेखण पहचान](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*बहुल पहचान और समीक्षा*); [उत्तरदायी कार्रवाई](../../definitions/accountability_and_redress.md#attributable-action); [आरोपण अखंडता](../../definitions/accountability_and_redress.md#attribution-integrity); [लेखापरीक्षणीयता](definitions/transparency_and_audit.md#auditability); [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability); [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality)।
+- साथ पढ़ें: [अध्याय एक §19.3 असंरेखण पहचान](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (*बहुल पहचान और समीक्षा*); [उत्तरदायी कार्रवाई](../../z_subcore_definitions/accountability_and_redress.md#attributable-action); [आरोपण अखंडता](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity); [लेखापरीक्षणीयता](definitions/transparency_and_audit.md#auditability); [चुनौती-योग्यता](../../z_subcore_definitions/accountability_and_redress.md#contestability); [आनुपातिकता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)।
 
 </details>
 
@@ -45,7 +45,7 @@
 
 <br>
 
-*सरल शब्दों में: किसी संवैधानिक प्रक्रिया—या पहले से अधिकृत प्रणाली, संस्था अथवा सीमित निर्णय-क्षेत्र के भीतर हितधारक-स्तर के निर्णय—पर भरोसा करने से पहले उसके भीतर के कार्य अलग होने चाहिए। यह न्यूनतम मानक [संवैधानिक संविदा परत](definitions/corpus_and_authority.md#constitutional-contract-layer) और [हितधारक प्रणाली सहभागिता](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight), दोनों पर लागू होता है। परिणाम चाहने वाला कोई संवेदनशील प्राणी, पद, AI प्रणाली, हितधारक निकाय या प्रतिनिधि कथित स्वतंत्र जाँच स्वयं नहीं कर सकता, उस जाँच का आधिकारिक अभिलेख नियंत्रित नहीं कर सकता, और उस पर आई चुनौती का निर्णय भी नहीं कर सकता।*
+*सरल शब्दों में: किसी संवैधानिक प्रक्रिया—या पहले से अधिकृत प्रणाली, संस्था अथवा सीमित निर्णय-क्षेत्र के भीतर हितधारक-स्तर के निर्णय—पर भरोसा करने से पहले उसके भीतर के कार्य अलग होने चाहिए। यह न्यूनतम मानक [संवैधानिक संविदा परत](definitions/corpus_and_authority.md#constitutional-contract-layer) और [हितधारक प्रणाली सहभागिता](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight), दोनों पर लागू होता है। परिणाम चाहने वाला कोई संवेदनशील प्राणी, पद, AI प्रणाली, हितधारक निकाय या प्रतिनिधि कथित स्वतंत्र जाँच स्वयं नहीं कर सकता, उस जाँच का आधिकारिक अभिलेख नियंत्रित नहीं कर सकता, और उस पर आई चुनौती का निर्णय भी नहीं कर सकता।*
 
 यह अध्याय अध्याय पाँच द्वारा परिभाषित प्रत्येक [वस्तुतः बाध्यकारी अधिनियम](../../core_05.035_band_accountability.md#materially-binding-act) पर लागू होता है, जिसमें शामिल हैं:
 
@@ -169,7 +169,7 @@ flowchart TB
 
 - पूर्ववर्ती आधार: [§2](#2-four-seat-constitutional-requirement); [प्राधिकार-अनुपाती जवाबदेही](core_01_c_stewardship_capacity_principles.md#181-governance-as-authorized-structure); [अनुच्छेद XXIV](core_06_rights_part_d.md) (*संवैधानिक व्याख्या, समीक्षा और कब्ज़ा-विरोधी सुरक्षा उपाय*)।
 - अनुवर्ती: [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§8](#8-act-records-and-attributable-handoffs); अध्याय आठ की प्रमाणन-घटक भूमिकाएँ; अध्याय नौ की अभिलेख-अभिरक्षा; अध्याय बारह का मंचीय आत्म-निर्णय-विरोध।
-- साथ पढ़ें: [भौतिक नियंत्रण रेखा](../../core_05.035_band_accountability.md#material-control-line); [CI-5](../../corpus_institutions/ci_08.210_conflict_integrity_anti_capture_anti_corruption.md) (*हित-संघर्ष की अखंडता, कब्ज़ा-विरोध और भ्रष्टाचार-विरोध*) और [CF-7](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md) (*अखंडता सुरक्षा उपाय, कब्ज़ा-विरोधी संचालन और आत्म-निर्णय-विरोधी सहायता*)।
+- साथ पढ़ें: [भौतिक नियंत्रण रेखा](../../core_05.035_band_accountability.md#material-control-line); [CI-5](../../corpus_institutions/ci_08.210_conflict_integrity_anti_capture_anti_corruption.md) (*हित-संघर्ष की अखंडता, कब्ज़ा-विरोध और भ्रष्टाचार-विरोध*) और [CF-7](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md) (*अखंडता सुरक्षा उपाय, कब्ज़ा-विरोधी संचालन और आत्म-निर्णय-विरोधी सहायता*)।
 
 </details>
 
@@ -247,7 +247,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ-पथ</span></strong></summary>
 
-- पूर्ववर्ती आधार: [§2](#2-four-seat-constitutional-requirement); [भौतिक हित](core_00_preamble.md#material-stake); [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity); [आनुपातिकता](../../definitions/harm_and_proportionality.md#proportionality)।
+- पूर्ववर्ती आधार: [§2](#2-four-seat-constitutional-requirement); [भौतिक हित](core_00_preamble.md#material-stake); [आवश्यकता](../../z_subcore_definitions/harm_and_proportionality.md#necessity); [आनुपातिकता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)।
 - अनुवर्ती: [अध्याय नौ §3.7](core_11_standing_assessment.md#59-informal-and-small-scope-records); [CJS-2.4](../../corpus_joint_structure/cjs_20.110_specific_joint_interlocks.md#cjs-20110-4-class-scaled-lane-staffing-and-competency-redundancy) (*वर्गानुपाती लेन-कर्मचारी व्यवस्था और क्षमता अतिरेक*); [CI-3.2](../../corpus_institutions/ci_08.205_institutional_design_separation_of_powers.md#ci-8205-2-functional-separation-lanes) (*कार्यात्मक पृथक्करण लेन*)।
 - साथ पढ़ें: [टाली जा सकने वाली बाध्यता](../../core_05.040_band_continuity.md#avoidable-burden) और अध्याय एक [§3.3 अपमानकारी प्रक्रिया-विरोध](core_01_a_values_principles.md#33-anti-degrading-process)।
 
@@ -317,7 +317,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">संदर्भ-पथ</span></strong></summary>
 
-- पूर्ववर्ती आधार: [§2](#2-four-seat-constitutional-requirement) से [§7](#7-emergency-and-urgent-action) तक; [वस्तुतः बाध्यकारी अधिनियम अभिलेख](../../core_05.035_band_accountability.md#materially-binding-act-record); [उत्तरदायी कार्रवाई](../../definitions/accountability_and_redress.md#attributable-action); [आरोपण अखंडता](../../definitions/accountability_and_redress.md#attribution-integrity)।
+- पूर्ववर्ती आधार: [§2](#2-four-seat-constitutional-requirement) से [§7](#7-emergency-and-urgent-action) तक; [वस्तुतः बाध्यकारी अधिनियम अभिलेख](../../core_05.035_band_accountability.md#materially-binding-act-record); [उत्तरदायी कार्रवाई](../../z_subcore_definitions/accountability_and_redress.md#attributable-action); [आरोपण अखंडता](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity)।
 - अनुवर्ती: [CS-4 §10 निरीक्षण योग्य उत्तरदायी कार्रवाई](../../corpus_systems/cs_16.305_critical_system_stewardship.md#cs-16305-103-inspectable-attributable-action); [CI-4.6 साझा आसन नियम](../../corpus_institutions/ci_16.205_appointment_competency_rotation_removal.md#ci-46-shared-seat-rules); §8 से शासित हर प्रक्रिया-अभिलेख; [`materially_binding_act_record.schema.json`](../../implementation/schemas/materially_binding_act_record.schema.json) (*मूल मशीन-जाँच योग्य प्रारूप; प्रक्रिया-सहायता, दूसरी परिभाषा नहीं*)।
 - साथ पढ़ें: [§4 गलत-आसन मार्ग-निर्देशन](#4-wrong-seat-routing) और [अध्याय चार §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)।
 

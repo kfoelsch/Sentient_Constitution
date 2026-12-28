@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_04.020_data_governance_and_control.md",
-  "source_file_sha256": "70c18aa50e63054437f728dae5750efd5de374bca52bf9856811f87e960ef957",
+  "source_file_sha256": "304055bc333f4c4eb23a8f8203ca069e9a6bbe89c89d90f66299dd1818a576a7",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 45455f80785fcb0ece1321370ce06fdb12241898 (move 1998) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -134,7 +134,7 @@
     "2": {
       "source_title": "2. Why Data Governance Is Shared",
       "source_anchor": "2-why-data-governance-is-shared",
-      "source_section_sha256": "3582bd762bcbab4830435a01cb4176e6c7dbc3e9de5bfab5b4c559999f77cff8",
+      "source_section_sha256": "5f422e42a3ca69018c1dfb15b9b5edb89c1291c6cd0de79e7101dbcace84d15f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

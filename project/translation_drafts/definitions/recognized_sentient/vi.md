@@ -5,14 +5,14 @@ Bản dịch nháp chưa được rà soát. Nguồn tiếng Anh `definitions/li
 <details><summary><strong>Truy xuất</strong></summary>
 
 - Mức sàn quyền: [Article XXV-E](../core_04.040_rights_part_e.md#article-xxv-e-recognized-sentients-and-non-territorial-participation) (*Chủ thể có tri giác được công nhận và sự tham gia phi lãnh thổ*).
-- Thành phần cụm: nhóm chủ đề di chuyển, nơi trú ẩn và chống tình trạng không quốc tịch (xem [công nhận so với tiếp nhận](../../../../definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)).
-- Đọc cùng [Chống tình trạng không quốc tịch](../../../../definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness), [Không loại trừ chủ thể có tri giác](../../../../definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion), và [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Địa vị và tư cách tham gia*).
+- Thành phần cụm: nhóm chủ đề di chuyển, nơi trú ẩn và chống tình trạng không quốc tịch (xem [công nhận so với tiếp nhận](../../../../z_subcore_definitions/living_conditions_and_belonging.md#movement-refuge-recognition-vs-hosting)).
+- Đọc cùng [Chống tình trạng không quốc tịch](../../../../z_subcore_definitions/living_conditions_and_belonging.md#defp-s52-non-statelessness), [Không loại trừ chủ thể có tri giác](../../../../z_subcore_definitions/sentience_and_personhood.md#defp14-sentience-non-exclusion), và [Article XXVIII](../../../../core_04.050_rights_part_f.md#article-xxviii-standing-and-participation-status) (*Địa vị và tư cách tham gia*).
 </details>
 
 *Nói đơn giản, đây là chủ thể có tri giác được cộng đồng tiếp nhận theo lãnh thổ, ảo hoặc liên bang công nhận có các quyền hiến định cơ bản, tư cách khởi kiện và quyền được khắc phục, đồng thời có thể tham gia và đóng góp bất kể nơi cư trú thực tế.*
 
 - **Ý nghĩa**
-  - **Phạm vi:** Bao gồm mọi chủ thể có tri giác được chế độ tiếp nhận công nhận có sự bảo vệ Rights Floor cơ bản, việc xét định tư cách theo Article XXVIII, các con đường [khắc phục và sửa chữa](../../../../definitions/accountability_and_redress.md#defa-s117-redress-and-remediation), cùng con đường tham gia và đóng góp không phụ thuộc địa lý theo Article XXV-E.
+  - **Phạm vi:** Bao gồm mọi chủ thể có tri giác được chế độ tiếp nhận công nhận có sự bảo vệ Rights Floor cơ bản, việc xét định tư cách theo Article XXVIII, các con đường [khắc phục và sửa chữa](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s117-redress-and-remediation), cùng con đường tham gia và đóng góp không phụ thuộc địa lý theo Article XXV-E.
   - **Quy tắc:** Việc công nhận của chế độ tiếp nhận bao hàm Rights Floor, việc xét định tư cách và quyền khắc phục được mô tả tại đây.
   - **Không phải biện hộ:** Địa lý hoặc nền tảng tồn tại tự nó không thể là lý do từ chối công nhận hay tham gia.
   - **Phụ thuộc vào:** Không loại trừ chủ thể có tri giác và chống tình trạng không quốc tịch. Việc công nhận áp dụng xuyên nền tảng, không đòi hỏi lãnh thổ thực, nơi tiếp nhận vật lý hay quốc tịch lãnh thổ địa phương.

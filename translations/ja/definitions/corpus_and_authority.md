@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - ダウンストリーム: 原則: [前文 §3.3 ガバナンス層の規律](../core_00_preamble.md#33-governance-layers); [第 1 章 §7 自由](../core_01_a_values_principles.md#7-freedom-bounded-agency) (1.000 §7)。
 - 所管の床：[第十二章：憲法契約、正当性、授権、責務ある管理](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)；[Article X-C：統治への参加と投票の権利](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)。
 - クラスター構成要素：[*憲法契約層と基礎的憲法選択*](corpus_and_authority.md#憲法契約層)
-- あわせて読む：[基礎的憲法選択](corpus_and_authority.md#基礎的憲法選択)、[拘束力ある影響を受ける側の選択](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[影響を受ける側の地位と重み](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)、[統治](../../../core_05.035_band_accountability.md#governance)。
+- あわせて読む：[基礎的憲法選択](corpus_and_authority.md#基礎的憲法選択)、[拘束力ある影響を受ける側の選択](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[影響を受ける側の地位と重み](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)、[統治](../../../core_05.035_band_accountability.md#governance)。
 - 層：**憲法契約層（CCL）** — 誰が統治してよいか、どの正当性の仕組みによって、どの耐久する条件のもとで。**影響を受ける側のシステム参加（SSP）** とは区別される。
 
 </details>
@@ -39,7 +39,7 @@
     - 運用上の参加；
     - システムの利用、標章、または市場の存在そのもの；
     - 構造と過程がすでに授権された後の通常の領域統治；および
-    - 基礎または再授権の投票を決めるために用いられる通常の [影響を受ける側の重み](../../../definitions/collective_choice_and_association.md#stakeholder-weight) — より影響を受ける者により多くの声を与えること（[前文 §3.3 統治層の規律](../core_00_preamble.md#33-統治の層)）。
+    - 基礎または再授権の投票を決めるために用いられる通常の [影響を受ける側の重み](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) — より影響を受ける者により多くの声を与えること（[前文 §3.3 統治層の規律](../core_00_preamble.md#33-統治の層)）。
   - **運用の本拠：** [第十二章](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) が、この層の授権、正当性、責務ある管理の拘束力ある規則を述べる。
   - **権利の床：** [Article X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*統治への参加と投票の権利*）が、これらの第十二章の規則が狭めてはならない平等参加の権原を述べる。
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **第一次の失敗：**
     - 影響を受ける側の協議、運用上の参加、システムの利用、標章、市場の存在、または影響で重みづけされた影響を受ける側の過程を、文書化された憲法上の授権の代替として扱うこと；
     - [基礎的憲法選択](corpus_and_authority.md#基礎的憲法選択) が政治的平等の床を求めるところで、影響で重みづけされた影響を受ける側の投票を用いて統治権限を構成しまたは耐久して再構成すること；または
-    - 憲法上の授権を、すでに授権されたシステムまたは有界な決定領域の内部の影響を受ける側の参加、代表、[争訟可能性](../../../definitions/accountability_and_redress.md#contestability)、または [適正手続](../../../definitions/accountability_and_redress.md#due-process-constitutional) の義務を消すものとして扱うこと（[前文 §3.3](../core_00_preamble.md#33-統治の層)）。
+    - 憲法上の授権を、すでに授権されたシステムまたは有界な決定領域の内部の影響を受ける側の参加、代表、[争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、または [適正手続](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) の義務を消すものとして扱うこと（[前文 §3.3](../core_00_preamble.md#33-統治の層)）。
 
 ---
 
@@ -86,7 +86,7 @@
 - 下流: 原則: [第 1 章 §7 自由](../core_01_a_values_principles.md#7-freedom-bounded-agency) (1.000 §7); [13.憲法上の衝突解決プロセス](../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process)。
 - 権利層ポインター: [記事 X-B](../core_06_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*ガバナンスへの参加と投票資格*)。
 - クラスター構成要素：[*憲法契約層と基礎的憲法選択*](corpus_and_authority.md#憲法契約層)
-- あわせて読む：[憲法契約層](corpus_and_authority.md#憲法契約層)、[影響を受ける側の代表と重みの限度（拘束力ある影響を受ける側の選択）](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)、[拘束力ある影響を受ける側の選択](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[手続的公正](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional)。
+- あわせて読む：[憲法契約層](corpus_and_authority.md#憲法契約層)、[影響を受ける側の代表と重みの限度（拘束力ある影響を受ける側の選択）](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)、[拘束力ある影響を受ける側の選択](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[手続的公正](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional)。
 - 層：**憲法契約層（CCL）**。すでに授権されたシステムの内部の **影響を受ける側のシステム参加（SSP）** とは区別される。
 
 </details>
@@ -106,7 +106,7 @@
     - 権利層の指針：[Article X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*統治への参加と投票の権利*）。
     - [感知性の非排除](../../../core_05.055_band_participation.md#sentience-non-exclusion) のもとで適用される。
   - **範囲外：**
-    - 領域がすでに授権された統治の構造と過程を持った後の、影響で重みづけされた通常の影響を受ける側の決定 — 影響を受ける感知者は、[影響を受ける側](../../../definitions/collective_choice_and_association.md#stakeholder) の識別と [影響を受ける側の重み](../../../definitions/collective_choice_and_association.md#stakeholder-weight) を通じて、どれだけ影響を受けるかに応じて尺度を合わせた声を得る（**Article XII**（《影響を受ける側のシステム参加、代表、適正手続》）の制約を含む）。平等重みの基礎的計数規則を通じてではない；および
+    - 領域がすでに授権された統治の構造と過程を持った後の、影響で重みづけされた通常の影響を受ける側の決定 — 影響を受ける感知者は、[影響を受ける側](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) の識別と [影響を受ける側の重み](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) を通じて、どれだけ影響を受けるかに応じて尺度を合わせた声を得る（**Article XII**（《影響を受ける側のシステム参加、代表、適正手続》）の制約を含む）。平等重みの基礎的計数規則を通じてではない；および
     - その権限を授権も耐久して再構成もしない、日常の運用または政策の選択。
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -119,7 +119,7 @@
     - 基礎的な問いは、[影響を受ける側の代表と重みの限度（拘束力ある影響を受ける側の選択）](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice) のもとでの高影響の重みづけ選択として再経路づけしてはならない。
     - [感知性の非排除](../../../core_05.055_band_participation.md#sentience-non-exclusion) を適用せよ。
     - 基体クラス（生物種、合成、またはデジタル）、暦年齢、または系譜（祖先、種、または派生）によって、基礎的声を多くも少なくも与えるな。
-    - 参加に対して呼び出された失格には [手続的公正](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) を適用せよ。
+    - 参加に対して呼び出された失格には [手続的公正](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) を適用せよ。
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **何が成り立たなければならないか**
@@ -144,7 +144,7 @@
 - 憲法上の枠：**統合**帯；目的 **繁栄**（第一次）；[実質的利害](../core_00_preamble.md#material-stake) に応じて [実質性の判定](materiality_and_scrutiny.md#実質性の判定) を通じて尺度が変わる。
 - 脚横断の注：**監督**、**説明責任**、**参加** — 権限スタックは四元のすべての脚を横断する。
 - 第一章の基礎：第一章 §8.1、§4、第一章 §6.2、§12.2、§10（[第五章の羅針](../core_05__definitions_home.md#第五章の羅針と定義地図) の地図を見よ）。
-- あわせて読む：実質的に関わるところでは [監査可能性](transparency_and_audit.md#監査可能性)、[争訟可能性](../../../definitions/accountability_and_redress.md#contestability)、[真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、[実質性の判定](materiality_and_scrutiny.md#実質性の判定)、および第十三章と第十五章の仕組みを適用せよ。
+- あわせて読む：実質的に関わるところでは [監査可能性](transparency_and_audit.md#監査可能性)、[争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、[実質性の判定](materiality_and_scrutiny.md#実質性の判定)、および第十三章と第十五章の仕組みを適用せよ。
 
 </details>
 
@@ -167,7 +167,7 @@
 - **どの本文が公式の憲法として数えるか** — 採択され版づけされたコーパスであり、草稿、注、非公式の写しではない；
 - **そのコーパスの内側で権限がどう順位づけられるか** — 主題が重なるときにどの章と層が制御するか。[権限スタックと内部階層](corpus_and_authority.md#authority-stack) のもとでの所管の不移転と至上の効果を含む；
 - **有効な採択の後にどの源が勝つか** — 拘束力ある義務は、実際に採択された範囲で優越する；および
-- **主張された義務が実務で検証され求められうるか** — [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) を通じてであり、紙の上で主張されるだけではない。
+- **主張された義務が実務で検証され求められうるか** — [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) を通じてであり、紙の上で主張されるだけではない。
 
 これらの問いのいずれかが争点であるときは、群の成員をともに読め。一つをそれ自体で足りるとして扱うな。
 
@@ -176,7 +176,7 @@
 - [コーパス](corpus_and_authority.md#コーパス)；および
 - [権限スタックと内部階層](corpus_and_authority.md#authority-stack)。
 
-[憲法上の制約](corpus_and_authority.md#憲法上の制約) は、群とあわせて読む支援定義として本節に住む；独立に求められない限り、共同呼び出しの追加成員ではない。どの章がどの実質領域を所管するかの積極的所管登録は [前文 — 積極的所管登録](../core_00_preamble.md#4-原則定義権利)（第 4–7 節）に住む。所管の不移転と至上の効果は [権限スタックと内部階層](corpus_and_authority.md#authority-stack) のもとで述べられる。拘束力ある主張の実務の執行可能性は [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) のもとで経路づけられる。統治層の反置換（憲法契約対影響を受ける側のシステム参加）は [前文 §3.3](../core_00_preamble.md#33-統治の層) と [憲法契約層](corpus_and_authority.md#憲法契約層) のもとにある。
+[憲法上の制約](corpus_and_authority.md#憲法上の制約) は、群とあわせて読む支援定義として本節に住む；独立に求められない限り、共同呼び出しの追加成員ではない。どの章がどの実質領域を所管するかの積極的所管登録は [前文 — 積極的所管登録](../core_00_preamble.md#4-原則定義権利)（第 4–7 節）に住む。所管の不移転と至上の効果は [権限スタックと内部階層](corpus_and_authority.md#authority-stack) のもとで述べられる。拘束力ある主張の実務の執行可能性は [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) のもとで経路づけられる。統治層の反置換（憲法契約対影響を受ける側のシステム参加）は [前文 §3.3](../core_00_preamble.md#33-統治の層) と [憲法契約層](corpus_and_authority.md#憲法契約層) のもとにある。
 
 **迂回防止。** 入場範囲にある事案は、次の別個の問いに分節化されてはならない：
 
@@ -210,7 +210,7 @@
 - 下流：原則：[2. 憲法解釈](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation)；[15. 統合適用](../core_01_c_stewardship_capacity_principles.md#20-integrated-application)（第一章とあわせて読む権限スタック対内部階層）。
 - 下流：[第一章 — §8 憲法解釈](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation)（統合的読解と最後の手段の階層）；[第一章 §8.4 憲法上の意味衝突の解決](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution)（*編入層を含む単一の衝突手続*）；[第十四章 — 採択者のための内部階層](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters)；[第十六章](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge)（*編入の橋 — 保管、版、採択；第二のスタックの本拠でも衝突順でもない*）。
 - 下流：[第六章 — 層の範囲](../../../core_06.000_rights_part_a.md#12-layer-scope)；[第十三章 §4 層の範囲](../core_13_non_regression.md#4-layer-scope) および [第十五章 §12 層の範囲](../../../core_19.000_amendment_ratification.md#12-layer-scope)（*局所に適用される所管の不移転*）；番号付き `core_*` 文書を横断する章冒頭の所管主張。
-- あわせて読む：[コーパス](corpus_and_authority.md#コーパス)；[前文 — 積極的所管登録](../core_00_preamble.md#4-原則定義権利)（*領域→所管者の積極地図*、第 4–7 節）；[監査可能性](transparency_and_audit.md#監査可能性) および [争訟可能性](../../../definitions/accountability_and_redress.md#contestability)（*拘束力ある主張の実務の執行可能性*）；[前文 §3.3](../core_00_preamble.md#33-統治の層) および [憲法契約層](corpus_and_authority.md#憲法契約層)（*統治層の反置換*）；[憲法上の制約](corpus_and_authority.md#憲法上の制約)；**CJS-0.1**（*実施の主題経路づけ*）。
+- あわせて読む：[コーパス](corpus_and_authority.md#コーパス)；[前文 — 積極的所管登録](../core_00_preamble.md#4-原則定義権利)（*領域→所管者の積極地図*、第 4–7 節）；[監査可能性](transparency_and_audit.md#監査可能性) および [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)（*拘束力ある主張の実務の執行可能性*）；[前文 §3.3](../core_00_preamble.md#33-統治の層) および [憲法契約層](corpus_and_authority.md#憲法契約層)（*統治層の反置換*）；[憲法上の制約](corpus_and_authority.md#憲法上の制約)；**CJS-0.1**（*実施の主題経路づけ*）。
 
 </details>
 
@@ -257,7 +257,7 @@
     <a id="supremacy-and-enforceability-c"></a>
     - **至上：** コーパスの拘束力ある義務は、源、採択、統治層の有効な範囲で優越する。この至上の効果は、運用 [コーパス](corpus_and_authority.md#コーパス) と適用される採択または編入の文書とともに本項目を適用した結果である — 他の規範に対する [第十四章](../../../core_18.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) の至上と、[第十四章 §5](../../../core_18.000_expansion_supremacy.md#5-relation-to-applicable-external-law) の適用される外部法の非置換を含む。実施、支援本文、私的な順序づけ、緊急の枠づけ、または運用実務は、有効な範囲でこれらの拘束力ある義務を狭めてはならない。
 
-    拘束力ある主張の実務の執行可能性 — 紙の約束ではなく観察可能で争訟可能な遵守 — は [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) のもとで評価される。統治層の反置換（憲法契約対影響を受ける側のシステム参加）は [前文 §3.3](../core_00_preamble.md#33-統治の層) と [憲法契約層](corpus_and_authority.md#憲法契約層) のもとにある。
+    拘束力ある主張の実務の執行可能性 — 紙の約束ではなく観察可能で争訟可能な遵守 — は [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) のもとで評価される。統治層の反置換（憲法契約対影響を受ける側のシステム参加）は [前文 §3.3](../core_00_preamble.md#33-統治の層) と [憲法契約層](corpus_and_authority.md#憲法契約層) のもとにある。
 
     採択者については、**第十四章**の [採択者のための内部階層](../../../core_18.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) が、拘束力ある憲法と採択された実施本文のあいだの線に、この同じ対の規則を適用する：
     - この憲法とその統合定義は、本文がどう読まれ、何が遵守として数えるかを制御する；および
@@ -276,7 +276,7 @@
     - 争いが用語の意味であるところでは、第五章の典範定義が各層で統治する。
     - CS、CI、CF、CJS を通じて経路づけられる実施の主題については、所管の識別の後に **CJS-0.1**（主題経路づけ）を適用せよ。
     - 拘束力ある義務が採択と統治層の有効な範囲で優越し、実施、支援、私的、または緊急の枠づけがそれらを狭めないことを確認せよ。
-    - これらの主張の実務の執行可能性については [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) を適用せよ；契約対影響を受ける側の経路づけについては [前文 §3.3](../core_00_preamble.md#33-統治の層) を適用せよ。
+    - これらの主張の実務の執行可能性については [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) を適用せよ；契約対影響を受ける側の経路づけについては [前文 §3.3](../core_00_preamble.md#33-統治の層) を適用せよ。
     - 次の解釈を拒め：
       - 源の先行を逆転するもの；
       - 源の地位を不明瞭にするもの；
@@ -325,7 +325,7 @@
 
     1. **交渉不能の原則制約** — 第一章の交渉不能の境界としての [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint) と [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)。
     2. **権利の床の制約** — 第六章の下限と、実施、過程、統治、緊急、移行、または私的な順序づけの枠づけが保護された権利を狭めることを防ぐ非収縮規則。
-    3. **制限の制約** — [必要性](../../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../../definitions/harm_and_proportionality.md#proportionality)、実効上最も制限の少ない選択、時間での有界、審査可能性、および権利に影響する制限を統治する負担最小化の規律。
+    3. **制限の制約** — [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)、実効上最も制限の少ない選択、時間での有界、審査可能性、および権利に影響する制限を統治する負担最小化の規律。
     4. **認識と開示の制約** — [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、[認識的誠実性](truth_and_publication.md#認識的誠実性)、開示の限度、公表の限度、保護されたデータと内部状態の限度、および安全に敏感な開示の均衡。
     5. **評価の制約** — [評価完全性の制約](transparency_and_audit.md#評価完全性の制約)、[実質性の誠実性制約](materiality_and_scrutiny.md#実質性の誠実性制約)、時間的一貫性、代替指標の乖離による無効化、および第四章の負担、追跡可能性、検証の要件。
     6. **運用と実施の制約** — 能力、実行可能性、安全、機密、期限、技術、または資源の限度。採択と源の層の有効な範囲でのみ認められ、より高い型を狭めないところでのみ。
@@ -338,7 +338,7 @@
       - 保管；および
       - 源の地位の規律。
     - 分類された義務は、[前文 — 積極的所管登録](../core_00_preamble.md#4-原則定義権利) のもとでの典範の所管の本拠によって所管されたままである。
-    - 拘束力ある制約の主張の実務の執行可能性は [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) のもとで経路づけられる。
+    - 拘束力ある制約の主張の実務の執行可能性は [監査可能性](transparency_and_audit.md#監査可能性) と [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) のもとで経路づけられる。
   - **範囲外：** 憲法上の主張、システムの行為、または統治の行為の効力を決めない任意の案内、志向規範、または政策の好み。
 <a id="constitutional-constraint-a"></a>
 - **測定と評価の仕方**

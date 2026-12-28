@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.030_public_stewardship_office.md",
+  "source_file": "z_subcore_offices/subcore_07.030_public_stewardship_office.md",
   "source_file_sha256": "63172486463667cdec38b720519fa88c0007efbd1b20e186673cb736c765291e",
   "comparison_source": {
     "note": "The comparison baseline is custodian-signed revision 34242ccf74 (move 2026). Move 2745 reorganized sections into subsections and added lead-in prose. Unchanged sections and layout-only remaps are drafted. The current whole file has not been re-signed. Move 2754 added the needed-work bullet in §9.2.3. Move 2761 added §6.3.4. Both are drafted from the current source. Move 2770 revised the cycle-gauge wording in §6.3.4; the draft reflects that revision."
@@ -237,7 +237,7 @@
     "5": {
       "source_title": "5. Long-Term Risk Register",
       "source_anchor": "5-long-term-risk-register",
-      "source_section_sha256": "d3bf677c9eb64890298ecaf21310086074337d7037b671f265d86daf3c13a45e",
+      "source_section_sha256": "67945cf41591b6ef852ca3e88a7b3efa03bd834b18a1694fce1780cfc42f6b96",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -443,7 +443,7 @@
     "7.4": {
       "source_title": "7.4 Review and Limits",
       "source_anchor": "74-review-and-limits",
-      "source_section_sha256": "437346f32abd957f0df51b271ea80d03997bf219297580c8b2a5897856a8fda3",
+      "source_section_sha256": "85eb32af170c07a1b4402833b531780a0b13c78d12d998f7c55b833207301234",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -546,7 +546,7 @@
     "7.6": {
       "source_title": "7.6 Carried in the System Charter or Institutional Charter",
       "source_anchor": "76-carried-in-the-system-charter-or-institutional-charter",
-      "source_section_sha256": "e93bfb2e67abd8fd0295e49e725c562c3c635827229ecc761aefd5465a7b8a3f",
+      "source_section_sha256": "ced4d71a669ed16d0ac1613f39f647e7a54ea6ba5b9a2a7bf7b8097a342cf9db",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2194,7 +2194,7 @@
     "9.2.3": {
       "source_title": "9.2.3 Rules",
       "source_anchor": "923-rules",
-      "source_section_sha256": "5bbf2573bfa7550f900f7d251e2faa44eef11b51e146b4a1510680a2d7ffc671",
+      "source_section_sha256": "b2f0a30cd9648d0f5cd9c9e25bdf3950da7cd7fd076a8232bd0c3ddf00147c6a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2812,7 +2812,7 @@
     "4.3.1": {
       "source_title": "4.3.1 Population and the Economy",
       "source_anchor": "431-population-and-the-economy",
-      "source_section_sha256": "eccf4b9f5f462f6abcf4088ce4bab2ed77e979af09cf0cffc1eae3a42bf1f71b",
+      "source_section_sha256": "79d3618db8daea83871c23b77d2a93da894809f4f5efb8241721a4ae2f8b2f9e",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4151,7 +4151,7 @@
     "6.2": {
       "source_title": "6.2 Strategic-Development List",
       "source_anchor": "62-strategic-development-list",
-      "source_section_sha256": "804fe0310932d77dd3a3de2559a92aeb6d3d8d5e9449e3ef12b7741aa6cefffb",
+      "source_section_sha256": "b97708758dcbe8ed3367f1279a01cc6f741f3470403d22f8832e3ddac57ec955",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4254,7 +4254,7 @@
     "7.5": {
       "source_title": "7.5 Failure to Submit",
       "source_anchor": "75-failure-to-submit",
-      "source_section_sha256": "6cc7152fcd2647ef0eb56b6d90f7f16f077959123e9410d63a90a0afa3260734",
+      "source_section_sha256": "b9b00da26974798a0bcdddcc1c4628151384342fdf6e963303fde9de7f40ccc9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4357,7 +4357,7 @@
     "8": {
       "source_title": "8. Alignment Rating and Forum Contest",
       "source_anchor": "8-alignment-rating-and-forum-contest",
-      "source_section_sha256": "5a495612bf398c5512c39d3b41e337cce320949f5abaaf6669f100852b7a7298",
+      "source_section_sha256": "ac0f71a9913613dff015dae86b6b70b672b2a6aeedcd7c37372815d0f64990fc",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4460,7 +4460,7 @@
     "8.1": {
       "source_title": "8.1 The Rating",
       "source_anchor": "81-the-rating",
-      "source_section_sha256": "ea5e4cb2b9f9f4012ed87beb9490721c392fa100cf0ec676bd46ad43c389e8ed",
+      "source_section_sha256": "24d05c9f04b1ceb74d6b1fa3912ab3058160a6c483906d7ed448cd5308ef7852",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4563,7 +4563,7 @@
     "8.3": {
       "source_title": "8.3 Contesting the Rating",
       "source_anchor": "83-contesting-the-rating",
-      "source_section_sha256": "29c369ba4171e7990b8672f6fc9e811913d1f2e560f426087e56578f2ce95b5f",
+      "source_section_sha256": "a305f6f61007a04630084fd5d51924caf54bd668ee29814aa0ce03becf892e4b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4666,7 +4666,7 @@
     "8.4": {
       "source_title": "8.4 Forum Contest Below 3",
       "source_anchor": "84-forum-contest-below-3",
-      "source_section_sha256": "bbc6f6ec45b0525934b9abc0ebcf66760609198643925bea0efe515065f41b6e",
+      "source_section_sha256": "acabd9d0642447be6a92246a415791450a89fa5890e8a996f9ae861f4a44e1ce",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4769,7 +4769,7 @@
     "11": {
       "source_title": "11. Long-Horizon Review of Proposals",
       "source_anchor": "11-long-horizon-review-of-proposals",
-      "source_section_sha256": "34dbb22d380c36e7d3ff6083facb9855259a3be0ea3ba49c5b22177b756743ad",
+      "source_section_sha256": "7dd26955b7a80c66b026b173a35c4ead2ba032227452f08744aea3b4638710c3",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4872,7 +4872,7 @@
     "12": {
       "source_title": "12. Speaking for Future Generations",
       "source_anchor": "12-speaking-for-future-generations",
-      "source_section_sha256": "066405a78b3254ab4b6fb246bde3a8dc9e41ebfec7031af769179bf677b74510",
+      "source_section_sha256": "eac34ef015bbf30f2f926a9dfdfdfd3bccf8fe7d4f2a56b38ad73966cdc83482",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4975,7 +4975,7 @@
     "15": {
       "source_title": "15. Proportional Scaling",
       "source_anchor": "15-proportional-scaling",
-      "source_section_sha256": "a17cf1e9cd2216ca5c5734440c5ada93be2aeca11721b33557e98740d4d45506",
+      "source_section_sha256": "3dcda0fefd9ba91ead5cf526b578368c7fc6f5fda0b370a9829db8f90f1b6630",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5181,7 +5181,7 @@
     "3": {
       "source_title": "3. Independence and Placement",
       "source_anchor": "3-independence-and-placement",
-      "source_section_sha256": "f45999bc24a6642979eb25691700ff09fb6c36d42259b83d5d2195fe87cf48f3",
+      "source_section_sha256": "ae72d702785516b41fa8dc097ca189d6b9d5e7a8ea483ec6ba75bd983394d54e",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5284,7 +5284,7 @@
     "4": {
       "source_title": "4. Long-Term Outlook",
       "source_anchor": "4-long-term-outlook",
-      "source_section_sha256": "d5fcfc7a59f613cc9c3351bb6d01941c1ff9fddd98ac1a98e6b777093a4b4f46",
+      "source_section_sha256": "a40f2a7ba2447b751bfe5efb691ea97995f2cd0eb8695403e24d290bcfd810d8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5387,7 +5387,7 @@
     "6": {
       "source_title": "6. Stewardship Guidance and the Governing Authority's Response",
       "source_anchor": "6-stewardship-guidance-and-the-governing-authoritys-response",
-      "source_section_sha256": "46c6f0b73e1099d831606c266a7aa9cf2a6f70290825a11c53a96ce44e21c571",
+      "source_section_sha256": "b62dce719667fb8347612c14fb2f65439de64e0d0155387acd1f65f7a067e381",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5490,7 +5490,7 @@
     "6.4": {
       "source_title": "6.4 Response and Follow-Up",
       "source_anchor": "64-response-and-follow-up",
-      "source_section_sha256": "b4de1e9f003d143b4c73fe84af0d29c37ef8a120fe27fca6c2d95f3d1d8569bb",
+      "source_section_sha256": "2353539797eec30495b11f8433f11e113ca4665b54b3f5ba3a7e6e6b2e0ca57e",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5593,7 +5593,7 @@
     "7": {
       "source_title": "7. Stewardship Plans and Progress Reports",
       "source_anchor": "7-stewardship-plans-and-progress-reports",
-      "source_section_sha256": "7f0eb7f64362eb305347e411ecd6b95ad688de955b7c323c141e83e7488c0d33",
+      "source_section_sha256": "3740c33fc21d78dbdb737da9f242c87e2ab6654b179d72f0cfa8e4b38e158ea9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5696,7 +5696,7 @@
     "7.1": {
       "source_title": "7.1 Who Must Plan",
       "source_anchor": "71-who-must-plan",
-      "source_section_sha256": "f7723dc80bb07132acdc550f8461d44c294e768b135b08abf8adc9e711045861",
+      "source_section_sha256": "065e911405dda5a7d257387430cbf18a05ea6ef843289e299705b708e71623e5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5799,7 +5799,7 @@
     "7.2": {
       "source_title": "7.2 What a Stewardship Plan Contains",
       "source_anchor": "72-what-a-stewardship-plan-contains",
-      "source_section_sha256": "294d5d66b10b528ab4830d4f53f8a21036c18def48ecc066e957430e2705579f",
+      "source_section_sha256": "7cee05cfd3e13e9fb007ffd523486ba6f75085ff491be77c6b2bbac652eedba0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5902,7 +5902,7 @@
     "9": {
       "source_title": "9. Stewardship Fund: Improvement Incentives, Public Education, and Basic Research",
       "source_anchor": "9-stewardship-fund-improvement-incentives-public-education-and-basic-research",
-      "source_section_sha256": "b2e260b217e7211d40c1e12b69c7c3622ea97251beb94d6eaac6d17c791f3ac4",
+      "source_section_sha256": "071dc3423a5ca1db678d5e4c8ea5eb4e583684134a17ddf158cafc0a9f8c41bb",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -6005,7 +6005,7 @@
     "10": {
       "source_title": "10. Basic Research",
       "source_anchor": "10-basic-research",
-      "source_section_sha256": "c308ef1f00989d5305e265aa300c75008146eb73d6a01520cb893951e74b03bc",
+      "source_section_sha256": "725e786eec93eb2d0be3280dfcf22f97329fe0f871c0a8b06ea9b643f8cb42c0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

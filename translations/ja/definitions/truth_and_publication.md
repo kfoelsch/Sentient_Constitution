@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - 下流： Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - Cross-leg note: integrative with **Accountability** where contest and correction are implicated.
 - 第一章 basis: 第一章 §8.2, §3.3, §4, §12.1, §12.2 (see [羅針](../core_05__definitions_home.md#第五章の羅針と定義地図) map).
-- あわせて読む： Apply [善意](../../../definitions/truth_and_publication.md#good-faith), [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [依存](../../../core_05.040_band_continuity.md#dependency), [透明性](transparency_and_audit.md#透明性), [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), [争訟可能性](../../../definitions/accountability_and_redress.md#contestability), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [リスク](../../../core_05.040_band_continuity.md#risk), and 第二から第四章 mechanics where 実質的に関わる.
+- あわせて読む： Apply [善意](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [依存](../../../core_05.040_band_continuity.md#dependency), [透明性](transparency_and_audit.md#透明性), [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint), [リスク](../../../core_05.040_band_continuity.md#risk), and 第二から第四章 mechanics where 実質的に関わる.
 
 </details>
 
@@ -76,7 +76,7 @@ This nested sub-block is the joint home for publication-conduct floors and inter
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- あわせて読む： Apply [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [評価完全性の制約](transparency_and_audit.md#評価完全性の制約), [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件), [監査可能性](transparency_and_audit.md#監査可能性), [比例性](../../../definitions/harm_and_proportionality.md#proportionality), [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries), and 第二から第四章 mechanics where 実質的に関わる.
+- あわせて読む： Apply [実質性の判定](materiality_and_scrutiny.md#実質性の判定), [評価完全性の制約](transparency_and_audit.md#評価完全性の制約), [敵対的、拡大、搾取された条件](materiality_and_scrutiny.md#敵対的拡大搾取された条件), [監査可能性](transparency_and_audit.md#監査可能性), [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [システムの境界](../../../core_05.040_band_continuity.md#system-boundaries), and 第二から第四章 mechanics where 実質的に関わる.
 
 </details>
 
@@ -138,9 +138,9 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - prestige;
     - scale; or
     - complexity.
-  - **第二次の測定：** [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), [透明性](transparency_and_audit.md#透明性), and [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **第二次の測定：** [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), [透明性](transparency_and_audit.md#透明性), and [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **第二次の評価：** 第一次の測定を点検するとき、 also check [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), and [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [予見可能性の勤勉](truth_and_publication.md#予見可能性の勤勉).
+    **第二次の評価：** 第一次の測定を点検するとき、 also check [監査可能性](transparency_and_audit.md#監査可能性), [検証可能性](transparency_and_audit.md#検証可能性), and [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [予見可能性の勤勉](truth_and_publication.md#予見可能性の勤勉).
   - **第三次の測定：** [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **第三次の評価：** Where operators lean on authority, model opacity, or unverifiable assertion, apply [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 
 - **それが何か**
   - **範囲内：** A standard of reasonable analysis sized to impact, covering:
-    - analysis depth that scales with [実質的影響](materiality_and_scrutiny.md#実質的影響), [リスク](../../../core_05.040_band_continuity.md#risk), and [依存](../../../core_05.040_band_continuity.md#dependency) under [比例性](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [実質的影響](materiality_and_scrutiny.md#実質的影響), [リスク](../../../core_05.040_band_continuity.md#risk), and [依存](../../../core_05.040_band_continuity.md#dependency) under [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - required evaluation boundaries, including:
       - interactions;
       - dependency;
@@ -233,7 +233,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *平たい言葉で言えば： even true publication can be constrained when it foreseeably enables targeted harm, coercion, large-scale harmful coordination, or cascading failure.*
 
 - **それが何か**
-  - **範囲内：** Publication that goes out through channels that can broadly affect the shared information environment ([情報圏](../../../definitions/privacy_and_information.md#info-sphere)), cause [危害](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **範囲内：** Publication that goes out through channels that can broadly affect the shared information environment ([情報圏](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [危害](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **範囲外：** Ordinary true reporting without a foreseeable systemic-harm or harmful-coordination pathway, or ordinary truthfulness disputes under the recklessness floor.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **測定と評価の仕方**
@@ -243,12 +243,12 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - 調整；
     - [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint);
     - exploitation of vulnerabilities; and
-    - [情報圏](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [情報圏](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **成り立たねばならないこと**
   - Even factually accurate publication is constrained where its primary or [合理的に予見可能な](truth_and_publication.md#合理的に予見可能な) effect is to enable:
     - targeted [危害](../../../core_05.035_band_accountability.md#harm);
-    - [強制と操作](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [強制と操作](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - large-scale harmful 調整；
     - [連鎖的失敗](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [認識的誠実性](truth_and_publication.md#認識的誠実性).
@@ -266,7 +266,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *平たい言葉で言えば： do not publish restricted data or expose another sentient's protected inner cognitive or emotional states.*
 
 - **それが何か**
-  - **範囲内：** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [情報圏](../../../definitions/privacy_and_information.md#info-sphere).
+  - **範囲内：** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [情報圏](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **範囲外：** Ordinary public facts, lawfully released information, or publication limited for systemic-harm reasons rather than for protected data or internal-state exposure.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **測定と評価の仕方**
@@ -288,7 +288,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *平たい言葉で言えば： if you publish something as fact, do not knowingly lie — and do not recklessly ignore accuracy, uncertainty, context, or material interpretive limits.*
 
 - **それが何か**
-  - **範囲内：** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [情報圏](../../../definitions/privacy_and_information.md#info-sphere).
+  - **範囲内：** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [情報圏](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **範囲外：**
     - opinion, commentary, or satire that is not presented as a factual assertion; and
     - good-faith error that is neither knowing falsity nor reckless disregard for accuracy, uncertainty, context, or material interpretive limits.
@@ -301,10 +301,10 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - uncertainty;
     - context; or
     - material interpretive limits,
-    from good-faith observation and bounded interpretation, under [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約) and [善意](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約) and [善意](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **成り立たねばならないこと**
-  - Good-faith publication of observations, evidence, and bounded interpretations is governed by 第十一章 **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), [善意](../../../definitions/truth_and_publication.md#good-faith), and [認識的誠実性](truth_and_publication.md#認識的誠実性).
+  - Good-faith publication of observations, evidence, and bounded interpretations is governed by 第十一章 **Articles IX**, **XIII**, and **XIV** as applicable and must satisfy this cluster jointly under [真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約), [善意](../../../z_subcore_definitions/truth_and_publication.md#good-faith), and [認識的誠実性](truth_and_publication.md#認識的誠実性).
   - **第一次の失敗：** knowingly false publication, or publication made with reckless disregard for:
     - accuracy;
     - uncertainty;
@@ -415,5 +415,5 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - selective disclosure; or
     - structurally misleading presentation —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, and uncertain.
-  - **第二次の失敗：** jargon, stacked complexity, or procedural opacity used to defeat [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) or [監査可能性](transparency_and_audit.md#監査可能性) where materially relevant.
+  - **第二次の失敗：** jargon, stacked complexity, or procedural opacity used to defeat [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [監査可能性](transparency_and_audit.md#監査可能性) where materially relevant.
   - **第三次の失敗：** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where 第一章 forbids that substitution, or refusal of correction after [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) is reasonably observable.

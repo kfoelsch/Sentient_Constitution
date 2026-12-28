@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - 下游：原则：[序言 §3.3 治理层纪律](../core_00_preamble.md#33-治理层)；[第一章 §5 自由](../core_01_a_values_principles.md#7-freedom-bounded-agency)。
 - 主责底线：[第十二章：宪法契约、正当性、授权与尽责管理](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship)；[Article X-C：治理参与与投票权资格](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)。
 - 簇组件：[*宪法契约层与基础宪法选择*](corpus_and_authority.md#宪法契约层)
-- 一并阅读：[基础宪法选择](corpus_and_authority.md#基础宪法选择)、[约束性受影响方选择](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[受影响方地位与权重](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)、[治理](../../../core_05.035_band_accountability.md#governance)。
+- 一并阅读：[基础宪法选择](corpus_and_authority.md#基础宪法选择)、[约束性受影响方选择](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[受影响方地位与权重](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)、[治理](../../../core_05.035_band_accountability.md#governance)。
 - 层：**宪法契约层（CCL）** — 谁可以治理、凭何种正当性机制、在何种持久条款之下。有别于**受影响方的系统参与（SSP）**。
 
 </details>
@@ -39,7 +39,7 @@
     - 操作性参与；
     - 系统使用、品牌或市场存在本身；
     - 结构与过程已经获得授权之后的普通领域治理；以及
-    - 普通[受影响方权重](../../../definitions/collective_choice_and_association.md#stakeholder-weight) — 给受影响更深者更多声音 — 被用来设定创立或再授权投票（[序言 §3.3 治理层纪律](../core_00_preamble.md#33-治理层)）。
+    - 普通[受影响方权重](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) — 给受影响更深者更多声音 — 被用来设定创立或再授权投票（[序言 §3.3 治理层纪律](../core_00_preamble.md#33-治理层)）。
   - **操作性家园：** [第十二章](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) 陈述本层有约束力的授权、正当性与尽责管理规则。
   - **权利底线：** [Article X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*治理参与与投票权资格*）陈述那些第十二章规则不得收窄的平等参与资格。
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **主要失败：**
     - 把受影响方咨询、操作性参与、系统使用、品牌、市场存在或按影响加权的受影响方过程，当作已记载宪法授权的替代；
     - 在[基础宪法选择](corpus_and_authority.md#基础宪法选择)要求政治平等底线之处，用按影响加权的受影响方投票来构成或持久重组治理权威；或
-    - 把宪法授权当作消除已获授权系统或有界决定域内部的受影响方参与、代表、[可质疑性](../../../definitions/accountability_and_redress.md#contestability) 或 [正当程序](../../../definitions/accountability_and_redress.md#due-process-constitutional) 义务（[序言 §3.3](../core_00_preamble.md#33-治理层)）。
+    - 把宪法授权当作消除已获授权系统或有界决定域内部的受影响方参与、代表、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) 或 [正当程序](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) 义务（[序言 §3.3](../core_00_preamble.md#33-治理层)）。
 
 ---
 
@@ -86,7 +86,7 @@
 - 下游：原则：[第一章 §5 自由](../core_01_a_values_principles.md#7-freedom-bounded-agency)；[6. 过程冲突解决](../core_05__definitions_home.md#integrative-band)。
 - 主责底线：[第十二章第一章 §4.1](../../../core_14.000_governance.md#41-entitlement-and-eligibility)（*基础宪法选择的政治平等底线*；*持久政治声音底线*）；[Article X-C：治理参与与投票权资格](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)。
 - 簇组件：[*宪法契约层与基础宪法选择*](corpus_and_authority.md#宪法契约层)
-- 一并阅读：[宪法契约层](corpus_and_authority.md#宪法契约层)、[受影响方代表与权重限度（约束性受影响方选择）](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)、[约束性受影响方选择](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[程序公平](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional)。
+- 一并阅读：[宪法契约层](corpus_and_authority.md#宪法契约层)、[受影响方代表与权重限度（约束性受影响方选择）](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)、[约束性受影响方选择](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster)、[程序公平](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional)。
 - 层：**宪法契约层（CCL）**。有别于已获授权系统内部的**受影响方的系统参与（SSP）**。
 
 </details>
@@ -106,7 +106,7 @@
     - 权利层指针：[Article X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)（*治理参与与投票权资格*）。
     - 在[感知性不排除](../../../core_05.055_band_participation.md#sentience-non-exclusion)下适用。
   - **范围外：**
-    - 某一领域已经拥有获授权治理结构与过程之后的普通按影响加权受影响方决定 — 受影响的感知者通过[受影响方](../../../definitions/collective_choice_and_association.md#stakeholder)识别与[受影响方权重](../../../definitions/collective_choice_and_association.md#stakeholder-weight)（包括 **Article XII**（《受影响方的系统参与、代表与正当程序》）约束）按受影响程度得到缩放的声音，而不是通过等权创立计票规则；以及
+    - 某一领域已经拥有获授权治理结构与过程之后的普通按影响加权受影响方决定 — 受影响的感知者通过[受影响方](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder)识别与[受影响方权重](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight)（包括 **Article XII**（《受影响方的系统参与、代表与正当程序》）约束）按受影响程度得到缩放的声音，而不是通过等权创立计票规则；以及
     - 并不授权或持久重组该权威的例行运营或政策选择。
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -119,7 +119,7 @@
     - 基础问题不得在[受影响方代表与权重限度（约束性受影响方选择）](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice)下被再路由为高影响加权选择。
     - 适用[感知性不排除](../../../core_05.055_band_participation.md#sentience-non-exclusion)。
     - 不得按基质类别（生物、合成或数字种类）、日历年龄或谱系（祖先、物种或派生）给予更多或更少的创立声音。
-    - 对任何被援引来剥夺参与资格的取消资格，适用[程序公平](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional)。
+    - 对任何被援引来剥夺参与资格的取消资格，适用[程序公平](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional)。
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **必须成立什么**
@@ -144,7 +144,7 @@
 - 宪法框架：**整合**带；宗旨 **繁盛**（首要）；按[实质利害](../core_00_preamble.md#material-stake) 经[实质性认定](materiality_and_scrutiny.md#materiality-determination)缩放。
 - 跨腿注记：**监督**、**问责**与**参与** — 权威栈跨越四元各腿。
 - 第一章基础：第一章 §8.1、§4、第一章 §6.2、§12.2、§10（见[第五章指南针](../core_05__definitions_home.md#第五章指南针与定义地图)地图）。
-- 一并阅读：凡被实质牵涉之处，适用[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[真理（宪法约束）](truth_and_publication.md#真相宪法约束)、[实质性认定](materiality_and_scrutiny.md#materiality-determination)，以及第十三章与第十五章机制。
+- 一并阅读：凡被实质牵涉之处，适用[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[真理（宪法约束）](truth_and_publication.md#真相宪法约束)、[实质性认定](materiality_and_scrutiny.md#materiality-determination)，以及第十三章与第十五章机制。
 
 </details>
 
@@ -167,7 +167,7 @@
 - **哪些文本算作官方宪法** — 已采纳、有版本的文本库，不是草稿、笔记或非官方副本；
 - **权威在该文本库内部如何排序** — 主题重叠时哪些章节与层控制，包括[权威栈与内部层级](corpus_and_authority.md#authority-stack) 下的主责不挪位与至上性效果；
 - **有效采纳之后哪一源胜出** — 有约束力的义务在实际被采纳的范围内优先；以及
-- **所主张的义务在实践中能否被核验与执行** — 经由[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../definitions/accountability_and_redress.md#contestability)，不是只在纸上主张。
+- **所主张的义务在实践中能否被核验与执行** — 经由[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)，不是只在纸上主张。
 
 当那些问题中任何一项在场时，把簇成员一并阅读，而不是把其中一项当作单独足够。
 
@@ -176,7 +176,7 @@
 - [文本库](corpus_and_authority.md#文本库)；以及
 - [权威栈与内部层级](corpus_and_authority.md#authority-stack)。
 
-[宪法约束](corpus_and_authority.md#宪法约束) 作为与本簇一并阅读的支持定义住在本节；除非被独立要求，它不是额外的联合调用成员。哪一章主责哪一实质领域的正向主责登记，住在[序言 — 正向主责登记](../core_00_preamble.md#4-原则定义与权利)（第 4–7 节）。主责不挪位与至上性效果陈述于[权威栈与内部层级](corpus_and_authority.md#authority-stack) 之下。有约束力主张的实务可执行性，在[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../definitions/accountability_and_redress.md#contestability) 下路由。治理层反替换（宪法契约对受影响方的系统参与）住在[序言 §3.3](../core_00_preamble.md#33-治理层) 与 [宪法契约层](corpus_and_authority.md#宪法契约层) 之下。
+[宪法约束](corpus_and_authority.md#宪法约束) 作为与本簇一并阅读的支持定义住在本节；除非被独立要求，它不是额外的联合调用成员。哪一章主责哪一实质领域的正向主责登记，住在[序言 — 正向主责登记](../core_00_preamble.md#4-原则定义与权利)（第 4–7 节）。主责不挪位与至上性效果陈述于[权威栈与内部层级](corpus_and_authority.md#authority-stack) 之下。有约束力主张的实务可执行性，在[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) 下路由。治理层反替换（宪法契约对受影响方的系统参与）住在[序言 §3.3](../core_00_preamble.md#33-治理层) 与 [宪法契约层](corpus_and_authority.md#宪法契约层) 之下。
 
 **反绕过。** 接纳范围内的事项不得被分割成单独的：
 
@@ -210,7 +210,7 @@
 - 下游：原则：[8. 宪法解释](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation)；[15. 整合适用](../core_01_c_stewardship_capacity_principles.md#20-integrated-application)（权威栈对内部层级，与第一章一并阅读）。
 - 下游：[第一章 — §8 宪法解释](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation)（整合阅读与兜底层级）；[第一章 §8.4 宪法含义冲突解决](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution)（*单一冲突程序，包括纳入层*）；[第十四章 — 采纳者的内部层级](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters)；[第十六章](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge)（*纳入桥 — 保管、版本、采纳；不是第二个栈或冲突顺序家园*）。
 - 下游：[第六章 — 层范围](../../../core_06.000_rights_part_a.md#12-layer-scope)；[第十三章 §4 层范围](../../../core_15.000_non_regression.md#4-layer-scope) 与 [第十五章 §12 层范围](../../../core_17.000_amendment_ratification.md#12-layer-scope)（*主责不挪位的本地适用*）；贯穿编号 `core_*` 文书的章节开篇主责声明。
-- 一并阅读：[文本库](corpus_and_authority.md#文本库)；[序言 — 正向主责登记](../core_00_preamble.md#4-原则定义与权利)（*正向领域→主责地图*，第 4–7 节）；[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../definitions/accountability_and_redress.md#contestability)（*有约束力主张的实务可执行性*）；[序言 §3.3](../core_00_preamble.md#33-治理层) 与 [宪法契约层](corpus_and_authority.md#宪法契约层)（*治理层反替换*）；[宪法约束](corpus_and_authority.md#宪法约束)；**CJS-0.1**（*实施主题路由器*）。
+- 一并阅读：[文本库](corpus_and_authority.md#文本库)；[序言 — 正向主责登记](../core_00_preamble.md#4-原则定义与权利)（*正向领域→主责地图*，第 4–7 节）；[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)（*有约束力主张的实务可执行性*）；[序言 §3.3](../core_00_preamble.md#33-治理层) 与 [宪法契约层](corpus_and_authority.md#宪法契约层)（*治理层反替换*）；[宪法约束](corpus_and_authority.md#宪法约束)；**CJS-0.1**（*实施主题路由器*）。
 
 </details>
 
@@ -257,7 +257,7 @@
     <a id="supremacy-and-enforceability-c"></a>
     - **至上性：** 文本库有约束力的义务在其有效的源、采纳与治理层范围内优先。该至上性效果，是把本条目与操作性[文本库](corpus_and_authority.md#文本库) 以及可适用的采纳或纳入文书一并适用的结果 — 包括[第十四章](../../../core_16.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) 相对其他规范的至上性，以及[第十四章 §5](../../../core_16.000_expansion_supremacy.md#5-relation-to-applicable-external-law) 对可适用外部法的不取代。实施、支持文本、私人安排、紧急框架或运营实践，不得在其有效范围内收窄那些有约束力的义务。
 
-    有约束力主张的实务可执行性 — 可观察、可质疑的合规，而不是纸面承诺 — 在[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../definitions/accountability_and_redress.md#contestability) 下评估。治理层反替换（宪法契约对受影响方的系统参与）住在[序言 §3.3](../core_00_preamble.md#33-治理层) 与 [宪法契约层](corpus_and_authority.md#宪法契约层) 之下。
+    有约束力主张的实务可执行性 — 可观察、可质疑的合规，而不是纸面承诺 — 在[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) 下评估。治理层反替换（宪法契约对受影响方的系统参与）住在[序言 §3.3](../core_00_preamble.md#33-治理层) 与 [宪法契约层](corpus_and_authority.md#宪法契约层) 之下。
 
     对采纳者，**第十四章**中的[采纳者的内部层级](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) 在有约束力的宪法与已采纳实施文本之间的界线上适用同一成对规则：
     - 本宪法及其整合定义控制文本如何被阅读、什么算合规；以及
@@ -276,7 +276,7 @@
     - 凡争议是用语含义之处，第五章典范定义在每一层统管。
     - 对经 CS、CI、CF 与 CJS 路由的实施主题，在主责识别之后适用 **CJS-0.1**（主题路由器）。
     - 确认有约束力的义务在有效采纳与治理层范围内优先，并且实施、支持、私人或紧急框架并不收窄它们。
-    - 对那些主张的实务可执行性，适用[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../definitions/accountability_and_redress.md#contestability)；对契约对受影响方的路由，适用[序言 §3.3](../core_00_preamble.md#33-治理层)。
+    - 对那些主张的实务可执行性，适用[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)；对契约对受影响方的路由，适用[序言 §3.3](../core_00_preamble.md#33-治理层)。
     - 拒绝下列解释：
       - 颠倒源优先顺序；
       - 遮蔽源地位；
@@ -325,7 +325,7 @@
 
     1. **不可妥协的原则约束** — [安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint) 与 [真理（宪法约束）](truth_and_publication.md#真相宪法约束) 作为第一章不可妥协的边界。
     2. **权利底线约束** — 第六章最低限度与不收缩规则，防止实施、过程、治理、紧急、过渡或私人安排框架收窄受保护权利。
-    3. **限制与限度约束** — [必要性](../../../definitions/harm_and_proportionality.md#necessity)、[相称性](../../../definitions/harm_and_proportionality.md#proportionality)、限制最少且有效的选择、有时限、可审查性，以及统管影响权利之限制的负担最小化纪律。
+    3. **限制与限度约束** — [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[相称性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)、限制最少且有效的选择、有时限、可审查性，以及统管影响权利之限制的负担最小化纪律。
     4. **认识与披露约束** — [真理（宪法约束）](truth_and_publication.md#真相宪法约束)、[认识完整性](truth_and_publication.md#认识完整性)、披露限度、发表限度、受保护数据与内部状态限度，以及安全敏感披露平衡。
     5. **评价约束** — [评价完整性约束](transparency_and_audit.md#评估完整性约束)、[实质性完整性约束](materiality_and_scrutiny.md#实质性完整性约束)、时间一致性、替代指标偏离失效，以及第四章负担、可追溯性与核验要求。
     6. **运营与实施约束** — 能力、可行性、安全、保密、时限、技术或资源限度，仅在其有效采纳与源层范围内被承认，并且仅在它们不收窄更高种类之处。
@@ -338,7 +338,7 @@
       - 保管；以及
       - 源地位纪律。
     - 被分类的义务仍由其典范主责家园在[序言 — 正向主责登记](../core_00_preamble.md#4-原则定义与权利) 下主责。
-    - 有约束力约束主张的实务可执行性，在[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../definitions/accountability_and_redress.md#contestability) 下路由。
+    - 有约束力约束主张的实务可执行性，在[可审计性](transparency_and_audit.md#可审计性) 与 [可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) 下路由。
   - **范围外：** 并不决定一项宪法主张、系统行动或治理行为效力的可选指引、志向性规范或政策偏好。
 <a id="constitutional-constraint-a"></a>
 - **如何测量与评估**

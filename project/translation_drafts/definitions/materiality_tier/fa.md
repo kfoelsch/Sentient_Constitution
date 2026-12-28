@@ -10,9 +10,9 @@
 - مالک مرجع: [فصل شانزدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر*)؛ ارقام در [زیرمجموعهٔ 16-B §3 اهداف مرحله‌ای و حدود نهایی](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) آمده‌اند.
 - مؤلفهٔ خوشه: ندارد.
 - همراه با این موارد خوانده شود:
-  - [اهمیت مادی](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality)،
-  - [هدف پذیرش](../../../../definitions/timing_and_urgency.md#defc-i24-intake-target)، و
-  - [بازهٔ زمانی سطح](../../../../definitions/timing_and_urgency.md#defc-i41-tier-window).
+  - [اهمیت مادی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality)،
+  - [هدف پذیرش](../../../../z_subcore_definitions/timing_and_urgency.md#defc-i24-intake-target)، و
+  - [بازهٔ زمانی سطح](../../../../z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window).
 
 </details>
 
@@ -22,17 +22,17 @@
 
 - **چیستی**
   - **درون دامنه:**
-    - **شامل:** یکی از پنج سطح A، B، C، L یا P که اختلاف مادی یا موضوع گواهی بر اساس [اهمیت مادی](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality) در آن طبقه‌بندی می‌شود و از الفبای طبقه‌بندی سامانه و نهاد پیروی می‌کند. سطح، اهداف مرحله‌ای موضوع و حد نهایی یکپارچهٔ حل‌وفصل را تعیین می‌کند؛ فرض بر این است که سطح موضوع گواهی با طبقهٔ آن مطابقت دارد.
+    - **شامل:** یکی از پنج سطح A، B، C، L یا P که اختلاف مادی یا موضوع گواهی بر اساس [اهمیت مادی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) در آن طبقه‌بندی می‌شود و از الفبای طبقه‌بندی سامانه و نهاد پیروی می‌کند. سطح، اهداف مرحله‌ای موضوع و حد نهایی یکپارچهٔ حل‌وفصل را تعیین می‌کند؛ فرض بر این است که سطح موضوع گواهی با طبقهٔ آن مطابقت دارد.
     - **قاعده:** موضوع را در سطح قابل‌اعمال A، B، C، L یا P طبقه‌بندی کنید تا اهداف مرحله‌ای و حد یکپارچهٔ حل‌وفصل تعیین شود.
     - **دفاع محسوب نمی‌شود:** فرض بر این است که سطح موضوع گواهی با طبقهٔ آن مطابقت دارد.
   - **بیرون از دامنه:**
     - خودِ طبقهٔ سامانه یا نهاد که جایگاه مستقل خود را دارد؛ یا
     - ارقام هر سطح که [زیرمجموعهٔ 16-B §3 اهداف مرحله‌ای و حدود نهایی](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) بیان می‌کند؛ آن ارقام به جایگاه‌های خود تعلق دارند، نه این مدخل.
-  - **وابسته به:** [اهمیت مادی](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - **وابسته به:** [اهمیت مادی](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
   - سطوح در [فصل شانزدهم §5 حل‌وفصل به‌موقع، سطوح اهمیت مادی و انضباط ضدتأخیر](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) بیان شده‌اند؛ این مدخل فقط معنای فصل سوم را مشخص می‌کند.
 <a id="materiality-tier-a"></a>
 - **روش اندازه‌گیری و ارزیابی**
-  - **معیار اصلی:** [خانوادهٔ سنجش تداوم](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات ذی‌شعور و سامانه‌ها می‌توانند از نظر بوم‌شناختی، به‌طور قابل‌اتکا و در برابر شکست دوام بیاورند؟*
+  - **معیار اصلی:** [خانوادهٔ سنجش تداوم](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *آیا موجودات ذی‌شعور و سامانه‌ها می‌توانند از نظر بوم‌شناختی، به‌طور قابل‌اتکا و در برابر شکست دوام بیاورند؟*
 
     **ارزیابی اصلی:** بررسی کنید که آیا:
     1. هر موضوع مادی بر اساس میزان اهمیت و پیامدهایش در سطحی قرار می‌گیرد، نه صرفاً بر مبنای سهولت یا بار هماهنگی؛ و

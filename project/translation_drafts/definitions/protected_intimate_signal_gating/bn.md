@@ -11,23 +11,23 @@
 
 <details>
 <summary><strong><span style="color: #2563eb;">অনুসরণ</span></strong></summary>
-- মালিকানার ন্যূনতম মান: [অনুচ্ছেদ VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (প্রাপ্তবয়স্কদের সম্মতিমূলক বাণিজ্যিক যৌনসেবা ও যৌন শোষণ); [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (ঝুঁকিপ্রবণ ব্যক্তিগত সেবার বাজার, সাধারণ নিয়ন্ত্রণ ও অনুচ্ছেদ VII-E-এর সংযোগ) উদ্ধৃত হলে এড়ানো প্রতিরোধের পথ নির্ধারণ করে।
+- মালিকানার ন্যূনতম মান: [অনুচ্ছেদ VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (প্রাপ্তবয়স্কদের সম্মতিমূলক বাণিজ্যিক যৌনসেবা ও যৌন শোষণ); [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (ঝুঁকিপ্রবণ ব্যক্তিগত সেবার বাজার, সাধারণ নিয়ন্ত্রণ ও অনুচ্ছেদ VII-E-এর সংযোগ) উদ্ধৃত হলে এড়ানো প্রতিরোধের পথ নির্ধারণ করে।
 - ঊর্ধ্বতন নীতি: [দ্বিতীয় অধ্যায় §3.1 ন্যায্যতা](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), বিশেষত [দ্বিতীয় অধ্যায় §3.1.3 ন্যায্য আচরণ](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3)।
 - পরবর্তী:
   - নীতি:
     - [অনুচ্ছেদ VI-C: বৈষম্য নিষিদ্ধকরণ](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - অন্তরঙ্গ অনুমান শারীরিক অখণ্ডতাকে প্রভাবিত করলে [অনুচ্ছেদ VII-A: নিজের দেহের মালিকানা](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body)
     - অন্তরঙ্গ সংকেত প্রক্রিয়ার প্রমাণ ও পর্যবেক্ষণের পথের জন্য [অনুচ্ছেদ XVIII-A: নিরীক্ষাযোগ্যতা ও পর্যবেক্ষণযোগ্য প্রমাণ](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence)।
-- গুচ্ছ উপাদান: [বৈষম্য নিষিদ্ধকরণ, সুরক্ষিত বৈশিষ্ট্য, মর্যাদা, অন্তরঙ্গ সংকেত বাছাই ও অনুচ্ছেদ VII-E-এর মর্যাদার নির্ভরশীল গুচ্ছ](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)।
+- গুচ্ছ উপাদান: [বৈষম্য নিষিদ্ধকরণ, সুরক্ষিত বৈশিষ্ট্য, মর্যাদা, অন্তরঙ্গ সংকেত বাছাই ও অনুচ্ছেদ VII-E-এর মর্যাদার নির্ভরশীল গুচ্ছ](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination)।
 - একসঙ্গে পড়ুন:
-  - [সুরক্ষিত বৈশিষ্ট্য](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [সুরক্ষিত বৈশিষ্ট্যকে বিকল্প সূচক করা ও অসম প্রভাব](../../../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [সম্মতি](../../../../definitions/agency_consent_expression.md#defp-s12-consent),
-  - [যৌন সম্মতি](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [জবরদস্তি ও প্রভাবিত করা](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [মর্যাদা ও সমান নৈতিক অবস্থান](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [সারগত ন্যায্যতা](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness), এবং
-  - [সুরক্ষিত অভ্যন্তরীণ অবস্থার সীমা ও টাইপ N এড়ানোর নিষেধ](../../../../definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)।
+  - [সুরক্ষিত বৈশিষ্ট্য](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
+  - [সুরক্ষিত বৈশিষ্ট্যকে বিকল্প সূচক করা ও অসম প্রভাব](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [সম্মতি](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
+  - [যৌন সম্মতি](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
+  - [জবরদস্তি ও প্রভাবিত করা](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [মর্যাদা ও সমান নৈতিক অবস্থান](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [সারগত ন্যায্যতা](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), এবং
+  - [সুরক্ষিত অভ্যন্তরীণ অবস্থার সীমা ও টাইপ N এড়ানোর নিষেধ](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head)।
 </details>
 
 <br>
@@ -60,7 +60,7 @@
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **কীভাবে পরিমাপ ও মূল্যায়ন করবেন**
-  - **প্রধান পরিমাপ:** [অংশগ্রহণ পরিমাপের পরিবার](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — প্রভাবিত অনুভূতিসম্পন্ন সত্তারা কি কণ্ঠস্বর, প্রবেশ, সৎ আলোচনা, শেখা ও গোপনীয়তাসহ ন্যায্যভাবে অংশ নিতে পারেন? প্রয়োজনীয় সীমিত যুক্তি বা শর্ত ছাড়া নিচের কিছু ঘটছে কি না জিজ্ঞাসা করুন:
+  - **প্রধান পরিমাপ:** [অংশগ্রহণ পরিমাপের পরিবার](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — প্রভাবিত অনুভূতিসম্পন্ন সত্তারা কি কণ্ঠস্বর, প্রবেশ, সৎ আলোচনা, শেখা ও গোপনীয়তাসহ ন্যায্যভাবে অংশ নিতে পারেন? প্রয়োজনীয় সীমিত যুক্তি বা শর্ত ছাড়া নিচের কিছু ঘটছে কি না জিজ্ঞাসা করুন:
     - অন্তরঙ্গ মাধ্যম, যৌন ইতিহাসের সংকেত, অনুরূপ অনুমান বা বাণিজ্যিক যৌনসেবার প্রকৃত বা ধারণাকৃত মর্যাদা দিয়ে প্রবেশ বাছাই:
       - চাকরি;
       - বাসস্থান;
@@ -71,13 +71,13 @@
       - অনুরূপ প্রবেশ; অথবা
     - “নিরপেক্ষ” নিয়ম যা মূলত অনুচ্ছেদ VII-E সুরক্ষিত আচরণে বোঝা চাপায়।
 
-    **প্রধান মূল্যায়ন:** অন্তরঙ্গ মাধ্যম বা যৌন ইতিহাসের সংকেত সংগ্রহ, সূচিবদ্ধ, অনুমান বা স্কোর করার প্রক্রিয়া, চাকরি, অবস্থান, সুনাম বা অনুরূপ বাছাইসহ, বৈষম্য ও তথ্যের অপব্যবহারজনিত ক্ষতির উচ্চঝুঁকির ব্যবহার হিসেবে ধরুন। [প্রয়োজনীয়তা](../../../../definitions/harm_and_proportionality.md#defa-i6-necessity) ও [আনুপাতিকতা](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) অনুসারে সীমিত যুক্তি প্রয়োজন। এগুলো সামঞ্জস্যপূর্ণ হতে হবে:
+    **প্রধান মূল্যায়ন:** অন্তরঙ্গ মাধ্যম বা যৌন ইতিহাসের সংকেত সংগ্রহ, সূচিবদ্ধ, অনুমান বা স্কোর করার প্রক্রিয়া, চাকরি, অবস্থান, সুনাম বা অনুরূপ বাছাইসহ, বৈষম্য ও তথ্যের অপব্যবহারজনিত ক্ষতির উচ্চঝুঁকির ব্যবহার হিসেবে ধরুন। [প্রয়োজনীয়তা](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) ও [আনুপাতিকতা](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) অনুসারে সীমিত যুক্তি প্রয়োজন। এগুলো সামঞ্জস্যপূর্ণ হতে হবে:
     - অনুচ্ছেদ VII-A (নিজের দেহের মালিকানা);
     - অনুচ্ছেদ XVIII-A (নিরীক্ষাযোগ্যতা ও পর্যবেক্ষণযোগ্য প্রমাণ);
-    - [উপখণ্ড 4-A — তথ্যের ধরন](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) ও [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (তথ্যের ধরন ও ব্যবহার);
-    - [মর্যাদা ও সমান নৈতিক অবস্থান](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [আপত্তি জানানোর সুযোগ](../../../../definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [স্বচ্ছতা](../../../../definitions/transparency_and_audit.md#defo17-transparency); এবং
+    - [উপখণ্ড 4-A — তথ্যের ধরন](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) ও [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (তথ্যের ধরন ও ব্যবহার);
+    - [মর্যাদা ও সমান নৈতিক অবস্থান](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [আপত্তি জানানোর সুযোগ](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
+    - [স্বচ্ছতা](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); এবং
     - অনুচ্ছেদ VI-C (বৈষম্য নিষিদ্ধকরণ)।
 
     অনুচ্ছেদ VII-E-এর আওতায় বাণিজ্যিক যৌনসেবা কাজের প্রকৃত বা ধারণাকৃত মর্যাদা যখন নিচের প্রবেশ নির্ধারণ করে, বিশেষ সতর্কতা নিন:
@@ -95,7 +95,7 @@
     - দালালি; অথবা
     - স্বতন্ত্র ক্ষতি।
 
-    এই ঝুঁকিগুলো অনুচ্ছেদের এড়ানো প্রতিরোধের নিয়ম ও [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (ঝুঁকিপ্রবণ ব্যক্তিগত সেবার বাজার, সাধারণ নিয়ন্ত্রণ ও অনুচ্ছেদ VII-E-এর সংযোগ) অনুযায়ী পড়ুন।
+    এই ঝুঁকিগুলো অনুচ্ছেদের এড়ানো প্রতিরোধের নিয়ম ও [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (ঝুঁকিপ্রবণ ব্যক্তিগত সেবার বাজার, সাধারণ নিয়ন্ত্রণ ও অনুচ্ছেদ VII-E-এর সংযোগ) অনুযায়ী পড়ুন।
 
     বিশেষত দেখুন:
     - লাইসেন্স;

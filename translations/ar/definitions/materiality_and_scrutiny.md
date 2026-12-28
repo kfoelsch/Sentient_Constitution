@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -139,7 +139,7 @@
 <summary><strong><span style="color: #2563eb;">الإحالات</span></strong></summary>
 
 - المنبع: المبادئ: [الفصل الأول §13.1.3 التناسب](../core_01_b_interaction_interpretation.md#1313-التناسب) (*العتبات المشددة*).
-- يُقرأ مع: [الضرورة](../../../definitions/harm_and_proportionality.md#necessity)، و[التناسب](../../../definitions/harm_and_proportionality.md#proportionality)، و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، و[الحوكمة المتدرجة بحسب التصنيف](materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف)، و[المادية في ظل عدم اليقين](materiality_and_scrutiny.md#المادية-في-ظل-عدم-اليقين).
+- يُقرأ مع: [الضرورة](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)، و[التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)، و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، و[الحوكمة المتدرجة بحسب التصنيف](materiality_and_scrutiny.md#الحوكمة-المتدرجة-بحسب-التصنيف)، و[المادية في ظل عدم اليقين](materiality_and_scrutiny.md#المادية-في-ظل-عدم-اليقين).
 - المصب: [المادة I-D](../core_06_rights_part_a.md#المادة-i-d-المخاطر-الوجودية-وقدرة-الاستعادة-البيئية) (*المخاطر الوجودية وقدرة التعافي البيئي*)؛ [المادة XI-B](../core_06_rights_part_b.md#article-xi-b-التعبير) (*التعبير*)؛ [المادة XIV-C](../core_06_rights_part_c.md#المادة-xiv-c-الأنظمة-الفتاكة-المستقلة-وأدوات-الإكراه-المستقلة) (*الأنظمة ذاتية الفتك وأدوات الإكراه المستقلة*)؛ [الفصل الثاني عشر §3](../../../core_12.000_misconduct_designation.md#3-violation-axis-s-7-9-slot-assignment-incident-gravity) (*محور المخالفة s = 7–9: تصنيف السلوك المناهض للدستور*)؛ [الفصل السابع عشر §1](../../../core_17.000_amendment_ratification.md#1-heightened-review-for-rights-affecting-changes) (*المراجعة المشددة للتغييرات المؤثرة في الحقوق*).
 
 </details>
@@ -151,8 +151,8 @@
 - **ما المقصود به**
   - **داخل النطاق — التدقيق المشدد:** معيار المراجعة الأشد الذي ينطبق حيثما دعا نص دستوري إلى التدقيق المشدد أو التدقيق الدستوري المشدد أو المراجعة المشددة. وبموجبه:
     - يتحمل الفاعل الذي يسعى إلى التصرف أو الاستمرار أو التوسع عبء إثبات استيفاء المتطلبات؛
-    - تُطبق [الضرورة](../../../definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../definitions/harm_and_proportionality.md#proportionality) بصرامة أكبر — ويجب النظر فعلياً في البدائل الأكثر أماناً على نحو مادي التي تحقق الغرض المشروع للنشاط، كما يجب أن يكون أي قيد مصمماً بدقة لمعالجة الضرر المقصود؛
-    - تكون المراجعة مستقلة عن الفاعل، وينشر القرار مع أسبابه ويكون قابلاً للطعن بموجب [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)؛ و
+    - تُطبق [الضرورة](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) و[التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) بصرامة أكبر — ويجب النظر فعلياً في البدائل الأكثر أماناً على نحو مادي التي تحقق الغرض المشروع للنشاط، كما يجب أن يكون أي قيد مصمماً بدقة لمعالجة الضرر المقصود؛
+    - تكون المراجعة مستقلة عن الفاعل، وينشر القرار مع أسبابه ويكون قابلاً للطعن بموجب [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)؛ و
     - يبين السجل علناً مواطن عدم اليقين والافتراضات وحدود الأدلة والخلاف.
     <a id="highest-scrutiny"></a>
   - **داخل النطاق — أعلى درجات التدقيق:** أشد مستويات المعيار نفسه. ولا تنطبق إلا إذا نص عليها حكم صراحة، ومنها المسارات السببية الموثوقة إلى المخاطر الوجودية أو الخسارة غير القابلة للعكس لقدرة التعافي البيئي بموجب [المادة I-D](../core_06_rights_part_a.md#المادة-i-d-المخاطر-الوجودية-وقدرة-الاستعادة-البيئية) (*المخاطر الوجودية وقدرة التعافي البيئي*)، والقيود القائمة على مضمون التعبير بموجب [المادة XI-B](../core_06_rights_part_b.md#article-xi-b-التعبير) (*التعبير*)، والتصنيف النهائي للسلوك المناهض للدستور بموجب [الفصل الثاني عشر §3](../../../core_12.000_misconduct_designation.md#3-violation-axis-s-7-9-slot-assignment-incident-gravity) (*محور المخالفة s = 7–9: تصنيف السلوك المناهض للدستور*). وإضافة إلى كل ما يتطلبه التدقيق المشدد:
@@ -162,14 +162,14 @@
   - **خارج النطاق:**
     - المراجعة العادية للضرورة والتناسب، التي تنطبق في كل الأحوال من دون مُحفّز للتدقيق المشدد؛
     - شروط المُحفّز نفسها، إذ تبقى ضمن الأحكام التي تستدعي هذا المعيار؛
-    - قاعدة [الأثر الوقائي الأوسع](../../../definitions/interpretation_and_compliance.md#fullest-protective-effect) للاختيار بين النصوص المُدمجة بموجب [الفصل الأول §15.4.3 طبقة الدمج](../core_01_b_interaction_interpretation.md#1543-طبقة-الإدماج)؛ و
+    - قاعدة [الأثر الوقائي الأوسع](../../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect) للاختيار بين النصوص المُدمجة بموجب [الفصل الأول §15.4.3 طبقة الدمج](../core_01_b_interaction_interpretation.md#1543-طبقة-الإدماج)؛ و
     - استعمالات أخرى لكلمة «مشدّد» تشير إلى ضمانة أو وزن أو أولوية أو ضابط أقوى، لا إلى معيار مراجعة، مثل الضمانات المشددة في الفصل العاشر أو الأولوية المشددة للموائل.
 <a id="heightened-scrutiny-a"></a>
 - **كيفية القياس والتقييم**
   - **المقياس الأساسي:** [عائلة مقاييس الرقابة](apex_oversight_leg.md#قياس-الرقابة-أسرة-قياس-الديباجة) — *هل يستطيع أصحاب الإحساس رؤية ما تمثله الأنظمة والتحقق منه والاعتماد عليه؟* ويُستخدم هنا للسؤال عما إذا كانت المراجعة الأشد قد أجريت فعلاً ويمكن للجهات الخارجية التحقق منها، لا عما إذا أُعلن عنها فحسب.
 
     **التقييم الأساسي:** تحقق من السجل من أن عبء الإثبات وقع على الفاعل، وأن تحليل البدائل كان فعلياً، وأن المراجعة مستقلة، وأن الأسباب وعدم اليقين والخلاف نُشرت بصيغة تسمح للآخرين بالطعن. وفي أعلى درجات التدقيق، تحقق أيضاً من استناد كل عنصر مطلوب إلى أدلة واضحة ومتحقق منها ومن احتساب الشك المفتوح ضد الفعل محل المراجعة.
-  - **المقياس الثانوي:** [الضرورة](../../../definitions/harm_and_proportionality.md#necessity)، و[التناسب](../../../definitions/harm_and_proportionality.md#proportionality)، و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability).
+  - **المقياس الثانوي:** [الضرورة](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)، و[التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)، و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
 
     **التقييم الثانوي:** اقرأ هذه المقاييس المشتركة بالصرامة التي يقتضيها هذا التعريف. واجتياز المراجعة العادية لا يثبت اجتياز التدقيق المشدد أو أعلى درجاته.
 <a id="heightened-scrutiny-c"></a>
@@ -193,7 +193,7 @@
 <summary><strong><span style="color: #2563eb;">الإحالات</span></strong></summary>
 
 - الإطار الدستوري: [الرباعية الدستورية](../../../core_00.000_preamble.md#constitutional-tetrad) — الرقابة والمساءلة والتوقيت؛ [الغايتان الدستوريتان](../../../core_00.000_preamble.md#two-constitutional-aims)؛ ويتدرج بحسب المصلحة المادية.
-- المصب: [الأهمية المادية الخاصة بالمجال](../../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)، والفصل السابع §3، و**CS-3**، و[الطرف المعتمد](../../../core_05.040_band_continuity.md#chartered-party).
+- المصب: [الأهمية المادية الخاصة بالمجال](../../../z_subcore_definitions/materiality_and_scrutiny.md#domain-specific-materiality)، والفصل السابع §3، و**CS-3**، و[الطرف المعتمد](../../../core_05.040_band_continuity.md#chartered-party).
 - يُقرأ مع اختبار الأهمية المادية الخاصة بالمجال، والطرف المعتمد، والنظام، والمؤسسة، وخط السيطرة المادية، والحوكمة، وقيد نزاهة المادية.
 - الطرف المشغّل هو الطرف الذي تُطرح عليه الأسئلة التسعة قبل تحديد ما إذا كان نظاماً أو مؤسسة أو مجموعة أصغر. وهو أوسع من النظام أو المؤسسة ومن الطرف المعتمد. كل طرف معتمد هو طرف مشغّل؛ لكن طرفاً من الفئة P لم ينشر ميثاق نظام أو مؤسسة ليس طرفاً معتمداً. الاختبار وقاعدة التجميع ومسار الطعن موضحة في الأهمية المادية الخاصة بالمجال. ولا يضيف الاسم واجباً أو فئة أو قيداً.
 
@@ -301,7 +301,7 @@
       - لا يكون مادياً: صندوق أعضاء يُنفق على مستلزمات المجموعة، أو قائمة اتصال يحفظها الأعضاء بعلمهم لإشعارات المجموعة نفسها.
       - الملاك: **المادة II-E** (*التعامل مع البيانات والاعتماد على الشبكة*)، **المادة التاسعة** (*الصورة والبيانات التجريبية وحقوق النشر*)، **المادة السادسة عشرة** (*التدقيق والشفافية والتحقق المستقل*)، و[الفصل العاشر §3.7 حيازة السجل وسلطة فتحه](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
     - <a id="domain-specific-materiality-information"></a>**المعلومات والحقيقة.** *هل سيعتمد الآخرون على ما تقوله الطرف المشغّل باعتباره حقيقة عند اتخاذ قرار بشأن السلامة أو المال أو الصحة أو الحقوق أو المكانة؟*
-      - يكون مادياً عندما تصرح الطرف المشغّل بشيء أو تنشره أو تقيّمه أو تصدقه، ويُتوقع أن يعتمد عليه الآخرون باعتباره حقيقة في تلك القرارات، على نطاق يتجاوز من يعرفون المصدر؛ أو عندما تدير بنية [مجال المعلومات](../../../definitions/privacy_and_information.md#info-sphere)، كمنصة أو فهرس أو تصنيف، يستخدمها الآخرون للعثور على المعلومات أو تقييمها.
+      - يكون مادياً عندما تصرح الطرف المشغّل بشيء أو تنشره أو تقيّمه أو تصدقه، ويُتوقع أن يعتمد عليه الآخرون باعتباره حقيقة في تلك القرارات، على نطاق يتجاوز من يعرفون المصدر؛ أو عندما تدير بنية [مجال المعلومات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)، كمنصة أو فهرس أو تصنيف، يستخدمها الآخرون للعثور على المعلومات أو تقييمها.
       - لا يكون مادياً: الرأي والفن والروايات الشخصية والمراسلات المعروضة على هذا الأساس، والمشاركة الدقيقة بين من يعرفون المصدر.
       - الملاك: [الحقيقة (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري)، **المادة IX-C** (*النشر الصادق وحدود النشر عالي الأثر*)، **المادة XIII-C** (*حظر الثقة الزائفة والاعتماد المضلل*)، و**المادة الخامسة عشرة** (*نزاهة مجال المعلومات*).
     - <a id="domain-specific-materiality-dependence"></a>**الاعتماد والخروج.** *هل سيفقد الآخرون شيئاً حقيقياً إذا غادروا الطرف المشغّل أو استبدلوها أو أخفقت؟*
@@ -418,7 +418,7 @@
 <summary><strong><span style="color: #2563eb;">الإحالات</span></strong></summary>
 
 - المصب: [تقييم الاعتماد للنظام بكامله، الفصل التاسع §3](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) حتى [تقييمات أرضية الحقوق والمجالات §5](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)؛ و[2.1 القيود غير القابلة للتفاوض: السلامة والصدق](../core_01_a_values_principles.md#21-قيود-المبادئ-غير-القابلة-للمساومة-السلامة-والحقيقة) (مسارات تدهور **السلامة** و**الصدق**).
-- يُقرأ مع: [المادية](materiality_and_scrutiny.md#المادية)، و[المادية النظامية](../../../core_05.040_band_continuity.md#systemic-materiality)، و[المخاطر](../../../core_05.040_band_continuity.md#risk)، و[السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)، و[النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية)، و[القدرة الفعلية على التصرف](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- يُقرأ مع: [المادية](materiality_and_scrutiny.md#المادية)، و[المادية النظامية](../../../core_05.040_band_continuity.md#systemic-materiality)، و[المخاطر](../../../core_05.040_band_continuity.md#risk)، و[السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)، و[النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية)، و[القدرة الفعلية على التصرف](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -430,7 +430,7 @@
   - **داخل النطاق:** انخفاض غير تافه في تحقق حالة دستورية محمية، ويشمل:
     - [السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)؛
     - [النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية)؛ أو
-    - [القدرة الفعلية على التصرف](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [القدرة الفعلية على التصرف](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **خارج النطاق:** انخفاضات تافهة في مقاييس التشغيل أو معدل إنجاز النظام، أو الصيانة المخططة، أو العوارض المؤقتة التي لا تقلل على نحو ذي شأن السلامة أو النزاهة المعرفية أو القدرة الفعلية على التصرف.
 <a id="material-degradation-a"></a>
 - **كيفية القياس والتقييم**
@@ -443,7 +443,7 @@
 <a id="material-degradation-c"></a>
 - **ما يجب تحققه**
   - **الإخفاق الأساسي:** عدم التعامل مع التدهور المادي على أنه مادي بموجب [المادية](materiality_and_scrutiny.md#المادية).
-  - **الإخفاق الثانوي:** إبقاء مؤشرات بديلة مستقرة ظاهرياً بينما تتدهور مادياً [السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint) أو [النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية) أو [القدرة الفعلية على التصرف](../../../definitions/agency_consent_expression.md#meaningful-agency).
+  - **الإخفاق الثانوي:** إبقاء مؤشرات بديلة مستقرة ظاهرياً بينما تتدهور مادياً [السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint) أو [النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية) أو [القدرة الفعلية على التصرف](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 ---
 

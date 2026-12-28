@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.050_public_risk_office.md",
+  "source_file": "z_subcore_offices/subcore_07.050_public_risk_office.md",
   "source_file_sha256": "629b6cd8d007b664e45d7721991e691fda3a0bdbf03b4688d8720f90e1c89589",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at a6390463d9630b4cc52687c547d1e9a85d54bda8 (move 2178) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
@@ -31,7 +31,7 @@
     "3": {
       "source_title": "3. Independence and Placement",
       "source_anchor": "3-independence-and-placement",
-      "source_section_sha256": "acad9506058f7122c2e4181bf7b1da65871a0143afeb2c59b2a949f815f6ba11",
+      "source_section_sha256": "8c949dcb13b6f69f862090697113a7bdee16f702cb456f3f4cc7590cb22531c9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "3.3": {
       "source_title": "3.3 Limits on Power and Accuracy Incentives",
       "source_anchor": "33-limits-on-power-and-accuracy-incentives",
-      "source_section_sha256": "852de5bf1cadc6687d29c1548148600e0ff7c8fade612a95bff33712f5fd13f8",
+      "source_section_sha256": "571a67b5f43998fd43fa241cdd3b7d78d464d170163ff388f67a0887d9d63aad",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "4.4": {
       "source_title": "4.4 Where Its Information Comes From",
       "source_anchor": "44-where-its-information-comes-from",
-      "source_section_sha256": "88b3ca6eb9b7a0991fe8b3021b7666f45077a1faed039181f7bd7cd39d0455de",
+      "source_section_sha256": "b11e935ac4a651a57d61768b973c3fe97bcd426e4ce9173b6e91a634b7797775",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -340,7 +340,7 @@
     "5": {
       "source_title": "5. The Public Risk Register and Warnings",
       "source_anchor": "5-the-public-risk-register-and-warnings",
-      "source_section_sha256": "3b48c158a33c66be26671402a3537e3f91c374446b8327f3afd7f821d1675cde",
+      "source_section_sha256": "3cbc45f3fe0f1ed66c401c5b1b7de5aa1a262ffd71a9836a22f3d05f3396ae3b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -546,7 +546,7 @@
     "5.3": {
       "source_title": "5.3 Response Windows",
       "source_anchor": "53-response-windows",
-      "source_section_sha256": "b0ddab20904489639a51589b381d19a496d1ab04a69a3e02511e1e21d899657f",
+      "source_section_sha256": "152915162032e81cfbcc39904e85ec67c4681e70583b4de3b8650da2fb878f0b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -649,7 +649,7 @@
     "6": {
       "source_title": "6. Referral",
       "source_anchor": "6-referral",
-      "source_section_sha256": "4aa63e5a9bd18268ebd0085dfab2b4bb241bc3c4b7d1c314016f9060f0c5f50d",
+      "source_section_sha256": "e44a3078f8156fd0e194b96c609516eaf27f284cbbf26d641b25b1da366af521",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -752,7 +752,7 @@
     "6.1": {
       "source_title": "6.1 Referrals to Forums",
       "source_anchor": "61-referrals-to-forums",
-      "source_section_sha256": "9c5ddc629fb73d20fe190ec838599ac0a0a7dc3a9e34cdafce8e072014837f76",
+      "source_section_sha256": "5c2ef28b3d5e799aa989870c37df3fb58f751a5a2306b3ef9d06c5f2c8f911bd",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -958,7 +958,7 @@
     "6.3": {
       "source_title": "6.3 Effect and Publication of a Referral",
       "source_anchor": "63-effect-and-publication-of-a-referral",
-      "source_section_sha256": "2418296b8bbacdf7b2511cf436a979332b3aad22dde8741ed3e43fa4c7c0b632",
+      "source_section_sha256": "ea87d6c386c31aa1b699b81203c75b5c336bc4a47ba443bddfa206c626993736",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1164,7 +1164,7 @@
     "8": {
       "source_title": "8. Records, Audit, and Challenge",
       "source_anchor": "8-records-audit-and-challenge",
-      "source_section_sha256": "024d495e7e6c7f86f8acce4c230e6d723fcacbca7fecf63ee29c4e87063126b2",
+      "source_section_sha256": "0b1eee3ae4281cbc71954e185af7ee2517a663ad0588fa070458962db3706702",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1267,7 +1267,7 @@
     "5.2": {
       "source_title": "5.2 Warnings and Naming",
       "source_anchor": "52-warnings-and-naming",
-      "source_section_sha256": "973ac9af04bd0c349ee499a793a54b34fa3eb1aab89f9566b31b8187c4026da9",
+      "source_section_sha256": "e238c5c7371883a6870c69edd44ff9ba7906d355aef1e0216f9584e2ab8be565",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1370,7 +1370,7 @@
     "5.4": {
       "source_title": "5.4 Overstating, Understating, and Forum Referral",
       "source_anchor": "54-overstating-understating-and-forum-referral",
-      "source_section_sha256": "ce6b259f46dfe58378093d24ec46107f70c56329aebb386bf4d1490b57f8fa77",
+      "source_section_sha256": "5591bb53ef5818e7425ac44c86e20d4d5b23d4d2b9f97d1e1e1d3b0178f23cb8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1473,7 +1473,7 @@
     "7": {
       "source_title": "7. Working with the Other Offices",
       "source_anchor": "7-working-with-the-other-offices",
-      "source_section_sha256": "a14d7558525c30c7dfa244057e2f4ab691055e528c133592189e6f230e6deb50",
+      "source_section_sha256": "9d7f66e32edd56aa454cd78ed5829027a185b3cc422f6b226abff3638143f570",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_18.050_trauma_informed_participation_safe_contact_and_data_protection.md",
-  "source_file_sha256": "7bf3c281e1e5c9bb588364bc1eac767c5a1523513f7ecc5479d6ab7944fe896f",
+  "source_file_sha256": "7b6de4cc2d29d6db2472aa8143241231a3052f40ac46e5d6f3c7cb5d5023b9ce",
   "comparison_source": {
     "note": "Current source pins refreshed after citation-label and placement changes. Previously drafted wording remains aligned; drafts remain unreviewed."
   },
@@ -31,7 +31,7 @@
     "subcore": {
       "source_title": "SUBCORE 18-E: TRAUMA-INFORMED PARTICIPATION, SAFE CONTACT, AND DATA PROTECTION",
       "source_anchor": "subcore-18-e-trauma-informed-participation-safe-contact-and-data-protection",
-      "source_section_sha256": "85a24788b7beaf4badedece8ad47969af5cb45ee2a162f77bd4a759695eba4d1",
+      "source_section_sha256": "9b5a2780b769018a8b56a7110a7302a0825d5d41ecc8bad91f0b4f358506d4d3",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

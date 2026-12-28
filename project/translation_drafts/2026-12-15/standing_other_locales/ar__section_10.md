@@ -4,4 +4,4 @@
 
 يقيس المثال 8 مساهمة استعادة ضفة النهر التعاونية من وقائع السؤال 1 إلى مخرجات السؤال 2. ويقيس المثال 9 انتهاكاً متحققاً من إهمال مسؤول حوض المياه مع إخفاء نتائج الاختبار، ولا تعوضه مساهمة مرتبطة به. أمثلة CJS-14.105 لا تضيف قاعدة.
 
-[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+[CJS-14.105 §8](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)

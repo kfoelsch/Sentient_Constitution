@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_constitutional_performance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_constitutional_performance.md)
 
 <a id="constitutional-performance-definitions"></a>
 <a id="헌법-성과-정의"></a>

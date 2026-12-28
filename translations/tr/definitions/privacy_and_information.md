@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/privacy_and_information.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/privacy_and_information.md)
 
 # Privacy And Information
 
@@ -13,7 +13,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
-- Küme bileşeni: [Bilgi-küresi](../../../definitions/privacy_and_information.md#info-sphere)
+- Küme bileşeni: [Bilgi-küresi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)
 
 </details>
 
@@ -27,7 +27,7 @@
     - kaynak koruma;
     - soruşturma; ve
     - yayımlama.
-    O işi yapan algılayanlar [İfade](../../../core_05.055_band_participation.md#expression-constitutional) and [Toplanma](../../../definitions/collective_choice_and_association.md#assembly-constitutional) Hak Tabanı, şunun altında yükseltilmiş-inceleme korumasıyla [Madde V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*Expression, Assembly, ve Press*) o etkinliği zayıflatmaya yönelik devlet ve işleç eylemlerine karşı.
+    O işi yapan algılayanlar [İfade](../../../core_05.055_band_participation.md#expression-constitutional) and [Toplanma](../../../z_subcore_definitions/collective_choice_and_association.md#assembly-constitutional) Hak Tabanı, şunun altında yükseltilmiş-inceleme korumasıyla [Madde V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*Expression, Assembly, ve Press*) o etkinliği zayıflatmaya yönelik devlet ve işleç eylemlerine karşı.
   - **Kapsam dışında:** haber toplama, soruşturma ya da gazetecilik olarak işleyen yayımlama olmayan basın belgeleri, kurumsal unvanlar ya da sıradan ticari konuşma.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
@@ -38,9 +38,9 @@
     - kaynak koruma;
     - soruşturma; ya da
     - bilgi ortamına hizmet eden yayımlama.
-    Basını gerçek etkisiyle zayıflatan eylemleri saptayın ve basına yönelik niteliği şu altında ağırlaştırıcı etken sayın: **Madde XIV-A** (*Security, Intelligence, ve Covert-Power Limits*) and **Madde V-H** (*Expression, Assembly, ve Press*). Apply heightened [Gereklilik](../../../definitions/harm_and_proportionality.md#necessity) and [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality) scrutiny, ve keep any limit narrowly tailored.
+    Basını gerçek etkisiyle zayıflatan eylemleri saptayın ve basına yönelik niteliği şu altında ağırlaştırıcı etken sayın: **Madde XIV-A** (*Security, Intelligence, ve Covert-Power Limits*) and **Madde V-H** (*Expression, Assembly, ve Press*). Apply heightened [Gereklilik](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) scrutiny, ve keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **Neyin geçerli kalması gerekir**
   - **Birincil başarısızlık:** yükseltilmiş-inceleme sınır çözümlemesini geçemeyen, gazetecilik etkinliğini zayıflatmaya yönelik devlet ya da işleç eylemleri;
-  - **İkincil başarısızlık:** stretching [İyi niyet](../../../definitions/truth_and_publication.md#good-faith) or **Madde IX-C** (*Truthful Publication and High-Impact Publication Limits*) öyle ki o standartlar yasal eleştirel haberciliği, soruşturmacı yayımlamayı ya da muhalefeti engellesin;
+  - **İkincil başarısızlık:** stretching [İyi niyet](../../../z_subcore_definitions/truth_and_publication.md#good-faith) or **Madde IX-C** (*Truthful Publication and High-Impact Publication Limits*) öyle ki o standartlar yasal eleştirel haberciliği, soruşturmacı yayımlamayı ya da muhalefeti engellesin;
   - **Üçüncül başarısızlık:** gazetecilik olarak işleyen haber toplama, soruşturma ya da yayımlama yokken gazetecilik sınavı diye kullanılan belgeler, kurumsal statü ya da sıradan ticari konuşma.

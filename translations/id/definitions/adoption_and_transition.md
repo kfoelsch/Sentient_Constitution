@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/adoption_and_transition.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/adoption_and_transition.md)
 
 # Adoption And Transition
 
@@ -13,7 +13,7 @@
 
 - Hilir: Dasar Hak: **[Pasal XXVIII-A](../core_06_rights_part_e.md#article-xxviii-a-phased-adoption-and-rights-floor-continuity) (*Adopsi Bertahap dan Dasar Hak Kesinambungan*)**.
 - Pemilik kanonis: definisi ini menyatakan arti gerbang. [Kriteria Gerbang](adoption_and_transition.md#kriteria-gerbang) menetapkan hal yang harus dibuktikan agar gerbang terbuka. Rincian implementasi terdapat dalam **CS-10.3** (*Kriteria gerbang dan aturan kemajuan*) dan **CI-14** (*Tata kelola transisi dan evolusi kelembagaan*).
-- Baca bersama: [Kriteria Gerbang](adoption_and_transition.md#kriteria-gerbang), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability), dan [Reversibilitas](../../../core_05.040_band_continuity.md#reversibility).
+- Baca bersama: [Kriteria Gerbang](adoption_and_transition.md#kriteria-gerbang), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability), dan [Reversibilitas](../../../core_05.040_band_continuity.md#reversibility).
 
 </details>
 
@@ -31,7 +31,7 @@
   - **Ukuran utama:** [Keluarga pengukuran Pengawasan](apex_oversight_leg.md#mengukur-pengawasan-keluarga-pengukuran-pembukaan) — *Dapatkah para sentient melihat, memverifikasi, dan mengandalkan apa yang direpresentasikan oleh sistem?*
 
     **Penilaian utama:** Pastikan melalui catatan bahwa rencana tidak mungkin berlanjut tanpa keputusan tercatat berdasarkan kriteria yang dipublikasikan, dan bahwa keputusan, bukti, serta tanggalnya dapat dilihat oleh pihak yang terdampak.
-  - **Ukuran sekunder:** [Kriteria Gerbang](adoption_and_transition.md#kriteria-gerbang), [Keter-auditan](transparency_and_audit.md#keter-auditan), dan [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability).
+  - **Ukuran sekunder:** [Kriteria Gerbang](adoption_and_transition.md#kriteria-gerbang), [Keter-auditan](transparency_and_audit.md#keter-auditan), dan [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
 
     **Penilaian sekunder:** Saat menilai jejak utama, uji apakah pemangku kepentingan terdampak dapat menggugat keputusan gerbang dan apakah cakupan adopsi diperluas tanpa melalui gerbang.
 <a id="gate-c"></a>
@@ -52,7 +52,7 @@
 
 - Hilir: Ambang Hak: **[Pasal XXVIII-A](../../../core_06.020_rights_part_e.md#article-xxviii-a-phased-adoption-and-rights-floor-continuity) (*Adopsi Bertahap dan Keberlanjutan Ambang Hak*)**; **[Pasal XXVIII-B](../../../core_06.020_rights_part_e.md#article-xxviii-b-transitional-authority-limits-and-reauthorization) (*Batas Kewenangan Transisi dan Otorisasi Ulang*)**.
 - Pemilik kanonis: definisi ini menyatakan arti kriteria gerbang. Isi kriteria dalam rencana tertentu tetap menjadi bagian dari rencana itu berdasarkan **CS-10.3** (*Kriteria gerbang dan aturan kemajuan*) dan **CI-14** (*Tata kelola transisi dan evolusi kelembagaan*), dan tidak boleh mempersempit definisi ini.
-- Baca bersama: [Gerbang](adoption_and_transition.md#gerbang), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability), [Tata Kelola Berskala Klasifikasi](materiality_and_scrutiny.md#tata-kelola-berskala-klasifikasi), dan [Reversibilitas](../../../core_05.040_band_continuity.md#reversibility).
+- Baca bersama: [Gerbang](adoption_and_transition.md#gerbang), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Tata Kelola Berskala Klasifikasi](materiality_and_scrutiny.md#tata-kelola-berskala-klasifikasi), dan [Reversibilitas](../../../core_05.040_band_continuity.md#reversibility).
 
 </details>
 
@@ -84,7 +84,7 @@
     - setiap kriteria menyatakan ukuran, ambang, penanggung jawab, dan verifikator independen;
     - bukti diverifikasi oleh pihak yang independen dari penanggung jawab; dan
     - pemangku kepentingan terdampak dapat memberi komentar atas kriteria sebelum adopsi serta dapat melihat bukti dan keputusan setelahnya.
-  - **Ukuran sekunder:** [Keter-auditan](transparency_and_audit.md#keter-auditan), [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability), dan [Tata Kelola Berskala Klasifikasi](materiality_and_scrutiny.md#tata-kelola-berskala-klasifikasi).
+  - **Ukuran sekunder:** [Keter-auditan](transparency_and_audit.md#keter-auditan), [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability), dan [Tata Kelola Berskala Klasifikasi](materiality_and_scrutiny.md#tata-kelola-berskala-klasifikasi).
 
     **Penilaian sekunder:** Saat menilai jejak utama, uji apakah kriteria cukup ketat bagi kelas dan taruhan yang sedang beralih, dan apakah setiap pengesampingan disetujui secara independen serta disertai kendali kompensasi berbatas waktu.
 <a id="gate-criteria-c"></a>

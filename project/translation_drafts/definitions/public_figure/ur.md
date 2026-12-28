@@ -4,7 +4,7 @@ AI کی مدد سے تیار کردہ ترجمے کا مسودہ، ابھی غی
 
 ## ماخذ اور تعلقات
 
-- بعد کا اطلاق: [Subcore 7-I §8 Privacy and What It Keeps](../../../../subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps)، جہاں شخص صرف اپنے مفاد کی نمائندگی کرے تب بھی اس کا نام اثرورسوخ کے رجسٹر میں درج ہوتا ہے۔
+- بعد کا اطلاق: [Subcore 7-I §8 Privacy and What It Keeps](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps)، جہاں شخص صرف اپنے مفاد کی نمائندگی کرے تب بھی اس کا نام اثرورسوخ کے رجسٹر میں درج ہوتا ہے۔
 - گروپ کا جزو: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration)۔
 - ساتھ پڑھیں: [Interested Party](governance_architecture.md#defa-s46-interested-party)، [Major Influencer](governance_architecture.md#defa-s47-major-influencer)، اور [Primary Role](governance_architecture.md#defa-s35-primary-role)۔
 - اطلاق کی پرت: [Preamble §3.2](../../../../core_00.000_preamble.md#32-governance-layers) کے تحت آئینی معاہدے کی پرت (CCL) اور نظام میں فریقین کی شرکت (SSP)۔

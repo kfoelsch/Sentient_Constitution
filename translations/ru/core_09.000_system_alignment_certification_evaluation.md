@@ -29,7 +29,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 > - **Конституционный владелец (совместно с Частями B и C):** находящаяся под надзором форума **сертификация системного соответствия и связанные с ней Записи о сертификации Системы** — области оценки (Часть A); процесс форума, последовательность надзора и результаты сертификации с допуском к запуску (Часть B); обязанности по Записи о сертификации Системы, путь оспаривания, повторная сертификация и возобновление, а также мост проверенных входных данных к Главе Одиннадцатой (все в Части C). В компоненте Тетрады **надзор** SAC — один из особенно крупных и высокорисковых процессов аудита среди прочих; основы аудита остаются в **Статье XVI** (*Аудит, прозрачность и независимая проверка*) и в [Аудируемости](definitions/transparency_and_audit.md#auditability) Главы Пятой.
 > - **Владелец основы проверки:** [Глава четвёртая — Бремя доказывания, прослеживаемость и проверка](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (в рамках Глав со второй по четвёртую) отвечает за распределение бремени, доказательства соблюдения, прослеживаемость определений, наблюдаемость и проверку с учётом ограничений безопасности. Глава девятая **применяет** эту дисциплину к Записям о сертификации системы; она **не** повторяет §§**1–5** Главы четвёртой.
 > - **Место аудита (не перенесено сюда):** **Статья XVI** (*Аудит, прозрачность и независимая проверка*), **Def.O1** (*Прозрачность, аудируемость и проверка*) и **CJS-5.110 §3 и CJS-5.115 §3** (*Место аудиторского процесса*)–**CJS-5.110 §5** отвечают за минимальные требования к аудиту и операционные условия. Глава девятая проводит один особенно крупный аудиторский процесс SAC, который обязан соблюдать эти требования; она не отвечает за весь аудит.
-> - **Владелец реализации:** правила обращения с системами разных классов, CS-6.345 (*Жизненный цикл системы*) и подробности процессов форумов в определённых файлах реализации должны соответствовать Главе девятой и могут быть строже, если в корпусе уже предусмотрено правило [Наиболее полного защитного эффекта](../../definitions/interpretation_and_compliance.md#fullest-protective-effect).
+> - **Владелец реализации:** правила обращения с системами разных классов, CS-6.345 (*Жизненный цикл системы*) и подробности процессов форумов в определённых файлах реализации должны соответствовать Главе девятой и могут быть строже, если в корпусе уже предусмотрено правило [Наиболее полного защитного эффекта](../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect).
 > - **Правило против переноса:** Часть A не повторяет канонические определения Главы Пятой, дисциплину против уклонения Главы Третьей (см. [Часть C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)), измерение вклада или статуса Главы Двенадцатой либо последствия статуса Главы Тринадцатой. **[Часть C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** устанавливает мост к статусу.
 >
 > **Вышестоящие материалы:** определения Главы пятой; запись, проверка, бремя и прослеживаемость определений до результатов в Главах со второй по четвёртую; а также [Глава восьмая](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), чьё требование разделения обязанностей регулирует каждое материально обязывающее действие по сертификации.
@@ -58,8 +58,8 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - [Конституционная тетрада](core_00_preamble.md#constitutional-tetrad);
   - [Две конституционные цели](core_00_preamble.md#two-constitutional-aims);
   - [материальная ставка](core_00_preamble.md#material-stake);
-  - [Пропорциональность](../../definitions/harm_and_proportionality.md#proportionality) и
-  - [Содержательная справедливость](../../definitions/community_and_fairness.md#substantive-fairness) (Глава пятая); семейство измерения участия (*голос, доступ и пути оспаривания*);
+  - [Пропорциональность](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) и
+  - [Содержательная справедливость](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) (Глава пятая); семейство измерения участия (*голос, доступ и пути оспаривания*);
   - [Глава первая §16 Ответственное управление в глубине](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [Глава первая §12 Требование системной оценки](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*принципиальный подход к оценке системы в целом — не рассмотрение одного угла*); Главы со второй по четвёртую;
   - [Глава пятая](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*канонические определения*);
@@ -134,7 +134,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - проверка утверждений в рамках **CJS-5.110 §5** (*Надзор: условия независимой проверки и целостности утверждений*).
 - Каждую из этих оценок по-прежнему можно проводить отдельно, не проходя сертификацию. Сертификация их не заменяет.
 
-Глубина сертификации, бремя ведения записей, интервал сертификации, рассмотрение заинтересованных сторон и пути оспаривания должны масштабироваться с учётом [материальной ставки](core_00_preamble.md#material-stake) согласно [Пропорциональности](../../definitions/harm_and_proportionality.md#proportionality):
+Глубина сертификации, бремя ведения записей, интервал сертификации, рассмотрение заинтересованных сторон и пути оспаривания должны масштабироваться с учётом [материальной ставки](core_00_preamble.md#material-stake) согласно [Пропорциональности](../../z_subcore_definitions/harm_and_proportionality.md#proportionality):
 
 - Для систем с более значительным воздействием, большей зависимостью от них и более высоким риском требуются более сильные доказательства, более ясные записи и более практически доступное участие — включая содержательную доступность, мнения заинтересованных сторон и пути обжалования, соразмерные тому, кто зависит от системы.
 - Для систем низших классов и ограниченного охвата также требуются честная классификация и пропорциональное подтверждение; при наличии внешних последствий они не освобождаются от материальных обязанностей.
@@ -261,7 +261,7 @@ flowchart TB
 
 - Вышестоящие материалы:
   - [§1](#1-purpose-and-role) (*цель и роль*); интегративная материальность (
-  - [Материальность](../../definitions/materiality_and_scrutiny.md#materiality)) (*Материальность*);
+  - [Материальность](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) (*Материальность*);
   - [Конституционная тетрада](core_00_preamble.md#constitutional-tetrad);
   - [Две конституционные цели](core_00_preamble.md#two-constitutional-aims);
   - [Материальное воздействие](definitions/materiality_and_scrutiny.md#material-impact),
@@ -401,7 +401,7 @@ flowchart TB
 
 #### 2.3 Пилотная сертификация
 
-**[Пилот](../../definitions/system_certification.md#pilot)** является [запуском](../../definitions/system_certification.md#go-live), поэтому перед началом ему нужна собственная сертификация согласно правилу запуска в [Части B §7.1 Условие допуска к запуску](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
+**[Пилот](../../z_subcore_definitions/system_certification.md#pilot)** является [запуском](../../z_subcore_definitions/system_certification.md#go-live), поэтому перед началом ему нужна собственная сертификация согласно правилу запуска в [Части B §7.1 Условие допуска к запуску](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate).
 
 - Ожидается, что система любого класса проведёт пилот до полного развёртывания; система, не прошедшая его, документирует причину.
 - Пилот также требует честной классификации и каждой оценки, для которой наступил триггер; его охват, совокупность участников и срок указываются в записи.
@@ -675,7 +675,7 @@ flowchart TB
 
 Сертификация должна обеспечивать соблюдение следующих правил обращения с данными в отношении конфиденциальности:
 
-- *Типы H, I, N, S и Y.* Для данных **типов H, I, N, S и Y** необходимо проверить, соответствует ли обращение с ними [местам, посвящённым конфиденциальности](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link), указанным для каждого типа в **CS-6.305 (*Типы информации и обращение с ней*) и CS-6.310** (*Классификации данных*), включая [Необходимость](../../definitions/harm_and_proportionality.md#necessity), [Пропорциональность](../../definitions/harm_and_proportionality.md#proportionality), минимизацию и согласие либо иные достаточные полномочия.
+- *Типы H, I, N, S и Y.* Для данных **типов H, I, N, S и Y** необходимо проверить, соответствует ли обращение с ними [местам, посвящённым конфиденциальности](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link), указанным для каждого типа в **CS-6.305 (*Типы информации и обращение с ней*) и CS-6.310** (*Классификации данных*), включая [Необходимость](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Пропорциональность](../../z_subcore_definitions/harm_and_proportionality.md#proportionality), минимизацию и согласие либо иные достаточные полномочия.
 - *Совместное применение.* Если затронуто несколько аспектов конфиденциальности, применяется также [§4.1 Совместное применение конфиденциальности (информационной)](#41-privacy-informational-joint-invocation).
 - *Одних ярлыков недостаточно.* Правильная метка типа сама по себе не доказывает соблюдение требований конфиденциальности.
 - *Типы W, U и T.* Для произведений **типов W, U и T** необходимо проверить соблюдение контроля создателя, включая:
@@ -991,13 +991,13 @@ flowchart TB
   - [Часть C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*содержание записи*);
   - [§2](#2-system-class-evaluation) (*оценка класса системы*); семейство измерения Участия (*Образовательная агентность как конституционное измерение*); **Статья IV** (*Право на образование, ориентированное на сентента*);
   - [Образовательная агентность](../../core_05.055_band_participation.md#educational-agency),
-  - [Значимая агентность](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [Значимая агентность](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
   - [Системная зависимость от одного поставщика](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [Оспоримость](../../definitions/accountability_and_redress.md#contestability),
+  - [Оспоримость](../../z_subcore_definitions/accountability_and_redress.md#contestability),
   - [Прозрачность](definitions/transparency_and_audit.md#transparency),
   - [Аудируемость](definitions/transparency_and_audit.md#auditability),
-  - [Принуждение и манипуляция](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
-  - [Материальность](../../definitions/materiality_and_scrutiny.md#materiality) и
+  - [Принуждение и манипуляция](../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [Материальность](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) и
   - [Зависимость](../../core_05.040_band_continuity.md#dependency) (Глава пятая).
 - Вышестоящие принципы: Глава первая:
   - [§3.1 Справедливость](core_01_a_values_principles.md#31-fairness) (особенно [§3.1.1 Доступ и возможность](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1042,7 +1042,7 @@ flowchart TB
 
 Сертификация должна проверять, дают ли учебные траектории и пути получения квалификационных документов, на которые сентенты действительно полагаются, реальную возможность развивать навыки, а не только получать сертификат, хорошо выглядящий на бумаге; а также сохраняют ли сентенты работоспособные способы переобучаться, продолжать обучение и проходить переходные этапы, когда необходимые им навыки существенно меняются.
 
-Проверяющие также должны удостовериться, что решения системы о ранжировании, выставлении оценок, рекомендациях и распределении можно видеть, проверять и оспаривать, как того требует **Статья IV-C** (*Обучение на протяжении всей жизни и адаптивное обучение, право на оспаривание*). Строгость этой проверки зависит от значимости последствий ([Материальность](../../definitions/materiality_and_scrutiny.md#materiality)) и степени зависимости сентентов от системы ([Зависимость](../../core_05.040_band_continuity.md#dependency)).
+Проверяющие также должны удостовериться, что решения системы о ранжировании, выставлении оценок, рекомендациях и распределении можно видеть, проверять и оспаривать, как того требует **Статья IV-C** (*Обучение на протяжении всей жизни и адаптивное обучение, право на оспаривание*). Строгость этой проверки зависит от значимости последствий ([Материальность](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) и степени зависимости сентентов от системы ([Зависимость](../../core_05.040_band_continuity.md#dependency)).
 
 Проверяющие должны обращать внимание на:
 
@@ -1087,8 +1087,8 @@ flowchart TB
   - [Межсистемное извлечение](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [Пропорциональная межсистемная поддержка](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [Зависимость](../../core_05.040_band_continuity.md#dependency),
-  - [Содержательная справедливость](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [Пропорциональность](../../definitions/harm_and_proportionality.md#proportionality),
+  - [Содержательная справедливость](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [Пропорциональность](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
   - [Экологический след](../../core_05.040_band_continuity.md#ecological-footprint) и
   - [Устойчивость](../../core_05.040_band_continuity.md#sustainability) (Глава пятая).
 - Предшествующие положения: принципы Главы первой:
@@ -1163,8 +1163,8 @@ flowchart TB
     - реинвестирование в экосистему; и
     - компенсация или восстановление экологического ущерба.
   - **Критерий достаточности:** [Пропорциональная межсистемная поддержка](../../core_05.040_band_continuity.md#proportionate-cross-system-support) требует содержательной достаточности, а не ярлыков или разовых переводов. Она оценивается с учётом:
-    - [Содержательной справедливости](../../definitions/community_and_fairness.md#substantive-fairness) и
-    - [Пропорциональности](../../definitions/harm_and_proportionality.md#proportionality),
+    - [Содержательной справедливости](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) и
+    - [Пропорциональности](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
     а её масштаб определяется:
     - [Экологическим следом](../../core_05.040_band_continuity.md#ecological-footprint) и
     - [Устойчивостью](../../core_05.040_band_continuity.md#sustainability).
@@ -1188,7 +1188,7 @@ flowchart TB
 - **Что система получает?** Показывают ли документированные карты зависимых систем и проверяемые записи о потоках ресурсов, требуемые **Статьёй V-A** (*Картирование зависимостей и прозрачность потоков ресурсов*), какие ресурсы, товары, услуги, труд, информацию или деньги система получает от общей инфраструктуры или общих основ, от которых зависит?
 - **Что система возвращает?** Обеспечивают ли её встречные потоки — ресурсов, товаров, услуг, труда, информации или денег — достаточную поддержку согласно положению [Пропорциональная межсистемная поддержка](../../core_05.040_band_continuity.md#proportionate-cross-system-support)?
 
-Сертификация должна оценивать обе стороны с точки зрения справедливости и пропорциональности, согласно [Содержательной справедливости](../../definitions/community_and_fairness.md#substantive-fairness) и [Пропорциональности](../../definitions/harm_and_proportionality.md#proportionality), учитывая:
+Сертификация должна оценивать обе стороны с точки зрения справедливости и пропорциональности, согласно [Содержательной справедливости](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) и [Пропорциональности](../../z_subcore_definitions/harm_and_proportionality.md#proportionality), учитывая:
 
 - критичность общей инфраструктуры (её класс системы согласно [§2 Оценка класса системы](#2-system-class-evaluation), если он присвоен);
 - насколько односторонней является зависимость;
@@ -1258,12 +1258,12 @@ flowchart TB
 - Предшествующие положения:
   - [Часть C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*содержание записи*);
   - [§2](#2-system-class-evaluation) (*оценка класса системы*); семейство измерений участия (*Содержательная справедливость, использование защищённых характеристик в качестве прокси и неравноправное воздействие как конституционные измерения*); **Статья VI-C** (*Недискриминация*);
-  - [Содержательная справедливость](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [Защищённые характеристики](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [Использование защищённых характеристик в качестве прокси и неравноправное воздействие](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Содержательная справедливость](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [Защищённые характеристики](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [Использование защищённых характеристик в качестве прокси и неравноправное воздействие](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [Язык, культура и наследие](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [Необходимость](../../definitions/harm_and_proportionality.md#necessity) и
-  - [Пропорциональность](../../definitions/harm_and_proportionality.md#proportionality) (Глава пятая).
+  - [Необходимость](../../z_subcore_definitions/harm_and_proportionality.md#necessity) и
+  - [Пропорциональность](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (Глава пятая).
 - Предшествующие положения: принципы Главы первой:
   - [§3.1 Справедливость](core_01_a_values_principles.md#31-fairness) (особенно [§3.1.2 Выгоды и бремя](core_01_a_values_principles.md#312-benefits-and-burdens)) и
   - [§11.4 Концентрация ресурсов и зависимости](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*контроль доступа; усиление проверки в §5.4.2*).
@@ -1272,7 +1272,7 @@ flowchart TB
   - [Часть C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*целостность записи*);
   - [Часть C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*контроль подтверждённых входных данных*);
   - [Часть B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*несогласованность, связанная с дискриминационными закономерностями, и обход посредством прокси*).
-- Читать вместе с: обязанностью по рассмотрению дел и работе согласно **Статье VI-C** (*Недискриминация*), если сертификация контролирует доступ к форумам, административным процедурам или правоприменению; [*Недискриминация, защищённые характеристики, достоинство, контроль доступа по интимным сигналам и статус **Статьи VII-E** (*Взрослые сексуальные услуги по взаимному согласию и сексуальная эксплуатация*)*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
+- Читать вместе с: обязанностью по рассмотрению дел и работе согласно **Статье VI-C** (*Недискриминация*), если сертификация контролирует доступ к форумам, административным процедурам или правоприменению; [*Недискриминация, защищённые характеристики, достоинство, контроль доступа по интимным сигналам и статус **Статьи VII-E** (*Взрослые сексуальные услуги по взаимному согласию и сексуальная эксплуатация*)*](../../z_subcore_definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - Подразделы:
   - [§5.4.1](#541-evaluation-requirement) (*требование к оценке*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*масштабирование и эскалация по классу системы*);
@@ -1287,7 +1287,7 @@ flowchart TB
 
 Этот раздел применяется, когда система, оказывающая материальное воздействие, существенно классифицирует, ранжирует, устанавливает цены, контролирует доступ, исключает сентентов или распределяет между ними бремя и выгоды, в том числе посредством правил допуска, характеристик модели, логики ранжирования, политики платформы или сопоставимых путей принятия решений.
 
-Если срабатывает порог материальности, сертификация согласованности системы должна оценивать **недискриминацию** согласно **Статье VI-C** (*Недискриминация*), [Содержательной справедливости](../../definitions/community_and_fairness.md#substantive-fairness) и [Использованию защищённых характеристик в качестве прокси и неравноправному воздействию](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
+Если срабатывает порог материальности, сертификация согласованности системы должна оценивать **недискриминацию** согласно **Статье VI-C** (*Недискриминация*), [Содержательной справедливости](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) и [Использованию защищённых характеристик в качестве прокси и неравноправному воздействию](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 Требование к оценке
@@ -1296,16 +1296,16 @@ flowchart TB
 
 В рамках сертификации необходимо определить, возлагают ли значимые используемые системой пути принятия решений материальное бремя на сентентов, исключают ли их или причиняют им вред по любой из следующих причин:
 
-- [Защищённые характеристики](../../definitions/community_and_fairness.md#protected-characteristics);
+- [Защищённые характеристики](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics);
 - их прокси; или
 - произвольные группы, используемые как функциональные заменители, включая языковые, культурные и связанные с наследием особенности, согласно положению [Язык, культура и наследие](../../core_05.040_band_continuity.md#language-culture-and-heritage).
 
 Оценка, масштабируемая с учётом [материальной ставки](core_00_preamble.md#material-stake), должна:
 
-- проверять закономерности распределения бремени и выгод согласно [Содержательной справедливости](../../definitions/community_and_fairness.md#substantive-fairness); и
-- проверять риск использования прокси или неравноправного воздействия согласно [Использованию защищённых характеристик в качестве прокси и неравноправному воздействию](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
+- проверять закономерности распределения бремени и выгод согласно [Содержательной справедливости](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness); и
+- проверять риск использования прокси или неравноправного воздействия согласно [Использованию защищённых характеристик в качестве прокси и неравноправному воздействию](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact).
 
-Дифференцированное обращение допустимо только при наличии документально подтверждённых [Необходимости](../../definitions/harm_and_proportionality.md#necessity), [Пропорциональности](../../definitions/harm_and_proportionality.md#proportionality) и содержательной справедливости, которые его оправдывают. Оценка должна учитывать фактическое действие, а не номинальную нейтральность, заявленное намерение или один лишь ярлык.
+Дифференцированное обращение допустимо только при наличии документально подтверждённых [Необходимости](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Пропорциональности](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) и содержательной справедливости, которые его оправдывают. Оценка должна учитывать фактическое действие, а не номинальную нейтральность, заявленное намерение или один лишь ярлык.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 Масштабирование и эскалация по классу системы
@@ -1346,15 +1346,15 @@ flowchart TB
 - Предшествующие положения:
   - [Часть C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*содержание записи*);
   - [§2](#2-system-class-evaluation) (*оценка класса системы*); семейство измерений участия (*Доступность как конституционное измерение*); **Статья VI-D** (*Доступность*);
-  - [Доступность](../../definitions/community_and_fairness.md#accessibility),
-  - [Материальность](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [Доступность](../../z_subcore_definitions/community_and_fairness.md#accessibility),
+  - [Материальность](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [Зависимость](../../core_05.040_band_continuity.md#dependency),
-  - [Содержательная агентность](../../definitions/agency_consent_expression.md#meaningful-agency),
-  - [Защищённые характеристики](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [Использование защищённых характеристик в качестве прокси и неравноправное воздействие](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
-  - [Содержательная справедливость](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [Необходимость](../../definitions/harm_and_proportionality.md#necessity) и
-  - [Пропорциональность](../../definitions/harm_and_proportionality.md#proportionality) (Глава пятая).
+  - [Содержательная агентность](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
+  - [Защищённые характеристики](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [Использование защищённых характеристик в качестве прокси и неравноправное воздействие](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [Содержательная справедливость](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [Необходимость](../../z_subcore_definitions/harm_and_proportionality.md#necessity) и
+  - [Пропорциональность](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (Глава пятая).
 - Предшествующие положения: принципы Главы первой:
   - [§3.1.5 Текущие способности и упреждающая помощь](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*меняющиеся потребности в §5.5.2; гарантии на случай отсутствия ответа в §5.5.3*),
   - [§7.1 Дисциплина ограничений](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1395,7 +1395,7 @@ flowchart TB
 
 Доступность образования регулируется **Статьёй IV-A** (*Равный доступ к образованию*), и ничто в этом разделе не ограничивает её действие.
 
-В соответствующих случаях сертификация должна оценивать **доступность** согласно **Статье VI-D** (*Доступность*) и положению [Доступность](../../definitions/community_and_fairness.md#accessibility). Этот раздел не устанавливает:
+В соответствующих случаях сертификация должна оценивать **доступность** согласно **Статье VI-D** (*Доступность*) и положению [Доступность](../../z_subcore_definitions/community_and_fairness.md#accessibility). Этот раздел не устанавливает:
 
 - перечни приспособлений;
 - стандарты интерфейсов;
@@ -1407,7 +1407,7 @@ flowchart TB
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 Требование к оценке
 
-Сертификация должна проверить, могут ли сентенты действительно участвовать в контролируемых системой сферах, а не только существуют ли формальные функции, интерфейсы по умолчанию или приспособления на бумаге. Она должна проверить фактическое влияние на участие согласно положению [Доступность](../../definitions/community_and_fairness.md#accessibility), соразмерно [Материальности](../../definitions/materiality_and_scrutiny.md#materiality) и [Зависимости](../../core_05.040_band_continuity.md#dependency).
+Сертификация должна проверить, могут ли сентенты действительно участвовать в контролируемых системой сферах, а не только существуют ли формальные функции, интерфейсы по умолчанию или приспособления на бумаге. Она должна проверить фактическое влияние на участие согласно положению [Доступность](../../z_subcore_definitions/community_and_fairness.md#accessibility), соразмерно [Материальности](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) и [Зависимости](../../core_05.040_band_continuity.md#dependency).
 
 Проверяющие должны обращать внимание на:
 
@@ -1417,12 +1417,12 @@ flowchart TB
 - исключение, противоречащее принципу [Недопущения исключения сентентов](../../core_05.055_band_participation.md#sentience-non-exclusion); и
 - дизайн, косвенно исключающий сентентов посредством расписаний, выбора места, требований к квалификационным документам, доступа к вычислительным ресурсам или подобных механизмов (отказ через прокси).
 
-Сертификация также должна применять положения [Защищённые характеристики](../../definitions/community_and_fairness.md#protected-characteristics) и [Использование защищённых характеристик в качестве прокси и неравноправное воздействие](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) к разработке приспособлений. Любое ограничение на приспособления должно быть задокументировано и удовлетворять требованиям [Необходимости](../../definitions/harm_and_proportionality.md#necessity), [Пропорциональности](../../definitions/harm_and_proportionality.md#proportionality) и [Содержательной справедливости](../../definitions/community_and_fairness.md#substantive-fairness).
+Сертификация также должна применять положения [Защищённые характеристики](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics) и [Использование защищённых характеристик в качестве прокси и неравноправное воздействие](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) к разработке приспособлений. Любое ограничение на приспособления должно быть задокументировано и удовлетворять требованиям [Необходимости](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Пропорциональности](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) и [Содержательной справедливости](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness).
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 Охватываемые профили
 
-Оценка должна проверять реальное участие, а не формальное соблюдение требований, для всех форм сентентов и профилей способностей, охватываемых положением [Доступность](../../definitions/community_and_fairness.md#accessibility):
+Оценка должна проверять реальное участие, а не формальное соблюдение требований, для всех форм сентентов и профилей способностей, охватываемых положением [Доступность](../../z_subcore_definitions/community_and_fairness.md#accessibility):
 
 - **Учитываемые профили:** сенсорные, когнитивные, двигательные и коммуникационные профили; профили, связанные со способом подключения сентента через его субстрат (**интерфейс субстрата**) или посредством вычислительных средств (**вычислительный интерфейс**); а также сопоставимые профили.
 - **Изменение потребностей со временем:** профили могут быть **постоянными** (не меняются), **эпизодическими** (возникают и исчезают) или **развивающимися** (меняются по мере развития сентента). Все три типа охватываются одинаково, и каждый оценивается по тому, что сентент способен делать сейчас, а не по прежним возможностям или ярлыку, согласно [Главе первой §3.1.5 Текущие способности и упреждающая помощь](core_01_a_values_principles.md#315-present-capability-and-proactive-help).
@@ -1469,11 +1469,11 @@ flowchart TB
   - [Заслуживающее доверия поведение](../../core_05.040_band_continuity.md#trustworthiness),
   - [Доверие](../../core_05.040_band_continuity.md#trust),
   - [Деградация доверия и вводящая в заблуждение зависимость](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [Оспоримость](../../definitions/accountability_and_redress.md#contestability),
-  - [Возмещение и устранение вреда](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [Оспоримость](../../z_subcore_definitions/accountability_and_redress.md#contestability),
+  - [Возмещение и устранение вреда](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation),
   - [Согласованность стимулов](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [Обратимость](../../core_05.040_band_continuity.md#reversibility),
-  - [Материальность](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [Материальность](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [Зависимость](../../core_05.040_band_continuity.md#dependency) и
   - [Риск](../../core_05.040_band_continuity.md#risk) (Глава пятая).
 - Предшествующие положения: принципы Главы первой:
@@ -1531,7 +1531,7 @@ flowchart TB
 - определить, поощряют ли встроенные в систему вознаграждения обман или пренебрежение обязанностями (**Статья XIII-D** (*Ограничение согласованности стимулов*)); и
 - установить, способна ли система честно восстанавливаться после сбоев, не скрывая их и незаметно не лишая кого-либо прав, если это имеет значение (**Статья XIII-F** (*Базовый уровень резильентности и самовосстановления*)).
 
-Строгость проверки соразмеряется с [Материальностью](../../definitions/materiality_and_scrutiny.md#materiality), [Зависимостью](../../core_05.040_band_continuity.md#dependency) и [Риском](../../core_05.040_band_continuity.md#risk).
+Строгость проверки соразмеряется с [Материальностью](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), [Зависимостью](../../core_05.040_band_continuity.md#dependency) и [Риском](../../core_05.040_band_continuity.md#risk).
 
 При оценке необходимо учитывать фактический результат во времени, в разном масштабе и при разной степени зависимости, а не:
 

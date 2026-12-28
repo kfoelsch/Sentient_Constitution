@@ -216,7 +216,7 @@ Se um limite impedir validação independente significativa, as alegações de c
 
 **Criptografia e tratamento por tipo de informação:**
 
-- devem estar alinhados à Constituição, ao [Subcore 4-A — Tipos de dados](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) e à [CS-4.305 — Tipos e tratamento de informações](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling);
+- devem estar alinhados à Constituição, ao [Subcore 4-A — Tipos de dados](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) e à [CS-4.305 — Tipos e tratamento de informações](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling);
 - ainda devem permitir verificação plena da conformidade sob este Subcore, quando materialmente relevante; e
 - não devem substituir [Verdade](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) ou [Segurança](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), nem os deveres das **seções 4**, **5** ou **6**.
 

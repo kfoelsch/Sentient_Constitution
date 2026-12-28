@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.080_public_tax_office.md",
+  "source_file": "z_subcore_offices/subcore_07.080_public_tax_office.md",
   "source_file_sha256": "284c7f04e4dc14f415e7dafe68f3fd6f9aedac817a549a1b3f550bf3ad546b1f",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at e24c3959bb73302a6dbd6fb9b3c5c44ce6fc1bcf (move 1575) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."

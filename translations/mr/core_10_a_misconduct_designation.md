@@ -154,7 +154,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [आवश्यकता](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">व्याख्या:</span></strong> [आवश्यकता](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 *सोप्या भाषेत: मूल्यमापक आधी अध्याय आठ प्रभाव स्लॉट स्वीकारतात, मग काय घडले याचे एक सुसंगत चित्र बांधतात: एक प्रसंग, एक टिकणारी मोहीम, किंवा दुसरी एकीकृत घटना. ते सहा तपास — हेतू, अभिलेख, मागे-ओढणे, प्रत्यक्ष-जगातील अडथळा, सक्तीने ताबा, आणि उपायांचे व्यावहारिक रद्दीकरण — वापरून ठरवतात की संविधान-विरोधी नामांकन लागू होते का. तातडीने दुरुस्त केलेली खरी मसुदा चूक काही बदल किंवा अभिलेख प्रकरणांत नामांकन हरवू शकते, पण खऱ्या बंडखोरी मार्गाला सूट देत नाही. नामांकन खेळण्यासाठी एक योजना फोडू नये.*
 
@@ -302,10 +302,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">व्याख्या · मूल्यमापन · अनुपालन</span></strong></summary>
 
-- [उपचार आणि दुरुस्ती](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [पुनर्स्थापना न्याय](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [उपचार आणि दुरुस्ती](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [पुनर्स्थापना न्याय](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
 - [उत्तरदायित्व](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

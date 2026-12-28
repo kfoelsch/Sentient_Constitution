@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -116,7 +116,7 @@
 - **چگونه اندازه بگیریم و ارزیابی کنیم**
   - **سنجهٔ اولیه:** [خانوادهٔ اندازه‌گیری نظارت](apex_oversight_leg.md#oversight-measurement-family) — *آیا حس‌مندان می‌توانند ببینند، راستی‌آزمایی کنند و به آنچه نظام‌ها بازنمایی می‌کنند تکیه کنند؟* اینجا بپرسید آیا oversight depth and verification burden match the system's real stake, impact, dependency, و risk — نه طبقهٔ پایین خودتخصیص.
 
-    **ارزیابی اصلی:** طبقهٔ واقعی را طبق قواعد اجرایی به کار ببرید و همراه با [اهمیت مادی](../../../definitions/materiality_and_scrutiny.md#materiality) و [یکپارچگی مرز سامانه](../../../core_05.040_band_continuity.md#system-boundary-integrity) بخوانید. طبقهٔ پایینِ خودتعیین‌شده یا غیررسمی کافی نیست اگر اثرهای کامل سامانه به [نظارت](apex_oversight_leg.md#oversight-constitutional) یا حکمرانی قوی‌تری نیاز داشته باشد. بازبینی کل‌سامانه طبق [فصل نهم §3 ارزیابی کل‌سامانه](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)، [§4 ارزیابی‌ها در موارد مقتضی](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated) و [§5 ارزیابی‌های کف حقوق و حوزه‌ها](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) بر حسب طبقه مقیاس می‌گیرد:
+    **ارزیابی اصلی:** طبقهٔ واقعی را طبق قواعد اجرایی به کار ببرید و همراه با [اهمیت مادی](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) و [یکپارچگی مرز سامانه](../../../core_05.040_band_continuity.md#system-boundary-integrity) بخوانید. طبقهٔ پایینِ خودتعیین‌شده یا غیررسمی کافی نیست اگر اثرهای کامل سامانه به [نظارت](apex_oversight_leg.md#oversight-constitutional) یا حکمرانی قوی‌تری نیاز داشته باشد. بازبینی کل‌سامانه طبق [فصل نهم §3 ارزیابی کل‌سامانه](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)، [§4 ارزیابی‌ها در موارد مقتضی](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated) و [§5 ارزیابی‌های کف حقوق و حوزه‌ها](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) بر حسب طبقه مقیاس می‌گیرد:
     - **Class A**, **Class B**, و **Class C** — full depth, mandatory;
     - **Class L** — الزامی، اما اندازه‌گرفته با اثر؛ و
     - **Class P** — تشویق می‌شود تا وقتی نظام به‌درستی **Class P** است.
@@ -140,7 +140,7 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - چارچوب قانون اساسی: [چهارگانهٔ قانون اساسی](../../../core_00.000_preamble.md#constitutional-tetrad) — نظارت، پاسخ‌گویی و به‌موقع‌بودن؛ [دو هدف قانون اساسی](../../../core_00.000_preamble.md#two-constitutional-aims)؛ و تناسب با منفعت مادی.
-- پیوندهای بعدی: [اهمیت مادیِ حوزه‌ویژه](../../../definitions/materiality_and_scrutiny.md#domain-specific-materiality)، فصل هفتم §3، **CS-3** و [طرفِ دارای منشور](../../../core_05.040_band_continuity.md#chartered-party).
+- پیوندهای بعدی: [اهمیت مادیِ حوزه‌ویژه](../../../z_subcore_definitions/materiality_and_scrutiny.md#domain-specific-materiality)، فصل هفتم §3، **CS-3** و [طرفِ دارای منشور](../../../core_05.040_band_continuity.md#chartered-party).
 - همراه با اهمیت مادی حوزه‌ویژه، طرفِ دارای منشور، نظام، نهاد، خط کنترل مادی، حکمرانی و قید یکپارچگی اهمیت مادی خوانده شود.
 - طرفِ بهره‌بردار همان طرفی است که نه پرسشِ اهمیت مادی حوزه‌ویژه درباره‌اش مطرح می‌شود، پیش از آنکه معلوم باشد نظام، نهاد یا گروهی کوچک‌تر است. دامنه‌اش از نظام، نهاد و طرفِ دارای منشور گسترده‌تر است. هر طرفِ دارای منشور، طرفِ بهره‌بردار است؛ اما طرفِ Class P که منشور نظام یا نهاد منتشر نکرده، طرفِ دارای منشور نیست. آزمون، قاعدهٔ تجمیع و مسیر اعتراض در تعریف اهمیت مادی حوزه‌ویژه آمده‌اند. نام‌گذاری، تکلیف، طبقه یا مانعی نمی‌افزاید.
 
@@ -231,9 +231,9 @@
       - **مادی نیست اگر:** صندوق مشترک اعضا صرف مواد و نیازهای خود گروه شود، یا فهرست تماس‌ها با آگاهی اعضا فقط برای اطلاع‌رسانی خود گروه نگهداری شود.
       - **متولیان:** **ماده II-E** (*رسیدگی به داده و وابستگی شبکه‌ای*)، **ماده IX** (*بازنمایی، داده تجربی و حقوق انتشار*)، **ماده XVI** (*ممیزی، شفافیت و راستی‌آزمایی مستقل*) و [فصل دهم §3.7 امانت‌داری سوابق و اختیار گشودن](../core_11_standing_assessment.md#5-record-custody-and-opening-authority).
     - <a id="domain-specific-materiality-information"></a>**اطلاعات و حقیقت.** *آیا دیگران هنگام تصمیم‌گیری درباره ایمنی، پول، سلامت، حقوق یا جایگاه، به گفته طرفِ بهره‌بردار به‌عنوان حقیقت اتکا می‌کنند؟*
-      - **مادی است اگر:** طرفِ بهره‌بردار چیزی را بیان، منتشر، رتبه‌بندی یا گواهی کند که دیگران به‌طور قابل‌پیش‌بینی برای این تصمیم‌ها درست می‌پندارند و دامنه‌اش فراتر از کسانی است که منبع را می‌شناسند؛ یا زیرساخت [فضای اطلاعاتی](../../../definitions/privacy_and_information.md#info-sphere)، مانند سکو، نمایه یا رتبه‌بندی را اداره کند که دیگران برای یافتن یا ارزیابی اطلاعات به کار می‌برند.
+      - **مادی است اگر:** طرفِ بهره‌بردار چیزی را بیان، منتشر، رتبه‌بندی یا گواهی کند که دیگران به‌طور قابل‌پیش‌بینی برای این تصمیم‌ها درست می‌پندارند و دامنه‌اش فراتر از کسانی است که منبع را می‌شناسند؛ یا زیرساخت [فضای اطلاعاتی](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)، مانند سکو، نمایه یا رتبه‌بندی را اداره کند که دیگران برای یافتن یا ارزیابی اطلاعات به کار می‌برند.
       - **مادی نیست اگر:** نظر، هنر، روایت شخصی یا مکاتبه آشکارا به‌عنوان همان عرضه شود؛ یا اطلاعات درست میان کسانی به اشتراک گذاشته شود که منبع را می‌شناسند.
-      - **متولیان:** [حقیقت (قید قانون اساسی)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint)، **ماده IX-C** (*انتشار درست و محدودیت‌های انتشار پراثر*)، **ماده XIII-C** (*منع اعتماد کاذب و اتکای گمراه‌کننده*) و **ماده XV** (*درستی فضای اطلاعاتی*).
+      - **متولیان:** [حقیقت (قید قانون اساسی)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint)، **ماده IX-C** (*انتشار درست و محدودیت‌های انتشار پراثر*)، **ماده XIII-C** (*منع اعتماد کاذب و اتکای گمراه‌کننده*) و **ماده XV** (*درستی فضای اطلاعاتی*).
     - <a id="domain-specific-materiality-dependence"></a>**وابستگی و خروج.** *اگر دیگران طرفِ بهره‌بردار را ترک کنند، جایگزینش کنند یا طرفِ بهره‌بردار از کار بیفتد، آیا چیز واقعی‌ای از دست می‌دهند؟*
       - **مادی است اگر:** دیگران چنان به طرفِ بهره‌بردار متکی شده‌اند که کاهش فعالیت، جایگزینی یا ترک آن برایشان هزینه مادی داشته باشد (دسترسی، داده، درآمد، اجتماع یا زمانی که به‌آسانی جبران نمی‌شود)؛ یا شکست یا کناره‌گیری آن به دیگران سرایت کند ([وابستگی](../../../core_05.040_band_continuity.md#dependency)، [شکست آبشاری](../../../core_05.040_band_continuity.md#cascading-failure)).
       - **مادی نیست اگر:** دیگران بتوانند بدون زیان مادی از آن اتکا دست بکشند.
@@ -315,7 +315,7 @@
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
 - اصول مرتبط در ادامه: [Chapter Nine §3 Whole-System Certification Evaluation](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (9.000 §3) تا [§5 Rights-Floor and Domain Evaluations](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)؛ [2.1. Non-Negotiable Constraints: Safety and Truth](../../../core_01.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (مسیرهای تضعیف **Safety** / **Truth**).
-- خوانده شود با: [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [اهمیت مادی سیستمی](../../../core_03.000_definitions_home.md#accountability-band), [خطر](../../../core_05.040_band_continuity.md#risk), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), و [عاملیت معنادار](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- خوانده شود با: [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination), [اهمیت مادی سیستمی](../../../core_03.000_definitions_home.md#accountability-band), [خطر](../../../core_05.040_band_continuity.md#risk), [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), و [عاملیت معنادار](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -327,7 +327,7 @@
   - **در گستره:** افت غیرجزئی در اینکه شرط قانون اساسی حمایت‌شده چقدر خوب برقرار می‌ماند، پوشاندن:
     - [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی); or
-    - [عاملیت معنادار](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [عاملیت معنادار](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **بیرون گستره:** افت جزئی سنجه‌های عملیاتی یا توان عملی نظام، نگهداری برنامه‌ریزی‌شده، یا پرش‌های موقت که ایمنی، یکپارچگی معرفتی یا عاملیت معنادار را به‌معنا کاهش نمی‌دهند.
 <a id="material-degradation-a"></a>
 - **چگونه اندازه بگیریم و ارزیابی کنیم**
@@ -340,7 +340,7 @@
 <a id="material-degradation-c"></a>
 - **چه باید برقرار بماند**
   - **شکست اولیه:** material degradation not treated as material under [تعیین اهمیت مادی](materiality_and_scrutiny.md#مادیity-determination).
-  - **شکست ثانویه:** keeping proxy indicators looking stable while [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), or [عاملیت معنادار](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **شکست ثانویه:** keeping proxy indicators looking stable while [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint), [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی), or [عاملیت معنادار](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/privacy_and_information.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/privacy_and_information.md)
 
 # Privacy And Information
 
@@ -11,7 +11,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">الإحالات</span></strong></summary>
 
-- عنصر في العنقود: [*فضاء المعلومات والتعبير والنشاط الصحفي والإعلامي وحسن النية (نزاهة النشر المحددة بالنشر)*](../../../definitions/privacy_and_information.md#info-sphere).
+- عنصر في العنقود: [*فضاء المعلومات والتعبير والنشاط الصحفي والإعلامي وحسن النية (نزاهة النشر المحددة بالنشر)*](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
 
 </details>
 
@@ -25,7 +25,7 @@
     - حماية المصادر؛
     - التحقيق؛ و
     - النشر.
-    ويمارس أصحاب الإحساس الذين يؤدون هذا العمل أرضية الحقوق المتعلقة بـ[التعبير](../../../core_05.055_band_participation.md#expression) و[التجمع](../../../definitions/collective_choice_and_association.md#assembly)، وتوفر لهم [حماية التدقيق المشدد](materiality_and_scrutiny.md#التدقيق-المشدد) بموجب [المادة XI-C](../core_06_rights_part_b.md#article-xi-c-الصحافة-والنشاط-الصحفي) (*النشاط الصحفي والإعلامي*) في مواجهة إجراءات الدولة والمشغلين الهادفة إلى إعاقة هذا النشاط.
+    ويمارس أصحاب الإحساس الذين يؤدون هذا العمل أرضية الحقوق المتعلقة بـ[التعبير](../../../core_05.055_band_participation.md#expression) و[التجمع](../../../z_subcore_definitions/collective_choice_and_association.md#assembly)، وتوفر لهم [حماية التدقيق المشدد](materiality_and_scrutiny.md#التدقيق-المشدد) بموجب [المادة XI-C](../core_06_rights_part_b.md#article-xi-c-الصحافة-والنشاط-الصحفي) (*النشاط الصحفي والإعلامي*) في مواجهة إجراءات الدولة والمشغلين الهادفة إلى إعاقة هذا النشاط.
   - **خارج النطاق:** التصاريح الصحفية والألقاب المؤسسية والخطاب التجاري العادي الذي لا يؤدي وظيفة الصحافة من خلال جمع الأخبار أو التحقيق أو النشر.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **كيفية القياس والتقييم**
@@ -40,5 +40,5 @@
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **ما يجب تحققه**
   - **الإخفاق الأساسي:** إجراءات الدولة أو المشغل الهادفة إلى إعاقة النشاط الصحفي التي لا تجتاز تحليل القيود وفق التدقيق المشدد؛
-  - **الإخفاق الثانوي:** توسيع [حسن النية](../../../definitions/truth_and_publication.md#good-faith) أو **المادة IX-C** (*صدق النشر وقيود النشر عالي الأثر*) على نحو يحجب التقارير النقدية المشروعة أو النشر الاستقصائي أو المعارضة؛
+  - **الإخفاق الثانوي:** توسيع [حسن النية](../../../z_subcore_definitions/truth_and_publication.md#good-faith) أو **المادة IX-C** (*صدق النشر وقيود النشر عالي الأثر*) على نحو يحجب التقارير النقدية المشروعة أو النشر الاستقصائي أو المعارضة؛
   - **الإخفاق الثالثي:** استخدام التصاريح أو الوضع المؤسسي أو الخطاب التجاري العادي معياراً للصحافة، مع غياب جمع الأخبار أو التحقيق أو النشر الذي يؤدي وظيفة الصحافة.

@@ -4,14 +4,14 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
 
 #### Thời hạn khắc phục theo hạng
 
-> English source: [Class Repair Window](../../../../definitions/accountability_and_redress.md#class-repair-window)
+> English source: [Class Repair Window](../../../../z_subcore_definitions/accountability_and_redress.md#class-repair-window)
 
 ## Truy nguyên
 
 - Chủ sở hữu chính thức: [Chương Mười sáu §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window).
-- Nguồn thượng tầng: [Tính kịp thời](../../../../definitions/apex_timeliness_leg.md#timeliness-constitutional); **Article XXX-C**.
+- Nguồn thượng tầng: [Tính kịp thời](../../../../z_subcore_definitions/apex_timeliness_leg.md#timeliness-constitutional); **Article XXX-C**.
 - Thành phần cụm: không có.
-- Đọc cùng [Giải quyết kịp thời](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution), [Bậc trọng yếu](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier), [Mục tiêu tiếp nhận](../../../../definitions/timing_and_urgency.md#defc-i24-intake-target) và [Sơ đồ vai trò trong Hiến chương](../../../../definitions/systems_institutions_charters.md#defc-s92-charter-role-map).
+- Đọc cùng [Giải quyết kịp thời](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s121-timely-resolution), [Bậc trọng yếu](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier), [Mục tiêu tiếp nhận](../../../../z_subcore_definitions/timing_and_urgency.md#defc-i24-intake-target) và [Sơ đồ vai trò trong Hiến chương](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s92-charter-role-map).
 
 *Nói đơn giản: khi một quy trình hiến định bị gián đoạn, chẳng hạn vị trí bắt buộc bị khuyết hoặc tài liệu phải công bố bị thất lạc, bên chịu trách nhiệm phải phản hồi và khắc phục theo thời hạn của hạng mình. Hạng có mức độ trọng yếu cao nhất cần thời hạn nhanh hơn, còn hạng nhỏ và giới hạn có thời hạn dài hơn. Người khác phải đảm nhiệm thay cho đến khi khắc phục xong.*
 
@@ -20,10 +20,10 @@ Unreviewed draft. English source SHA-256: 7ca6a125b02789787c1be11756abdd72df3956
   - **Quy tắc:** Tính các giới hạn phản hồi và giải quyết từ thông báo đã ghi nhận, theo mức tương ứng với hạng của bên chịu trách nhiệm.
   - **Không phải biện hộ:** Thời hạn không được ghi nhận hoặc không được xác định không tạo thành thời hạn khắc phục theo hạng.
   - **Ngoài phạm vi:** Tranh chấp về nội dung vụ việc, vốn áp dụng bậc trọng yếu của vụ việc; sự cố có quy tắc cụ thể hơn đặt ra thời hạn riêng; và các con số do [Subcore 15-B §3](../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) quy định tại nơi chủ quản.
-  - **Phụ thuộc:** [Giải quyết kịp thời](../../../../definitions/accountability_and_redress.md#defa-s121-timely-resolution) và [Bậc trọng yếu](../../../../definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). Quy tắc nằm tại [Chương Mười sáu §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window); mục này chỉ nêu ý nghĩa ở Chương Ba.
+  - **Phụ thuộc:** [Giải quyết kịp thời](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s121-timely-resolution) và [Bậc trọng yếu](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defc-i27-materiality-tier). Quy tắc nằm tại [Chương Mười sáu §5](../../../../core_15.000_forum_families_escalation_timeliness_support.md#class-repair-window); mục này chỉ nêu ý nghĩa ở Chương Ba.
 <a id="class-repair-window-a"></a>
 - **Đo lường và đánh giá**
-  - **Thước đo chính:** [Nhóm đo lường tính kịp thời](../../../../definitions/apex_timeliness_leg.md#measuring-timeliness).
+  - **Thước đo chính:** [Nhóm đo lường tính kịp thời](../../../../z_subcore_definitions/apex_timeliness_leg.md#measuring-timeliness).
   - **Đánh giá chính:** Xác định mỗi sự cố có được ghi nhận và phản hồi, có người thay thế trong thời hạn phản hồi, và được khắc phục rồi công bố trong thời hạn giải quyết hay không.
 <a id="class-repair-window-c"></a>
 - **Điều phải được bảo đảm**

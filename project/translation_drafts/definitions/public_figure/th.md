@@ -4,7 +4,7 @@
 
 ## ที่มาและความเชื่อมโยง
 
-- การใช้ต่อเนื่อง: [Subcore 7-I §8 Privacy and What It Keeps](../../../../subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps) ต้องระบุชื่อบุคคลในทะเบียนอิทธิพล แม้บุคคลนั้นพูดเพียงเพื่อส่วนได้เสียของตนเอง
+- การใช้ต่อเนื่อง: [Subcore 7-I §8 Privacy and What It Keeps](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps) ต้องระบุชื่อบุคคลในทะเบียนอิทธิพล แม้บุคคลนั้นพูดเพียงเพื่อส่วนได้เสียของตนเอง
 - องค์ประกอบกลุ่ม: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration)
 - อ่านร่วมกับ [Interested Party](governance_architecture.md#defa-s46-interested-party), [Major Influencer](governance_architecture.md#defa-s47-major-influencer) และ [Primary Role](governance_architecture.md#defa-s35-primary-role)
 - ชั้นที่ใช้: ชั้นสัญญาตามรัฐธรรมนูญ (CCL) และการมีส่วนร่วมของระบบผู้มีส่วนได้เสีย (SSP) ตาม [Preamble §3.2](../../../../core_00.000_preamble.md#32-governance-layers)

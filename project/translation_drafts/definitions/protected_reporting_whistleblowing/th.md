@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">การสืบย้อน</span></strong></summary>
 
 - แหล่งปลายน้ำ: [2.1 ข้อจำกัดที่ต่อรองไม่ได้: ความปลอดภัยและความจริง](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 การประเมินรับรองทั้งระบบ](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 การประเมินฐานสิทธิและโดเมน](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — เมื่อการรายงานให้หลักฐานด้านความปลอดภัย ความจริง ความรับผิดรับชอบ หรือความเสี่ยงที่มีสาระสำคัญ
-- องค์ประกอบกลุ่ม: [การรายงานที่ได้รับความคุ้มครองและการต่อต้านการตอบโต้](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- องค์ประกอบกลุ่ม: [การรายงานที่ได้รับความคุ้มครองและการต่อต้านการตอบโต้](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - อ่านร่วมกับ:
-  - [ความรับผิดรับชอบ](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [ความสามารถในการโต้แย้ง](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [ความสามารถในการตรวจสอบ](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [การเก็บรักษาหลักฐาน](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [ความโปร่งใส](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [การเยียวยาและแก้ไข](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [การตอบโต้การรายงานที่ได้รับความคุ้มครองและการขัดขวางการเข้าถึง](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [ความรับผิดรับชอบ](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [ความสามารถในการโต้แย้ง](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [ความสามารถในการตรวจสอบ](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [การเก็บรักษาหลักฐาน](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [ความโปร่งใส](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [การเยียวยาและแก้ไข](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [การตอบโต้การรายงานที่ได้รับความคุ้มครองและการขัดขวางการเข้าถึง](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **นอกขอบเขต:** ข้อคิดเห็นในที่ทำงานตามปกติ กล่องข้อเสนอแนะ หรือข้อร้องเรียนส่วนตัวที่ไม่อ้างความคุ้มครองการรายงานตามรัฐธรรมนูญ
 <a id="protected-reporting-whistleblowing-a"></a>
 - **วิธีวัดและประเมิน**
-  - **ตัวชี้วัดหลัก:** [กลุ่มการวัดความรับผิดรับชอบ](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — ตรวจว่าสิ่งมีความรู้สึกสามารถรายงานข้อกังวลร้ายแรงได้อย่างปลอดภัย และรายงานได้รับการรับ เก็บรักษา และทบทวนหรือไม่
+  - **ตัวชี้วัดหลัก:** [กลุ่มการวัดความรับผิดรับชอบ](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — ตรวจว่าสิ่งมีความรู้สึกสามารถรายงานข้อกังวลร้ายแรงได้อย่างปลอดภัย และรายงานได้รับการรับ เก็บรักษา และทบทวนหรือไม่
 
-    **การประเมินหลัก:** ดูหน้าที่ของรายงาน ไม่ใช่เพียงชื่อ รวมถึงการส่งต่อภายใน การรายงานภายนอกผ่านช่องทางกำกับดูแลหรือเวทีที่ได้รับอนุญาต การเก็บรักษาหลักฐาน และการมีส่วนร่วมโดยสุจริตในการตรวจสอบหรือทบทวน [การเก็บรักษาหลักฐาน](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **ตัวชี้วัดรอง:** [ความรับผิดรับชอบ](../../../../definitions/apex_accountability_leg.md#accountability), [ความสามารถในการโต้แย้ง](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [การเก็บรักษาหลักฐาน](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [ความสามารถในการตรวจสอบ](../../../../definitions/transparency_and_audit.md#defo11-auditability) — ตัวชี้วัดร่วมที่อาจทำให้การรายงานล้มเหลวแม้มีช่องทางเป็นทางการ
+    **การประเมินหลัก:** ดูหน้าที่ของรายงาน ไม่ใช่เพียงชื่อ รวมถึงการส่งต่อภายใน การรายงานภายนอกผ่านช่องทางกำกับดูแลหรือเวทีที่ได้รับอนุญาต การเก็บรักษาหลักฐาน และการมีส่วนร่วมโดยสุจริตในการตรวจสอบหรือทบทวน [การเก็บรักษาหลักฐาน](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **ตัวชี้วัดรอง:** [ความรับผิดรับชอบ](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [ความสามารถในการโต้แย้ง](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [การเก็บรักษาหลักฐาน](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [ความสามารถในการตรวจสอบ](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — ตัวชี้วัดร่วมที่อาจทำให้การรายงานล้มเหลวแม้มีช่องทางเป็นทางการ
 
     **การประเมินรอง:** ผู้รายงานไม่จำเป็นต้องระบุปัญหากฎหมายอย่างสมบูรณ์ ความคุ้มครองใช้เมื่อมีเหตุผลสมควรและใช้ช่องทางเหมาะสมกับสถานการณ์
 <a id="protected-reporting-whistleblowing-c"></a>

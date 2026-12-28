@@ -442,7 +442,7 @@ LEQU_CALIBRATION_REFERENCE.md มีวิธีอ้างอิงและ�
 
 ตัวอย่าง 8 วัดการมีส่วนร่วมที่ตรวจสอบแล้วของการฟื้นฟูริมน้ำร่วมกัน จากข้อเท็จจริงคำถาม 1 ถึงผลคำถาม 2 ตัวอย่าง 9 วัดการละเมิดจากความประมาทของผู้ดูแลลุ่มน้ำที่ปกปิดผลทดสอบ โดยประโยชน์ที่เชื่อมโยงไม่หักล้าง ตัวอย่าง CJS-14.105 ไม่เพิ่มกฎ
 
-[CJS-14.105 §8](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
+[CJS-14.105 §8](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-8-riparian-cooperative-restoration-contribution-measurement) · [CJS-14.105 §9](../../../../z_corpus_joint_structure/cjs_14.105_application_vignettes.md#cjs-14105-9-watershed-steward-negligence-with-concealed-test-results-violation-measurement)
 
 <!-- Existing draft excerpt: standing_other_locales/th__section_11_guide_partial.md; unreviewed. -->
 

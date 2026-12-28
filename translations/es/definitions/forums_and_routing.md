@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/forums_and_routing.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/forums_and_routing.md)
 
 # Forums And Routing
 

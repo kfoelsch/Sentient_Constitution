@@ -12,15 +12,15 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - En amont: [Chapitre Deux §3.1 Équité](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [Chapitre Deux §3.1.3 Traitement équitable](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - En aval: [12. Processus de résolution des collisions constitutionnelles](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) et [Chapitre Deux §12.1.5 Test de décision en cas de collision de droits](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) — La procédure, les motifs et le réexamen préservent l’intégrité des collisions de droits.
-- Composante du groupe: [groupe dépendant Équité substantielle et procédurale](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Composante du groupe: [groupe dépendant Équité substantielle et procédurale](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - À lire avec:
-  - [Procédure régulière](../../../../definitions/accountability_and_redress.md#defa-s18-due-process),
-  - [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Redevabilité](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Décision et résolution des différends](../../../../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Réparation et remédiation](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), et
-  - [Équité substantielle](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - [Procédure régulière](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process),
+  - [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Redevabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Décision et résolution des différends](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [Réparation et remédiation](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), et
+  - [Équité substantielle](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 </details>
 
@@ -35,21 +35,21 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
     - **Règle:** Appliquer la procédure requise aux décisions matérielles touchant les droits dans leur contexte.
     - **N’est pas une défense:** Une procédure formellement documentée ne prouve pas l’équité lorsque les garanties requises échouent.
   - **Hors du champ:**
-    - [Équité substantielle](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness) comme seule comparaison des résultats ; ou
+    - [Équité substantielle](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) comme seule comparaison des résultats ; ou
     - communication de courtoisie ordinaire hors d’une décision matérielle touchant les droits.
 
 <a id="procedural-fairness-constitutional-a"></a>
 
 - **Mesure principale**
-  - **famille de mesure de la Participation:** [famille de mesure de la Participation](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Les êtres sentients concernés peuvent-ils participer équitablement par la voix, l’accès, la délibération honnête, l’apprentissage et la confidentialité ? Vérifier si, en pratique, ils peuvent comprendre, contester et obtenir un réexamen.
+  - **famille de mesure de la Participation:** [famille de mesure de la Participation](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Les êtres sentients concernés peuvent-ils participer équitablement par la voix, l’accès, la délibération honnête, l’apprentissage et la confidentialité ? Vérifier si, en pratique, ils peuvent comprendre, contester et obtenir un réexamen.
 
     **Évaluation principale:** Évaluer si ces capacités existent en pratique pour la décision considérée.
 
   - **Mesure secondaire:** Ces facteurs peuvent compromettre l’équité malgré les étapes formelles.
-    - [Équité substantielle](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)
-    - [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [Procédure régulière](../../../../definitions/accountability_and_redress.md#defa-s18-due-process)
-    - [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability)
+    - [Équité substantielle](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+    - [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
+    - [Procédure régulière](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process)
+    - [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)
 
     **Évaluation secondaire:** Adapter la procédure à l’impact matériel, à l’urgence, à la dépendance, au risque et à la réversibilité. Les limites d’urgence ou de faisabilité ne modifient le délai ou la forme que dans la mesure justifiée. Préserver alors, selon les besoins, le réexamen ultérieur, les motifs et la restauration.
 

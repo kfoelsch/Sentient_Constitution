@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_18.000_enforcement.md",
-  "source_file_sha256": "974a30c8a1bb51b3706b91bfb33e0f9916c8df3c5283e1e4ea3ddc17a742dbf6",
+  "source_file_sha256": "d8325b486b389f6ce9661635ceb96e957b357c29ff36bde8ba8c77e2b0eb5902",
   "comparison_source": {
     "note": "Scoped citation-title, link-target, and navigation changes were checked against the signed historical baseline. Changed operative headings retain their earlier source pins for review. The current whole file has not been re-signed."
   },
@@ -135,7 +135,7 @@
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "dd9de146f4c666dc35ca73b914b22e4d9fb6ef804dc6549297e165730d61700f",
+      "source_section_sha256": "d84ce0fdcd3fdeec6b5bb130ed4a59f79d2b31352186241061880cff1af380bb",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -238,7 +238,7 @@
     "2": {
       "source_title": "2. Why Enforcement Exists",
       "source_anchor": "2-why-enforcement-exists",
-      "source_section_sha256": "59b624d8e881bff581eeb9ed2e0f0453891ff3d7bb2145d9617b4f1e193905f1",
+      "source_section_sha256": "791e90f5a2ba2a75626aac578cf8b54968f8cfc7eead9dffa224beb797963965",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -445,7 +445,7 @@
     "4": {
       "source_title": "4. Who Carries Out Binding Orders",
       "source_anchor": "4-who-carries-out-binding-orders",
-      "source_section_sha256": "d6afe994d739dffd50906240794317d2ff9e68a666dcf7303789915a15c90b68",
+      "source_section_sha256": "a87da616f2d0887ab54f7c47a320d1dedeab7f6b91e829b4e03dbcf7a7a5351f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -754,7 +754,7 @@
     "4.3": {
       "source_title": "4.3 Separation, Public Offices, and Service",
       "source_anchor": "43-separation-public-offices-and-service",
-      "source_section_sha256": "3dcbed627560e7346d742348d64f51e1563f06de9de6d66ac2f71cb4288bf7aa",
+      "source_section_sha256": "43ae7f53abab6d917a5f9c091e8e10b7d8f0e53a12811148d4e4fb6c5e0c1923",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

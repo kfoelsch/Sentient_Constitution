@@ -1757,9 +1757,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 
 **Historical moves 2481–2633:** Archived 2026-12-26 in [archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md](archive/DOC_ARCHITECTURE_MOVES_2481-2633_ARCHIVED_2026-12-26.md) (base commit `0a3519486`). Entries retain their original wording.
 
-**Historical moves 2626–2811:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2811_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2811_ARCHIVED_2026-12-27.md) (base commit `272df03d7d`). Entries retain their original wording.
-
-**Two thousand eight hundred and twelfth move (Reconcile Chapter Thirteen reassessment translations, custodian, asked in session, 2026-12-27).** Reused the earlier translated reassessment bullets in separate drafts for §§4.1.1–4.1.4 across 19 languages. Checked the signed baseline and retained stale parent drafts with their original pins. Updated the tracker. Drafts remain unreviewed and unpublished. Committed.
+**Historical moves 2626–2812:** Archived 2026-12-27 in [archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md](archive/DOC_ARCHITECTURE_MOVES_2626-2812_ARCHIVED_2026-12-27.md) (base commit `27e5f83a1b`). Entries retain their original wording.
 
 **Two thousand eight hundred and thirteenth move (Reconcile Chapter Twenty-One translation drafts, custodian, asked in session, 2026-12-27).** Reused earlier §9 translations for §§9.1 and 9.2 and localized the revised §4 citation title across 19 languages. Retained stale drafts with their original pins and updated the tracker. Drafts remain unreviewed and unpublished. Committed.
 
@@ -1858,5 +1856,7 @@ Definitions hierarchy: **section 4**. Pass logs archived: [archive/doc_architect
 **Two thousand eight hundred and sixtieth move (Keep definition translation inventory pointed at the shared source folder, custodian, asked in session, 2026-12-28).** Updated the definition translation inventory to use the shared English definitions folder name. Translation files and their own definitions folders are unchanged. The folder migration remains in progress.
 
 **Two thousand eight hundred and sixty-first move (Move constitutional folders to the `z_` prefix, custodian, asked in session, 2026-12-28).** Moved the four adopted-implementation folders to `z_corpus_forum/`, `z_corpus_institutions/`, `z_corpus_joint_structure/`, and `z_corpus_systems/`; moved the Chapter Three definition files to `z_subcore_definitions/` and the 39 Chapter Seven office files to `z_subcore_offices/`. Updated paths, links, registries, front doors, tests, and generated outputs; corrected the README chapter range to 1 through 23. Against base commit `272df03d7d`, all 257 binding files retain their wording after link targets and folder names are normalized, and baseline entries were re-keyed without growth. Translation paths and fingerprints are handled in the following separate move.
+
+**Two thousand eight hundred and sixty-second move (Reconcile translation paths after the folder migration, custodian, authorized in session, 2026-12-28).** Updated links in published translations and drafts to the moved English files, leaving each language's own definitions folder in place. Reconciled source and draft fingerprints only where the previous pin matched and the English change was limited to paths; already-stale units remain stale. The chapter draft and definition status totals match the pre-migration reports, and translated Markdown retains its wording apart from link targets. Review status is unchanged.
 
 **Next file:** [README.md](README.md)

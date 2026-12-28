@@ -95,7 +95,7 @@
 **মঞ্চ-পরিবার** সেই প্রাথমিক প্রতিষ্ঠান যার মধ্য দিয়ে এই দলিল সেই পথ **তত্ত্বাবধান** করে। তারা প্রণীত নিয়মের নিয়মিত নির্বাহী প্রশাসন থেকে আলাদা।
 
 <a id="dispute-sequencing"></a>
-**বিরোধ ক্রম।** ইতিমধ্যে অনুমোদিত ব্যবস্থা, প্রতিষ্ঠান, বা সীমিত সিদ্ধান্ত ক্ষেত্রের ভিতরে, সাধারণ বিরোধ আগে প্রকাশিত [প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) চ্যালেঞ্জ ও যথাযথ-প্রক্রিয়া পথ ব্যবহার করে। সেই পথ এখনও-বিতর্কিত ফল দিলে, অনুপস্থিত থাকলে, দখলকৃত হলে, বা চাওয়া স্বস্তি আইনসম্মতভাবে দিতে না পারলে, এই অধ্যায় বিষয়টি **ধারা 2**-এর অধীনে প্রাথমিক বাজি অনুসারে রাউট করে। **অখণ্ডতা**, **কারিগরি মঞ্চ ক্ষেত্র**, **পরিবেশ**, ও **সাংবিধানিক** সেই প্রাথমিক বাজি হলে ডিফল্ট নেতৃত্ব পরিবার — ক্রম এড়িয়ে যাওয়া ব্যতিক্রম নয়। অসমাপ্ত অভ্যন্তরীণ প্রক্রিয়া, নিঃশেষ লেবেল, বা অভ্যন্তরীণ পর্যালোচনা অসমাপ্ত এই দাবি সেই নেতৃত্ব থামাতে, তাদের সারবস্তু সরিয়ে দিতে, বা **অনুচ্ছেদ XXV-C** (*সময়মতো সমাধান ও দেরি-নিরোধ তল*) ঘড়ি খেতে পারে না। বিলম্ব অধিকার, প্রমাণ, স্বাধীনতা, বা ব্যবহারিক পুনরুদ্ধার বস্তুগতভাবে বিপন্ন করলে সরাসরি প্রবেশ উপলব্ধ থাকে।
+**বিরোধ ক্রম।** ইতিমধ্যে অনুমোদিত ব্যবস্থা, প্রতিষ্ঠান, বা সীমিত সিদ্ধান্ত ক্ষেত্রের ভিতরে, সাধারণ বিরোধ আগে প্রকাশিত [প্রভাবিত পক্ষের পদ্ধতিগত অংশগ্রহণ](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) চ্যালেঞ্জ ও যথাযথ-প্রক্রিয়া পথ ব্যবহার করে। সেই পথ এখনও-বিতর্কিত ফল দিলে, অনুপস্থিত থাকলে, দখলকৃত হলে, বা চাওয়া স্বস্তি আইনসম্মতভাবে দিতে না পারলে, এই অধ্যায় বিষয়টি **ধারা 2**-এর অধীনে প্রাথমিক বাজি অনুসারে রাউট করে। **অখণ্ডতা**, **কারিগরি মঞ্চ ক্ষেত্র**, **পরিবেশ**, ও **সাংবিধানিক** সেই প্রাথমিক বাজি হলে ডিফল্ট নেতৃত্ব পরিবার — ক্রম এড়িয়ে যাওয়া ব্যতিক্রম নয়। অসমাপ্ত অভ্যন্তরীণ প্রক্রিয়া, নিঃশেষ লেবেল, বা অভ্যন্তরীণ পর্যালোচনা অসমাপ্ত এই দাবি সেই নেতৃত্ব থামাতে, তাদের সারবস্তু সরিয়ে দিতে, বা **অনুচ্ছেদ XXV-C** (*সময়মতো সমাধান ও দেরি-নিরোধ তল*) ঘড়ি খেতে পারে না। বিলম্ব অধিকার, প্রমাণ, স্বাধীনতা, বা ব্যবহারিক পুনরুদ্ধার বস্তুগতভাবে বিপন্ন করলে সরাসরি প্রবেশ উপলব্ধ থাকে।
 
 ```mermaid
 flowchart TD
@@ -489,7 +489,7 @@ flowchart TD
 - তুলনীয় **বাস্তুতান্ত্রিক** **সারবস্তু**।
 - তাতে **ধরন** বা **ব্যবস্থাগত** বাস্তুতান্ত্রিক ব্যর্থতা অন্তর্ভুক্ত যেখানে **অধ্যায় আট** পরিমাপ, **অধ্যায় ছয়** অধিকার-তল বলবৎ, বা **অধ্যায় পাঁচ** (*পরিবেশগত সততা*, *পরিবেশগত পূর্বশর্ত*) সেই নির্ধারণের উপর নির্ভর করে।
 
-**প্রতিনিধিত্বমূলক দায়ের।** প্রাথমিক বাজি [প্রাকৃতিক ব্যবস্থা প্রস্থিতি](../../definitions/sentience_and_personhood.md#natural-systems-standing) বা পরিবেশগত সততা এমন মামলা প্রকাশিত প্রতিনিধি খুলতে পারে — প্রভাবিত সম্প্রদায়, আদিবাসী-সাতত্য ধারক, বা নির্ধারিত অভিভাবক — জীবন-ধারণকারী ব্যবস্থার নিজ স্বার্থে। এটি ব্যবস্থাকে সংজ্ঞ বানায় না। প্রতিনিধির নিয়োগ, প্রত্যাহার, ও প্রকাশ [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*রাউটিং পরিচালন, স্থানান্তর, প্রত্যয়ন, ও প্রতিনিধিত্বমূলক ব্যবহার*))-এ থাকে এবং এই তল **বাস্তবায়ন করতে হয়, সংকুচিত করা যায় না**।
+**প্রতিনিধিত্বমূলক দায়ের।** প্রাথমিক বাজি [প্রাকৃতিক ব্যবস্থা প্রস্থিতি](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) বা পরিবেশগত সততা এমন মামলা প্রকাশিত প্রতিনিধি খুলতে পারে — প্রভাবিত সম্প্রদায়, আদিবাসী-সাতত্য ধারক, বা নির্ধারিত অভিভাবক — জীবন-ধারণকারী ব্যবস্থার নিজ স্বার্থে। এটি ব্যবস্থাকে সংজ্ঞ বানায় না। প্রতিনিধির নিয়োগ, প্রত্যাহার, ও প্রকাশ [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*রাউটিং পরিচালন, স্থানান্তর, প্রত্যয়ন, ও প্রতিনিধিত্বমূলক ব্যবহার*))-এ থাকে এবং এই তল **বাস্তবায়ন করতে হয়, সংকুচিত করা যায় না**।
 
 **উদাহরণমূলক বিষয়।** এই পরিবারে চ্যালেঞ্জ অন্তর্ভুক্ত:
 - পরিবেশগত সততা বা পরিবেশগত-পূর্বশর্ত ভিত্তিরেখা ও ভঙ্গ;
@@ -795,7 +795,7 @@ flowchart TD
 - ঊর্ধ্ব: [অনুচ্ছেদ XXV-C](core_06_rights_part_d.md) (*সময়মতো, দক্ষ, ও ন্যায্য তল*); [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [অনুচ্ছেদ XIII-B](core_06_rights_part_c.md) (*চ্যালেঞ্জ ও প্রতিকার প্রবেশ*); [অনুচ্ছেদ XXIV-D](core_06_rights_part_d.md) (*অব্যাহতি শৃঙ্খলা*); [§5](#5-escalation-and-certification) (*উত্তরণ ও প্রত্যয়ন ঘড়ি যার সঙ্গে মিথস্ক্রিয়া করে*)।
 - অধঃ: [§7](#7-forum-support-before-during-and-after-review) (*পরিদর্শন, ফরেনসিক, ও ফলো-থ্রু সহায়তা*); [§5](#interim-protection) (*অন্তর্বর্তী সুরক্ষা*); [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*লক্ষ্য জানালা ও সময় তল*)); [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*প্রবেশযোগ্য পথ*)); [অধ্যায় আট–এগারো প্রয়োগ ভিগনেট](../../core_10.005_application_vignettes.md); [অনুচ্ছেদ XXIV-D](core_06_rights_part_d.md) (*ডিফল্ট পুনরুদ্ধার-চ্যালেঞ্জ জানালার মতো একই বাইরের সীমা*)।
 - চতুষ্ক পা: **সময়ানুবর্তিতা** (আড়াআড়ি বলবৎ); **অংশগ্রহণ** ও **তত্ত্বাবধান** (প্রবেশযোগ্য গ্রহণ ও প্রকাশিত মাইলফলক)। প্রাথমিক উদ্দেশ্য: **সমুন্নতি** ও **সাতত্য**।
-- সঙ্গে পড়ুন: সময়ানুবর্তিতা পরিমাপ পরিবার (*সময়মতো সমাধান ও দেরি-নিরোধ ও সমাধান-পথ শৃঙ্খলা*); [তাৎপর্য নির্ণয়](definitions/materiality_and_scrutiny.md#materiality-determination); [সময়মতো সমাধান](../../definitions/accountability_and_redress.md#timely-resolution-constitutional); [সমাধান-পথের দখল](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); [সাংবিধানিক দক্ষতা](../../core_05.040_band_continuity.md#constitutional-efficiency)।
+- সঙ্গে পড়ুন: সময়ানুবর্তিতা পরিমাপ পরিবার (*সময়মতো সমাধান ও দেরি-নিরোধ ও সমাধান-পথ শৃঙ্খলা*); [তাৎপর্য নির্ণয়](definitions/materiality_and_scrutiny.md#materiality-determination); [সময়মতো সমাধান](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional); [সমাধান-পথের দখল](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); [সাংবিধানিক দক্ষতা](../../core_05.040_band_continuity.md#constitutional-efficiency)।
 - দায়িত্বশীল ব্যবস্থাপক দ্বার (অ-কার্যকরী): বাধ্যতামূলক পরবর্তী-ধাপ বিবৃতি: [কার্যকরী দায়িত্বশীল ব্যবস্থাপক বিবৃতি (অনুচ্ছেদ XXV-C)](core_06_rights_part_d.md)। সহায়ক নির্দেশক এটিকে সংকুচিত করতে পারে না।
 
 </details>
@@ -803,9 +803,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · অনুপালন</span></strong></summary>
 
-- [সময়মতো সমাধান](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [সময়মতো সমাধান](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [তাৎপর্য নির্ণয়](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [সমাধান-পথের দখল](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [সমাধান-পথের দখল](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [সাংবিধানিক দক্ষতা](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -828,7 +828,7 @@ flowchart TD
       - নির্ভরতা-অসম সেটিংয়ে অংশগ্রহণ-বাধা আঘাত;
       - চূড়ান্ত অধ্যায় আট **লঙ্ঘন অক্ষ s = 7, 8, বা 9** প্রভাব-স্লট পর্যালোচনা; বা
       - প্রযোজ্য মিলিত **অধ্যায় দশ** নামকরণ।
-    - প্রত্যাশা: আইনসম্মত **অন্তর্বর্তী সুরক্ষা** পূর্ণ সারবস্তুর অপেক্ষা ছাড়া উপলব্ধ থাকতে হয়; গ্রহণ, স্বীকৃতি, ও প্রমাণ সংরক্ষণ **দিনের ভিতরে** শুরু করতে হয়, সপ্তাহে নয়, যদি না [অপ্রতিরোধ্য বল](../../definitions/accountability_and_redress.md#force-majeure-constitutional) বা নথিভুক্ত নিরাপত্তা বন্ধন আটকায়।
+    - প্রত্যাশা: আইনসম্মত **অন্তর্বর্তী সুরক্ষা** পূর্ণ সারবস্তুর অপেক্ষা ছাড়া উপলব্ধ থাকতে হয়; গ্রহণ, স্বীকৃতি, ও প্রমাণ সংরক্ষণ **দিনের ভিতরে** শুরু করতে হয়, সপ্তাহে নয়, যদি না [অপ্রতিরোধ্য বল](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) বা নথিভুক্ত নিরাপত্তা বন্ধন আটকায়।
   - **স্তর B — বস্তুগত অধিকার প্রভাব, অ-আসন্ন**
     - ক্ষতির পরিসর: বস্তুগত অধিকার, প্রস্থিতি, বা প্রাতিষ্ঠানিক আঘাত যা এখন মানে রাখে, কিন্তু এখনও স্তর A জরুরির তীব্র চলমান ক্ষতি নয়।
     - উদাহরণ:
@@ -882,7 +882,7 @@ flowchart TD
   - দাবিকারী ক্লান্ত করতে গড়া বিলম্ব শাসন;
   - নিজ-তৈরি বিলম্ব, প্রক্রিয়া স্তরীকরণ, মঞ্চ-কেনা, বা নথি খণ্ডিতকরণ মাইলফলক ন্যায্যতা ছাড়া সমাধান লম্বা করতে ব্যবহৃত;
   - সময় কেনার জন্য অভিযোগকে যাচাইকৃত প্রস্থিতি উপকরণ গণ্য করা ([অধ্যায় আট §3.1](core_08_standing_assessment.md#verified-inputs-for-standing));
-  - বিলম্ব, অস্বচ্ছতা, বা সমাধানকারী পক্ষপাত দিয়ে [সমাধান-পথের দখল](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+  - বিলম্ব, অস্বচ্ছতা, বা সমাধানকারী পক্ষপাত দিয়ে [সমাধান-পথের দখল](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
   - অধ্যায় এক [§12.2 সাংবিধানিক দক্ষতা](core_01_c_stewardship_capacity_principles.md)-এর বিরুদ্ধে দক্ষতা দাবি যা:
     - তথ্য-পরীক্ষা এড়ায়;
     - ভুল পক্ষ শাস্তি দেয়;

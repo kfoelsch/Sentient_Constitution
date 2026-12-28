@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">코퍼스에서의 위치(비운영): 파일 구조와 읽기 규칙</span></strong></summary>
 
-> 이 파일은 [영어 제5장, 번영 헌법 목적](../../../definitions/apex_flourishing_aim.md)의 **독자 언어 시험본**입니다. 감지자 헌법의 구속력 있는 부분이 **아닙니다**. 두 번째 헌법이 **아닙니다**. 배포판이 **아닙니다**. `SC-Corpus-2026.08.09`에 **고정**되어 있습니다. 이 번역과 영어 원문이 어긋나 보이면, 번호 파일 [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md)가 이깁니다. 읽기 순서와 판본 메타데이터는 [README.md](../../../README.md)에 유지됩니다. 방법과 용어표: [translations/ko/README.md](../README.md).
+> 이 파일은 [영어 제5장, 번영 헌법 목적](../../../z_subcore_definitions/apex_flourishing_aim.md)의 **독자 언어 시험본**입니다. 감지자 헌법의 구속력 있는 부분이 **아닙니다**. 두 번째 헌법이 **아닙니다**. 배포판이 **아닙니다**. `SC-Corpus-2026.08.09`에 **고정**되어 있습니다. 이 번역과 영어 원문이 어긋나 보이면, 번호 파일 [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md)가 이깁니다. 읽기 순서와 판본 메타데이터는 [README.md](../../../README.md)에 유지됩니다. 방법과 용어표: [translations/ko/README.md](../README.md).
 >
 > **이전(이 언어):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - 상류: [제5장 나침반](../core_05__definitions_home.md#제5장-나침반과-정의-지도); [두 헌법 목적](../core_00_preamble.md#two-constitutional-aims); 원칙 층 풀이는 [전문 §1](../core_00_preamble.md#flourishing).
 - 하류: 원칙: [§2 기초 목표: 복지](../core_01_a_values_principles.md); [§3 타협 불가 원칙 제약: 안전과 진실](../core_01_a_values_principles.md); [§4 신뢰](../core_01_a_values_principles.md); [§11.1.5 헌법 결과 주장 규율](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [헌법 목적 분해](apex_flourishing_aim.md#flourishing-aim-decomposition); [제5장 나침반](../core_05__definitions_home.md#제5장-나침반과-정의-지도)에 따라 **번영**이 일차 목적인 사원(四元) 띠 파일.
-- 함께 읽기: [복지](../../../core_05.040_band_continuity.md#wellbeing), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [진실(헌법 제약)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [신뢰성](../../../core_05.040_band_continuity.md#trustworthiness), [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency), [대리지표 이탈](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [체계 포획](../../../core_05.040_band_continuity.md#system-capture), [연속 (헌법 목적)](apex_continuity_aim.md#continuity-aim-constitutional) (짝 목적 — 어느 쪽도 다른 쪽을 희생해 쫓으면 안 된다), [헌법 사원(四元)](../core_00_preamble.md#constitutional-tetrad)을 [실질 이해관계](../core_00_preamble.md#material-stake)에 맞춰 세기 조절 (이 목적의 정당성 틀 — 다섯 번째 구성 블록이 아님), 그리고 번영 측정 가족.
+- 함께 읽기: [복지](../../../core_05.040_band_continuity.md#wellbeing), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [진실(헌법 제약)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [신뢰성](../../../core_05.040_band_continuity.md#trustworthiness), [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [대리지표 이탈](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [체계 포획](../../../core_05.040_band_continuity.md#system-capture), [연속 (헌법 목적)](apex_continuity_aim.md#continuity-aim-constitutional) (짝 목적 — 어느 쪽도 다른 쪽을 희생해 쫓으면 안 된다), [헌법 사원(四元)](../core_00_preamble.md#constitutional-tetrad)을 [실질 이해관계](../core_00_preamble.md#material-stake)에 맞춰 세기 조절 (이 목적의 정당성 틀 — 다섯 번째 구성 블록이 아님), 그리고 번영 측정 가족.
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: 감지자 복지를 보호하고 개선한다 — 이 항목이 이름 붙이는 헌법 목적.
   - **범위 안:** [헌법 목적 분해](apex_flourishing_aim.md#flourishing-aim-decomposition)에 열거된 번영 구성 블록과 측정 가족을 써서 체계를 이 목적에 비춰 판단하는 것.
   - **의존:** [전문 §1](../core_00_preamble.md#flourishing)에 이름 붙은 구성 블록. 각 용어의 자세한 범위와 어떻게 측정하는가 규칙은 그 자신의 정의에 산다; [헌법 목적 분해](apex_flourishing_aim.md#flourishing-aim-decomposition)에서 시작하라:
-    - [진실(헌법 제약)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint);
+    - [진실(헌법 제약)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint);
     - [안전(제약)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - [신뢰성](../../../core_05.040_band_continuity.md#trustworthiness); 그리고
-    - [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - 범위 밖: 띠 파일과 CJS가 주관하는 잎 정의 세부, 측정 단계, 시행 기계.
 <a id="flourishing-constitutional-m"></a>
 - M: 감지자 복지가 실제로 보호되고 개선되는지를 어떻게 아는가. 이 줄은 측정만 가리킨다; 어떻게 측정하는가 규칙은 각 연결된 정의에 산다.
@@ -71,10 +71,10 @@
 
 **구성 블록** ([전문 §1](../core_00_preamble.md#flourishing)에 이름 붙음) — 정의 거처와 공동 호출 무리:
 
-- **진실** — [진실(헌법 제약)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *진실과 인식 완전성*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **진실** — [진실(헌법 제약)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *진실과 인식 완전성*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **안전** — [안전(제약)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint); [*회복력, 안전, 가역성, 자기치유, 연쇄 실패, 존재 위험, 환경 전제와 복지*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **신뢰성** — [신뢰성](../../../core_05.040_band_continuity.md#trustworthiness); [Def.C4 *신뢰와 신뢰성*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **의미 있는 행위주체성** — [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *자기결정, 의미 있는 행위주체성, 표현, 교육 행위주체성, 의지 완전성*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **의미 있는 행위주체성** — [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *자기결정, 의미 있는 행위주체성, 표현, 교육 행위주체성, 의지 완전성*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **그 밖의 번영-일차 무리** (인정 범위가 적용될 때 쓰라; 위에 구성 블록 거처로 열거되지 않음):
 
@@ -82,10 +82,10 @@
 - [Def.P2 *구속력 있는 영향받는 쪽 선택*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *집단 해 경계, 해, 괴롭힘과 따돌림*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *포럼 가족과 분쟁 라우팅*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *투명, 감사 가능성, 확인*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *투명, 감사 가능성, 확인*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *궤적 상태, 기여, 위반*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *프라이버시(정보)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *코퍼스와 권위 스택*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *코퍼스와 권위 스택*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@
 
 *쉬운 말로: 이 질문들은 감지자가 복지, 안전, 행위주체성에서 실제로 받쳐지는지를 묻습니다 — 대리지표 참여나 처리량이 아닙니다. 이곳이 번영 측정 가족의 제5장 거처입니다; 전문 §2는 쉬운 말 범주 질문을 유지하고, 가족 표와 정의 라우팅은 여기에 산다.*
 
-*실질성* ([실질성 인정](../../../definitions/materiality_and_scrutiny.md#materiality))은 통합이다 — 따로 떨어진 측정 범주가 아니다. [실질 이해관계](../core_00_preamble.md#material-stake) 아래 이 가족이 얼마나 세게 적용되는지를 조절한다.
+*실질성* ([실질성 인정](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality))은 통합이다 — 따로 떨어진 측정 범주가 아니다. [실질 이해관계](../core_00_preamble.md#material-stake) 아래 이 가족이 얼마나 세게 적용되는지를 조절한다.
 
 | 하위가족 | 쉬운 질문 | 주된 헌법 쓰임 |
 |---|---|---|
@@ -122,4 +122,4 @@
 
 **다음 파일(이 언어):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**구속력 있는 원문:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**구속력 있는 원문:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

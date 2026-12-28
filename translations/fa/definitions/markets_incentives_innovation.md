@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">ردگیری</span></strong></summary>
 
 - حکم قانونی: تحت [فصل اول §19.1.3 مدیریت مسئولانه و برنامه اپراتور] (../../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application)، پاداش ممکن است به طور قانونی [ظرفیت تولیدی] (../../core_05.040_band_continuity.md#productive-capacity و [Constitutional) را دنبال کند. کارایی](../../../core_05.040_band_continuity.md#constitutional-efficiency); [بار قابل اجتناب] (../../core_05.040_band_continuity.md#avoidable-burden) در برابر مشغله کاری پاداش دهنده، انبارداری، یا اصطکاک محفظه ای که هیچ هدف قانونی را دنبال نمی کند محافظت می کند.
-- برای نوآوری‌هایی با اثر مستقیم قانون اساسی، نفع عمومی را می‌توان با [واحد معادل عمر (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) به‌عنوان یک سنجهٔ اندازهٔ همیاری زیر فصل هشتم ارزیابی کرد.
+- برای نوآوری‌هایی با اثر مستقیم قانون اساسی، نفع عمومی را می‌توان با [واحد معادل عمر (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) به‌عنوان یک سنجهٔ اندازهٔ همیاری زیر فصل هشتم ارزیابی کرد.
 
 </details>
 
@@ -30,8 +30,8 @@
       - قابل‌بازبینی؛ و
       - توجیه‌شده باشد.
     - انتساب انحصار نیست؛ اعتبار و سابقهٔ منبع می‌توانند پس از پایان هر انحصار بمانند.
-    - اعمال می‌شود جایی که ساختارهای پاداش بتوانند بر [بهزیستی](../../../core_05.040_band_continuity.md#wellbeing)، [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint)، [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی)، یا [عاملیت معنادار](../../../definitions/agency_consent_expression.md#meaningful-agency) اثر بگذارند.
-  - **وابسته به:** [ضرورت](../../../definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../definitions/harm_and_proportionality.md#proportionality)، و [قفل‌شدن سیستمی](../../../core_05.040_band_continuity.md#systemic-lock-in) — حدهای مقوم. هر انحصار باید با ضرورت و تناسب توجیه شود، و کنترل بر استفاده نباید سخت شود به:
+    - اعمال می‌شود جایی که ساختارهای پاداش بتوانند بر [بهزیستی](../../../core_05.040_band_continuity.md#wellbeing)، [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint)، [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی)، یا [عاملیت معنادار](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) اثر بگذارند.
+  - **وابسته به:** [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)، [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)، و [قفل‌شدن سیستمی](../../../core_05.040_band_continuity.md#systemic-lock-in) — حدهای مقوم. هر انحصار باید با ضرورت و تناسب توجیه شود، و کنترل بر استفاده نباید سخت شود به:
     - کمیابی دائمی؛
     - قفل‌شدن سیستمی؛ یا
     - سرکوب تعمیر، هم‌کنش‌پذیری، یادگیری، کار ایمنی، افشای صادقانه، یا آزمایش پایین‌دست.
@@ -49,7 +49,7 @@
     **ارزیابی اولیه:** ادعاهای پاداش نوآوری را به این ترتیب ارزیابی کنید:
     1. **همیاری واقعی را شناسایی کنید:** بار توسعه، کفایت افشا، و نفع عمومی را بسنجید. پاداش همیاری واقعی و افشای کافی برای فهم، حسابرسی و پیاده‌سازی بعدی مستقل را می‌خواهد — فقط زیر حدهای موقت توجیه‌شده.
     2. **انتساب را از انحصار جدا کنید:** مدعی می‌تواند اعتبار، سابقهٔ منبع، و بازشناسی را پس از پایان هر مدت انحصار نگه دارد. این منافع به‌خودی‌خود کنترل بر تعمیر، بازاستفاده، سازگاری، پژوهش، آموزش، مهاجرت، یا پیاده‌سازی نفع‌عمومی را توجیه نمی‌کنند.
-    3. **ضرورت و تناسب را بیازمایید:** بپرسید آیا انحصار اصلاً لازم است. بپرسید آیا همان نفع عمومی یا بیشتر می‌تواند از راه ابزارهای پاداش کم‌محدودکننده‌تر بیاید. هر انحصار باید تنگ، زمان‌مند، و قابل‌بازبینی باشد زیر [ضرورت](../../../definitions/harm_and_proportionality.md#necessity) و [تناسب](../../../definitions/harm_and_proportionality.md#proportionality).
+    3. **ضرورت و تناسب را بیازمایید:** بپرسید آیا انحصار اصلاً لازم است. بپرسید آیا همان نفع عمومی یا بیشتر می‌تواند از راه ابزارهای پاداش کم‌محدودکننده‌تر بیاید. هر انحصار باید تنگ، زمان‌مند، و قابل‌بازبینی باشد زیر [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) و [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
     4. **با بافت مقیاس کنید:** تحلیل را تنظیم کنید برای:
        - طبقهٔ نظام؛
        - [وابستگی](../../../core_05.040_band_continuity.md#dependency)؛
@@ -128,7 +128,7 @@
 - پایین‌دست: اصول: [فصل اول §19.3 تشخیص ناهماهنگی] (../../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (1.010 §19.3).
 - پایین دست: اصول: [فصل اول §19.4 تصحیح ناهماهنگی و پاسخ گرفتن] (../../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) (1.010 §19.4).
 - مؤلفهٔ خوشه: [هم‌راستایی انگیزه، یکپارچگی شاخص جانشین و تسویهٔ مشروط](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- خوانده شود با: [*معماری حکمرانی، نظارت، وابستگی، تمرکززدایی، تمرکز، ساختار بازار و یکپارچگی مسیر خروج*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) جایی که وابستگی، تمرکز، انگیزه‌های شکل حکمرانی، یا تحلیل کیفیت خروج از نظر مادی در میان است؛ [فصل پنجم *ادعای مشروط، بازار قرارداد رویداد، بازی بخت و مزیت خودی*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) جایی که ساختارهای مشروط از نظر مادی در میان‌اند؛ تسخیر نظام، واگرایی شاخص جانشین، حقیقت (قید قانون اساسی)، یکپارچگی معرفتی، و عاملیت معنادار.
+- خوانده شود با: [*معماری حکمرانی، نظارت، وابستگی، تمرکززدایی، تمرکز، ساختار بازار و یکپارچگی مسیر خروج*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) جایی که وابستگی، تمرکز، انگیزه‌های شکل حکمرانی، یا تحلیل کیفیت خروج از نظر مادی در میان است؛ [فصل پنجم *ادعای مشروط، بازار قرارداد رویداد، بازی بخت و مزیت خودی*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) جایی که ساختارهای مشروط از نظر مادی در میان‌اند؛ تسخیر نظام، واگرایی شاخص جانشین، حقیقت (قید قانون اساسی)، یکپارچگی معرفتی، و عاملیت معنادار.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint)؛
     - [خطر](../../../core_05.040_band_continuity.md#risk)؛
     - [آسیب](../../../core_05.035_band_accountability.md#harm)؛ و
-    - [عاملیت معنادار](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [عاملیت معنادار](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     وقتی موضوع فرزند مشخص‌تری زیر این خوشه از نظر مادی در میان است، مسیر ارزیابی آن فرزند را دنبال کنید.
-  - **سنجهٔ ثانویه:** [بهزیستی](../../../core_05.040_band_continuity.md#wellbeing)، [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint)، [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی)، و [عاملیت معنادار](../../../definitions/agency_consent_expression.md#meaningful-agency) — هم‌سنجه‌هایی که می‌توانند هم‌راستایی را شکست دهند حتی وقتی هدف‌های اسمی برآورده به‌نظر می‌رسند.
+  - **سنجهٔ ثانویه:** [بهزیستی](../../../core_05.040_band_continuity.md#wellbeing)، [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint)، [یکپارچگی معرفتی](truth_and_publication.md#یکپارچگی-معرفتی)، و [عاملیت معنادار](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — هم‌سنجه‌هایی که می‌توانند هم‌راستایی را شکست دهند حتی وقتی هدف‌های اسمی برآورده به‌نظر می‌رسند.
 
     **ارزیابی ثانویه:** وقتی سنجهٔ اولیه را می‌آزمایید، بپرسید آیا این هم‌سنجه‌ها هنوز ناهم‌راستایی نشان می‌دهند حتی وقتی نمره‌های رسمی خوب به‌نظر می‌رسند. [تسخیر نظام](../../../core_05.040_band_continuity.md#system-capture) را بگنجانید (ساختارهای کنترل متمرکز یا پوشیده که اعتراض یا نظارت را شکست می‌دهند جایی که از نظر مادی در میان است).
   - **سنجهٔ ثالث:** [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) — جایی که مسیرهای پاداش، سنجه‌ها، یا سیگنال‌های حکمرانی جای پیامدهای واقعی قانون اساسی را می‌گیرند.
@@ -206,7 +206,7 @@
 
 - **چیست**
   - **در گستره:** ساختارهای انگیزه که بر کنشگران، اپراتورها، یا مؤلفه‌های سازنده عمل می‌کنند — مسیرهای پاداش، هدف‌ها، سیگنال‌های حکمرانی، و ساختارهای هم‌ترازی که پیش‌بینی‌پذیر رفتار را در سراسر اثرهای تأخیری و تجمیعی شکل می‌دهند.
-  - **وابسته به:** [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint)، [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی)، [اعتماد](../../../core_05.040_band_continuity.md#trust)، و [عاملیت معنادار](../../../definitions/agency_consent_expression.md#meaningful-agency) — هدف‌های هم‌راستایی مقوم. ساختارهای انگیزه باید با این حدها و با پایداری سیستمی مساعد برای [اعتماد](../../../core_05.040_band_continuity.md#trust) توجیه‌شده هم‌راستا شوند.
+  - **وابسته به:** [ایمنی (قید)](../../../core_05.040_band_continuity.md#safety-constraint)، [حقیقت (قید قانون اساسی)](truth_and_publication.md#حقیقت-قید-قانون-اساسی)، [اعتماد](../../../core_05.040_band_continuity.md#trust)، و [عاملیت معنادار](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — هدف‌های هم‌راستایی مقوم. ساختارهای انگیزه باید با این حدها و با پایداری سیستمی مساعد برای [اعتماد](../../../core_05.040_band_continuity.md#trust) توجیه‌شده هم‌راستا شوند.
   - **بیرون گستره:** تنظیم پاداش محلی افق‌کوتاه که رفتار تأخیری یا تجمیعی را علیه حدهای ایمنی، حقیقت، اعتماد، یا عاملیت معنادار شکل نمی‌دهد.
   - **خوانده شود با:** [واگرایی شاخص جانشین](materiality_and_scrutiny.md#واگرایی-شاخص-جانشین) جایی که نمره‌ها یا سنجه‌ها می‌توانند پیامدهای واقعی را علیه آن حدها بپوشانند — مالک‌شده در سطح ثالث [هم‌راستایی انگیزه](markets_incentives_innovation.md#همراستایی-انگیزه).
 - **چگونه اندازه بگیریم و ارزیابی کنیم**
@@ -231,7 +231,7 @@
 
 - پایین‌دست: اصول: [فصل یکم §11.5 ادعاهای مشروط، بازی‌های شانس، و بازارهای قرارداد رویداد](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - مؤلفهٔ خوشه: [هم‌راستایی انگیزه، یکپارچگی شاخص جانشین و تسویهٔ مشروط](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- خوانده شود با: [هم‌راستایی انگیزه](markets_incentives_innovation.md#همراستایی-انگیزه)؛ [ادعای مشروط، بازار قرارداد رویداد، بازی بخت و مزیت خودی](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- خوانده شود با: [هم‌راستایی انگیزه](markets_incentives_innovation.md#همراستایی-انگیزه)؛ [ادعای مشروط، بازار قرارداد رویداد، بازی بخت و مزیت خودی](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *به زبان ساده: شرط‌بندی‌ها، بازارهای پیش‌بینی، و پرداخت‌های مبتنی بر بخت نباید آسیب غیرقانونی، قدرت خودی، یا پیچاندن تصمیم‌های عمومی یا امانی را پاداش دهند.*
 
 - **چیست**
-  - **در گستره:** ساختارهای [ادعای مشروط](../../../definitions/markets_incentives_innovation.md#contingent-claim)، از جمله صورت‌های [بازی بخت](../../../definitions/markets_incentives_innovation.md#game-of-chance) و [بازار قرارداد رویداد](../../../definitions/markets_incentives_innovation.md#event-contract-market)، جایی که از نظر مادی مربوط‌اند.
+  - **در گستره:** ساختارهای [ادعای مشروط](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim)، از جمله صورت‌های [بازی بخت](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) و [بازار قرارداد رویداد](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market)، جایی که از نظر مادی مربوط‌اند.
   - **بیرون گستره:**
     - قراردادها یا مبادله‌های عادی تعهد ثابت که صورت ادعای مشروط، بازی بخت، یا قرارداد رویداد نیستند؛ یا
     - قیمت‌های تسویه یا بخت‌ها به‌عنوان سیگنال بازار به‌تنهایی —
@@ -250,20 +250,20 @@
   - **سنجهٔ اولیه:** [خانوادهٔ اندازه‌گیری پاسخگویی](apex_accountability_leg.md#accountability-measurement-family) — *آیا ساختار پاداش، قدرت بازار و جواب‌دهی تکالیف را واقعی نگه می‌دارند؟* اینجا به‌کارش ببرید تا بپرسید آیا شرط‌بندی‌ها، بازارهای پیش‌بینی، و پرداخت‌های مبتنی بر بخت از پاداش دادن به آسیب غیرقانونی، قدرت خودی، یا پیچاندن تصمیم‌های عمومی یا امانی پرهیز می‌کنند.
 
 **ارزیابی اولیه:** چنین سیستم هایی باید [فصل اول §19.5 ادعاهای احتمالی، بازی های شانسی، و بازارهای قراردادی رویداد] (../../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets) را برآورده کنند، از جمله:
-    - [ضرورت](../../../definitions/harm_and_proportionality.md#necessity) و [تناسب](../../../definitions/harm_and_proportionality.md#proportionality) را بر رویدادهای زیربنایی که حس‌مندان می‌توانند روی آن‌ها شرط ببندند یا در برابرشان تسویه کنند اعمال کنید؛
+    - [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) و [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) را بر رویدادهای زیربنایی که حس‌مندان می‌توانند روی آن‌ها شرط ببندند یا در برابرشان تسویه کنند اعمال کنید؛
     - حل پیامد را منصف و مستقل نگه دارید — جایی که شدنی است بیش از یک منبع به‌کار ببرید، و مسیرهای اختلاف را برای اعتراض باز نگه دارید؛
     - حد بگذارید که هر کنشگر چقدر تمرکز، اهرم و درمعرض‌بودن می‌تواند بگیرد، مقیاس‌شده با آسیب‌پذیری حس‌مندان و نظام گسترده‌تر؛
     - سوءاستفاده را زیر شرایط هماهنگی و مقیاس بالا بیازمایید؛ و
     - قیمت‌ها و بخت‌ها را فقط سیگنال بازار بدانید — نه به‌خودی‌خود اثبات حقیقت یا انطباق؛ همان استانداردهای شاهد تصمیم‌های پراثر دیگر را به‌کار ببرید.
-  - **سنجهٔ ثانویه:** [خطر](../../../core_05.040_band_continuity.md#risk)، [تسخیر مسیرهای حل](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)، و [مزیت خودی](../../../definitions/markets_incentives_innovation.md#insider-advantage) — لایه‌های یکپارچگی رویینی که می‌توانند هم‌راستایی تسویهٔ مشروط را شکست دهند حتی وقتی کنترل‌های طراحی §11.5 برآورده به‌نظر می‌رسند.
+  - **سنجهٔ ثانویه:** [خطر](../../../core_05.040_band_continuity.md#risk)، [تسخیر مسیرهای حل](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)، و [مزیت خودی](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — لایه‌های یکپارچگی رویینی که می‌توانند هم‌راستایی تسویهٔ مشروط را شکست دهند حتی وقتی کنترل‌های طراحی §11.5 برآورده به‌نظر می‌رسند.
 
     **ارزیابی ثانویه:** وقتی سنجهٔ اولیه را می‌آزمایید، بپرسید آیا این لایه‌های رویین هنوز ناهم‌راستایی نشان می‌دهند:
     - [خطر](../../../core_05.040_band_continuity.md#risk) دستکاری پیامد؛
-    - [تسخیر مسیرهای حل](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ یا
-    - [مزیت خودی](../../../definitions/markets_incentives_innovation.md#insider-advantage) یا دیگر مسیرهای اطلاعات ممتاز.
+    - [تسخیر مسیرهای حل](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ یا
+    - [مزیت خودی](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) یا دیگر مسیرهای اطلاعات ممتاز.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **چه باید برقرار بماند**
-  - **شکست اولیه:** ساختارهای تسویه درون [ادعای مشروط](../../../definitions/markets_incentives_innovation.md#contingent-claim)، [بازی بخت](../../../definitions/markets_incentives_innovation.md#game-of-chance)، یا [بازار قرارداد رویداد](../../../definitions/markets_incentives_innovation.md#event-contract-market) که پیش‌بینی‌پذیر پاداش دهند:
+  - **شکست اولیه:** ساختارهای تسویه درون [ادعای مشروط](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim)، [بازی بخت](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance)، یا [بازار قرارداد رویداد](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) که پیش‌بینی‌پذیر پاداش دهند:
     - آسیب غیرقانونی؛
     - مزیت فاسد از قدرت غیرعمومی؛ یا
     - تحریف مادی تصمیم‌های امانی یا عمومی

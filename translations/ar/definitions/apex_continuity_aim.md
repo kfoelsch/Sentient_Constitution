@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">موضع الملف في المتن (غير تشغيلي): بنية الملف وقواعد القراءة</span></strong></summary>
 
 > لا يضيف التزامات ملزمة ولا ينقصها ولا يضيّقها في هذا الملف أو في فصول أخرى.
-> هذا الملف **تجريب بلغة القارئ** لـ[الفصل الخامس، مقصد الاستمرارية بالإنجليزية](../../../definitions/apex_continuity_aim.md). **ليس** جزءًا ملزمًا من دستور الكائنات الواعية. **ليس** دستورًا ثانيًا. **ليس** طبعة إرسال. وهو **مثبّت** على `SC-Corpus-2026.08.09`. إذا بدا أن هذه الترجمة والأصل الإنجليزي يختلفان، يفوز الملف المرقّم [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md). ترتيب القراءة وبيانات الطبعة تُحفظ في [README.md](../../../README.md). المنهج والمسرد: [translations/ar/README.md](../README.md).
+> هذا الملف **تجريب بلغة القارئ** لـ[الفصل الخامس، مقصد الاستمرارية بالإنجليزية](../../../z_subcore_definitions/apex_continuity_aim.md). **ليس** جزءًا ملزمًا من دستور الكائنات الواعية. **ليس** دستورًا ثانيًا. **ليس** طبعة إرسال. وهو **مثبّت** على `SC-Corpus-2026.08.09`. إذا بدا أن هذه الترجمة والأصل الإنجليزي يختلفان، يفوز الملف المرقّم [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md). ترتيب القراءة وبيانات الطبعة تُحفظ في [README.md](../../../README.md). المنهج والمسرد: [translations/ar/README.md](../README.md).
 >
 > **السابق (هذه اللغة):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -25,7 +25,7 @@
 
 - أعلى: [بوصلة الفصل الخامس](../core_05__definitions_home.md#بوصلة-الفصل-الخامس-وخريطة-التعريفات)؛ [المقصدان الدستوريان](../core_00_preamble.md#two-constitutional-aims)؛ المقصد بلغة بسيطة في [الديباجة §1](../core_00_preamble.md#continuity).
 - أسفل: المبادئ: [الفصل الأول §4.1 المرونة وتصميم الشفاء الذاتي](../core_01_a_values_principles.md#10-resilience-and-self-healing-design)؛ [§12 قدرة الأنظمة المشتركة](../core_01_c_stewardship_capacity_principles.md)؛ [§11.1.5 انضباط ادعاءات النتائج الدستورية](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)؛ [تفكيك المقصد الدستوري](apex_continuity_aim.md#continuity-aim-decomposition)؛ مجموعات موضوعات الاستمرارية في [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band).
-- يُقرأ مع: [الإدارة المسؤولة](../../../core_05.040_band_continuity.md#stewardship)، [عيب الإدارة المسؤولة](../../../core_05.040_band_continuity.md#stewardship-defect)، [النزاهة البيئية](../../../core_05.040_band_continuity.md#ecological-integrity)، [الاعتماد](../../../core_05.040_band_continuity.md#dependency)، [تباعد المؤشرات البديلة](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)، [المخاطر الوجودية](../../../core_05.040_band_continuity.md#existential-risk)، [الإخفاق المتسلسل](../../../core_05.040_band_continuity.md#cascading-failure)، [الازدهار](apex_flourishing_aim.md#flourishing-constitutional) (المقصد المزدوج — لا يجوز السعي إلى أي منهما على حساب الآخر؛ فالسعي إلى مكاسب قصيرة الأجل تُفرغ **المشاركة** أو **الرقابة** أو **المساءلة** أو **حسن التوقيت** دون ما يطلبه [الرهان المادي](../core_00_preamble.md#material-stake) يُخفق **الاستمرارية**، حتى إن ارتفعت النواتج القريبة)، [الرباعية الدستورية](../core_00_preamble.md#constitutional-tetrad) مقيسة بـ[الرهان المادي](../core_00_preamble.md#material-stake) (كيف تبقى الاستمرارية شرعية — لا لبنة بناء خامسة)، أسرة قياس الاستمرارية، و[الدليل الألفبائي للفصل الخامس](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- يُقرأ مع: [الإدارة المسؤولة](../../../core_05.040_band_continuity.md#stewardship)، [عيب الإدارة المسؤولة](../../../core_05.040_band_continuity.md#stewardship-defect)، [النزاهة البيئية](../../../core_05.040_band_continuity.md#ecological-integrity)، [الاعتماد](../../../core_05.040_band_continuity.md#dependency)، [تباعد المؤشرات البديلة](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)، [المخاطر الوجودية](../../../core_05.040_band_continuity.md#existential-risk)، [الإخفاق المتسلسل](../../../core_05.040_band_continuity.md#cascading-failure)، [الازدهار](apex_flourishing_aim.md#flourishing-constitutional) (المقصد المزدوج — لا يجوز السعي إلى أي منهما على حساب الآخر؛ فالسعي إلى مكاسب قصيرة الأجل تُفرغ **المشاركة** أو **الرقابة** أو **المساءلة** أو **حسن التوقيت** دون ما يطلبه [الرهان المادي](../core_00_preamble.md#material-stake) يُخفق **الاستمرارية**، حتى إن ارتفعت النواتج القريبة)، [الرباعية الدستورية](../core_00_preamble.md#constitutional-tetrad) مقيسة بـ[الرهان المادي](../core_00_preamble.md#material-stake) (كيف تبقى الاستمرارية شرعية — لا لبنة بناء خامسة)، أسرة قياس الاستمرارية، و[الدليل الألفبائي للفصل الخامس](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -57,7 +57,7 @@
   - **الإخفاق الأولي:**
     - استخدام **الاستمرارية** لتأجيل الإصلاحات إلى الأبد؛
     - معاملة «الاستقرار» على أنه امتثال حين يقوم على إلقاء مخاطر خفية أو ضرر لا رجعة فيه أو إزاحة أعباء بيئية إلى غيرهم؛
-    - استخدام الكلام العادي عن «إبقاء الأنوار مضاءة» لصدّ [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability) أو [الحل في وقته](../../../definitions/accountability_and_redress.md#timely-resolution)؛ أو
+    - استخدام الكلام العادي عن «إبقاء الأنوار مضاءة» لصدّ [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability) أو [الحل في وقته](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)؛ أو
     - السعي إلى **الاستمرارية** على نحو يهزم [الازدهار](apex_flourishing_aim.md#flourishing-constitutional) ماديًا من دون إذن واضح تحت [الفصل الأول §6](../core_01_b_interaction_interpretation.md).
 
 ---
@@ -119,7 +119,7 @@
 
 *بعبارات بسيطة: تسأل هذه الأسئلة هل تستطيع الكائنات الواعية والأنظمة الحية التي تعتمد عليها أن تدوم — بيئيًا وبموثوقية وعبر الإخفاق. هذا موطن الفصل الخامس لأسرة قياس الاستمرارية؛ تحتفظ الديباجة §2 بسؤال الفئة بلغة بسيطة، وتعيش جدول الأسرة وتوجيه التعريفات هنا.*
 
-*الأهمية المادية* ([تحديد الأهمية المادية](../../../definitions/materiality_and_scrutiny.md#materiality)) تكاملية — ليست فئة قياس منفصلة. وهي تقيس مدى قوة انطباق هذه الأسرة تحت [الرهان المادي](../core_00_preamble.md#material-stake).
+*الأهمية المادية* ([تحديد الأهمية المادية](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) تكاملية — ليست فئة قياس منفصلة. وهي تقيس مدى قوة انطباق هذه الأسرة تحت [الرهان المادي](../core_00_preamble.md#material-stake).
 
 | الأسرة الفرعية | السؤال البسيط | الاستخدام الدستوري الرئيسي |
 |---|---|---|
@@ -136,4 +136,4 @@
 
 **الملف التالي (هذه اللغة):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**الأصل الملزم:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**الأصل الملزم:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

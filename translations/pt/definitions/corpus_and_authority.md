@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - Destino: Princípios: [Preâmbulo §3.3 disciplina das camadas de governança](../core_00_preamble.md#33-camadas-de-governança); [Capítulo Um §5 Liberdade](../core_01_a_values_principles.md#7-freedom-bounded-agency).
 - Piso titular: [Capítulo Doze: Contrato constitucional, legitimidade, autorização e administração responsável](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); [Artigo X-C: Participação na governança e titularidade de voto](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Componente de aglomerado: [*Camada do Contrato Constitucional e Escolha constitucional fundacional*](corpus_and_authority.md#camada-do-contrato-constitucional)
-- Ler com: [Escolha constitucional fundacional](corpus_and_authority.md#escolha-constitucional-fundacional), [Escolha vinculante das partes afetadas](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Status e peso das partes afetadas](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Governança](../../../core_05.035_band_accountability.md#governance).
+- Ler com: [Escolha constitucional fundacional](corpus_and_authority.md#escolha-constitucional-fundacional), [Escolha vinculante das partes afetadas](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Status e peso das partes afetadas](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Governança](../../../core_05.035_band_accountability.md#governance).
 - Camada: **Camada do Contrato Constitucional (CCL)** — quem pode governar, por qual mecanismo de legitimidade, sob quais termos duráveis. Distinta da **Participação Sistêmica das Partes Afetadas (SSP)**.
 
 </details>
@@ -39,7 +39,7 @@
     - a participação operativa;
     - o uso do sistema, a marca ou a presença de mercado como tais;
     - a governança ordinária de domínio depois que as estruturas e os processos já estão autorizados; e
-    - o [Peso das partes afetadas](../../../definitions/collective_choice_and_association.md#stakeholder-weight) ordinário — dar mais voz a quem está mais afetado — usado para fixar votos de fundação ou de reautorização ([Preâmbulo §3.3 disciplina das camadas de governança](../core_00_preamble.md#33-camadas-de-governança)).
+    - o [Peso das partes afetadas](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) ordinário — dar mais voz a quem está mais afetado — usado para fixar votos de fundação ou de reautorização ([Preâmbulo §3.3 disciplina das camadas de governança](../core_00_preamble.md#33-camadas-de-governança)).
   - **Lar operativo:** o [Capítulo Doze](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) enuncia as regras vinculantes de autorização, legitimidade e administração responsável desta camada.
   - **Piso de Direitos:** o [Artigo X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participação na governança e titularidade de voto*) enuncia a titularidade de participação igual que essas regras do Capítulo Doze não devem estreitar.
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **Falha primária:**
     - tratar a consulta das partes afetadas, a participação operativa, o uso do sistema, a marca, a presença de mercado ou o processo de partes afetadas ponderado por impacto como substituto da autorização constitucional documentada;
     - usar a votação de partes afetadas ponderada por impacto para constituir ou reestruturar de forma durável a autoridade de governo onde a [Escolha constitucional fundacional](corpus_and_authority.md#escolha-constitucional-fundacional) exige o piso de igualdade política; ou
-    - tratar a autorização constitucional como se eliminasse os deveres de participação das partes afetadas, representação, [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability) ou [Devido Processo](../../../definitions/accountability_and_redress.md#due-process-constitutional) dentro de sistemas já autorizados ou domínios de decisão delimitados ([Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança)).
+    - tratar a autorização constitucional como se eliminasse os deveres de participação das partes afetadas, representação, [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability) ou [Devido Processo](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) dentro de sistemas já autorizados ou domínios de decisão delimitados ([Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança)).
 
 ---
 
@@ -72,7 +72,7 @@
 - Destino: Princípios: [Capítulo Um §5 Liberdade](../core_01_a_values_principles.md#7-freedom-bounded-agency); [6. Resolução de conflitos de processo](../core_05__definitions_home.md#integrative-band).
 - Piso titular: [Capítulo Doze Capítulo Um §4.1](../../../core_14.000_governance.md#41-entitlement-and-eligibility) (*Piso de igualdade política para a escolha constitucional fundacional*; *Piso durável de voz política*); [Artigo X-C: Participação na governança e titularidade de voto](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Componente de aglomerado: [*Camada do Contrato Constitucional e Escolha constitucional fundacional*](corpus_and_authority.md#camada-do-contrato-constitucional)
-- Ler com: [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional), [Limites de representação e peso das partes afetadas (escolha vinculante das partes afetadas)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Escolha vinculante das partes afetadas](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Equidade procedimental](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional).
+- Ler com: [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional), [Limites de representação e peso das partes afetadas (escolha vinculante das partes afetadas)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Escolha vinculante das partes afetadas](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Equidade procedimental](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional).
 - Camada: **Camada do Contrato Constitucional (CCL)**. Distinta da **Participação Sistêmica das Partes Afetadas (SSP)** dentro de sistemas já autorizados.
 
 </details>
@@ -92,7 +92,7 @@
     - Ponteiro de camada de direitos: [Artigo X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Participação na governança e titularidade de voto*).
     - Aplica-se sob [Não exclusão da senciência](../../../core_05.055_band_participation.md#sentience-non-exclusion).
   - **Fora do âmbito:**
-    - as decisões ordinárias de partes afetadas ponderadas por impacto uma vez que um domínio já tem estruturas e processos de governo autorizados — os sencientes afetados obtêm uma voz escalada a quanto estão afetados através da identificação de [Parte afetada](../../../definitions/collective_choice_and_association.md#stakeholder) e do [Peso das partes afetadas](../../../definitions/collective_choice_and_association.md#stakeholder-weight) (inclusive as restrições do **Artigo XII** (*Participação Sistêmica das Partes Afetadas, representação e Devido Processo*)), não através de regras de contagem fundacional de peso igual; e
+    - as decisões ordinárias de partes afetadas ponderadas por impacto uma vez que um domínio já tem estruturas e processos de governo autorizados — os sencientes afetados obtêm uma voz escalada a quanto estão afetados através da identificação de [Parte afetada](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) e do [Peso das partes afetadas](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) (inclusive as restrições do **Artigo XII** (*Participação Sistêmica das Partes Afetadas, representação e Devido Processo*)), não através de regras de contagem fundacional de peso igual; e
     - as escolhas operativas ou de política rotineiras que não autorizam nem reestruturam de forma durável essa autoridade.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - As perguntas fundacionais não podem ser redirecionadas como escolhas ponderadas de alto impacto sob [Limites de representação e peso das partes afetadas (escolha vinculante das partes afetadas)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
     - Aplique [Não exclusão da senciência](../../../core_05.055_band_participation.md#sentience-non-exclusion).
     - Não dê mais nem menos voz fundacional com base na classe de substrato (tipo biológico, sintético ou digital), na idade de calendário ou na linhagem (ascendência, espécie ou derivação).
-    - Aplique [Equidade procedimental](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) a qualquer desqualificação invocada contra a participação.
+    - Aplique [Equidade procedimental](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) a qualquer desqualificação invocada contra a participação.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **O que deve sustentar-se**
@@ -127,10 +127,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Quadro constitucional: faixa **Integrativa**; finalidade **Florescimento** (primária); escala com a [aposta material](../core_00_preamble.md#material-stake) através da [Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality-determination).
+- Quadro constitucional: faixa **Integrativa**; finalidade **Florescimento** (primária); escala com a [aposta material](../core_00_preamble.md#material-stake) através da [Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination).
 - Nota de cruzamento de pernas: **Supervisão**, **Prestação de contas** e **Participação** — a pilha de autoridade abrange todas as pernas da Tétrade.
 - Base do Capítulo Um: Capítulo Um §8.1, §4, Capítulo Um §6.2, §12.2, §10 (veja o mapa da [Bússola do Capítulo Cinco](../core_05__definitions_home.md#bússola-e-mapa-de-definições-do-capítulo-cinco)).
-- Ler com: Aplique [Auditabilidade](../../../definitions/transparency_and_audit.md#auditability), [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability), [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality-determination) e a mecânica dos Capítulos Treze e Quinze onde estiver implicado de forma material.
+- Ler com: Aplique [Auditabilidade](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination) e a mecânica dos Capítulos Treze e Quinze onde estiver implicado de forma material.
 
 </details>
 
@@ -153,7 +153,7 @@ Onde se cumpre o âmbito de admissão, este aglomerado é o lugar onde essas per
 - **que textos contam como a Constituição oficial** — o corpus adotado e versionado, não rascunhos, notas nem cópias não oficiais;
 - **como se ordena a autoridade dentro desse corpus** — que capítulos e camadas controlam quando os temas se sobrepõem, inclusive a não realocação de titular e o efeito de supremacia sob [Pilha de autoridade e hierarquia interna](corpus_and_authority.md#authority-stack);
 - **que fonte ganha depois de uma adoção válida** — as obrigações vinculantes prevalecem dentro do alcance que de fato se adotou; e
-- **se os deveres pretendidos podem conferir-se e exigir-se na prática** — através de [Auditabilidade](../../../definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability), não pretendidos só no papel.
+- **se os deveres pretendidos podem conferir-se e exigir-se na prática** — através de [Auditabilidade](../../../z_subcore_definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability), não pretendidos só no papel.
 
 Quando qualquer uma dessas perguntas está em jogo, leia os membros do aglomerado juntos em vez de tratar um como suficiente por si só.
 
@@ -162,7 +162,7 @@ Quando qualquer uma dessas perguntas está em jogo, leia os membros do aglomerad
 - [Corpus](corpus_and_authority.md#corpus); e
 - [Pilha de autoridade e hierarquia interna](corpus_and_authority.md#authority-stack).
 
-[Restrição constitucional](corpus_and_authority.md#restrição-constitucional) vive nesta seção como definição de apoio lida com o aglomerado; não é um membro adicional de invocação conjunta a menos que se exija de forma independente. O registro positivo de titulares de que capítulo é titular de que domínio substantivo vive no [Preâmbulo — registro positivo de titulares](../core_00_preamble.md#4-princípios-definições-e-direitos) (seções 4–7). A não realocação de titular e o efeito de supremacia enunciam-se sob [Pilha de autoridade e hierarquia interna](corpus_and_authority.md#authority-stack). A exigibilidade prática das pretensões vinculantes roteia-se sob [Auditabilidade](../../../definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability). A antissubstituição de camadas de governança (Contrato Constitucional versus Participação Sistêmica das Partes Afetadas) vive sob o [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança) e a [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional).
+[Restrição constitucional](corpus_and_authority.md#restrição-constitucional) vive nesta seção como definição de apoio lida com o aglomerado; não é um membro adicional de invocação conjunta a menos que se exija de forma independente. O registro positivo de titulares de que capítulo é titular de que domínio substantivo vive no [Preâmbulo — registro positivo de titulares](../core_00_preamble.md#4-princípios-definições-e-direitos) (seções 4–7). A não realocação de titular e o efeito de supremacia enunciam-se sob [Pilha de autoridade e hierarquia interna](corpus_and_authority.md#authority-stack). A exigibilidade prática das pretensões vinculantes roteia-se sob [Auditabilidade](../../../z_subcore_definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability). A antissubstituição de camadas de governança (Contrato Constitucional versus Participação Sistêmica das Partes Afetadas) vive sob o [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança) e a [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional).
 
 **Anticontorno.** Um assunto dentro do âmbito de admissão não deve segmentar-se em perguntas separadas de:
 
@@ -196,7 +196,7 @@ Veja **Invocação conjunta e satisfação**.
 - Destino: Princípios: [2. Interpretação constitucional](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation); [15. Aplicação integrada](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (Pilha de autoridade versus Hierarquia interna lidas com o Capítulo Um).
 - Destino: [Capítulo Um — §8 Interpretação constitucional](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (leitura integrada e hierarquia de último recurso); [Capítulo Um §8.4 Resolução de conflitos de significado constitucional](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*procedimento único de conflito, inclusive a camada de incorporação*); [Capítulo Quatorze — Hierarquia interna para quem adota](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters); [Capítulo Dezesseis](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*ponte de incorporação — custódia, edições, adoção; não um segundo lar de pilha nem de ordem de conflitos*).
 - Destino: [Capítulo Seis — Alcance de camada](../../../core_06.000_rights_part_a.md#12-layer-scope); [Capítulo Treze §4 Alcance de camada](../../../core_15.000_non_regression.md#4-layer-scope) e [Capítulo Quinze §12 Alcance de camada](../../../core_17.000_amendment_ratification.md#12-layer-scope) (*não realocação de titular aplicada localmente*); afirmações de titular de abertura de capítulo através do instrumento numerado `core_*`.
-- Ler com: [Corpus](corpus_and_authority.md#corpus); [Preâmbulo — registro positivo de titulares](../core_00_preamble.md#4-princípios-definições-e-direitos) (*mapa positivo domínio→titular*, seções 4–7); [Auditabilidade](../../../definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability) (*exigibilidade prática das pretensões vinculantes*); [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança) e [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional) (*antissubstituição de camadas de governança*); [Restrição constitucional](corpus_and_authority.md#restrição-constitucional); **CJS-0.1** (*roteador de temas de implementação*).
+- Ler com: [Corpus](corpus_and_authority.md#corpus); [Preâmbulo — registro positivo de titulares](../core_00_preamble.md#4-princípios-definições-e-direitos) (*mapa positivo domínio→titular*, seções 4–7); [Auditabilidade](../../../z_subcore_definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*exigibilidade prática das pretensões vinculantes*); [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança) e [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional) (*antissubstituição de camadas de governança*); [Restrição constitucional](corpus_and_authority.md#restrição-constitucional); **CJS-0.1** (*roteador de temas de implementação*).
 
 </details>
 
@@ -243,7 +243,7 @@ Veja **Invocação conjunta e satisfação**.
     <a id="supremacy-and-enforceability-c"></a>
     - **Supremacia:** As obrigações vinculantes do corpus prevalecem dentro do seu alcance válido de fonte, adoção e camada de governança. Esse efeito de supremacia é o resultado de aplicar esta entrada junto com o [Corpus](corpus_and_authority.md#corpus) operativo e o instrumento de adoção ou de incorporação aplicável — inclusive a supremacia do [Capítulo Quatorze](../../../core_16.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) relativa a outras normas e o não deslocamento do direito externo aplicável do [Capítulo Quatorze §5](../../../core_16.000_expansion_supremacy.md#5-relation-to-applicable-external-law). A implementação, o texto de apoio, a ordenação privada, o enquadramento de emergência ou a prática operativa não devem estreitar essas obrigações vinculantes dentro do seu alcance válido.
 
-    A exigibilidade prática das pretensões vinculantes — conformidade observável e impugnável mais do que promessas de papel — avalia-se sob [Auditabilidade](../../../definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability). A antissubstituição de camadas de governança (Contrato Constitucional versus Participação Sistêmica das Partes Afetadas) vive sob o [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança) e a [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional).
+    A exigibilidade prática das pretensões vinculantes — conformidade observável e impugnável mais do que promessas de papel — avalia-se sob [Auditabilidade](../../../z_subcore_definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability). A antissubstituição de camadas de governança (Contrato Constitucional versus Participação Sistêmica das Partes Afetadas) vive sob o [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança) e a [Camada do Contrato Constitucional](corpus_and_authority.md#camada-do-contrato-constitucional).
 
     Para quem adota, a [Hierarquia interna para quem adota](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) no **Capítulo Quatorze** aplica esta mesma regra emparelhada na linha entre a Constituição vinculante e o texto de implementação adotado:
     - esta Constituição e suas definições integradas controlam como se lê o texto e o que conta como conformidade; e
@@ -262,7 +262,7 @@ Veja **Invocação conjunta e satisfação**.
     - Onde a disputa é o significado de um termo, a definição canônica do Capítulo Cinco governa em cada camada.
     - Para temas de implementação roteados através de CS, CI, CF e CJS, aplique **CJS-0.1** (roteador de temas) depois da identificação de titular.
     - Confirme que as obrigações vinculantes prevalecem dentro do alcance válido de adoção e de camada de governança, e que o enquadramento de implementação, de apoio, privado ou de emergência não as estreita.
-    - Para a exigibilidade prática dessas pretensões, aplique [Auditabilidade](../../../definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability); para o roteamento Contrato versus Partes afetadas, aplique o [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança).
+    - Para a exigibilidade prática dessas pretensões, aplique [Auditabilidade](../../../z_subcore_definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability); para o roteamento Contrato versus Partes afetadas, aplique o [Preâmbulo §3.3](../core_00_preamble.md#33-camadas-de-governança).
     - Rejeite interpretações que:
       - invertam a precedência de fonte;
       - obscureçam o status de fonte;
@@ -296,7 +296,7 @@ Veja **Invocação conjunta e satisfação**.
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Origem: Princípios: [Capítulo Um §3 Restrições de princípio inegociáveis: Segurança e Verdade](../core_01_a_values_principles.md); [Capítulo Um §6 Resolução de conflitos de processo](../core_01_b_interaction_interpretation.md).
-- Ler com: [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Pilha de autoridade e hierarquia interna](corpus_and_authority.md#authority-stack) e [Dano](../../../core_05.035_band_accountability.md#harm).
+- Ler com: [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Pilha de autoridade e hierarquia interna](corpus_and_authority.md#authority-stack) e [Dano](../../../core_05.035_band_accountability.md#harm).
 
 </details>
 
@@ -309,11 +309,11 @@ Veja **Invocação conjunta e satisfação**.
 
     As Restrições constitucionais classificam-se nos seguintes **tipos**, ordenados da força de controle mais alta à mais baixa. Os tipos mais altos controlam os tipos mais baixos: um tipo mais baixo não pode estreitar, redefinir nem deslocar um tipo mais alto dentro do seu alcance válido. Esta entrada classifica e roteia tipos; as obrigações de camada titular permanecem nos seus lares canônicos.
 
-    1. **Restrições de princípio inegociáveis** — [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint) e [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint) como fronteiras inegociáveis do Capítulo Um.
+    1. **Restrições de princípio inegociáveis** — [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint) e [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint) como fronteiras inegociáveis do Capítulo Um.
     2. **Restrições do Piso de Direitos** — mínimos do Capítulo Seis e regras de não contração que impedem que os enquadramentos de implementação, processo, governança, emergência, transição ou ordenação privada estreitem direitos protegidos.
-    3. **Restrições de limitação** — [Necessidade](../../../definitions/harm_and_proportionality.md#necessity), [Proporcionalidade](../../../definitions/harm_and_proportionality.md#proportionality), seleção efetiva menos restritiva, delimitação no tempo, revisabilidade e disciplinas de minimização de ônus que governam as restrições que afetam direitos.
-    4. **Restrições epistêmicas e de divulgação** — [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Integridade epistêmica](../../../definitions/truth_and_publication.md#epistemic-integrity), limites de divulgação, limites de publicação, limites de dados protegidos e de estado interno, e equilíbrio de divulgação sensível à segurança.
-    5. **Restrições de avaliação** — [Restrição de completude da avaliação](../../../definitions/transparency_and_audit.md#evaluation-completeness-constraint), [Restrição de integridade da materialidade](../../../definitions/materiality_and_scrutiny.md#materiality-integrity-constraint), consistência temporal, invalidação por divergência de indicadores substitutos, e requisitos de ônus, rastreabilidade e verificação do Capítulo Quatro.
+    3. **Restrições de limitação** — [Necessidade](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Proporcionalidade](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), seleção efetiva menos restritiva, delimitação no tempo, revisabilidade e disciplinas de minimização de ônus que governam as restrições que afetam direitos.
+    4. **Restrições epistêmicas e de divulgação** — [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Integridade epistêmica](../../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity), limites de divulgação, limites de publicação, limites de dados protegidos e de estado interno, e equilíbrio de divulgação sensível à segurança.
+    5. **Restrições de avaliação** — [Restrição de completude da avaliação](../../../z_subcore_definitions/transparency_and_audit.md#evaluation-completeness-constraint), [Restrição de integridade da materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-integrity-constraint), consistência temporal, invalidação por divergência de indicadores substitutos, e requisitos de ônus, rastreabilidade e verificação do Capítulo Quatro.
     6. **Restrições operativas e de implementação** — limites de capacidade, viabilidade, segurança, confidencialidade, tempos, técnicos ou de recursos reconhecidos só dentro do seu alcance válido de adoção e de camada-fonte, e só onde não estreitem tipos mais altos.
 
   - **Depende de:** [Pilha de autoridade e hierarquia interna](corpus_and_authority.md#authority-stack) — quadro constitutivo.
@@ -324,7 +324,7 @@ Veja **Invocação conjunta e satisfação**.
       - a custódia; e
       - a disciplina de status de fonte.
     - As obrigações classificadas continuam titularizadas pelos seus lares canônicos de titular sob o [Preâmbulo — registro positivo de titulares](../core_00_preamble.md#4-princípios-definições-e-direitos).
-    - A exigibilidade prática das pretensões de restrição vinculante roteia-se sob [Auditabilidade](../../../definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability).
+    - A exigibilidade prática das pretensões de restrição vinculante roteia-se sob [Auditabilidade](../../../z_subcore_definitions/transparency_and_audit.md#auditability) e [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
   - **Fora do âmbito:** A orientação opcional, as normas aspiracionais ou as preferências de política que não determinam a validade de uma pretensão constitucional, uma ação de sistema ou um ato de governança.
 <a id="constitutional-constraint-a"></a>
 - **Como medir e avaliar**

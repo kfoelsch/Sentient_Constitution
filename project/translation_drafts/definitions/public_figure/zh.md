@@ -4,7 +4,7 @@ AI 辅助翻译草稿，尚未审核。英文来源为 `definitions/governance_a
 
 ## 溯源与关联
 
-- 后续适用：[Subcore 7-I §8 Privacy and What It Keeps](../../../../subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps)。即使此人只代表自身利益发言，也要在影响登记册中列名。
+- 后续适用：[Subcore 7-I §8 Privacy and What It Keeps](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps)。即使此人只代表自身利益发言，也要在影响登记册中列名。
 - 群组组成：[Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration)。
 - 一并阅读：[Interested Party](governance_architecture.md#defa-s46-interested-party)、[Major Influencer](governance_architecture.md#defa-s47-major-influencer)和[Primary Role](governance_architecture.md#defa-s35-primary-role)。
 - 适用层：依照[Preamble §3.2](../../../../core_00.000_preamble.md#32-governance-layers)，适用于宪法契约层（CCL）和利益相关者系统参与（SSP）。

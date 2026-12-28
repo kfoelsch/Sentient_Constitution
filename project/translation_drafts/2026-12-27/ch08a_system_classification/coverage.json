@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_08.010_system_classification.md",
-  "source_file_sha256": "f4ce999f21a173bf3d5c6c4bc474fe620bacfccad50045a12aca5f29051a41a2",
+  "source_file_sha256": "2e342a6536d1cfa423486d701d9c763c5a7d92bc8ff74b19afb247fe164af9ac",
   "comparison_source": {
     "note": "Historical signed baseline 44ad00f7fd was checked against current headings. Move 2765 split parent sections. New drafts cover matching historical text and current introductory framing. Earlier parent drafts retain their source pins for review. The current whole file has not been re-signed."
   },
@@ -649,7 +649,7 @@
     "4.1": {
       "source_title": "4.1 Risk Line",
       "source_anchor": "41-risk-line",
-      "source_section_sha256": "c06a0eb58dbc8ae29e55a6fcd4b5210a1a22997ca88666ca49311c25ef6912e1",
+      "source_section_sha256": "1a56bed32e7d50fc7b898db81bafcfa4df535f74c4eacd385653c11479a06261",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -752,7 +752,7 @@
     "2": {
       "source_title": "2. Why Systems Are Classified",
       "source_anchor": "2-why-systems-are-classified",
-      "source_section_sha256": "58f863c8f19272c27c602a1cef75ae90b30d7e1e43ce643c67fb24f2c20760ad",
+      "source_section_sha256": "70ac95b1a93e03cbd13696a498b2d0ca96eb2d279bcd12b0e21c524c194a88f0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -855,7 +855,7 @@
     "3": {
       "source_title": "3. How to Classify a System",
       "source_anchor": "3-how-to-classify-a-system",
-      "source_section_sha256": "23f07ff1e48edf03cb20eb532d032a27e4ed860e719a71399551daf1bf4f95b6",
+      "source_section_sha256": "18959f7b654be6bb6fbb372ed0da8f40d3af3328307ee2086a5144e2f8580ee3",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -958,7 +958,7 @@
     "4": {
       "source_title": "4. Finding the System Class",
       "source_anchor": "4-finding-the-system-class",
-      "source_section_sha256": "bb5a379b211d8ff0d2379b0f997f3606de0649f16bb82c45a175bbf7d237679b",
+      "source_section_sha256": "4ece5473b81656f2103c402e89ed46c011da0fd589d34782c2268dc74f276d88",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1061,7 +1061,7 @@
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "42042cc2d4e08248b9be9fd27a84ab363c916d62fe155ee782a43b5db5302437",
+      "source_section_sha256": "04b721f2b2debc44c0b682cda8725723f4f71c7bb4ba7e141bb3f715a8c19e90",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1164,7 +1164,7 @@
     "7": {
       "source_title": "7. Duties for Each System Class",
       "source_anchor": "7-duties-for-each-system-class",
-      "source_section_sha256": "c69425baa1bc1d13ce009c8754fcce658a7b5f24367e2b4b5a4db9f9d225577d",
+      "source_section_sha256": "710f0ed5896f8b90ffbb0bb55e09e21fdf441f226b857e93dfc9bd5e8c9a639b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1267,7 +1267,7 @@
     "8": {
       "source_title": "8. Reclassification",
       "source_anchor": "8-reclassification",
-      "source_section_sha256": "169fc1df87e4931263f9536f382066a548b1fe2c5f4fcfff491933d1b55a5a18",
+      "source_section_sha256": "ea2db3d9d5a94159a6db5f63aca1433bd0b1565cb7261712338406fc3a30798f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1370,7 +1370,7 @@
     "6": {
       "source_title": "6. Dependency Types (Dep-A–P)",
       "source_anchor": "6-dependency-types-dep-ap",
-      "source_section_sha256": "cd5004d6eeced6eb0529e0d9eab0dc032b31411090b71645e3626f161081f0e9",
+      "source_section_sha256": "020ad083fa085db91d6d2cbe8c98a8b94e2e1793f6da2e4e4db6e778e22e0bb9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1577,7 +1577,7 @@
     "8.2": {
       "source_title": "8.2 Evaluation Depth for Each System Class",
       "source_anchor": "82-evaluation-depth-for-each-system-class",
-      "source_section_sha256": "3b83a9603ea1c99aa05c8d20fe3550ada060c89177b12f414bff7a939d5ed2e7",
+      "source_section_sha256": "c7cc97a05fd99fb14a4a960fc1621b2ae471e5dff38411889e61b56f789e97d2",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1783,7 +1783,7 @@
     "4.2": {
       "source_title": "4.2 The System Classes Compared",
       "source_anchor": "42-the-system-classes-compared",
-      "source_section_sha256": "6812435768539f5a2fa3b25c6ad29f81afad88c73a460acf4440f77099fdf46e",
+      "source_section_sha256": "bf7fe23fb95324e093cb7b235c094a4bbb98068433325f7f7bd2f1bb7243ae8f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1886,7 +1886,7 @@
     "5": {
       "source_title": "5. The System Class Tests",
       "source_anchor": "5-the-system-class-tests",
-      "source_section_sha256": "a9b016b61fcc5e4ebe3d6d8df2c590dfbf8a7ebd457837dd5be9561646807cbb",
+      "source_section_sha256": "b6d764e5e2878eeab8ca2152542fe6346cc242be007ec2589b7407bfffc80622",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1989,7 +1989,7 @@
     "5.1": {
       "source_title": "5.1 Class A: Survival-Critical, Foundational, and Irreplaceable Systems",
       "source_anchor": "51-class-a-survival-critical-foundational-and-irreplaceable-systems",
-      "source_section_sha256": "f77f325bce48a1820dc266b6b414dab1dcbfe60633b69c14f5ed962ddf6d6e00",
+      "source_section_sha256": "7a27b38e7a2a0b92905921af0070df254d5140af11c33f5c2d21dd9bfe2295f9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2196,7 +2196,7 @@
     "5.3": {
       "source_title": "5.3 Class C: Wide-Impact, Non-Critical Systems",
       "source_anchor": "53-class-c-wide-impact-non-critical-systems",
-      "source_section_sha256": "2ad433535906111067a006578018cf317e8c9f8a0e26f66d108c7139cfcacd7f",
+      "source_section_sha256": "cc76043818b507ae8e208717ef2fce234290a0263dedfe49f4625bffe6e65183",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2507,7 +2507,7 @@
     "5.6": {
       "source_title": "5.6 Class P Ordinary Community Activity",
       "source_anchor": "56-class-p-ordinary-community-activity",
-      "source_section_sha256": "20b0c0da342b8bd8c19cfed82e0f9fc1f184a3374e57f40438a810b49d802bfd",
+      "source_section_sha256": "e9e9c96f4aa4b8ae1c4846a0bf9f4d6b2da9480300375cc449c9d6d2b0782678",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2610,7 +2610,7 @@
     "8.4": {
       "source_title": "8.4 Insider Reporting of a Domain Crossing",
       "source_anchor": "84-insider-reporting-of-a-domain-crossing",
-      "source_section_sha256": "5659103e3ff4c4f75a28cac22a97183dec16f5218211497b6378e0b408100375",
+      "source_section_sha256": "ef1ecafb207d612cd7355f3a26dde3cfe9152e5718781b25d7e23c6fa0de1f8b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2713,7 +2713,7 @@
     "9": {
       "source_title": "9. Light Classification Challenge Procedure",
       "source_anchor": "9-light-classification-challenge-procedure",
-      "source_section_sha256": "154b5e62ea1693cc0b07fe40ac591cc648143a1195a5974853fad01617c25af6",
+      "source_section_sha256": "058d47857f6a48fd84143fe22fd15438b17ce8a71d7beb5ab0be4f60a6d9f7ee",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2816,7 +2816,7 @@
     "9.1": {
       "source_title": "9.1 Where a Challenge Goes",
       "source_anchor": "91-where-a-challenge-goes",
-      "source_section_sha256": "718084e895774c14d4a5fea8d6cebd2981ae0d6c676b28f7fe3edd3be1d60bd6",
+      "source_section_sha256": "26238ea9c5af023b8399364622eff448338b5ca2764bb0d35cad1e353436bc25",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3022,7 +3022,7 @@
     "9.3": {
       "source_title": "9.3 Incomplete, Related, and Repeat Challenges",
       "source_anchor": "93-incomplete-related-and-repeat-challenges",
-      "source_section_sha256": "64b2c18021d53570fa7ef93a23bcbe0b2b666069908dd377ac35a19958adf124",
+      "source_section_sha256": "34273b0e719d6b60e10c61100a87e61b5ec1d6e74570784b6dbe03b4ed6ca6e0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3125,7 +3125,7 @@
     "subcore": {
       "source_title": "SUBCORE 8-A: SYSTEM CLASSIFICATION",
       "source_anchor": "subcore-8-a-system-classification",
-      "source_section_sha256": "11f092f912a0fe23e4650bbd84d9e0b5292d353e0c42b5feb3ce83832d012cdd",
+      "source_section_sha256": "ab4c54fe3b0fbd783805a1cf8058afb1f7a7853ebc4ef3e501a05b7a273067a9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3434,7 +3434,7 @@
     "10": {
       "source_title": "10. Ordinary Application Examples",
       "source_anchor": "10-ordinary-application-examples",
-      "source_section_sha256": "29509d23fcf506833838265f8549164d15087c2b9bd5433897fd89093ff6a4b3",
+      "source_section_sha256": "7f9ab1e5de22aabf94b84f0d1e3827ea9f3691ff5ddab6d65fd85d4d6f9fde79",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3537,7 +3537,7 @@
     "5.5.2": {
       "source_title": "5.5.2 Typical Patterns and Containment",
       "source_anchor": "552-typical-patterns-and-containment",
-      "source_section_sha256": "bb9330c9df5404d5aa9b7d2538ad111c617412b9958f0d11ba3dbe5ce118516b",
+      "source_section_sha256": "3b3e079b8933590b36d4d9f08675ca3b9cd934ad8bf1499407603b9084a8288b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3846,7 +3846,7 @@
     "8.1.3": {
       "source_title": "8.1.3 Timing and Non-Compliance",
       "source_anchor": "813-timing-and-non-compliance",
-      "source_section_sha256": "7b9713ca142323f6f082a435bff9d1db5200b99daf2a14f501ccacac88afdb1f",
+      "source_section_sha256": "2486dd056fc65e5bec26f0437a6b0710d92a9a30150a528f9f576ab5b3ce0bd2",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

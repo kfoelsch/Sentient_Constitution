@@ -152,7 +152,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">บทนิยาม:</span></strong> [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">บทนิยาม:</span></strong> [ความจำเป็น](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 *พูดแบบตรง ๆ: ผู้ประเมินยอมรับช่องผลกระทบบทที่แปดก่อน แล้วสร้างภาพที่สอดคล้องของสิ่งที่เกิด: ตอนเดียว การรณรงค์ที่ยืนยาว หรือเหตุการณ์รวมอื่น พวกเขาใช้หกการตรวจ — เจตนา บันทึก การย้อนกลับ การกั้นในโลกจริง การยึดครองโดยกำลัง และการทำให้การเยียวยาเป็นโมฆะในทางปฏิบัติ — เพื่อตัดสินว่าการกำหนดสถานะที่ต่อต้านรัฐธรรมนูญใช้ ข้อผิดพลาดการร่างจริงที่ถูกแก้โดยเร็วอาจเอาชนะการกำหนดสถานะในบางกรณีการเปลี่ยนหรือบันทึก แต่ไม่ยกโทษเส้นทางรัฐประหารจริง พวกเขาแยกแผนเดียวเพื่อเล่นการกำหนดสถานะไม่ได้*
 
@@ -300,10 +300,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">บทนิยาม · การประเมิน · การปฏิบัติตาม</span></strong></summary>
 
-- [การเยียวยาและการแก้ไข](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [ความยุติธรรมที่คืนสภาพ](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [การเยียวยาและการแก้ไข](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [ความยุติธรรมที่คืนสภาพ](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
 - [ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/privacy_and_information.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/privacy_and_information.md)
 
 # Privacy And Information
 
@@ -13,7 +13,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
-- جھرمٹ جزو: [معلوماتی کرہ](../../../definitions/privacy_and_information.md#info-sphere)
+- جھرمٹ جزو: [معلوماتی کرہ](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)
 
 </details>
 
@@ -27,7 +27,7 @@
     - ذرائع کا تحفظ؛
     - تحقیق؛ اور
     - اشاعت۔
-    Sentients doing that work exercise the [اظہار](../../../core_05.055_band_participation.md#expression-constitutional) and [اجتماع](../../../definitions/collective_choice_and_association.md#assembly-constitutional) حقوق کی تہہ, with heightened-scrutiny protection under [دفعہ V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*Expression, Assembly, and Press*) against state and operator actions meant to impair that activity.
+    Sentients doing that work exercise the [اظہار](../../../core_05.055_band_participation.md#expression-constitutional) and [اجتماع](../../../z_subcore_definitions/collective_choice_and_association.md#assembly-constitutional) حقوق کی تہہ, with heightened-scrutiny protection under [دفعہ V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*Expression, Assembly, and Press*) against state and operator actions meant to impair that activity.
   - **دائرے سے باہر:** press credentials, institutional titles, or ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **کیسے ناپیں اور جانچیں**
@@ -38,9 +38,9 @@
     - ذرائع کا تحفظ؛
     - investigation; or
     - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XIV-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article V-H** (*Expression, Assembly, and Press*). Apply heightened [ضرورت](../../../definitions/harm_and_proportionality.md#necessity) and [تناسب](../../../definitions/harm_and_proportionality.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XIV-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article V-H** (*Expression, Assembly, and Press*). Apply heightened [ضرورت](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [تناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **کیا قائم رہنا چاہیے**
   - **بنیادی ناکامی:** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;
-  - **ثانوی ناکامی:** stretching [حسن نیت](../../../definitions/truth_and_publication.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so those standards block lawful critical reporting, investigative publication, or dissent;
+  - **ثانوی ناکامی:** stretching [حسن نیت](../../../z_subcore_definitions/truth_and_publication.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so those standards block lawful critical reporting, investigative publication, or dissent;
   - **ثالثی ناکامی:** credentials, institutional status, or ordinary commercial speech used as the journalism test while newsgathering, investigation, or publication that functions as journalism is absent.

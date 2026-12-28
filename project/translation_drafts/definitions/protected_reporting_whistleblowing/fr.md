@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">Traçabilité</span></strong></summary>
 
 - Sources en aval: [2.1 Contraintes non négociables : sécurité et vérité](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 Évaluation de certification du système entier](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 Évaluations du socle des droits et des domaines](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — lorsque le signalement fournit des preuves de sécurité, de vérité, de responsabilité ou de risque matériel.
-- Composante du groupe: [Signalement protégé et prévention des représailles](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Composante du groupe: [Signalement protégé et prévention des représailles](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - À lire avec:
-  - [Responsabilité](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Préservation des preuves](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Transparence](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [Réparation et recours](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Représailles et entrave à l’accès au signalement protégé](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [Responsabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Préservation des preuves](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Transparence](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [Réparation et recours](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Représailles et entrave à l’accès au signalement protégé](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **Hors champ:** Les commentaires professionnels ordinaires, boîtes à suggestions ou griefs personnels qui ne revendiquent pas la protection constitutionnelle du signalement.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **Mesurer et évaluer**
-  - **Mesure principale:** [Famille de mesure de la responsabilité](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — Vérifie si les êtres sentients peuvent signaler sans danger des préoccupations graves et si les signalements sont reçus, préservés et examinés.
+  - **Mesure principale:** [Famille de mesure de la responsabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Vérifie si les êtres sentients peuvent signaler sans danger des préoccupations graves et si les signalements sont reçus, préservés et examinés.
 
-    **Évaluation principale:** Examiner la fonction du signalement, pas seulement son nom. Il comprend la remontée interne, le signalement externe par les voies autorisées de contrôle ou de forum, la préservation des preuves et la participation de bonne foi à un audit ou examen. [Préservation des preuves](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **Mesure secondaire:** [Responsabilité](../../../../definitions/apex_accountability_leg.md#accountability), [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Préservation des preuves](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability) — Mesures associées qui peuvent faire échouer le signalement même si des canaux formels existent.
+    **Évaluation principale:** Examiner la fonction du signalement, pas seulement son nom. Il comprend la remontée interne, le signalement externe par les voies autorisées de contrôle ou de forum, la préservation des preuves et la participation de bonne foi à un audit ou examen. [Préservation des preuves](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **Mesure secondaire:** [Responsabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Préservation des preuves](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — Mesures associées qui peuvent faire échouer le signalement même si des canaux formels existent.
 
     **Évaluation secondaire:** Le signalant n’a pas à formuler parfaitement la question juridique. La protection s’applique s’il avait un fondement raisonnable et a utilisé un canal proportionné aux circonstances.
 <a id="protected-reporting-whistleblowing-c"></a>

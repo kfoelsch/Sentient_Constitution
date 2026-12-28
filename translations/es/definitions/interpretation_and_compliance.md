@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 

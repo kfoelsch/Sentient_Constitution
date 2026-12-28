@@ -10,12 +10,12 @@
 **Contexte semi-indépendant (les définitions constitutives peuvent aussi fonctionner hors du champ de leur invocation conjointe)**
 
 - **Invocation conjointe:** Lorsque la capacité d’agir effective, le consentement, le consentement sexuel ou la coercition et la manipulation sont importants.
-- **Champ:** En cas d’invocation conjointe, ce groupe relève de la Participation pour deux questions. Les êtres sentients peuvent-ils choisir de façon éclairée et sans contrainte, et qu’est-ce qu’un consentement réel face à la coercition ? Ces définitions protègent [Liberté (capacité d’agir bornée)](../../../../definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency) en assurant que les choix reflètent une compréhension authentique plutôt que l’exploitation de la [Dépendance](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency) ou une conception trompeuse.
+- **Champ:** En cas d’invocation conjointe, ce groupe relève de la Participation pour deux questions. Les êtres sentients peuvent-ils choisir de façon éclairée et sans contrainte, et qu’est-ce qu’un consentement réel face à la coercition ? Ces définitions protègent [Liberté (capacité d’agir bornée)](../../../../z_subcore_definitions/agency_consent_expression.md#defp-i4-freedom-bounded-agency) en assurant que les choix reflètent une compréhension authentique plutôt que l’exploitation de la [Dépendance](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency) ou une conception trompeuse.
 
 **Membres du groupe thématique.** Ce groupe comprend:
-- [Capacité d’agir effective](../../../../definitions/agency_consent_expression.md#defp-s14-meaningful-agency) — Capacité pratique de choisir de façon éclairée et sans contrainte.
-- [Consentement](../../../../definitions/agency_consent_expression.md#defp-s12-consent) — Accord valide à une décision précise parmi des options distinctes et significatives, exigeant une capacité d’agir effective.
-- [Consentement sexuel](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual) — Exigences renforcées pour les contacts sexuels et l’intimité.
-- [Coercition et manipulation](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) — Conduite qui compromet le véritable caractère volontaire.
+- [Capacité d’agir effective](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s14-meaningful-agency) — Capacité pratique de choisir de façon éclairée et sans contrainte.
+- [Consentement](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent) — Accord valide à une décision précise parmi des options distinctes et significatives, exigeant une capacité d’agir effective.
+- [Consentement sexuel](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual) — Exigences renforcées pour les contacts sexuels et l’intimité.
+- [Coercition et manipulation](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation) — Conduite qui compromet le véritable caractère volontaire.
 
 *Mesures (famille de référence):* Mesuré dans la famille de mesure de la Participation. Les mesures concrètes figurent dans les définitions membres ci-dessous.

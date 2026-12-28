@@ -1,4 +1,4 @@
-# Archived doc_architecture move history: moves 2626–2811
+# Archived doc_architecture move history: moves 2626–2812
 
 Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links are relative to this folder.
 
@@ -382,3 +382,5 @@ Archived on 2026-12-27 by `tools/archive_logs.py` (MOVE-LOG-ARCHIVE-01). Links a
 **Two thousand eight hundred and tenth move (Tier 3 section_split: clear all 12 Chapter Twelve entries — 100% of Chapter Twelve now at 0, 52 → 40, custodian, asked in session, 2026-12-27, layout only).** Split all 12 `SECTION-SPLIT-01` entries across Chapter Twelve into numbered subsections with lead-in prose (`subcore_12.010_special_locks.md` §3.1 → §§3.1.1–3.1.3, §3.2 → §§3.2.1–3.2.3, §3.3 → §§3.3.1–3.3.4, §3.4 → §§3.4.1–3.4.3, §3.5 → §§3.5.1–3.5.3, §3.6 → §§3.6.1–3.6.4, §3.7 → §§3.7.1–3.7.3, §3.8 → §§3.8.1–3.8.3, §3.9 → §§3.9.1–3.9.4, §3.10 → §§3.10.1–3.10.3; and `subcore_12.030_consequence_orders_dissolution.md` §7 → §§7.1–7.3, §12 → §§12.1–12.3), bringing **100% of Chapters One through Twelve** to **0** in `SECTION-SPLIT-01`. Also broke overlong bullets and grouped lists across those sections, shrinking `tools/architecture/baselines/structure_density.json` by 13 (1593 → 1580), shrank `tools/architecture/baselines/section_split.json` (52 → 40), and refreshed AI corpus indexes. `make corpus-markdown-audit` and `make audit-report` pass (193/193). Committed.
 
 **Two thousand eight hundred and eleventh move (Draft Subcore 8-A classification subsections, custodian, asked in session, 2026-12-27).** Added unreviewed drafts of §§5.5.2 and 8.1.1–8.1.3 across 19 languages. Checked the historical signed text and current introductory framing after the section splits. Retained earlier parent drafts with their original pins and updated the tracker. Committed.
+
+**Two thousand eight hundred and twelfth move (Reconcile Chapter Thirteen reassessment translations, custodian, asked in session, 2026-12-27).** Reused the earlier translated reassessment bullets in separate drafts for §§4.1.1–4.1.4 across 19 languages. Checked the signed baseline and retained stale parent drafts with their original pins. Updated the tracker. Drafts remain unreviewed and unpublished. Committed.

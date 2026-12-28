@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_timeliness_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_timeliness_leg.md)
 
 <a id="timeliness-constitutional"></a>
 <a id="chapter-five-definitions-timeliness-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Место в корпусе (неоперативное): структура файла и правила чтения</span></strong></summary>
 
-> Этот файл — **пилот читательского языка** [английской Главы пятой, ноги Своевременности Тетрады](../../../definitions/apex_timeliness_leg.md). **Не** является связывающей частью Конституции сентентов. **Не** является второй конституцией. **Не** является изданием к отправке. **Закреплён** за `SC-Corpus-2026.08.09`. Если этот перевод и английский оригинал кажутся расходящимися, побеждает нумерованный файл [`core_05_apex_timeliness_leg.md`](../../../definitions/apex_timeliness_leg.md). Порядок чтения и метаданные издания ведутся в [README.md](../../../README.md). Метод и глоссарий: [translations/ru/README.md](../README.md).
+> Этот файл — **пилот читательского языка** [английской Главы пятой, ноги Своевременности Тетрады](../../../z_subcore_definitions/apex_timeliness_leg.md). **Не** является связывающей частью Конституции сентентов. **Не** является второй конституцией. **Не** является изданием к отправке. **Закреплён** за `SC-Corpus-2026.08.09`. Если этот перевод и английский оригинал кажутся расходящимися, побеждает нумерованный файл [`core_05_apex_timeliness_leg.md`](../../../z_subcore_definitions/apex_timeliness_leg.md). Порядок чтения и метаданные издания ведутся в [README.md](../../../README.md). Метод и глоссарий: [translations/ru/README.md](../README.md).
 >
 > **Предыдущий (этот язык):** [core_05_apex_participation_leg.md](apex_participation_leg.md)
 >
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
 - Исход: [Компас Главы пятой](../core_05__definitions_home.md#компас-и-карта-определений-главы-пятой); [Конституционная тетрада](../core_00_preamble.md#constitutional-tetrad) (нога своевременности; масштабирование по [материальной ставке](../core_00_preamble.md#material-stake)); [Две конституционные цели](../core_00_preamble.md#two-constitutional-aims); первичная цель [Расцвет](../core_00_preamble.md#flourishing).
-- Назначение: [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution) (*реализует ногу своевременности для путей разрешения*); **Статья XXV-C** (*Своевременное разрешение и пол против промедления*); [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums); [Декомпозиция ноги Тетрады](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition); листовые определения, реализующие Своевременность, в [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band).
-- Читать вместе с: [Захват путей разрешения](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), [Подотчётность](apex_accountability_leg.md#accountability), [Конституционная эффективность](../../../core_05.040_band_continuity.md#constitutional-efficiency), [Избежимая нагрузка](../../../core_05.040_band_continuity.md#avoidable-burden), [Дефект ответственного управления](../../../core_05.040_band_continuity.md#stewardship-defect), [Обязанность пересмотра и исправления](../../../core_05.040_band_continuity.md#review-and-correction-duty) и [Ответственное управление](../../../core_05.040_band_continuity.md#stewardship).
+- Назначение: [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) (*реализует ногу своевременности для путей разрешения*); **Статья XXV-C** (*Своевременное разрешение и пол против промедления*); [README — Standing pipeline and forums](../../../README.md#standing-pipeline-and-forums); [Декомпозиция ноги Тетрады](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition); листовые определения, реализующие Своевременность, в [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band).
+- Читать вместе с: [Захват путей разрешения](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), [Подотчётность](apex_accountability_leg.md#accountability), [Конституционная эффективность](../../../core_05.040_band_continuity.md#constitutional-efficiency), [Избежимая нагрузка](../../../core_05.040_band_continuity.md#avoidable-burden), [Дефект ответственного управления](../../../core_05.040_band_continuity.md#stewardship-defect), [Обязанность пересмотра и исправления](../../../core_05.040_band_continuity.md#review-and-correction-duty) и [Ответственное управление](../../../core_05.040_band_continuity.md#stewardship).
 
 </details>
 
@@ -43,11 +43,11 @@
     - исправления ответственного управления
     в жизненном цикле конституционной координации.
   - **Зависит от:** условий и каналов, которые этой ноге нужны, чтобы работать. Подробный охват каждого термина и правила как измерять живут на его собственном определении; начните с [Декомпозиции ноги Тетрады](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition):
-    - [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution);
-    - [Захват путей разрешения](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+    - [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution);
+    - [Захват путей разрешения](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
     - [Конституционная эффективность](../../../core_05.040_band_continuity.md#constitutional-efficiency); и
     - [Избежимая нагрузка](../../../core_05.040_band_continuity.md#avoidable-burden).
-  - **Вне охвата:** детали листового определения, ярусы измерения и механика реализации, которыми владеют [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution), сестринские листья и CJS.
+  - **Вне охвата:** детали листового определения, ярусы измерения и механика реализации, которыми владеют [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution), сестринские листья и CJS.
 <a id="timeliness-constitutional-m"></a>
 - M: Движутся ли проблемы на деле вовремя? Эта строка только называет, на что смотреть; правила как измерять живут на каждом связанном определении. Карта тем: [Декомпозиция ноги Тетрады](apex_timeliness_leg.md#timeliness-tetrad-leg-decomposition).
 <a id="timeliness-constitutional-a"></a>
@@ -55,8 +55,8 @@
   - Оценивайте под [Конституционной тетрадой](../core_00_preamble.md#constitutional-tetrad), масштабированной к [материальной ставке](../core_00_preamble.md#material-stake).
   - Спрашивайте, реальна ли своевременность — скорость, сохраняющая права, а не сырой пропуск — не только церемония.
   - Читать вместе с:
-    - [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution);
-    - [Захват путей разрешения](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+    - [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution);
+    - [Захват путей разрешения](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
     - [Конституционная эффективность](../../../core_05.040_band_continuity.md#constitutional-efficiency);
     - [Избежимая нагрузка](../../../core_05.040_band_continuity.md#avoidable-burden);
     - [Дефект ответственного управления](../../../core_05.040_band_continuity.md#stewardship-defect); и
@@ -85,8 +85,8 @@
 
 **Листья семьи измерений Своевременности** — оперативные ярусы измерения:
 
-- [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution)
-- [Захват путей разрешения](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)
+- [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)
+- [Захват путей разрешения](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)
 
 **Сквозное.** Своевременность проходит через участие, надзор и подотчётность; эти ноги должны происходить вовремя, чтобы быть полезными.
 
@@ -102,7 +102,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Трассировка</span></strong></summary>
 
-- Назначение: семья измерений Своевременности — свёртка только-ссылка; ярусы по термину живут на листовых определениях — см. [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution), [Захват путей разрешения](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) и [Своевременность](apex_timeliness_leg.md#timeliness-constitutional) (свёртка головы ноги только-ссылка).
+- Назначение: семья измерений Своевременности — свёртка только-ссылка; ярусы по термину живут на листовых определениях — см. [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution), [Захват путей разрешения](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) и [Своевременность](apex_timeliness_leg.md#timeliness-constitutional) (свёртка головы ноги только-ссылка).
 - Читать вместе с: [Участие](apex_participation_leg.md#participation-constitutional), [Надзор](apex_oversight_leg.md#oversight-constitutional) и [Подотчётность](apex_accountability_leg.md#accountability) — Своевременность также проходит через другие три ноги Тетрады; эти ноги должны происходить вовремя, чтобы быть полезными.
 - Читать вместе с: [Глава одиннадцатая §6](../core_11_forum.md#6-своевременное-разрешение-уровни-материальности-и-дисциплина-против-промедления).
 
@@ -112,12 +112,12 @@
 
 *Простыми словами: эти вопросы спрашивают, движутся ли проблемы на деле вовремя — не показывает ли панель пропуск. Это дом Главы пятой для семьи измерений Своевременности; Преамбула §2 сохраняет вопрос категории простым языком, а таблица семьи и маршрутизация определений живут здесь.*
 
-*Материальность* ([Определение материальности](../../../definitions/materiality_and_scrutiny.md#materiality)) — интегративная — не отдельная категория измерения; она масштабирует, насколько сильно эта семья применяется под [материальной ставкой](../core_00_preamble.md#material-stake).
+*Материальность* ([Определение материальности](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) — интегративная — не отдельная категория измерения; она масштабирует, насколько сильно эта семья применяется под [материальной ставкой](../core_00_preamble.md#material-stake).
 
 | Семья измерений | Простой вопрос | Главное конституционное использование |
 |---|---|---|
-| [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution) | Разрешаются ли споры, пока средство защиты ещё имеет значение? | Не даёт задержке выхолащивать права |
-| Дисциплина против промедления и путей разрешения | Избегают ли стимулы и структуры спроектированной очереди, захвата и полых сроков? | Обнаруживает режимы промедления и [Захват путей разрешения](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) | Разрешаются ли споры, пока средство защиты ещё имеет значение? | Не даёт задержке выхолащивать права |
+| Дисциплина против промедления и путей разрешения | Избегают ли стимулы и структуры спроектированной очереди, захвата и полых сроков? | Обнаруживает режимы промедления и [Захват путей разрешения](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
 
 Эти меры спрашивают, держат ли часы процесса, пути разрешения и скорость ремонта ногу **своевременности** [Конституционной тетрады](../core_00_preamble.md#constitutional-tetrad) реальной на практике — не просто присутствующей на бумаге.
 
@@ -128,4 +128,4 @@
 
 **Следующий файл (ещё на английском):** [core_05_band_accountability.md](../../../core_03.000_definitions_home.md#accountability-band)
 
-**Связывающий оригинал:** [core_05_apex_timeliness_leg.md](../../../definitions/apex_timeliness_leg.md)
+**Связывающий оригинал:** [core_05_apex_timeliness_leg.md](../../../z_subcore_definitions/apex_timeliness_leg.md)

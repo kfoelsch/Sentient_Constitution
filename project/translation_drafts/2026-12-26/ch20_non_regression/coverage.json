@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_20.000_non_regression.md",
-  "source_file_sha256": "39b1e45177db5b4f9df86e723eb5aece3aea8100c41f092e06eb5956c1a887aa",
+  "source_file_sha256": "2770902b0983bb2a704c6623e13584ed684a53fbab9e877aacc79680a7bf0896",
   "comparison_source": {
     "note": "Scoped citation-title, link-target, and navigation changes were checked against the signed historical baseline. Changed operative headings retain their earlier source pins for review. The current whole file has not been re-signed."
   },
@@ -239,7 +239,7 @@
     "2": {
       "source_title": "2. Why Non-Regression Exists",
       "source_anchor": "2-why-non-regression-exists",
-      "source_section_sha256": "413b44b84bb0ed51f0910ea4c8ce57811950c84bc6517a2849eabf504a6f065a",
+      "source_section_sha256": "efa5bc9e87d736911cadd87a0258d672fb73feac5f66266b2b0bfc71b98169bb",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",

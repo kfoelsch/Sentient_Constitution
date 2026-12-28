@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_18.030_domestic_violence_and_coercive_control.md",
-  "source_file_sha256": "f3d15ca6dba18ee3367a9fcb4e6984fbb953d40883df7cdbca357f6554639616",
+  "source_file_sha256": "7edbf0ddc396eeb78df0c66a046647297f25e46ef760611b6b5a2c588f4ff41d",
   "comparison_source": {
     "note": "Current source pins refreshed after citation-label and placement changes. Previously drafted wording remains aligned; drafts remain unreviewed."
   },
@@ -31,7 +31,7 @@
     "subcore": {
       "source_title": "SUBCORE 18-C: DOMESTIC VIOLENCE AND COERCIVE CONTROL",
       "source_anchor": "subcore-18-c-domestic-violence-and-coercive-control",
-      "source_section_sha256": "e0c8a61e377d4b24f2df57c72eea91fc94c515b0cea39d3d6e796ea21a6f78f6",
+      "source_section_sha256": "3a51ad332d1981c5c7afaf84cdd202761238fdd42bab655fe7988380f520f1f8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "534c31fb0192b97a63dab2679d22d01a7ea4a769313310a33aff2f3a13e0f6fe",
+      "source_section_sha256": "3698437f82cf128db0aff962b5ff585b91dc2e28501338757728c8c2d280883b",
       "status": "drafted_partial_unreviewed",
       "locales": {
         "ar": {

@@ -4,7 +4,7 @@ Yapay zekâ destekli çeviri taslağıdır, incelenmemiştir. İngilizce kaynak 
 
 ## İz ve ilişkiler
 
-- Sonraki uygulama: [Subcore 7-I §8 Privacy and What It Keeps](../../../../subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps). Kişi yalnızca kendi çıkarı adına konuşsa bile etki sicilinde adı yer alır.
+- Sonraki uygulama: [Subcore 7-I §8 Privacy and What It Keeps](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps). Kişi yalnızca kendi çıkarı adına konuşsa bile etki sicilinde adı yer alır.
 - Küme bileşeni: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Birlikte okuyun: [Interested Party](governance_architecture.md#defa-s46-interested-party), [Major Influencer](governance_architecture.md#defa-s47-major-influencer) ve [Primary Role](governance_architecture.md#defa-s35-primary-role).
 - Katman: [Preamble §3.2](../../../../core_00.000_preamble.md#32-governance-layers) kapsamındaki Constitutional Contract Layer (CCL) ve Stakeholder System Participation (SSP).

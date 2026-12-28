@@ -154,7 +154,7 @@ Só **este capítulo** pode emitir uma designação final de **má conduta antic
 
 </details>
 
-<strong><span style="color: #2563eb;">Definição:</span></strong> [Necessidade](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">Definição:</span></strong> [Necessidade](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 *Em termos simples: quem avalia primeiro aceita a vaga de impacto do Capítulo Oito e depois constrói um quadro coerente do que aconteceu: um episódio, uma campanha sustentada ou outro incidente unificado. Usa seis checagens — intenção, registros, reversão, bloqueio no mundo real, tomada forçada e anulação prática de remédios — para decidir se a designação anticonstitucional se aplica. Um erro genuíno de redação que se corrige de forma pronta pode derrotar a designação em alguns casos de mudança ou de registro, mas não desculpa uma via real de golpe. Não se pode partir um esquema para manipular a designação.*
 
@@ -249,7 +249,7 @@ Uma vez que se anexa:
 Uma designação final exige:
 
 - revisão elevada;
-- [Preservação de evidência](../../definitions/transparency_and_audit.md#evidence-preservation);
+- [Preservação de evidência](../../z_subcore_definitions/transparency_and_audit.md#evidence-preservation);
 - controles de remediação publicados;
 - sanções ou reparo proporcionais onde se confirmem; e
 - as consequências de trajetória correspondentes do Capítulo Nove.
@@ -302,10 +302,10 @@ Após a designação final sob a **seção 3** com estas salvaguardas satisfeita
 <details>
 <summary><strong><span style="color: #2563eb;">Definições · Avaliação · Conformidade</span></strong></summary>
 
-- [Reparação e remediação](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [Justiça restaurativa](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [Reparação e remediação](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [Justiça restaurativa](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
 - [Prestação de contas](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [Proporcionalidade](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [Proporcionalidade](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

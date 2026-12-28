@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_05.000_charters.md",
-  "source_file_sha256": "740963589cfce31f94705171bd564b9a893e485752ac324272781a21d17bc140",
+  "source_file_sha256": "a76edef5ce94b914913d80ad76c221c7fd049ba69e6afd7860376caa0fce2aa6",
   "comparison_source": {
     "note": "Scoped citation-title, link-target, and navigation changes were checked against the signed historical baseline. Changed operative headings retain their earlier source pins for review. The current whole file has not been re-signed."
   },
@@ -447,7 +447,7 @@
     "3.1": {
       "source_title": "3.1 Who Must Publish",
       "source_anchor": "31-who-must-publish",
-      "source_section_sha256": "02d8a0a54bc331f003c6b2a34863e740f3653a8a1463809274388b44b3131882",
+      "source_section_sha256": "06caa91c4d672292779789f6990c82edc4e0c3fd02d9e3465bcc28c1e7bf5a97",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -964,7 +964,7 @@
     "3.5": {
       "source_title": "3.5 When a System Charter or Institutional Charter Is Due",
       "source_anchor": "35-when-a-system-charter-or-institutional-charter-is-due",
-      "source_section_sha256": "466bda6034a513c01a2dde8156b6cb39a833377d5e81da81b95f9510481229ce",
+      "source_section_sha256": "7cf849fdbd0048fc9c8586bb42d115075a064d57136d1cabfe61454e6c10a076",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1067,7 +1067,7 @@
     "3.6": {
       "source_title": "3.6 If a System Charter or Institutional Charter Is Missing",
       "source_anchor": "36-if-a-system-charter-or-institutional-charter-is-missing",
-      "source_section_sha256": "5161d7d65b4478a229c1ca16bc540d2aea632d1807b33dfb32c54865319541f4",
+      "source_section_sha256": "85872924012781a907e9dc91eab375464f5cf03ec29505c72ac72716987d179b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1584,7 +1584,7 @@
     "4.3": {
       "source_title": "4.3 Second Limit: A Short Hold on Specific Verified Facts",
       "source_anchor": "43-second-limit-a-short-hold-on-specific-verified-facts",
-      "source_section_sha256": "2d1700a2a13041d05d3f3aef2da090c07d7228ba290d3e9e215ceb0524eeaf93",
+      "source_section_sha256": "c31cb30d7ea9dd40d1a6cd911ade11d2fcc753ead443d760b55d6ff56e113254",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1791,7 +1791,7 @@
     "4.5": {
       "source_title": "4.5 Fourth Limit: A Practice License or Clearance",
       "source_anchor": "45-fourth-limit-a-practice-license-or-clearance",
-      "source_section_sha256": "29edbed0f49462c23f647f211aa22ffe7ed22231a33bd5279533dc60d6819ab9",
+      "source_section_sha256": "1def392ee30cc554f5c8e5df6c45fc37b73fe6ffbb969599523899b999011f9e",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2101,7 +2101,7 @@
     "5.1": {
       "source_title": "5.1 What a System Charter States",
       "source_anchor": "51-what-a-system-charter-states",
-      "source_section_sha256": "1ab80760ff364fb026bd682bc7ac24d4e0ded274651b38bf377762f9b65a0ba4",
+      "source_section_sha256": "ba573d5e59e1a4528b19f5d23520b096b946d0b1ae7db792f84310032a3decd0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2204,7 +2204,7 @@
     "5.2": {
       "source_title": "5.2 Charter Pointers",
       "source_anchor": "52-charter-pointers",
-      "source_section_sha256": "bbcc1e1af7cd63aa74d03ee791ac15edb97f95e66467953420207796d6e37898",
+      "source_section_sha256": "08e2b40f50e92693415baf43db2686bf4b4cdf07a4f24333c4089502d369b345",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2514,7 +2514,7 @@
     "5.5": {
       "source_title": "5.5 Scaling",
       "source_anchor": "55-scaling",
-      "source_section_sha256": "29b8ae069ecefe614fba32f542b5a5c13cb428905e6a64febf2d309a63abd781",
+      "source_section_sha256": "9ac3f8cd6793f4e7af72b4227e41365bf0171f2ddfb752fce4cea9dfd9dd73d1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3135,7 +3135,7 @@
     "6.5": {
       "source_title": "6.5 Changing Seat Rules and Seat Holders",
       "source_anchor": "65-changing-seat-rules-and-seat-holders",
-      "source_section_sha256": "04034c8e89abae57bb0a7267af2c7b0bde0e10ff65429c00d125e9142756eb0e",
+      "source_section_sha256": "a37e25474399d1e36501bf86573b5e1245d53c55e0822c94f5df9e981d9d71f8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3238,7 +3238,7 @@
     "6.6": {
       "source_title": "6.6 Standing-Record Custody",
       "source_anchor": "66-standing-record-custody",
-      "source_section_sha256": "c43ecfa5c4baf586aab94d64ad24b95b29f1d090dc0329851d2ce327b2050b1e",
+      "source_section_sha256": "075b31e9a878ef2e8e8ced05b19f901e41119530960101be01a86544b979efcf",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4062,7 +4062,7 @@
     "7": {
       "source_title": "7. Formation Check: Office-Holder Standing and Authenticity",
       "source_anchor": "7-formation-check-office-holder-standing-and-authenticity",
-      "source_section_sha256": "2dd3657346cc73a5349ae55996eaa2c42d1b14c77587b99b1a62ff94fcdeba0c",
+      "source_section_sha256": "d7fb5f2e0d07a0fdc1984e68ecf68cef7f76eb6a0e4d7ae2dd6811a47d035b8a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4165,7 +4165,7 @@
     "7.1": {
       "source_title": "7.1 What Is Covered",
       "source_anchor": "71-what-is-covered",
-      "source_section_sha256": "32217856988bca7ea8bf8a5521cdd67db0a48e131ea7142e3700a500bacef24e",
+      "source_section_sha256": "4eebda40df13e872f7d274c142c65826b7c10a37e42b7a198aeef154651d2f10",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4268,7 +4268,7 @@
     "7.2": {
       "source_title": "7.2 Standing Check",
       "source_anchor": "72-standing-check",
-      "source_section_sha256": "78c5cf5d5910aeb50633421d94f60237521b3b9e6de30200072e61cd8d8adf11",
+      "source_section_sha256": "49a9571490b80b774131cb19a3cd228acc2fc10a6cef897e73359a3848a94879",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4371,7 +4371,7 @@
     "7.3": {
       "source_title": "7.3 Authenticity Check",
       "source_anchor": "73-authenticity-check",
-      "source_section_sha256": "a2344acd86c7e6c4a632c4c3425af60b988f82ca7a355428fc574a29d78cbbe7",
+      "source_section_sha256": "4ba29d9dd95e6a085e3eab6553f2cc6961bcaa8aa827e6352539e78ce8546f79",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4577,7 +4577,7 @@
     "7.5": {
       "source_title": "7.5 What a Holder Has Said",
       "source_anchor": "75-what-a-holder-has-said",
-      "source_section_sha256": "92ee6837bd52e56a6294941294e9de8f5db06ad12b7184b4b0b9d9deb3b89d91",
+      "source_section_sha256": "c2dc3930ca4402268d56122170e1bcc70990a13f3296ef1029f4e9dc31f9af6a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4989,7 +4989,7 @@
     "7.9": {
       "source_title": "7.9 Proportion and Burden",
       "source_anchor": "79-proportion-and-burden",
-      "source_section_sha256": "8ea8cf7a46fea1d9203a79a2d816fb66d0c6981cc4f74d85538081040fa24bf7",
+      "source_section_sha256": "cc7668e6d6aad2c9b7e9e5e6265859fc2aab812f8917c6bf7ecd22aad9f12905",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5092,7 +5092,7 @@
     "8": {
       "source_title": "8. When a Holder Fails the Formation Check",
       "source_anchor": "8-when-a-holder-fails-the-formation-check",
-      "source_section_sha256": "145cdd9039008e5174d874bb238f52f26344e478e29a820d3991f96a8649daf4",
+      "source_section_sha256": "40f8f2cecab2eb1653c4306a9e904be93f9454d3bbf7ada865977af5c7d0988d",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5402,7 +5402,7 @@
     "8.3": {
       "source_title": "8.3 When the Facts May Support an Interim Hold",
       "source_anchor": "83-when-the-facts-may-support-an-interim-hold",
-      "source_section_sha256": "8dfda1ce0da23184c041c4c47ef145d1fc3acc65035a15f5511d88e80c674fcd",
+      "source_section_sha256": "8aa184c667558009e15c54c0eff0450ba1212fd8fba22252de1620bdaae1b2b7",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -5918,7 +5918,7 @@
     "8.8": {
       "source_title": "8.8 Fairness to the Holder",
       "source_anchor": "88-fairness-to-the-holder",
-      "source_section_sha256": "6f60e3f862a24844ca72e44eb6da34f7c388f82573eab9b4490eaef3c90ec1c2",
+      "source_section_sha256": "32b13173866d24a281014ac0ab10b9228639cbe13b5e8d4236c6e07c993223ad",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -6021,7 +6021,7 @@
     "9": {
       "source_title": "9. Amendment, Review, and Scope Misalignment",
       "source_anchor": "9-amendment-review-and-scope-misalignment",
-      "source_section_sha256": "a1d6c8f95acf2370a279b133f35e99f462434322b8ec5f1adfd56ee3f5ab1963",
+      "source_section_sha256": "ac0c8f865809ff074870e5b0dcf05547106eddddb63c20d772a41cb20d871419",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -6227,7 +6227,7 @@
     "9.2": {
       "source_title": "9.2 No Quiet Widening of Scope",
       "source_anchor": "92-no-quiet-widening-of-scope",
-      "source_section_sha256": "07782dcb9e0a2dd35223425d861e115d59df7ceddbaea03500b88c70c8c73125",
+      "source_section_sha256": "d6a493391380d7c2d2500e40e6518d247895c0ad48016e54d94df334bc8cfcd7",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

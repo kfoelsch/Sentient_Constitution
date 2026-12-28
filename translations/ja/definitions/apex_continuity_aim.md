@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">コーパス上の位置（非操作性）：ファイル構造と読み方</span></strong></summary>
 
-> 本ファイルは[英語第五章、継続の憲法上の目的](../../../definitions/apex_continuity_aim.md)の**読者言語パイロット**である。**感知者憲法の拘束力ある部分ではない**。**第二の憲法ではない**。**配布版ではない**。`SC-Corpus-2026.08.09` に**固定**されている。本訳文と英語原文が食い違って見える場合、番号付きファイル [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) が勝つ。読み順と版のメタデータは [README.md](../../../README.md) に保たれる。方法と用語表：[translations/ja/README.md](../README.md)。
+> 本ファイルは[英語第五章、継続の憲法上の目的](../../../z_subcore_definitions/apex_continuity_aim.md)の**読者言語パイロット**である。**感知者憲法の拘束力ある部分ではない**。**第二の憲法ではない**。**配布版ではない**。`SC-Corpus-2026.08.09` に**固定**されている。本訳文と英語原文が食い違って見える場合、番号付きファイル [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) が勝つ。読み順と版のメタデータは [README.md](../../../README.md) に保たれる。方法と用語表：[translations/ja/README.md](../README.md)。
 >
 > **前（本言語）：** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - 上流：[第五章の羅針](../core_05__definitions_home.md#第五章の羅針と定義地図)；[二つの憲法上の目的](../core_00_preamble.md#two-constitutional-aims)；平たい言葉の目的は [前文 §1](../core_00_preamble.md#continuity)。
 - 下流：原則：[第一章 §4.1 回復力と自己修復の設計](../core_01_a_values_principles.md#10-resilience-and-self-healing-design)；[§12 共有システムの能力](../core_01_c_stewardship_capacity_principles.md)；[§11.1.5 憲法上の成果主張の規律](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline)；[憲法上の目的の分解](apex_continuity_aim.md#continuity-aim-decomposition)；継続のテーマ群は [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band)。
-- あわせて読む：[責務ある管理](../../../core_05.040_band_continuity.md#stewardship)、[責務ある管理の欠陥](../../../core_05.040_band_continuity.md#stewardship-defect)、[生態的誠実性](../../../core_05.040_band_continuity.md#ecological-integrity)、[依存](../../../core_05.040_band_continuity.md#dependency)、[代替指標の乖離](../../../definitions/materiality_and_scrutiny.md#proxy-divergence)、[実存的リスク](../../../core_05.040_band_continuity.md#existential-risk)、[連鎖的失敗](../../../core_05.040_band_continuity.md#cascading-failure)、[繁栄](apex_flourishing_aim.md#flourishing-constitutional)（対になる目的 — どちらも他方の犠牲で追ってはならない；[実質的利害](../core_00_preamble.md#material-stake)が求めるものを下回るまで **参加**、**監督**、**説明責任**、または **適時性** を空洞化する短期の利得を追うことは、近い将来の産出が上がっても **継続** に失敗する）、[憲法四元](../core_00_preamble.md#constitutional-tetrad)を [実質的利害](../core_00_preamble.md#material-stake)に応じて尺度を合わせたもの（継続が正当性を保つ仕方 — 第五の構築ブロックではない）、継続の測定ファミリー、および [第五章のアルファベット順目録](../core_05__definitions_home.md#chapter-five-alphabetical-directory)。
+- あわせて読む：[責務ある管理](../../../core_05.040_band_continuity.md#stewardship)、[責務ある管理の欠陥](../../../core_05.040_band_continuity.md#stewardship-defect)、[生態的誠実性](../../../core_05.040_band_continuity.md#ecological-integrity)、[依存](../../../core_05.040_band_continuity.md#dependency)、[代替指標の乖離](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence)、[実存的リスク](../../../core_05.040_band_continuity.md#existential-risk)、[連鎖的失敗](../../../core_05.040_band_continuity.md#cascading-failure)、[繁栄](apex_flourishing_aim.md#flourishing-constitutional)（対になる目的 — どちらも他方の犠牲で追ってはならない；[実質的利害](../core_00_preamble.md#material-stake)が求めるものを下回るまで **参加**、**監督**、**説明責任**、または **適時性** を空洞化する短期の利得を追うことは、近い将来の産出が上がっても **継続** に失敗する）、[憲法四元](../core_00_preamble.md#constitutional-tetrad)を [実質的利害](../core_00_preamble.md#material-stake)に応じて尺度を合わせたもの（継続が正当性を保つ仕方 — 第五の構築ブロックではない）、継続の測定ファミリー、および [第五章のアルファベット順目録](../core_05__definitions_home.md#chapter-five-alphabetical-directory)。
 
 </details>
 
@@ -56,7 +56,7 @@
   - **第一次の失敗：**
     - **継続** を用いて是正を永久に先送りすること；
     - 「安定」を、隠れたリスクの押しつけ、不可逆的危害、または生態的負担の他者への転嫁のうえに乗るときに遵守として扱うこと；
-    - ありふれた「明かりを点けておく」話を用いて [争訟可能性](../../../definitions/accountability_and_redress.md#contestability) または [適時の解決](../../../definitions/accountability_and_redress.md#timely-resolution) を阻むこと；または
+    - ありふれた「明かりを点けておく」話を用いて [争訟可能性](../../../z_subcore_definitions/accountability_and_redress.md#contestability) または [適時の解決](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) を阻むこと；または
     - **継続** を、[第一章 §6 過程衝突の解決](../core_01_b_interaction_interpretation.md) のもとでの明確な許可なしに [繁栄](apex_flourishing_aim.md#flourishing-constitutional) を実質的に打ち負かす仕方で追うこと。
 
 ---
@@ -118,7 +118,7 @@
 
 *平たい言葉で言えば：これらの問いは、感知者と彼らが依存する生きたシステムが持ちこたえられるか — 生態的に、信頼でき、失敗を横断して — を問う。これは継続の測定ファミリーについての第五章の本拠である；前文 §2 は平たい言葉のカテゴリの問いを保ち、ファミリー表と定義の経路づけはここに住む。*
 
-*実質性*（[実質性の判定](../../../definitions/materiality_and_scrutiny.md#materiality)）は統合的である — 別個の測定カテゴリではない。[実質的利害](../core_00_preamble.md#material-stake)のもとでこのファミリーがどれだけ強く適用されるかの尺度を合わせる。
+*実質性*（[実質性の判定](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)）は統合的である — 別個の測定カテゴリではない。[実質的利害](../core_00_preamble.md#material-stake)のもとでこのファミリーがどれだけ強く適用されるかの尺度を合わせる。
 
 | 下位ファミリー | 平たい問い | 主な憲法上の用法 |
 |---|---|---|
@@ -135,4 +135,4 @@
 
 **次のファイル（この言語）：** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**拘束力ある原文：** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**拘束力ある原文：** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

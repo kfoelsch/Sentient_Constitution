@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/community_and_fairness.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/community_and_fairness.md)
 
 # Community And Fairness
 

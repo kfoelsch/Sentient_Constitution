@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">अनुसरण</span></strong></summary>
 
 - अनुवर्ती स्रोत: [2.1 असमझौताकारी सीमाएँ: सुरक्षा और सत्य](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 संपूर्ण प्रणाली प्रमाणन आकलन](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 अधिकार-सीमा और क्षेत्र आकलन](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — जब रिपोर्टिंग सुरक्षा, सत्य, जवाबदेही या ठोस जोखिम के साक्ष्य देती है।
-- समूह घटक: [संरक्षित रिपोर्टिंग और प्रतिशोध-निषेध](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- समूह घटक: [संरक्षित रिपोर्टिंग और प्रतिशोध-निषेध](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - इसके साथ पढ़ें:
-  - [जवाबदेही](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [चुनौती देने की क्षमता](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [लेखापरीक्षण-योग्यता](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [साक्ष्य संरक्षण](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [पारदर्शिता](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [प्रतिपूर्ति और उपचार](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में बाधा](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [जवाबदेही](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [चुनौती देने की क्षमता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [लेखापरीक्षण-योग्यता](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [साक्ष्य संरक्षण](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [पारदर्शिता](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [प्रतिपूर्ति और उपचार](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में बाधा](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **दायरे से बाहर:** सामान्य कार्यस्थल प्रतिक्रिया, सुझाव पेटी या निजी शिकायत जो संवैधानिक रिपोर्टिंग संरक्षण नहीं माँगती।
 <a id="protected-reporting-whistleblowing-a"></a>
 - **मापन और आकलन**
-  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — जाँचता है कि संवेदनशील प्राणी गंभीर चिंताएँ सुरक्षित रूप से बता सकते हैं और रिपोर्टें प्राप्त, संरक्षित तथा समीक्षित होती हैं।
+  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — जाँचता है कि संवेदनशील प्राणी गंभीर चिंताएँ सुरक्षित रूप से बता सकते हैं और रिपोर्टें प्राप्त, संरक्षित तथा समीक्षित होती हैं।
 
-    **प्राथमिक आकलन:** केवल नाम नहीं, रिपोर्ट का कार्य देखें। इसमें आंतरिक अग्रेषण, अधिकृत निगरानी या मंच के रास्ते बाहरी रिपोर्टिंग, साक्ष्य संरक्षण और लेखापरीक्षा या समीक्षा में सद्भावनापूर्ण भागीदारी शामिल हैं। [साक्ष्य संरक्षण](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **द्वितीयक माप:** [जवाबदेही](../../../../definitions/apex_accountability_leg.md#accountability), [चुनौती देने की क्षमता](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [साक्ष्य संरक्षण](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [लेखापरीक्षण-योग्यता](../../../../definitions/transparency_and_audit.md#defo11-auditability) — सहायक माप जो औपचारिक मार्ग मौजूद होने पर भी रिपोर्टिंग विफल कर सकते हैं।
+    **प्राथमिक आकलन:** केवल नाम नहीं, रिपोर्ट का कार्य देखें। इसमें आंतरिक अग्रेषण, अधिकृत निगरानी या मंच के रास्ते बाहरी रिपोर्टिंग, साक्ष्य संरक्षण और लेखापरीक्षा या समीक्षा में सद्भावनापूर्ण भागीदारी शामिल हैं। [साक्ष्य संरक्षण](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **द्वितीयक माप:** [जवाबदेही](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [चुनौती देने की क्षमता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [साक्ष्य संरक्षण](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [लेखापरीक्षण-योग्यता](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — सहायक माप जो औपचारिक मार्ग मौजूद होने पर भी रिपोर्टिंग विफल कर सकते हैं।
 
     **द्वितीयक आकलन:** रिपोर्टकर्ता को कानूनी मुद्दा पूर्ण रूप से बताना आवश्यक नहीं। उचित आधार और परिस्थितियों के अनुरूप मार्ग होने पर संरक्षण लागू होता है।
 <a id="protected-reporting-whistleblowing-c"></a>

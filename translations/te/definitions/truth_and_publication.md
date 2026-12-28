@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -16,7 +16,7 @@
 - గమ్యం: Oversight measurement family (*Truth and epistemic integrity as constitutional measurement*).
 - కాళ్ళ-మధ్య గమనిక: integrative with **Accountability** where contest and correction are implicated.
 - అధ్యాయం ఒకటి ఆధారం: అధ్యాయం ఒకటి §8.2, §3.3, §4, §12.1, §12.2 (see [అధ్యాయం ఐదు దిక్సూచి](../core_05__definitions_home.md#అధయయ-ఐద-దకసచ-మరయ-నరవచన-మయప) map).
-- దీనితో చదవండి: Apply [సద్భావన](../../../definitions/truth_and_publication.md#good-faith), [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [ఆధారపడటం](../../../core_05.040_band_continuity.md#dependency), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), మరియు Chapters Two through Four mechanics where materially implicated.
+- దీనితో చదవండి: Apply [సద్భావన](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [ఆధారపడటం](../../../core_05.040_band_continuity.md#dependency), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), మరియు Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -76,7 +76,7 @@ Where admission scope is met, this cluster is the home for honest representation
 <details>
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
-- దీనితో చదవండి: Apply [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [అంచనా పూర్తిత్వ పరిమితి](transparency_and_audit.md#అచన-పరతతవ-పరమత), [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality), [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries), మరియు Chapters Two through Four mechanics where materially implicated.
+- దీనితో చదవండి: Apply [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [అంచనా పూర్తిత్వ పరిమితి](transparency_and_audit.md#అచన-పరతతవ-పరమత), [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries), మరియు Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -138,9 +138,9 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - ప్రతిష్ఠ;
     - స్కేల్; లేదా
     - సంక్లిష్టత.
-  - **ద్వితీయ కొలత:** [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), మరియు [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
+  - **ద్వితీయ కొలత:** [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), మరియు [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — co-measures that can defeat integrity even when methods are formally documented.
 
-    **ద్వితీయ అంచనా:** ప్రాథమిక జవాబు తనిఖీ చేసేటప్పుడు, also check [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), మరియు [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [అంచనా-యోగ్యత జాగ్రత్త](truth_and_publication.md#అచన-యగయత-జగరతత).
+    **ద్వితీయ అంచనా:** ప్రాథమిక జవాబు తనిఖీ చేసేటప్పుడు, also check [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), మరియు [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) wherever they matter — and include foreseeable misuse and adversarial testing under [అంచనా-యోగ్యత జాగ్రత్త](truth_and_publication.md#అచన-యగయత-జగరతత).
   - **తృతీయ కొలత:** [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) — where authority, prestige, scale, or complexity stands in for demonstrable integrity.
 
     **తృతీయ అంచనా:** Where operators lean on authority, model opacity, or unverifiable assertion, apply [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) — separate durable epistemic integrity from procedural form.
@@ -169,7 +169,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 
 - **అది ఏమిటి**
   - **పరిధిలో:** ప్రభావానికి అనుగుణ సహేతుక విశ్లేషణ ప్రమాణం, వీటిని కవర్ చేస్తూ:
-    - analysis depth that scales with [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), మరియు [ఆధారపడటం](../../../core_05.040_band_continuity.md#dependency) under [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality);
+    - analysis depth that scales with [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), మరియు [ఆధారపడటం](../../../core_05.040_band_continuity.md#dependency) under [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - అవసరమైన అంచనా సరిహద్దులు, వీటితో సహా:
       - పరస్పర చర్యలు;
       - ఆధారం;
@@ -233,7 +233,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *సాధారణ మాటల్లో: లక్ష్య హాని, బలవంతం, పెద్ద-స్కేల్ హానికర సమన్వయం, లేదా గొలుసు వైఫల్యాన్ని అంచనా-యోగ్యంగా సాధ్యం చేసినప్పుడు నిజమైన ప్రచురణ కూడా పరిమితం కావచ్చు.*
 
 - **అది ఏమిటి**
-  - **పరిధిలో:** Publication that goes out through channels that can broadly affect the shared information environment ([సమాచార-గోళం](../../../definitions/privacy_and_information.md#info-sphere)), cause [హాని](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
+  - **పరిధిలో:** Publication that goes out through channels that can broadly affect the shared information environment ([సమాచార-గోళం](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), cause [హాని](../../../core_05.035_band_accountability.md#harm), or shape how sentients coordinate.
   - **పరిధి బయట:** అంచనా-యోగ్య వ్యవస్థాగత-హాని లేదా హానికర-సమన్వయ మార్గం లేని సాధారణ నిజమైన నివేదిక, లేదా నిర్లక్ష్య నేల కింద సాధారణ సత్యనిష్ఠ వివాదాలు.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **కొలవడం మరియు అంచనా వేయడం ఎలా**
@@ -243,12 +243,12 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - సమన్వయం;
     - [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint);
     - బలహీనతల దోపిడీ; మరియు
-    - [సమాచార-గోళం](../../../definitions/privacy_and_information.md#info-sphere) integrity.
+    - [సమాచార-గోళం](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) integrity.
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **ఏది నిలవాలి**
   - Even factually accurate publication is constrained where its primary or [సహేతుకంగా అంచనా-యోగ్యం](truth_and_publication.md#సహతకగ-అచన-యగయ) effect is to enable:
     - targeted [హాని](../../../core_05.035_band_accountability.md#harm);
-    - [బలవంతం మరియు మానిప్యులేషన్](../../../definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
+    - [బలవంతం మరియు మానిప్యులేషన్](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation-constitutional);
     - పెద్ద-స్కేల్ హానికర సమన్వయం;
     - [క్యాస్కేడింగ్ వైఫల్యం](../../../core_05.040_band_continuity.md#cascading-failure); or
     - patterns that materially degrade [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత).
@@ -266,7 +266,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *సాధారణ మాటల్లో: పరిమిత డేటాను ప్రచురించవద్దు లేదా మరో సంజ్ఞ యొక్క రక్షిత అంతరంగిక జ్ఞాన లేదా భావ స్థితులను బయటపెట్టవద్దు.*
 
 - **అది ఏమిటి**
-  - **పరిధిలో:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [సమాచార-గోళం](../../../definitions/privacy_and_information.md#info-sphere).
+  - **పరిధిలో:** Limits on publishing content that violates restricted-data rules or exposes protected internal states within the [సమాచార-గోళం](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **పరిధి బయట:** సాధారణ బహిరంగ వాస్తవాలు, చట్టబద్ధంగా విడుదలైన సమాచారం, లేదా రక్షిత డేటా లేదా అంతరంగిక-స్థితి బయటపెట్టడం కోసం కాకుండా వ్యవస్థాగత-హాని కారణాలతో పరిమిత ప్రచురణ.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **కొలవడం మరియు అంచనా వేయడం ఎలా**
@@ -288,7 +288,7 @@ Where admission scope is met, this nested sub-block is the joint home for forese
 *సాధారణ మాటల్లో: ఏదైనా వాస్తవంగా ప్రచురిస్తే, తెలిసి అబద్ధం చెప్పవద్దు — మరియు ఖచ్చితత్వం, అనిశ్చితి, సందర్భం, లేదా భౌతిక వ్యాఖ్యాన పరిమితులను నిర్లక్ష్యంగా విస్మరించవద్దు.*
 
 - **అది ఏమిటి**
-  - **పరిధిలో:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [సమాచార-గోళం](../../../definitions/privacy_and_information.md#info-sphere).
+  - **పరిధిలో:** Bounds on communicative conduct when publishing or communicating as a factual assertion within the [సమాచార-గోళం](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **పరిధి బయట:**
     - వాస్తవ ప్రకటనగా అందించని అభిప్రాయం, వ్యాఖ్యానం, లేదా వ్యంగ్యం; మరియు
     - తెలిసి అబద్ధం కాని, ఖచ్చితత్వం, అనిశ్చితి, సందర్భం, లేదా భౌతిక వ్యాఖ్యాన పరిమితులకు నిర్లక్ష్య విస్మరణ కాని సద్భావ లోపం.
@@ -301,10 +301,10 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - అనిశ్చితి;
     - సందర్భం; లేదా
     భౌతిక వ్యాఖ్యాన పరిమితులు,
-    from good-faith observation and bounded interpretation, under [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత) and [సద్భావన](../../../definitions/truth_and_publication.md#good-faith).
+    from good-faith observation and bounded interpretation, under [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత) and [సద్భావన](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **ఏది నిలవాలి**
-  - Good-faith publication of observations, evidence, మరియు bounded interpretations is governed by అధ్యాయం పదకొండు **Articles IX**, **XIII**, మరియు **XIV** as applicable and must satisfy this cluster jointly under [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [సద్భావన](../../../definitions/truth_and_publication.md#good-faith), మరియు [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత).
+  - Good-faith publication of observations, evidence, మరియు bounded interpretations is governed by అధ్యాయం పదకొండు **Articles IX**, **XIII**, మరియు **XIV** as applicable and must satisfy this cluster jointly under [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [సద్భావన](../../../z_subcore_definitions/truth_and_publication.md#good-faith), మరియు [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత).
   - **ప్రాథమిక వైఫల్యం:** తెలిసి అబద్ధ ప్రచురణ, లేదా వీటికి నిర్లక్ష్య విస్మరణతో చేసిన ప్రచురణ:
     - ఖచ్చితత్వం;
     - అనిశ్చితి;
@@ -407,5 +407,5 @@ Where admission scope is met, this nested sub-block is the joint home for forese
     - ఎంపిక బహిర్గతం; లేదా
     - నిర్మాణాత్మకంగా తప్పుదోవ పట్టించే ప్రదర్శన —
     including polite tone or procedural form used as a substitute for honest treatment of what is known, unknown, మరియు uncertain.
-  - **ద్వితీయ వైఫల్యం:** jargon, stacked complexity, or procedural opacity used to defeat [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) or [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత) where materially relevant.
+  - **ద్వితీయ వైఫల్యం:** jargon, stacked complexity, or procedural opacity used to defeat [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత) where materially relevant.
   - **తృతీయ వైఫల్యం:** prices, odds, or market resolution sources used as enough for rights, safety, or governance truth determinations where అధ్యాయం ఒకటి forbids that substitution, or refusal of correction after [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) is reasonably observable.

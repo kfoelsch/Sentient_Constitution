@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/capture_and_resistance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/capture_and_resistance.md)
 
 # Capture And Resistance
 

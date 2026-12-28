@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">溯源</span></strong></summary>
 
 - 一并阅读：[生产能力](../../../core_05.040_band_continuity.md#productive-capacity-constitutional)、[宪法效率](../../../core_05.040_band_continuity.md#constitutional-efficiency) 与 [可避免负担](../../../core_05.040_band_continuity.md#avoidable-burden) — [第一章 §11.1.3 尽责管理与运营者适用](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) 下正当奖赏跟踪的宪法依据；凡主张者以能力或效率增益正当化排他之处，那些主张必须在 [§11.1.5 宪法结果主张纪律](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline) 下保持可追溯到结果。
-- 对具有直接宪法影响的创新，公共利益可用[寿命当量单位（LEQU）](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) 作为第八章下贡献幅度的一项测量来评估。
+- 对具有直接宪法影响的创新，公共利益可用[寿命当量单位（LEQU）](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) 作为第八章下贡献幅度的一项测量来评估。
 
 </details>
 
@@ -29,8 +29,8 @@
       - 可审查的；以及
       - 经正当化的。
     - 归属不是排除；任何排除结束后，信用与来源历史仍可存续。
-    - 凡奖赏结构可能影响[福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（宪法约束）](truth_and_publication.md#真相宪法约束) 或 [有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency) 之处，即予适用。
-  - **依赖于：** [必要性](../../../definitions/harm_and_proportionality.md#necessity)、[相称性](../../../definitions/harm_and_proportionality.md#proportionality) 与 [系统性锁定套牢](../../../core_05.040_band_continuity.md#systemic-lock-in) — 构成性限度。任何排除必须经必要性与相称性正当化，并且对使用的控制不得硬化成：
+    - 凡奖赏结构可能影响[福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（宪法约束）](truth_and_publication.md#真相宪法约束) 或 [有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) 之处，即予适用。
+  - **依赖于：** [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[相称性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) 与 [系统性锁定套牢](../../../core_05.040_band_continuity.md#systemic-lock-in) — 构成性限度。任何排除必须经必要性与相称性正当化，并且对使用的控制不得硬化成：
     - 永久稀缺；
     - 系统性锁定套牢；或
     - 压制修理、互操作、学习、安全工作、诚实披露或下游实验。
@@ -48,7 +48,7 @@
     **主要评估：** 按此顺序评价创新奖赏主张：
     1. **识别真实贡献：** 评估开发负担、披露充分性与公共利益。奖赏要求真实贡献，以及足以支持独立理解、审计与日后实施的披露 — 仅受经正当化的暂时限度约束。
     2. **把归属与排除分开：** 主张者可在任何排除期限结束后保留信用、来源与承认。这些利益本身并不正当化对修理、再利用、兼容、研究、教育、迁移或公共利益实施的控制。
-    3. **检验必要性与相称性：** 问一问排他究竟是否需要。问一问同样或更大的公共利益能否通过限制更少的奖赏工具获得。任何排除必须在[必要性](../../../definitions/harm_and_proportionality.md#necessity) 与 [相称性](../../../definitions/harm_and_proportionality.md#proportionality) 下狭窄、有时限且可审查。
+    3. **检验必要性与相称性：** 问一问排他究竟是否需要。问一问同样或更大的公共利益能否通过限制更少的奖赏工具获得。任何排除必须在[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) 与 [相称性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) 下狭窄、有时限且可审查。
     4. **按语境缩放：** 按以下各项调整分析：
        - 系统类别；
        - [依赖](../../../core_05.040_band_continuity.md#dependency)；
@@ -127,7 +127,7 @@
 - 错位检测：[第一章 §11.3 错位检测](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)。
 - 主动纠正与俘获升级：[第一章 §11.4 错位纠正与俘获响应](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response)。
 - 簇组件：[激励对齐、替代指标完整性与或有结算](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- 一并阅读：[*治理架构、监督、依赖、去中心化、集中、市场结构与退出路径完整性*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)，凡依赖、集中、治理形式激励或退出质量分析被实质牵涉之处；[第五章 *或有请求、事件合约市场、机会博弈与内部人优势*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)，凡或有结构被实质牵涉之处；系统俘获、替代指标偏离、真理（宪法约束）、认识完整性与有意义的能动性。
+- 一并阅读：[*治理架构、监督、依赖、去中心化、集中、市场结构与退出路径完整性*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)，凡依赖、集中、治理形式激励或退出质量分析被实质牵涉之处；[第五章 *或有请求、事件合约市场、机会博弈与内部人优势*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)，凡或有结构被实质牵涉之处；系统俘获、替代指标偏离、真理（宪法约束）、认识完整性与有意义的能动性。
 
 </details>
 
@@ -155,10 +155,10 @@
     - [安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint)；
     - [风险](../../../core_05.040_band_continuity.md#risk)；
     - [伤害](../../../core_05.035_band_accountability.md#harm)；以及
-    - [有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency)。
+    - [有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)。
 
     当本簇下一项更具体的子题具有实质利害时，跟随该子题的评估路径。
-  - **次要测量：** [福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint)、[认识完整性](truth_and_publication.md#认识完整性) 与 [有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency) — 即使名义目标看似被满足，仍可击败对齐的并行测量。
+  - **次要测量：** [福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint)、[认识完整性](truth_and_publication.md#认识完整性) 与 [有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — 即使名义目标看似被满足，仍可击败对齐的并行测量。
 
     **次要评估：** 在核验主要测量时，问一问这些并行测量是否即使在官方分数看起来不错时仍显示错位。包括[系统俘获](../../../core_05.040_band_continuity.md#system-capture)（在被实质牵涉之处击败质疑或监督的集中或被遮蔽控制结构）。
   - **第三测量：** [替代指标偏离](materiality_and_scrutiny.md#代理指标偏离) — 凡奖赏路径、度量或治理信号取代真实宪法结果之处。
@@ -203,7 +203,7 @@
 
 - **它是什么**
   - **范围内：** 作用于行动者、运营者或构成组件的激励结构 — 奖赏路径、目标、治理信号，以及可预见地跨越延迟与汇总效果塑造行为的可比结构。
-  - **依赖于：** [安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（宪法约束）](truth_and_publication.md#真相宪法约束)、[信任](../../../core_05.040_band_continuity.md#trust) 与 [有意义的能动性](../../../definitions/agency_consent_expression.md#meaningful-agency) — 构成性对齐目标。激励结构必须与这些限度对齐，并与有助于经正当化[信任](../../../core_05.040_band_continuity.md#trust) 的系统稳定对齐。
+  - **依赖于：** [安全（约束）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（宪法约束）](truth_and_publication.md#真相宪法约束)、[信任](../../../core_05.040_band_continuity.md#trust) 与 [有意义的能动性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — 构成性对齐目标。激励结构必须与这些限度对齐，并与有助于经正当化[信任](../../../core_05.040_band_continuity.md#trust) 的系统稳定对齐。
   - **范围外：** 不针对安全、真理、信任或有意义的能动性限度塑造延迟或汇总行为的短时域局部奖赏微调。
   - **一并阅读：** 凡分数或度量可能对照那些限度掩盖真实结果之处，一并阅读[替代指标偏离](materiality_and_scrutiny.md#代理指标偏离) — 主责在[激励对齐](markets_incentives_innovation.md#激励对齐) 第三层级。
 - **如何测量与评估**
@@ -228,7 +228,7 @@
 
 - 下游：原则：[第一章 §11.5 或有请求、机会博弈与事件合约市场](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)。
 - 簇组件：[激励对齐、替代指标完整性与或有结算](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- 一并阅读：[激励对齐](markets_incentives_innovation.md#激励对齐)；[或有请求、事件合约市场、机会博弈与内部人优势](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)。
+- 一并阅读：[激励对齐](markets_incentives_innovation.md#激励对齐)；[或有请求、事件合约市场、机会博弈与内部人优势](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)。
 
 </details>
 
@@ -237,7 +237,7 @@
 *用直白的话说：赌注、预测市场与基于机会的支付，不得奖赏不法伤害、内部人权力，或对公共或信义决定的扭曲。*
 
 - **它是什么**
-  - **范围内：** [或有请求](../../../definitions/markets_incentives_innovation.md#contingent-claim) 结构，包括[机会博弈](../../../definitions/markets_incentives_innovation.md#game-of-chance) 与 [事件合约市场](../../../definitions/markets_incentives_innovation.md#event-contract-market) 形式，凡具有实质相关性之处。
+  - **范围内：** [或有请求](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) 结构，包括[机会博弈](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) 与 [事件合约市场](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) 形式，凡具有实质相关性之处。
   - **范围外：**
     - 不是或有请求、机会博弈或事件合约形式的普通固定义务合同或交换；或
     - 作为市场信号本身的结算价格或赔率 —
@@ -247,20 +247,20 @@
   - **主要测量：** [问责测量族](apex_accountability_leg.md#accountability-measurement-family) — *奖惩结构、市场力量与应答义务是否让义务保持真实？* 在此处用来问：赌注、预测市场与基于机会的支付是否避免奖赏不法伤害、内部人权力，或对公共或信义决定的扭曲。
 
     **主要评估：** 此类系统必须满足[第一章 §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)，包括：
-    - 对感知者可以押注或据以结算的底层事件适用[必要性](../../../definitions/harm_and_proportionality.md#necessity) 与 [相称性](../../../definitions/harm_and_proportionality.md#proportionality)；
+    - 对感知者可以押注或据以结算的底层事件适用[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) 与 [相称性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)；
     - 保持结果裁定公平且独立 — 凡可行即使用不止一个来源，并保持争议路径对质疑开放；
     - 限制任一行动者可以承担的集中、杠杆与暴露，按感知者与更广系统有多脆弱来缩放；
     - 在协调与高规模条件下核验误用；以及
     - 把价格与赔率只当作市场信号 — 本身不是真理或合规的证明；使用与其他高影响决定相同的证据标准。
-  - **次要测量：** [风险](../../../core_05.040_band_continuity.md#risk)、[解决路径俘获](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) 与 [内部人优势](../../../definitions/markets_incentives_innovation.md#insider-advantage) — 即使 §11.5 设计控件看似被满足，仍可击败或有结算对齐的完整性叠加。
+  - **次要测量：** [风险](../../../core_05.040_band_continuity.md#risk)、[解决路径俘获](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) 与 [内部人优势](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — 即使 §11.5 设计控件看似被满足，仍可击败或有结算对齐的完整性叠加。
 
     **次要评估：** 在核验主要测量时，问一问这些叠加是否仍显示错位：
     - 结果操纵[风险](../../../core_05.040_band_continuity.md#risk)；
-    - [解决路径俘获](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)；或
-    - [内部人优势](../../../definitions/markets_incentives_innovation.md#insider-advantage) 或其他特权信息路径。
+    - [解决路径俘获](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)；或
+    - [内部人优势](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) 或其他特权信息路径。
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **必须成立什么**
-  - **主要失败：** [或有请求](../../../definitions/markets_incentives_innovation.md#contingent-claim)、[机会博弈](../../../definitions/markets_incentives_innovation.md#game-of-chance) 或 [事件合约市场](../../../definitions/markets_incentives_innovation.md#event-contract-market) 内部可预见地奖赏下列各项的结算结构：
+  - **主要失败：** [或有请求](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim)、[机会博弈](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) 或 [事件合约市场](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) 内部可预见地奖赏下列各项的结算结构：
     - 不法伤害；
     - 来自非公开权力的腐败优势；或
     - 对信义或公共决定的实质扭曲

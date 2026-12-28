@@ -42,11 +42,11 @@
 
 **पहला प्रश्न:** नीचे दिए गए किसी भी काम को पुरस्कृत न किया जाए या खुले अथवा छिपे रूप में दंडित किया जाए, तो प्रणाली इस प्रश्न में विफल है:
 
-- सद्भावना से समस्या की सूचना देना ([संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- सद्भावना से समस्या की सूचना देना ([संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - किसी निर्णय को चुनौती देना
 - गलत काम में भाग लेने से इनकार करना ([अध्याय एक §17.5 प्रतिरोध का कर्तव्य](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-दंड में किनारे कर देना, प्रतिशोध ([संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में हस्तक्षेप](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) या थका देना शामिल हो सकता है।
+दंड में किनारे कर देना, प्रतिशोध ([संरक्षित रिपोर्टिंग पर प्रतिशोध और पहुँच में हस्तक्षेप](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) या थका देना शामिल हो सकता है।
 
 **दूसरा प्रश्न:** नीचे दिए गए किसी भी काम से खुले या छिपे रूप में लाभ हो, तो प्रणाली इस प्रश्न में विफल है:
 
@@ -104,10 +104,10 @@
 |---|---|---|
 | **[समुन्नति](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | क्या संज्ञ प्राणी वास्तव में जीवन, सुरक्षा और आवश्यक चीज़ों की पहुँच में टिके हैं? | [कल्याण](../../core_05.040_band_continuity.md#wellbeing) · [सुरक्षा, हानि और जोखिम](../../core_05.040_band_continuity.md#safety-constraint) · [उत्तरजीविता-तल तक पहुँच](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[सातत्य](definitions/apex_continuity_aim.md#continuity-measurement-family)** | क्या संज्ञ प्राणी और प्रणालियाँ टिक सकते हैं — पारिस्थितिक रूप से, भरोसेमंद रूप से, और विफलता के आर-पार? | [पारिस्थितिक पदचिह्न और पर्यावरणीय पूर्व शर्तें](../../core_05.040_band_continuity.md#ecological-footprint) · [लचीलापन, उत्क्रमणीयता और प्रणालीगत जोखिम](../../core_05.040_band_continuity.md#reversibility-constitutional) · [निर्भरता और संसाधन प्रवाह](../../core_05.040_band_continuity.md#dependency) · [अंतर-प्रणाली सहयोग](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[सहभागिता](definitions/apex_participation_leg.md#participation-measurement-family)** | क्या प्रभावित संज्ञ प्राणी न्यायपूर्ण भाग ले सकते हैं — आवाज़, पहुँच, सीख और निजता? | [निष्पक्षता, पहुँच और अभिकर्तृत्व](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [निजता और डेटा का उत्तरदायी प्रबंधन](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[सहभागिता](definitions/apex_participation_leg.md#participation-measurement-family)** | क्या प्रभावित संज्ञ प्राणी न्यायपूर्ण भाग ले सकते हैं — आवाज़, पहुँच, सीख और निजता? | [निष्पक्षता, पहुँच और अभिकर्तृत्व](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [निजता और डेटा का उत्तरदायी प्रबंधन](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[निगरानी](definitions/apex_oversight_leg.md#oversight-measurement-family)** | क्या संज्ञ प्राणी देख, सत्यापित और भरोसा कर सकते हैं कि प्रणालियाँ क्या दर्शाती हैं? | [सत्य और तथ्यों की ईमानदारी](definitions/truth_and_publication.md#truth-constitutional-constraint) · [विश्वसनीयता](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[जवाबदेही](definitions/apex_accountability_leg.md#accountability-measurement-family)** | क्या पुरस्कार संरचनाएँ, बाज़ार शक्ति और उत्तरदेयता कर्तव्यों को वास्तविक रखती हैं? | [प्रोत्साहन संरेखण और स्थानापन्न ईमानदारी](definitions/markets_incentives_innovation.md#incentive-alignment) · [बाज़ार संरचना और प्रतिस्पर्धा-योग्यता](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | क्या विवाद, सुधार और मरम्मत तब सुलझते हैं जब उपचार अभी मायने रखता है? | [समयबद्ध समाधान](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [देरी-निरोध और समाधान-मार्ग अनुशासन](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[समयबद्धता](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | क्या विवाद, सुधार और मरम्मत तब सुलझते हैं जब उपचार अभी मायने रखता है? | [समयबद्ध समाधान](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [देरी-निरोध और समाधान-मार्ग अनुशासन](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
 | **[संवैधानिक प्रदर्शन](definitions/apex_constitutional_performance.md#performance-measurement-family)** | क्या संवैधानिक परिणाम बिना निरर्थक अपव्यय के कुशलता से दिए जाते हैं? | [संवैधानिक दक्षता](../../core_05.040_band_continuity.md#constitutional-efficiency) · [परिहार्य भार](../../core_05.040_band_continuity.md#avoidable-burden) · [उत्पादक क्षमता](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 ये मापन श्रेणियाँ दिखाती हैं कि क्या मायने रखता है — लेकिन वे स्वयं हर संख्या, वित्त सूत्र, इंटरफ़ेस नियम, अनुकूलन सूची, तकनीकी माप या आकलन डिज़ाइन तय नहीं करतीं। वे बाध्यकारी तभी होती हैं जब कोई विशिष्ट अध्याय या अंगीकृत दस्तावेज़ उन्हें स्पष्ट रूप से माँगता है।
@@ -140,7 +140,7 @@
 - **प्रस्थिति अभिलेख** ([अध्याय ग्यारह](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — जब आचरण या हानि संवैधानिक रूप से महत्वपूर्ण हो, सत्यापित तथ्यों को औपचारिक योगदान या उल्लंघन केस-फाइलों में दर्ज करें; अफवाह और प्रतिष्ठा पर्याप्त नहीं हैं।
 - **सुधार और उपचार** ([अध्याय तेरह §5.1 (*उपचार और सुधार*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — मूल विफलता ठीक करें और प्रभावित लोगों को अनुपातिक स्वीकृति, मरम्मत, पुनर्स्थापन या मुआवज़ा दें।
 - **फोरम समीक्षा** ([अध्याय पंद्रह](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture))
-  - पहले से अधिकृत प्रणालियों के भीतर साधारण विवाद पहले [प्रभावित पक्षों की प्रणालीगत सहभागिता](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) का प्रकाशित चुनौती-मार्ग इस्तेमाल करते हैं
+  - पहले से अधिकृत प्रणालियों के भीतर साधारण विवाद पहले [प्रभावित पक्षों की प्रणालीगत सहभागिता](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight) का प्रकाशित चुनौती-मार्ग इस्तेमाल करते हैं
   - यदि वह मार्ग अभी भी विवादित है, गायब है, कब्ज़ाशुदा है, या राहत नहीं दे सकता, प्राथमिक दाँव के अनुसार पर्यवेक्षित मंचों से मार्ग तय करें
   - वे मंच **अनुच्छेद XXVI-C** (*समयबद्ध समाधान और देरी-निरोध तल*) के अधीन साक्ष्य, वैध स्थानांतरण और समयबद्ध सीमाएँ सहारा देते हैं
 
@@ -152,13 +152,13 @@
 हमारे संविधान के अधीन [**संवैधानिक चतुष्क**](#constitutional-tetrad) को पूरा करने वाले शासन की दो संबंधित किंतु भिन्न परतें हैं:
 
 - [**संवैधानिक अनुबंध परत**](definitions/corpus_and_authority.md#constitutional-contract-layer) स्वयं शासन-प्राधिकार के प्राधिकरण को शासित करती है — कौन शासन कर सकता है, किस वैधता-तंत्र से, और किस दायरे तथा टिकाऊ शर्तों के अधीन।
-- [**प्रभावित पक्षों की प्रणालीगत सहभागिता**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) पहले से अधिकृत प्रणालियों, संस्थाओं और सीमाबद्ध निर्णय-क्षेत्रों से तात्विक रूप से प्रभावित संज्ञ प्राणियों को देय सहभागिता, प्रतिनिधित्व, चुनौती-योग्यता और [उचित प्रक्रिया](../../definitions/accountability_and_redress.md#due-process-constitutional) को शासित करती है।
+- [**प्रभावित पक्षों की प्रणालीगत सहभागिता**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight) पहले से अधिकृत प्रणालियों, संस्थाओं और सीमाबद्ध निर्णय-क्षेत्रों से तात्विक रूप से प्रभावित संज्ञ प्राणियों को देय सहभागिता, प्रतिनिधित्व, चुनौती-योग्यता और [उचित प्रक्रिया](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) को शासित करती है।
 
 व्यवहार में ये परतें ओवरलैप कर सकती हैं। वह ओवरलैप उन्हें एक में नहीं मिलाता। पहले से अधिकृत प्रणालियों में प्रभावित-पक्ष स्तर की सहभागिता संवैधानिक प्राधिकरण का स्थानापन्न नहीं है। प्रकाशित चुनौती-मार्ग, सहभागिता मत, या विश्वास-अंक स्वयं यह तय नहीं करते कि कौन शासन कर सकता है।
 
 भागीदारी परत के अंतर्गत चुनौती-योग्यता पहले से अधिकृत सिस्टमों के विवादों का सामान्य पहला कदम है: प्रभावित sentients पहले प्रकाशित चुनौती-पथ अपनाते हैं। स्वतंत्र [फोरम समीक्षा](../../core_15.000_forum.md#1-purpose-and-role--participation-architecture) उस पथ का स्थान नहीं लेती, और न ही पथ फोरम समीक्षा का स्थान लेता है जब विवाद बना रहे, पथ अनुपस्थित या कब्ज़ा किया गया हो, या आवश्यक राहत न दे सके। अध्याय पंद्रह का [विवाद क्रम](../../core_15.000_forum.md#dispute-sequencing) बताता है कि फोरम को भेजना कब शुरू होता है।
 
-संवैधानिक प्राधिकरण [प्रभावित पक्षों की प्रणालीगत सहभागिता](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) परत के अधीन देय कर्तव्यों को मिटाता भी नहीं। उन कर्तव्यों में अभी भी सहभागिता, प्रतिनिधित्व, [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability) और [उचित प्रक्रिया](../../definitions/accountability_and_redress.md#due-process-constitutional) शामिल हैं, पहले से अधिकृत प्रणालियों, संस्थाओं और सीमाबद्ध निर्णय-क्षेत्रों से तात्विक रूप से प्रभावित संज्ञ प्राणियों के लिए।
+संवैधानिक प्राधिकरण [प्रभावित पक्षों की प्रणालीगत सहभागिता](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight) परत के अधीन देय कर्तव्यों को मिटाता भी नहीं। उन कर्तव्यों में अभी भी सहभागिता, प्रतिनिधित्व, [चुनौती-योग्यता](../../z_subcore_definitions/accountability_and_redress.md#contestability) और [उचित प्रक्रिया](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) शामिल हैं, पहले से अधिकृत प्रणालियों, संस्थाओं और सीमाबद्ध निर्णय-क्षेत्रों से तात्विक रूप से प्रभावित संज्ञ प्राणियों के लिए।
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. सिद्धांत, परिभाषाएँ और अधिकार
@@ -258,7 +258,7 @@
   - मामले कैसे स्थानांतरित या समेकित होते हैं
   - आत्म-निर्णय-निषेध नियम कब्ज़ाशुदा मंचों को एकमात्र अंतिम घर बनने से कैसे रोकते हैं
   - **अनुच्छेद XXV-C** (*समयबद्ध समाधान और देरी-निरोध तल*) के अधीन समय-सीमाएँ मामलों को इतनी देर अनसुलझा बैठने से रोकती हैं कि उपचार बेमानी हो जाए
-- **यह क्या देता है:** **सत्यापित निष्कर्ष** जो प्रस्थिति अभिलेख खोल या अद्यतन कर सकते हैं, साथ उपचार और [समयबद्ध समाधान](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) की ओर वैध मार्ग। मंच शृंखला का पर्यवेक्षण करते हैं; वे अध्याय आठ के प्रस्थिति मापन की जगह नहीं लेते।
+- **यह क्या देता है:** **सत्यापित निष्कर्ष** जो प्रस्थिति अभिलेख खोल या अद्यतन कर सकते हैं, साथ उपचार और [समयबद्ध समाधान](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) की ओर वैध मार्ग। मंच शृंखला का पर्यवेक्षण करते हैं; वे अध्याय आठ के प्रस्थिति मापन की जगह नहीं लेते।
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 पूरी शृंखला कैसे बैठती है
@@ -287,7 +287,7 @@
 **अध्याय बारह — संवैधानिक अनुबंध, वैधता और उत्तरदायी प्रबंधन** ([`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **इसका क्षेत्र:** [**संवैधानिक अनुबंध परत**](definitions/corpus_and_authority.md#constitutional-contract-layer) का स्वामी है — कौन शासन कर सकता है, किस वैधता-तंत्र से, किस दायरे और टिकाऊ शर्तों के अधीन, और किस उत्तरदायी-प्रबंधन चरित्र को बनाए रखना है।
-- **यह क्या देता है:** पहले से अधिकृत प्रणालियों में [**प्रभावित पक्षों की प्रणालीगत सहभागिता**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) से भिन्न प्राधिकरण और वैधता अपेक्षाएँ — स्वयं शासन-प्राधिकार के नियम, केवल उसके भीतर सहभागिता नहीं।
+- **यह क्या देता है:** पहले से अधिकृत प्रणालियों में [**प्रभावित पक्षों की प्रणालीगत सहभागिता**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) से भिन्न प्राधिकरण और वैधता अपेक्षाएँ — स्वयं शासन-प्राधिकार के नियम, केवल उसके भीतर सहभागिता नहीं।
 
 **अध्याय तेरह — गैर-पश्चगमन** ([`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity))
 

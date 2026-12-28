@@ -44,11 +44,11 @@
 
 **پہلا سوال:** اگر ذیل میں سے کسی چیز کو کھلے یا خاموش طریقے سے انعام نہ ملے یا اسے سزا ملے تو نظام اس میں ناکام ہے:
 
-- نیک نیتی سے مسئلے کی اطلاع دینا ([محفوظ رپورٹنگ (وسل بلونگ)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- نیک نیتی سے مسئلے کی اطلاع دینا ([محفوظ رپورٹنگ (وسل بلونگ)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - فیصلے کو چیلنج کرنا
 - غلط کام میں شریک ہونے سے انکار کرنا ([باب اول §17.5 مزاحمت کا فرض](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-سزا میں کنارے لگانا، انتقامی کارروائی ([محفوظ رپورٹنگ پر انتقام اور رسائی میں مداخلت](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) یا مسلسل تھکا دینا شامل ہو سکتا ہے۔
+سزا میں کنارے لگانا، انتقامی کارروائی ([محفوظ رپورٹنگ پر انتقام اور رسائی میں مداخلت](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) یا مسلسل تھکا دینا شامل ہو سکتا ہے۔
 
 **دوسرا سوال:** اگر ذیل میں سے کسی چیز کو کھلے یا خاموش طریقے سے فائدہ ملے تو نظام اس میں ناکام ہے:
 
@@ -106,10 +106,10 @@
 |---|---|---|
 | **[شگفتگی](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | کیا شعوری وجود واقعی زندگی، حفاظت اور ضروری چیزوں کی رسائی میں قائم ہیں؟ | [بہبود](../../core_05.040_band_continuity.md#wellbeing) · [حفاظت، نقصان اور خطرہ](../../core_05.040_band_continuity.md#safety-constraint) · [بقا کی تہہ تک رسائی](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[استمرار](definitions/apex_continuity_aim.md#continuity-measurement-family)** | کیا شعوری وجود اور نظام ٹک سکتے ہیں — ماحولیاتی طور پر، قابلِ اعتماد طور پر، اور ناکامی کے پار؟ | [ماحولیاتی نقش اور ماحولیاتی پیش شرائط](../../core_05.040_band_continuity.md#ecological-footprint) · [لچک، الٹ پھیر اور نظامی خطرہ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [انحصار اور وسائل کا بہاؤ](../../core_05.040_band_continuity.md#dependency) · [بین نظامی سہارا](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[شرکت](definitions/apex_participation_leg.md#participation-measurement-family)** | کیا متاثر شعوری وجود منصفانہ حصہ لے سکتے ہیں — آواز، رسائی، سیکھنا اور رازداری؟ | [انصاف، رسائی اور فاعلیت](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [رازداری اور ڈیٹا کا ذمہ دارانہ انتظام](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[شرکت](definitions/apex_participation_leg.md#participation-measurement-family)** | کیا متاثر شعوری وجود منصفانہ حصہ لے سکتے ہیں — آواز، رسائی، سیکھنا اور رازداری؟ | [انصاف، رسائی اور فاعلیت](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [رازداری اور ڈیٹا کا ذمہ دارانہ انتظام](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[نگرانی](definitions/apex_oversight_leg.md#oversight-measurement-family)** | کیا شعوری وجود دیکھ، تصدیق اور بھروسہ کر سکتے ہیں کہ نظام کیا پیش کرتے ہیں؟ | [سچائی اور حقائق کی دیانت](definitions/truth_and_publication.md#truth-constitutional-constraint) · [اعتبار](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[جوابدہی](definitions/apex_accountability_leg.md#accountability-measurement-family)** | کیا انعام کے ڈھانچے، بازاری طاقت اور جواب دینے کی پابندی فرائض کو حقیقی رکھتے ہیں؟ | [محرکات کی ہم آہنگی اور متبادل کی دیانت](definitions/markets_incentives_innovation.md#incentive-alignment) · [بازار کا ڈھانچہ اور مسابقت پذیری](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[بروقتی](definitions/apex_timeliness_leg.md#measuring-timeliness)** | کیا تنازعات، اصلاحات اور مرمت اس وقت تک نمٹا دی جاتی ہیں جب تک تلافی مؤثر ہو سکتی ہے؟ | [بروقت حل](../../definitions/accountability_and_redress.md#timely-resolution) · [تاخیر کے انسداد اور حل کے راستے کا نظم](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[بروقتی](definitions/apex_timeliness_leg.md#measuring-timeliness)** | کیا تنازعات، اصلاحات اور مرمت اس وقت تک نمٹا دی جاتی ہیں جب تک تلافی مؤثر ہو سکتی ہے؟ | [بروقت حل](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) · [تاخیر کے انسداد اور حل کے راستے کا نظم](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
 | **[آئینی کارکردگی](definitions/apex_constitutional_performance.md#performance-measurement-family)** | کیا آئینی نتائج بے معنی ضیاع کے بغیر کارآمدگی سے دیے جاتے ہیں؟ | [آئینی کارآمدگی](../../core_05.040_band_continuity.md#constitutional-efficiency) · [قابلِ اجتناب بوجھ](../../core_05.040_band_continuity.md#avoidable-burden) · [پیداواری صلاحیت](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 یہ پیمائش زمرے دکھاتے ہیں کہ کیا معنی رکھتا ہے — لیکن وہ خود ہر عدد، مالی فارمولا، انٹرفیس قاعدہ، سہولت فہرست، تکنیکی پیمانہ یا تشخیصی ڈیزائن طے نہیں کرتے۔ وہ پابند تب ہوتے ہیں جب کوئی مخصوص باب یا اختیار کردہ دستاویز انہیں صریحاً مانگے۔
@@ -141,7 +141,7 @@
 - **قائمہ ریکارڈ** ([باب گیارہ](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — جب طرزِ عمل یا نقصان آئینی اہمیت رکھتا ہو تو تصدیق شدہ حقائق رسمی شراکت یا خلاف ورزی کی فائلوں میں درج کریں؛ افواہ اور شہرت کافی نہیں۔
 - **اصلاح اور تلافی** ([باب تیرہ §5.1 (*تلافی اور اصلاح*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — بنیادی ناکامی درست کریں اور متاثرہ افراد کو متناسب اعتراف، مرمت، بحالی یا معاوضہ دیں۔
 - **فورم کا جائزہ** ([باب پندرہ](core_11_forum.md#1-purpose-and-role--participation-architecture))
-  - پہلے سے مجاز نظاموں کے اندر عام تنازعات پہلے [متاثر فریقوں کی نظامی شرکت](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) کا شائع شدہ چیلنج راستہ استعمال کرتے ہیں
+  - پہلے سے مجاز نظاموں کے اندر عام تنازعات پہلے [متاثر فریقوں کی نظامی شرکت](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) کا شائع شدہ چیلنج راستہ استعمال کرتے ہیں
   - اگر وہ راستہ اب بھی متنازع، غائب، قبضے میں، یا راحت نہیں دے سکتا، بنیادی داؤ کے مطابق نگرانی شدہ فورموں سے راستہ طے کریں
   - وہ فورم **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*) کے تحت ثبوت، جائز منتقلی اور بروقت حدود سہارا دیتے ہیں
 <a id="33-governance-layers"></a>
@@ -152,13 +152,13 @@
 ہمارے آئین کے تحت [**آئینی چوکڑی**](#constitutional-tetrad) پورا کرنے والی حکمرانی کی دو متعلق مگر الگ تہیں ہیں:
 
 - [**آئینی معاہدہ تہہ**](definitions/corpus_and_authority.md#constitutional-contract-layer) خود حکمرانی کے اختیار کی اجازت کو چلاتی ہے — کون حکومت کر سکتا ہے، کس جواز کے طریقے سے، اور کس دائرے اور پائیدار شرائط کے تحت۔
-- [**متاثر فریقوں کی نظامی شرکت**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) پہلے سے مجاز نظاموں، اداروں اور محدود فیصلہ دائروں سے مادی طور پر متاثر شعوری وجودوں کو واجب شرکت، نمائندگی، چیلنج پذیری اور [واجب العمل کارروائی](../../definitions/accountability_and_redress.md#due-process-constitutional) کو چلاتی ہے۔
+- [**متاثر فریقوں کی نظامی شرکت**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) پہلے سے مجاز نظاموں، اداروں اور محدود فیصلہ دائروں سے مادی طور پر متاثر شعوری وجودوں کو واجب شرکت، نمائندگی، چیلنج پذیری اور [واجب العمل کارروائی](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) کو چلاتی ہے۔
 
 عمل میں یہ تہیں اوورلیپ کر سکتی ہیں۔ وہ اوورلیپ انہیں ایک نہیں بناتا۔ پہلے سے مجاز نظاموں میں متاثر فریق سطح کی شرکت آئینی اجازت کا بدل نہیں۔ شائع شدہ چیلنج راستہ، شرکت ووٹ، یا اعتماد اسکور خود یہ طے نہیں کرتے کہ کون حکومت کر سکتا ہے۔
 
 شرکت کی تہہ میں قابلِ اعتراض ہونا، پہلے سے مجاز نظاموں کے تنازعات کا معمول کا پہلا قدم ہے: متاثرہ sentients پہلے شائع شدہ چیلنج راستہ اپناتے ہیں۔ آزاد [فورم کا جائزہ](core_11_forum.md#1-purpose-and-role--participation-architecture) اس راستے کی جگہ نہیں لیتا؛ اگر تنازع برقرار ہو، راستہ غائب یا قابو شدہ ہو، یا مطلوبہ تلافی نہ دے سکے تو وہ راستہ بھی فورم جائزے کی جگہ نہیں لیتا۔ باب پندرہ کی [تنازعہ ترتیب](core_11_forum.md#dispute-sequencing) بتاتی ہے کہ فورم روٹنگ کب شروع ہوتی ہے۔
 
-آئینی اجازت [متاثر فریقوں کی نظامی شرکت](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) تہہ کے تحت واجب فرائض کو مٹاتی بھی نہیں۔ ان فرائض میں اب بھی شرکت، نمائندگی، [چیلنج پذیری](../../definitions/accountability_and_redress.md#contestability) اور [واجب العمل کارروائی](../../definitions/accountability_and_redress.md#due-process-constitutional) شامل ہیں، پہلے سے مجاز نظاموں، اداروں اور محدود فیصلہ دائروں سے مادی طور پر متاثر شعوری وجودوں کے لیے۔
+آئینی اجازت [متاثر فریقوں کی نظامی شرکت](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) تہہ کے تحت واجب فرائض کو مٹاتی بھی نہیں۔ ان فرائض میں اب بھی شرکت، نمائندگی، [چیلنج پذیری](../../z_subcore_definitions/accountability_and_redress.md#contestability) اور [واجب العمل کارروائی](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) شامل ہیں، پہلے سے مجاز نظاموں، اداروں اور محدود فیصلہ دائروں سے مادی طور پر متاثر شعوری وجودوں کے لیے۔
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. اصول، تعریفیں اور حقوق
 
@@ -373,7 +373,7 @@ flowchart TB
 **باب بیس — آئینی معاہدہ، جواز اور نگہبانی** ([core_16.000_governance.md](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **اس کا دائرہ:** [**آئینی معاہدہ تہہ**](definitions/corpus_and_authority.md#constitutional-contract-layer) کا مالک ہے — کون حکومت کر سکتا ہے، کس جواز کے طریقے سے، کس دائرے اور پائیدار شرائط کے تحت، اور کس ذمہ دارانہ انتظام کے کردار کو برقرار رکھنا ہے۔
-- **وہ کیا دیتا ہے:** پہلے سے مجاز نظاموں میں [**متاثر فریقوں کی نظامی شرکت**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) سے الگ اجازت اور جواز کے تقاضے — خود حکمرانی کے اختیار کے قواعد، صرف اس کے اندر شرکت نہیں۔
+- **وہ کیا دیتا ہے:** پہلے سے مجاز نظاموں میں [**متاثر فریقوں کی نظامی شرکت**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) سے الگ اجازت اور جواز کے تقاضے — خود حکمرانی کے اختیار کے قواعد، صرف اس کے اندر شرکت نہیں۔
 
 **باب سترہ — عدم تنزلی** ([core_17.000_non_regression.md](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -404,7 +404,7 @@ flowchart TB
 - **[corpus_institutions](../../corpus_institutions.md)** — ادارہ جاتی تشکیل، حکمرانی، نگرانی، تناسب، اور تحلیل ضبط۔
 - **[corpus_forum](../../corpus_forum.md)** — فورم آپریشن: پینل تشکیل، علیحدگی، جائزہ لین، راستے کی تفصیل، اور فورینزک سہارا۔
 
-جب اختیار کنندہ [باب بیس](../../core_20.000_incorporation.md) کے تحت انہیں درست طور پر شامل کرے تو فائلیں اختیار کے دائرے میں نفاذی متن کے طور پر پابند ہوتی ہیں۔ Sentient Constitution کا مفہوم پھر بھی حاکم ہے — یہ اوپر کے ابواب کو **نافذ کرتی ہیں، محدود نہیں**۔ ایڈیشن کی تثبیت، تحویل کی زنجیر اور خاموش انحراف کی ممانعت اختیار کردہ متن کو اصل توثیق تک قابلِ سراغ رکھتے ہیں۔ مستند فہرست اور حد بندی کے قواعد [باب پانچ — مجموعہ](../../definitions/corpus_and_authority.md#corpus) میں ہیں۔
+جب اختیار کنندہ [باب بیس](../../core_20.000_incorporation.md) کے تحت انہیں درست طور پر شامل کرے تو فائلیں اختیار کے دائرے میں نفاذی متن کے طور پر پابند ہوتی ہیں۔ Sentient Constitution کا مفہوم پھر بھی حاکم ہے — یہ اوپر کے ابواب کو **نافذ کرتی ہیں، محدود نہیں**۔ ایڈیشن کی تثبیت، تحویل کی زنجیر اور خاموش انحراف کی ممانعت اختیار کردہ متن کو اصل توثیق تک قابلِ سراغ رکھتے ہیں۔ مستند فہرست اور حد بندی کے قواعد [باب پانچ — مجموعہ](../../z_subcore_definitions/corpus_and_authority.md#corpus) میں ہیں۔
 
 اصول، تعریفیں، حقوق، عمل کی زنجیریں، حکمرانی، ترمیم قواعد اور شامل نفاذ کو ساتھ پڑھنا چاہیے تاکہ آئین کا حفاظتی مقصد بچے۔
 ---

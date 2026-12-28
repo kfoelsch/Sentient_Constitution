@@ -12,13 +12,13 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
   - [Capítulo Dos §17.9 Funciones primarias privadas](../../../../../../../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [Capítulo Dos §17.7 Divulgación y recusación](../../../../../../../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7); y
   - [Capítulo Siete §3 Qué hace independiente a un organismo](../../../../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*Sin funciones duales*).
-- Componente del grupo: [Arquitectura de gobernanza, descentralización y concentración](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Componente del grupo: [Arquitectura de gobernanza, descentralización y concentración](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Leer junto con:
-  - [Asiento de verificación o autorización](../../../../definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
-  - [Asiento de impugnación](../../../../definitions/governance_architecture.md#defa-s31-contest-seat),
-  - [Parte interesada](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Gobernanza](../../../../definitions/governance_architecture.md#defa-s43-governance), y
-  - [Institución](../../../../definitions/systems_institutions_charters.md#defc-s95-institution).
+  - [Asiento de verificación o autorización](../../../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
+  - [Asiento de impugnación](../../../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat),
+  - [Parte interesada](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Gobernanza](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance), y
+  - [Institución](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution).
 - Capa: se aplica tanto en la **Capa del Contrato Constitucional (CCL)** como en la **Participación en el Sistema de Partes Interesadas (SSP)** conforme al [Preámbulo §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -39,11 +39,11 @@ Borrador de traducción asistida por IA, sin revisar. Fuente inglesa `definition
     - **No es una defensa:** El empleo ordinario sin esa autoridad no acredita una Función Primaria.
   - **Fuera del ámbito:** El empleo ordinario que no ejerce esa autoridad, el trabajo voluntario y el servicio puntual asignado por sorteo para un solo asunto no son Funciones Primarias. Una función que solo se ocupa como parte de otra Función Primaria en la misma institución, como un asiento de comité dentro de la propia asamblea, forma parte de esa función y no constituye una segunda.
   - **Depende de:**
-    - [Gobernanza](../../../../definitions/governance_architecture.md#defa-s43-governance)
-    - [Institución](../../../../definitions/systems_institutions_charters.md#defc-s95-institution)
+    - [Gobernanza](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)
+    - [Institución](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)
 <a id="primary-role-a"></a>
 - **Cómo medir y evaluar**
-  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — sirve para comprobar si el mapa publicado de asientos de una institución marca cuáles son Funciones Primarias según la autoridad que cada asiento ejerce realmente.
+  - **Medida principal:** [Familia de medición de la rendición de cuentas](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — sirve para comprobar si el mapa publicado de asientos de una institución marca cuáles son Funciones Primarias según la autoridad que cada asiento ejerce realmente.
 
     **Evaluación principal:** Evaluar si:
     1. cada asiento se clasificó por su autoridad real sobre otras personas, no por su título, remuneración o la etiqueta que le dé la institución;

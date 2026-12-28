@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">করপাসে অবস্থান (অ-কার্যকরী): ফাইলের গঠন ও পড়ার নিয়ম</span></strong></summary>
 
-> এই ফাইল [ইংরেজি অধ্যায় পাঁচ, সাতত্য সাংবিধানিক উদ্দেশ্য](../../../definitions/apex_continuity_aim.md)-এর **পাঠক-ভাষার পাইলট**। এটি সংজ্ঞ সংবিধানের **বাধ্যতামূলক অংশ নয়**। এটি **দ্বিতীয় সংবিধান নয়**। এটি **প্রেরণ সংস্করণ নয়**। এটি `SC-Corpus-2026.08.09`-এ **পিন**। অনুবাদ ও ইংরেজি মূল যদি অমিল মনে হয়, ক্রমাঙ্কিত [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) জিতবে। পড়ার ক্রম ও সংস্করণ মেটাডেটা [README.md](../../../README.md)-এ থাকে। পদ্ধতি ও শব্দতালিকা: [translations/bn/README.md](../README.md)।
+> এই ফাইল [ইংরেজি অধ্যায় পাঁচ, সাতত্য সাংবিধানিক উদ্দেশ্য](../../../z_subcore_definitions/apex_continuity_aim.md)-এর **পাঠক-ভাষার পাইলট**। এটি সংজ্ঞ সংবিধানের **বাধ্যতামূলক অংশ নয়**। এটি **দ্বিতীয় সংবিধান নয়**। এটি **প্রেরণ সংস্করণ নয়**। এটি `SC-Corpus-2026.08.09`-এ **পিন**। অনুবাদ ও ইংরেজি মূল যদি অমিল মনে হয়, ক্রমাঙ্কিত [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) জিতবে। পড়ার ক্রম ও সংস্করণ মেটাডেটা [README.md](../../../README.md)-এ থাকে। পদ্ধতি ও শব্দতালিকা: [translations/bn/README.md](../README.md)।
 >
 > **আগেরটি (এই ভাষায়):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - ঊর্ধ্ব: [অধ্যায় পাঁচ কম্পাস](../core_05__definitions_home.md#অধযয-পচ-কমপস-ও-সজঞ-মনচতর); [দুই সাংবিধানিক উদ্দেশ্য](../core_00_preamble.md#two-constitutional-aims); সহজ ভাষায় উদ্দেশ্য [প্রস্তাবনা §1](../core_00_preamble.md#continuity)-এ।
 - অধঃ: নীতি: [অধ্যায় এক §4.1 স্থিতিস্থাপকতা ও স্ব-মেরামত নকশা](../../../core_01.000_values_principles.md#10-resilience-and-self-healing-design); [§12 ভাগ করা ব্যবস্থার ক্ষমতা](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 সাংবিধানিক ফল দাবি শৃঙ্খলা](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [সাংবিধানিক উদ্দেশ্য বিভাজন](apex_continuity_aim.md#continuity-aim-decomposition); সাতত্য বিষয় গুচ্ছ [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band)-এ।
-- সঙ্গে পড়ুন: [দায়িত্বশীল ব্যবস্থাপনা](../../../core_05.040_band_continuity.md#stewardship), [দায়িত্বশীল ব্যবস্থাপনা ত্রুটি](../../../core_05.040_band_continuity.md#stewardship-defect), [পরিবেশগত সততা](../../../core_05.040_band_continuity.md#ecological-integrity), [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency), [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [অস্তিত্বগত ঝুঁকি](../../../core_05.040_band_continuity.md#existential-risk), [ধারাবাহিক ব্যর্থতা](../../../core_05.040_band_continuity.md#cascading-failure), [সমুন্নতি](apex_flourishing_aim.md#flourishing-constitutional) (জোড়া উদ্দেশ্য — কোনোটিই অন্যটির খরচে তাড়া করা যায় না; স্বল্পমেয়াদি লাভ তাড়া করা যা **অংশগ্রহণ**, **তত্ত্বাবধান**, **জবাবদিহি** বা **সময়ানুবর্তিতা**-কে [বস্তুগত বাজি](../core_00_preamble.md#material-stake) যা চায় তার নিচে ফাঁপা করে **সাতত্য** ভঙ্গ করে, কাছের মেয়াদের ফল বাড়লেও), [সাংবিধানিক চতুষ্ক](../core_00_preamble.md#constitutional-tetrad) [বস্তুগত বাজি](../core_00_preamble.md#material-stake)-তে স্কেল করা (সাতত্য কীভাবে বৈধ থাকে — পঞ্চম গঠন-খণ্ড নয়), সাতত্য পরিমাপ পরিবার, এবং [অধ্যায় পাঁচ বর্ণানুক্রমিক নির্দেশিকা](../core_05__definitions_home.md#chapter-five-alphabetical-directory)।
+- সঙ্গে পড়ুন: [দায়িত্বশীল ব্যবস্থাপনা](../../../core_05.040_band_continuity.md#stewardship), [দায়িত্বশীল ব্যবস্থাপনা ত্রুটি](../../../core_05.040_band_continuity.md#stewardship-defect), [পরিবেশগত সততা](../../../core_05.040_band_continuity.md#ecological-integrity), [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency), [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [অস্তিত্বগত ঝুঁকি](../../../core_05.040_band_continuity.md#existential-risk), [ধারাবাহিক ব্যর্থতা](../../../core_05.040_band_continuity.md#cascading-failure), [সমুন্নতি](apex_flourishing_aim.md#flourishing-constitutional) (জোড়া উদ্দেশ্য — কোনোটিই অন্যটির খরচে তাড়া করা যায় না; স্বল্পমেয়াদি লাভ তাড়া করা যা **অংশগ্রহণ**, **তত্ত্বাবধান**, **জবাবদিহি** বা **সময়ানুবর্তিতা**-কে [বস্তুগত বাজি](../core_00_preamble.md#material-stake) যা চায় তার নিচে ফাঁপা করে **সাতত্য** ভঙ্গ করে, কাছের মেয়াদের ফল বাড়লেও), [সাংবিধানিক চতুষ্ক](../core_00_preamble.md#constitutional-tetrad) [বস্তুগত বাজি](../core_00_preamble.md#material-stake)-তে স্কেল করা (সাতত্য কীভাবে বৈধ থাকে — পঞ্চম গঠন-খণ্ড নয়), সাতত্য পরিমাপ পরিবার, এবং [অধ্যায় পাঁচ বর্ণানুক্রমিক নির্দেশিকা](../core_05__definitions_home.md#chapter-five-alphabetical-directory)।
 
 </details>
 
@@ -56,7 +56,7 @@
   - **প্রাথমিক ব্যর্থতা:**
     - **সাতত্য** ব্যবহার করে মেরামত চিরকাল পিছিয়ে দেওয়া;
     - «স্থিতি»-কে অনুপালন হিসেবে গণ্য করা যখন তা লুকানো ঝুঁকি ফেলে দেওয়া, অপরিবর্তনীয় ক্ষতি, বা পরিবেশগত ভার অন্যের উপর সরিয়ে দেওয়ার উপর দাঁড়ায়;
-    - সাধারণ «লাইট জ্বালিয়ে রাখা» কথা দিয়ে [চ্যালেঞ্জ-যোগ্যতা](../../../definitions/accountability_and_redress.md#contestability) বা [সময়মতো সমাধান](../../../definitions/accountability_and_redress.md#timely-resolution) আটকানো; বা
+    - সাধারণ «লাইট জ্বালিয়ে রাখা» কথা দিয়ে [চ্যালেঞ্জ-যোগ্যতা](../../../z_subcore_definitions/accountability_and_redress.md#contestability) বা [সময়মতো সমাধান](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) আটকানো; বা
     - **সাতত্য** এমনভাবে তাড়া করা যা [সমুন্নতি](apex_flourishing_aim.md#flourishing-constitutional)-কে বস্তুগতভাবে হারায় [অধ্যায় এক §6](../core_01_b_interaction_interpretation.md)-এর অধীনে স্পষ্ট অনুমতি ছাড়া।
 
 ---
@@ -118,7 +118,7 @@
 
 *সহজ ভাষায়: এই প্রশ্নগুলো জিজ্ঞাসা করে সংজ্ঞ প্রাণী ও তারা যে জীবন্ত ব্যবস্থার উপর নির্ভর করে সেগুলো কি টিকতে পারে — পরিবেশগতভাবে, নির্ভরযোগ্যভাবে, এবং ব্যর্থতার ওপার দিয়ে। এটি সাতত্য পরিমাপ পরিবারের অধ্যায় পাঁচ ঘর; প্রস্তাবনা §2 সহজ-ভাষার শ্রেণি প্রশ্ন রাখে, এবং পরিবার সারণি ও সংজ্ঞা রাউটিং এখানে থাকে।*
 
-*তাৎপর্য* ([তাৎপর্য নির্ণয়](../../../definitions/materiality_and_scrutiny.md#materiality)) সমন্বিত — আলাদা পরিমাপ শ্রেণি নয়। [বস্তুগত বাজি](../core_00_preamble.md#material-stake)-এর অধীনে এই পরিবার কত মজবুতভাবে প্রযোজ্য তা স্কেল করে।
+*তাৎপর্য* ([তাৎপর্য নির্ণয়](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) সমন্বিত — আলাদা পরিমাপ শ্রেণি নয়। [বস্তুগত বাজি](../core_00_preamble.md#material-stake)-এর অধীনে এই পরিবার কত মজবুতভাবে প্রযোজ্য তা স্কেল করে।
 
 | উপপরিবার | সহজ প্রশ্ন | প্রধান সাংবিধানিক ব্যবহার |
 |---|---|---|
@@ -135,4 +135,4 @@
 
 **পরের ফাইল (এই ভাষায়):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**বাধ্যতামূলক মূল:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**বাধ্যতামূলক মূল:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

@@ -12,16 +12,16 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - แหล่งต้นทาง: [มาตรา XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity); [มาตรา XXXIII-E](../../../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization).
 - แหล่งหลัก: เกณฑ์ด่านการเปลี่ยนผ่านสู่การรับรอง.
 - อ่านร่วมกับ:
-  - [ด่านการเปลี่ยนผ่านสู่การรับรอง](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [ความตรวจสอบได้](../../../../definitions/transparency_and_audit.md#defo11-auditability), [ความโต้แย้งได้](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
-  - [ธรรมาภิบาลตามการจำแนก](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [การย้อนกลับได้](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [ด่านการเปลี่ยนผ่านสู่การรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [ความตรวจสอบได้](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [ความโต้แย้งได้](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [ธรรมาภิบาลตามการจำแนก](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [การย้อนกลับได้](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">การนำไปใช้ (ไม่ใช่ข้อปฏิบัติ)</span></strong></summary>
 
-- [รัฐธรรมนูญการเปลี่ยนผ่านสู่การรับรองและธรรมาภิบาลการย้าย](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [ธรรมาภิบาลการเปลี่ยนผ่านสู่การรับรองและวิวัฒนาการสถาบัน](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [รัฐธรรมนูญการเปลี่ยนผ่านสู่การรับรองและธรรมาภิบาลการย้าย](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [ธรรมาภิบาลการเปลี่ยนผ่านสู่การรับรองและวิวัฒนาการสถาบัน](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
 
 </details>
 <br>
@@ -32,7 +32,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 - **คืออะไร**
   - **ในขอบเขต:**
-    - **ครอบคลุม:** เงื่อนไขที่วัดได้สำหรับการเดินหน้าหรือขยายต้องเผยแพร่ก่อนระยะ หลักฐานที่ยืนยันแล้วต้องแสดงว่าผ่านก่อนเปิด{0} แต่ละเกณฑ์ระบุตัววัด เกณฑ์ขั้นต่ำ ผู้รับผิดชอบ และผู้ตรวจอิสระ [ด่านการเปลี่ยนผ่านสู่การรับรอง](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+    - **ครอบคลุม:** เงื่อนไขที่วัดได้สำหรับการเดินหน้าหรือขยายต้องเผยแพร่ก่อนระยะ หลักฐานที่ยืนยันแล้วต้องแสดงว่าผ่านก่อนเปิด{0} แต่ละเกณฑ์ระบุตัววัด เกณฑ์ขั้นต่ำ ผู้รับผิดชอบ และผู้ตรวจอิสระ [ด่านการเปลี่ยนผ่านสู่การรับรอง](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
     - **กฎ:** ปรับเกณฑ์ตามความสำคัญ ครอบคลุมความต่อเนื่องของบริการวิกฤตและการเข้าถึงเพื่ออยู่รอด ความพร้อมด้านกำกับ ตรวจสอบ และโต้แย้ง ความเป็นไปได้ของการย้อนกลับและทางเลือก ตลอดจนหมุดหมายการบรรลุขั้นต่ำสิทธิและความพร้อมบังคับใช้ตาม{1}
   - **นอกขอบเขต:**
     - เป้าหมายหรือความปรารถนาที่วัดไม่ได้
@@ -42,11 +42,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-criteria-a"></a>
 
 - **การวัดและประเมิน**
-  - **มาตรวัดหลัก:** [กลุ่มการวัดการกำกับดูแล](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **มาตรวัดหลัก:** [กลุ่มการวัดการกำกับดูแล](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **การประเมินหลัก:** ยืนยันจากบันทึกการกระทำว่าประกาศก่อนระยะ แต่ละเกณฑ์มีตัววัด เกณฑ์ขั้นต่ำ ผู้รับผิดชอบ ผู้ตรวจอิสระ หลักฐานได้รับการตรวจอิสระ และผู้ได้รับผลกระทบแสดงความเห็นก่อนรับรองและเห็นหลักฐานกับคำตัดสินภายหลังได้
 
-  - มาตรวัดรอง: [ความตรวจสอบได้](../../../../definitions/transparency_and_audit.md#defo11-auditability), [ความโต้แย้งได้](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [ธรรมาภิบาลตามการจำแนก](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+  - มาตรวัดรอง: [ความตรวจสอบได้](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [ความโต้แย้งได้](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [ธรรมาภิบาลตามการจำแนก](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
     **การประเมินรอง:** ควบคู่กับการประเมินหลัก ตรวจว่าเกณฑ์เข้มพอสำหรับชั้นของระบบและความสำคัญของหน้าที่หรือการเปลี่ยนแปลงใหม่ และข้อยกเว้นได้รับอนุมัติอิสระพร้อมมาตรการชดเชยจำกัดเวลาหรือไม่
 
@@ -64,4 +64,4 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 ---
 
-[ไฟล์ก่อนหน้า](../../../../definitions/timing_and_urgency.md) | [ไฟล์ถัดไป](../../../../definitions/inter_adopter_relations.md)
+[ไฟล์ก่อนหน้า](../../../../z_subcore_definitions/timing_and_urgency.md) | [ไฟล์ถัดไป](../../../../z_subcore_definitions/inter_adopter_relations.md)

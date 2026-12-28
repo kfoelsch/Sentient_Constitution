@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_21.000_amendment_ratification.md",
-  "source_file_sha256": "d4ef70f16ba1ed756077f012ef8188edb9a566b2221533c36fd6c7c033f6b1da",
+  "source_file_sha256": "c6d57e98bc42013af11e6cc08121446f9878397617287012c10b579cfa41cdef",
   "comparison_source": {
     "note": "Scoped citation-title, link-target, and navigation changes were checked against the signed historical baseline. Changed operative headings retain their earlier source pins for review. The current whole file has not been re-signed."
   },
@@ -239,7 +239,7 @@
     "2": {
       "source_title": "2. Why Amendment Procedure Exists",
       "source_anchor": "2-why-amendment-procedure-exists",
-      "source_section_sha256": "907135c5c0a6a1762bd30dfd93671ea9d2b867d48adb4cf70c659c29a0c6ba6c",
+      "source_section_sha256": "ddb6a326d6f065baabc27a2430c4b870bbafe6cd524667ceeaaaff45f81685a4",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -445,7 +445,7 @@
     "3.1": {
       "source_title": "3.1 Scope of the Procedure",
       "source_anchor": "31-scope-of-the-procedure",
-      "source_section_sha256": "828a0644c0b1ca8d7c20b410664db5f9ed7471a82fe18b8f84422aaa1ef2bfe6",
+      "source_section_sha256": "84c2863da80639048312750bed4a288400c63e0b57c42b9a03cf5e6962b9639b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -548,7 +548,7 @@
     "3.2": {
       "source_title": "3.2 Proposal, Hearing, and Comment Window",
       "source_anchor": "32-proposal-hearing-and-comment-window",
-      "source_section_sha256": "fe52a062b592e7e930431263fac0b2f7a3a7bed30e6e0f54165c6ddbe78e601c",
+      "source_section_sha256": "7eb29fcc7b20b46af35b0ca150b8c752f89dab839c540e1614dbb6ac0b0594e5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -754,7 +754,7 @@
     "3.2.2": {
       "source_title": "3.2.2 Hearing Gate",
       "source_anchor": "322-hearing-gate",
-      "source_section_sha256": "ca4fd02fd01ed5f29e86271463adb732097a7eb32a698dc52150acbc487bec39",
+      "source_section_sha256": "d6757df7aafc8244422b1414db47228a96bdc9afa864308c3f0a883b60eb64b5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1477,7 +1477,7 @@
     "4": {
       "source_title": "4. High Scrutiny for Rights-Affecting Changes",
       "source_anchor": "4-high-scrutiny-for-rights-affecting-changes",
-      "source_section_sha256": "e0711c0ca3879fbfabbd4d47290a1a6770d6f61f5b23fe26452d72bdac5c5397",
+      "source_section_sha256": "2861474937ddf51cdc9f895deefa1764b967ccc33e076ec96bc691db3025044c",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1580,7 +1580,7 @@
     "5": {
       "source_title": "5. Burden of Justification and Public Traceability",
       "source_anchor": "5-burden-of-justification-and-public-traceability",
-      "source_section_sha256": "a926caebaacdedd9d2fd056bbc9347454ee6c64ee495e65190b8094586bc7d5c",
+      "source_section_sha256": "3f9ff127c844bb140ef25a7229e4a45681c8505d274be09827fe539707d2e6cd",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1683,7 +1683,7 @@
     "6": {
       "source_title": "6. Procedural Test 2 — Procedural Validity and Proposal Publication Integrity",
       "source_anchor": "6-procedural-test-2--procedural-validity-and-proposal-publication-integrity",
-      "source_section_sha256": "d56b3391e6ef100ded21bf98d300b560ce85de3a7e9230b9df1a9ee680e9540d",
+      "source_section_sha256": "71290ffc9b2c4da54fa585e7bb96ed24a0a96c8c8180734d57ba2cd177c0e6bd",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1890,7 +1890,7 @@
     "8": {
       "source_title": "8. Procedural Test 4 — Contestability and Independent Review Validity",
       "source_anchor": "8-procedural-test-4--contestability-and-independent-review-validity",
-      "source_section_sha256": "51c32aa22215b0e3051582929cb8d37987bd47e9c158278d9779db1b1670a0d9",
+      "source_section_sha256": "850c6a291abff9ba24b8340a0898803e9457b42c0c6a75b9d1990d2a827437a3",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2509,7 +2509,7 @@
     "11.2": {
       "source_title": "11.2 Remediation Plan",
       "source_anchor": "112-remediation-plan",
-      "source_section_sha256": "cb9febd9769fb156cae0a6bb71792c8867ec9b3589f160fb03d73c011f18997e",
+      "source_section_sha256": "fa0d53510345d13f5d52eed6357ab3d699aeec69d11c57af1281bdf742ee430a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2716,7 +2716,7 @@
     "12": {
       "source_title": "12. Ratification and Adoption",
       "source_anchor": "12-ratification-and-adoption",
-      "source_section_sha256": "0fce36f6c1b832fe1f62f6b98a9e04640dddf9ab0f281c6d7a0afb537a442792",
+      "source_section_sha256": "0e3e8e60d8e462299d3e9a5b6b675097ec6e83bededd8f0d3509025a76abe63a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2819,7 +2819,7 @@
     "12.1": {
       "source_title": "12.1 Deliberate Adoption",
       "source_anchor": "121-deliberate-adoption",
-      "source_section_sha256": "1904dc11703d1a6aef6382638699da2eef9b8946cabbf86e603fe99183758b2f",
+      "source_section_sha256": "9581151fec2118e3291a6ad859d4468198bcf0dacadef2470870c4f9fb59765b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2922,7 +2922,7 @@
     "12.2": {
       "source_title": "12.2 Adoption Document",
       "source_anchor": "122-adoption-document",
-      "source_section_sha256": "60c6f5fbaa33db39c6bbba34eff1d5a555691c216633e8d60aec3ba04d5ebaf8",
+      "source_section_sha256": "fd6bde7c08bab6c283477a1a73a0ea08b88b446344b809129ebaad39eeb66cdc",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -3025,7 +3025,7 @@
     "12.3": {
       "source_title": "12.3 Joining by Additional Parties",
       "source_anchor": "123-joining-by-additional-parties",
-      "source_section_sha256": "6ca07ce8ba7a4c618ef28da942b0116103b20d29c7f186876e58006cb6d0ab5b",
+      "source_section_sha256": "21d7f8378f3f95f545379eb8a9c57a6fb86d689e5455f2e0d9f354a93f32ea2b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3232,7 +3232,7 @@
     "12.4.1": {
       "source_title": "12.4.1 Adoption Transition Record",
       "source_anchor": "1241-adoption-transition-record",
-      "source_section_sha256": "ab136f4a1e32150a237568160bcf92a5ecdd859b148346eb083ab6d73a2f9d5c",
+      "source_section_sha256": "c6d50d744615503777cfde6bbaf676e45fec7ae9c6f70a4f393497668085beb0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3439,7 +3439,7 @@
     "12.4.3": {
       "source_title": "12.4.3 Changes, Vacancies, and Review",
       "source_anchor": "1243-changes-vacancies-and-review",
-      "source_section_sha256": "ceec2e1b66404d95003dcfe5974dff2eaf4fcf55f5be24a9f489c84365573045",
+      "source_section_sha256": "66f1c99c2f7c68322981bedb3ac990b5bdbd624c968ff6466ca8a02e85ab1593",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

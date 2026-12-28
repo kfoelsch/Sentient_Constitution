@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/corpus_and_authority.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/corpus_and_authority.md)
 
 # Corpus And Authority
 
@@ -14,7 +14,7 @@
 - Hạ nguồn: Nguyên tắc: [Lời nói đầu §3.3 kỷ luật tầng quản trị](../core_00_preamble.md#33-các-tầng-quản-trị); [Chương Một §5 Tự do](../core_01_a_values_principles.md#7-freedom-bounded-agency).
 - Sàn chủ sở hữu: [Chương Mười Hai: Hợp đồng Hiến pháp, tính chính danh, ủy quyền, và quản trị có trách nhiệm](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship); [Điều X-C: Tham gia quản trị và quyền phiếu](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Thành phần cụm: [*Tầng Hợp đồng Hiến pháp và Lựa chọn hiến pháp nền tảng*](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp)
-- Đọc cùng: [Lựa chọn hiến pháp nền tảng](corpus_and_authority.md#lựa-chọn-hiến-pháp-nền-tảng), [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Tư cách và trọng số bên bị ảnh hưởng](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Quản trị](../../../core_05.035_band_accountability.md#governance).
+- Đọc cùng: [Lựa chọn hiến pháp nền tảng](corpus_and_authority.md#lựa-chọn-hiến-pháp-nền-tảng), [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Tư cách và trọng số bên bị ảnh hưởng](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster), [Quản trị](../../../core_05.035_band_accountability.md#governance).
 - Tầng: **Tầng Hợp đồng Hiến pháp (CCL)** — ai được quản trị, bằng cơ chế chính danh nào, trên điều khoản bền nào. Khác **Tham gia hệ thống của bên bị ảnh hưởng (SSP)**.
 
 </details>
@@ -39,7 +39,7 @@
     - tham gia vận hành;
     - dùng hệ thống, gắn thương hiệu, hoặc hiện diện thị trường như vậy;
     - quản trị lĩnh vực thường sau khi cấu trúc và quy trình đã được ủy quyền; và
-    - [Trọng số bên bị ảnh hưởng](../../../definitions/collective_choice_and_association.md#stakeholder-weight) thường — cho thêm tiếng nói cho những ai bị ảnh hưởng nhiều hơn — dùng để đặt phiếu thành lập hoặc tái ủy quyền ([Lời nói đầu §3.3 kỷ luật tầng quản trị](../core_00_preamble.md#33-các-tầng-quản-trị)).
+    - [Trọng số bên bị ảnh hưởng](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) thường — cho thêm tiếng nói cho những ai bị ảnh hưởng nhiều hơn — dùng để đặt phiếu thành lập hoặc tái ủy quyền ([Lời nói đầu §3.3 kỷ luật tầng quản trị](../core_00_preamble.md#33-các-tầng-quản-trị)).
   - **Nhà vận hành:** [Chương Mười Hai](../../../core_14.000_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship) nêu các quy tắc ủy quyền, tính chính danh, và quản trị có trách nhiệm ràng buộc cho tầng này.
   - **Sàn Quyền:** [Điều X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Tham gia quản trị và quyền phiếu*) nêu quyền tham gia bằng nhau mà những quy tắc Chương Mười Hai đó không được thu hẹp.
 <a id="constitutional-contract-layer-a"></a>
@@ -56,7 +56,7 @@
   - **Thất bại sơ cấp:**
     - đối xử tham vấn bên bị ảnh hưởng, tham gia vận hành, dùng hệ thống, gắn thương hiệu, hiện diện thị trường, hoặc quy trình bên bị ảnh hưởng có trọng số theo tác động như vật thay cho ủy quyền hiến pháp đã ghi;
     - dùng phiếu bên bị ảnh hưởng có trọng số theo tác động để cấu thành hoặc tái cấu trúc bền quyền quản trị nơi [Lựa chọn hiến pháp nền tảng](corpus_and_authority.md#lựa-chọn-hiến-pháp-nền-tảng) đòi sàn bình đẳng chính trị; hoặc
-    - đối xử ủy quyền hiến pháp như xóa tham gia bên bị ảnh hưởng, đại diện, [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), hoặc nghĩa vụ [Thủ tục đúng đắn](../../../definitions/accountability_and_redress.md#due-process-constitutional) bên trong hệ thống đã được ủy quyền hoặc lĩnh vực quyết định có giới hạn ([Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị)).
+    - đối xử ủy quyền hiến pháp như xóa tham gia bên bị ảnh hưởng, đại diện, [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), hoặc nghĩa vụ [Thủ tục đúng đắn](../../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) bên trong hệ thống đã được ủy quyền hoặc lĩnh vực quyết định có giới hạn ([Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị)).
 
 ---
 
@@ -72,7 +72,7 @@
 - Hạ nguồn: Nguyên tắc: [Chương Một §5 Tự do](../core_01_a_values_principles.md#7-freedom-bounded-agency); [6. Giải quyết xung đột quy trình](../core_05__definitions_home.md#integrative-band).
 - Sàn chủ sở hữu: [Chương Mười Hai Chương Một §4.1](../../../core_14.000_governance.md#41-entitlement-and-eligibility) (*Sàn bình đẳng chính trị cho lựa chọn hiến pháp nền tảng*; *Sàn tiếng nói chính trị bền*); [Điều X-C: Tham gia quản trị và quyền phiếu](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement).
 - Thành phần cụm: [*Tầng Hợp đồng Hiến pháp và Lựa chọn hiến pháp nền tảng*](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp)
-- Đọc cùng: [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp), [Giới hạn đại diện và trọng số bên bị ảnh hưởng (Lựa chọn ràng buộc của bên bị ảnh hưởng)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Công bằng thủ tục](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional).
+- Đọc cùng: [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp), [Giới hạn đại diện và trọng số bên bị ảnh hưởng (Lựa chọn ràng buộc của bên bị ảnh hưởng)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice), [Lựa chọn ràng buộc của bên bị ảnh hưởng](../../../core_05.055_band_participation.md#binding-stakeholder-choice-cluster), [Công bằng thủ tục](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional).
 - Tầng: **Tầng Hợp đồng Hiến pháp (CCL)**. Khác **Tham gia hệ thống của bên bị ảnh hưởng (SSP)** bên trong hệ thống đã được ủy quyền.
 
 </details>
@@ -92,7 +92,7 @@
     - Con trỏ tầng quyền: [Điều X-C](../../../core_06.005_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement) (*Tham gia quản trị và quyền phiếu*).
     - Áp dụng dưới [Không loại trừ hữu tri](../../../core_05.055_band_participation.md#sentience-non-exclusion).
   - **Ngoài phạm vi:**
-    - quyết định bên bị ảnh hưởng thường có trọng số theo tác động một khi một lĩnh vực đã có cấu trúc và quy trình quản trị đã được ủy quyền — các hữu tri bị ảnh hưởng có tiếng nói chia tỷ lệ theo mức họ bị ảnh hưởng qua nhận diện [Bên bị ảnh hưởng](../../../definitions/collective_choice_and_association.md#stakeholder) và [Trọng số bên bị ảnh hưởng](../../../definitions/collective_choice_and_association.md#stakeholder-weight) (kể cả ràng buộc **Điều XII** (*Tham gia hệ thống của bên bị ảnh hưởng, đại diện, và thủ tục đúng đắn*)), không qua quy tắc đếm nền tảng trọng số bằng nhau; và
+    - quyết định bên bị ảnh hưởng thường có trọng số theo tác động một khi một lĩnh vực đã có cấu trúc và quy trình quản trị đã được ủy quyền — các hữu tri bị ảnh hưởng có tiếng nói chia tỷ lệ theo mức họ bị ảnh hưởng qua nhận diện [Bên bị ảnh hưởng](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) và [Trọng số bên bị ảnh hưởng](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight) (kể cả ràng buộc **Điều XII** (*Tham gia hệ thống của bên bị ảnh hưởng, đại diện, và thủ tục đúng đắn*)), không qua quy tắc đếm nền tảng trọng số bằng nhau; và
     - lựa chọn vận hành hoặc chính sách thường không ủy quyền hay tái cấu trúc bền quyền đó.
 <a id="foundational-constitutional-choice-a"></a>
 <a id="foundational-collective-choice-constitutional-a"></a>
@@ -105,7 +105,7 @@
     - Câu hỏi nền tảng không được định tuyến lại như lựa chọn có trọng số tác động cao dưới [Giới hạn đại diện và trọng số bên bị ảnh hưởng (Lựa chọn ràng buộc của bên bị ảnh hưởng)](../../../core_05.055_band_participation.md#stakeholder-representation-and-weight-limits-binding-stakeholder-choice).
     - Áp dụng [Không loại trừ hữu tri](../../../core_05.055_band_participation.md#sentience-non-exclusion).
     - Đừng cho thêm hay bớt tiếng nói thành lập dựa trên lớp thể nền (loại sinh học, tổng hợp, hoặc số), tuổi lịch, hoặc dòng dõi (tổ tiên, loài, hoặc dẫn xuất).
-    - Áp dụng [Công bằng thủ tục](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) cho mọi truất quyền được viện chống tham gia.
+    - Áp dụng [Công bằng thủ tục](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) cho mọi truất quyền được viện chống tham gia.
 <a id="foundational-constitutional-choice-c"></a>
 <a id="foundational-collective-choice-constitutional-c"></a>
 - **Điều phải đứng**
@@ -130,7 +130,7 @@
 - Khung hiến pháp: trụ **Tích hợp**; mục tiêu **Hưng thịnh** (sơ cấp); chia tỷ lệ theo [lợi hại vật chất](../core_00_preamble.md#material-stake) qua [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination).
 - Ghi chú cắt trụ: **Giám sát**, **Trách nhiệm giải trình**, và **Tham gia** — chồng thẩm quyền trải mọi trụ Tứ diện.
 - Cơ sở Chương Một: Chương Một §8.1, §4, Chương Một §6.2, §12.2, §10 (xem bản đồ [La bàn Chương Năm](../core_05__definitions_home.md#la-bàn-và-bản-đồ-định-nghĩa-chương-năm)).
-- Đọc cùng: Áp dụng [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), và cơ học Chương Mười Ba / Chương Mười Lăm nơi bị liên lụy vật chất.
+- Đọc cùng: Áp dụng [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Xác định tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-determination), và cơ học Chương Mười Ba / Chương Mười Lăm nơi bị liên lụy vật chất.
 
 </details>
 
@@ -153,7 +153,7 @@ Nơi phạm vi thừa nhận được thỏa, cụm này là chỗ những câu 
 - **văn bản nào đếm là Hiến pháp chính thức** — kho văn bản đã tiếp nhận, đã phiên bản, không phải bản nháp, ghi chú, hoặc bản sao không chính thức;
 - **thẩm quyền xếp hạng thế nào bên trong kho đó** — chương và tầng nào kiểm khi chủ đề chồng, kể cả không-dời chủ sở hữu và hiệu ứng tối cao dưới [Chồng thẩm quyền và thứ bậc nội bộ](corpus_and_authority.md#authority-stack);
 - **nguồn nào thắng sau một tiếp nhận hợp lệ** — nghĩa vụ ràng buộc thắng trong phạm vi thực sự đã được tiếp nhận; và
-- **liệu nghĩa vụ được tuyên có kiểm và cưỡng chế được trong thực tế** — qua [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), không chỉ tuyên trên giấy.
+- **liệu nghĩa vụ được tuyên có kiểm và cưỡng chế được trong thực tế** — qua [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), không chỉ tuyên trên giấy.
 
 Khi bất kỳ câu hỏi nào đó đang chơi, đọc các thành viên cụm cùng nhau hơn là đối xử một cái như đủ một mình.
 
@@ -162,7 +162,7 @@ Khi bất kỳ câu hỏi nào đó đang chơi, đọc các thành viên cụm 
 - [Kho văn bản](corpus_and_authority.md#kho-văn-bản); và
 - [Chồng thẩm quyền và thứ bậc nội bộ](corpus_and_authority.md#authority-stack).
 
-[Ràng buộc hiến pháp](corpus_and_authority.md#ràng-buộc-hiến-pháp) sống trong mục này như một định nghĩa hỗ trợ đọc cùng cụm; nó không phải thành viên viện chung thêm trừ khi được đòi độc lập. Sổ đăng ký chủ sở hữu dương về chương nào sở hữu lĩnh vực nội dung nào sống ở [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](../core_00_preamble.md#4-nguyên-tắc-định-nghĩa-và-quyền) (các mục 4–7). Không-dời chủ sở hữu và hiệu ứng tối cao được nêu dưới [Chồng thẩm quyền và thứ bậc nội bộ](corpus_and_authority.md#authority-stack). Khả năng cưỡng chế thực tiễn của tuyên ràng buộc định tuyến dưới [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability). Chống thay tầng quản trị (Hợp đồng Hiến pháp đối Tham gia hệ thống của bên bị ảnh hưởng) sống dưới [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị) và [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp).
+[Ràng buộc hiến pháp](corpus_and_authority.md#ràng-buộc-hiến-pháp) sống trong mục này như một định nghĩa hỗ trợ đọc cùng cụm; nó không phải thành viên viện chung thêm trừ khi được đòi độc lập. Sổ đăng ký chủ sở hữu dương về chương nào sở hữu lĩnh vực nội dung nào sống ở [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](../core_00_preamble.md#4-nguyên-tắc-định-nghĩa-và-quyền) (các mục 4–7). Không-dời chủ sở hữu và hiệu ứng tối cao được nêu dưới [Chồng thẩm quyền và thứ bậc nội bộ](corpus_and_authority.md#authority-stack). Khả năng cưỡng chế thực tiễn của tuyên ràng buộc định tuyến dưới [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability). Chống thay tầng quản trị (Hợp đồng Hiến pháp đối Tham gia hệ thống của bên bị ảnh hưởng) sống dưới [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị) và [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp).
 
 **Chống đi vòng.** Một vấn đề trong phạm vi thừa nhận không được phân đoạn thành các câu hỏi riêng:
 
@@ -196,7 +196,7 @@ Xem **Viện chung và thỏa**.
 - Hạ nguồn: Nguyên tắc: [2. Diễn giải hiến pháp](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation); [15. Áp dụng tích hợp](../core_01_c_stewardship_capacity_principles.md#20-integrated-application) (Chồng thẩm quyền đối Thứ bậc nội bộ đọc-cùng Chương Một).
 - Hạ nguồn: [Chương Một — §8 Diễn giải hiến pháp](../core_01_b_interaction_interpretation.md#15-constitutional-interpretation) (đọc tích hợp và thứ bậc phương sách cuối); [Chương Một §8.4 Giải xung đột nghĩa hiến pháp](../core_01_b_interaction_interpretation.md#154-constitutional-meaning-conflict-resolution) (*một thủ tục xung đột đơn, kể cả tầng hợp nhất*); [Chương Mười Bốn — Thứ bậc nội bộ cho bên tiếp nhận](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters); [Chương Mười Sáu](../../../core_18.000_incorporation.md#chapter-eighteen-incorporation-bridge) (*cầu hợp nhất — lưu giữ, ấn bản, tiếp nhận; không phải nhà chồng thứ hai hay thứ tự xung đột*).
 - Hạ nguồn: [Chương Sáu — Phạm vi tầng](../../../core_06.000_rights_part_a.md#12-layer-scope); [Chương Mười Ba §4 Phạm vi tầng](../../../core_15.000_non_regression.md#4-layer-scope) và [Chương Mười Lăm §12 Phạm vi tầng](../../../core_17.000_amendment_ratification.md#12-layer-scope) (*không-dời chủ sở hữu áp dụng địa phương*); tuyên bố chủ sở hữu mở chương xuyên văn kiện `core_*` đánh số.
-- Đọc cùng: [Kho văn bản](corpus_and_authority.md#kho-văn-bản); [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](../core_00_preamble.md#4-nguyên-tắc-định-nghĩa-và-quyền) (*bản đồ dương lĩnh vực→chủ sở hữu*, các mục 4–7); [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) (*khả năng cưỡng chế thực tiễn của tuyên ràng buộc*); [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị) và [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp) (*chống thay tầng quản trị*); [Ràng buộc hiến pháp](corpus_and_authority.md#ràng-buộc-hiến-pháp); **CJS-0.1** (*bộ định tuyến chủ đề triển khai*).
+- Đọc cùng: [Kho văn bản](corpus_and_authority.md#kho-văn-bản); [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](../core_00_preamble.md#4-nguyên-tắc-định-nghĩa-và-quyền) (*bản đồ dương lĩnh vực→chủ sở hữu*, các mục 4–7); [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (*khả năng cưỡng chế thực tiễn của tuyên ràng buộc*); [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị) và [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp) (*chống thay tầng quản trị*); [Ràng buộc hiến pháp](corpus_and_authority.md#ràng-buộc-hiến-pháp); **CJS-0.1** (*bộ định tuyến chủ đề triển khai*).
 
 </details>
 
@@ -243,7 +243,7 @@ Xem **Viện chung và thỏa**.
     <a id="supremacy-and-enforceability-c"></a>
     - **Tối cao:** Nghĩa vụ kho văn bản ràng buộc thắng trong phạm vi nguồn, tiếp nhận, và tầng quản trị hợp lệ của chúng. Hiệu ứng tối cao đó là kết quả của áp dụng mục này cùng [Kho văn bản](corpus_and_authority.md#kho-văn-bản) vận hành và văn kiện tiếp nhận hoặc hợp nhất áp dụng — kể cả tối cao [Chương Mười Bốn](../../../core_16.000_expansion_supremacy.md#3-supremacy-relative-to-other-binding-norms) đối với chuẩn khác và không-dời luật bên ngoài áp dụng của [Chương Mười Bốn §5](../../../core_16.000_expansion_supremacy.md#5-relation-to-applicable-external-law). Triển khai, văn bản hỗ trợ, trật tự tư nhân, khung khẩn cấp, hoặc thực hành vận hành không được thu hẹp những nghĩa vụ ràng buộc đó trong phạm vi hợp lệ của chúng.
 
-    Khả năng cưỡng chế thực tiễn của tuyên ràng buộc — tuân thủ quan sát được, tranh biện được hơn là hứa trên giấy — được đánh giá dưới [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability). Chống thay tầng quản trị (Hợp đồng Hiến pháp đối Tham gia hệ thống của bên bị ảnh hưởng) sống dưới [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị) và [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp).
+    Khả năng cưỡng chế thực tiễn của tuyên ràng buộc — tuân thủ quan sát được, tranh biện được hơn là hứa trên giấy — được đánh giá dưới [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability). Chống thay tầng quản trị (Hợp đồng Hiến pháp đối Tham gia hệ thống của bên bị ảnh hưởng) sống dưới [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị) và [Tầng Hợp đồng Hiến pháp](corpus_and_authority.md#tầng-hợp-đồng-hiến-pháp).
 
     Với bên tiếp nhận, [Thứ bậc nội bộ cho bên tiếp nhận](../../../core_16.000_expansion_supremacy.md#31-internal-hierarchy-for-adopters) ở **Chương Mười Bốn** áp dụng cùng quy tắc cặp này tại đường giữa Hiến pháp ràng buộc và văn bản triển khai đã tiếp nhận:
     - Hiến pháp này và các định nghĩa tích hợp của nó kiểm cách văn bản được đọc và điều gì đếm là tuân thủ; và
@@ -262,7 +262,7 @@ Xem **Viện chung và thỏa**.
     - Nơi tranh chấp là nghĩa thuật ngữ, định nghĩa chuẩn Chương Năm quản trị ở mọi tầng.
     - Với chủ đề triển khai định tuyến xuyên CS, CI, CF, và CJS, áp dụng **CJS-0.1** (Topic router) sau nhận diện chủ sở hữu.
     - Xác nhận nghĩa vụ ràng buộc thắng trong phạm vi tiếp nhận và tầng quản trị hợp lệ, và rằng khung triển khai, hỗ trợ, tư nhân, hoặc khẩn cấp không thu hẹp chúng.
-    - Với khả năng cưỡng chế thực tiễn của những tuyên đó, áp dụng [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability); với định tuyến Hợp đồng đối Bên bị ảnh hưởng, áp dụng [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị).
+    - Với khả năng cưỡng chế thực tiễn của những tuyên đó, áp dụng [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability); với định tuyến Hợp đồng đối Bên bị ảnh hưởng, áp dụng [Lời nói đầu §3.3](../core_00_preamble.md#33-các-tầng-quản-trị).
     - Từ chối diễn giải:
       - đảo thứ tự nguồn;
       - làm mờ trạng thái nguồn;
@@ -311,7 +311,7 @@ Xem **Viện chung và thỏa**.
 
     1. **Ràng buộc nguyên tắc không thương lượng** — [An toàn (Ràng buộc)](../../../core_05.040_band_continuity.md#safety-constraint) và [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp) như biên không thương lượng của Chương Một.
     2. **Ràng buộc Sàn Quyền** — tối thiểu Chương Sáu và quy tắc không-thu-hẹp ngăn khung triển khai, quy trình, quản trị, khẩn cấp, chuyển tiếp, hoặc trật tự tư nhân thu hẹp quyền được bảo vệ.
-    3. **Ràng buộc hạn chế và giới hạn** — [Sự cần thiết](../../../definitions/harm_and_proportionality.md#necessity), [Tính tương xứng](../../../definitions/harm_and_proportionality.md#proportionality), chọn hiệu quả hạn chế ít nhất, có hạn thời gian, khả năng rà soát, và kỷ luật giảm gánh quản trị hạn chế tác động quyền.
+    3. **Ràng buộc hạn chế và giới hạn** — [Sự cần thiết](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Tính tương xứng](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), chọn hiệu quả hạn chế ít nhất, có hạn thời gian, khả năng rà soát, và kỷ luật giảm gánh quản trị hạn chế tác động quyền.
     4. **Ràng buộc nhận thức và công bố** — [Sự thật (Ràng buộc hiến pháp)](truth_and_publication.md#sự-thật-ràng-buộc-hiến-pháp), [Tính toàn vẹn nhận thức](truth_and_publication.md#tính-toàn-vẹn-nhận-thức), giới hạn công bố, giới hạn xuất bản, giới hạn dữ liệu được bảo vệ và trạng thái nội, và cân bằng công bố nhạy an ninh.
     5. **Ràng buộc đánh giá** — [Ràng buộc đầy đủ đánh giá](transparency_and_audit.md#ràng-buộc-đầy-đủ-đánh-giá), [Ràng buộc toàn vẹn tính trọng yếu](materiality_and_scrutiny.md#có-trọngity-integrity-constraint), nhất quán thời gian, vô hiệu lệch chỉ số thay thế, và yêu cầu gánh, truy vết, và xác minh Chương Bốn.
     6. **Ràng buộc vận hành và triển khai** — giới hạn năng lực, tính khả thi, an ninh, bảo mật, thời điểm, kỹ thuật, hoặc tài nguyên được ghi nhận chỉ trong phạm vi tiếp nhận và tầng nguồn hợp lệ của chúng, và chỉ nơi chúng không thu hẹp loại cao hơn.
@@ -324,7 +324,7 @@ Xem **Viện chung và thỏa**.
       - lưu giữ; và
       - kỷ luật trạng thái nguồn.
     - Nghĩa vụ đã phân loại vẫn được sở hữu bởi nhà chủ sở hữu chuẩn của chúng dưới [Lời nói đầu — sổ đăng ký chủ sở hữu hiến pháp](../core_00_preamble.md#4-nguyên-tắc-định-nghĩa-và-quyền).
-    - Khả năng cưỡng chế thực tiễn của tuyên ràng buộc định tuyến dưới [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability).
+    - Khả năng cưỡng chế thực tiễn của tuyên ràng buộc định tuyến dưới [Khả năng kiểm toán](transparency_and_audit.md#khả-năng-kiểm-toán) và [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
   - **Ngoài phạm vi:** Hướng dẫn tùy chọn, chuẩn khát vọng, hoặc ưa chính sách không quyết hiệu lực của một tuyên hiến pháp, hành động hệ thống, hoặc hành vi quản trị.
 <a id="constitutional-constraint-a"></a>
 - **Cách đo và đánh giá**

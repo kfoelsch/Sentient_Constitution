@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">ردیابی</span></strong></summary>
 
 - منابع پایین‌دست: [12. فرایند حل تعارض قانون اساسی](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [§17 حکمرانی تحت انضباط سرپرستی](../../../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) — وقتی تلافی یا ممانعت از دسترسی مسیرهای اعتراض و پاسخگویی را منحرف می‌کند.
-- جزء گروه: [گزارش‌دهی حمایت‌شده و منع تلافی](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- جزء گروه: [گزارش‌دهی حمایت‌شده و منع تلافی](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - همراه با بخوانید:
-  - [گزارش‌دهی حمایت‌شده (افشاگری)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [قابلیت اعتراض](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [پاسخگویی](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [حفظ شواهد](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [انصاف رویه‌ای](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [جبران و اصلاح](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [تسخیر سیستم](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture).
+  - [گزارش‌دهی حمایت‌شده (افشاگری)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+  - [قابلیت اعتراض](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [پاسخگویی](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [حفظ شواهد](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [انصاف رویه‌ای](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [جبران و اصلاح](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [تسخیر سیستم](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
@@ -28,13 +28,13 @@
 
 - **چیست**
   - **در محدوده:**
-    - **شامل:** هر تلافی، تهدید، مجازات، طرد، آسیب به اعتبار، رد دسترسی، دستکاری سوابق یا مانع فرایندی که به گزارش حمایت‌شده، حفظ شواهد، حسابرسی، اعتراض، بررسی یا دسترسی به جبران ارتباط مادی دارد. [حفظ شواهد](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
+    - **شامل:** هر تلافی، تهدید، مجازات، طرد، آسیب به اعتبار، رد دسترسی، دستکاری سوابق یا مانع فرایندی که به گزارش حمایت‌شده، حفظ شواهد، حسابرسی، اعتراض، بررسی یا دسترسی به جبران ارتباط مادی دارد. [حفظ شواهد](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
     - **قاعده:** از اقدام زیان‌بار یا مانع مرتبط به گزارش حمایت‌شده یا شرکت در بررسی جلوگیری کنید.
     - **دفاع نیست:** عنوان ضدتلافی حمایت مؤثر را ثابت نمی‌کند.
   - **خارج از محدوده:** مدیریت عادی عملکرد، زمان‌بندی یا تخصیص منابع بدون ارتباط مادی با گزارش حمایت‌شده یا شرکت در بررسی.
 <a id="protected-reporting-retaliation-and-access-interference-a"></a>
 - **سنجش و ارزیابی**
-  - **سنجه اصلی:** [خانواده سنجش پاسخگویی](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — آیا ساختار پاداش، قدرت بازار و پاسخگویی تکالیف را واقعی نگه می‌دارند؟
+  - **سنجه اصلی:** [خانواده سنجش پاسخگویی](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — آیا ساختار پاداش، قدرت بازار و پاسخگویی تکالیف را واقعی نگه می‌دارند؟
 
     **ارزیابی اصلی:** تلافی غیرمستقیم و دیرهنگام را در نظر بگیرید. نمونه‌ها
 
@@ -45,7 +45,7 @@
     - فشار از راه وابستگی
     - سوءاستفاده از محرمانگی
     - تأخیر فرایند برای فرسودن گزارشگر یا مدعی
-  - **سنجه ثانویه:** [گزارش‌دهی حمایت‌شده (افشاگری)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [قابلیت اعتراض](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [انصاف رویه‌ای](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), [تسخیر سیستم](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture) — سنجه‌های همراه که حتی با وجود سیاست روی کاغذ می‌توانند انضباط ضدتلافی را ناکام کنند.
+  - **سنجه ثانویه:** [گزارش‌دهی حمایت‌شده (افشاگری)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [قابلیت اعتراض](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [انصاف رویه‌ای](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), [تسخیر سیستم](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) — سنجه‌های همراه که حتی با وجود سیاست روی کاغذ می‌توانند انضباط ضدتلافی را ناکام کنند.
 
     **ارزیابی ثانویه:** وقتی مانع دسترسی واقعاً گزارش، بررسی یا جبران را متوقف می‌کند، آن را نزدیک به تلافی بدانید.
 <a id="protected-reporting-retaliation-and-access-interference-c"></a>

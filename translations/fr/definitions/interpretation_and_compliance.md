@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -30,7 +30,7 @@
     La conduite évasive qui resserre le sens plein, l’évaluation ou les exigences du monde réel d’une définition compte comme non-conformité sous le [Chapitre trois](../core_03_definition_integrity.md#chapitre-trois--intégrité-de-la-définition-évasion-et-non-conformité). La même discipline s’applique aux obligations constitutionnelles hors d’une seule définition feuille là où les Chapitres deux à quatre gouvernent l’interprétation, la preuve et la traçabilité.
   - **Hors portée :**
     - le **désalignement constitutionnel** à la couche d’administration responsable et d’incitations (Chapitre un §11) ;
-    - [Risque résiduel / désalignement](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) comme état de risque borné après mitigation ;
+    - [Risque résiduel / désalignement](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) comme état de risque borné après mitigation ;
     - le statut de certification d’alignement du système sous le Chapitre sept ; et
     - les étiquettes de case de l’axe d’infraction du Chapitre huit (celles-ci classent des constatations vérifiées et ne redéfinissent pas si une définition est tenue).
 <a id="non-compliance-a"></a>

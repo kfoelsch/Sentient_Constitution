@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.060_public_safety_office.md",
-  "source_file_sha256": "ed110491cf8c5f8654ca6de9d91119dbd23359701e39cb66343cebe12872233a",
+  "source_file": "z_subcore_offices/subcore_07.060_public_safety_office.md",
+  "source_file_sha256": "48d63498c56f3276aeefdb64236415be24671d484658f27ed42637ab58df55ef",
   "comparison_source": {
     "note": "Renewed sign-off at 09be1cad56 covers the source as of move 2673. Later changes expand citation labels only; no operative wording changed."
   },
@@ -31,7 +31,7 @@
     "2.2": {
       "source_title": "2.2 Why It Stands Apart",
       "source_anchor": "22-why-it-stands-apart",
-      "source_section_sha256": "fb84135bcea05f9d0b075d9ca932ad2c93f9ca524a1dc987afc4a788541c90fa",
+      "source_section_sha256": "a55c907c930b3ccd2f8f03e32de2c534cbcf5f92e477f6705ba350e25314b982",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "2.3": {
       "source_title": "2.3 Constitutional Grounding",
       "source_anchor": "23-constitutional-grounding",
-      "source_section_sha256": "5a2bc51b89f921251b1a28fe36b7ffc3d64b1836ac6d143d5ee07d6c3396011c",
+      "source_section_sha256": "f718fa0c9aaabe6cec9c7c4541a98cc4b310223a8ba1091709e2b57f54268216",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "3": {
       "source_title": "3. Independence and Placement",
       "source_anchor": "3-independence-and-placement",
-      "source_section_sha256": "642c52e54594afc93108deef6e2493998bef1be5e510beb241f71b587d1fcea8",
+      "source_section_sha256": "1f649595592b18184d338326d3cb17f6afa008417ec1dc25e1b540722434d308",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -340,7 +340,7 @@
     "10": {
       "source_title": "10. Records, Audit, and Challenge",
       "source_anchor": "10-records-audit-and-challenge",
-      "source_section_sha256": "311d1a9df6f5d92be1acbc68e8beae13f386fdc3972ce5ca779f876ca3ff3e85",
+      "source_section_sha256": "0d054539a4852bbb3bf8b1e2a3cfa61a802e8933de33beadce6353242b8e0b00",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -443,7 +443,7 @@
     "2": {
       "source_title": "2. Why the Public Safety Office Exists",
       "source_anchor": "2-why-the-public-safety-office-exists",
-      "source_section_sha256": "17d837b974be43eeab1148a57bc543fe58ed2a4a1f70035e70099f79ac47fc65",
+      "source_section_sha256": "7ad624bcd30d1f1ee30a7451f6ee97e295245c466fdaa2363d8c36a3ff98349b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -546,7 +546,7 @@
     "2.1": {
       "source_title": "2.1 What Goes Wrong without It",
       "source_anchor": "21-what-goes-wrong-without-it",
-      "source_section_sha256": "214e1b661c459954dcc5ab57e742872ee24b6b0f3896c1d2a749ec63cd96ebe5",
+      "source_section_sha256": "4615458ce2cf6b2d3a6023b9259824d58effb9700c201f8caeee0006b55a5079",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -649,7 +649,7 @@
     "7": {
       "source_title": "7. Safety Statistics",
       "source_anchor": "7-safety-statistics",
-      "source_section_sha256": "5b5d4582d4471918f0dbae1211ec329bdf062483f2ba0edc5c51081dd7cbefc1",
+      "source_section_sha256": "aae4763cedf7caf4ebe023cd3ae83921c2a4dde08c60b1330dfda09763c94f65",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -958,7 +958,7 @@
     "9": {
       "source_title": "9. Working with the Other Offices",
       "source_anchor": "9-working-with-the-other-offices",
-      "source_section_sha256": "809926ef32c6acc4fbd8a2b357447dbc995e4eb666bb2a3163becb2f1c606034",
+      "source_section_sha256": "ca3c55525aa1ccbab46ca9aa382ac02df17847542989ade6c8920424fe8ca11a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1061,7 +1061,7 @@
     "9.1": {
       "source_title": "9.1 Risk, Information, and Remedy Offices",
       "source_anchor": "91-risk-information-and-remedy-offices",
-      "source_section_sha256": "938e6983ffebd82e6588c6df6f0c6267553b63c6546eda2953919e894ad5cc7f",
+      "source_section_sha256": "0af0bac9e0a48c83ae2db230a1c1d14b1ee3a0169dc61cf8b25a8ca2a3640204",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1267,7 +1267,7 @@
     "subcore": {
       "source_title": "SUBCORE 7-F: PUBLIC SAFETY OFFICE",
       "source_anchor": "subcore-7-f-public-safety-office",
-      "source_section_sha256": "546a64eab631d3bd9ce5288e82e6cf96f1bb7459a5c3bf0d44361c09bc3adc89",
+      "source_section_sha256": "9c4f95e1054d1931d75ababc9cb1e71a24701d1c2079d055185a1aa29383036c",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1370,7 +1370,7 @@
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "f487d001624921967140de9df94a997c63cb084797551e0c5483cf4c3f93fc36",
+      "source_section_sha256": "6f145501147f73d18be04bceda780fea4102d52c565c82a79f3ac71de6f64b40",
       "status": "drafted_partial_unreviewed",
       "locales": {
         "ar": {
@@ -1679,7 +1679,7 @@
     "4.5": {
       "source_title": "4.5 Where Its Data Comes From",
       "source_anchor": "45-where-its-data-comes-from",
-      "source_section_sha256": "f11897f8a6c9481022b90d19117aaad34a4e55575257f01c34de841f787b0ce4",
+      "source_section_sha256": "6803fcb03f2543b16104968e2de7b55e676d2612a82512956a440bbbf0ebd960",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1885,7 +1885,7 @@
     "11.6": {
       "source_title": "11.6 Research Requests",
       "source_anchor": "116-research-requests",
-      "source_section_sha256": "b71216fba15e9d048056026cfc4ad53ddfaccd09d65042c68b5b1dcedc0427ce",
+      "source_section_sha256": "1fca39743a1a395204f3e0eb2a58c0cd6a582dccb3875f000cc865a93177ddeb",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1988,7 +1988,7 @@
     "4": {
       "source_title": "4. Collecting Safety Data",
       "source_anchor": "4-collecting-safety-data",
-      "source_section_sha256": "77103b0286da1140a87c98761c2cf4a949c9c3f8fa3c1906cee63c974f5c7d8f",
+      "source_section_sha256": "38ea078f8a26182d2e14a243fb2bc3f37a513607f8e51bfff3e9260ee70a2ddf",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2297,7 +2297,7 @@
     "11": {
       "source_title": "11. Statistical Process Control",
       "source_anchor": "11-statistical-process-control",
-      "source_section_sha256": "a6de6c1389c0f54a72103049c17923468076901b8841368f6fd4a03c84c8151f",
+      "source_section_sha256": "5a4dce7f990b4ca391a4b338c1d6abb94304c0462d34752aa4ccfe7c7ae9de90",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2400,7 +2400,7 @@
     "11.2": {
       "source_title": "11.2 Capacity",
       "source_anchor": "112-capacity",
-      "source_section_sha256": "867420731fe417f968799e8769ed3949336fb0cd243ae1797293663a6ab27a80",
+      "source_section_sha256": "4eed2b99b3f6496bde5a125266f718feea0f353de9622e6c5857dd0790b1ae63",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2606,7 +2606,7 @@
     "4.6.3": {
       "source_title": "4.6.3 What a High-Risk Group Never Excuses",
       "source_anchor": "463-what-a-high-risk-group-never-excuses",
-      "source_section_sha256": "2bdef2a3e6c06e1e34e1dc95e7aadb78c7868ee5bbeadad62f03a0febe680a3a",
+      "source_section_sha256": "4fe02552ce37c83bff3518e45ee5461aff9af15b52728fb2dff074fe52ce0994",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2812,7 +2812,7 @@
     "6.2": {
       "source_title": "6.2 How Reports Are Protected",
       "source_anchor": "62-how-reports-are-protected",
-      "source_section_sha256": "a034ed786256e04dcad2575734312e91ce3b294773442524b4cef68209df2a22",
+      "source_section_sha256": "91d6eb17127bf8d5fec7af05cf84a6454ecb879e5ab9003ba5d0c1e0a0694290",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

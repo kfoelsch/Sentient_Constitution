@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.070_public_audit_office.md",
-  "source_file_sha256": "b6f329a51c9fe0c2439d35c2df9b8bd4c0960b988fc462601bb6cb98c90af45c",
+  "source_file": "z_subcore_offices/subcore_07.070_public_audit_office.md",
+  "source_file_sha256": "d218659d08daece392da66d2d00ad848d176572ef0a97c470074f2b22bfb3e10",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 71fa27423df61fec47a226385546a55e4c791b4f (move 1574) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -31,7 +31,7 @@
     "5": {
       "source_title": "5. Audit of Last Resort",
       "source_anchor": "5-audit-of-last-resort",
-      "source_section_sha256": "0d2ee2d6df1b95345f266a1452017b8a3de1d4c4d0543c2e295df5a70d8d5bcb",
+      "source_section_sha256": "e2425f82400733b2912dd8b564a6854588374b9d550975d940270db3c6c32f86",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "6": {
       "source_title": "6. Figures It Cannot Verify",
       "source_anchor": "6-figures-it-cannot-verify",
-      "source_section_sha256": "5d130acd397e2b7986251fd636bb897d22fcdd5df28dc85d4dccae93c8303a79",
+      "source_section_sha256": "533db62276fcdfebbed8ddb1da60e56256dc7ee0acb545c00949e68bd60f89c0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "7": {
       "source_title": "7. Publication and Referral",
       "source_anchor": "7-publication-and-referral",
-      "source_section_sha256": "576db6d0603201573272f470b274d8ad4741562f5f947edcd6572d897bc31612",
+      "source_section_sha256": "8c1164660cd9d0bd70323902579b0355869b5f5d17f2720541beb7ea8debe3df",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

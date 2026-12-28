@@ -30,12 +30,12 @@
 **第五章替代性定义**（满足 O/M/A/C — 在具有实质相关性时，追踪第二至第四章的内容）：
 
 - [福祉](../../core_05.040_band_continuity.md#wellbeing)（繁荣目标）
-- [监督](../../definitions/apex_oversight_leg.md#oversight)、[问责](definitions/apex_accountability_leg.md#accountability)、[可争议性](../../definitions/accountability_and_redress.md#contestability)、[治理](../../core_05.035_band_accountability.md#governance)、[按分类尺度调整的治理](definitions/materiality_and_scrutiny.md#按分类分级的治理)
+- [监督](../../z_subcore_definitions/apex_oversight_leg.md#oversight)、[问责](definitions/apex_accountability_leg.md#accountability)、[可争议性](../../z_subcore_definitions/accountability_and_redress.md#contestability)、[治理](../../core_05.035_band_accountability.md#governance)、[按分类尺度调整的治理](definitions/materiality_and_scrutiny.md#按分类分级的治理)
 - [重大](definitions/materiality_and_scrutiny.md#实质)、[重大影响](definitions/materiality_and_scrutiny.md#实质影响)、[重大风险](definitions/materiality_and_scrutiny.md#实质风险)、[重要性](definitions/materiality_and_scrutiny.md#实质性)（小组件将其标为**重要性**）、[系统性重要性](../../core_05.040_band_continuity.md#systemic-materiality) — 簇：[重要性、影响、风险与代理指标完整性](definitions/materiality_and_scrutiny.md#实质性影响风险与代理指标完整性)
 
 **第五章§3的主要依赖簇**（联合援引组 — 在具有实质相关性时与第二至第四章一并阅读）：
 
-- [利益相关者身份与权重](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)（利益相关者系统参与层）
+- [利益相关者身份与权重](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight)（利益相关者系统参与层）
 - [宪法契约层](definitions/corpus_and_authority.md#宪法契约层)以及[治理架构、监督、依赖、去中心化、集中化、市场结构与退出路径完整性](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
 - [语料库与权限层级](definitions/corpus_and_authority.md#defi1-文本库与权威栈)
 - [问责、可争议性与集体问责失灵](definitions/apex_accountability_leg.md#accountability)
@@ -169,8 +169,8 @@ flowchart TB
 
 *范围。* [§13.1 核心权衡原则](#131-核心权衡原则) — 权衡序列中必要性、减少伤害和伤害的定义。
 
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [减少伤害（权衡选择）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [减少伤害（权衡选择）](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 
 </details>
@@ -230,10 +230,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [可行性](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
-- [自由（受界定的能动性）](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../definitions/agency_consent_expression.md#freedom-bounded-agency-c)
-- [有意义的能动性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [可行性](../../z_subcore_definitions/harm_and_proportionality.md#feasibility) · [O](../../z_subcore_definitions/harm_and_proportionality.md#feasibility) · [M](../../z_subcore_definitions/harm_and_proportionality.md#feasibility-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#feasibility-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#feasibility-c)
+- [自由（受界定的能动性）](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency-c)
+- [有意义的能动性](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [O](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [M](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -256,7 +256,7 @@ flowchart TB
 - 在权利受到实质影响时仅以节省成本为由；
 - 限制已经存在这一事实。
 
-**范围。** 本小节适用于任何宪法限制 — 不仅适用于[§13.1.5 权利冲突程序](#1315-rights-collision-decision-test)下的宪法冲突情形。如果某项限制实质性地加重了[自由（受界定的能动性）](../../definitions/agency_consent_expression.md#freedom-bounded-agency)、[有意义的能动性](../../definitions/agency_consent_expression.md#meaningful-agency)或[同意](../../definitions/agency_consent_expression.md#consent)的负担，则对必要性的证明也必须相应严格。
+**范围。** 本小节适用于任何宪法限制 — 不仅适用于[§13.1.5 权利冲突程序](#1315-rights-collision-decision-test)下的宪法冲突情形。如果某项限制实质性地加重了[自由（受界定的能动性）](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency)、[有意义的能动性](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)或[同意](../../z_subcore_definitions/agency_consent_expression.md#consent)的负担，则对必要性的证明也必须相应严格。
 <a id="1312-harm-minimization"></a>
 ##### 13.1.2 将伤害降至最低
 <details>
@@ -269,7 +269,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [伤害最小化（权衡选择）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [伤害最小化（权衡选择）](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [生态完整性](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [生态恢复能力](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
@@ -322,7 +322,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [比例原则](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 - [风险](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [不可逆伤害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [生存风险](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
@@ -339,7 +339,7 @@ flowchart TB
 
 *简言之：比例性用于核验限制的规模是否符合其所应对损害的规模。即使某选项必要且能最大限度降低损害，如果其范围、期限或强度与实际利害不成比例，该选项仍不合格。风险越不可逆、越具系统性或越会产生依赖，正当理由和审查就必须越有力。相同的治理不足规则也适用于权力：授权权力越大或角色后果越重大，问责和监督就应越强，而不是越弱。*
 
-对宪法**价值**的限制——包括**第六章**权利底线保护，以及依照[§13 宪法冲突解决程序](#13-宪法冲突解决程序)可权衡的其他原则和保护——必须与其正当应对的**伤害**或**系统性影响**的程度和可能性相称，并符合**第五章**中的[比例原则](../../definitions/harm_and_proportionality.md#proportionality)。
+对宪法**价值**的限制——包括**第六章**权利底线保护，以及依照[§13 宪法冲突解决程序](#13-宪法冲突解决程序)可权衡的其他原则和保护——必须与其正当应对的**伤害**或**系统性影响**的程度和可能性相称，并符合**第五章**中的[比例原则](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)。
 
 **分类下限。**任何系统的治理级别都不得低于其最高适用分类所要求的级别。较低的行政标签不得降低最高适用风险、依赖性、权利或系统影响分类所要求的审查程度。
 
@@ -367,12 +367,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
 - [安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [尊严与平等道德地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [尊严与平等道德地位](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
 - [残酷](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [不可逆伤害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例原则](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -388,7 +388,7 @@ flowchart TB
 
 ###### 尊严原则
 
-**尊严原则**是以下两个原则：[权利底线最低标准原则](#rights-floor-minimums-principle)和[反贬损程序原则](#anti-degrading-process-principle)。二者共同将[尊严与平等道德地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing)落实为绝对底线：任何 sentient 永远不得被永久剥夺什么，以及不得在任何程序中以何种方式对待任何 sentient。最低生存保障获取权以及核心质疑、复核和上诉权属于尊严原则，因为它们是将一个人视为其地位受到重视者的最低条件。平等地位本身及不得据以否认平等地位的受保护理由，规定于[第VI-A条](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing)（*尊严与平等道德地位*）。
+**尊严原则**是以下两个原则：[权利底线最低标准原则](#rights-floor-minimums-principle)和[反贬损程序原则](#anti-degrading-process-principle)。二者共同将[尊严与平等道德地位](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing)落实为绝对底线：任何 sentient 永远不得被永久剥夺什么，以及不得在任何程序中以何种方式对待任何 sentient。最低生存保障获取权以及核心质疑、复核和上诉权属于尊严原则，因为它们是将一个人视为其地位受到重视者的最低条件。平等地位本身及不得据以否认平等地位的受保护理由，规定于[第VI-A条](core_06_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing)（*尊严与平等道德地位*）。
 
 <a id="rights-floor-minimums-principle"></a>
 
@@ -486,8 +486,8 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 - [隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [重要性](definitions/materiality_and_scrutiny.md#实质性) · [O](definitions/materiality_and_scrutiny.md#实质性) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [可预见性](definitions/truth_and_publication.md#可预见性) · [O](definitions/truth_and_publication.md#可预见性) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -508,14 +508,14 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
   - 机构利益。
 - **延迟披露**和**有限披露**——仅在以下条件均满足时允许：
   - 符合[§13.2.1 维护认知完整性](#1321-维护认知完整性)的条件；
-  - 满足[必要性](../../definitions/harm_and_proportionality.md#necessity)与[比例性](../../definitions/harm_and_proportionality.md#proportionality)；且
+  - 满足[必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity)与[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)；且
   - 尽可能维护[认知完整性](definitions/truth_and_publication.md#认识完整性)。
 - 根据[§13.2.3 隐私与信息自主决定](#1323-隐私与信息自决)采取的**隐私保护性披露限制**：
   - 仅可依照[限制程度最低、期限有限且可审查的限制原则](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)实施；
   - 隐私与透明度、审计、安全或问责发生冲突时，应按照[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)的要求解决宪法冲突；
   - 隐私不会自动处于从属地位。
 
-任何正当限制都必须维护[宪法四元组](core_00_preamble.md#constitutional-tetrad)的**监督**支柱，可通过受保护的记录（包括针对该限制本身的[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)）、独立审查、安全访问、删节、延迟发布或类似保障实现。不得**妨碍**知情的[质疑](../../definitions/accountability_and_redress.md#contestability)或适用的**第六章**透明度、审计或审查义务，除非[§13.2.1 维护认知完整性](#1321-维护认知完整性)明确允许。
+任何正当限制都必须维护[宪法四元组](core_00_preamble.md#constitutional-tetrad)的**监督**支柱，可通过受保护的记录（包括针对该限制本身的[宪法冲突记录](definitions/interpretation_and_compliance.md#宪法冲突记录collision-record)）、独立审查、安全访问、删节、延迟发布或类似保障实现。不得**妨碍**知情的[质疑](../../z_subcore_definitions/accountability_and_redress.md#contestability)或适用的**第六章**透明度、审计或审查义务，除非[§13.2.1 维护认知完整性](#1321-维护认知完整性)明确允许。
 
 涉及安全敏感的发布、数据访问、方法披露或复制材料限制，适用本节和[§5.1 科学知情的探究与决策支持](core_01_a_values_principles.md#51-science-informed-inquiry-and-decision-support)。此类限制**不得**成为压制不利证据、隐瞒安全缺陷或制造表面共识的手段。
 
@@ -539,8 +539,8 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 - [真实（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [重要性](definitions/materiality_and_scrutiny.md#实质性) · [O](definitions/materiality_and_scrutiny.md#实质性) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [可预见性](definitions/truth_and_publication.md#可预见性) · [O](definitions/truth_and_publication.md#可预见性) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -601,9 +601,9 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 - [隐私（信息）](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [受保护的内部状态边界](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [监控边界](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
-- [同意](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [同意](../../z_subcore_definitions/agency_consent_expression.md#consent) · [O](../../z_subcore_definitions/agency_consent_expression.md#consent) · [M](../../z_subcore_definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#consent-constitutional-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [相称性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -674,7 +674,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <summary><strong><span style="color: #2563eb;">追踪</span></strong></summary>
 
 - 上游： [§13.1 核心权衡原则](#131-核心权衡原则)（权衡次序满足后适用）；[§17 后果导向的治理](core_01_c_stewardship_capacity_principles.md#17-后果导向的治理治理者的角色)；[§9.2 宪法效率](core_01_a_values_principles.md#92-宪法效率)。
-- 配套阅读：宪法绩效衡量系列（*作为宪法衡量的可避免负担*）；[宪法四元结构](core_00_preamble.md#constitutional-tetrad)——**参与**支柱（宪法并不要求的负担会缩小[实质自主能力](../../definitions/agency_consent_expression.md#meaningful-agency)）；**及时性**支柱（可避免的延误就是可避免负担）；**监督**和**问责**支柱（声称宪法要求的负担必须符合第四章的证据和可追溯性要求，以便核查和质疑）；按[重大利益](core_00_preamble.md#material-stake)调整尺度。
+- 配套阅读：宪法绩效衡量系列（*作为宪法衡量的可避免负担*）；[宪法四元结构](core_00_preamble.md#constitutional-tetrad)——**参与**支柱（宪法并不要求的负担会缩小[实质自主能力](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)）；**及时性**支柱（可避免的延误就是可避免负担）；**监督**和**问责**支柱（声称宪法要求的负担必须符合第四章的证据和可追溯性要求，以便核查和质疑）；按[重大利益](core_00_preamble.md#material-stake)调整尺度。
 - 下游：[§19.1.3 治理者与运营者的应用](core_01_c_stewardship_capacity_principles.md#1913-对监管者与操作人员的适用)（激励不得奖励制造不必要的负担）；[第二十二条：可理解性与复杂性治理](core_06_rights_part_d.md#article-xxiii-comprehensibility-and-complexity-stewardship)。
 
 </details>
@@ -683,8 +683,8 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
 - [可避免负担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例原则](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 - [安全（宪法约束）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
 - [真相（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
@@ -728,10 +728,10 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 - [重大性](definitions/materiality_and_scrutiny.md#实质性) · [O](definitions/materiality_and_scrutiny.md#实质性) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [伤害最小化（权衡选择）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [伤害最小化（权衡选择）](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [代理指标偏离](definitions/materiality_and_scrutiny.md#代理指标偏离) · [O](definitions/materiality_and_scrutiny.md#代理指标偏离) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 
 </details>
@@ -766,8 +766,8 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 
 - [语料库](definitions/corpus_and_authority.md#文本库) · [O](definitions/corpus_and_authority.md#文本库) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
 - [权威层级与内部位阶](definitions/corpus_and_authority.md#权威栈与内部层级) · [O](definitions/corpus_and_authority.md#权威栈与内部层级) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
-- [比例原则](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例原则](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -793,7 +793,7 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
 - [禁止规避](definitions/interpretation_and_compliance.md#宪法要求不得绕过no-bypass) · [O](definitions/interpretation_and_compliance.md#宪法要求不得绕过no-bypass) · [M](definitions/interpretation_and_compliance.md#no-bypass-a) · [A](definitions/interpretation_and_compliance.md#no-bypass-a) · [C](definitions/interpretation_and_compliance.md#no-bypass-c)
-- [可争议性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [可争议性](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 - [可审计性](definitions/transparency_and_audit.md#可审计性) · [O](definitions/transparency_and_audit.md#可审计性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [问责](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
@@ -905,8 +905,8 @@ A 部分所述的[禁止贬损性程序原则（§3.3）](core_01_a_values_princ
 <details>
 <summary><strong><span style="color: #2563eb;">定义 · 评估 · 合规</span></strong></summary>
 
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 - [按分类分级的治理](definitions/materiality_and_scrutiny.md#按分类分级的治理) · [O](definitions/materiality_and_scrutiny.md#按分类分级的治理) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
@@ -964,7 +964,7 @@ flowchart TB
 - [福祉](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [不可逆伤害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [真实（宪法约束）](definitions/truth_and_publication.md#真相宪法约束) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [有意义的自主性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [有意义的自主性](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [O](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [M](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -1078,7 +1078,7 @@ flowchart TB
   - 然后读**CI**（机构治理与保证）；
   - 然后读**CF**（第十二章论坛家族理论）；
 - 在上述顺序内，只阅读事实的主题路由所要求的内容；
-- 编辑和审计人员使用**[CJS-0.1](../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)（*跨文件路由*）**查看权威行表；
+- 编辑和审计人员使用**[CJS-0.1](../../z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)（*跨文件路由*）**查看权威行表；
 - 本小节以及**§15.4.3**（*纳入层*）所述的合并履行规则和跨文件最充分保护效果规则仍然适用。
 
 仅当紧急缩减满足以下条件时，紧急情况才可缩减这些职责：

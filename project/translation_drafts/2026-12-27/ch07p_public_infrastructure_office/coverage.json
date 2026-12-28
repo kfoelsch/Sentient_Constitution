@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.160_public_infrastructure_office.md",
-  "source_file_sha256": "20f133dc35d8db66a62b7268589b9c2d5d82f6e148f96a7231d0ef75b8092426",
+  "source_file": "z_subcore_offices/subcore_07.160_public_infrastructure_office.md",
+  "source_file_sha256": "e5ebe660559d306cc1e88bac63697bb4ce396f4b714ffd784077a853777b83f6",
   "comparison_source": {
     "note": "Only unchanged heading-local text or citation/layout-only remaps from the custodian-signed revision at 3e5ca2f195e03c22465e1062fd7a955b30e2dbe1 (move 1746) are drafted. The current whole file has not been re-signed."
   },
@@ -134,7 +134,7 @@
     "2": {
       "source_title": "2. Why the Public Infrastructure Office Exists",
       "source_anchor": "2-why-the-public-infrastructure-office-exists",
-      "source_section_sha256": "80bea367ca54d41d7fb7f5d2c1daf63570b86356586e3aac1054eed96a2212e3",
+      "source_section_sha256": "6d00a2ed315c6f94496bbda2d1631d96401d2988b0b82fdba85fa8433a99dcb7",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -237,7 +237,7 @@
     "4": {
       "source_title": "4. Public Asset Inventory and Shovel-Ready Shelf",
       "source_anchor": "4-public-asset-inventory-and-shovel-ready-shelf",
-      "source_section_sha256": "97d563a6c6fc36ae39bb4fffd52d2cb1503d701166c2af09fe83abc81a7a878a",
+      "source_section_sha256": "84de0413a6f8b11b0c3839cc63d6ab7e4f75fa8ebe9e46f9fc0331df3e1fe2ef",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -340,7 +340,7 @@
     "5": {
       "source_title": "5. Countercyclical Spending Throttle and Reserve",
       "source_anchor": "5-countercyclical-spending-throttle-and-reserve",
-      "source_section_sha256": "c61dabed03dc179f5d7512ad523dddbf3faa78cc553632b40bc1176eca05a44c",
+      "source_section_sha256": "3d31a114d990a4d5cb68b9ab8d459bf745b27c6c6bac9000aaafcc07e4d487bf",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -443,7 +443,7 @@
     "6": {
       "source_title": "6. Assembly Priorities and Anti-Capture Procurement",
       "source_anchor": "6-assembly-priorities-and-anti-capture-procurement",
-      "source_section_sha256": "199106d7b460e958165d75308d34f56fe588412b38283d080c028642f1884129",
+      "source_section_sha256": "a4dc9e70257d1c54b42a585e7b2a576bf8899e777b5a067dc467403600fdb88f",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {

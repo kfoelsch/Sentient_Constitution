@@ -116,9 +116,9 @@
 
 - वरच्या स्रोतांकडून: [अध्याय एक §16 — उत्तरदायी व्यवस्थापनाचा सविस्तर भाग](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth); [अध्याय दोन ते चार](core_02_definition_structure.md); [अध्याय पाच](core_05__definitions_home.md#chapter-five-foundational-definitions).
 - पुढे: [§2](#2-question-1--what-happened) (*प्रश्न 1*); [§4](#4-standing-record-operational-requirements) (*सत्यापन आणि अभिलेख आवश्यकता*); [§5](#5-record-custody-and-opening-authority) (*अभिलेख अभिरक्षा आणि उघडण्याचा अधिकार*); [§6](#6-handling-a-standing-record) (*प्रस्थिति अभिलेख हाताळणे*); [अध्याय बारा §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*प्रश्न 2 चे मापन*); [अध्याय बारा §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*मापन इनपुटचे परिमाण*); [अध्याय बारा §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*मार्ग-वर्णक सूची*); [अध्याय बारा §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*स्लॉट व्याकरण आणि सामायिक प्रमाणन*); [अध्याय बारा §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*घटनात्मक स्रोतांनुसार अक्ष-वाटप*); [अध्याय बारा §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*दोन्ही अक्षांसाठी एकसंध प्रमाणबद्ध LEQU मापनपट्टी*); [अध्याय तेरा](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*प्रश्न 3*).
-- [भौतिकता](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [भौतिकता](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [हानी](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [प्रमाणबद्धता](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [प्रमाणबद्धता](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -451,7 +451,7 @@ flowchart TB
   - [§5](#5-record-custody-and-opening-authority) (*प्रस्थिति अभिलेखाचा अभिरक्षक आणि उघडण्याचा प्राधिकारी*);
   - [§6](#6-handling-a-standing-record) (*प्रस्थिति अभिलेख हाताळणे*);
   - [अध्याय बारा §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*प्रश्न 2*).
-- सोबत वाचा: [CF-15.415 §8 प्रतिबंधित माहिती प्राधिकार](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents) अंतर्गत नमूद केलेल्या प्रकटीकरण-मर्यादेवरील विवादासाठी पहिला टप्पा*).
+- सोबत वाचा: [CF-15.415 §8 प्रतिबंधित माहिती प्राधिकार](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents) अंतर्गत नमूद केलेल्या प्रकटीकरण-मर्यादेवरील विवादासाठी पहिला टप्पा*).
 
 </details>
 
@@ -943,8 +943,8 @@ flowchart TB
 - चतुष्काचे पाय: **उत्तरदायित्व** (प्रत्येक नोंदीसाठी नामित कर्ता उत्तर देतो); **देखरेख** (कोणताही पक्ष स्वतःचा दावा पडताळत नाही). प्राथमिक उद्दिष्टे: **समुन्नती** आणि **सातत्य**.
 - सोबत वाचा:
   - [अध्याय चार §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*नोंदकर्ता व पक्षाच्या विधानांना पडताळणी आसन लावते तो पुरावा-निकष*);
-  - [सद्भावना](../../definitions/truth_and_publication.md#good-faith) (*प्रामाणिकपणाचे अनुमान, अचूकतेचे नव्हे*);
-  - [आव्हानयोग्यता](../../definitions/accountability_and_redress.md#contestability) आणि
+  - [सद्भावना](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*प्रामाणिकपणाचे अनुमान, अचूकतेचे नव्हे*);
+  - [आव्हानयोग्यता](../../z_subcore_definitions/accountability_and_redress.md#contestability) आणि
   - [अनुच्छेद XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*प्रस्थिति अभिलेखावर उपस्थित केलेले आव्हान कोणतेही दाखलपत्र करण्यापूर्वी नोंदवून मार्गी लावले जाते*);
   - [अध्याय पंधरा §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*मंचापर्यंत पोहोचलेल्या प्रस्थिति अभिलेखांची आव्हाने*);
   - [अध्याय पंधरा §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*अभिरक्षणाने वाढवता न येणाऱ्या स्तर-मुदती*) आणि
@@ -967,7 +967,7 @@ flowchart TB
 - **समर्थन, खंडन, सहमती:** आधीच्या नोंदकर्त्याचे समर्थन स्वतःहून योगदान पडताळत नाही; त्याचे खंडन स्वतःहून योगदान नाकारत नाही; विषयाशी किंवा आव्हानकर्त्याशी त्याची सहमतीही स्वतःहून काही ठरवत नाही.
 - **उपलब्धता:** आधीचा नोंदकर्ता उपलब्ध असणे किंवा नसणे यामुळे प्रस्थिति अभिलेख गोठत किंवा पूर्ण होत नाही. त्याच्याशी संपर्क होत नसेल तर अभिलेखात तसे नमूद करून उरलेल्या पडताळलेल्या सामग्रीवर प्रक्रिया चालू राहते.
 - **वजन कोण ठरवतो:** नोंदकर्त्याच्या विधानाला किती वजन द्यायचे हा अध्याय दोन ते चारनुसार पडताळणी आसनाचा प्रश्न आहे; अभिरक्षणाचा नाही.
-- **सद्भावना आणि अचूकता:** विरुद्ध संकेत नसेल तर पडताळणी प्राधिकारी [सद्भावना](../../definitions/truth_and_publication.md#good-faith) गृहीत धरून विधान वाचतो; पण सद्भावना प्रामाणिकपणाशी संबंधित असते, अचूकतेशी नाही. अचूकता [अध्याय चार §5 अनुपालन पुरावा-निकष](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) नुसार पुष्टीकरणाने स्थापित होते.
+- **सद्भावना आणि अचूकता:** विरुद्ध संकेत नसेल तर पडताळणी प्राधिकारी [सद्भावना](../../z_subcore_definitions/truth_and_publication.md#good-faith) गृहीत धरून विधान वाचतो; पण सद्भावना प्रामाणिकपणाशी संबंधित असते, अचूकतेशी नाही. अचूकता [अध्याय चार §5 अनुपालन पुरावा-निकष](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) नुसार पुष्टीकरणाने स्थापित होते.
 - **पुष्टी झालेली विधाने:** समकालीन नोंदी, आधीच्या आवृत्त्या, लेखापरीक्षणे किंवा स्वतंत्र प्रमाणीकरणाशी जुळणाऱ्या विधानाला त्या सामग्रीइतकेच वजन असते.
 - **एकट्याने उभे असलेले विधान:** एकटेच असलेले विधान साक्ष असते; ते स्वतःहून भार पूर्ण करत नाही. दावेदार, विषय, आव्हानकर्ता किंवा त्यांच्या नियंत्रण साखळीतील कार्यालयाचे विधान या हेतूसाठी स्व-साक्ष असते.
 - **अकृतीचे कारण स्पष्ट करणारे विधान:** आधीचा नोंदकर्ता एखादी बाब पडताळली नव्हती म्हणून वगळल्याचे सांगतो आणि त्यामुळे अभिलेख तसाच का राहिला हे स्पष्ट करतो, तेव्हा ते त्या वेळच्या अभिलेखस्थितीचा आणि त्या वेळी काय पडताळले नव्हते याचा पुरावा असते. वगळलेले तथ्य नंतर पडताळले गेले आहे का हे ते ठरवत नाही; सध्याच्या सामग्रीवर पडताळणी आसन ते ठरवते.
@@ -994,8 +994,8 @@ flowchart TB
 
 आव्हान मिळाल्याच्या क्षणापासून पुढील अटींनुसार हाताळले जाते:
 
-- **स्थिती, स्थगिती नव्हे:** [*आव्हानाधीन*](../../definitions/accountability_and_redress.md#under-challenge) ही स्थिती आहे, स्थगिती नाही. प्रस्थिति अभिलेख तपासता येण्याजोगा राहतो, आधीच्या आवृत्त्या कायम राहतात, आणि आव्हानाधीन आवृत्तीवरून अध्याय तेराचा परिणाम काढणे फक्त आव्हान-आसन किंवा मंचाने आदेश दिल्यास थांबते.
-- **नोंद, स्थिती, सूचना, मार्गीकरण:** [आव्हानयोग्यता](../../definitions/accountability_and_redress.md#contestability) मंचात आल्यावरच सुरू होत नाही. प्रभावित पक्षाने प्रस्थिति अभिलेख, आवृत्ती किंवा त्यावरून सांगितलेल्या परिणामाला अभिरक्षक, अभिलेख-उघडण्याचा प्राधिकारी किंवा संस्थेच्या कोणत्याही कार्यालयाकडे आव्हान दिल्यावर, मिळताच अभिरक्षक:
+- **स्थिती, स्थगिती नव्हे:** [*आव्हानाधीन*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) ही स्थिती आहे, स्थगिती नाही. प्रस्थिति अभिलेख तपासता येण्याजोगा राहतो, आधीच्या आवृत्त्या कायम राहतात, आणि आव्हानाधीन आवृत्तीवरून अध्याय तेराचा परिणाम काढणे फक्त आव्हान-आसन किंवा मंचाने आदेश दिल्यास थांबते.
+- **नोंद, स्थिती, सूचना, मार्गीकरण:** [आव्हानयोग्यता](../../z_subcore_definitions/accountability_and_redress.md#contestability) मंचात आल्यावरच सुरू होत नाही. प्रभावित पक्षाने प्रस्थिति अभिलेख, आवृत्ती किंवा त्यावरून सांगितलेल्या परिणामाला अभिरक्षक, अभिलेख-उघडण्याचा प्राधिकारी किंवा संस्थेच्या कोणत्याही कार्यालयाकडे आव्हान दिल्यावर, मिळताच अभिरक्षक:
   - **नोंद:** वरील *आरोपित नोंद* नुसार अभिलेखावर आव्हान नोंदवतो;
   - **स्थिती निश्चित:** **कलम 4.1** मधील पुनरावलोकन स्थिती *आव्हानाधीन* करतो;
   - **सूचना:** विषय आणि कोणताही दावेदार यांना कळवतो; आणि

@@ -379,7 +379,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 システムは共同実装コーパスのより詳細な運用規則についても不適合と認定され得る。その認定の既定のプロファイル（問題の種類を示すラベル、§5.5）とその適用方法は、このサブコアではなく共同実装コーパスが示す。CJS-3.105 運用クラスターライブラリ（oDef）参照。
 
-[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
+[CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
 
 <a id="55-finding-profiles"></a>
 #### 5.5 認定プロファイル

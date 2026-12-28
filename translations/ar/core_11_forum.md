@@ -91,7 +91,7 @@
 **أسر المنتديات** هي المؤسسات الأولية التي **يشرف** عبرها هذا الصك على تلك المسارات. وهي متميزة عن الإدارة التنفيذية الروتينية للقواعد النافذة.
 
 <a id="dispute-sequencing"></a>
-**تسلسل النزاعات.** داخل نظام أو مؤسسة أو مجال قرار محدود سبق الترخيص له، يستخدم نزاع عادي مسار الطعن والإجراءات الواجبة المنشور لـ[المشاركة النظامية للأطراف المتأثرة](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) أولًا. إن أنتج ذلك المسار نتيجة ما زالت متنازعًا عليها، أو كان غائبًا، أو مستولًى عليه، أو لا يستطيع منح الانتصاف المطلوب على نحو مشروع، يوجّه هذا الفصل المسألة بحسب الرهان الأولي تحت **القسم 2**. **النزاهة** و**مجالات المنتدى التقني** و**البيئة** و**الدستورية** أسر قيادة افتراضية حين يكون ذلك هو الرهان الأولي — لا استثناءات تتخطى التسلسل. لا يجوز لإجراء داخلي غير مكتمل أو تسميات الاستنفاد أو ادعاء أن المراجعة الداخلية غير مكتملة أن تعوّق تلك القيادات أو تحل محل موضوعها أو تلتهم ساعات **المادة XXV-C** (*الحل في وقته وأرضية منع التأخير*). يبقى الوصول المباشر متاحًا حين يعرّض التأخير الحقوق أو الدليل أو الاستقلال أو الاستعادة العملية لخطر مادي.
+**تسلسل النزاعات.** داخل نظام أو مؤسسة أو مجال قرار محدود سبق الترخيص له، يستخدم نزاع عادي مسار الطعن والإجراءات الواجبة المنشور لـ[المشاركة النظامية للأطراف المتأثرة](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) أولًا. إن أنتج ذلك المسار نتيجة ما زالت متنازعًا عليها، أو كان غائبًا، أو مستولًى عليه، أو لا يستطيع منح الانتصاف المطلوب على نحو مشروع، يوجّه هذا الفصل المسألة بحسب الرهان الأولي تحت **القسم 2**. **النزاهة** و**مجالات المنتدى التقني** و**البيئة** و**الدستورية** أسر قيادة افتراضية حين يكون ذلك هو الرهان الأولي — لا استثناءات تتخطى التسلسل. لا يجوز لإجراء داخلي غير مكتمل أو تسميات الاستنفاد أو ادعاء أن المراجعة الداخلية غير مكتملة أن تعوّق تلك القيادات أو تحل محل موضوعها أو تلتهم ساعات **المادة XXV-C** (*الحل في وقته وأرضية منع التأخير*). يبقى الوصول المباشر متاحًا حين يعرّض التأخير الحقوق أو الدليل أو الاستقلال أو الاستعادة العملية لخطر مادي.
 
 ```mermaid
 flowchart TD
@@ -485,7 +485,7 @@ flowchart TD
 - **موضوع** **بيئي** مقارن.
 - يشمل ذلك إخفاقًا بيئيًا **نمطيًا** أو **منظوميًا** حيث يعتمد قياس **الفصل الثامن** أو إنفاذ أرضية الحقوق في **الفصل السادس** أو **الفصل الخامس** (*النزاهة البيئية*، *الشروط البيئية المسبقة*) على ذلك التحديد.
 
-**التقديم التمثيلي.** يجوز فتح قضية رهانها الأولي [وضعية الأنظمة الطبيعية](../../definitions/sentience_and_personhood.md#natural-systems-standing) أو النزاهة البيئية بممثل منشور — جماعة متأثرة أو حامل استمرارية أهلية أو حارس معيَّن — لمصلحة النظام الداعم للحياة نفسها. هذا لا يجعل النظام كائنًا واعيًا. يعيش تعيين الممثلين وتنحيهم ونشرهم في [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*عمليات التوجيه والنقل والتصديق والمعاملة التمثيلية*)) ويجب أن **ينفّذ، لا يضيّق**، هذه الأرضية.
+**التقديم التمثيلي.** يجوز فتح قضية رهانها الأولي [وضعية الأنظمة الطبيعية](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) أو النزاهة البيئية بممثل منشور — جماعة متأثرة أو حامل استمرارية أهلية أو حارس معيَّن — لمصلحة النظام الداعم للحياة نفسها. هذا لا يجعل النظام كائنًا واعيًا. يعيش تعيين الممثلين وتنحيهم ونشرهم في [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*عمليات التوجيه والنقل والتصديق والمعاملة التمثيلية*)) ويجب أن **ينفّذ، لا يضيّق**، هذه الأرضية.
 
 **مسائل إيضاحية.** تشمل هذه الأسرة طعونًا في:
 - خطوط أساس النزاهة البيئية أو الشروط البيئية المسبقة وخرقها؛
@@ -791,7 +791,7 @@ flowchart TD
 - أعلى: [المادة XXV-C](core_06_rights_part_d.md) (*أرضية في وقتها وكفؤة وعادلة*)؛ [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)؛ [المادة XIII-B](core_06_rights_part_c.md) (*وصول الطعن والانتصاف*)؛ [المادة XXIV-D](core_06_rights_part_d.md) (*انضباط الاستمرار*)؛ [§5](#5-escalation-and-certification) (*تتفاعل ساعات التصعيد والتصديق مع*).
 - أسفل: [§7](#7-forum-support-before-during-and-after-review) (*دعم الفحص والجنائي العلمي والمتابعة*)؛ [§5](#interim-protection) (*الحماية المؤقتة*)؛ [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*نوافذ الهدف وأرضيات التوقيت*))؛ [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*مسارات ميسَّرة*))؛ [vignettes تطبيق الفصول من الثامن إلى الحادي عشر](../../core_10.005_application_vignettes.md)؛ [المادة XXIV-D](core_06_rights_part_d.md) (*الحدود الخارجية نفسها كنوافذ استعادة-الطعن الافتراضية*).
 - أرجل الرباعية: **حسن التوقيت** (إنفاذ عابر)؛ **المشاركة** و**الرقابة** (قبول ميسر ومعالم منشورة). المقاصد الأولية: **الازدهار** و**الاستمرارية**.
-- يُقرأ مع: أسرة قياس حسن التوقيت (*الحل في وقته وانضباط منع التأخير ومسار الحل*)؛ [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality-determination)؛ [الحل في وقته](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)؛ [استيلاء مسارات الحل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ [الكفاءة الدستورية](../../core_05.040_band_continuity.md#constitutional-efficiency).
+- يُقرأ مع: أسرة قياس حسن التوقيت (*الحل في وقته وانضباط منع التأخير ومسار الحل*)؛ [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality-determination)؛ [الحل في وقته](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional)؛ [استيلاء مسارات الحل](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ [الكفاءة الدستورية](../../core_05.040_band_continuity.md#constitutional-efficiency).
 - باب الإدارة المسؤولة (غير تشغيلي): البيان الملزم للخطوة التالية: [بيان الإدارة المسؤولة التشغيلي (المادة XXV-C)](core_06_rights_part_d.md). لا تستطيع مؤشرات الدعم تضييقه.
 
 </details>
@@ -799,9 +799,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">التعريفات · التقييم · الامتثال</span></strong></summary>
 
-- [الحل في وقته](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [الحل في وقته](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [تحديد الأهمية المادية](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [استيلاء مسارات الحل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [استيلاء مسارات الحل](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [الكفاءة الدستورية](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -824,7 +824,7 @@ flowchart TD
       - إصابة حاجز مشاركة في أوضاع لاتناظر اعتماد؛
       - مراجعة خانة أثر **محور مخالفة s = 7 أو 8 أو 9** نهائية في الفصل الثامن؛ أو
       - تسمية **الفصل العاشر** المطابقة حيث تنطبق.
-    - التوقع: يجب أن تكون **الحماية المؤقتة** المشروعة متاحة دون انتظار موضوع كامل؛ ويجب أن يبدأ القبول والإقرار وحفظ الدليل **خلال أيام** لا أسابيع، ما لم تمنع [القوة القاهرة](../../definitions/accountability_and_redress.md#force-majeure-constitutional) أو قيد سلامة موثَّق ذلك.
+    - التوقع: يجب أن تكون **الحماية المؤقتة** المشروعة متاحة دون انتظار موضوع كامل؛ ويجب أن يبدأ القبول والإقرار وحفظ الدليل **خلال أيام** لا أسابيع، ما لم تمنع [القوة القاهرة](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) أو قيد سلامة موثَّق ذلك.
   - **الدرجة ب — أثر حقوق مادي غير وشيك**
     - نطاق الضرر: إصابة حقوق أو وضعية أو مؤسسية مادية ذات شأن الآن، لكنها ليست بعد ضررًا جاريًا حادًا بعجلة الدرجة أ.
     - أمثلة:
@@ -878,7 +878,7 @@ flowchart TD
   - أنظمة تأخير مصمَّمة لاستنفاد المدّعين؛
   - تأخير ذاتي الصنع أو تراكم إجرائي أو تسوّق منتدى أو تجزئة سجل مستخدم لإطالة الحل بلا تبرير معلم؛
   - معاملة الادعاءات مدخلات وضعية موثّقة لشراء وقت ([الفصل الثامن §3.1](core_08_standing_assessment.md#verified-inputs-for-standing))؛
-  - [استيلاء مسارات الحل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) عبر التأخير أو الغموض أو انحياز الحالّ؛
+  - [استيلاء مسارات الحل](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) عبر التأخير أو الغموض أو انحياز الحالّ؛
   - ادعاءات كفاءة مخالفة لـ[§12.2 الكفاءة الدستورية](core_01_c_stewardship_capacity_principles.md) في الفصل الأول التي:
     - تتخطى فحص الوقائع؛
     - تعاقب الطرف الخطأ؛

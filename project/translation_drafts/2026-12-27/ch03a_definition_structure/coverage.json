@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_03.010_definition_structure.md",
-  "source_file_sha256": "a166ae6e7dc53ff1dc159432f5a65da9ffcf1532b9b29862f5c47e1f49f6811f",
+  "source_file_sha256": "713bfce34313d3d61026b2a1b5986899f20b2c1a01b66d2e4a766b162f00b496",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 79a0d8afb7cc1e579928b6cdf8399f7d54a11b7f (move 1747) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -237,7 +237,7 @@
     "4.4": {
       "source_title": "4.4 Interpretation Rule under Ambiguity",
       "source_anchor": "44-interpretation-rule-under-ambiguity",
-      "source_section_sha256": "43cc4c64c7e05209f9872bf19081041dd52d02588586d9de2776a8b4149c288e",
+      "source_section_sha256": "41c5b0de51e15d20d30350a24639f3ed93c256b8d1f24f68257fc79bc29a1004",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -340,7 +340,7 @@
     "4": {
       "source_title": "4. Definition Integrity Requirement",
       "source_anchor": "4-definition-integrity-requirement",
-      "source_section_sha256": "72401249349105a24faf6b6017e1ea0dc8a1054fdf2a23469c02267700e3a9cd",
+      "source_section_sha256": "264a7ee2b90f510afa40b3499d494cdfac2ea2b80793f176df66b1e2bf26be57",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {

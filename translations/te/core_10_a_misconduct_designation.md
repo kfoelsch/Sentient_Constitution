@@ -152,7 +152,7 @@
 
 </details>
 
-<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [ఆవశ్యకత](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+<strong><span style="color: #2563eb;">నిర్వచనం:</span></strong> [ఆవశ్యకత](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 *సాధారణ మాటల్లో: అంచనాదారులు ముందు అధ్యాయం ఎనిమిది ప్రభావ స్లాట్ అంగీకరిస్తారు, తర్వాత ఏమి జరిగిందో ఒక సంగత చిత్రం నిర్మిస్తారు: ఒక ఎపిసోడ్, ఒక నిలకడైన ప్రచారం, లేదా మరో ఏకీకృత సంఘటన. రాజ్యాంగ-విరుద్ధ నియామకం వర్తిస్తుందో నిర్ణయించడానికి ఆరు తనిఖీలు వాడతారు—ఉద్దేశం, రికార్డులు, రోల్‌బ్యాక్, వాస్తవ-ప్రపంచ అడ్డంకి, బలవంతపు స్వాధీనం, మరియు పరిహారాల ఆచరణాత్మక రద్దు. త్వరగా సరిదిద్దిన నిజమైన ముసాయిదా పొరపాటు కొన్ని మార్పు లేదా రికార్డు కేసుల్లో నియామకాన్ని ఓడించవచ్చు, కానీ అది నిజమైన కూడు మార్గాన్ని క్షమించదు. నియామకాన్ని ఆటలాడటానికి ఒక పథకాన్ని చీల్చకూడదు.*
 
@@ -300,10 +300,10 @@
 <details>
 <summary><strong><span style="color: #2563eb;">నిర్వచనాలు · అంచనా · అనుసరణ</span></strong></summary>
 
-- [పరిహారం మరియు సరిదిద్దుట](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
-- [పునరుద్ధరణ న్యాయం](../../definitions/accountability_and_redress.md#restorative-justice) · [O](../../definitions/accountability_and_redress.md#restorative-justice) · [M](../../definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../definitions/accountability_and_redress.md#restorative-justice-c)
+- [పరిహారం మరియు సరిదిద్దుట](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional-c)
+- [పునరుద్ధరణ న్యాయం](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [O](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice) · [M](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#restorative-justice-c)
 - [జవాబుదారీతనం](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
-- [అనుపాతత](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [అనుపాతత](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 

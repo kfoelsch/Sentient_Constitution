@@ -76,7 +76,7 @@
 - **체계 데이터 유형 기록:** [§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)가 요구하는 [체계 데이터 유형 기록](../../core_05.040_band_continuity.md#system-data-types-record-constitutional) — 또는 CS-2 아래 요구되는 내용 — 다음을 포함:
   - 실질로 범위에 있는 데이터 유형과 의지한 취급, 분리, 수명주기, 기반시설 보증 가정;
   - 가장 최근의 주기적 데이터 유형 재평가 (날짜 또는 주기 식별자, 등급과 영향에 맞춰 세기 조절된 주기, 실질 재유형) **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)**와 **[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** 아래;
-  - [귀속 가능 행위](../../definitions/accountability_and_redress.md#attributable-action-constitutional)와 [귀속 완전성](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional)을 받칠 충분한 귀속 능력; 그리고
+  - [귀속 가능 행위](../../z_subcore_definitions/accountability_and_redress.md#attributable-action-constitutional)와 [귀속 완전성](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity-constitutional)을 받칠 충분한 귀속 능력; 그리고
   - Type O 기준선이 적용되는 곳, [공개 감독 기준선 공개](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)가 인증된 범위를 어떻게 덮는지 (의지한 범위 증서 칸, 경계 소견, 덮임 공백 또는 조건);
 - **생태 발자국 평가:** [§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)가 요구하는 귀속 가능한 환경 부담, 수명주기와 의존 귀속 가정, 공개 자세, 발자국 구성 요소 소견;
 - **체계 간 자원의 책임 있는 관리 평가:** **제 IV조** (*자원 배분, 의존, 생태계 자금*) 실질성 방아쇠가 적용되는 곳에서 [§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)이 요구하는 의존 체계 지도와 자원 흐름 소견, [비례하는 체계 간 기여](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) 충분성 소견, 체계 간 공정 구성 요소 소견;
@@ -158,7 +158,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
-- 상류: [§11](#11-certification-record) (*기록 내용*); [§2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation), [§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation), [§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation), [§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation), [§7](core_07_a_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation), [§8](core_07_a_system_alignment_certification_evaluation.md#55-accessibility-evaluation), [§9](core_07_a_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation), [§10](core_07_a_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*등급, 데이터, 발자국, 체계 간 지원, 차별 금지, 접근성, 교육 능력, 신뢰할 수 있음 평가 입력*); 감독 측정 가족 (*헌법 측정으로서의 진실과 인식 완전성*); 적시성 측정 가족 (*제때 해결과 지연 금지 규율*); 제2장부터 제4장 (*부담, 추적, 확인, 증거 보존*); [헌법 사원(四元)](core_00_preamble.md#constitutional-tetrad) — **감독**, **책무**, **참여**, **적시성**; [**Def.O1** *투명, 감사 가능성, 확인*](definitions/transparency_and_audit.md#transparency-auditability-and-verification-cluster); [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability).
+- 상류: [§11](#11-certification-record) (*기록 내용*); [§2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation), [§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation), [§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation), [§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation), [§7](core_07_a_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation), [§8](core_07_a_system_alignment_certification_evaluation.md#55-accessibility-evaluation), [§9](core_07_a_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation), [§10](core_07_a_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*등급, 데이터, 발자국, 체계 간 지원, 차별 금지, 접근성, 교육 능력, 신뢰할 수 있음 평가 입력*); 감독 측정 가족 (*헌법 측정으로서의 진실과 인식 완전성*); 적시성 측정 가족 (*제때 해결과 지연 금지 규율*); 제2장부터 제4장 (*부담, 추적, 확인, 증거 보존*); [헌법 사원(四元)](core_00_preamble.md#constitutional-tetrad) — **감독**, **책무**, **참여**, **적시성**; [**Def.O1** *투명, 감사 가능성, 확인*](definitions/transparency_and_audit.md#transparency-auditability-and-verification-cluster); [다툴 수 있음](../../z_subcore_definitions/accountability_and_redress.md#contestability).
 - 하류: [§14](#14-supervisory-sequence-and-contestability-chain) (*감독 순서와 다툴 수 있음 사슬*); [§15](#15-relationship-to-standing) (*확인된 입력 게이트*); [제11장 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests) (*포럼 사건 기록, 궤적 기록 다툼*); [제11장 §5](core_11_forum.md#5-escalation-and-certification) (*격상과 인증 세부*).
 - 함께 읽기: [제 XV조: 감사, 투명, 독립 확인](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification); [제 XIII-B조: 다툼, 검토, 구제에 대한 권리](core_06_rights_part_c.md); [증거 보존](definitions/transparency_and_audit.md#evidence-preservation); [corpus_systems.md](../../corpus_systems.md), **CS-2 — 정보 유형과 취급**과 **CS-3 — 체계 분류와 취급**; **CJS-3.4** (*층진 투명과 감사 접근 조건*).
 
@@ -169,7 +169,7 @@
 
 - [투명](definitions/transparency_and_audit.md#transparency) · [O](definitions/transparency_and_audit.md#transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [감사 가능성](definitions/transparency_and_audit.md#auditability) · [O](definitions/transparency_and_audit.md#auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [다툴 수 있음](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -177,7 +177,7 @@
 
 *쉬운 말로: 인증 기록은 감지자가 읽고, 확인하고, 틀렸을 때 밀어붙일 수 있어야 작동합니다. 이 절은 그 세 요건 — 투명, 감사 가능성, 다툴 수 있음 — 을 추상 이상이 아니라 기록 자체 위에 둡니다. 사원(四元)의 **감독** 다리 아래, 감독은 감사를 요구합니다; 체계 정합 인증은 그 바닥을 여기서 충족해야 하는 특히 큰 감사 과정 하나입니다 — **제 XV조**나 형제 감사 방식을 주관하거나 대체하지 않습니다.*
 
-이 절은 [투명](definitions/transparency_and_audit.md#transparency), [감사 가능성](definitions/transparency_and_audit.md#auditability), [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability)을 체계 정합 인증 기록에 적용합니다. 정전 용어 거처와 주관 경계는 [전문 — 원칙, 정의, 권리](core_00_preamble.md#4-principles-definitions-and-rights)와 [권위 스택과 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation) 아래에 있습니다. [헌법 사원(四元)](core_00_preamble.md#constitutional-tetrad) 아래:
+이 절은 [투명](definitions/transparency_and_audit.md#transparency), [감사 가능성](definitions/transparency_and_audit.md#auditability), [다툴 수 있음](../../z_subcore_definitions/accountability_and_redress.md#contestability)을 체계 정합 인증 기록에 적용합니다. 정전 용어 거처와 주관 경계는 [전문 — 원칙, 정의, 권리](core_00_preamble.md#4-principles-definitions-and-rights)와 [권위 스택과 내부 위계](definitions/corpus_and_authority.md#owner-non-relocation) 아래에 있습니다. [헌법 사원(四元)](core_00_preamble.md#constitutional-tetrad) 아래:
 
 - **투명**과 **감사 가능성**은 **감독**을 시행합니다;
 - **다툴 수 있음**은 **책무**를 시행하고 다툼 경로에서 **참여**를 지킵니다;
@@ -352,7 +352,7 @@
 <a id="142-contestability-paths"></a>
 **다툴 수 있음 경로.** 체계 인증 기록은 이 다툼 경로를 이름 붙여야 합니다. 그것들은 인증 기록을 위한 다툼 순서를 시행합니다. 포럼 가족이 아니며 제11장 라우팅을 대체하지 않습니다.
 
-- **공표된 기록 다툼 경로** — 인증 기록에 대한 보통 다툼의 보통 첫 걸음. 기록은 [영향받는 쪽의 체계 참여](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) 다툼 자리를 이름 붙입니다:
+- **공표된 기록 다툼 경로** — 인증 기록에 대한 보통 다툼의 보통 첫 걸음. 기록은 [영향받는 쪽의 체계 참여](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) 다툼 자리를 이름 붙입니다:
   - 누가 다툼을 받는지;
   - 어떻게 내는지; 그리고
   - **제 XXV-C조** (*제때 해결과 지연 금지 바닥*) 아래 시계가 접수부터 돌아간다는 것.

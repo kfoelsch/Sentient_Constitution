@@ -12,12 +12,12 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/mar
   - [第2章 §11.3.2 統合上限の仕組み（採択者による調整可能）](../../../../../../../core_02.010_values_principles_continuity_aim.md#1132-consolidation-ceiling-mechanism-adopter-tunable) (2.010 §11.3.2)（原則レベルの指針）;
   - **CJS-3.125 §11.3 — 統合上限設定の規律（採択者による調整可能）**（トリガー一覧と作業用語）；および
   - **CJS-3.125 §11.2 — 反支配行為と是正措置のカタログ**（救済措置）。
-- クラスター構成要素：[統治アーキテクチャ、監督、依存、分散化、集中、市場構造、退出経路の完全性](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
+- クラスター構成要素：[統治アーキテクチャ、監督、依存、分散化、集中、市場構造、退出経路の完全性](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)。
 - 以下と併せて読む：
-  - [市場集中のしきい値](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)、
-  - [市場構造](../../../../definitions/markets_incentives_innovation.md#defa-s53-market-structure)、
-  - [代理指標の乖離](../../../../definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)、および
-  - [争訟可能性](../../../../definitions/accountability_and_redress.md#defa-s16-contestability)。
+  - [市場集中のしきい値](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)、
+  - [市場構造](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s53-market-structure)、
+  - [代理指標の乖離](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence)、および
+  - [争訟可能性](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s16-contestability)。
 
 </details>
 
@@ -33,14 +33,14 @@ AI 支援による翻訳草案、未レビュー。英語原文 `definitions/mar
       - **上限超過時の推定:** 採択済みの上限を超えると、反証可能な不遵守の推定が生じ、強化審査が開始されます。
       - **反証:** [Subcore 3-C — 立証責任、追跡可能性、検証](../../../../../../../subcore_03.030_burden_traceability_verification.md)の証拠義務に沿って統合が必要かつ均衡が取れていること、規模の利益が憲法上の成果に結び付くこと、また統合が争訟可能性、権利の最低基準の保護、労働移動、公正な交渉、生態系の完全性、相互運用性、退出、または憲法上の説明責任を実質的に損なわないことを示す、明確で検証可能な証拠がある場合に限り推定を覆せます。可能な場合、反証には期限、定期的な再検証、統合をより抑える代替案の分析を含めます。
       - **救済措置:** 上限超過への救済は均衡の取れたものとし、**CJS-3.125 §11.2 — 反支配行為と是正措置のカタログ**に基づき、合併制限、買収の一時停止、構造分離を含めることができます。
-      - **無効化の禁止:** 上限は領域や管轄によって異なってよいものの、第2章 §11（*市場構造*）の要件、[市場集中のしきい値](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)、または第2章 §11.2（*競争促進と反支配*）の規律を無効にするほど高く設定したり、狭く測定したり、弱く執行したりしてはなりません。
+      - **無効化の禁止:** 上限は領域や管轄によって異なってよいものの、第2章 §11（*市場構造*）の要件、[市場集中のしきい値](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)、または第2章 §11.2（*競争促進と反支配*）の規律を無効にするほど高く設定したり、狭く測定したり、弱く執行したりしてはなりません。
       - **作業用語:** 水平・垂直トリガーの一覧は、**CJS-3.125 §11.3 — 統合上限設定の規律（採択者による調整可能）**に記載されています。
     - **規則:** 統合によって列挙された障害が生じる前に、採択者設定の早期警戒トリガーを用います。
     - **抗弁にならないもの:** 採択済み上限を下回る適法な規模だけでは、トリガーが成立したことにはなりません。
-  - **対象外:** 採択済み上限を下回る適法な規模、統合、または一時的なイノベーション上の優位、および[市場集中のしきい値](../../../../definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)が扱う市場集中のしきい値そのもの。
+  - **対象外:** 採択済み上限を下回る適法な規模、統合、または一時的なイノベーション上の優位、および[市場集中のしきい値](../../../../z_subcore_definitions/markets_incentives_innovation.md#defa-s52-market-concentration-threshold)が扱う市場集中のしきい値そのもの。
 <a id="consolidation-ceiling-a"></a>
 - **測定と評価**
-  - **主な測定:** [説明責任の測定ファミリー](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — *報酬構造、市場支配力、説明責任は義務を実効的なものにしているか。*
+  - **主な測定:** [説明責任の測定ファミリー](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — *報酬構造、市場支配力、説明責任は義務を実効的なものにしているか。*
 
     **主な評価:** 次を評価します。
     1. 対象領域に上限があり、重要な場合は水平・垂直のトリガーも設けられているか。

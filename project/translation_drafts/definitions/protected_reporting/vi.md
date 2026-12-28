@@ -10,11 +10,11 @@
 **Bối cảnh bán độc lập (các định nghĩa thành phần vẫn có thể hoạt động ngoài phạm vi áp dụng chung)**
 
 - **Khi báo cáo được bảo vệ, tố giác, trả đũa người báo cáo hoặc cản trở tiếp cận việc báo cáo là vấn đề đáng kể.**
-- **Khi báo cáo được bảo vệ được đặt ra, nhóm này là cơ sở trách nhiệm giải trình để lên tiếng an toàn về vi phạm hiến pháp, thất bại an toàn và tác hại toàn hệ thống. [Báo cáo được bảo vệ (Tố giác)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) bao gồm báo cáo được bảo vệ khỏi trừng phạt, còn [Trả đũa báo cáo được bảo vệ và cản trở tiếp cận](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) bao gồm trả đũa bị cấm và thủ đoạn ngăn các sinh thể có cảm nhận báo cáo. Cả hai giữ mở các kênh báo cáo mà [Trách nhiệm giải trình](../../../../definitions/apex_accountability_leg.md#accountability), [Khả năng khiếu nại](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) và [Khả năng kiểm toán](../../../../definitions/transparency_and_audit.md#defo11-auditability) phụ thuộc.**
+- **Khi báo cáo được bảo vệ được đặt ra, nhóm này là cơ sở trách nhiệm giải trình để lên tiếng an toàn về vi phạm hiến pháp, thất bại an toàn và tác hại toàn hệ thống. [Báo cáo được bảo vệ (Tố giác)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing) bao gồm báo cáo được bảo vệ khỏi trừng phạt, còn [Trả đũa báo cáo được bảo vệ và cản trở tiếp cận](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference) bao gồm trả đũa bị cấm và thủ đoạn ngăn các sinh thể có cảm nhận báo cáo. Cả hai giữ mở các kênh báo cáo mà [Trách nhiệm giải trình](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [Khả năng khiếu nại](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) và [Khả năng kiểm toán](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) phụ thuộc.**
 
 **Thành viên nhóm chủ đề.** Nhóm này gồm
 
-- [Báo cáo được bảo vệ (Tố giác)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
-- [Trả đũa báo cáo được bảo vệ và cản trở tiếp cận](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+- [Báo cáo được bảo vệ (Tố giác)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing);
+- [Trả đũa báo cáo được bảo vệ và cản trở tiếp cận](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 *Đo lường (nhóm tham chiếu):* Được đo trong nhóm đo lường trách nhiệm giải trình. Các thước đo cụ thể nằm trong các định nghĩa thành viên dưới đây.

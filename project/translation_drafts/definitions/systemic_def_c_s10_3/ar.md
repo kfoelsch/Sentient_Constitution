@@ -9,12 +9,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبع</span></strong></summary>
 
-- مكون المجموعة: [الآثار النظامية والاستحواذ](../../../../definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- مكون المجموعة: [الآثار النظامية والاستحواذ](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
 - يُقرأ مع:
-  - [الجوهرية النظامية](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
-  - [الاعتماد](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-  - [المخاطر](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk),
-  - [الإخفاق المتسلسل](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [الجوهرية](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - [الجوهرية النظامية](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
+  - [الاعتماد](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [المخاطر](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk),
+  - [الإخفاق المتسلسل](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [الجوهرية](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 
 </details>
 
@@ -24,7 +24,7 @@
 
 - **ما هو**
   - **داخل النطاق:**
-    - **يشمل آثار تفاعل الأنظمة وعلاقات الاعتماد، ومنها ما ينشأ من [الاعتماد](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
+    - **يشمل آثار تفاعل الأنظمة وعلاقات الاعتماد، ومنها ما ينشأ من [الاعتماد](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
       - تفاعل مكونين أو أكثر;
       - الانتشار بين الأنظمة المرتبط بالاعتماد;
       - التغذية الراجعة بين المكونات واعتمادها;
@@ -36,22 +36,22 @@
     - آثار دون انتشار بين الأنظمة مرتبط بالاعتماد.
 <a id="systemic-a"></a>
 - **القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس الاستمرارية](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *هل تستطيع الكائنات والأنظمة الاستمرار بيئيًا وبموثوقية وعبر الإخفاق؟*
+  - **المقياس الأساسي:** [عائلة قياس الاستمرارية](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *هل تستطيع الكائنات والأنظمة الاستمرار بيئيًا وبموثوقية وعبر الإخفاق؟*
 
     **التقييم الأساسي: تتبع آثار التفاعل بين**
     - المكونات;
-    - علاقات الاعتماد [الاعتماد](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - علاقات الاعتماد [الاعتماد](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
     - حلقات التغذية الراجعة بينها.
 
     يطبق التتبع عندما يقلل التحليل المنفرد من تقدير مسارات التفاعل الجوهرية المتعلقة بـ:
-    - [الجوهرية](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-    - [المخاطر](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk);
-    - [الجوهرية النظامية](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
+    - [الجوهرية](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality);
+    - [المخاطر](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk);
+    - [الجوهرية النظامية](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
   - المقياس الثانوي: مقاييس مصاحبة تكشف التفاعلات التي يغفلها تحليل مكون واحد:
-    - [الجوهرية النظامية](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
-    - [الاعتماد](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-    - [الإخفاق المتسلسل](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-    - [الجوهرية](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+    - [الجوهرية النظامية](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
+    - [الاعتماد](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - [الإخفاق المتسلسل](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+    - [الجوهرية](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 
     التقييم الثانوي: عند فحص النتائج الأساسية، تستخدم المقاييس ذات الصلة وتدمج نتائج التفاعل والانتشار في مراجعة الجوهرية والمخاطر. لا يتوقف التقييم لمجرد أن كل جزء يبدو سليمًا وحده.
 <a id="systemic-c"></a>
@@ -60,6 +60,6 @@
     - تقييم كل مكون دون تقييم التفاعل;
     - ترك الانتشار المرتبط بالاعتماد دون تقييم;
     - تقييم الآثار الفردية دون العتبة منفصلة حين يكون تراكمها جوهريًا.
-  - الإخفاق الثانوي: إنهاء التقييم بتحليل عنصر منفرد حيث تقتضي [الجوهرية النظامية](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality) أو قواعد المجموعة المشتركة تقييم التفاعل والانتشار.
+  - الإخفاق الثانوي: إنهاء التقييم بتحليل عنصر منفرد حيث تقتضي [الجوهرية النظامية](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality) أو قواعد المجموعة المشتركة تقييم التفاعل والانتشار.
 
 ---

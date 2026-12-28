@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_oversight_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_oversight_leg.md)
 
 <a id="oversight-constitutional"></a>
 <a id="chapter-five-definitions-oversight-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong kho văn bản (không vận hành): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là một **thử nghiệm ngôn ngữ đọc** của [Chương Năm, trụ Giám sát của Tứ diện tiếng Anh](../../../definitions/apex_oversight_leg.md). **Không** phải phần ràng buộc của Hiến pháp Hữu tri. **Không** phải một hiến pháp thứ hai. **Không** phải một ấn bản phát hành. Nó được **ghim** vào `SC-Corpus-2026.08.09`. Nếu bản dịch này và nguyên bản tiếng Anh có vẻ lệch nhau, tệp đánh số [`core_05_apex_oversight_leg.md`](../../../definitions/apex_oversight_leg.md) thắng. Thứ tự đọc và siêu dữ liệu ấn bản được giữ ở [README.md](../../../README.md). Phương pháp và bảng thuật ngữ: [translations/vi/README.md](../README.md).
+> Tệp này là một **thử nghiệm ngôn ngữ đọc** của [Chương Năm, trụ Giám sát của Tứ diện tiếng Anh](../../../z_subcore_definitions/apex_oversight_leg.md). **Không** phải phần ràng buộc của Hiến pháp Hữu tri. **Không** phải một hiến pháp thứ hai. **Không** phải một ấn bản phát hành. Nó được **ghim** vào `SC-Corpus-2026.08.09`. Nếu bản dịch này và nguyên bản tiếng Anh có vẻ lệch nhau, tệp đánh số [`core_05_apex_oversight_leg.md`](../../../z_subcore_definitions/apex_oversight_leg.md) thắng. Thứ tự đọc và siêu dữ liệu ấn bản được giữ ở [README.md](../../../README.md). Phương pháp và bảng thuật ngữ: [translations/vi/README.md](../README.md).
 >
 > **Trước (ngôn ngữ này):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 >
@@ -25,7 +25,7 @@
 - Thượng nguồn: [La bàn Chương Năm](../core_05__definitions_home.md#la-bàn-và-bản-đồ-định-nghĩa-chương-năm); [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad) (trụ giám sát; chia tỷ lệ theo [lợi hại vật chất](../core_00_preamble.md#material-stake)); [Hai Mục tiêu Hiến pháp](../core_00_preamble.md#two-constitutional-aims); mục tiêu sơ cấp [Hưng thịnh](../core_00_preamble.md#flourishing).
 - Hạ nguồn: Nguyên tắc: [§10 Quản trị dưới kỷ luật quản trị có trách nhiệm](../core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [Phân rã trụ Tứ diện](apex_oversight_leg.md#oversight-tetrad-leg-decomposition); định nghĩa lá dải Giám sát ở [core_05_band_oversight.md](../../../core_03.000_definitions_home.md#oversight-band).
 - Thành phần cụm: [Kiến trúc quản trị, giám sát, phụ thuộc, phân tán, tập trung, cấu trúc thị trường, và tính toàn vẹn lối ra](../../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration).
-- Đọc cùng: [*Tác động vật chất, xác định tính trọng yếu, quản trị chia tỷ lệ theo phân loại, giám sát, và yêu cầu năng lực*](../../../definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity), [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability), [Minh bạch](../../../definitions/transparency_and_audit.md#transparency), [Khả năng kiểm toán](../../../definitions/transparency_and_audit.md#auditability), [Chiếm hệ thống](../../../core_05.040_band_continuity.md#system-capture), và gia đình đo lường Giám sát.
+- Đọc cùng: [*Tác động vật chất, xác định tính trọng yếu, quản trị chia tỷ lệ theo phân loại, giám sát, và yêu cầu năng lực*](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity), [Trách nhiệm giải trình](apex_accountability_leg.md#accountability), [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Minh bạch](../../../z_subcore_definitions/transparency_and_audit.md#transparency), [Khả năng kiểm toán](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [Chiếm hệ thống](../../../core_05.040_band_continuity.md#system-capture), và gia đình đo lường Giám sát.
 
 </details>
 
@@ -37,17 +37,17 @@
 
 - O: Theo dõi các hệ thống, kiểm chúng, và giữ chúng trong giới hạn — trụ Tứ diện mà mục này gọi tên.
   - **Trong phạm vi:**
-    - theo dõi, kiểm, xác minh, và giới hạn cách hệ thống hành xử, do [Bên bị ảnh hưởng](../../../definitions/collective_choice_and_association.md#stakeholder), tác nhân độc lập, hoặc thể chế thực hiện, và phân tán nơi điều đó khả thi;
+    - theo dõi, kiểm, xác minh, và giới hạn cách hệ thống hành xử, do [Bên bị ảnh hưởng](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), tác nhân độc lập, hoặc thể chế thực hiện, và phân tán nơi điều đó khả thi;
     - mục đích: bắt và sửa không tuân thủ, và chống đỡ [Quản trị](../../../core_05.035_band_accountability.md#governance) có thông tin;
-    - giám sát đòi [Khả năng kiểm toán](../../../definitions/transparency_and_audit.md#auditability) và các công cụ kiểm toán liên quan dưới **Điều XVI** (*Kiểm toán, minh bạch, và xác minh độc lập*);
-    - lượng giám sát được đòi chia tỷ lệ theo [Tác động vật chất](../../../definitions/materiality_and_scrutiny.md#material-impact), [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency), và [Rủi ro](../../../core_05.040_band_continuity.md#risk); và
+    - giám sát đòi [Khả năng kiểm toán](../../../z_subcore_definitions/transparency_and_audit.md#auditability) và các công cụ kiểm toán liên quan dưới **Điều XVI** (*Kiểm toán, minh bạch, và xác minh độc lập*);
+    - lượng giám sát được đòi chia tỷ lệ theo [Tác động vật chất](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact), [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency), và [Rủi ro](../../../core_05.040_band_continuity.md#risk); và
     - [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification) là một quy trình kiểm toán đặc biệt lớn, lợi hại cao dưới yêu cầu đó — không phải quy trình kiểm toán duy nhất.
   - **Phụ thuộc vào:** các điều kiện và kênh trụ này cần để hoạt động. Phạm vi chi tiết của mỗi thuật ngữ và quy tắc cách đo sống ở định nghĩa riêng của nó; bắt đầu từ [Phân rã trụ Tứ diện](apex_oversight_leg.md#oversight-tetrad-leg-decomposition):
-    - [Tác động vật chất](../../../definitions/materiality_and_scrutiny.md#material-impact);
+    - [Tác động vật chất](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact);
     - [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency);
     - [Rủi ro](../../../core_05.040_band_continuity.md#risk);
-    - [Minh bạch](../../../definitions/transparency_and_audit.md#transparency); và
-    - [Khả năng kiểm toán](../../../definitions/transparency_and_audit.md#auditability).
+    - [Minh bạch](../../../z_subcore_definitions/transparency_and_audit.md#transparency); và
+    - [Khả năng kiểm toán](../../../z_subcore_definitions/transparency_and_audit.md#auditability).
   - **Ngoài phạm vi:**
     - chi tiết định nghĩa lá, bậc đo lường, và cơ học triển khai do các mục lá và CJS nắm; hoặc
     - [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification) như một quy trình kiểm toán lợi hại cao trong số các quy trình khác —
@@ -59,10 +59,10 @@
   - Đánh giá dưới [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad), chia tỷ lệ theo [lợi hại vật chất](../core_00_preamble.md#material-stake).
   - Hỏi liệu giám sát có thực — có thể thấy vấn đề và đổi kết quả — không chỉ nghi thức.
   - Đọc cùng:
-    - [Khả năng kiểm toán](../../../definitions/transparency_and_audit.md#auditability);
-    - [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability);
-    - [Minh bạch](../../../definitions/transparency_and_audit.md#transparency); và
-    - [Quản trị chia tỷ lệ theo phân loại](../../../definitions/materiality_and_scrutiny.md#classification-scaled-governance).
+    - [Khả năng kiểm toán](../../../z_subcore_definitions/transparency_and_audit.md#auditability);
+    - [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability);
+    - [Minh bạch](../../../z_subcore_definitions/transparency_and_audit.md#transparency); và
+    - [Quản trị chia tỷ lệ theo phân loại](../../../z_subcore_definitions/materiality_and_scrutiny.md#classification-scaled-governance).
 <a id="oversight-constitutional-c"></a>
 - C: Không tuân thủ khi:
   - không có đường dẫn giám sát thực nơi một đường được đòi có trọng;
@@ -85,12 +85,12 @@
 
 **Cụm phụ thuộc** (**Def.O1–Def.O2**) — nhà viện chung:
 
-- **Minh bạch, khả năng kiểm toán, và xác minh** — [Def.O1 *Minh bạch, khả năng kiểm toán, và xác minh*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
-- **Sự thật và tính toàn vẹn nhận thức** — [Def.O2 *Sự thật và tính toàn vẹn nhận thức*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **Minh bạch, khả năng kiểm toán, và xác minh** — [Def.O1 *Minh bạch, khả năng kiểm toán, và xác minh*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- **Sự thật và tính toàn vẹn nhận thức** — [Def.O2 *Sự thật và tính toàn vẹn nhận thức*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 
 **Nhóm chủ đề bán độc lập** (viện theo phạm vi thừa nhận):
 
-- [Tính trọng yếu, tác động, rủi ro, và tính toàn vẹn chỉ số thay thế](../../../definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity)
+- [Tính trọng yếu, tác động, rủi ro, và tính toàn vẹn chỉ số thay thế](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity)
 
 Các **thuật ngữ độc lập** sống dưới [Giám sát: thuật ngữ độc lập](../../../core_03.000_definitions_home.md#oversight-band).
 
@@ -105,7 +105,7 @@ Các **thuật ngữ độc lập** sống dưới [Giám sát: thuật ngữ đ
 <details>
 <summary><strong><span style="color: #2563eb;">Dấu vết</span></strong></summary>
 
-- Hạ nguồn: gia đình đo lường Giám sát — gộp chỉ-liên kết; các bậc theo thuật ngữ sống ở định nghĩa lá — xem [Sự thật (Ràng buộc hiến pháp)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Tính toàn vẹn nhận thức](../../../definitions/truth_and_publication.md#epistemic-integrity), [Minh bạch](../../../definitions/transparency_and_audit.md#transparency), [Khả năng kiểm toán](../../../definitions/transparency_and_audit.md#auditability), [Khả năng xác minh](../../../definitions/transparency_and_audit.md#verifiability), [Lệch chỉ số thay thế](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Đáng tin cậy](../../../core_05.040_band_continuity.md#trustworthiness), và [Giám sát](apex_oversight_leg.md#oversight-constitutional) (gộp đầu trụ chỉ-liên kết).
+- Hạ nguồn: gia đình đo lường Giám sát — gộp chỉ-liên kết; các bậc theo thuật ngữ sống ở định nghĩa lá — xem [Sự thật (Ràng buộc hiến pháp)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Tính toàn vẹn nhận thức](../../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity), [Minh bạch](../../../z_subcore_definitions/transparency_and_audit.md#transparency), [Khả năng kiểm toán](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [Khả năng xác minh](../../../z_subcore_definitions/transparency_and_audit.md#verifiability), [Lệch chỉ số thay thế](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Đáng tin cậy](../../../core_05.040_band_continuity.md#trustworthiness), và [Giám sát](apex_oversight_leg.md#oversight-constitutional) (gộp đầu trụ chỉ-liên kết).
 - Đọc cùng: **sự thật** và **đáng tin cậy** dưới mục tiêu [Hưng thịnh](../core_00_preamble.md#flourishing).
 
 </details>
@@ -114,7 +114,7 @@ Các **thuật ngữ độc lập** sống dưới [Giám sát: thuật ngữ đ
 
 *Nói thẳng: những câu này hỏi liệu các hữu tri có thể thấy, xác minh, và dựa vào điều các hệ thống tác động cao trình bày. Đây là nhà Chương Năm cho gia đình đo lường Giám sát; Lời nói đầu §2 giữ câu hỏi nhóm ngôn ngữ thường, và bảng gia đình cùng định tuyến định nghĩa sống ở đây.*
 
-*Tính trọng yếu* ([Xác định tính trọng yếu](../../../definitions/materiality_and_scrutiny.md#materiality)) là Tích hợp — không phải một nhóm đo lường riêng; nó chia tỷ lệ mức mạnh gia đình này áp dụng dưới [lợi hại vật chất](../core_00_preamble.md#material-stake).
+*Tính trọng yếu* ([Xác định tính trọng yếu](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) là Tích hợp — không phải một nhóm đo lường riêng; nó chia tỷ lệ mức mạnh gia đình này áp dụng dưới [lợi hại vật chất](../core_00_preamble.md#material-stake).
 
 | Gia đình đo lường | Câu hỏi thường | Cách dùng hiến pháp chính |
 |---|---|---|
@@ -130,4 +130,4 @@ Các yêu cầu ràng buộc về độ tin cậy, kiểm toán, hoặc rà soá
 
 **Tệp tiếp theo (ngôn ngữ này):** [core_05_apex_participation_leg.md](apex_participation_leg.md)
 
-**Nguyên bản ràng buộc:** [core_05_apex_oversight_leg.md](../../../definitions/apex_oversight_leg.md)
+**Nguyên bản ràng buộc:** [core_05_apex_oversight_leg.md](../../../z_subcore_definitions/apex_oversight_leg.md)

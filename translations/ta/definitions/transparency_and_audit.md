@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - அரசியலமைப்புச் சட்டகம்: **மேற்பார்வை** கால்; **செழிப்பு** நோக்கம் (முதன்மை); [பொருள் பங்கிற்கு](../core_00_preamble.md#material-stake) அளவிடப்படுகிறது [பொருண்மைத் தீர்மானம்](materiality_and_scrutiny.md#பரணமத-தரமனம) வழியே.
 - அத்தியாயம் ஒன்று அடிப்படை: அத்தியாயம் ஒன்று §8.2, §4, §12.1, §12.2 ([அத்தியாயம் ஐந்து திசைகாட்டி](../core_05__definitions_home.md#அததயயம-ஐநத-தசகடடயம-வரயற-வரபடமம) வரைபடத்தைக் காணுங்கள்).
-- இதனுடன் படிக்க: பொருள்ரீதியாகத் தொடர்புடைய இடத்தில் [பொறுப்புக்கூறல்](apex_accountability_leg.md#accountability), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [நடைமுறை நியாயம்](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [பாதுகாக்கப்பட்ட புகார் (ஊழல் வெளிப்படுத்தல்)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [பொருண்மைத் தீர்மானம்](materiality_and_scrutiny.md#பரணமத-தரமனம), [இடர்](../../../core_05.040_band_continuity.md#risk), [பாதுகாப்பு (கட்டுப்பாடு)](../../../core_05.040_band_continuity.md#safety-constraint), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), மற்றும் அத்தியாயங்கள் இரண்டு முதல் நான்கு இயக்கவியலைப் பயன்படுத்துங்கள்.
+- இதனுடன் படிக்க: பொருள்ரீதியாகத் தொடர்புடைய இடத்தில் [பொறுப்புக்கூறல்](apex_accountability_leg.md#accountability), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [நடைமுறை நியாயம்](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [பாதுகாக்கப்பட்ட புகார் (ஊழல் வெளிப்படுத்தல்)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [பொருண்மைத் தீர்மானம்](materiality_and_scrutiny.md#பரணமத-தரமனம), [இடர்](../../../core_05.040_band_continuity.md#risk), [பாதுகாப்பு (கட்டுப்பாடு)](../../../core_05.040_band_continuity.md#safety-constraint), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), மற்றும் அத்தியாயங்கள் இரண்டு முதல் நான்கு இயக்கவியலைப் பயன்படுத்துங்கள்.
 
 </details>
 
@@ -72,7 +72,7 @@
 <summary><strong><span style="color: #2563eb;">தடம்</span></strong></summary>
 
 - தொகுதி உறுப்பு: [Def.O1 *வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சரிபார்ப்பு*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- இதனுடன் படிக்க: [அரசியலமைப்பு நான்மம்](../core_00_preamble.md#constitutional-tetrad) — **மேற்பார்வை** கால்; [பொறுப்புக்கூறல்](apex_accountability_leg.md#accountability), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), [சான்று பாதுகாப்பு](transparency_and_audit.md#சனற-பதகபப), மற்றும் [மதிப்பீட்டு முழுமைக் கட்டுப்பாடு](transparency_and_audit.md#மதபபடட-மழமக-கடடபபட).
+- இதனுடன் படிக்க: [அரசியலமைப்பு நான்மம்](../core_00_preamble.md#constitutional-tetrad) — **மேற்பார்வை** கால்; [பொறுப்புக்கூறல்](apex_accountability_leg.md#accountability), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), [சான்று பாதுகாப்பு](transparency_and_audit.md#சனற-பதகபப), மற்றும் [மதிப்பீட்டு முழுமைக் கட்டுப்பாடு](transparency_and_audit.md#மதபபடட-மழமக-கடடபபட).
 - இதனுடன் படிக்க: **சரத்து XVI** (*தணிக்கை, வெளிப்படைத்தன்மை, சுயாதீன உறுதிப்படுத்தல்*); [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*மேற்பார்வை கீழ் குறிப்பாகப் பெரிய தணிக்கைச் செயல்முறை ஒன்று — ஒரே தணிக்கை இல்லம் அல்ல*); [core_02_definition_structure.md](../core_02_definition_structure.md) அத்தியாயங்கள் இரண்டு முதல் நான்கு அமைக்கும் அடுக்கு இயக்கவியல்.
 - பொறுப்பான நிர்வாகக் கதவு (செயல்படாதது): இந்த வரையறை தணிக்கை அடுக்கின் பண்பு அடுக்கு. பிணைக்கும் அடுத்த-படி அறிக்கை: [இயக்க பொறுப்பான நிர்வாக அறிக்கை (சரத்து XVI)](../core_06_rights_part_c.md). மூன்று அடுக்கு படம்: [சரத்து XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@
 - **எப்படி அளவிடவும் மதிப்பிடவும்**
   - **முதன்மை அளவு:** [மேற்பார்வை அளவீட்டுக் குடும்பம்](apex_oversight_leg.md#oversight-measurement-family) — *உணர்வுள்ளோர் அமைப்புகள் பிரதிநிதித்துவப்படுத்துவதைப் பார்க்கவும், சரிபார்க்கவும், நம்பவும் முடியுமா?* இங்கே வெளியிலிருந்து அமைப்பு செய்ததைப் பொருள் நேரம், நிலை, சூழல் வழியே மீளமைத்துச் சோதிக்க முடியுமா என்று கேட்கிறது — பிரதிநிதித்துவப்படுத்தப்பட்ட இணக்கம் உண்மையான திறனில் அமர்கிறதா, காகித வேலை மட்டும் அல்லவா என்பதை உள்ளடக்குகிறது.
 
-    **முதன்மை மதிப்பீடு:** தொடர்புடைய நிபந்தனைகளும் [பாதிக்கப்படுவோரும்](../../../definitions/collective_choice_and_association.md#stakeholder) வழியே இயங்க வேண்டும். [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability) மற்றும் [மேற்பார்வைக்கு](apex_oversight_leg.md#oversight-constitutional) தொடர்புடைய நிபந்தனைகளை உள்ளடக்குங்கள். இவற்றை வழியே பொருள் தோல்வி, [இடர்](../../../core_05.040_band_continuity.md#risk), அரசியலமைப்பு இணக்கமின்மையைத் தேடுங்கள்:
+    **முதன்மை மதிப்பீடு:** தொடர்புடைய நிபந்தனைகளும் [பாதிக்கப்படுவோரும்](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) வழியே இயங்க வேண்டும். [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability) மற்றும் [மேற்பார்வைக்கு](apex_oversight_leg.md#oversight-constitutional) தொடர்புடைய நிபந்தனைகளை உள்ளடக்குங்கள். இவற்றை வழியே பொருள் தோல்வி, [இடர்](../../../core_05.040_band_continuity.md#risk), அரசியலமைப்பு இணக்கமின்மையைத் தேடுங்கள்:
     - [அமைப்பு எல்லைகள்](../../../core_05.040_band_continuity.md#system-boundaries);
     - இயக்க நிலை; மற்றும்
     - [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகள்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள).
@@ -106,10 +106,10 @@
       - காகிதக் கட்டுப்பாடுகள்;
       - அவசர நடைமுறைகள்; அல்லது
       - கவனிக்க முடியாத கூற்றுகள்.
-  - **இரண்டாம் அளவு:** [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), [சான்று பாதுகாப்பு](transparency_and_audit.md#சனற-பதகபப), மற்றும் [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability) — காகிதத்தில் எந்தத் தணிக்கை வழி இருந்தாலும் தணிக்கைத்தன்மை தோல்வியடைந்ததைக் காட்டக்கூடிய பிற சோதனைகள்.
+  - **இரண்டாம் அளவு:** [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), [சான்று பாதுகாப்பு](transparency_and_audit.md#சனற-பதகபப), மற்றும் [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — காகிதத்தில் எந்தத் தணிக்கை வழி இருந்தாலும் தணிக்கைத்தன்மை தோல்வியடைந்ததைக் காட்டக்கூடிய பிற சோதனைகள்.
 
     **இரண்டாம் மதிப்பீடு:** முதன்மைப் பதிலைச் சோதிக்கும்போது:
-    - பொறுப்பான நிர்வாகம் மீண்டும் செய்யக்கூடிய ஒப்பிடக்கூடிய அளவுகளில் சாய்ந்திருக்கும் இடத்தில், தணிக்கைப் பாதை காலத்துடன் மாற்றத்தை மதிப்பாய்வு செய்து, பிரதிநிதித்துவப்படுத்தப்படும் இடத்தில் வாயிலால் இயக்கப்படும் தொடர்ச்சியைத் தாங்க வேண்டும் ([அத்தியாயம் ஒன்று §9.3 நிறுவன வளர்ச்சி](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [விகிதாசாரம்](../../../definitions/harm_and_proportionality.md#proportionality)); மற்றும்
+    - பொறுப்பான நிர்வாகம் மீண்டும் செய்யக்கூடிய ஒப்பிடக்கூடிய அளவுகளில் சாய்ந்திருக்கும் இடத்தில், தணிக்கைப் பாதை காலத்துடன் மாற்றத்தை மதிப்பாய்வு செய்து, பிரதிநிதித்துவப்படுத்தப்படும் இடத்தில் வாயிலால் இயக்கப்படும் தொடர்ச்சியைத் தாங்க வேண்டும் ([அத்தியாயம் ஒன்று §9.3 நிறுவன வளர்ச்சி](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [விகிதாசாரம்](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); மற்றும்
     - தணிக்கை மூடல் முக்கியமான மதிப்பீட்டு நியமங்கள், உறுப்புகள், சார்பு, நடிகர்கள், நிபந்தனைகள், விளைவுகளை அடைகிறதா, மற்றும் சுயாதீன [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம) மற்றும் [மேற்பார்வைக்கு](apex_oversight_leg.md#oversight-constitutional) கிடைக்கிறதா என்று உறுதிப்படுத்துங்கள்.
   - **மூன்றாம் அளவு:** [பதிலீட்டு விலகல்](materiality_and_scrutiny.md#பதலடட-வலகல) — மாதிரி, குறிகாட்டி, அல்லது சடங்கு மதிப்பாய்வு நடைமுறை மீளமைப்பைப் பதிலீடு செய்யும் இடம்.
 
@@ -141,7 +141,7 @@
       - நிலை;
       - சூழல்; அல்லது
       - [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகள்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள);
-    - [சவால் செய்யக்கூடிய தன்மையை](../../../definitions/accountability_and_redress.md#contestability) அடக்கி அல்லது தணிக்கை செய்யக்கூடிய உறுதிப்படுத்தலைத் தோற்கடித்து உயர்ந்த-விளைவு அல்லது இணக்கத்தைக் கூறுதல்.
+    - [சவால் செய்யக்கூடிய தன்மையை](../../../z_subcore_definitions/accountability_and_redress.md#contestability) அடக்கி அல்லது தணிக்கை செய்யக்கூடிய உறுதிப்படுத்தலைத் தோற்கடித்து உயர்ந்த-விளைவு அல்லது இணக்கத்தைக் கூறுதல்.
   - **மூன்றாம் தோல்வி:** [பதிலீட்டு விலகல்](materiality_and_scrutiny.md#பதலடட-வலகல) நியாயமாகக் கவனிக்கப்படும் இடத்தில் தணிக்கை மாதிரி அல்லது «குறிகாட்டி நன்றாகத் தெரிகிறது» என்பதைத் தீர்மானகரமாகக் கையாளுதல்.
 
 ---
@@ -157,7 +157,7 @@
 
 - தொகுதி உறுப்பு: [Def.O1 *வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சரிபார்ப்பு*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - கீழ்வழி: மேற்பார்வை அளவீட்டுக் குடும்பம் (*அரசியலமைப்பு அளவாக மதிப்பீட்டு மூடல்*); [அத்தியாயம் ஏழு §3 முழு-அமைப்பு சான்றளிப்பு மதிப்பீடு](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC முழு-அமைப்பு மதிப்பீடு*); [அத்தியாயம் ஏழு B பகுதி §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*அமைப்பு சான்றளிப்புப் பதிவு மீதான கண்டுபிடிப்புகள்*); [CS-5 — வடிவமைப்பு, சோதனை, உறுதிப்படுத்தல், பயன்பாடு](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*சோதனை, அழுத்தம், பின்னடைவு மூடல்*).
-- இதனுடன் படிக்க: [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [எல்லைக் கருவி](../../../core_03.000_definitions_home.md#continuity-band), [அமைப்பு எல்லைகள்](../../../core_05.040_band_continuity.md#system-boundaries), [அமைப்பு எல்லை முழுமை](../../../core_05.040_band_continuity.md#system-boundary-integrity), [பொருண்மைத் தீர்மானம்](materiality_and_scrutiny.md#பரணமத-தரமனம), [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகள்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள), [அமைப்பு உருவாக்கம்](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), மற்றும் [வணிக உருவாக்கம்](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- இதனுடன் படிக்க: [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [எல்லைக் கருவி](../../../core_03.000_definitions_home.md#continuity-band), [அமைப்பு எல்லைகள்](../../../core_05.040_band_continuity.md#system-boundaries), [அமைப்பு எல்லை முழுமை](../../../core_05.040_band_continuity.md#system-boundary-integrity), [பொருண்மைத் தீர்மானம்](materiality_and_scrutiny.md#பரணமத-தரமனம), [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகள்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள), [அமைப்பு உருவாக்கம்](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), மற்றும் [வணிக உருவாக்கம்](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@
 
 - கீழ்வழி: கோட்பாடுகள்: [4. பேச்சுவார்த்தை செய்ய முடியாத கட்டுப்பாடுகள்: பாதுகாப்பும் உண்மையும்](../core_01_a_values_principles.md), [6. செயல்முறை மோதல் தீர்வு](apex_oversight_leg.md), மற்றும் [10.2.1 அறிவார்ந்த முழுமை பாதுகாப்பு](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), பொருள்ரீதியாகத் தொடர்புடைய சான்று உண்மை, பாதுகாப்பு, மதிப்பாய்வு, திருத்தத்துக்குக் கிடைத்தே இருக்க வேண்டிய இடம்.
 - தொகுதி உறுப்பு: [Def.O1 *வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சரிபார்ப்பு*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- இதனுடன் படிக்க: [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [பொறுப்புக்கூறல்](apex_accountability_leg.md#accountability), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [நடைமுறை நியாயம்](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [பாதுகாக்கப்பட்ட புகார் (ஊழல் வெளிப்படுத்தல்)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), மற்றும் [நிவாரணமும் சரிசெய்தலும்](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- இதனுடன் படிக்க: [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [பொறுப்புக்கூறல்](apex_accountability_leg.md#accountability), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [நடைமுறை நியாயம்](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [பாதுகாக்கப்பட்ட புகார் (ஊழல் வெளிப்படுத்தல்)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), மற்றும் [நிவாரணமும் சரிசெய்தலும்](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@
 
 - தொகுதி உறுப்பு: [Def.O1 *வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சரிபார்ப்பு*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - கீழ்வழி: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Class A/B/C அமைப்புகளுக்கான Type O அடிப்படை*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*வகைப்படுத்தலும் O/E/G உறவும்*); [அத்தியாயம் ஏழு §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*தரவு வகைகளும் கையாளுதல் மதிப்பீடும்*); [அத்தியாயம் ஏழு B பகுதி §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*சான்றளிப்புப் பதிவு*); [அத்தியாயம் ஏழு B பகுதி §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சவால் செய்யக்கூடிய தன்மை*).
-- இதனுடன் படிக்க: [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [இடர் வெளிப்படுத்தல்](transparency_and_audit.md#இடர-வளபபடததல), [எல்லைக் கருவி](../../../core_03.000_definitions_home.md#continuity-band), [அமைப்பு எல்லைகள்](../../../core_05.040_band_continuity.md#system-boundaries), [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [அமைப்பு சான்றளிப்புப் பதிவு](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [அமைப்பு வகைப்பாட்டுப் பதிவு](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [அமைப்புத் தரவு வகைகள் பதிவு](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [வகைப்பாடு-அளவிடப்பட்ட ஆட்சி](materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச), மற்றும் **[corpus_systems.md](../../../corpus_systems.md), CS-2 — தகவல் வகைகளும் கையாளுதலும்** (**Type O**).
+- இதனுடன் படிக்க: [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [இடர் வெளிப்படுத்தல்](transparency_and_audit.md#இடர-வளபபடததல), [எல்லைக் கருவி](../../../core_03.000_definitions_home.md#continuity-band), [அமைப்பு எல்லைகள்](../../../core_05.040_band_continuity.md#system-boundaries), [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [அமைப்பு சான்றளிப்புப் பதிவு](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [அமைப்பு வகைப்பாட்டுப் பதிவு](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [அமைப்புத் தரவு வகைகள் பதிவு](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [வகைப்பாடு-அளவிடப்பட்ட ஆட்சி](materiality_and_scrutiny.md#வகபபட-அளவடபபடட-ஆடச), மற்றும் **[corpus_systems.md](../../../corpus_systems.md), CS-2 — தகவல் வகைகளும் கையாளுதலும்** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@
     **முதன்மை மதிப்பீடு:** வெளிப்படுத்தப்பட்ட பொதுவை [எல்லைக் கருவி](../../../core_03.000_definitions_home.md#continuity-band), ஒதுக்கப்பட்ட தரம், [அமைப்பு எல்லைகளின்](../../../core_05.040_band_continuity.md#system-boundaries) சான்றளிக்கப்பட்ட எல்லையுடன் ஒப்பிடுங்கள். **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** கீழ் **Class A**, **Class B**, அல்லது **Class C** அமைப்புகளுக்கு **Type O** அடிப்படை பொருந்தும் இடத்தில், உறுதிப்படுத்துங்கள்:
     - [எல்லைக் கருவி](../../../core_03.000_definitions_home.md#continuity-band), [அமைப்பு வகைப்பாட்டுப் பதிவு](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [அமைப்புத் தரவு வகைகள் பதிவு](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [அமைப்பு சான்றளிப்புப் பதிவு](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (அல்லது கேட்கப்படும் உள்ளடக்கம்) இன் பயன்படக்கூடிய பொது பார்வை பொது அடிப்படை நம்பகத்தன்மையில் இருக்கிறதா;
     - நோக்கம், சார்பு அமைப்பு, இயக்க நிலை, பொருள் இடர், செயல்திறன், தோல்வி, ஆட்சி, தணிக்கை விளைவுகள், பாதிக்கப்படுவோர் விளைவுகள், அரசியலமைப்பு இணக்கம் ஒவ்வொன்றும் அடிப்படை ஆழத்தில் மூடப்படுகிறதா;
-    - சட்டபூர்வ பதிலீடுகள் இன்னும் பொருளுள்ள பொறுப்புக்கூறலையும் [சவால் செய்யக்கூடிய தன்மையையும்](../../../definitions/accountability_and_redress.md#contestability) தாங்குகிறதா; மற்றும்
+    - சட்டபூர்வ பதிலீடுகள் இன்னும் பொருளுள்ள பொறுப்புக்கூறலையும் [சவால் செய்யக்கூடிய தன்மையையும்](../../../z_subcore_definitions/accountability_and_redress.md#contestability) தாங்குகிறதா; மற்றும்
     - சட்டபூர்வ வெளிப்படுத்தல் உள்கட்டமைப்பு இருக்கும் இடத்தில் இலவச ஆன்லைன் கிடைக்கும் தன்மை நிற்கிறதா.
-  - **இரண்டாம் அளவு:** [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), மற்றும் [இடர் வெளிப்படுத்தல்](transparency_and_audit.md#இடர-வளபபடததல) — எந்தப் பொது விளைபொருள் இருந்தாலும் தளத்தைத் தோற்கடிக்கக்கூடிய இணை அளவுகள்.
+  - **இரண்டாம் அளவு:** [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), மற்றும் [இடர் வெளிப்படுத்தல்](transparency_and_audit.md#இடர-வளபபடததல) — எந்தப் பொது விளைபொருள் இருந்தாலும் தளத்தைத் தோற்கடிக்கக்கூடிய இணை அளவுகள்.
 
     **இரண்டாம் மதிப்பீடு:** முதன்மைப் பதிலைச் சோதிக்கும்போது இவற்றைத் தேடுங்கள்:
     - மெல்லிய சுருக்கங்கள்;
@@ -349,7 +349,7 @@
 
 - தொகுதி உறுப்பு: [Def.O1 *வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சரிபார்ப்பு*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - கீழ்வழி: மேற்பார்வை அளவீட்டுக் குடும்பம் (*அரசியலமைப்பு அளவாக வெளிப்படுத்தலும் உத்தரவாதமும்*); கோட்பாடுகள்: [அரசியலமைப்பு நான்மம்](../core_00_preamble.md#constitutional-tetrad) — **மேற்பார்வை** கால்; [4.1 பாதுகாப்பு](../core_01_a_values_principles.md#4-safety-harm-constraint); [அத்தியாயம் ஏழு §3.1 அமைப்பு எல்லையும் இடர் காரணிகளும்](../../../core_09.000_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) (*SAC மதிப்பீடு·வெளிப்படுத்தல் கால்*); [அத்தியாயம் ஏழு B பகுதி §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*அமைப்பு சான்றளிப்புப் பதிவு மீதான கண்டுபிடிப்புகள் — தனியாகப் பெயரிடப்பட்ட இடர் வெளிப்படுத்தல் பதிவு அல்ல*).
-- இதனுடன் படிக்க: [இடர் மதிப்பீடு](../../../core_05.040_band_continuity.md#risk-evaluation), [இடர்](../../../core_05.040_band_continuity.md#risk), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [பொது-மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](transparency_and_audit.md#பத-மறபரவ-அடபபட-வளபபடததல), [பாதுகாப்பு (கட்டுப்பாடு)](../../../core_05.040_band_continuity.md#safety-constraint), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), மற்றும் [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- இதனுடன் படிக்க: [இடர் மதிப்பீடு](../../../core_05.040_band_continuity.md#risk-evaluation), [இடர்](../../../core_05.040_band_continuity.md#risk), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [பொது-மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](transparency_and_audit.md#பத-மறபரவ-அடபபட-வளபபடததல), [பாதுகாப்பு (கட்டுப்பாடு)](../../../core_05.040_band_continuity.md#safety-constraint), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), மற்றும் [அமைப்பு இணக்கச் சான்றளிப்பு](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@
   - **முதன்மை அளவு:** [மேற்பார்வை அளவீட்டுக் குடும்பம்](apex_oversight_leg.md#oversight-measurement-family) — *உணர்வுள்ளோர் அமைப்புகள் பிரதிநிதித்துவப்படுத்துவதைப் பார்க்கவும், சரிபார்க்கவும், நம்பவும் முடியுமா?* இங்கே மதிப்பிடப்பட்ட அமைப்பு இடர் உண்மையில் அதற்குத் தேவைப்படும் உணர்வுள்ளோரை அடைகிறதா என்று கேட்கிறது — மதிப்பீடு எங்காவது இருக்கிறதா என்று மட்டும் அல்ல.
 
     **முதன்மை மதிப்பீடு:** வெளிப்படுத்தல் சரியான நேரத்தில், தீர்மானத்துக்குத் தொடர்புடையதாக, [வெளிப்படைத்தன்மையின்](transparency_and_audit.md#வளபபடததனம) கீழ் பொருள் பங்கிற்கு அளவிடப்படுகிறதா என்று கேளுங்கள். [இடர் மதிப்பீட்டுடன்](../../../core_05.040_band_continuity.md#risk-evaluation) சேர்த்துப் படியுங்கள் — மதிப்பீடு இல்லாத வெளிப்படுத்தல், அல்லது வெளிப்படுத்தல் இல்லாத மதிப்பீடு, இரண்டும் தோல்வி.
-  - **இரண்டாம் அளவு:** [இடர் மதிப்பீடு](../../../core_05.040_band_continuity.md#risk-evaluation), [பாதுகாப்பு (கட்டுப்பாடு)](../../../core_05.040_band_continuity.md#safety-constraint), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), மற்றும் [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம) — கோப்பில் எந்த இடர் சொற்றொடர் இருந்தாலும் வெளிப்படுத்தல் தோல்வியடைந்ததைக் காட்டக்கூடிய பிற சோதனைகள்.
+  - **இரண்டாம் அளவு:** [இடர் மதிப்பீடு](../../../core_05.040_band_continuity.md#risk-evaluation), [பாதுகாப்பு (கட்டுப்பாடு)](../../../core_05.040_band_continuity.md#safety-constraint), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), மற்றும் [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம) — கோப்பில் எந்த இடர் சொற்றொடர் இருந்தாலும் வெளிப்படுத்தல் தோல்வியடைந்ததைக் காட்டக்கூடிய பிற சோதனைகள்.
 
     **இரண்டாம் மதிப்பீடு:** முதன்மைப் பதிலைச் சோதிக்கும்போது, இடரை அறிய வேண்டிய உணர்வுள்ளோர் சரியான நேரத்தில் உண்மையில் புரியாமல் இருக்கச் செய்யும் உரைச் சுவர், புதைக்கப்பட்ட விவரம், உள்ளகத்தார் மட்டும் வழி, அல்லது தாமத அறிவிப்பைத் தேடுங்கள்.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@
 
 - தொகுதி உறுப்பு: [Def.O1 *வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சரிபார்ப்பு*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - கீழ்வழி: கோட்பாடுகள்: [அரசியலமைப்பு நான்மம்](../core_00_preamble.md#constitutional-tetrad) — **மேற்பார்வை** கால்; [§9 பொறுப்பான நிர்வாகமும் பரவலான புரிதலும்](../core_01_c_stewardship_capacity_principles.md), [10.2.1 அறிவார்ந்த முழுமை பாதுகாப்பு](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- இதனுடன் படிக்க: [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [பொது-மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](transparency_and_audit.md#பத-மறபரவ-அடபபட-வளபபடததல), [இடர் வெளிப்படுத்தல்](transparency_and_audit.md#இடர-வளபபடததல), [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), மற்றும் **[corpus_systems.md](../../../corpus_systems.md), CS-2 — தகவல் வகைகளும் கையாளுதலும்** (**Type O** — திறந்த பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தல் தரவு).
+- இதனுடன் படிக்க: [அறிவார்ந்த முழுமை](truth_and_publication.md#அறவரநத-மழம), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [பொது-மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](transparency_and_audit.md#பத-மறபரவ-அடபபட-வளபபடததல), [இடர் வெளிப்படுத்தல்](transparency_and_audit.md#இடர-வளபபடததல), [சரிபார்க்கக்கூடிய தன்மை](transparency_and_audit.md#சரபரககககடய-தனம), மற்றும் **[corpus_systems.md](../../../corpus_systems.md), CS-2 — தகவல் வகைகளும் கையாளுதலும்** (**Type O** — திறந்த பொது மேற்பார்வை அடிப்படை வெளிப்படுத்தல் தரவு).
 
 </details>
 
@@ -405,7 +405,7 @@
 - **அது என்ன**
   - **எல்லைக்குள்:** பாதிக்கப்படும் உணர்வுள்ளோருக்கு அமைப்பு வெளியே எப்படி நடந்துகொள்கிறது — வரம்புகள், நிச்சயமின்மை, அதை என்ன சார்ந்திருக்கிறது — பற்றி, அது என்ன செய்கிறது மற்றும் என்ன இடரை உருவாக்குகிறது என்று புரியும் அளவுக்குத் தகவல் கொடுப்பது. நியாயமான பாதுகாப்பு மற்றும் பாதுகாப்பு வரம்புகள் இன்னும் பொருந்துகின்றன, [அறிவார்ந்த முழுமையுடனும்](truth_and_publication.md#அறவரநத-மழம) [6.2 அறிவார்ந்த வெளிப்படுத்தல் கட்டுப்பாடுகளுடனும்](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints) இணக்கமாக இருக்க வேண்டும்.
     - பொருள் அமைப்பு, நிறுவனம், மன்றச் செயல்முறை, அல்லது ஒத்த ஆளப்படும் பகுதி சட்டபூர்வமாக ஆன்லைனில் வெளிப்படுத்த முடியும் என்றால், அந்த அடிப்படை வெளிப்படைத்தன்மை வெளிப்படுத்தல் [பொது-மேற்பார்வை அடிப்படை வெளிப்படுத்தல்](transparency_and_audit.md#பத-மறபரவ-அடபபட-வளபபடததல) பொருந்தும் இடத்தில் தரம் கேட்கும் அணுகல் மட்டத்தில் பொதுமக்களுக்கு இலவசமாக இருக்க வேண்டும் — கட்டணச் சுவர் பின்னால் அல்லது உள்ளகத்தாருக்கு மட்டும் அல்ல.
-    - மூலத் தரவை வெளிப்படுத்துவது சட்டபூர்வ பாதுகாப்புகளை உடைக்கும் என்றால், அமைப்பாளர் பொறுப்புக்கூறலையோ [சவால் செய்யக்கூடிய தன்மையையோ](../../../definitions/accountability_and_redress.md#contestability) காலி செய்யாமல், நியாயமாகச் சாத்தியமான வலிமையான வெளிப்படுத்தல் பதிலீட்டை ஆன்லைனில் இன்னும் வெளிப்படுத்த வேண்டும் — உதாரணமாக:
+    - மூலத் தரவை வெளிப்படுத்துவது சட்டபூர்வ பாதுகாப்புகளை உடைக்கும் என்றால், அமைப்பாளர் பொறுப்புக்கூறலையோ [சவால் செய்யக்கூடிய தன்மையையோ](../../../z_subcore_definitions/accountability_and_redress.md#contestability) காலி செய்யாமல், நியாயமாகச் சாத்தியமான வலிமையான வெளிப்படுத்தல் பதிலீட்டை ஆன்லைனில் இன்னும் வெளிப்படுத்த வேண்டும் — உதாரணமாக:
       - தொகுப்பு;
       - அடையாள நீக்கம்;
       - சுருக்க வெளிப்படுத்தல்;
@@ -440,7 +440,7 @@
   - **முதன்மை தோல்வி:**
     - பாதிக்கப்படும் உணர்வுள்ளோருக்குச் செயல்பாடு மற்றும் இடர் பற்றிய உண்மையான தீர்மான-தொடர்புடைய தெளிவு இல்லாமல், தரவுக் குவியல், ஆவண மலை, கட்டணச் சுவர், அல்லது உள்ளகத்தார் மட்டும் அணுகல்; அல்லது
     - கேட்கப்படும் இடத்தில் தகவல் சார்ந்த பங்கேற்பையோ [மேற்பார்வையையோ](apex_oversight_leg.md#oversight-constitutional) முன்கணிக்கத்தக்கவாறு தடுக்கும் பொருள் தவறு அல்லது வெளிப்படுத்தல்.
-  - **இரண்டாம் தோல்வி:** [தேவை](../../../definitions/harm_and_proportionality.md#necessity) மற்றும் [விகிதாசாரத்தை](../../../definitions/harm_and_proportionality.md#proportionality) நிறைவேற்றாமல், பொருள்ரீதியாகக் கேட்கப்படும் தெளிவைத் தோற்கடிக்கும் பாதுகாப்பு·பாதுகாப்புச் சட்டகத்தின் வரம்புகள்.
+  - **இரண்டாம் தோல்வி:** [தேவை](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) மற்றும் [விகிதாசாரத்தை](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) நிறைவேற்றாமல், பொருள்ரீதியாகக் கேட்கப்படும் தெளிவைத் தோற்கடிக்கும் பாதுகாப்பு·பாதுகாப்புச் சட்டகத்தின் வரம்புகள்.
   - **மூன்றாம் தோல்வி:** [பதிலீட்டு விலகல்](materiality_and_scrutiny.md#பதலடட-வலகல) நியாயமாகக் கவனிக்கப்படும் இடத்தில் வெளிப்படுத்தல் அளவு அல்லது வடிவத்தைத் தீர்மானகரமாகக் கையாளுதல்.
 
 ---
@@ -463,7 +463,7 @@
 
 - தொகுதி உறுப்பு: [Def.O1 *வெளிப்படைத்தன்மை, தணிக்கைத்தன்மை, சரிபார்ப்பு*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - அமைக்கும் தளம்: நடைமுறை உறுதிப்படுத்தல் அணுகலுக்கு [சரத்து XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility) (*உறுதிப்படுத்தல் அணுகல்*).
-- இதனுடன் படிக்க: [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), [விகிதாசாரம்](../../../definitions/harm_and_proportionality.md#proportionality), [சாத்தியம்](../../../definitions/harm_and_proportionality.md#feasibility), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட), மற்றும் [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகள்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள).
+- இதனுடன் படிக்க: [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [விகிதாசாரம்](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [சாத்தியம்](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட), மற்றும் [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகள்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள).
 
 </details>
 
@@ -474,9 +474,9 @@
 - **அது என்ன**
   - **எல்லைக்குள்:** அமைப்பு செயல், வெளியீடு, விளைவுகள் [தணிக்கைத்தன்மைக்கு](transparency_and_audit.md#தணககததனம) வெளியிலிருந்து உணரப்பட்டு, அளவிடப்பட்டு, சுயாதீனமாக உறுதிப்படுத்தப்பட முடியுமா. உறுப்பு நிபந்தனைகள்:
     - சுயாதீன உறுதிப்படுத்தல் அளவிடுவதற்கு முன் வெளி உணர்தன்மை;
-    - நடைமுறை அணுகல் ([சரத்து XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [சாத்தியம்](../../../definitions/harm_and_proportionality.md#feasibility));
+    - நடைமுறை அணுகல் ([சரத்து XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [சாத்தியம்](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - இயக்குநர் சுயகூற்றிலிருந்து சுயாதீனம்;
-    - [விகிதாசாரம்](../../../definitions/harm_and_proportionality.md#proportionality) மற்றும் [பொருள் தாக்கத்தின்](materiality_and_scrutiny.md#பரள-தககம) கீழ் விகிதாசார சுமை; மற்றும்
+    - [விகிதாசாரம்](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) மற்றும் [பொருள் தாக்கத்தின்](materiality_and_scrutiny.md#பரள-தககம) கீழ் விகிதாசார சுமை; மற்றும்
     - சாதாரண அழுத்தம், தவறான பயன்பாடு, [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகளின்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள) கீழ் நம்பகத்தன்மை.
   - **எல்லைக்கு வெளியே:**
     - உள்ளக தொலை அளவீடு அல்லது இயக்குநர்-எதிரே அளவீடு மட்டும்; அல்லது
@@ -499,11 +499,11 @@
   - **இரண்டாம் அளவு:** [மேற்பார்வை அளவீட்டுக் குடும்பம்](apex_oversight_leg.md#oversight-measurement-family) — *உணர்வுள்ளோர் அமைப்புகள் பிரதிநிதித்துவப்படுத்துவதைப் பார்க்கவும், சரிபார்க்கவும், நம்பவும் முடியுமா?* இங்கே கவனிக்கப்பட்ட செயல் நடைமுறையில் மீண்டும் செய்யக்கூடிய முறையால் சுயாதீனமாக உறுதிப்படுத்தப்பட முடியுமா என்று கேட்கிறது.
 
     **இரண்டாம் மதிப்பீடு:** இவற்றைச் செய்யும் முறையால் சுயாதீன உறுதிப்படுத்தலை உறுதிப்படுத்துங்கள்:
-    - பாதிக்கப்பட்டு சரியாக அதிகாரமளிக்கப்பட்ட தரப்பு உண்மையில் செய்ய முடியும் ([சரத்து XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [சாத்தியம்](../../../definitions/harm_and_proportionality.md#feasibility));
+    - பாதிக்கப்பட்டு சரியாக அதிகாரமளிக்கப்பட்ட தரப்பு உண்மையில் செய்ய முடியும் ([சரத்து XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [சாத்தியம்](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - உள்ளகக் கூற்றுகள் அல்லது ஊகிக்கப்பட்ட நோக்கம் அல்ல, வெளியிலிருந்து உணரப்படும் சான்றில் அமர்கிறது;
-    - [விகிதாசாரம்](../../../definitions/harm_and_proportionality.md#proportionality) மற்றும் [பொருள் தாக்கத்தின்](materiality_and_scrutiny.md#பரள-தககம) கீழ் அமைப்பு தாக்கத்துக்கு அளவிடப்படுகிறது; மற்றும்
+    - [விகிதாசாரம்](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) மற்றும் [பொருள் தாக்கத்தின்](materiality_and_scrutiny.md#பரள-தககம) கீழ் அமைப்பு தாக்கத்துக்கு அளவிடப்படுகிறது; மற்றும்
     - சாதாரண அழுத்தம், தவறான பயன்பாடு, [எதிர்மறை, அளவிடப்பட்ட, சுரண்டப்பட்ட நிபந்தனைகளின்](materiality_and_scrutiny.md#எதரமற-அளவடபபடட-சரணடபபடட-நபநதனகள) கீழ் நம்பகமாக இருக்கிறது.
-  - **மூன்றாம் அளவு:** [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [பொருள் தாக்கம்](materiality_and_scrutiny.md#பரள-தககம), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), மற்றும் [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) — முறை பெயரளவில் ஆவணப்படுத்தப்பட்டாலும் உறுதிப்படுத்தலைத் தோற்கடிக்கக்கூடிய இணை அளவுகள்.
+  - **மூன்றாம் அளவு:** [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [பொருள் தாக்கம்](materiality_and_scrutiny.md#பரள-தககம), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), மற்றும் [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) — முறை பெயரளவில் ஆவணப்படுத்தப்பட்டாலும் உறுதிப்படுத்தலைத் தோற்கடிக்கக்கூடிய இணை அளவுகள்.
 
     **மூன்றாம் மதிப்பீடு:** முதன்மை மற்றும் இரண்டாம் பதில்களைச் சோதிக்கும்போது, வழி காகிதத்தில் இருந்தாலும் மேலே உள்ள உறுப்பு நிபந்தனைகளில் ஏதேனும் தோல்வியடையும் உறுதிப்படுத்தலைத் தேடுங்கள்.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@
 <a id="verifiability-c"></a>
 - **எது நிற்க வேண்டும்**
   - **முதன்மை தோல்வி:**
-    - [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability), அல்லது சுயாதீன உறுதிப்படுத்தலைத் தோற்கடிக்கும் போதாத வெளி உணர்தன்மை;
+    - [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability), அல்லது சுயாதீன உறுதிப்படுத்தலைத் தோற்கடிக்கும் போதாத வெளி உணர்தன்மை;
     - [தணிக்கைத்தன்மை](transparency_and_audit.md#தணககததனம), [வெளிப்படைத்தன்மை](transparency_and_audit.md#வளபபடததனம), அல்லது [உண்மை (அரசியலமைப்புக் கட்டுப்பாடு)](truth_and_publication.md#உணம-அரசயலமபபக-கடடபபட) கீழ் உறுதிப்படுத்த முடியாத கூற்றுகள்; அல்லது
     - வெளியிலிருந்து உணரப்பட்டுச் சுயாதீனமாக உறுதிப்படுத்தப்பட்ட செயலின் நிரூபணமாக இயக்குநர் சுயகூற்றைப் பயன்படுத்துதல்.
   - **இரண்டாம் தோல்வி:**
@@ -525,4 +525,4 @@
     - தாழ்ந்த தாக்கத்துக்கு அதிகமான, அல்லது உயர் தாக்கத்துக்கு முறைசார்ந்த சுமையின் உறுதிப்படுத்தல்;
     - சுயாதீனமும் தகுதியும் உள்ள மதிப்பாய்வாளர் கேட்கப்படும் சான்று மற்றும் அணுகலால் மீண்டும் செய்ய முடியாத உறுதிப்படுத்தல்; அல்லது
     - [நியாயமாக முன்கூட்டியே காணக்கூடிய](truth_and_publication.md#நயயமக-மனகடடய-கணககடயத) இயக்கம், சீரழிவு, அளவிடல், அல்லது எதிர்மறை நிபந்தனைகளின் கீழ் நம்பகமற்றதாகும் உறுதிப்படுத்தல்.
-  - **மூன்றாம் தோல்வி:** [சவால் செய்யக்கூடிய தன்மை](../../../definitions/accountability_and_redress.md#contestability) அல்லது பிற உறுப்பு நிபந்தனைகள் நடைமுறையில் இல்லாமல் காகிதத்தில் மட்டும் இருக்கும் உறுதிப்படுத்தல் வழி.
+  - **மூன்றாம் தோல்வி:** [சவால் செய்யக்கூடிய தன்மை](../../../z_subcore_definitions/accountability_and_redress.md#contestability) அல்லது பிற உறுப்பு நிபந்தனைகள் நடைமுறையில் இல்லாமல் காகிதத்தில் மட்டும் இருக்கும் உறுதிப்படுத்தல் வழி.

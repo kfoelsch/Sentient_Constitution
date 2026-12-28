@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - Origem: [Capítulo Dois §1 — Propósito e papel](../core_02_definition_structure.md#1-propósito-e-papel); [Capítulo Dois §2 Exigência de integridade da definição](../core_02_definition_structure.md#2-exigência-de-integridade-da-definição); [Capítulo Três §2 — Não conformidade a partir de conduta observável do sistema](../core_03_definition_integrity.md#2-não-conformidade-a-partir-de-conduta-observável-do-sistema).
 - Destino: [Capítulo Quatro §§1 e 4 — Execução exclusiva e alocação do ônus; Padrão de evidência de conformidade](../core_04_burden_traceability_verification.md#1-execução-exclusiva-e-alocação-do-ônus); [Capítulo Oito — Modelo de contribuição, infração e trajetória](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Perfil de achado de não conformidade](../../../core_05.035_band_accountability.md#non-compliance-finding-profile).
-- Ler com: [Capítulo Um §11.3 Detecção de desalinhamento](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) e [§11.4 Correção de desalinhamento e resposta à captura](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — o **desalinhamento constitucional** é divergência de administração responsável e de incentivos; não é um rótulo substituto da **não conformidade**; [Risco residual / desalinhamento](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — risco residual delimitado depois da mitigação; [Certificação de alinhamento do sistema](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — ponte de certificação no Capítulo Sete, não o veredito geral de não conformidade.
+- Ler com: [Capítulo Um §11.3 Detecção de desalinhamento](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) e [§11.4 Correção de desalinhamento e resposta à captura](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — o **desalinhamento constitucional** é divergência de administração responsável e de incentivos; não é um rótulo substituto da **não conformidade**; [Risco residual / desalinhamento](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — risco residual delimitado depois da mitigação; [Certificação de alinhamento do sistema](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — ponte de certificação no Capítulo Sete, não o veredito geral de não conformidade.
 
 </details>
 
@@ -30,12 +30,12 @@
     A conduta evasiva que estreita o significado pleno, a avaliação ou os requisitos do mundo real de uma definição conta como não conformidade sob o [Capítulo Três](../core_03_definition_integrity.md#capítulo-três-integridade-da-definição-evasão-e-não-conformidade). A mesma disciplina aplica-se às obrigações constitucionais fora de uma só definição-folha onde os Capítulos Dois a Quatro governam a interpretação, a evidência e a rastreabilidade.
   - **Fora do âmbito:**
     - o **desalinhamento constitucional** na camada de administração responsável e incentivos (Capítulo Um §11);
-    - [Risco residual / desalinhamento](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) como estado de risco delimitado depois da mitigação;
+    - [Risco residual / desalinhamento](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) como estado de risco delimitado depois da mitigação;
     - o status de certificação de alinhamento do sistema sob o Capítulo Sete; e
     - os rótulos de casela do eixo de infração do Capítulo Oito (esses classificam achados verificados e não redefinem se uma definição se cumpre).
 <a id="non-compliance-a"></a>
 - **Como medir e avaliar**
-  - **Medida primária:** Materialidade Integrativa — a [Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality-determination) escala a intensidade do dever sob a [aposta material](../core_00_preamble.md#material-stake); não é uma categoria de medição separada.
+  - **Medida primária:** Materialidade Integrativa — a [Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination) escala a intensidade do dever sob a [aposta material](../core_00_preamble.md#material-stake); não é uma categoria de medição separada.
 
     **Avaliação primária:** Julgue por:
     - conduta observável;

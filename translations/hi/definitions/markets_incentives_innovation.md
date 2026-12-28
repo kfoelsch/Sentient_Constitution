@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
 
 - संवैधानिक वारंट: [अध्याय एक §19.1.3 उत्तरदायी प्रबंधन और ऑपरेटर एप्लिकेशन] (../../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) के तहत, इनाम वैध रूप से [उत्पादक क्षमता] (../../core_05.040_band_continuity.md#productive-capacity) और [संवैधानिक दक्षता] (../../core_05.040_band_continuity.md#constitutional-efficiency) को ट्रैक कर सकता है; [परिहार्य बोझ](../../../core_05.040_band_continuity.md#avoidable-burden) पुरस्कृत व्यस्त कार्य, भंडारण, या बाड़ेबंदी घर्षण से बचाता है जो बिना किसी संवैधानिक उद्देश्य के पूरा होता है।
-- प्रत्यक्ष संवैधानिक प्रभाव वाले नवाचारों के लिए, लोक लाभ अध्याय आठ के अधीन योगदान परिमाण के एक माप के रूप में [जीवनकाल-समतुल्य इकाई (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) से आंका जा सकता है।
+- प्रत्यक्ष संवैधानिक प्रभाव वाले नवाचारों के लिए, लोक लाभ अध्याय आठ के अधीन योगदान परिमाण के एक माप के रूप में [जीवनकाल-समतुल्य इकाई (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) से आंका जा सकता है।
 
 </details>
 
@@ -30,8 +30,8 @@
       - समीक्षा-योग्य हो; और
       - न्यायोचित हो।
     - आरोपण अपवर्जन नहीं है; श्रेय और स्रोत इतिहास किसी अपवर्जन के समाप्त होने के बाद भी रह सकते हैं।
-    - वहाँ लागू होता है जहाँ पुरस्कार संरचनाएँ [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), या [अर्थपूर्ण अभिकर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) को प्रभावित कर सकें।
-  - **निर्भर करता है:** [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity), [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality), और [प्रणालीगत लॉक-इन](../../../core_05.040_band_continuity.md#systemic-lock-in) — रचनात्मक सीमाएँ। कोई भी अपवर्जन आवश्यकता- और आनुपातिकता-न्यायोचित होना चाहिए, और उपयोग पर नियंत्रण इनमें कठोर नहीं होना चाहिए:
+    - वहाँ लागू होता है जहाँ पुरस्कार संरचनाएँ [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), या [अर्थपूर्ण अभिकर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) को प्रभावित कर सकें।
+  - **निर्भर करता है:** [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), और [प्रणालीगत लॉक-इन](../../../core_05.040_band_continuity.md#systemic-lock-in) — रचनात्मक सीमाएँ। कोई भी अपवर्जन आवश्यकता- और आनुपातिकता-न्यायोचित होना चाहिए, और उपयोग पर नियंत्रण इनमें कठोर नहीं होना चाहिए:
     - स्थायी कमी;
     - प्रणालीगत लॉक-इन; या
     - मरम्मत, अंतःक्रियाशीलता, अधिगम, सुरक्षा कार्य, सत्यनिष्ठ प्रकटीकरण, या अधो प्रयोग का दमन।
@@ -49,7 +49,7 @@
     **प्राथमिक आकलन:** नवाचार-पुरस्कार दावों का इस क्रम में आकलन करें:
     1. **वास्तविक योगदान पहचानें:** विकास भार, प्रकटीकरण पर्याप्तता, और लोक लाभ आँकें। पुरस्कार के लिए वास्तविक योगदान और स्वतंत्र समझ, लेखापरीक्षा, तथा बाद के कार्यान्वयन के लिए पर्याप्त प्रकटीकरण चाहिए — केवल न्यायोचित अस्थायी सीमाओं के अधीन।
     2. **आरोपण को अपवर्जन से अलग करें:** दावेदार किसी अपवर्जन अवधि के समाप्त होने के बाद श्रेय, उत्पत्ति, और मान्यता रख सकता है। ये हित स्वयं मरम्मत, पुनःउपयोग, अनुकूलता, अनुसंधान, शिक्षा, प्रवासन, या लोक-हित कार्यान्वयन पर नियंत्रण न्यायोचित नहीं ठहराते।
-    3. **आवश्यकता और आनुपातिकता जाँचें:** पूछें कि अनन्यता की ज़रूरत है भी या नहीं। पूछें कि वही या अधिक लोक लाभ कम-प्रतिबंधक पुरस्कार उपकरणों से आ सकता है या नहीं। कोई भी अपवर्जन [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality) के अधीन संकीर्ण, समय-सीमाबद्ध, और समीक्षा-योग्य होना चाहिए।
+    3. **आवश्यकता और आनुपातिकता जाँचें:** पूछें कि अनन्यता की ज़रूरत है भी या नहीं। पूछें कि वही या अधिक लोक लाभ कम-प्रतिबंधक पुरस्कार उपकरणों से आ सकता है या नहीं। कोई भी अपवर्जन [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) के अधीन संकीर्ण, समय-सीमाबद्ध, और समीक्षा-योग्य होना चाहिए।
     4. **संदर्भ के अनुसार स्केल करें:** विश्लेषण समायोजित करें:
        - प्रणाली वर्ग;
        - [निर्भरता](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - डाउनस्ट्रीम: सिद्धांत: [अध्याय एक §19.3 मिसलिग्न्मेंट डिटेक्शन] (../../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (1.010 §19.3)।
 - डाउनस्ट्रीम: सिद्धांत: [अध्याय एक §19.4 मिसलिग्न्मेंट सुधार और कैप्चर रिस्पांस] (../../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) (1.010 §19.4)।
 - समूह घटक: [प्रोत्साहन संरेखण, स्थानापन्न अखंडता और आकस्मिक निपटान](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- साथ पढ़ें: [*शासन वास्तुकला, निगरानी, निर्भरता, विकेंद्रीकरण, संकेंद्रण, बाज़ार संरचना और निकास-मार्ग अखंडता*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) जहाँ निर्भरता, संकेंद्रण, शासन-रूप प्रोत्साहन, या निकास-गुणवत्ता विश्लेषण तात्विक रूप से लागू हो; [अध्याय पाँच *आकस्मिक दावा, घटना-अनुबंध बाज़ार, संयोग का खेल, और आंतरिक लाभ*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) जहाँ आकस्मिक संरचनाएँ तात्विक रूप से लागू हों; प्रणाली कब्ज़ा, स्थानापन्न-संकेत विचलन, सत्य (संवैधानिक बंधन), ज्ञानमीमांसीय अखंडता, और अर्थपूर्ण अभिकर्तृत्व।
+- साथ पढ़ें: [*शासन वास्तुकला, निगरानी, निर्भरता, विकेंद्रीकरण, संकेंद्रण, बाज़ार संरचना और निकास-मार्ग अखंडता*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) जहाँ निर्भरता, संकेंद्रण, शासन-रूप प्रोत्साहन, या निकास-गुणवत्ता विश्लेषण तात्विक रूप से लागू हो; [अध्याय पाँच *आकस्मिक दावा, घटना-अनुबंध बाज़ार, संयोग का खेल, और आंतरिक लाभ*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) जहाँ आकस्मिक संरचनाएँ तात्विक रूप से लागू हों; प्रणाली कब्ज़ा, स्थानापन्न-संकेत विचलन, सत्य (संवैधानिक बंधन), ज्ञानमीमांसीय अखंडता, और अर्थपूर्ण अभिकर्तृत्व।
 
 </details>
 
@@ -156,10 +156,10 @@
     - [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [जोखिम](../../../core_05.040_band_continuity.md#risk);
     - [हानि](../../../core_05.035_band_accountability.md#harm); और
-    - [अर्थपूर्ण अभिकर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency)।
+    - [अर्थपूर्ण अभिकर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)।
 
     जब इस समूह के अधीन कोई अधिक विशिष्ट बाल विषय तात्विक रूप से दाँव पर हो, उस बाल के आकलन पथ का अनुसरण करें।
-  - **द्वितीयक माप:** [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और [अर्थपूर्ण अभिकर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) — सह-माप जो संरेखण हरा सकते हैं भले नाममात्र लक्ष्य संतुष्ट दिखें।
+  - **द्वितीयक माप:** [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और [अर्थपूर्ण अभिकर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — सह-माप जो संरेखण हरा सकते हैं भले नाममात्र लक्ष्य संतुष्ट दिखें।
 
     **द्वितीयक आकलन:** प्राथमिक माप जाँचते समय पूछें कि ये सह-माप अभी भी विसंरेखण दिखाते हैं या नहीं भले आधिकारिक स्कोर अच्छे दिखें। [प्रणाली कब्ज़ा](../../../core_05.040_band_continuity.md#system-capture) शामिल करें (संकेंद्रित या छिपी नियंत्रण संरचनाएँ जो चुनौती या निगरानी हरा दें जहाँ तात्विक रूप से लागू हो)।
   - **तृतीयक माप:** [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) — जहाँ पुरस्कार पथ, मेट्रिक, या शासन संकेत वास्तविक संवैधानिक परिणामों का स्थान लें।
@@ -206,7 +206,7 @@
 
 - **यह क्या है**
   - **दायरे में:** अभिकर्ताओं, संचालकों, या संघटक घटकों पर काम करने वाली प्रोत्साहन संरचनाएँ — पुरस्कार पथ, लक्ष्य, शासन संकेत, और तुलनीय संरचनाएँ जो विलंबित और समेकित प्रभावों के आर-पार आचरण को पूर्वानुमेय रूप से आकार दें।
-  - **निर्भर करता है:** [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [विश्वास](../../../core_05.040_band_continuity.md#trust), और [अर्थपूर्ण अभिकर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) — रचनात्मक संरेखण लक्ष्य। प्रोत्साहन संरचनाएँ इन सीमाओं से और न्यायोचित [विश्वास](../../../core_05.040_band_continuity.md#trust) के अनुकूल प्रणालीगत स्थिरता से संरेखित रहें।
+  - **निर्भर करता है:** [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [विश्वास](../../../core_05.040_band_continuity.md#trust), और [अर्थपूर्ण अभिकर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — रचनात्मक संरेखण लक्ष्य। प्रोत्साहन संरचनाएँ इन सीमाओं से और न्यायोचित [विश्वास](../../../core_05.040_band_continuity.md#trust) के अनुकूल प्रणालीगत स्थिरता से संरेखित रहें।
   - **दायरे से बाहर:** अल्पकाल स्थानीय पुरस्कार ट्यूनिंग जो सुरक्षा, सत्य, विश्वास, या अर्थपूर्ण अभिकर्तृत्व सीमाओं के विरुद्ध विलंबित या समेकित आचरण आकार न दे।
   - **साथ पढ़ें:** [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) जहाँ स्कोर या मेट्रिक उन सीमाओं के विरुद्ध वास्तविक परिणाम छिपा सकें — [प्रोत्साहन संरेखण](markets_incentives_innovation.md#परतसहन-सरखण) तृतीयक स्तर पर स्वामित्व।
 - **कैसे मापें और आकलन करें**
@@ -231,7 +231,7 @@
 
 - अधो: सिद्धांत: [अध्याय एक §11.5 आकस्मिक दावे, संयोग के खेल, और घटना-अनुबंध बाज़ार](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)।
 - समूह घटक: [प्रोत्साहन संरेखण, स्थानापन्न अखंडता और आकस्मिक निपटान](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- साथ पढ़ें: [प्रोत्साहन संरेखण](markets_incentives_innovation.md#परतसहन-सरखण); [आकस्मिक दावा, घटना-अनुबंध बाज़ार, संयोग का खेल, और आंतरिक लाभ](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)।
+- साथ पढ़ें: [प्रोत्साहन संरेखण](markets_incentives_innovation.md#परतसहन-सरखण); [आकस्मिक दावा, घटना-अनुबंध बाज़ार, संयोग का खेल, और आंतरिक लाभ](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)।
 
 </details>
 
@@ -240,7 +240,7 @@
 *साधारण शब्दों में: दाँव, पूर्वानुमान बाज़ार, और संयोग-आधारित भुगतान अवैध हानि, आंतरिक शक्ति, या सार्वजनिक या विश्वासाश्रित निर्णयों के मरोड़ को पुरस्कृत न करें।*
 
 - **यह क्या है**
-  - **दायरे में:** [आकस्मिक दावा](../../../definitions/markets_incentives_innovation.md#contingent-claim) संरचनाएँ, [संयोग का खेल](../../../definitions/markets_incentives_innovation.md#game-of-chance) और [घटना-अनुबंध बाज़ार](../../../definitions/markets_incentives_innovation.md#event-contract-market) रूपों सहित, जहाँ तात्विक रूप से प्रासंगिक हों।
+  - **दायरे में:** [आकस्मिक दावा](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) संरचनाएँ, [संयोग का खेल](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) और [घटना-अनुबंध बाज़ार](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) रूपों सहित, जहाँ तात्विक रूप से प्रासंगिक हों।
   - **दायरे से बाहर:**
     - साधारण स्थिर-दायित्व अनुबंध या विनिमय जो आकस्मिक-दावा, संयोग-के-खेल, या घटना-अनुबंध रूप न हों; या
     - निपटान कीमतें या बाज़ियाँ केवल बाज़ार संकेत के रूप में —
@@ -250,20 +250,20 @@
   - **प्राथमिक माप:** [जवाबदेही मापन परिवार](apex_accountability_leg.md#accountability-measurement-family) — *क्या पुरस्कार संरचनाएँ, बाज़ार शक्ति और उत्तरदेयता कर्तव्यों को वास्तविक रखती हैं?* इसे यहाँ पूछने के लिए इस्तेमाल करें कि दाँव, पूर्वानुमान बाज़ार, और संयोग-आधारित भुगतान अवैध हानि, आंतरिक शक्ति, या सार्वजनिक या विश्वासाश्रित निर्णयों के मरोड़ को पुरस्कृत करने से बचते हैं या नहीं।
 
 **प्राथमिक मूल्यांकन:** ऐसी प्रणालियों को [अध्याय एक §19.5 आकस्मिक दावे, संभावना के खेल, और घटना-अनुबंध बाजार] (../../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets) को पूरा करना होगा, जिसमें शामिल हैं:
-    - संज्ञ प्राणी जिन घटनाओं पर दाँव लगा सकें या निपटान कर सकें उन पर [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality) लागू करें;
+    - संज्ञ प्राणी जिन घटनाओं पर दाँव लगा सकें या निपटान कर सकें उन पर [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) लागू करें;
     - परिणाम-समाधान निष्पक्ष और स्वतंत्र रखें — जहाँ व्यवहार्य हो एक से अधिक स्रोत इस्तेमाल करें, और विवाद पथ चुनौती के लिए खुले रखें;
     - कोई कर्ता कितना संकेंद्रण, लीवरेज, और जोखिम ले सकता है सीमित करें, संज्ञ प्राणी और व्यापक प्रणाली कितने असुरक्षित हैं उसके अनुसार स्केल;
     - समन्वय और उच्च-स्केल शर्तों के अधीन दुरुपयोग जाँचें; और
     - कीमतों और बाज़ियों को केवल बाज़ार संकेत मानें — स्वयं सत्य या अनुपालन का प्रमाण नहीं; अन्य उच्च-प्रभाव निर्णयों जैसे वही साक्ष्य मानक इस्तेमाल करें।
-  - **द्वितीयक माप:** [जोखिम](../../../core_05.040_band_continuity.md#risk), [समाधान-मार्गों का कब्ज़ा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), और [आंतरिक लाभ](../../../definitions/markets_incentives_innovation.md#insider-advantage) — अखंडता अधिरोपण जो आकस्मिक-निपटान संरेखण हरा सकते हैं भले §11.5 डिज़ाइन नियंत्रण संतुष्ट दिखें।
+  - **द्वितीयक माप:** [जोखिम](../../../core_05.040_band_continuity.md#risk), [समाधान-मार्गों का कब्ज़ा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), और [आंतरिक लाभ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — अखंडता अधिरोपण जो आकस्मिक-निपटान संरेखण हरा सकते हैं भले §11.5 डिज़ाइन नियंत्रण संतुष्ट दिखें।
 
     **द्वितीयक आकलन:** प्राथमिक माप जाँचते समय पूछें कि ये अधिरोपण अभी भी विसंरेखण दिखाते हैं या नहीं:
     - परिणाम-हेरफेर [जोखिम](../../../core_05.040_band_continuity.md#risk);
-    - [समाधान-मार्गों का कब्ज़ा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); या
-    - [आंतरिक लाभ](../../../definitions/markets_incentives_innovation.md#insider-advantage) या अन्य विशेषाधिकार-सूचना मार्ग।
+    - [समाधान-मार्गों का कब्ज़ा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); या
+    - [आंतरिक लाभ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) या अन्य विशेषाधिकार-सूचना मार्ग।
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **क्या टिकना चाहिए**
-  - **प्राथमिक विफलता:** [आकस्मिक दावा](../../../definitions/markets_incentives_innovation.md#contingent-claim), [संयोग का खेल](../../../definitions/markets_incentives_innovation.md#game-of-chance), या [घटना-अनुबंध बाज़ार](../../../definitions/markets_incentives_innovation.md#event-contract-market) के भीतर निपटान संरचनाएँ जो पूर्वानुमेय रूप से पुरस्कृत करें:
+  - **प्राथमिक विफलता:** [आकस्मिक दावा](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [संयोग का खेल](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance), या [घटना-अनुबंध बाज़ार](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) के भीतर निपटान संरचनाएँ जो पूर्वानुमेय रूप से पुरस्कृत करें:
     - अवैध हानि;
     - गैर-सार्वजनिक शक्ति से भ्रष्ट लाभ; या
     - विश्वासाश्रित या सार्वजनिक निर्णयों का तात्विक विरूपण

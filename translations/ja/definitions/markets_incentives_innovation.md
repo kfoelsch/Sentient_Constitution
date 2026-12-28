@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -11,7 +11,7 @@
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - あわせて読む：[生産能力](../../../core_05.040_band_continuity.md#productive-capacity-constitutional)、[憲法上の効率](../../../core_05.040_band_continuity.md#constitutional-efficiency)、および [回避可能な負担](../../../core_05.040_band_continuity.md#avoidable-burden) — [第一章 §11.1.3 責務ある管理と運用者への適用](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) のもとでの適法な報酬の追跡についての憲法上の保証；申立人が能力または効率の利得によって排他を正当化するところでは、それらの主張は [§11.1.5 憲法上の成果主張の規律](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline) のもとで成果へ追跡可能でなければならない。
-- 直接の憲法上の影響を持つ革新については、公共の便益は、第八章のもとでの貢献の大きさの測定として [寿命等価単位（LEQU）](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) を用いて評価してよい。
+- 直接の憲法上の影響を持つ革新については、公共の便益は、第八章のもとでの貢献の大きさの測定として [寿命等価単位（LEQU）](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) を用いて評価してよい。
 
 </details>
 
@@ -29,8 +29,8 @@
       - 審査可能；および
       - 正当化されている。
     - 帰属は排他ではない；クレジットと源の履歴は、いかなる排他が終わった後も持続してよい。
-    - 報酬構造が [福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、または [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency) に影響しうるところで適用される。
-  - **依存するもの：** [必要性](../../../definitions/harm_and_proportionality.md#necessity)、[比例性](../../../definitions/harm_and_proportionality.md#proportionality)、および [システム的閉じ込め](../../../core_05.040_band_continuity.md#systemic-lock-in) — 構成的な境界。いかなる排他も必要性と比例性によって正当化されなければならず、利用の制御は次に固まってはならない：
+    - 報酬構造が [福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、または [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) に影響しうるところで適用される。
+  - **依存するもの：** [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)、[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)、および [システム的閉じ込め](../../../core_05.040_band_continuity.md#systemic-lock-in) — 構成的な境界。いかなる排他も必要性と比例性によって正当化されなければならず、利用の制御は次に固まってはならない：
     - 恒久的希少；
     - システム的閉じ込め；または
     - 修理、相互運用性、学習、安全作業、真実の開示、または下流の実験の抑圧。
@@ -48,7 +48,7 @@
     **第一次の評価：** 革新の報酬の主張をこの順序で評価せよ：
     1. **本物の貢献を識別せよ：** 開発の負担、開示の十分性、公共の便益を評価せよ。報酬は本物の貢献と、独立した理解、監査、後の実施に足りる開示を求める — 正当化された一時的限度にのみ服する。
     2. **帰属を排他から分けよ：** 申立人は、いかなる排他期間が終わった後もクレジット、来歴、承認を保ってよい。これらの利害は、それ自体では修理、再利用、互換性、研究、教育、移行、または公共の利益の実施の制御を正当化しない。
-    3. **必要性と比例性を試験せよ：** 排他がそもそも必要かを問え。同じまたはより大きな公共の便益が、より制限の少ない報酬の道具を通じて来うるかを問え。いかなる排他も、[必要性](../../../definitions/harm_and_proportionality.md#necessity) と [比例性](../../../definitions/harm_and_proportionality.md#proportionality) のもとで狭く、時間で有界、審査可能でなければならない。
+    3. **必要性と比例性を試験せよ：** 排他がそもそも必要かを問え。同じまたはより大きな公共の便益が、より制限の少ない報酬の道具を通じて来うるかを問え。いかなる排他も、[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) と [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) のもとで狭く、時間で有界、審査可能でなければならない。
     4. **文脈に応じて尺度を合わせよ：** 分析を次に応じて調整せよ：
        - システムのクラス；
        - [依存](../../../core_05.040_band_continuity.md#dependency)；
@@ -127,7 +127,7 @@
 - 位置ずれ検出: [第 1 章 §19.3 位置ずれ検出](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (1.010 §19.3)。
 - アクティブな修正とキャプチャのエスカレーション: [第 1 章 §19.4 位置ずれの修正とキャプチャの応答](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) (1.010 §19.4)。
 - クラスター構成要素：[誘因整合、代替指標の誠実性、偶発的決済](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- あわせて読む：依存、集中、統治形態の誘因、または退出の質の分析が実質的に関わるところでは [*統治アーキテクチャ、監督、依存、分散、集中、市場構造、および退出経路の誠実性*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)；偶発的構造が実質的に関わるところでは [第五章 《偶発的請求、事象契約市場、機会のゲーム、内部者優位》](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)；システム捕捉、代替指標の乖離、真理（憲法上の制約）、認識的誠実性、意味ある行為主体性。
+- あわせて読む：依存、集中、統治形態の誘因、または退出の質の分析が実質的に関わるところでは [*統治アーキテクチャ、監督、依存、分散、集中、市場構造、および退出経路の誠実性*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)；偶発的構造が実質的に関わるところでは [第五章 《偶発的請求、事象契約市場、機会のゲーム、内部者優位》](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)；システム捕捉、代替指標の乖離、真理（憲法上の制約）、認識的誠実性、意味ある行為主体性。
 
 </details>
 
@@ -155,10 +155,10 @@
     - [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint)；
     - [リスク](../../../core_05.040_band_continuity.md#risk)；
     - [危害](../../../core_05.035_band_accountability.md#harm)；および
-    - [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency)。
+    - [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)。
 
     この群のもとでより特定の子主題が実質的に争点であるときは、その子の評価経路に従え。
-  - **第二次の測定：** [福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint)、[認識的誠実性](truth_and_publication.md#認識的誠実性)、および [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency) — 名目の目標が充足されて見えるときでも整合を打ち負かしうる共測定。
+  - **第二次の測定：** [福祉](../../../core_05.040_band_continuity.md#wellbeing)、[安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint)、[認識的誠実性](truth_and_publication.md#認識的誠実性)、および [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — 名目の目標が充足されて見えるときでも整合を打ち負かしうる共測定。
 
     **第二次の評価：** 第一次の測定を点検するとき、公式の点が良く見えてもこれらの共測定がなお不整合を示すかを問え。実質的に関わるところでは [システム捕捉](../../../core_05.040_band_continuity.md#system-capture) を含めよ（争訟または監督を打ち負かす、集中したまたは隠された制御構造）。
   - **第三次の測定：** [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) — 報酬経路、計量、または統治信号が本物の憲法上の成果を置き換えるところ。
@@ -205,7 +205,7 @@
 
 - **それが何か**
   - **範囲内：** 行為者、運用者、または構成部分に作用する誘因構造 — 遅延および集計の効果を通じて振る舞いを予測可能に形作る報酬経路、目標、統治信号、および比較可能な構造。
-  - **依存するもの：** [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、[信頼](../../../core_05.040_band_continuity.md#trust)、および [意味ある行為主体性](../../../definitions/agency_consent_expression.md#meaningful-agency) — 整合の構成的目標。誘因構造はこれらの境界と、正当化された [信頼](../../../core_05.040_band_continuity.md#trust) に資するシステム安定と整合しなければならない。
+  - **依存するもの：** [安全（制約）](../../../core_05.040_band_continuity.md#safety-constraint)、[真理（憲法上の制約）](truth_and_publication.md#真理憲法上の制約)、[信頼](../../../core_05.040_band_continuity.md#trust)、および [意味ある行為主体性](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — 整合の構成的目標。誘因構造はこれらの境界と、正当化された [信頼](../../../core_05.040_band_continuity.md#trust) に資するシステム安定と整合しなければならない。
   - **範囲外：** 安全、真理、信頼、または意味ある行為主体性の境界に対する遅延または集計の振る舞いを形作らない、短い時間地平の局所的報酬調整。
   - **あわせて読む：** 点または計量がこれらの境界に対する本物の成果を隠しうるところでは [代替指標の乖離](materiality_and_scrutiny.md#代替指標の乖離) — [誘因整合](markets_incentives_innovation.md#誘因整合) の第三次の層に所管される。
 - **測定と評価の仕方**
@@ -230,7 +230,7 @@
 
 - 下流：原則：[第一章 §11.5 条件付き請求、偶然のゲーム、事象契約市場](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)。
 - クラスター構成要素：[誘因整合、代替指標の誠実性、偶発的決済](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- あわせて読む：[誘因整合](markets_incentives_innovation.md#誘因整合)；[偶発的請求、事象契約市場、機会のゲーム、内部者優位](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)。
+- あわせて読む：[誘因整合](markets_incentives_innovation.md#誘因整合)；[偶発的請求、事象契約市場、機会のゲーム、内部者優位](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)。
 
 </details>
 
@@ -239,7 +239,7 @@
 *平たい言葉で言えば：賭け、予測市場、機会に基づく支払いは、違法な危害、内部者権力、または公的もしくは受託の決定の歪みに報いてはならない。*
 
 - **それが何か**
-  - **範囲内：** 実質的に関連するところでの [偶発的請求](../../../definitions/markets_incentives_innovation.md#contingent-claim) の構造。 [機会のゲーム](../../../definitions/markets_incentives_innovation.md#game-of-chance) および [事象契約市場](../../../definitions/markets_incentives_innovation.md#event-contract-market) の形を含む。
+  - **範囲内：** 実質的に関連するところでの [偶発的請求](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) の構造。 [機会のゲーム](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) および [事象契約市場](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) の形を含む。
   - **範囲外：**
     - 偶発的請求、機会のゲーム、または事象契約の形ではない、通常の固定義務の契約または交換；または
     - 市場信号のみとしての決済価格または相場 —
@@ -249,20 +249,20 @@
   - **第一次の測定：** [説明責任の測定ファミリー](apex_accountability_leg.md#accountability-measurement-family) — *報酬構造、市場権力、応答義務は、義務を本物に保つか。* ここでは、賭け、予測市場、機会に基づく支払いが、違法な危害、内部者権力、または公的もしくは受託の決定の歪みに報いることを避けるかを問うために用いよ。
 
 **一次評価:** このようなシステムは、以下を含む [第 1 章 §19.5 条件付請求、偶然のゲーム、およびイベント契約市場](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets) を満たす必要があります。
-    - 感知者が賭けまたは決済しうる基礎事象に [必要性](../../../definitions/harm_and_proportionality.md#necessity) と [比例性](../../../definitions/harm_and_proportionality.md#proportionality) を適用すること；
+    - 感知者が賭けまたは決済しうる基礎事象に [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) と [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) を適用すること；
     - 成果の解決を公正で独立に保つこと — 実行可能なところでは複数の源を用い、紛争経路を争訟へ開いたままにせよ；
     - 感知者とより広いシステムがどれだけ脆弱かに応じて尺度を合わせ、いかなる行為者が取りうる集中、てこ、露出を限ること；
     - 調整と高尺度の条件のもとで誤用を点検すること；および
     - 価格と相場を市場信号としてのみ扱うこと — それ自体では真理または遵守の証拠としてではない；他の高影響決定と同じ証拠標準を用いよ。
-  - **第二次の測定：** [リスク](../../../core_05.040_band_continuity.md#risk)、[解決経路の捕捉](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)、および [内部者優位](../../../definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 の設計統制が充足されて見えるときでも偶発的決済の整合を打ち負かしうる誠実性の重ね。
+  - **第二次の測定：** [リスク](../../../core_05.040_band_continuity.md#risk)、[解決経路の捕捉](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)、および [内部者優位](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 の設計統制が充足されて見えるときでも偶発的決済の整合を打ち負かしうる誠実性の重ね。
 
     **第二次の評価：** 第一次の測定を点検するとき、これらの重ねがなお不整合を示すかを問え：
     - 成果操作の [リスク](../../../core_05.040_band_continuity.md#risk)；
 - [解決経路のキャプチャ](../../../core_05.040_band_continuity.md#capture-of-resolution-pathways);または
-    - [内部者優位](../../../definitions/markets_incentives_innovation.md#insider-advantage) または他の特権情報の経路。
+    - [内部者優位](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) または他の特権情報の経路。
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **何が成り立たなければならないか**
-  - **第一次の失敗：** [偶発的請求](../../../definitions/markets_incentives_innovation.md#contingent-claim)、[機会のゲーム](../../../definitions/markets_incentives_innovation.md#game-of-chance)、または [事象契約市場](../../../definitions/markets_incentives_innovation.md#event-contract-market) の内側の決済構造で、予測可能に次に報いるもの：
+  - **第一次の失敗：** [偶発的請求](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim)、[機会のゲーム](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance)、または [事象契約市場](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) の内側の決済構造で、予測可能に次に報いるもの：
     - 違法な危害；
     - 非公開の権力からの腐敗した優位；または
     - 受託または公的決定の実質的歪み

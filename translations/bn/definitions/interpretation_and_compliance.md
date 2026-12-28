@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -30,7 +30,7 @@
     যে এড়ানো আচরণ কোনো সংজ্ঞার পূর্ণ অর্থ, মূল্যায়ন বা বাস্তব-জগতের প্রয়োজনীয়তা সংকুচিত করে, তা [অধ্যায় তিন](../core_03_definition_integrity.md#অধযয-তন-সজঞ-সতত-এডন-ও-অ-অনপলন)-এর অধীনে অ-অনুপালন গণ্য হয়। একক পাতা সংজ্ঞার বাইরে সাংবিধানিক কর্তব্যেও একই শৃঙ্খলা প্রযোজ্য যেখানে অধ্যায় দুই থেকে চার ব্যাখ্যা, প্রমাণ ও খুঁজে-পাওয়া শাসন করে।
   - **পরিসরের বাইরে:**
     - দায়িত্বশীল ব্যবস্থাপনা ও প্রণোদনা স্তরে **সাংবিধানিক অসারিবদ্ধতা** (অধ্যায় এক §11);
-    - প্রশমনের পর আবদ্ধ ঝুঁকি অবস্থা হিসেবে [অবশিষ্ট ঝুঁকি / অসারিবদ্ধতা](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
+    - প্রশমনের পর আবদ্ধ ঝুঁকি অবস্থা হিসেবে [অবশিষ্ট ঝুঁকি / অসারিবদ্ধতা](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment);
     - অধ্যায় সাতের অধীনে ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন অবস্থা; এবং
     - অধ্যায় আটের লঙ্ঘন-অক্ষের খোপ লেবেল (সেগুলো যাচাইকৃত নির্ণয় শ্রেণিবদ্ধ করে এবং কোনো সংজ্ঞা পূরণ হয়েছে কি না তা পুনঃসংজ্ঞায়িত করে না)।
 <a id="non-compliance-a"></a>

@@ -76,7 +76,7 @@
 - **システムデータ種類記録：** [システムデータ種類記録](../../core_05.040_band_continuity.md#system-data-types-record-constitutional) — または CS-2 のもとで求められる内容 — [§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) が求めるものとして、次を含む：
   - 実質的に範囲内のデータ種類と、依拠する取扱い、分離、ライフサイクル、およびインフラ保証の仮定；
   - 直近の定期的データ種類再評価（日付または周期の識別子、クラスと影響に応じた尺度の周期、および実質的な再型付け）を **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** および **[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)** のもとで；
-  - [帰属可能な行為](../../definitions/accountability_and_redress.md#attributable-action-constitutional) および [帰属の誠実性](../../definitions/accountability_and_redress.md#attribution-integrity-constitutional) を支えるに足りる帰属能力；および
+  - [帰属可能な行為](../../z_subcore_definitions/accountability_and_redress.md#attributable-action-constitutional) および [帰属の誠実性](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity-constitutional) を支えるに足りる帰属能力；および
   - Type O 基線が適用されるところでは、[公的監督の基線開示](definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) が認証範囲をどう覆うか（依拠するチャーターの欄、境界の所見、および被覆の隙間または条件）；
 - **生態的足跡の評価：** 帰属可能な環境負担、ライフサイクルと依存の帰属仮定、開示の姿勢、および足跡の構成要素所見を [§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation) が求めるとおり；
 - **システム横断の資源の責務ある管理の評価：** 依存システム地図と資源流の所見、[比例的なシステム横断貢献](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) の充足所見、およびシステム横断の公正の構成要素所見を、**第 IV 条**（《資源配分、依存、および生態系資金》）の実質性の引き金が適用されるところで [§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation) が求めるとおり；
@@ -158,7 +158,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- 上流： [§11](#11-certification-record) (*記録の内容*)； [§2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation)、 [§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)、 [§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)、 [§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)、 [§7](core_07_a_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation)、 [§8](core_07_a_system_alignment_certification_evaluation.md#55-accessibility-evaluation)、 [§9](core_07_a_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation)、および [§10](core_07_a_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*クラス、データ、足跡、システム横断の支え、無差別、アクセシビリティ、教育能力、および信頼可能性の評価入力*)；監督の測定ファミリー (*憲法上の測定としての真理と認識的誠実性*)；適時性の測定ファミリー (*適時の解決と遅延防止の規律*)；第二から第四章 (*負担、追跡、検証、および証拠保全*)； [憲法四元](core_00_preamble.md#constitutional-tetrad) — **監督**、**説明責任**、**参加**、および**適時性**； [**Def.O1** *透明性、監査可能性、検証*](definitions/transparency_and_audit.md#transparency-auditability-and-verification-cluster)； [争訟可能性](../../definitions/accountability_and_redress.md#contestability)。
+- 上流： [§11](#11-certification-record) (*記録の内容*)； [§2](core_07_a_system_alignment_certification_evaluation.md#2-system-class-evaluation)、 [§4](core_07_a_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)、 [§5](core_07_a_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation)、 [§6](core_07_a_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation)、 [§7](core_07_a_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation)、 [§8](core_07_a_system_alignment_certification_evaluation.md#55-accessibility-evaluation)、 [§9](core_07_a_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation)、および [§10](core_07_a_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*クラス、データ、足跡、システム横断の支え、無差別、アクセシビリティ、教育能力、および信頼可能性の評価入力*)；監督の測定ファミリー (*憲法上の測定としての真理と認識的誠実性*)；適時性の測定ファミリー (*適時の解決と遅延防止の規律*)；第二から第四章 (*負担、追跡、検証、および証拠保全*)； [憲法四元](core_00_preamble.md#constitutional-tetrad) — **監督**、**説明責任**、**参加**、および**適時性**； [**Def.O1** *透明性、監査可能性、検証*](definitions/transparency_and_audit.md#transparency-auditability-and-verification-cluster)； [争訟可能性](../../z_subcore_definitions/accountability_and_redress.md#contestability)。
 - 下流： [§14](#14-supervisory-sequence-and-contestability-chain) (*監督の順序と争訟可能性の鎖*)； [§15](#15-relationship-to-standing) (*検証済み入力の門*)； [第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests) (*フォーラム事件記録、軌跡記録の争訟*)； [第十一章 §5](core_11_forum.md#5-escalation-and-certification) (*拡大と認証の詳細*)。
 - あわせて読む： [第 XVI 条：監査、透明性、独立検証](core_06_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification)； [第 XIII-B 条：異議申立て、審査、救済への権利](core_06_rights_part_c.md)； [証拠保全](definitions/transparency_and_audit.md#evidence-preservation)； [corpus_systems.md](../../corpus_systems.md)、**CS-2 — 情報の型と取扱い** および **CS-3 — システムの分類と取扱い**；**CJS-3.4** (*段階的透明性と監査アクセスの条件*)。
 
@@ -169,7 +169,7 @@
 
 - [透明性](definitions/transparency_and_audit.md#transparency) · [O](definitions/transparency_and_audit.md#transparency) · [M](definitions/transparency_and_audit.md#transparency-a) · [A](definitions/transparency_and_audit.md#transparency-a) · [C](definitions/transparency_and_audit.md#transparency-c)
 - [監査可能性](definitions/transparency_and_audit.md#auditability) · [O](definitions/transparency_and_audit.md#auditability) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
-- [争訟可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [争訟可能性](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -177,7 +177,7 @@
 
 *平たい言葉で言えば：認証記録は、感知者がそれを読み、検証し、誤っているときに押し返せるときにだけ働く。本節はこれら三つの要件 — 透明性、監査可能性、争訟可能性 — を抽象的理想としてではなく、記録そのものに直接載せる。四元の**監督**脚のもとで、監督は監査を求める；システム整合認証は、それらの床をここで満たさなければならない、とくに大きな監査過程の一つである — **第 XVI 条** または姉妹の監査様式を所管または置換しない。*
 
-本節は、システム整合認証記録に [透明性](definitions/transparency_and_audit.md#transparency)、[監査可能性](definitions/transparency_and_audit.md#auditability)、および [争訟可能性](../../definitions/accountability_and_redress.md#contestability) を適用する。典範用語の本拠と所管の境界は、[前文 — 憲法上の所管登録](core_00_preamble.md#4-principles-definitions-and-rights) および [権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation) のもとにある。[憲法四元](core_00_preamble.md#constitutional-tetrad) のもとで：
+本節は、システム整合認証記録に [透明性](definitions/transparency_and_audit.md#transparency)、[監査可能性](definitions/transparency_and_audit.md#auditability)、および [争訟可能性](../../z_subcore_definitions/accountability_and_redress.md#contestability) を適用する。典範用語の本拠と所管の境界は、[前文 — 憲法上の所管登録](core_00_preamble.md#4-principles-definitions-and-rights) および [権限スタックと内部階層](definitions/corpus_and_authority.md#owner-non-relocation) のもとにある。[憲法四元](core_00_preamble.md#constitutional-tetrad) のもとで：
 
 - **透明性**と**監査可能性**は**監督**を実施する；
 - **争訟可能性**は**説明責任**を実施し、異議経路における**参加**を保全する；
@@ -352,7 +352,7 @@
 <a id="142-contestability-paths"></a>
 **争訟可能性の経路。** システム認証記録は、これらの異議経路を名指さなければならない。それらは認証記録についての紛争の順序づけを実施する。それらはフォーラム群ではなく、第十一章の経路づけを置換しない。
 
-- **公表された記録の異議経路** — 認証記録についての通常の争いのための通常の第一歩。記録は [影響を受ける側のシステム参加](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) の争訟席を名指す：
+- **公表された記録の異議経路** — 認証記録についての通常の争いのための通常の第一歩。記録は [影響を受ける側のシステム参加](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) の争訟席を名指す：
   - 誰が異議を受け取るか；
   - どう提出するか；および
   - **第 XXV-C 条**（《適時解決と遅延防止の床》）のもとでの時計が受領から走ることを。

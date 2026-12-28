@@ -859,7 +859,7 @@
     "4.3": {
       "source_title": "4.3 Protected Dissent Is Not a Trigger",
       "source_anchor": "43-protected-dissent-is-not-a-trigger",
-      "source_section_sha256": "b76e5a5cd1f8c87dd5fdc9ee664954e3587a11ff01ec3cc1db6ed16ad3790feb",
+      "source_section_sha256": "a6dfec7b50aec438704b88021f7b82e9394a279797fd5defb6de1ac294f0e8b8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1374,7 +1374,7 @@
     "4.7.1": {
       "source_title": "4.7.1 Forum Case Record",
       "source_anchor": "471-forum-case-record",
-      "source_section_sha256": "344cf0d0dc9dd4d4fbb6ad9540f768cd8fe5a2a8f5227c8d5478cb5912c96a08",
+      "source_section_sha256": "035f4da351b8dbfc4503d5bd7463fbaa436f19e1d12a42da9421f2ee59ae8183",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1992,7 +1992,7 @@
     "6": {
       "source_title": "6. Verification and Record Requirements",
       "source_anchor": "6-verification-and-record-requirements",
-      "source_section_sha256": "c5df884098c3c1167c2c7aa77e01b10b41b860b65b4d423e922937bbaa0069f5",
+      "source_section_sha256": "2d4172d1f42593d0a0a9cd76effd2a7b67ede9bb8aff5ebaf69be3e09612ae99",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2301,7 +2301,7 @@
     "6.1.2": {
       "source_title": "6.1.2 Inspectable Attributable Action",
       "source_anchor": "612-inspectable-attributable-action",
-      "source_section_sha256": "7c3cbc71c91ae8746ca2da5713022ae32455015d0f108395c4c073caf763cca3",
+      "source_section_sha256": "d844828c32db0df6d099a8209910fdac40a0df27a5d4a8e762b8fb6c13d678c1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3434,7 +3434,7 @@
     "7.3": {
       "source_title": "7.3 Record Custodian",
       "source_anchor": "73-record-custodian",
-      "source_section_sha256": "cc4f4a4ecfa942f4dee38c90e3549ed6945daa0da65ec9625a35f2ed57e50854",
+      "source_section_sha256": "13b793a0d5dbdde2dfb8829aa7a9a9c3388482fc9cc1e3b5df7cedc534f946dd",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3537,7 +3537,7 @@
     "7.4": {
       "source_title": "7.4 No Self-Custody",
       "source_anchor": "74-no-self-custody",
-      "source_section_sha256": "4c1789471079723f4af9d58dc67ad2ccc898d0664b7772ffc750cc87ccb126c1",
+      "source_section_sha256": "747fbb6636f8165f52b3b966f7763aba344b061e880d186b8bdb2e6450d7f850",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4155,7 +4155,7 @@
     "7.10": {
       "source_title": "7.10 Who May Hold a Standing-Record Seat",
       "source_anchor": "710-who-may-hold-a-standing-record-seat",
-      "source_section_sha256": "4f3c47c18bbb55f0118f5a9f971019fafb8a551af493dea4e6d711195fe9292b",
+      "source_section_sha256": "1b915dbaaf9d01779b9ea5886da632f64f25b7cfc2747abce3807a3520f5bfa1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4258,7 +4258,7 @@
     "8": {
       "source_title": "8. Handling a Standing Record",
       "source_anchor": "8-handling-a-standing-record",
-      "source_section_sha256": "f7393408e3393d210dc9575f56d7a3cfc955af67c53c8843609be3ec356517af",
+      "source_section_sha256": "d77f529ef4197d08fe21f84adfd6c38b3c90b5b98e4b68dbc6fa49576670fad2",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4361,7 +4361,7 @@
     "8.1": {
       "source_title": "8.1 Recorder Statements Are Inputs",
       "source_anchor": "81-recorder-statements-are-inputs",
-      "source_section_sha256": "2832e08aabc4a7f66859335aa7a62a0ed5d09f7ac818be7ef85bf5c46f2b2e15",
+      "source_section_sha256": "6eb644b0a61d50c95c03213871d34c61094e92bbcdc2b3e520d2f1b9114ed2d9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

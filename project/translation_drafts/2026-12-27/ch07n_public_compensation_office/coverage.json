@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.140_public_compensation_office.md",
-  "source_file_sha256": "c341c6978c3f02c08c4ae33aeaa9a45e830aa66458be2bb98953752f063f41f1",
+  "source_file": "z_subcore_offices/subcore_07.140_public_compensation_office.md",
+  "source_file_sha256": "a0b02041e52da8a5acfa36a04c3bc64b75fe79e4dba89d8c13cddcfffbfb80ea",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at fadc0675093731e1fa968b6e9b6c05be75a8e3a3 (move 1886) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -31,7 +31,7 @@
     "5.2": {
       "source_title": "5.2 Keeping Measures Honest",
       "source_anchor": "52-keeping-measures-honest",
-      "source_section_sha256": "6eae574d2675db1dc0d427620a1e9a958040a3a80c08681fb71b65973cbfb6c4",
+      "source_section_sha256": "a1ddedcd97783d03334e69883734e904f45f86496c85cbd7a8a8147216652914",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

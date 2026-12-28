@@ -213,7 +213,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 - 남은 방법은 준수 여부를 판단하기에 충분한 인식론적 무결성을 보존한다.
 
 암호학 및 정보 유형 처리는 다음을 충족해야 한다:
-- 헌법 및 **[Subcore 4-A — 데이터 유형](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)**에 부합한다.
+- 헌법 및 **[Subcore 4-A — 데이터 유형](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) 및 [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (*정보 유형 및 처리*)**에 부합한다.
 - 실질적으로 관련이 있는 경우 이 하위헌법에 따른 완전한 준수 검증을 여전히 허용한다.
 - [진실 (헌법상 제약)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint)이나 [안전 (헌법상 제약)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), 또는 **§§4, 5 또는 6**의 의무를 대체하지 않는다.
 

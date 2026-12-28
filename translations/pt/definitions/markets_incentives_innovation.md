@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Ler com: [Capacidade produtiva](../../../core_05.040_band_continuity.md#productive-capacity-constitutional), [Eficiência constitucional](../../../core_05.040_band_continuity.md#constitutional-efficiency) e [Ônus evitável](../../../core_05.040_band_continuity.md#avoidable-burden) — garantia constitucional para o rastreio legítimo de recompensa sob o [Capítulo Um §11.1.3 Administração responsável e aplicação pelo operador](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application); onde um reclamante justifica a exclusividade por ganhos de capacidade ou eficiência, essas pretensões devem continuar rastreáveis a resultados sob a [§11.1.5 Disciplina de pretensões de resultado constitucional](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline).
-- Para inovações com impacto constitucional direto, o benefício público pode avaliar-se usando a [Unidade equivalente de vida (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) como uma medida de magnitude da contribuição sob o Capítulo Oito.
+- Para inovações com impacto constitucional direto, o benefício público pode avaliar-se usando a [Unidade equivalente de vida (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) como uma medida de magnitude da contribuição sob o Capítulo Oito.
 
 </details>
 
@@ -30,8 +30,8 @@
       - revisável; e
       - justificada.
     - A atribuição não é exclusão; o crédito e a história de fonte podem persistir depois que qualquer exclusão termine.
-    - Aplica-se onde as estruturas de recompensa poderiam afetar o [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), a [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), a [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint) ou a [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency).
-  - **Depende de:** [Necessidade](../../../definitions/harm_and_proportionality.md#necessity), [Proporcionalidade](../../../definitions/harm_and_proportionality.md#proportionality) e [Aprisionamento sistêmico](../../../core_05.040_band_continuity.md#systemic-lock-in) — limites constitutivos. Qualquer exclusão deve estar justificada por necessidade e proporcionalidade, e o controle sobre o uso não deve endurecer-se em:
+    - Aplica-se onde as estruturas de recompensa poderiam afetar o [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), a [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), a [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint) ou a [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
+  - **Depende de:** [Necessidade](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Proporcionalidade](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) e [Aprisionamento sistêmico](../../../core_05.040_band_continuity.md#systemic-lock-in) — limites constitutivos. Qualquer exclusão deve estar justificada por necessidade e proporcionalidade, e o controle sobre o uso não deve endurecer-se em:
     - escassez permanente;
     - Aprisionamento sistêmico; ou
     - supressão do reparo, da interoperabilidade, do aprendizado, do trabalho de segurança, da divulgação veraz ou da experimentação a jusante.
@@ -49,7 +49,7 @@
     **Avaliação primária:** Avalie as pretensões de recompensa à inovação nesta sequência:
     1. **Identifique a contribuição real:** Avalie o ônus de desenvolvimento, a suficiência de divulgação e o benefício público. A recompensa exige uma contribuição real e divulgação suficiente para a compreensão independente, a auditoria e a implementação posterior — sujeita só a limites temporários justificados.
     2. **Separe a atribuição da exclusão:** Um reclamante pode conservar o crédito, a procedência e o reconhecimento depois que qualquer prazo de exclusão termine. Esses interesses não justificam por si mesmos o controle sobre o reparo, a reutilização, a compatibilidade, a pesquisa, a educação, a migração ou a implementação de interesse público.
-    3. **Teste a necessidade e a proporcionalidade:** Pergunte se a exclusividade é necessária sequer. Pergunte se o mesmo benefício público ou um maior poderia vir através de ferramentas de recompensa menos restritivas. Qualquer exclusão deve ser estreita, delimitada no tempo e revisável sob [Necessidade](../../../definitions/harm_and_proportionality.md#necessity) e [Proporcionalidade](../../../definitions/harm_and_proportionality.md#proportionality).
+    3. **Teste a necessidade e a proporcionalidade:** Pergunte se a exclusividade é necessária sequer. Pergunte se o mesmo benefício público ou um maior poderia vir através de ferramentas de recompensa menos restritivas. Qualquer exclusão deve ser estreita, delimitada no tempo e revisável sob [Necessidade](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) e [Proporcionalidade](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
     4. **Escale ao contexto:** Ajuste a análise por:
        - classe de sistema;
        - [Dependência](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - Detecção de desalinhamento: [Capítulo Um §11.3 Detecção de desalinhamento](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection).
 - Correção ativa e escalada de captura: [Capítulo Um §11.4 Correção de desalinhamento e resposta à captura](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response).
 - Componente de aglomerado: [Alinhamento de incentivos, integridade de substitutos e liquidação contingente](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Ler com: [*Arquitetura de governança, supervisão, dependência, descentralização, concentração, estrutura de mercado e integridade da via de saída*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) onde a dependência, a concentração, os incentivos de forma de governança ou a análise de qualidade de saída estejam implicados de forma material; [Capítulo Cinco *Pretensão contingente, mercado de contratos de evento, jogo de azar e vantagem privilegiada*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) onde as estruturas contingentes estejam implicadas de forma material; Captura do sistema, Divergência de indicadores substitutos, Verdade (restrição constitucional), Integridade epistêmica e Agência significativa.
+- Ler com: [*Arquitetura de governança, supervisão, dependência, descentralização, concentração, estrutura de mercado e integridade da via de saída*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) onde a dependência, a concentração, os incentivos de forma de governança ou a análise de qualidade de saída estejam implicados de forma material; [Capítulo Cinco *Pretensão contingente, mercado de contratos de evento, jogo de azar e vantagem privilegiada*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) onde as estruturas contingentes estejam implicadas de forma material; Captura do sistema, Divergência de indicadores substitutos, Verdade (restrição constitucional), Integridade epistêmica e Agência significativa.
 
 </details>
 
@@ -156,20 +156,20 @@
     - [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Risco](../../../core_05.040_band_continuity.md#risk);
     - [Dano](../../../core_05.035_band_accountability.md#harm); e
-    - [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     Quando um tema filho mais específico sob este aglomerado estiver materialmente em jogo, siga a via de avaliação desse filho.
-  - **Medida secundária:** [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), [Integridade epistêmica](../../../definitions/truth_and_publication.md#epistemic-integrity) e [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency) — medidas concomitantes que podem derrotar o alinhamento mesmo quando os objetivos nominais parecem satisfeitos.
+  - **Medida secundária:** [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), [Integridade epistêmica](../../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity) e [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — medidas concomitantes que podem derrotar o alinhamento mesmo quando os objetivos nominais parecem satisfeitos.
 
     **Avaliação secundária:** Ao conferir a medida primária, pergunte se estas medidas concomitantes ainda mostram desalinhamento mesmo quando as pontuações oficiais parecem boas. Inclua [Captura do sistema](../../../core_05.040_band_continuity.md#system-capture) (estruturas de controle concentradas ou obscurecidas que derrotam a impugnação ou a supervisão onde estiver implicado de forma material).
-  - **Medida terciária:** [Divergência de indicadores substitutos](../../../definitions/materiality_and_scrutiny.md#proxy-divergence) — onde as vias de recompensa, as métricas ou os sinais de governança substituem resultados constitucionais reais.
+  - **Medida terciária:** [Divergência de indicadores substitutos](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence) — onde as vias de recompensa, as métricas ou os sinais de governança substituem resultados constitucionais reais.
 
-    **Avaliação terciária:** Incorpore [Divergência de indicadores substitutos](../../../definitions/materiality_and_scrutiny.md#proxy-divergence). Conte como insumos de Alinhamento de incentivos quaisquer vias de recompensa, objetivos ou sinais de governança que explorem brechas entre:
+    **Avaliação terciária:** Incorpore [Divergência de indicadores substitutos](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence). Conte como insumos de Alinhamento de incentivos quaisquer vias de recompensa, objetivos ou sinais de governança que explorem brechas entre:
     - substitutos;
     - métricas; ou
     - indicadores formais de conformidade
 
-    e resultados reais materiais para o [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), a [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint) ou a [Integridade epistêmica](../../../definitions/truth_and_publication.md#epistemic-integrity).
+    e resultados reais materiais para o [Bem-estar](../../../core_05.040_band_continuity.md#wellbeing), a [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint) ou a [Integridade epistêmica](../../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity).
 <a id="incentive-alignment-c"></a>
 - **O que deve sustentar-se**
   - **Falha primária:** incentivos sustentados que minam de forma previsível os valores do Capítulo Um sem:
@@ -180,7 +180,7 @@
     - não detectar, divulgar e corrigir de forma ativa tais desalinhamentos (Capítulo Um §11.3–§11.4);
     - [Captura do sistema](../../../core_05.040_band_continuity.md#system-capture) (estruturas de controle concentradas ou obscurecidas que derrotam a impugnação ou a supervisão); ou
     - pretender Alinhamento de incentivos constitucional enquanto se ignoram os requisitos de implementação adotados que governam a integridade de incentivos do sistema sob revisão.
-  - **Falha terciária:** tratar a satisfação de substituto ou de indicador de conformidade como decisiva onde a [Divergência de indicadores substitutos](../../../definitions/materiality_and_scrutiny.md#proxy-divergence) é razoavelmente observável.
+  - **Falha terciária:** tratar a satisfação de substituto ou de indicador de conformidade como decisiva onde a [Divergência de indicadores substitutos](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence) é razoavelmente observável.
 
 ---
 
@@ -196,7 +196,7 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Componente de aglomerado: [Alinhamento de incentivos, integridade de substitutos e liquidação contingente](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Ler com: [Alinhamento de incentivos](markets_incentives_innovation.md#alinhamento-de-incentivos); [Divergência de indicadores substitutos](../../../definitions/materiality_and_scrutiny.md#proxy-divergence) onde as pontuações ou as métricas podem mascarar resultados reais.
+- Ler com: [Alinhamento de incentivos](markets_incentives_innovation.md#alinhamento-de-incentivos); [Divergência de indicadores substitutos](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence) onde as pontuações ou as métricas podem mascarar resultados reais.
 
 </details>
 
@@ -206,9 +206,9 @@
 
 - **O que é**
   - **No âmbito:** Estruturas de incentivos que agem sobre agentes, operadores ou componentes constituintes — vias de recompensa, objetivos, sinais de governança e estruturas comparáveis que moldam de forma previsível a conduta através de efeitos demorados e agregados.
-  - **Depende de:** [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), [Verdade (restrição constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Confiança](../../../core_05.040_band_continuity.md#trust) e [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency) — objetivos constitutivos de alinhamento. As estruturas de incentivos devem alinhar-se com esses limites e com a estabilidade sistêmica propícia a [Confiança](../../../core_05.040_band_continuity.md#trust) justificada.
+  - **Depende de:** [Segurança (restrição)](../../../core_05.040_band_continuity.md#safety-constraint), [Verdade (restrição constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Confiança](../../../core_05.040_band_continuity.md#trust) e [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — objetivos constitutivos de alinhamento. As estruturas de incentivos devem alinhar-se com esses limites e com a estabilidade sistêmica propícia a [Confiança](../../../core_05.040_band_continuity.md#trust) justificada.
   - **Fora do âmbito:** O ajuste local de recompensa de horizonte curto que não molda conduta demorada ou agregada contra os limites de Segurança, Verdade, Confiança ou Agência significativa.
-  - **Ler com:** [Divergência de indicadores substitutos](../../../definitions/materiality_and_scrutiny.md#proxy-divergence) onde as pontuações ou as métricas podem mascarar resultados reais contra esses limites — titularizado no nível terciário de [Alinhamento de incentivos](markets_incentives_innovation.md#alinhamento-de-incentivos).
+  - **Ler com:** [Divergência de indicadores substitutos](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence) onde as pontuações ou as métricas podem mascarar resultados reais contra esses limites — titularizado no nível terciário de [Alinhamento de incentivos](markets_incentives_innovation.md#alinhamento-de-incentivos).
 - **Como medir e avaliar**
   - **Medida primária:** [Família de medição Prestação de contas](apex_accountability_leg.md#accountability-measurement-family) — *As estruturas de recompensa, o poder de mercado e a exigibilidade mantêm os deveres reais?* Use-a aqui para perguntar se os incentivos continuam alinhados com a segurança, a verdade, a confiança e a agência significativa ao longo do tempo — não só quando as pontuações de curto prazo parecem boas.
 
@@ -231,7 +231,7 @@
 
 - Destino: Princípios: [Capítulo Um §11.5 Pretensões contingentes, jogos de azar e mercados de contratos de evento](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - Componente de aglomerado: [Alinhamento de incentivos, integridade de substitutos e liquidação contingente](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Ler com: [Alinhamento de incentivos](markets_incentives_innovation.md#alinhamento-de-incentivos); [Pretensão contingente, mercado de contratos de evento, jogo de azar e vantagem privilegiada](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- Ler com: [Alinhamento de incentivos](markets_incentives_innovation.md#alinhamento-de-incentivos); [Pretensão contingente, mercado de contratos de evento, jogo de azar e vantagem privilegiada](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *Em termos simples: as apostas, os mercados de previsão e os pagamentos baseados no acaso não devem recompensar o dano ilícito, o poder privilegiado nem a distorção de decisões públicas ou fiduciárias.*
 
 - **O que é**
-  - **No âmbito:** Estruturas de [Pretensão contingente](../../../definitions/markets_incentives_innovation.md#contingent-claim), inclusive as formas de [Jogo de azar](../../../definitions/markets_incentives_innovation.md#game-of-chance) e [Mercado de contratos de evento](../../../definitions/markets_incentives_innovation.md#event-contract-market), onde forem materialmente pertinentes.
+  - **No âmbito:** Estruturas de [Pretensão contingente](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), inclusive as formas de [Jogo de azar](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) e [Mercado de contratos de evento](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market), onde forem materialmente pertinentes.
   - **Fora do âmbito:**
     - os contratos ou intercâmbios ordinários de obrigação fixa que não são formas de pretensão contingente, jogo de azar ou contrato de evento; ou
     - os preços de liquidação ou as cotações como sinais de mercado sozinhos —
@@ -250,20 +250,20 @@
   - **Medida primária:** [Família de medição Prestação de contas](apex_accountability_leg.md#accountability-measurement-family) — *As estruturas de recompensa, o poder de mercado e a exigibilidade mantêm os deveres reais?* Use-a aqui para perguntar se as apostas, os mercados de previsão e os pagamentos baseados no acaso evitam recompensar o dano ilícito, o poder privilegiado ou a distorção de decisões públicas ou fiduciárias.
 
     **Avaliação primária:** Tais sistemas devem satisfazer o [Capítulo Um §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets), inclusive:
-    - aplicar [Necessidade](../../../definitions/harm_and_proportionality.md#necessity) e [Proporcionalidade](../../../definitions/harm_and_proportionality.md#proportionality) aos eventos subjacentes sobre os quais os sencientes podem apostar ou liquidar;
+    - aplicar [Necessidade](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) e [Proporcionalidade](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) aos eventos subjacentes sobre os quais os sencientes podem apostar ou liquidar;
     - manter a resolução de resultados justa e independente — use mais de uma fonte onde for factível, e mantenha abertas as vias de disputa à impugnação;
     - limitar quanta concentração, alavancagem e exposição qualquer ator pode assumir, escalado a quão vulneráveis são os sencientes e o sistema mais amplo;
     - conferir o uso indevido sob condições de coordenação e de alta escala; e
     - tratar os preços e as cotações só como sinais de mercado — não, por si mesmos, como prova de verdade ou de conformidade; use os mesmos padrões de evidência que outras decisões de alto impacto.
-  - **Medida secundária:** [Risco](../../../core_05.040_band_continuity.md#risk), [Captura das vias de resolução](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) e [Vantagem privilegiada](../../../definitions/markets_incentives_innovation.md#insider-advantage) — sobreposições de integridade que podem derrotar o alinhamento de liquidação contingente mesmo quando os controles de desenho do §11.5 parecem satisfeitos.
+  - **Medida secundária:** [Risco](../../../core_05.040_band_continuity.md#risk), [Captura das vias de resolução](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) e [Vantagem privilegiada](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — sobreposições de integridade que podem derrotar o alinhamento de liquidação contingente mesmo quando os controles de desenho do §11.5 parecem satisfeitos.
 
     **Avaliação secundária:** Ao conferir a medida primária, pergunte se estas sobreposições ainda mostram desalinhamento:
     - [Risco](../../../core_05.040_band_continuity.md#risk) de manipulação de resultados;
-    - [Captura das vias de resolução](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); ou
-    - [Vantagem privilegiada](../../../definitions/markets_incentives_innovation.md#insider-advantage) ou outras vias de informação privilegiada.
+    - [Captura das vias de resolução](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); ou
+    - [Vantagem privilegiada](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) ou outras vias de informação privilegiada.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **O que deve sustentar-se**
-  - **Falha primária:** Estruturas de liquidação dentro de [Pretensão contingente](../../../definitions/markets_incentives_innovation.md#contingent-claim), [Jogo de azar](../../../definitions/markets_incentives_innovation.md#game-of-chance) ou [Mercado de contratos de evento](../../../definitions/markets_incentives_innovation.md#event-contract-market) que recompensam de forma previsível:
+  - **Falha primária:** Estruturas de liquidação dentro de [Pretensão contingente](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [Jogo de azar](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) ou [Mercado de contratos de evento](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) que recompensam de forma previsível:
     - o dano ilícito;
     - a vantagem corrupta a partir de poder não público; ou
     - a distorção material de decisões fiduciárias ou públicas

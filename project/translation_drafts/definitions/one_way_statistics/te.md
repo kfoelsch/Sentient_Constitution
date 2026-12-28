@@ -7,9 +7,9 @@
 - ప్రామాణిక యజమాని: [అధ్యాయం ఏడు §3 ఒక సంస్థను స్వతంత్రంగా చేసేది ఏమిటి](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*సమాచార నిర్వహణ మరియు గోప్యత*).
 - సమూహ భాగం: లేదు.
 - వీటితో చదవాలి:
-  - [ఉపకోర్ 7-D](../../../../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*ప్రజా సమాచార కార్యాలయం*),
-  - [ఉపకోర్ 7-E](../../../../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*ప్రజా ప్రమాద కార్యాలయం*), మరియు
-  - [ఉపకోర్ 7-F](../../../../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*ప్రజా భద్రత కార్యాలయం*).
+  - [ఉపకోర్ 7-D](../../../../z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*ప్రజా సమాచార కార్యాలయం*),
+  - [ఉపకోర్ 7-E](../../../../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*ప్రజా ప్రమాద కార్యాలయం*), మరియు
+  - [ఉపకోర్ 7-F](../../../../z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*ప్రజా భద్రత కార్యాలయం*).
 
 </details>
 
@@ -30,7 +30,7 @@
   - ఈ నియమం [అధ్యాయం ఏడు §3 ఒక సంస్థను స్వతంత్రంగా చేసేది ఏమిటి](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*సమాచార నిర్వహణ మరియు గోప్యత*)లో ఉంది; ఈ నమోదు అధ్యాయం మూడులోని అర్థాన్ని మాత్రమే తెలియజేస్తుంది.
 <a id="one-way-statistics-rule-a"></a>
 - **కొలత మరియు అంచనా**
-  - **ప్రధాన కొలత:** [పర్యవేక్షణ కొలత కుటుంబం](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *వ్యవస్థలు చూపించే విషయాలను చైతన్య సత్తాలు చూడగలరా, ధృవీకరించగలరా, వాటిపై ఆధారపడగలరా?*
+  - **ప్రధాన కొలత:** [పర్యవేక్షణ కొలత కుటుంబం](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *వ్యవస్థలు చూపించే విషయాలను చైతన్య సత్తాలు చూడగలరా, ధృవీకరించగలరా, వాటిపై ఆధారపడగలరా?*
 
     **ప్రధాన అంచనా:** గణాంకాలు, పరిశోధన లేదా కొలత కోసం ఉంచిన సమాచారాన్ని అది గుర్తించే చైతన్య సత్తాలపై నిర్ణయాల నుంచి వేరుగా ఉంచుతున్నారా, ప్రతి బదిలీని నమోదు చేస్తున్నారా, చైతన్య సత్తాపై చర్యలు గణాంక ప్రతులపై కాకుండా అసలు రికార్డులపై ఆధారపడుతున్నాయా అని అంచనా వేయండి.
 <a id="one-way-statistics-rule-c"></a>

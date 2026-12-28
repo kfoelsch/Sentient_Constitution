@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Corpus konumu (işlemsel değil): dosya yapısı ve okuma kuralları</span></strong></summary>
 
-> Bu dosya, [İngilizce Beşinci Bölüm, Süreklilik Anayasal amacı](../../../definitions/apex_continuity_aim.md)nın bir **okur-dili pilotudur**. Algılayanlar Anayasasının bağlayıcı bir parçası **değildir**. İkinci bir anayasa **değildir**. Bir gönderim baskısı **değildir**. `SC-Corpus-2026.08.09`a **sabitlenmiştir**. Bu çeviri ile İngilizce asıl görünür biçimde ayrışırsa, numaralı [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) kazanır. Okuma sırası ve baskı üstverisi [README.md](../../../README.md)de tutulur. Yöntem ve sözlük: [translations/tr/README.md](../README.md).
+> Bu dosya, [İngilizce Beşinci Bölüm, Süreklilik Anayasal amacı](../../../z_subcore_definitions/apex_continuity_aim.md)nın bir **okur-dili pilotudur**. Algılayanlar Anayasasının bağlayıcı bir parçası **değildir**. İkinci bir anayasa **değildir**. Bir gönderim baskısı **değildir**. `SC-Corpus-2026.08.09`a **sabitlenmiştir**. Bu çeviri ile İngilizce asıl görünür biçimde ayrışırsa, numaralı [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) kazanır. Okuma sırası ve baskı üstverisi [README.md](../../../README.md)de tutulur. Yöntem ve sözlük: [translations/tr/README.md](../README.md).
 >
 > **Önceki (bu dil):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - Yukarı: [Beşinci Bölüm pusulası](../core_05__definitions_home.md#beşinci-bölüm-pusulası-ve-tanım-haritası); [İki Anayasal Amaç](../core_00_preamble.md#two-constitutional-aims); yalın-dil amaç [Önsöz §1](../core_00_preamble.md#continuity)de.
 - Aşağı: İlkeler: [Birinci Bölüm §4.1 Dayanıklılık ve kendini onarma tasarımı](../core_01_a_values_principles.md#10-resilience-and-self-healing-design); [§12 Paylaşılan-sistem kapasitesi](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 Anayasal sonuç iddiaları disiplini](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Anayasal amaç ayrıştırması](apex_continuity_aim.md#continuity-aim-decomposition); Süreklilik konu grupları [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band)de.
-- Birlikte oku: [Sorumlu yönetim](../../../core_05.040_band_continuity.md#stewardship), [Sorumlu yönetim kusuru](../../../core_05.040_band_continuity.md#stewardship-defect), [Ekolojik bütünlük](../../../core_05.040_band_continuity.md#ecological-integrity), [Bağımlılık](../../../core_05.040_band_continuity.md#dependency), [Vekil sapması](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Varoluşsal risk](../../../core_05.040_band_continuity.md#existential-risk), [Zincirleme arıza](../../../core_05.040_band_continuity.md#cascading-failure), [Gelişim](apex_flourishing_aim.md#flourishing-constitutional) (eşlenik amaç — hiçbiri diğerinin pahasına izlenemez; [maddi pay](../core_00_preamble.md#material-stake)ın gerektirdiğinin altına **katılımı**, **gözetimi**, **hesap verebilirliği** ya da **zamanındalığı** oyuklaştıran kısa vadeli kazançları izlemek **Sürekliliği** başarısız kılar, yakın dönem çıktılar yükselse bile), [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) [maddi pay](../core_00_preamble.md#material-stake)a ölçeklenmiş (Sürekliliğin nasıl meşru kaldığı — beşinci bir yapı taşı değil), Süreklilik ölçüm ailesi ve [Beşinci Bölüm alfabetik dizini](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- Birlikte oku: [Sorumlu yönetim](../../../core_05.040_band_continuity.md#stewardship), [Sorumlu yönetim kusuru](../../../core_05.040_band_continuity.md#stewardship-defect), [Ekolojik bütünlük](../../../core_05.040_band_continuity.md#ecological-integrity), [Bağımlılık](../../../core_05.040_band_continuity.md#dependency), [Vekil sapması](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Varoluşsal risk](../../../core_05.040_band_continuity.md#existential-risk), [Zincirleme arıza](../../../core_05.040_band_continuity.md#cascading-failure), [Gelişim](apex_flourishing_aim.md#flourishing-constitutional) (eşlenik amaç — hiçbiri diğerinin pahasına izlenemez; [maddi pay](../core_00_preamble.md#material-stake)ın gerektirdiğinin altına **katılımı**, **gözetimi**, **hesap verebilirliği** ya da **zamanındalığı** oyuklaştıran kısa vadeli kazançları izlemek **Sürekliliği** başarısız kılar, yakın dönem çıktılar yükselse bile), [Anayasal Dörtlü](../core_00_preamble.md#constitutional-tetrad) [maddi pay](../core_00_preamble.md#material-stake)a ölçeklenmiş (Sürekliliğin nasıl meşru kaldığı — beşinci bir yapı taşı değil), Süreklilik ölçüm ailesi ve [Beşinci Bölüm alfabetik dizini](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -56,7 +56,7 @@
   - **Birincil başarısızlık:**
     - **Sürekliliği** düzeltmeleri sonsuza dek ertelemek için kullanmak;
     - «istikrarı» gizli risk boşaltmaya, geri döndürülemez zarara ya da ekolojik yükleri başkalarına kaydırmaya dayandığında uyum saymak;
-    - sıradan «ışıkları açık tutmak» konuşmasını [İtiraz edilebilirlik](../../../definitions/accountability_and_redress.md#contestability)i ya da [Zamanında çözüm](../../../definitions/accountability_and_redress.md#timely-resolution)ü engellemek için kullanmak; ya da
+    - sıradan «ışıkları açık tutmak» konuşmasını [İtiraz edilebilirlik](../../../z_subcore_definitions/accountability_and_redress.md#contestability)i ya da [Zamanında çözüm](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution)ü engellemek için kullanmak; ya da
     - **Sürekliliği**, [Birinci Bölüm §6 Süreç çatışması çözümü](../core_01_b_interaction_interpretation.md) altında açık izin olmaksızın [Gelişimi](apex_flourishing_aim.md#flourishing-constitutional) maddi olarak bozan bir yolda izlemek.
 
 ---
@@ -118,7 +118,7 @@ Bu amaç altındaki tanımlar, açıkça daraltmadıkça ya da genişletmedikçe
 
 *Yalın dille: bu sorular algılayanların ve bel bağladıkları canlı sistemlerin — ekolojik, güvenilir ve arıza boyunca — dayanıp dayanamayacağını sorar. Bu, Süreklilik ölçüm ailesi için Beşinci Bölüm evidir; Önsöz §2 yalın-dil kategori sorusunu tutar ve aile tablosu ile tanım yönlendirmesi burada yaşar.*
 
-*Maddilik* ([Maddilik belirlemesi](../../../definitions/materiality_and_scrutiny.md#materiality)) Bütünleştiricidir — ayrı bir ölçüm kategorisi değildir. [maddi pay](../core_00_preamble.md#material-stake) altında bu ailenin ne kadar güçlü uygulandığını ölçekler.
+*Maddilik* ([Maddilik belirlemesi](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) Bütünleştiricidir — ayrı bir ölçüm kategorisi değildir. [maddi pay](../core_00_preamble.md#material-stake) altında bu ailenin ne kadar güçlü uygulandığını ölçekler.
 
 | Alt aile | Yalın soru | Başlıca anayasal kullanım |
 |---|---|---|
@@ -135,4 +135,4 @@ Ayrıntılı nasıl-ölçüleceği kuralları her bağlı tanımda yaşar.
 
 **Sonraki dosya (bu dilde):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**Bağlayıcı asıl:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**Bağlayıcı asıl:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

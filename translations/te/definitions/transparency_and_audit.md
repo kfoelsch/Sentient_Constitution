@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - రాజ్యాంగ చట్రం: **Oversight** leg; **Flourishing** aim (primary); scales with [భౌతిక పందెం](../core_00_preamble.md#material-stake) via [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination).
 - అధ్యాయం ఒకటి ఆధారం: అధ్యాయం ఒకటి §8.2, §4, §12.1, §12.2 (see [అధ్యాయం ఐదు దిక్సూచి](../core_05__definitions_home.md#అధయయ-ఐద-దకసచ-మరయ-నరవచన-మయప) map).
-- దీనితో చదవండి: Apply [జవాబుదారీతనం](apex_accountability_leg.md#accountability), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [ప్రక్రియా న్యాయం](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [రక్షిత నివేదిక (విజిల్‌బ్లోయింగ్)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు Chapters Two through Four mechanics where materially implicated.
+- దీనితో చదవండి: Apply [జవాబుదారీతనం](apex_accountability_leg.md#accountability), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ప్రక్రియా న్యాయం](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [రక్షిత నివేదిక (విజిల్‌బ్లోయింగ్)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -72,7 +72,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
 - క్లస్టర్ భాగం: [Def.O1 పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- దీనితో చదవండి: [రాజ్యాంగ చతుష్టయం](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [జవాబుదారీతనం](apex_accountability_leg.md#accountability), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [సాక్ష్యం సంరక్షణ](transparency_and_audit.md#సకషయ-సరకషణ), మరియు [అంచనా పూర్తిత్వ పరిమితి](transparency_and_audit.md#అచన-పరతతవ-పరమత).
+- దీనితో చదవండి: [రాజ్యాంగ చతుష్టయం](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [జవాబుదారీతనం](apex_accountability_leg.md#accountability), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [సాక్ష్యం సంరక్షణ](transparency_and_audit.md#సకషయ-సరకషణ), మరియు [అంచనా పూర్తిత్వ పరిమితి](transparency_and_audit.md#అచన-పరతతవ-పరమత).
 - దీనితో చదవండి: **అనుచ్ఛేదం XVI** (*Audit, Transparency, మరియు Independent Verification*); [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [core_02_definition_structure.md](../core_02_definition_structure.md) Chapters Two through Four.
 - స్టూవర్డ్ ద్వారం (అసంచాలకం): This definition is the property layer of the audit stack. Binding next-step statement: [Operative steward statement (అనుచ్ఛేదం XVI)](../core_06_rights_part_c.md). Three-layer picture: [అనుచ్ఛేదం XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **కొలవడం మరియు అంచనా వేయడం ఎలా**
   - **ప్రాథమిక కొలత:** [పర్యవేక్షణ కొలత కుటుంబం](apex_oversight_leg.md#oversight-measurement-family) — *సంజ్ఞ ప్రాణులు వ్యవస్థలు చూపించేదాన్ని చూడగలరా, ధృవీకరించగలరా, ఆధారపడగలరా?* ఇక్కడ ఇది అడగండి: outsiders can reconstruct and check what the system did across the material times, states, మరియు contexts — including whether claimed compliance rests on real capability, not paper alone.
 
-    **ప్రాథమిక అంచనా:** It must work across relevant conditions and [ప్రభావిత పక్షం](../../../definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) and [పర్యవేక్షణ](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), మరియు constitutional misalignment across:
+    **ప్రాథమిక అంచనా:** It must work across relevant conditions and [ప్రభావిత పక్షం](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) and [పర్యవేక్షణ](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), మరియు constitutional misalignment across:
     - [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries);
     - సంచాలక స్థితులు; మరియు
     - [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల).
@@ -106,10 +106,10 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - కాగిత నియంత్రణలు;
       - అత్యవసర అభ్యాసం; లేదా
       - గమనించలేని ప్రకటనలు.
-  - **ద్వితీయ కొలత:** [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [సాక్ష్యం సంరక్షణ](transparency_and_audit.md#సకషయ-సరకషణ), మరియు [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+  - **ద్వితీయ కొలత:** [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [సాక్ష్యం సంరక్షణ](transparency_and_audit.md#సకషయ-సరకషణ), మరియు [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
 
     **ద్వితీయ అంచనా:** ప్రాథమిక జవాబు తనిఖీ చేసేటప్పుడు:
-    - స్టూవర్డ్‌షిప్ పునరావృత పోల్చదగిన కొలతలపై ఆధారపడిన చోట, ఆడిట్ మార్గాలు కాలంతో మార్పును మరియు చెప్పినప్పుడు గడువు-ప్రేరేపిత అనుసరణను సమీక్షించడానికి మద్దతు ఇవ్వాలి ([అధ్యాయం ఒకటి §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality)); and
+    - స్టూవర్డ్‌షిప్ పునరావృత పోల్చదగిన కొలతలపై ఆధారపడిన చోట, ఆడిట్ మార్గాలు కాలంతో మార్పును మరియు చెప్పినప్పుడు గడువు-ప్రేరేపిత అనుసరణను సమీక్షించడానికి మద్దతు ఇవ్వాలి ([అధ్యాయం ఒకటి §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); and
     - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, మరియు effects that matter — and is available for independent [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత) and [పర్యవేక్షణ](apex_oversight_leg.md#oversight-constitutional).
   - **తృతీయ కొలత:** [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
 
@@ -141,7 +141,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - స్థితులు;
       - సందర్భాలు; లేదా
       - [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల);
-    - supremacy or compliance claims while suppressing [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
+    - supremacy or compliance claims while suppressing [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
   - **తృతీయ వైఫల్యం:** audit sampling or "the metric looks fine" treated as decisive where [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) is reasonably observable.
 
 ---
@@ -157,7 +157,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - క్లస్టర్ భాగం: [Def.O1 పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - గమ్యం: Oversight measurement family (*evaluation coverage as constitutional measurement*); [అధ్యాయం ఏడు §3 మొత్తం-వ్యవస్థ ధృవీకరణ అంచనా](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC whole-system evaluation*); [అధ్యాయం ఏడు Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record*); [CS-5 — Design, testing, verification, మరియు deployment](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*testing, stress, మరియు regression coverage*).
-- దీనితో చదవండి: [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [పరిధి పత్రం](../../../core_03.000_definitions_home.md#continuity-band), [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries), [వ్యవస్థ సరిహద్దు సమగ్రత](../../../core_05.040_band_continuity.md#system-boundary-integrity), [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల), [వ్యవస్థ సృష్టి](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), మరియు [వ్యాపార సృష్టి](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- దీనితో చదవండి: [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [పరిధి పత్రం](../../../core_03.000_definitions_home.md#continuity-band), [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries), [వ్యవస్థ సరిహద్దు సమగ్రత](../../../core_05.040_band_continuity.md#system-boundary-integrity), [భౌతికత నిర్ణయం](materiality_and_scrutiny.md#భతకity-determination), [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల), [వ్యవస్థ సృష్టి](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), మరియు [వ్యాపార సృష్టి](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - గమ్యం: Principles: [§3 రాజీలేని సూత్ర పరిమితులు: భద్రత మరియు సత్యం](../core_01_a_values_principles.md), [అధ్యాయం ఒకటి §6](apex_oversight_leg.md), మరియు [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), where materially relevant evidence must remain available for truth, safety, review, మరియు correction.
 - క్లస్టర్ భాగం: [Def.O1 పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- దీనితో చదవండి: [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [జవాబుదారీతనం](apex_accountability_leg.md#accountability), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [ప్రక్రియా న్యాయం](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [రక్షిత నివేదిక (విజిల్‌బ్లోయింగ్)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), మరియు [పరిహారం మరియు సరిదిద్దుట](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- దీనితో చదవండి: [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [జవాబుదారీతనం](apex_accountability_leg.md#accountability), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ప్రక్రియా న్యాయం](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [రక్షిత నివేదిక (విజిల్‌బ్లోయింగ్)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), మరియు [పరిహారం మరియు సరిదిద్దుట](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - క్లస్టర్ భాగం: [Def.O1 పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - గమ్యం: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Type O baseline for Class A/B/C systems*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*); [అధ్యాయం ఏడు §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*Data Types and Handling Evaluation*); [అధ్యాయం ఏడు Part B §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*Certification record*); [అధ్యాయం ఏడు Part B §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*Transparency, auditability, మరియు contestability*).
-- దీనితో చదవండి: [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ప్రమాద బహిర్గతం](transparency_and_audit.md#పరమద-బహరగత), [పరిధి పత్రం](../../../core_03.000_definitions_home.md#continuity-band), [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries), [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [వ్యవస్థ ధృవీకరణ రికార్డు](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [వ్యవస్థ వర్గీకరణ రికార్డు](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [వ్యవస్థ డేటా రకాలు రికార్డు](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [వర్గీకరణ-స్కేల్ పాలన](materiality_and_scrutiny.md#వరగకరణ-సకల-పలన), మరియు **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
+- దీనితో చదవండి: [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [ప్రమాద బహిర్గతం](transparency_and_audit.md#పరమద-బహరగత), [పరిధి పత్రం](../../../core_03.000_definitions_home.md#continuity-band), [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries), [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [వ్యవస్థ ధృవీకరణ రికార్డు](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [వ్యవస్థ వర్గీకరణ రికార్డు](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [వ్యవస్థ డేటా రకాలు రికార్డు](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [వర్గీకరణ-స్కేల్ పాలన](materiality_and_scrutiny.md#వరగకరణ-సకల-పలన), మరియు **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     **ప్రాథమిక అంచనా:** Compare published disclosure to certified scope from [పరిధి పత్రం](../../../core_03.000_definitions_home.md#continuity-band), assigned class, మరియు [వ్యవస్థ సరిహద్దులు](../../../core_05.040_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)**, confirm:
     - a usable public view of the [పరిధి పత్రం](../../../core_03.000_definitions_home.md#continuity-band), [వ్యవస్థ వర్గీకరణ రికార్డు](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [వ్యవస్థ డేటా రకాలు రికార్డు](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), మరియు [వ్యవస్థ ధృవీకరణ రికార్డు](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (or required contents) at public-baseline fidelity;
     - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, మరియు constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability); and
+    - that lawful substitutes still support meaningful accountability and [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability); and
     - చట్టబద్ధ ప్రచురణ మౌలిక సదుపాయం ఉన్న చోట ఉచిత ఆన్‌లైన్ లభ్యత నిలవడం.
-  - **ద్వితీయ కొలత:** [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), మరియు [ప్రమాద బహిర్గతం](transparency_and_audit.md#పరమద-బహరగత) — co-measures that can defeat the floor even when some public artifacts exist.
+  - **ద్వితీయ కొలత:** [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), మరియు [ప్రమాద బహిర్గతం](transparency_and_audit.md#పరమద-బహరగత) — co-measures that can defeat the floor even when some public artifacts exist.
 
     **ద్వితీయ అంచనా:** ప్రాథమిక జవాబు తనిఖీ చేసేటప్పుడు, look for:
     - సన్నని సారాంశాలు;
@@ -349,7 +349,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - క్లస్టర్ భాగం: [Def.O1 పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - గమ్యం: Oversight measurement family (*disclosure and assurance as constitutional measurement*); Principles: [రాజ్యాంగ చతుష్టయం](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [4.1 Safety](../core_01_a_values_principles.md#4-safety-harm-constraint); [అధ్యాయం ఏడు §3.1 Systemic Scope and Risk Factors](../../../core_09.000_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) (*SAC evaluation-and-disclosure bridge*); [అధ్యాయం ఏడు Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
-- దీనితో చదవండి: [ప్రమాద అంచనా](../../../core_05.040_band_continuity.md#risk-evaluation), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [బహిరంగ పర్యవేక్షణ బేస్‌లైన్ బహిర్గతం](transparency_and_audit.md#బహరగ-పరయవకషణ-బసలన-బహరగత), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- దీనితో చదవండి: [ప్రమాద అంచనా](../../../core_05.040_band_continuity.md#risk-evaluation), [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [బహిరంగ పర్యవేక్షణ బేస్‌లైన్ బహిర్గతం](transparency_and_audit.md#బహరగ-పరయవకషణ-బసలన-బహరగత), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు [వ్యవస్థ అనుగుణత ధృవీకరణ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **ప్రాథమిక కొలత:** [పర్యవేక్షణ కొలత కుటుంబం](apex_oversight_leg.md#oversight-measurement-family) — *సంజ్ఞ ప్రాణులు వ్యవస్థలు చూపించేదాన్ని చూడగలరా, ధృవీకరించగలరా, ఆధారపడగలరా?* ఇక్కడ ఇది అడగండి: evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
 
     **ప్రాథమిక అంచనా:** Ask whether disclosure is timely, decision-relevant, మరియు sized to material stake under [పారదర్శకత](transparency_and_audit.md#పరదరశకత). Read with [ప్రమాద అంచనా](../../../core_05.040_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **ద్వితీయ కొలత:** [ప్రమాద అంచనా](../../../core_05.040_band_continuity.md#risk-evaluation), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), మరియు [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత) — other checks that can show disclosure failed even when some risk wording is on file.
+  - **ద్వితీయ కొలత:** [ప్రమాద అంచనా](../../../core_05.040_band_continuity.md#risk-evaluation), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), మరియు [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత) — other checks that can show disclosure failed even when some risk wording is on file.
 
     **ద్వితీయ అంచనా:** ప్రాథమిక జవాబు తనిఖీ చేసేటప్పుడు, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - క్లస్టర్ భాగం: [Def.O1 పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - గమ్యం: Principles: [రాజ్యాంగ చతుష్టయం](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [§9 బాధ్యతాయుత నిర్వహణ మరియు పంపిణీ అవగాహన](../core_01_c_stewardship_capacity_principles.md), [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- దీనితో చదవండి: [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [బహిరంగ పర్యవేక్షణ బేస్‌లైన్ బహిర్గతం](transparency_and_audit.md#బహరగ-పరయవకషణ-బసలన-బహరగత), [ప్రమాద బహిర్గతం](transparency_and_audit.md#పరమద-బహరగత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), మరియు **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
+- దీనితో చదవండి: [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [బహిరంగ పర్యవేక్షణ బేస్‌లైన్ బహిర్గతం](transparency_and_audit.md#బహరగ-పరయవకషణ-బసలన-బహరగత), [ప్రమాద బహిర్గతం](transparency_and_audit.md#పరమద-బహరగత), [ధృవీకరణీయత](transparency_and_audit.md#ధవకరణయత), మరియు **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
@@ -405,7 +405,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **అది ఏమిటి**
   - **పరిధిలో:** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, మరియు what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత) and [6.2 Epistemic Disclosure Constraints](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints).
     - భౌతిక వ్యవస్థ, సంస్థ, వేదిక ప్రక్రియ, లేదా సమాన పాలిత డొమైన్ చట్టబద్ధంగా ఆన్‌లైన్ ప్రచురించగలిగితే, దాని బేస్‌లైన్ పారదర్శకత బహిర్గతం తరగతి కోరే ప్రవేశ స్థాయిలో బహిరంగంగా ఉచితం కావాలి — not behind a paywall or available only to insiders — wherever [బహిరంగ పర్యవేక్షణ బేస్‌లైన్ బహిర్గతం](transparency_and_audit.md#బహరగ-పరయవకషణ-బసలన-బహరగత) applies.
-    - ముడి పదార్థం ప్రచురించడం చట్టబద్ధ రక్షణలను విరిస్తే, యజమాని జవాబుదారీతనం లేదా సవాలు-యోగ్యతను బోలుగా చేయకుండా ఆన్‌లైన్ సహేతుకంగా సాధ్యమైన అత్యంత బలమైన బహిరంగ ప్రత్యామ్నాయాన్ని ఇంకా ప్రచురించాలి — [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) — for example:
+    - ముడి పదార్థం ప్రచురించడం చట్టబద్ధ రక్షణలను విరిస్తే, యజమాని జవాబుదారీతనం లేదా సవాలు-యోగ్యతను బోలుగా చేయకుండా ఆన్‌లైన్ సహేతుకంగా సాధ్యమైన అత్యంత బలమైన బహిరంగ ప్రత్యామ్నాయాన్ని ఇంకా ప్రచురించాలి — [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — for example:
       - సమీకరణ;
       - గుర్తింపు తొలగింపు;
       - సారాంశ బహిర్గతం;
@@ -440,7 +440,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **ప్రాథమిక వైఫల్యం:**
     - ప్రభావిత సంజ్ఞ ప్రాణులకు విధి మరియు ప్రమాదం గురించి నిజమైన నిర్ణయ-సంబంధిత స్పష్టత లేని డేటా డంప్, పత్రాల కొండ, పేవాల్, లేదా లోపలి-మాత్రమే ప్రవేశం; లేదా
     - material omissions or disclosures that foreseeably block informed participation or [పర్యవేక్షణ](apex_oversight_leg.md#oversight-constitutional) where required.
-  - **ద్వితీయ వైఫల్యం:** safety- or security-framed limits that defeat materially required clarity without satisfying [ఆవశ్యకత](../../../definitions/harm_and_proportionality.md#necessity) and [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality).
+  - **ద్వితీయ వైఫల్యం:** safety- or security-framed limits that defeat materially required clarity without satisfying [ఆవశ్యకత](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
   - **తృతీయ వైఫల్యం:** disclosure volume or formatting treated as decisive where [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) is reasonably observable.
 
 ---
@@ -463,7 +463,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - క్లస్టర్ భాగం: [Def.O1 పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - యజమాని నేల: [అనుచ్ఛేదం XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
-- దీనితో చదవండి: [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality), [సాధ్యత](../../../definitions/harm_and_proportionality.md#feasibility), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), మరియు [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల).
+- దీనితో చదవండి: [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [సాధ్యత](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), మరియు [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల).
 
 </details>
 
@@ -474,9 +474,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **అది ఏమిటి**
   - **పరిధిలో:** Whether system behavior, outputs, మరియు effects can be externally detected, measured, మరియు independently validated for [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత). Constitutive conditions:
     - స్వతంత్ర ధృవీకరణకు ముందు బాహ్య గుర్తింపు లెక్క;
-    - practical access ([అనుచ్ఛేదం XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [సాధ్యత](../../../definitions/harm_and_proportionality.md#feasibility));
+    - practical access ([అనుచ్ఛేదం XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [సాధ్యత](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - నిర్వాహక స్వయం-ప్రకటన నుండి స్వాతంత్ర్యం;
-    - proportionate burden under [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality) and [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact); and
+    - proportionate burden under [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact); and
     - reliability under ordinary stress, misuse, మరియు [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల).
   - **పరిధి బయట:**
     - కేవలం అంతరంగిక టెలిమెట్రీ లేదా నిర్వాహక-ముఖ పరికరాలు; లేదా
@@ -499,11 +499,11 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **ద్వితీయ కొలత:** [పర్యవేక్షణ కొలత కుటుంబం](apex_oversight_leg.md#oversight-measurement-family) — *సంజ్ఞ ప్రాణులు వ్యవస్థలు చూపించేదాన్ని చూడగలరా, ధృవీకరించగలరా, ఆధారపడగలరా?* ఇక్కడ ఇది అడగండి: observed behavior can be independently validated by reproducible methods in practice.
 
     **ద్వితీయ అంచనా:** స్వతంత్ర ధృవీకరణను ఈ పద్ధతులతో నిర్ధారించండి:
-    - affected and appropriately authorized parties can actually perform ([అనుచ్ఛేదం XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [సాధ్యత](../../../definitions/harm_and_proportionality.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([అనుచ్ఛేదం XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [సాధ్యత](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - బాహ్యంగా గుర్తించదగిన సాక్ష్యంపై ఆనుకోండి — అంతరంగిక ప్రకటనలు లేదా అనుమానించిన ఉద్దేశం కాదు;
-    - are sized to system impact under [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality) and [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact); and
+    - are sized to system impact under [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact); and
     - remain reliable under ordinary stress, misuse, మరియు [ప్రతికూల, స్కేల్, మరియు దోపిడీ షరతులు](materiality_and_scrutiny.md#పరతకల-సకల-మరయ-దపడ-షరతల).
-  - **తృతీయ కొలత:** [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), మరియు [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత) — co-measures that can defeat verification even when methods are nominally documented.
+  - **తృతీయ కొలత:** [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [భౌతిక ప్రభావం](materiality_and_scrutiny.md#భతక-impact), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), మరియు [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత) — co-measures that can defeat verification even when methods are nominally documented.
 
     **తృతీయ అంచనా:** ప్రాథమిక మరియు ద్వితీయ జవాబులు తనిఖీ చేసేటప్పుడు, కాగితంపై ఛానెల్ ఉన్నా పైని ఏ ఘటక షరతునైనా విఫలమయ్యే ధృవీకరణను గుర్తించండి.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <a id="verifiability-c"></a>
 - **ఏది నిలవాలి**
   - **ప్రాథమిక వైఫల్యం:**
-    - insufficient external detectability that defeats [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability), or independent validation;
+    - insufficient external detectability that defeats [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability), or independent validation;
     - unverifiable claims under [ఆడిట్-యోగ్యత](transparency_and_audit.md#ఆడట-యగయత), [పారదర్శకత](transparency_and_audit.md#పరదరశకత), or [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత); or
     - బాహ్యంగా గుర్తించదగిన, స్వతంత్రంగా ధృవీకరించిన ప్రవర్తనకు రుజువుగా వాడిన నిర్వాహక స్వయం-ప్రకటన.
   - **ద్వితీయ వైఫల్యం:**
@@ -525,4 +525,4 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     - తక్కువ ప్రభావానికి అధిక భారం, లేదా అధిక ప్రభావానికి చిహ్న భారం ఉన్న ధృవీకరణ;
     - స్వతంత్ర అర్హత సమీక్షకుడు అవసరమైన సాక్ష్యం మరియు ప్రవేశంతో పునరుత్పత్తి చేయలేని ధృవీకరణ; లేదా
     - verification that becomes unreliable under [సహేతుకంగా అంచనా-యోగ్యం](truth_and_publication.md#సహతకగ-అచన-యగయ) operating, degraded, scaled, or adversarial conditions.
-  - **తృతీయ వైఫల్యం:** a verification channel that exists on paper while [సవాలు-యోగ్యత](../../../definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.
+  - **తృతీయ వైఫల్యం:** a verification channel that exists on paper while [సవాలు-యోగ్యత](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.

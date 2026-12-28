@@ -44,11 +44,11 @@
 
 **Первый вопрос:** система проваливает его, если что-либо из следующего не вознаграждается или наказывается — открыто или скрытно:
 
-- добросовестное сообщение о проблеме ([Защищённое сообщение (информирование о нарушении)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- добросовестное сообщение о проблеме ([Защищённое сообщение (информирование о нарушении)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - оспаривание решения
 - отказ участвовать в неправомерных действиях ([Глава первая §17.5 Обязанность сопротивляться](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-Наказанием могут быть оттеснение в сторону, ответные меры ([Ответные меры за защищённое сообщение и вмешательство в доступ](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) или изматывание.
+Наказанием могут быть оттеснение в сторону, ответные меры ([Ответные меры за защищённое сообщение и вмешательство в доступ](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) или изматывание.
 
 **Второй вопрос:** система проваливает его, если что-либо из следующего приносит выгоду — открыто или скрытно:
 
@@ -106,10 +106,10 @@
 |---|---|---|
 | **[Расцвет](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | Действительно ли сентенты поддерживаются в жизни, безопасности и доступе к необходимому? | [Благополучие](../../core_05.040_band_continuity.md#wellbeing) · [Безопасность, вред и риск](../../core_05.040_band_continuity.md#safety-constraint) · [Доступ к полу выживания](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[Преемственность](definitions/apex_continuity_aim.md#continuity-measurement-family)** | Могут ли сентенты и системы длиться — экологически, надёжно и сквозь сбой? | [Экологический след и средовые предпосылки](../../core_05.040_band_continuity.md#ecological-footprint) · [Устойчивость, обратимость и системный риск](../../core_05.040_band_continuity.md#reversibility-constitutional) · [Зависимость и потоки ресурсов](../../core_05.040_band_continuity.md#dependency) · [Межсистемная поддержка](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[Участие](definitions/apex_participation_leg.md#participation-measurement-family)** | Могут ли затронутые сентенты участвовать справедливо — голос, доступ, обучение и приватность? | [Справедливость, доступ и агентность](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [Приватность и ответственное управление данными](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[Участие](definitions/apex_participation_leg.md#participation-measurement-family)** | Могут ли затронутые сентенты участвовать справедливо — голос, доступ, обучение и приватность? | [Справедливость, доступ и агентность](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [Приватность и ответственное управление данными](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[Надзор](definitions/apex_oversight_leg.md#oversight-measurement-family)** | Могут ли сентенты видеть, проверять и опираться на то, что системы представляют? | [Истина и эпистемическая целостность](definitions/truth_and_publication.md#truth-constitutional-constraint) · [Надёжность](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[Подотчётность](definitions/apex_accountability_leg.md#accountability-measurement-family)** | Держат ли структуры вознаграждения, рыночная власть и отвечаемость обязанности реальными? | [Согласование стимулов и целостность заместителей](definitions/markets_incentives_innovation.md#incentive-alignment) · [Рыночная структура и оспариваемость](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[Своевременность](definitions/apex_timeliness_leg.md#measuring-timeliness)** | Разрешаются ли споры, исправляются ли ошибки и устраняется ли ущерб, пока средство защиты ещё может помочь? | [Своевременное разрешение](../../definitions/accountability_and_redress.md#timely-resolution) · [Дисциплина против задержек и в отношении путей разрешения](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[Своевременность](definitions/apex_timeliness_leg.md#measuring-timeliness)** | Разрешаются ли споры, исправляются ли ошибки и устраняется ли ущерб, пока средство защиты ещё может помочь? | [Своевременное разрешение](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) · [Дисциплина против задержек и в отношении путей разрешения](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
 | **[Конституционная результативность](definitions/apex_constitutional_performance.md#performance-measurement-family)** | Доставляются ли конституционные исходы эффективно, без бессмысленной растраты? | [Конституционная эффективность](../../core_05.040_band_continuity.md#constitutional-efficiency) · [Избежимая нагрузка](../../core_05.040_band_continuity.md#avoidable-burden) · [Производительная способность](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 Эти категории измерения показывают, что важно, — но сами по себе они не задают каждое число, формулу финансирования, правило интерфейса, список приспособлений, техническую метрику или конструкцию оценки. Они становятся связывающими только когда конкретная глава или принятый инструмент явно их требует.
@@ -141,7 +141,7 @@
 - **Записи о статусе** ([Глава одиннадцатая](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — если поведение или вред имеет конституционное значение, вносите проверенные факты в официальные дела о вкладе или нарушении; слухов и репутации недостаточно.
 - **Исправление и возмещение** ([Глава тринадцатая §5.1 (*Возмещение и исправление*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — устраните исходный сбой и предоставьте пострадавшим соразмерное признание, исправление, восстановление или компенсацию.
 - **Рассмотрение форумом** ([Глава пятнадцатая](core_11_forum.md#1-purpose-and-role--participation-architecture))
-  - Обычные споры внутри уже уполномоченных систем сначала используют опубликованный путь оспаривания [Системного участия затрагиваемых сторон](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)
+  - Обычные споры внутри уже уполномоченных систем сначала используют опубликованный путь оспаривания [Системного участия затрагиваемых сторон](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)
   - Если этот путь всё ещё оспаривается, отсутствует, захвачен или не может предоставить защиту, маршрутизируйте по первичной ставке через надзираемые форумы
   - Эти форумы поддерживают доказательства, законную передачу и своевременные сроки под **Статьёй XXV-C** (*Своевременное разрешение и пол против промедления*)<a id="33-governance-layers"></a>
 #### 3.3 Слои управления
@@ -151,13 +151,13 @@
 Управление во исполнение [**Конституционной тетрады**](#constitutional-tetrad) под нашей Конституцией имеет два связанных, но различных слоя:
 
 - [**Слой конституционного договора**](definitions/corpus_and_authority.md#constitutional-contract-layer) управляет уполномочиванием самой управляющей власти — кто может управлять, каким механизмом легитимности и под каким охватом и длительными условиями.
-- [**Системное участие затрагиваемых сторон**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) управляет участием, представительством, оспоримостью и [Надлежащей процедурой](../../definitions/accountability_and_redress.md#due-process-constitutional), причитающимися сентентам, материально затронутым уже уполномоченными системами, институтами и ограниченными доменами решений.
+- [**Системное участие затрагиваемых сторон**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) управляет участием, представительством, оспоримостью и [Надлежащей процедурой](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional), причитающимися сентентам, материально затронутым уже уполномоченными системами, институтами и ограниченными доменами решений.
 
 Эти слои могут пересекаться на практике. Это пересечение не сливает их в один. Участие на уровне затрагиваемых сторон в уже уполномоченных системах не заменяет конституционное уполномочивание. Опубликованный путь оспаривания, голос участия или оценка доверия сами по себе не решают, кто может управлять.
 
 Оспоримость на уровне участия — обычный первый шаг для споров внутри уже уполномоченных систем: затронутые сущности сначала используют опубликованный путь оспаривания. Независимое [рассмотрение форумом](core_11_forum.md#1-purpose-and-role--participation-architecture) не заменяет этот путь, и путь не заменяет рассмотрение форумом, если спор сохраняется, маршрут отсутствует или захвачен либо не позволяет предоставить необходимое средство защиты. [Последовательность рассмотрения споров](core_11_forum.md#dispute-sequencing) в Главе пятнадцатой определяет, когда дело передаётся форуму.
 
-Конституционное уполномочивание также не стирает обязанности, причитающиеся под слоем [Системного участия затрагиваемых сторон](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). Эти обязанности по-прежнему включают участие, представительство, [оспоримость](../../definitions/accountability_and_redress.md#contestability) и [Надлежащую процедуру](../../definitions/accountability_and_redress.md#due-process-constitutional) для сентентов, материально затронутых уже уполномоченными системами, институтами и ограниченными доменами решений.
+Конституционное уполномочивание также не стирает обязанности, причитающиеся под слоем [Системного участия затрагиваемых сторон](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). Эти обязанности по-прежнему включают участие, представительство, [оспоримость](../../z_subcore_definitions/accountability_and_redress.md#contestability) и [Надлежащую процедуру](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) для сентентов, материально затронутых уже уполномоченными системами, институтами и ограниченными доменами решений.
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. Принципы, определения и права
 
@@ -369,7 +369,7 @@ flowchart TB
 **Глава двадцатая — Конституционный договор, легитимность и ответственное управление** ([`core_16.000_governance.md`](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **Что ей принадлежит:** Владеет [**Слоем конституционного договора**](definitions/corpus_and_authority.md#constitutional-contract-layer) — кто может управлять, каким механизмом легитимности, под каким охватом и длительными условиями и с каким характером ответственного управления это должно поддерживаться.
-- **Что она производит:** Требования уполномочивания и легитимности, отличные от [**Системного участия затрагиваемых сторон**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) в уже уполномоченных системах — правила самой управляющей власти, а не только участия внутри неё.
+- **Что она производит:** Требования уполномочивания и легитимности, отличные от [**Системного участия затрагиваемых сторон**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) в уже уполномоченных системах — правила самой управляющей власти, а не только участия внутри неё.
 
 **Глава семнадцатая — Недопущение регресса** ([`core_17.000_non_regression.md`](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -400,7 +400,7 @@ flowchart TB
 - **[corpus_institutions](../../corpus_institutions.md)** — институциональное образование, управление, надзор, соразмерность и дисциплина роспуска.
 - **[corpus_forum](../../corpus_forum.md)** — операции форумов: формирование коллегий, отвод, полосы пересмотра, деталь маршрутизации и форензическая поддержка.
 
-Когда принимающая сторона правомерно включает их согласно [Главе двадцатой](../../core_20.000_incorporation.md), эти файлы становятся обязательным текстом реализации в пределах принятия. Значение Конституции разумных существ продолжает иметь приоритет — эти файлы **реализуют изложенные выше главы, но не сужают их**. Фиксация редакции, цепочки хранения и запрет на незаметный дрейф позволяют проследить принятый текст до фактически ратифицированного источника. Канонический перечень и правила границ приведены в [Главе пятой — Корпус](../../definitions/corpus_and_authority.md#corpus).
+Когда принимающая сторона правомерно включает их согласно [Главе двадцатой](../../core_20.000_incorporation.md), эти файлы становятся обязательным текстом реализации в пределах принятия. Значение Конституции разумных существ продолжает иметь приоритет — эти файлы **реализуют изложенные выше главы, но не сужают их**. Фиксация редакции, цепочки хранения и запрет на незаметный дрейф позволяют проследить принятый текст до фактически ратифицированного источника. Канонический перечень и правила границ приведены в [Главе пятой — Корпус](../../z_subcore_definitions/corpus_and_authority.md#corpus).
 
 Принципы, определения, права, цепочки процессов, управление, правила поправок и инкорпорированная реализация должны читаться вместе, чтобы сохранить защитную цель Конституции.
 ---

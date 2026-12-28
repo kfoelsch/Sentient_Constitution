@@ -12,13 +12,13 @@
   - [अध्याय दो §17.9 निजी प्राथमिक भूमिकाएँ](../../../../../../../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9);
   - [अध्याय दो §17.7 प्रकटीकरण और अलग होना](../../../../../../../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7); और
   - [अध्याय सात §3 किसी निकाय को स्वतंत्र क्या बनाता है](../../../../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*दोहरी भूमिकाएँ नहीं*)।
-- समूह घटक: [शासन संरचना, विकेंद्रीकरण और संकेंद्रण](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
+- समूह घटक: [शासन संरचना, विकेंद्रीकरण और संकेंद्रण](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - इनके साथ पढ़ें:
-  - [सत्यापन या प्राधिकरण आसन](../../../../definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
-  - [आपत्ति आसन](../../../../definitions/governance_architecture.md#defa-s31-contest-seat),
-  - [हितबद्ध पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [शासन](../../../../definitions/governance_architecture.md#defa-s43-governance), और
-  - [संस्था](../../../../definitions/systems_institutions_charters.md#defc-s95-institution)।
+  - [सत्यापन या प्राधिकरण आसन](../../../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat),
+  - [आपत्ति आसन](../../../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat),
+  - [हितबद्ध पक्ष](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [शासन](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance), और
+  - [संस्था](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)।
 - स्तर: [प्रस्तावना §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers) के अंतर्गत **संवैधानिक अनुबंध स्तर (CCL)** और **हितधारक प्रणाली भागीदारी (SSP)**, दोनों में लागू।
 
 </details>
@@ -39,11 +39,11 @@
     - **बचाव नहीं:** ऐसे अधिकार के बिना सामान्य नौकरी प्राथमिक भूमिका सिद्ध नहीं करती।
   - **दायरे से बाहर:** ऐसी सामान्य नौकरी जिसमें यह अधिकार न हो, स्वयंसेवा और किसी एक मामले के लिए चिट्ठी डालकर एक बार की सेवा प्राथमिक भूमिकाएँ नहीं हैं। उसी संस्था में किसी दूसरी प्राथमिक भूमिका के हिस्से के रूप में ही निभाई जाने वाली भूमिका—जैसे अपनी सभा के भीतर समिति का आसन—उस भूमिका का हिस्सा है, दूसरी भूमिका नहीं।
   - **निर्भर करता है:**
-    - [शासन](../../../../definitions/governance_architecture.md#defa-s43-governance)
-    - [संस्था](../../../../definitions/systems_institutions_charters.md#defc-s95-institution)
+    - [शासन](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)
+    - [संस्था](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)
 <a id="primary-role-a"></a>
 - **माप और आकलन कैसे करें**
-  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — यह जाँचने के लिए कि संस्था का प्रकाशित आसन-मानचित्र हर आसन के वास्तविक अधिकार के आधार पर प्राथमिक भूमिकाएँ चिह्नित करता है या नहीं।
+  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — यह जाँचने के लिए कि संस्था का प्रकाशित आसन-मानचित्र हर आसन के वास्तविक अधिकार के आधार पर प्राथमिक भूमिकाएँ चिह्नित करता है या नहीं।
 
     **प्राथमिक आकलन:** जाँचें कि:
     1. प्रत्येक आसन का वर्गीकरण दूसरों पर उसके वास्तविक अधिकार के आधार पर हुआ, न कि पदनाम, वेतन या संस्था द्वारा दिए गए नाम के आधार पर;

@@ -10,9 +10,9 @@ AI-सहायता से तैयार अनुवाद मसौदा,
 - आधिकारिक स्वामी: [अध्याय सोलह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) (16.000 §5) (*समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन*); संख्याएँ [सबकोर 16-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) में हैं।
 - समूह घटक: कोई नहीं।
 - इनके साथ पढ़ें:
-  - [भौतिकता](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality),
-  - [प्रवेश लक्ष्य](../../../../definitions/timing_and_urgency.md#defc-i24-intake-target), और
-  - [स्तर अवधि](../../../../definitions/timing_and_urgency.md#defc-i41-tier-window)।
+  - [भौतिकता](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality),
+  - [प्रवेश लक्ष्य](../../../../z_subcore_definitions/timing_and_urgency.md#defc-i24-intake-target), और
+  - [स्तर अवधि](../../../../z_subcore_definitions/timing_and_urgency.md#defc-i41-tier-window)।
 
 </details>
 
@@ -22,17 +22,17 @@ AI-सहायता से तैयार अनुवाद मसौदा,
 
 - **यह क्या है**
   - **दायरे में:**
-    - **इसमें शामिल:** पाँच स्तरों में से एक—A, B, C, L या P—जिसमें किसी महत्वपूर्ण विवाद या प्रमाणन मामले को [भौतिकता](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality) के तहत वर्गीकृत किया जाता है; यह सिस्टम और संस्था के वर्गों के अक्षर-क्रम के अनुरूप है। स्तर मामले के चरण लक्ष्य और समेकित समाधान की अंतिम सीमा तय करता है; प्रमाणन मामले का स्तर सामान्यतः उसके वर्ग से मेल खाता माना जाता है।
+    - **इसमें शामिल:** पाँच स्तरों में से एक—A, B, C, L या P—जिसमें किसी महत्वपूर्ण विवाद या प्रमाणन मामले को [भौतिकता](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality) के तहत वर्गीकृत किया जाता है; यह सिस्टम और संस्था के वर्गों के अक्षर-क्रम के अनुरूप है। स्तर मामले के चरण लक्ष्य और समेकित समाधान की अंतिम सीमा तय करता है; प्रमाणन मामले का स्तर सामान्यतः उसके वर्ग से मेल खाता माना जाता है।
     - **नियम:** चरण लक्ष्य और समेकित समाधान सीमा तय करने के लिए मामले को लागू A, B, C, L या P स्तर में वर्गीकृत करें।
     - **बचाव नहीं:** प्रमाणन मामले का स्तर सामान्यतः उसके वर्ग से मेल खाता माना जाता है।
   - **दायरे से बाहर:**
     - सिस्टम या संस्था का वर्ग स्वयं, जिसका अपना अलग स्थान है; या
     - प्रत्येक स्तर की संख्याएँ, जिन्हें [सबकोर 16-B §3 चरण लक्ष्य और बाहरी सीमाएँ](../../../../../../../subcore_16.020_stage_targets_outer_bounds.md#3-stage-targets-and-outer-bounds) बताता है—वे अपने अलग स्थानों के अंतर्गत हैं, इस प्रविष्टि के अंतर्गत नहीं।
-  - **निर्भरता:** [भौतिकता](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality)।
+  - **निर्भरता:** [भौतिकता](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality)।
   - स्तर [अध्याय सोलह §5 समयबद्ध समाधान, भौतिकता स्तर और विलंब-विरोधी अनुशासन](../../../../../../../core_15.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) में बताए गए हैं; यह प्रविष्टि केवल अध्याय तीन का अर्थ देती है।
 <a id="materiality-tier-a"></a>
 - **मापन और आकलन कैसे करें**
-  - **प्राथमिक माप:** [निरंतरता मापन परिवार](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *क्या संवेदनशील प्राणी और प्रणालियाँ पारिस्थितिक रूप से, भरोसेमंद ढंग से और विफलता के बावजूद टिक सकते हैं?*
+  - **प्राथमिक माप:** [निरंतरता मापन परिवार](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *क्या संवेदनशील प्राणी और प्रणालियाँ पारिस्थितिक रूप से, भरोसेमंद ढंग से और विफलता के बावजूद टिक सकते हैं?*
 
     **प्राथमिक आकलन:** जाँचें कि:
     1. प्रत्येक महत्वपूर्ण मामले को उसके दाँव और प्रभाव के आधार पर स्तर दिया गया है, केवल सुविधा या समन्वय के बोझ के आधार पर नहीं; और

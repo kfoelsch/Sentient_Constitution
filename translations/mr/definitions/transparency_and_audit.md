@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - संवैधानिक चौकट: **Oversight** leg; **Flourishing** aim (primary); scales with [भौतिक दाव](../core_00_preamble.md#material-stake) via [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination).
 - अध्याय एक आधार: अध्याय एक §8.2, §4, §12.1, §12.2 (see [अध्याय पाच दिशा-सूचक](../core_05__definitions_home.md#अधयय-पच-दश-सचक-आण-वयखय-नकश) map).
-- सोबत वाचा: Apply [उत्तरदायित्व](apex_accountability_leg.md#accountability), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक न्याय्यपणा](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [संरक्षित अहवाल (सूचना)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [धोका](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि Chapters Two through Four mechanics where materially implicated.
+- सोबत वाचा: Apply [उत्तरदायित्व](apex_accountability_leg.md#accountability), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक न्याय्यपणा](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [संरक्षित अहवाल (सूचना)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [धोका](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि Chapters Two through Four mechanics where materially implicated.
 
 </details>
 
@@ -72,7 +72,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - समूह घटक: [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- सोबत वाचा: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [उत्तरदायित्व](apex_accountability_leg.md#accountability), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पुरावा संरक्षण](transparency_and_audit.md#परव-सरकषण), आणि [मूल्यमापन पूर्णता बंधन](transparency_and_audit.md#मलयमपन-परणत-बधन).
+- सोबत वाचा: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [उत्तरदायित्व](apex_accountability_leg.md#accountability), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पुरावा संरक्षण](transparency_and_audit.md#परव-सरकषण), आणि [मूल्यमापन पूर्णता बंधन](transparency_and_audit.md#मलयमपन-परणत-बधन).
 - सोबत वाचा: **अनुच्छेद XVI** (*Audit, Transparency, आणि Independent Verification*); [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*one especially large audit process under oversight — not the sole auditing home*); owner-layer mechanics in [core_02_definition_structure.md](../core_02_definition_structure.md) Chapters Two through Four.
 - व्यवस्थापक द्वार (असंक्रियात्मक): This definition is the property layer of the audit stack. Binding next-step statement: [Operative steward statement (अनुच्छेद XVI)](../core_06_rights_part_c.md). Three-layer picture: [अनुच्छेद XVI](../../../core_06.010_rights_part_c.md#audit-three-layers).
 
@@ -96,7 +96,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **कसे मापावे आणि मूल्यमापन करावे**
   - **प्राथमिक माप:** [देखरेख मापन कुटुंब](apex_oversight_leg.md#oversight-measurement-family) — *संज्ञ प्राणी प्रणाली काय दाखवतात ते पाहू, सत्यापित करू आणि त्यावर विश्वास ठेवू शकतात का?* येथे हे विचारा: outsiders can reconstruct and check what the system did across the material times, states, आणि contexts — including whether claimed compliance rests on real capability, not paper alone.
 
-    **प्राथमिक मूल्यमापन:** It must work across relevant conditions and [प्रभावित पक्ष](../../../definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) and [देखरेख](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [धोका](../../../core_05.040_band_continuity.md#risk), आणि constitutional misalignment across:
+    **प्राथमिक मूल्यमापन:** It must work across relevant conditions and [प्रभावित पक्ष](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), including conditions relevant to [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) and [देखरेख](apex_oversight_leg.md#oversight-constitutional). Look for material failures, [धोका](../../../core_05.040_band_continuity.md#risk), आणि constitutional misalignment across:
     - [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries);
     - संक्रियात्मक अवस्था; आणि
     - [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट).
@@ -106,10 +106,10 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - कागदी नियंत्रणे;
       - आपत्कालीन सराव; किंवा
       - अदृश्य दावे.
-  - **दुय्यम माप:** [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पुरावा संरक्षण](transparency_and_audit.md#परव-सरकषण), आणि [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
+  - **दुय्यम माप:** [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पुरावा संरक्षण](transparency_and_audit.md#परव-सरकषण), आणि [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — other checks that can show auditability failed even when some audit channel exists on paper.
 
     **दुय्यम मूल्यमापन:** प्राथमिक उत्तर तपासताना:
-    - व्यवस्थापन पुनरावृत्त तुलनीय मापांवर अवलंबून असेल, तर लेखापरीक्षण मार्ग कालांतराने फरक आणि दावा केल्यावर उंबरठा-ट्रिगर फॉलो-थ्रू समीक्षा समर्थन करतात ([अध्याय एक §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality)); and
+    - व्यवस्थापन पुनरावृत्त तुलनीय मापांवर अवलंबून असेल, तर लेखापरीक्षण मार्ग कालांतराने फरक आणि दावा केल्यावर उंबरठा-ट्रिगर फॉलो-थ्रू समीक्षा समर्थन करतात ([अध्याय एक §9.3 Institutional Development](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); and
     - confirm audit coverage reaches the evaluation criteria, components, dependencies, actors, conditions, आणि effects that matter — and is available for independent [सत्यापनीयता](transparency_and_audit.md#सतयपनयत) and [देखरेख](apex_oversight_leg.md#oversight-constitutional).
   - **तृतीय माप:** [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) — where sampling, metrics, or ceremonial review stands in for practical reconstruction.
 
@@ -141,7 +141,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
       - अवस्था;
       - संदर्भ; किंवा
       - [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट);
-    - supremacy or compliance claims while suppressing [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
+    - supremacy or compliance claims while suppressing [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or defeating auditable verification.
   - **तृतीय अपयश:** audit sampling or "the metric looks fine" treated as decisive where [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) is reasonably observable.
 
 ---
@@ -157,7 +157,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - समूह घटक: [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - पुढे: Oversight measurement family (*evaluation coverage as constitutional measurement*); [अध्याय सात §3 संपूर्ण-प्रणाली प्रमाणन मूल्यमापन](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC whole-system evaluation*); [अध्याय सात Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record*); [CS-5 — Design, testing, verification, आणि deployment](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*testing, stress, आणि regression coverage*).
-- सोबत वाचा: [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [व्याप्ती-सनद](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-सीमा सचोटी](../../../core_05.040_band_continuity.md#system-boundary-integrity), [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट), [प्रणाली निर्माण](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), आणि [व्यवसाय निर्माण](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- सोबत वाचा: [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [व्याप्ती-सनद](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-सीमा सचोटी](../../../core_05.040_band_continuity.md#system-boundary-integrity), [भौतिकता निर्धारण](materiality_and_scrutiny.md#भतकity-determination), [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट), [प्रणाली निर्माण](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), आणि [व्यवसाय निर्माण](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - पुढे: Principles: [§3 अहस्तांतरणीय तत्त्व-बंधन: सुरक्षा आणि सत्य](../core_01_a_values_principles.md), [अध्याय एक §6 प्रक्रिया संघर्ष निराकरण](apex_oversight_leg.md), आणि [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), where materially relevant evidence must remain available for truth, safety, review, आणि correction.
 - समूह घटक: [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- सोबत वाचा: [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [उत्तरदायित्व](apex_accountability_leg.md#accountability), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक न्याय्यपणा](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [संरक्षित अहवाल (सूचना)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), आणि [उपचार आणि दुरुस्ती](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- सोबत वाचा: [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [उत्तरदायित्व](apex_accountability_leg.md#accountability), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक न्याय्यपणा](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [संरक्षित अहवाल (सूचना)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), आणि [उपचार आणि दुरुस्ती](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - समूह घटक: [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - पुढे: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Type O baseline for Class A/B/C systems*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*typing and O/E/G relationship*); [अध्याय सात §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*Data Types and Handling Evaluation*); [अध्याय सात Part B §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*Certification record*); [अध्याय सात Part B §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*Transparency, auditability, आणि contestability*).
-- सोबत वाचा: [पारदर्शकता](transparency_and_audit.md#परदरशकत), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [धोका प्रकटीकरण](transparency_and_audit.md#धक-परकटकरण), [व्याप्ती-सनद](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [प्रणाली प्रमाणन अभिलेख](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [प्रणाली वर्गीकरण अभिलेख](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [प्रणाली डेटा-प्रकार अभिलेख](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [वर्गीकरण-प्रमाणित शासन](materiality_and_scrutiny.md#वरगकरण-परमणत-शसन), आणि **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
+- सोबत वाचा: [पारदर्शकता](transparency_and_audit.md#परदरशकत), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [धोका प्रकटीकरण](transparency_and_audit.md#धक-परकटकरण), [व्याप्ती-सनद](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [प्रणाली प्रमाणन अभिलेख](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [प्रणाली वर्गीकरण अभिलेख](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [प्रणाली डेटा-प्रकार अभिलेख](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [वर्गीकरण-प्रमाणित शासन](materiality_and_scrutiny.md#वरगकरण-परमणत-शसन), आणि **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     **प्राथमिक मूल्यमापन:** Compare published disclosure to certified scope from [व्याप्ती-सनद](../../../core_03.000_definitions_home.md#continuity-band), assigned class, आणि [प्रणाली सीमा](../../../core_05.040_band_continuity.md#system-boundaries). Where the **Type O** baseline applies for a **Class A**, **Class B**, or **Class C** system under **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)**, confirm:
     - a usable public view of the [व्याप्ती-सनद](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली वर्गीकरण अभिलेख](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [प्रणाली डेटा-प्रकार अभिलेख](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), आणि [प्रणाली प्रमाणन अभिलेख](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (or required contents) at public-baseline fidelity;
     - that purpose, dependency structure, operational status, material risks, performance, failures, governance, audit outcomes, stakeholder effects, आणि constitutional compliance are each covered at baseline depth;
-    - that lawful substitutes still support meaningful accountability and [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability); and
+    - that lawful substitutes still support meaningful accountability and [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability); and
     - कायदेशीर प्रकाशन पायाभूत सुविधा असलेल्या ठिकाणी मोफत ऑनलाइन उपलब्धता टिकणे.
-  - **दुय्यम माप:** [पारदर्शकता](transparency_and_audit.md#परदरशकत), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), आणि [धोका प्रकटीकरण](transparency_and_audit.md#धक-परकटकरण) — co-measures that can defeat the floor even when some public artifacts exist.
+  - **दुय्यम माप:** [पारदर्शकता](transparency_and_audit.md#परदरशकत), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), आणि [धोका प्रकटीकरण](transparency_and_audit.md#धक-परकटकरण) — co-measures that can defeat the floor even when some public artifacts exist.
 
     **दुय्यम मूल्यमापन:** प्राथमिक उत्तर तपासताना, look for:
     - पातळ सारांश;
@@ -349,7 +349,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - समूह घटक: [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - पुढे: Oversight measurement family (*disclosure and assurance as constitutional measurement*); Principles: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [4.1 Safety](../core_01_a_values_principles.md#4-safety-harm-constraint); [अध्याय सात §3.1 Systemic Scope and Risk Factors](../../../core_09.000_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) (*SAC evaluation-and-disclosure bridge*); [अध्याय सात Part B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*findings on the System Certification Record — not a separate named risk-disclosure record*).
-- सोबत वाचा: [धोका मूल्यमापन](../../../core_05.040_band_continuity.md#risk-evaluation), [धोका](../../../core_05.040_band_continuity.md#risk), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [सार्वजनिक देखरेख आधाररेषा प्रकटीकरण](transparency_and_audit.md#सरवजनक-दखरख-आधररष-परकटकरण), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- सोबत वाचा: [धोका मूल्यमापन](../../../core_05.040_band_continuity.md#risk-evaluation), [धोका](../../../core_05.040_band_continuity.md#risk), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [सार्वजनिक देखरेख आधाररेषा प्रकटीकरण](transparency_and_audit.md#सरवजनक-दखरख-आधररष-परकटकरण), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि [प्रणाली-संरेखन प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **प्राथमिक माप:** [देखरेख मापन कुटुंब](apex_oversight_leg.md#oversight-measurement-family) — *संज्ञ प्राणी प्रणाली काय दाखवतात ते पाहू, सत्यापित करू आणि त्यावर विश्वास ठेवू शकतात का?* येथे हे विचारा: evaluated systemic risk actually reaches the sentients who need it — not only whether an evaluation exists somewhere.
 
     **प्राथमिक मूल्यमापन:** Ask whether disclosure is timely, decision-relevant, आणि sized to material stake under [पारदर्शकता](transparency_and_audit.md#परदरशकत). Read with [धोका मूल्यमापन](../../../core_05.040_band_continuity.md#risk-evaluation) — disclosure without evaluation, or evaluation without disclosure, both fail.
-  - **दुय्यम माप:** [धोका मूल्यमापन](../../../core_05.040_band_continuity.md#risk-evaluation), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), आणि [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत) — other checks that can show disclosure failed even when some risk wording is on file.
+  - **दुय्यम माप:** [धोका मूल्यमापन](../../../core_05.040_band_continuity.md#risk-evaluation), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), आणि [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत) — other checks that can show disclosure failed even when some risk wording is on file.
 
     **दुय्यम मूल्यमापन:** प्राथमिक उत्तर तपासताना, look for walls of text, buried details, insider-only channels, or late notice that keep the sentients who needed the risk picture from actually understanding it in time.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - समूह घटक: [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - पुढे: Principles: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) — **oversight** leg; [§9 उत्तरदायी व्यवस्थापन आणि वितरित समज](../core_01_c_stewardship_capacity_principles.md), [10.2.1 Preservation of Epistemic Integrity](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- सोबत वाचा: [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सार्वजनिक देखरेख आधाररेषा प्रकटीकरण](transparency_and_audit.md#सरवजनक-दखरख-आधररष-परकटकरण), [धोका प्रकटीकरण](transparency_and_audit.md#धक-परकटकरण), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), आणि **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
+- सोबत वाचा: [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [सार्वजनिक देखरेख आधाररेषा प्रकटीकरण](transparency_and_audit.md#सरवजनक-दखरख-आधररष-परकटकरण), [धोका प्रकटीकरण](transparency_and_audit.md#धक-परकटकरण), [सत्यापनीयता](transparency_and_audit.md#सतयपनयत), आणि **[corpus_systems.md](../../../corpus_systems.md), CS-2 — Information types and handling** (**Type O** — open public oversight baseline disclosure data).
 
 </details>
 
@@ -405,7 +405,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **ते काय आहे**
   - **व्याप्तीत:** Giving affected sentients enough information about how a system behaves outwardly — its limits, uncertainties, आणि what depends on it — that they can understand what it does and what risks it creates. Legitimate safety and security limits still apply, consistent with [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत) and [6.2 Epistemic Disclosure Constraints](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints).
     - भौतिक प्रणाली, संस्था, मंच प्रक्रिया, किंवा तत्सम शासित क्षेत्र कायदेशीर ऑनलाइन प्रकाशित करू शकत असेल, तर तिची आधाररेषा पारदर्शकता प्रकटीकरण तिच्या वर्गाला हव्या प्रवेश पातळीवर जनतेला मोफत असावी — not behind a paywall or available only to insiders — wherever [सार्वजनिक देखरेख आधाररेषा प्रकटीकरण](transparency_and_audit.md#सरवजनक-दखरख-आधररष-परकटकरण) applies.
-    - कच्चा साहित्य प्रकाशित केल्याने कायदेशीर संरक्षण तुटतील, तर मालकाने उत्तरदायित्व किंवा आव्हाननीयता पोकळ न करता ऑनलाइन यथोचित शक्य सर्वात मजबूत सार्वजनिक पर्याय प्रकाशित केला पाहिजे — [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) — for example:
+    - कच्चा साहित्य प्रकाशित केल्याने कायदेशीर संरक्षण तुटतील, तर मालकाने उत्तरदायित्व किंवा आव्हाननीयता पोकळ न करता ऑनलाइन यथोचित शक्य सर्वात मजबूत सार्वजनिक पर्याय प्रकाशित केला पाहिजे — [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — for example:
       - एकत्रीकरण;
       - ओळख काढणे;
       - सारांश प्रकटीकरण;
@@ -440,7 +440,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **प्राथमिक अपयश:**
     - प्रभावित संज्ञांसाठी कार्य आणि धोक्याबद्दल खरी निर्णय-संबंधित स्पष्टता नसलेला डेटा डंप, कागदपत्रांचा डोंगर, पेवॉल, किंवा फक्त-आतील प्रवेश; किंवा
     - material omissions or disclosures that foreseeably block informed participation or [देखरेख](apex_oversight_leg.md#oversight-constitutional) where required.
-  - **दुय्यम अपयश:** safety- or security-framed limits that defeat materially required clarity without satisfying [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) and [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality).
+  - **दुय्यम अपयश:** safety- or security-framed limits that defeat materially required clarity without satisfying [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
   - **तृतीय अपयश:** disclosure volume or formatting treated as decisive where [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) is reasonably observable.
 
 ---
@@ -463,7 +463,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 
 - समूह घटक: [Def.O1 पारदर्शकता, लेखापरीक्षण-योग्यता आणि सत्यापन](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - मालक तळ: [अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility) (*Verification Accessibility*) for practical verification access.
-- सोबत वाचा: [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality), [व्यवहार्यता](../../../definitions/harm_and_proportionality.md#feasibility), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), आणि [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट).
+- सोबत वाचा: [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [व्यवहार्यता](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), आणि [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट).
 
 </details>
 
@@ -474,9 +474,9 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 - **ते काय आहे**
   - **व्याप्तीत:** Whether system behavior, outputs, आणि effects can be externally detected, measured, आणि independently validated for [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत). Constitutive conditions:
     - स्वतंत्र सत्यापनापूर्वी बाह्य शोधनीयता मोजली जाते;
-    - practical access ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../definitions/harm_and_proportionality.md#feasibility));
+    - practical access ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - संचालक स्व-कथनापासून स्वतंत्रता;
-    - proportionate burden under [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality) and [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact); and
+    - proportionate burden under [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact); and
     - reliability under ordinary stress, misuse, आणि [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट).
   - **व्याप्तीबाहेर:**
     - फक्त अंतर्गत टेलीमेट्री किंवा संचालक-मुख उपकरणे; किंवा
@@ -499,11 +499,11 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
   - **दुय्यम माप:** [देखरेख मापन कुटुंब](apex_oversight_leg.md#oversight-measurement-family) — *संज्ञ प्राणी प्रणाली काय दाखवतात ते पाहू, सत्यापित करू आणि त्यावर विश्वास ठेवू शकतात का?* येथे हे विचारा: observed behavior can be independently validated by reproducible methods in practice.
 
     **दुय्यम मूल्यमापन:** स्वतंत्र सत्यापन या पद्धतींनी पुष्टी करा:
-    - affected and appropriately authorized parties can actually perform ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../definitions/harm_and_proportionality.md#feasibility));
+    - affected and appropriately authorized parties can actually perform ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - बाह्य शोधनीय पुराव्यावर विश्रांती घ्या — अंतर्गत दावे किंवा अनुमानित हेतू नाही;
-    - are sized to system impact under [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality) and [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact); and
+    - are sized to system impact under [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) and [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact); and
     - remain reliable under ordinary stress, misuse, आणि [विरोधक, प्रमाणित आणि शोषित अटी](materiality_and_scrutiny.md#वरधक-परमणत-आण-शषत-अट).
-  - **तृतीय माप:** [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), आणि [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) — co-measures that can defeat verification even when methods are nominally documented.
+  - **तृतीय माप:** [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [भौतिक प्रभाव](materiality_and_scrutiny.md#भतक-impact), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), आणि [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) — co-measures that can defeat verification even when methods are nominally documented.
 
     **तृतीय मूल्यमापन:** प्राथमिक आणि दुय्यम उत्तरे तपासताना, कागदावर वाहिनी असतानाही वरील संघटक अटींपैकी काही पूर्ण न करणारे सत्यापन ओळखा.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
 <a id="verifiability-c"></a>
 - **काय टिकले पाहिजे**
   - **प्राथमिक अपयश:**
-    - insufficient external detectability that defeats [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability), or independent validation;
+    - insufficient external detectability that defeats [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), or independent validation;
     - unverifiable claims under [लेखापरीक्षण-योग्यता](transparency_and_audit.md#लखपरकषण-यगयत), [पारदर्शकता](transparency_and_audit.md#परदरशकत), or [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन); or
     - बाह्य शोधनीय, स्वतंत्र सत्यापित वर्तनाचा पुरावा म्हणून वापरलेले संचालक स्व-कथन.
   - **दुय्यम अपयश:**
@@ -525,4 +525,4 @@ Where admission scope is met, this cluster is the joint home for disclosure, aud
     - निम्न प्रभावासाठी अतिभार, किंवा उच्च प्रभावासाठी दिखाऊ भार असलेले सत्यापन;
     - स्वतंत्र पात्र समीक्षक आवश्यक पुरावा आणि प्रवेशाने पुनरुत्पादित करू शकत नाही असे सत्यापन; किंवा
     - verification that becomes unreliable under [यथोचित पूर्वानुमेय](truth_and_publication.md#यथचत-परवनमय) operating, degraded, scaled, or adversarial conditions.
-  - **तृतीय अपयश:** a verification channel that exists on paper while [आव्हानयोग्यता](../../../definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.
+  - **तृतीय अपयश:** a verification channel that exists on paper while [आव्हानयोग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) or another constitutive condition is missing in practice.

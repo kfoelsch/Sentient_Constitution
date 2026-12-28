@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_00.000_preamble.md",
-  "source_file_sha256": "c5da48610a71fdc0af9d2f9d8d9cbdd994b5d8e792ef0033cb1cca3c601a34a0",
+  "source_file_sha256": "e6b2f60d5d2ff0cc50ebd90fa88d080d8afe2e2daba451761052c84240fb691f",
   "comparison_source": {
     "note": "Section 2 matches the signed baseline at 3e5ca2f195 (move 1746) and the source pinned by the historical drafts at 6e0b6c663. The whole current file has changed and is not newly signed."
   },

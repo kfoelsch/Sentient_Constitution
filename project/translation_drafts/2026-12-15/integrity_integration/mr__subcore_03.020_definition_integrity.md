@@ -383,7 +383,7 @@ Sections 4.3–4.5 and 5.1–5.6 use current-source draft inputs or new translat
 
 संयुक्त अंमलबजावणी संग्रहातील अधिक तपशीलवार कार्यकारी नियमांचेही प्रणाली अनुपालन करत नसल्याचे आढळू शकते. अशा निष्कर्षांसाठी डीफॉल्ट निष्कर्ष प्रोफाइल (समस्येच्या प्रकाराची लेबले, §5.5) आणि त्यांचा वापर कसा करावा हे हा उपसंविधान नव्हे तर संयुक्त संग्रह सुचवतो. CJS-3.105 कार्यकारी क्लस्टर ग्रंथालय (oDef) पहा.
 
-[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
+[CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
 
 <a id="55-finding-profiles"></a>
 #### 5.5 निष्कर्ष प्रोफाइल

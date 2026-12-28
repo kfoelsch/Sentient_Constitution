@@ -91,7 +91,7 @@
 **فورم خاندان** وہ بنیادی ادارے ہیں جن کے ذریعے یہ دستاویز ان پٹریوں کی **نگرانی** کرتی ہے۔ وہ نافذ قواعد کی معمول کی عملی انتظامیہ سے الگ ہیں۔
 
 <a id="dispute-sequencing"></a>
-**تنازعے کی ترتیب۔** پہلے سے مجاز نظام، ادارہ، یا محدود فیصلہ دائرے کے اندر، عام تنازعہ پہلے شائع شدہ [متاثر فریقوں کی نظامی شرکت](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) چیلنج اور واجب العمل کارروائی راستہ استعمال کرتا ہے۔ اگر وہ راستہ اب بھی متنازع نتیجہ دے، غائب ہو، قبضے میں ہو، یا مطلوبہ راحت جائز طور پر نہ دے سکے، یہ باب معاملہ **قطعہ 2** کے تحت بنیادی داؤ سے رخ دیتا ہے۔ **سالمیت**، **تکنیکی فورم دائرے**، **ماحول**، اور **آئینی** اس بنیادی داؤ پر طے شدہ لیڈ خاندان ہیں — ترتیب چھوڑنے والے استثنیٰ نہیں۔ ناتمام داخلی عمل، تکمیل لیبل، یا یہ دعویٰ کہ داخلی جائزہ ناتمام ہے ان لیڈ کو نہیں روک سکتا، ان کی اساس نہیں ہٹا سکتا، یا **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*) گھڑیاں نہیں کھا سکتا۔ براہ راست رسائی دستیاب رہتی ہے جب تاخیر حقوق، ثبوت، آزادی، یا عملی بحالی کو مادی طور پر خطرے میں ڈالے۔
+**تنازعے کی ترتیب۔** پہلے سے مجاز نظام، ادارہ، یا محدود فیصلہ دائرے کے اندر، عام تنازعہ پہلے شائع شدہ [متاثر فریقوں کی نظامی شرکت](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) چیلنج اور واجب العمل کارروائی راستہ استعمال کرتا ہے۔ اگر وہ راستہ اب بھی متنازع نتیجہ دے، غائب ہو، قبضے میں ہو، یا مطلوبہ راحت جائز طور پر نہ دے سکے، یہ باب معاملہ **قطعہ 2** کے تحت بنیادی داؤ سے رخ دیتا ہے۔ **سالمیت**، **تکنیکی فورم دائرے**، **ماحول**، اور **آئینی** اس بنیادی داؤ پر طے شدہ لیڈ خاندان ہیں — ترتیب چھوڑنے والے استثنیٰ نہیں۔ ناتمام داخلی عمل، تکمیل لیبل، یا یہ دعویٰ کہ داخلی جائزہ ناتمام ہے ان لیڈ کو نہیں روک سکتا، ان کی اساس نہیں ہٹا سکتا، یا **دفعہ XXV-C** (*بروقت حل اور تاخیر مخالف تہہ*) گھڑیاں نہیں کھا سکتا۔ براہ راست رسائی دستیاب رہتی ہے جب تاخیر حقوق، ثبوت، آزادی، یا عملی بحالی کو مادی طور پر خطرے میں ڈالے۔
 
 ```mermaid
 flowchart TD
@@ -484,7 +484,7 @@ flowchart TD
 - ملتی جلتی **ماحولیاتی** **اساس**۔
 - اس میں **نمونہ** یا **نظامی** ماحولیاتی ناکامی شامل ہے جہاں **باب ہشتم** پیمائش، **باب ششم** حقوق کی تہہ نفاذ، یا **باب پنجم** (*ماحولیاتی سالمیت*، *ماحولیاتی پیش شرائط*) اس تعین پر منحصر ہو۔
 
-**نمائندہ دائرہ۔** وہ کیس جس کا بنیادی داؤ [قدرتی نظاموں کی کیفیت](../../definitions/sentience_and_personhood.md#natural-systems-standing) یا ماحولیاتی سالمیت ہو شائع شدہ نمائندے — متاثر برادری، دیسی-استمرار حامل، یا نامزد محافظ — زندگی سہارا نظام کے اپنے مفاد میں کھول سکتا ہے۔ یہ نظام کو شعوری وجود نہیں بناتا۔ نمائندوں کی تقرری، دستبرداری، اور اشاعت [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*رخ بندی آپریشن، منتقلی، سرٹیفیکیشن، اور نمائندہ سلوک*)) میں رہتی ہے اور اس تہہ کو **نافذ کرے، تنگ نہ کرے**۔
+**نمائندہ دائرہ۔** وہ کیس جس کا بنیادی داؤ [قدرتی نظاموں کی کیفیت](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) یا ماحولیاتی سالمیت ہو شائع شدہ نمائندے — متاثر برادری، دیسی-استمرار حامل، یا نامزد محافظ — زندگی سہارا نظام کے اپنے مفاد میں کھول سکتا ہے۔ یہ نظام کو شعوری وجود نہیں بناتا۔ نمائندوں کی تقرری، دستبرداری، اور اشاعت [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*رخ بندی آپریشن، منتقلی، سرٹیفیکیشن، اور نمائندہ سلوک*)) میں رہتی ہے اور اس تہہ کو **نافذ کرے، تنگ نہ کرے**۔
 
 **مثالی معاملات۔** اس خاندان میں چیلنج شامل ہیں:
 - ماحولیاتی سالمیت یا ماحولیاتی-پیش شرط بنیادیں اور خلاف ورزیاں؛
@@ -790,7 +790,7 @@ flowchart TD
 - بالائی: [دفعہ XXV-C](core_06_rights_part_d.md) (*بروقت، کارآمد، اور منصفانہ تہہ*)؛ [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)؛ [دفعہ XIII-B](core_06_rights_part_c.md) (*چیلنج اور تدارک رسائی*)؛ [دفعہ XXIV-D](core_06_rights_part_d.md) (*استمرار ضبط*)؛ [§5](#5-escalation-and-certification) (*بلندی اور سرٹیفیکیشن گھڑیاں تعامل کرتی ہیں*)۔
 - زیریں: [§7](#7-forum-support-before-during-and-after-review) (*معائنہ، فورینزک، اور پیروی سہارا*)؛ [§5](#interim-protection) (*عبوری حفاظت*)؛ [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*ہدف کھڑکیاں اور وقتی تہیں*))؛ [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*قابلِ رسائی راستے*))؛ [ابواب ہشتم–یازدهم اطلاق منظرنامے](../../core_10.005_application_vignettes.md)؛ [دفعہ XXIV-D](core_06_rights_part_d.md) (*طے شدہ بحالی-چیلنج کھڑکیوں جیسی بیرونی حدیں*)۔
 - چوکڑی ٹانگ(یں): **بروقت کارروائی** (کراس کٹنگ نفاذ)؛ **شرکت** اور **نگرانی** (قابلِ رسائی انٹیک اور شائع شدہ سنگ میل)۔ بنیادی مقصد: **شگفتگی** اور **استمرار**۔
-- ساتھ پڑھیں: بروقت کارروائی پیمائش خاندان (*بروقت حل اور تاخیر مخالف اور حل-راستہ ضبط*)؛ [مادیت تعین](definitions/materiality_and_scrutiny.md#materiality-determination)؛ [بروقت حل](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)؛ [حل راستوں کا قبضہ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ [آئینی کارآمدگی](../../core_05.040_band_continuity.md#constitutional-efficiency)۔
+- ساتھ پڑھیں: بروقت کارروائی پیمائش خاندان (*بروقت حل اور تاخیر مخالف اور حل-راستہ ضبط*)؛ [مادیت تعین](definitions/materiality_and_scrutiny.md#materiality-determination)؛ [بروقت حل](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional)؛ [حل راستوں کا قبضہ](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ [آئینی کارآمدگی](../../core_05.040_band_continuity.md#constitutional-efficiency)۔
 - ذمہ دارانہ انتظام کا دروازہ (غیرِ عملی): پابند اگلے قدم کا بیان: [عملی ذمہ دارانہ انتظام کا بیان (دفعہ XXV-C)](core_06_rights_part_d.md)۔ معاون اشارے اسے تنگ نہیں کر سکتے۔
 
 </details>
@@ -798,9 +798,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">تعریفیں · جائزہ · اطاعت</span></strong></summary>
 
-- [بروقت حل](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [بروقت حل](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [مادیت تعین](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [حل راستوں کا قبضہ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [حل راستوں کا قبضہ](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [آئینی کارآمدگی](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -823,7 +823,7 @@ flowchart TD
       - انحصار-غیر متوازن سیاق میں شرکت-رکاوٹ چوٹ؛
       - حتمی باب ہشتم **خلاف ورزی محور s = 7، 8، یا 9** اثر-خانہ جائزہ؛ یا
       - جہاں لاگو ہو مماثل **باب دہم** نامزدگی۔
-    - توقع: جائز **عبوری حفاظت** پوری اساس کا انتظار کیے بغیر دستیاب ہونی چاہیے؛ انٹیک، اعتراف، اور ثبوت حفاظت **دنوں** میں شروع ہونے چاہییں، ہفتوں میں نہیں، جب تک [قہر خداوندی](../../definitions/accountability_and_redress.md#force-majeure-constitutional) یا دستاویز شدہ حفاظت پابندی نہ روکے۔
+    - توقع: جائز **عبوری حفاظت** پوری اساس کا انتظار کیے بغیر دستیاب ہونی چاہیے؛ انٹیک، اعتراف، اور ثبوت حفاظت **دنوں** میں شروع ہونے چاہییں، ہفتوں میں نہیں، جب تک [قہر خداوندی](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) یا دستاویز شدہ حفاظت پابندی نہ روکے۔
   - **درجہ B — مادی حقوق اثر، غیر-قریب**
     - نقصان کا دائرہ: مادی حقوق، کیفیت، یا ادارہ جاتی چوٹ جو اب معنی رکھے، مگر ابھی درجہ A فوری ضرورت کا شدید جاری نقصان نہ ہو۔
     - مثالیں:
@@ -877,7 +877,7 @@ flowchart TD
   - تاخیر نظام دعوے دار تھکانے کے لیے ڈیزائن؛
   - خود بنائی تاخیر، طریقہ کار تہہ کاری، فورم خریداری، یا ریکارڈ ٹکڑے جو بغیر سنگ میل جواز حل لمبا کریں؛
   - الزامات کو وقت خریدنے کے لیے تصدیق شدہ کیفیت ان پٹ سمجھنا ([باب ہشتم §3.1](core_08_standing_assessment.md#verified-inputs-for-standing))؛
-  - تاخیر، مبہمیت، یا حل کنندہ جانب داری سے [حل راستوں کا قبضہ](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛
+  - تاخیر، مبہمیت، یا حل کنندہ جانب داری سے [حل راستوں کا قبضہ](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛
   - باب یکم [§12.2 آئینی کارآمدگی](core_01_c_stewardship_capacity_principles.md) کے خلاف کارآمدگی دعوے جو:
     - حقائق جانچ چھوڑیں؛
     - غلط فریق سزا دیں؛

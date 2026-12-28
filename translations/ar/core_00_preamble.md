@@ -42,11 +42,11 @@
 
 **السؤال الأول:** يفشل النظام فيه عندما لا يكافأ أي مما يلي أو يُعاقب عليه، علنًا أو خفية:
 
-- الإبلاغ بحسن نية عن مشكلة ([الإبلاغ المحمي (كشف المخالفات)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- الإبلاغ بحسن نية عن مشكلة ([الإبلاغ المحمي (كشف المخالفات)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - الاعتراض على قرار
 - رفض المشاركة في مخالفة ([الفصل الأول §17.5 واجب المقاومة](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-وقد تكون العقوبة تهميشًا أو انتقامًا ([الانتقام من الإبلاغ المحمي والتدخل في الوصول](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) أو إنهاكًا تدريجيًا.
+وقد تكون العقوبة تهميشًا أو انتقامًا ([الانتقام من الإبلاغ المحمي والتدخل في الوصول](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) أو إنهاكًا تدريجيًا.
 
 **السؤال الثاني:** يفشل النظام فيه عندما يكافأ أي مما يلي، علنًا أو خفية:
 
@@ -104,10 +104,10 @@
 |---|---|---|
 | **[الازدهار](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | هل تُسنَد الكائنات الواعية فعلًا في الحياة والسلامة والوصول إلى الضروريات؟ | [العافية](../../core_05.040_band_continuity.md#wellbeing) · [السلامة والضرر والمخاطر](../../core_05.040_band_continuity.md#safety-constraint) · [الوصول إلى أرضية البقاء](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[الاستمرارية](definitions/apex_continuity_aim.md#continuity-measurement-family)** | هل تدوم الكائنات الواعية والأنظمة — بيئيًا وبموثوقية وعبر الإخفاق؟ | [البصمة البيئية والشروط البيئية المسبقة](../../core_05.040_band_continuity.md#ecological-footprint) · [المرونة والقابلية للعكس والمخاطر المنظومية](../../core_05.040_band_continuity.md#reversibility-constitutional) · [الاعتماد وتدفقات الموارد](../../core_05.040_band_continuity.md#dependency) · [الدعم عبر الأنظمة](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[المشاركة](definitions/apex_participation_leg.md#participation-measurement-family)** | هل تستطيع الكائنات الواعية المتأثرة أن تشارك بعدل — صوتًا ووصولًا وتعلّمًا وخصوصية؟ | [الإنصاف والوصول والوكالة](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [الخصوصية والإدارة المسؤولة للبيانات](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[المشاركة](definitions/apex_participation_leg.md#participation-measurement-family)** | هل تستطيع الكائنات الواعية المتأثرة أن تشارك بعدل — صوتًا ووصولًا وتعلّمًا وخصوصية؟ | [الإنصاف والوصول والوكالة](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [الخصوصية والإدارة المسؤولة للبيانات](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[الرقابة](definitions/apex_oversight_leg.md#oversight-measurement-family)** | هل تستطيع الكائنات الواعية أن ترى وتتحقق وتعتمد على ما تمثّله الأنظمة؟ | [الحقيقة ونزاهة الوقائع](definitions/truth_and_publication.md#truth-constitutional-constraint) · [الجدارة بالثقة](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[المساءلة](definitions/apex_accountability_leg.md#accountability-measurement-family)** | هل تُبقي بنى المكافأة وقوة السوق وواجب الجواب الواجبات حقيقية؟ | [مواءمة الحوافز ونزاهة البدائل](definitions/markets_incentives_innovation.md#incentive-alignment) · [بنية السوق وقابلية المنافسة](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[حسن التوقيت](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | هل تُحَل النزاعات والتصحيحات والإصلاحات بينما ما زال الانتصاف يهم؟ | [الحل في وقته](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ضبط منع التأخير ومسارات الحل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
+| **[حسن التوقيت](definitions/apex_timeliness_leg.md#timeliness-measurement-family)** | هل تُحَل النزاعات والتصحيحات والإصلاحات بينما ما زال الانتصاف يهم؟ | [الحل في وقته](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [ضبط منع التأخير ومسارات الحل](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) |
 | **[الأداء الدستوري](definitions/apex_constitutional_performance.md#performance-measurement-family)** | هل تُسلَّم النتائج الدستورية بكفاءة ومن دون هدر عديم الجدوى؟ | [الكفاءة الدستورية](../../core_05.040_band_continuity.md#constitutional-efficiency) · [العبء القابل للتجنّب](../../core_05.040_band_continuity.md#avoidable-burden) · [القدرة الإنتاجية](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 تُظهر فئات القياس هذه ما يهم — لكنها لا تضع وحدها كل رقم أو صيغة تمويل أو قاعدة واجهة أو قائمة تيسير أو مقياس تقني أو تصميم تقييم. تصبح ملزمة فقط عندما يطلبها فصل معيّن أو صك معتمَد صراحة.
@@ -140,7 +140,7 @@
 - **السجلات الدائمة** ([الفصل الحادي عشر](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — عندما يكون للسلوك أو الضرر شأن دستوري، تُدرج الوقائع المتحقق منها في ملفات قضايا رسمية للمساهمة أو المخالفة؛ فالشائعات والسمعة لا تكفيان.
 - **التصحيح والتعويض** ([الفصل الثالث عشر §5.1 (*التعويض والتصحيح*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — يُصحح الإخفاق الأساسي ويُقدم إقرار أو إصلاح أو استعادة أو تعويض متناسب للمتضررين.
 - **مراجعة المنتدى** ([الفصل الخامس عشر](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction))
-  - النزاعات العادية داخل الأنظمة المصرح بها بالفعل تستخدم أولًا مسار الطعن المنشور لـ[المشاركة النظامية للأطراف المتأثرة](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)
+  - النزاعات العادية داخل الأنظمة المصرح بها بالفعل تستخدم أولًا مسار الطعن المنشور لـ[المشاركة النظامية للأطراف المتأثرة](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight)
   - إذا ظل المسار مطعونًا فيه أو كان مفقودًا أو مستولى عليه أو عاجزًا عن منح الانتصاف، يوجَّه النزاع حسب الرهان الأولي عبر منتديات خاضعة للإشراف
   - تسند هذه المنتديات الأدلة والنقل المشروع والمهل في وقتها بموجب **المادة XXVI-C** (*الحل في وقته وأرضية منع التأخير*)
 
@@ -152,13 +152,13 @@
 للحوكمة التي تفي بـ[**الرباعية الدستورية**](#constitutional-tetrad) تحت دستورنا طبقتان مرتبطتان لكن متمايزتان:
 
 - [**طبقة العقد الدستوري**](definitions/corpus_and_authority.md#constitutional-contract-layer) تحكم ترخيص سلطة الحكم ذاتها — من يجوز له أن يحكم، وبأي آلية شرعية، وتحت أي نطاق وشروط دائمة.
-- [**المشاركة النظامية للأطراف المتأثرة**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) تحكم المشاركة والتمثيل وقابلية الطعن و[الإجراءات الواجبة](../../definitions/accountability_and_redress.md#due-process-constitutional) المستحقة للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
+- [**المشاركة النظامية للأطراف المتأثرة**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) تحكم المشاركة والتمثيل وقابلية الطعن و[الإجراءات الواجبة](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) المستحقة للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
 
 قد تتداخل هذه الطبقات في الممارسة. ذلك التداخل لا يدمجها في واحدة. المشاركة على مستوى الأطراف المتأثرة في أنظمة سبق الترخيص لها ليست بديلًا عن الترخيص الدستوري. مسار طعن منشور أو تصويت مشاركة أو درجة ثقة لا يقرر وحده من يجوز له أن يحكم.
 
 تُعد قابلية الطعن في طبقة المشاركة الخطوة الأولى المعتادة للنزاعات داخل الأنظمة المصرح بها بالفعل: يستخدم العاقلون المتأثرون مسار الطعن المنشور أولًا. ولا تحل [مراجعة المنتدى المستقلة](core_11_forum.md#1-purpose-and-role--participation-architecture) محل ذلك المسار، كما لا يحل المسار محل مراجعة المنتدى حين يظل النزاع قائمًا، أو يكون المسار مفقودًا أو مستولى عليه، أو يتعذر عليه منح الانتصاف اللازم. ويحدد [تسلسل النزاعات](core_11_forum.md#dispute-sequencing) في الفصل الخامس عشر متى تتولى إحالة المنتدى الأمر.
 
-الترخيص الدستوري أيضًا لا يمحو الواجبات المستحقة تحت طبقة [المشاركة النظامية للأطراف المتأثرة](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). ما زالت تلك الواجبات تشمل المشاركة والتمثيل و[قابلية الطعن](../../definitions/accountability_and_redress.md#contestability) و[الإجراءات الواجبة](../../definitions/accountability_and_redress.md#due-process-constitutional) للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
+الترخيص الدستوري أيضًا لا يمحو الواجبات المستحقة تحت طبقة [المشاركة النظامية للأطراف المتأثرة](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster). ما زالت تلك الواجبات تشمل المشاركة والتمثيل و[قابلية الطعن](../../z_subcore_definitions/accountability_and_redress.md#contestability) و[الإجراءات الواجبة](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) للكائنات الواعية المتأثرة ماديًا بأنظمة ومؤسسات ونطاقات قرار محدودة سبق الترخيص لها.
 
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. المبادئ والتعريفات والحقوق
@@ -258,7 +258,7 @@
   - كيف تُنقَل المسائل أو تُدمَج
   - كيف تمنع قواعد منع أن يحكم المنتدى في نفسه المنتديات المستولى عليها من أن تكون الموطن النهائي الوحيد
   - المهل تحت **المادة XXV-C** (*الحل في وقته وأرضية منع التأخير*) تمنع القضايا من الجلوس بلا حل طويلًا حتى لا يعود الانتصاف ذا شأن
-- **ماذا يُنتج:** **نتائج موثّقة** قد تفتح سجلات الوضعية أو تحدّثها، إضافة إلى توجيه مشروع نحو الانتصاف و[الحل في وقته](../../definitions/accountability_and_redress.md#timely-resolution-constitutional). المنتديات تراقب السلسلة؛ ولا تحل محل قياس الوضعية في الفصل الثامن.
+- **ماذا يُنتج:** **نتائج موثّقة** قد تفتح سجلات الوضعية أو تحدّثها، إضافة إلى توجيه مشروع نحو الانتصاف و[الحل في وقته](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional). المنتديات تراقب السلسلة؛ ولا تحل محل قياس الوضعية في الفصل الثامن.
 
 <a id="51-how-the-full-chain-fits-together"></a>
 #### 5.1 كيف تلتئم السلسلة كاملة
@@ -287,7 +287,7 @@
 **الفصل الثاني عشر — العقد الدستوري والشرعية والإدارة المسؤولة** ([`core_12_governance.md`](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **ما يخصّه:** يملك [**طبقة العقد الدستوري**](definitions/corpus_and_authority.md#constitutional-contract-layer) — من يجوز له أن يحكم، وبأي آلية شرعية، وتحت أي نطاق وشروط دائمة، وبأي طابع إدارة مسؤولة يجب حفظه.
-- **ماذا يُنتج:** متطلبات ترخيص وشرعية متميزة عن [**المشاركة النظامية للأطراف المتأثرة**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) في أنظمة سبق الترخيص لها — قواعد سلطة الحكم ذاتها، لا المشاركة داخلها فقط.
+- **ماذا يُنتج:** متطلبات ترخيص وشرعية متميزة عن [**المشاركة النظامية للأطراف المتأثرة**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) في أنظمة سبق الترخيص لها — قواعد سلطة الحكم ذاتها، لا المشاركة داخلها فقط.
 
 **الفصل الثالث عشر — عدم التراجع** ([`core_13_non_regression.md`](../../core_15_non_regression.md#chapter-fifteen-non-regression-and-substantive-amendment-validity))
 

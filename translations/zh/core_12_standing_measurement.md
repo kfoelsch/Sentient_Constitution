@@ -116,7 +116,7 @@
 - 若依照[争议中的感知者生命](../../core_05.055_band_participation.md#contested-sentient-life)提出的状态争议尚未解决，**Article VI-B**（*感知状态裁定权利底线*）默认将该实体纳入范围：争议裁定前，它仍可接受测量并提交状态记录；运营者不得仅以争议未决为由否认其状态。
 - 若该实体被认定为[感知者](../../core_05.055_band_participation.md#sentient)，或在可受审查的裁定后其状态被缩窄或恢复：
   - 从该时点起更新状态记录的主题方；并且
-  - 除经由[补救与修复](../../definitions/accountability_and_redress.md#redress-and-remediation)外，不得追溯不当排除，以抹去该实体在此期间接受测量的资格。
+  - 除经由[补救与修复](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation)外，不得追溯不当排除，以抹去该实体在此期间接受测量的资格。
 
 <a id="2-magnitude-and-severity-input-dimensions"></a>
 
@@ -459,11 +459,11 @@ Contribution Axis 使用基线、正向、尽责管理正向及模范者标签�
 | [状态、贡献与违反行为](../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation) | 说明何为贡献，以及可以用哪些经检查的事实衡量贡献；同时确保贡献状态记录只记录正向，不与负向混杂。 | 说明何为违反行为以及如何记录，并将最严重的案件送交反宪法不当行为审查；该审查单独处理破坏宪法本身的行为。 |
 | [问责](definitions/apex_accountability_leg.md#accountability) | 检查良好尽责管理或修复的主张是否真正使某人承担责任。仍须显示谁做了什么、谁须对此负责，以及如何依影响程度对其审查、补救和纠正。 | 发现无法确定由谁实施或由谁负责的案件，包括组织或结构改变后责任机制失效的情形。 |
 | [伤害](../../core_05.035_band_accountability.md#harm) | 转嫁给他人或被隐瞒的伤害，可能限制或抵消所称利益。修复伤害可以算作利益，但只有在修复经核实并获独立证明时才可以。 | 说明衡量损失和严重程度时计入的损害类型：直接、间接、延迟、累积、跨系统传播的损害，以及对感知者心智或情绪福祉的伤害。 |
-| [实质性](definitions/materiality_and_scrutiny.md#materiality)与[寿命等值单位（LEQU）](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) | 根据利益影响范围、受影响者脆弱程度和持续时间，确定已核实利益的计入程度。结果以 LEQU 测量，这是完整生命利益的共同尺度。 | 根据已核实损失或危险的影响范围、受影响者脆弱程度、持续时间及可逆难度，确定计入程度。结果以 LEQU 测量，与完整生命损失使用同一尺度。 |
+| [实质性](definitions/materiality_and_scrutiny.md#materiality)与[寿命等值单位（LEQU）](../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) | 根据利益影响范围、受影响者脆弱程度和持续时间，确定已核实利益的计入程度。结果以 LEQU 测量，这是完整生命利益的共同尺度。 | 根据已核实损失或危险的影响范围、受影响者脆弱程度、持续时间及可逆难度，确定计入程度。结果以 LEQU 测量，与完整生命损失使用同一尺度。 |
 | [贡献性质](../../core_05.035_band_accountability.md#contribution-nature) | 决定某事项是否构成贡献。该事项必须纯属正向，不得混有伤害，并须有可展示的已核实贡献记录。缺少任何一项都不能指定 Contribution Axis。 | 在此不发挥作用。它不决定何为伤害，也绝不降低违反行为的严重程度。 |
 | [违反行为性质](../../core_05.035_band_accountability.md#violation-nature) | 在此不发挥作用。违反行为绝不算作负贡献，也不会抹去与其无关的已核实利益。 | 决定某事项是否构成违反行为。必须将其归类为有害，并有已核实认定支持违反行为确已发生。缺少任何一项都不能指定 Violation Axis。 |
 | [宪法约束](definitions/corpus_and_authority.md#constitutional-constraint)、[权限层级与内部等级](definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)及[可审计性](definitions/transparency_and_audit.md#auditability) | 若所称利益依赖于挫败宪法、规避规则、缩减 Rights Floor（宪法保障的最低保护）或仅在纸面上合规，则阻止其计入。 | 标示影响违反行为真实严重程度的事项：破坏重要宪法限制、把某事置于宪法权限之上、规避规则或使规则无法执行。 |
-| [可审计性](definitions/transparency_and_audit.md#auditability)与[可质疑性](../../definitions/accountability_and_redress.md#contestability) | 要求所称利益可以展示和核查，且任何异议方都有有效的质疑途径。 | 要求认定可以核查和质疑。没有说明的指控或标签不能确定违反行为的严重程度。 |
+| [可审计性](definitions/transparency_and_audit.md#auditability)与[可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability) | 要求所称利益可以展示和核查，且任何异议方都有有效的质疑途径。 | 要求认定可以核查和质疑。没有说明的指控或标签不能确定违反行为的严重程度。 |
 
 #### 5.2 原则输入
 

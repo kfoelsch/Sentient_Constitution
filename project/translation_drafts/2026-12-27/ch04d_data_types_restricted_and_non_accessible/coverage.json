@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_04.040_data_types_restricted_and_non_accessible.md",
-  "source_file_sha256": "8a9072b4a60a89a97fbfbb08a97025a600be51c9273e86d13aacab56d6529d08",
+  "source_file_sha256": "bac70b29e0ae2ceb6993373d56f7d4061c11e239ac4a08c3ef5734170bec7f7d",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 45455f80785fcb0ece1321370ce06fdb12241898 (move 1998) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -31,7 +31,7 @@
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "c80b357266ae5c5166d279ce175b7f1f57d68b3c327796519137390e2e40a7e2",
+      "source_section_sha256": "6b3c59d57af598da1e50c3a6e113cc1e7c5b425fdeeafeec6c79a1469762ce94",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "2": {
       "source_title": "2. Why Some Data Stays Closed",
       "source_anchor": "2-why-some-data-stays-closed",
-      "source_section_sha256": "c8ec62abee6a512cc17bb0dd696ebb91070406ba03e4c4baea18db7fc984f9c1",
+      "source_section_sha256": "6106d0370fa49076f98baea0a21161e2ea81c90145bee7566b5a1ddb82e885b1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "5": {
       "source_title": "5. Type I: Personal Data",
       "source_anchor": "5-type-i-personal-data",
-      "source_section_sha256": "3060b5215212e52ef17bbdc612c1f8552e8a2e97c88561c8d26efe67a91d9dba",
+      "source_section_sha256": "1338051b0a7616a9e561a4b4e7da0a3b527203720d49d7a8ed27d95d9038ca81",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

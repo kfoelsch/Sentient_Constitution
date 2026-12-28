@@ -127,9 +127,9 @@ La mesure prévue au Chapitre douze n’autorise **pas**, à elle seule, le reco
   - [Chapitre douze §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*orientation selon les sources constitutionnelles*) ;
   - [Chapitre douze §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*échelle LEQU proportionnelle unifiée pour les deux axes*) ;
   - [Chapitre treize](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Question 3*).
-- [Matérialité](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [Matérialité](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Préjudice](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [Proportionnalité](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [Proportionnalité](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -459,7 +459,7 @@ Chaque ligne du tableau ci-dessous nomme une voie courante de perte, de danger o
   - [§5](#5-record-custody-and-opening-authority) (*garde du registre et autorité d’ouverture*) ;
   - [§6](#6-handling-a-standing-record) (*gestion d’un registre de position*) ;
   - [Chapitre douze §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*Question 2*).
-- À lire avec : [CF-15.415 §8 Autorité en matière d’informations restreintes](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*premier recours en cas de différend sur une limite de divulgation énoncée au titre de [§4.1](#41-minimum-record-contents)*).
+- À lire avec : [CF-15.415 §8 Autorité en matière d’informations restreintes](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*premier recours en cas de différend sur une limite de divulgation énoncée au titre de [§4.1](#41-minimum-record-contents)*).
 
 </details>
 
@@ -950,8 +950,8 @@ Rien de tout cela n’exige qu’un registre de position existe. La **section 2.
 - Pilier(s) de la Tétrade : **reddition de comptes** (un acteur nommé répond de chaque inscription) ; **supervision** (aucune partie ne vérifie sa propre affirmation). Fins principales : **Épanouissement** et **Continuité**.
 - À lire avec :
   - [Chapitre quatre §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*norme de preuve appliquée par le siège de vérification aux déclarations du consignateur et des parties*) ;
-  - [Bonne foi](../../definitions/truth_and_publication.md#good-faith) (*présomption de franchise, et non d’exactitude*) ;
-  - [Contestabilité](../../definitions/accountability_and_redress.md#contestability) et
+  - [Bonne foi](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*présomption de franchise, et non d’exactitude*) ;
+  - [Contestabilité](../../z_subcore_definitions/accountability_and_redress.md#contestability) et
   - [Article XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*une contestation inscrite au dossier de statut est consignée et acheminée avant tout dépôt*) ;
   - [Chapitre quinze §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*contestation de dossiers de statut une fois parvenus à un forum*) ;
   - [Chapitre quinze §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*délais par niveau que la garde ne peut prolonger*) et
@@ -974,7 +974,7 @@ Les propos formulés après coup par un consignateur antérieur sont évalués s
 - **Appui, réfutation, accord :** l’appui du consignateur antérieur ne vérifie pas à lui seul une contribution ; sa réfutation ne la réfute pas à elle seule ; son accord avec le sujet ou avec une partie contestante ne tranche rien à lui seul.
 - **Disponibilité :** la disponibilité ou l’indisponibilité du consignateur antérieur ne suspend ni ne termine le dossier de statut. S’il est impossible de le joindre, le dossier le signale et se poursuit à partir des autres éléments vérifiés.
 - **Qui apprécie le poids :** le poids accordé à une déclaration de consignateur relève des chapitres deux à quatre et du siège de vérification, et non d’une question de garde.
-- **Bonne foi et exactitude :** en l’absence d’indice contraire, l’autorité de vérification reçoit une déclaration du consignateur comme présentée de [bonne foi](../../definitions/truth_and_publication.md#good-faith), mais la bonne foi concerne la franchise, non l’exactitude ; celle-ci s’établit par corroboration conformément à la [Norme de preuve de conformité du chapitre quatre §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
+- **Bonne foi et exactitude :** en l’absence d’indice contraire, l’autorité de vérification reçoit une déclaration du consignateur comme présentée de [bonne foi](../../z_subcore_definitions/truth_and_publication.md#good-faith), mais la bonne foi concerne la franchise, non l’exactitude ; celle-ci s’établit par corroboration conformément à la [Norme de preuve de conformité du chapitre quatre §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard).
 - **Déclarations corroborées :** une déclaration concordant avec les journaux contemporains, les versions antérieures, les audits ou une validation indépendante a le poids de ces éléments.
 - **Déclarations isolées :** une déclaration isolée constitue une attestation et ne satisfait pas à elle seule la charge de la preuve. À cette fin, la déclaration d’un demandeur, d’un sujet, d’une partie contestante ou d’un service situé dans sa ligne de contrôle est une auto-attestation.
 - **Déclarations expliquant une omission :** si une déclaration explique *pourquoi* le dossier de statut est resté inchangé — par exemple si le consignateur antérieur indique qu’un élément a été omis faute de vérification — elle constitue une preuve de l’état du dossier à l’époque et de ce qui n’était pas vérifié alors. Elle ne décide pas si le fait omis a été vérifié depuis ; le siège de vérification tranche cette question à partir des pièces actuelles.
@@ -1001,8 +1001,8 @@ Chaque modification d’un dossier de statut laisse une trace selon les modalit�
 
 Dès sa réception, une contestation est traitée comme suit :
 
-- **Un état, pas une suspension :** l’état [*contesté*](../../definitions/accountability_and_redress.md#under-challenge) n’est pas une suspension : le dossier de statut reste consultable et ses versions antérieures restent en place. Le recours à la version contestée pour produire un effet relevant du chapitre treize n’est suspendu que si le siège de contestation ou un forum l’ordonne.
-- **Consigner, définir l’état, notifier, acheminer :** la [contestabilité](../../definitions/accountability_and_redress.md#contestability) ne commence pas devant un forum. Lorsqu’une partie affectée conteste un dossier de statut, une version ou un effet qui en découlerait — auprès du gardien, de l’autorité chargée de l’ouverture du dossier ou de tout service de l’institution — le gardien, dès réception :
+- **Un état, pas une suspension :** l’état [*contesté*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) n’est pas une suspension : le dossier de statut reste consultable et ses versions antérieures restent en place. Le recours à la version contestée pour produire un effet relevant du chapitre treize n’est suspendu que si le siège de contestation ou un forum l’ordonne.
+- **Consigner, définir l’état, notifier, acheminer :** la [contestabilité](../../z_subcore_definitions/accountability_and_redress.md#contestability) ne commence pas devant un forum. Lorsqu’une partie affectée conteste un dossier de statut, une version ou un effet qui en découlerait — auprès du gardien, de l’autorité chargée de l’ouverture du dossier ou de tout service de l’institution — le gardien, dès réception :
   - **Consigne :** consigne la contestation au dossier de statut selon la règle *Inscription attribuée* ci-dessus ;
   - **Définit l’état :** définit l’état de révision comme *contesté* conformément au **§4.1** ;
   - **Notifie :** avise le sujet et tout demandeur ; et

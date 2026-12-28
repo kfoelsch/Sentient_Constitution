@@ -16,9 +16,9 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
-- Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](../../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
+- Composante de groupe : [Def.O1 Transparence, auditabilité et vérification](../../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification).
 - Étage propriétaire : [Article XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility) (*Vérification Accessibilité*) pour un accès pratique à la vérification.
-- Lire avec : [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Transparence](../../../../definitions/transparency_and_audit.md#defo17-transparency), [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Proportionnalité](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality), [Faisabilité](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility), [Vérité (contrainte constitutionnelle)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), and [Conditions adversaires, mises à l’échelle et exploitées](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+- Lire avec : [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Transparence](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency), [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Proportionnalité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality), [Faisabilité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i3-feasibility), [Vérité (contrainte constitutionnelle)](../../../../z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint), and [Conditions adversaires, mises à l’échelle et exploitées](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
 
 </details>
 
@@ -27,17 +27,17 @@
 *En termes simples : outsiders can detect and measure what the system does, and someone independent can actually check those observations in practice — not only what operators see inside, take the operator's word for it, or hold a verification right on paper.*
 
 - **Ce que c’est**
-  - **Dans la portée :** Whether system behavior, outputs, and effects can be externally detected, measured, and independently validated for [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability). Constitutive conditions:
+  - **Dans la portée :** Whether system behavior, outputs, and effects can be externally detected, measured, and independently validated for [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability). Constitutive conditions:
     - La validation indépendante ne compte que si le comportement peut être détecté et mesuré de l’extérieur. En particulier pour les systèmes et institutions des classes A, B et C, il faut suffisamment d’observations externes reproductibles dans le temps pour appliquer la maîtrise statistique des procédés (SPC) par rapport aux valeurs de référence.
     - external detectability before independent validation counts;
-    - practical access ([Article XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility); [Faisabilité](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility));
+    - practical access ([Article XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility); [Faisabilité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i3-feasibility));
     - Les méthodes doivent reposer sur des éléments probants décelables de l’extérieur, sans se fonder sur des affirmations internes ou des intentions supposées. En particulier pour les systèmes et institutions des classes A, B et C, elles doivent s’appuyer sur suffisamment d’observations répétées et comparables pour appliquer la maîtrise statistique des procédés (SPC) par rapport aux valeurs de référence.
     - independence from operator self-assertion;
-    - proportionate burden under [Proportionnalité](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) and [Impact matériel](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact); and
-    - reliability under ordinary stress, misuse, and [Conditions adversaires, mises à l’échelle et exploitées](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+    - proportionate burden under [Proportionnalité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) and [Impact matériel](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact); and
+    - reliability under ordinary stress, misuse, and [Conditions adversaires, mises à l’échelle et exploitées](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
   - **Hors portée :**
     - internal telemetry or operator-facing instrumentation alone; or
-    - [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability) reconstruction duties as such —
+    - [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) reconstruction duties as such —
     ceux-là relèvent de leurs propres foyers; they are not themselves independent external validation.
 <a id="observability-a"></a>
 <a id="verification-accessibility-a"></a>
@@ -47,20 +47,20 @@
 <a id="verification-robustness-a"></a>
 <a id="verifiability-a"></a>
 - **Comment mesurer et évaluer**
-  - **Mesure primaire :** [Famille de mesure Supervision](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si behavior is externally detectable and measurable for [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability).
+  - **Mesure primaire :** [Famille de mesure Supervision](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si behavior is externally detectable and measurable for [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability).
 
-    **Évaluation primaire :** Confirm external detectability under [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability) and [Raisonnablement prévisible](../../../../definitions/truth_and_publication.md#defo26-reasonably-foreseeable) operating contexts:
+    **Évaluation primaire :** Confirm external detectability under [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) and [Raisonnablement prévisible](../../../../z_subcore_definitions/truth_and_publication.md#defo26-reasonably-foreseeable) operating contexts:
     - normal ;
     - degraded; and
     - adversarial.
-  - **Mesure secondaire :** [Famille de mesure Supervision](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si observed behavior can be independently validated by reproducible methods in practice.
+  - **Mesure secondaire :** [Famille de mesure Supervision](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si observed behavior can be independently validated by reproducible methods in practice.
 
     **Évaluation secondaire :** Confirm independent validation by methods that:
-    - affected and appropriately authorized parties can actually perform ([Article XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility); [Faisabilité](../../../../definitions/harm_and_proportionality.md#defa-i3-feasibility));
+    - affected and appropriately authorized parties can actually perform ([Article XVIII-C](../../../../core_04.030_rights_part_d.md#article-xviii-c-verification-accessibility); [Faisabilité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i3-feasibility));
     - rest on externally detectable evidence — not internal claims or inferred intent;
-    - are sized to system impact under [Proportionnalité](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality) and [Impact matériel](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact); and
-    - remain reliable under ordinary stress, misuse, and [Conditions adversaires, mises à l’échelle et exploitées](../../../../definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
-  - **Mesure tertiaire :** [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Impact matériel](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact), [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), and [Vérité (contrainte constitutionnelle)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) — co-measures that can defeat verification even when methods are nominally documented.
+    - are sized to system impact under [Proportionnalité](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality) and [Impact matériel](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact); and
+    - remain reliable under ordinary stress, misuse, and [Conditions adversaires, mises à l’échelle et exploitées](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions).
+  - **Mesure tertiaire :** [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Impact matériel](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact), [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), and [Vérité (contrainte constitutionnelle)](../../../../z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint) — co-measures that can defeat verification even when methods are nominally documented.
 
     **Évaluation tertiaire :** When checking the primary and secondary answers, spot verification that fails any constitutive condition above even when a channel exists on paper.
 <a id="observability-c"></a>
@@ -72,8 +72,8 @@
 <a id="verifiability-c"></a>
 - **Ce qui doit tenir**
   - **Défaillance primaire :**
-    - insufficient external detectability that defeats [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), or independent validation;
-    - unverifiable claims under [Auditabilité](../../../../definitions/transparency_and_audit.md#defo11-auditability), [Transparence](../../../../definitions/transparency_and_audit.md#defo17-transparency), or [Vérité (contrainte constitutionnelle)](../../../../definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); or
+    - insufficient external detectability that defeats [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), or independent validation;
+    - unverifiable claims under [Auditabilité](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [Transparence](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency), or [Vérité (contrainte constitutionnelle)](../../../../z_subcore_definitions/truth_and_publication.md#defo28-truth-constitutional-constraint); or
     - operator self-assertion used as proof of externally detectable, independently validated behavior.
   - **Défaillance secondaire :**
     - verification that exists only in theory or only under ideal conditions;
@@ -81,9 +81,9 @@
     - verification that depends on internal assertion;
     - verification whose burden is excessive for low impact, or token for high impact;
     - verification that an independent qualified reviewer cannot reproduce with the required evidence and access; or
-    - verification that becomes unreliable under [Raisonnablement prévisible](../../../../definitions/truth_and_publication.md#defo26-reasonably-foreseeable) operating, degraded, scaled, or adversarial conditions.
-  - **Défaillance tertiaire :** a verification channel that exists on paper while [Contestabilité](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) or another constitutive condition is missing in practice.
+    - verification that becomes unreliable under [Raisonnablement prévisible](../../../../z_subcore_definitions/truth_and_publication.md#defo26-reasonably-foreseeable) operating, degraded, scaled, or adversarial conditions.
+  - **Défaillance tertiaire :** a verification channel that exists on paper while [Contestabilité](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) or another constitutive condition is missing in practice.
 
 ---
 
-[Fichier précédent](../../../../definitions/truth_and_publication.md) · [Fichier suivant](../../../../definitions/materiality_and_scrutiny.md)
+[Fichier précédent](../../../../z_subcore_definitions/truth_and_publication.md) · [Fichier suivant](../../../../z_subcore_definitions/materiality_and_scrutiny.md)

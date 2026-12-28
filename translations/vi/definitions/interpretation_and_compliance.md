@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - Thượng nguồn: [Chương Hai §1 — Mục đích và vai trò](../core_02_definition_structure.md#1-mục-đích-và-vai-trò); [Chương Hai §2 Yêu cầu tính toàn vẹn định nghĩa](../core_02_definition_structure.md#2-yêu-cầu-tính-toàn-vẹn-định-nghĩa); [Chương Ba §2 — Không tuân thủ từ hành vi hệ thống quan sát được](../core_03_definition_integrity.md#2-không-tuân-thủ-từ-hành-vi-hệ-thống-quan-sát-được).
 - Hạ nguồn: [Chương Bốn §§1 và 4 — Cưỡng chế độc quyền và phân bổ gánh; Chuẩn bằng chứng tuân thủ](../core_04_burden_traceability_verification.md#1-cưỡng-chế-độc-quyền-và-phân-bổ-gánh); [Chương Tám — Mô hình đóng góp, vi phạm, và quỹ đạo](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [Hồ sơ phát hiện không tuân thủ](../../../core_05.035_band_accountability.md#non-compliance-finding-profile).
-- Đọc cùng: [Chương Một §11.3 Phát hiện lệch lạc](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) và [§11.4 Sửa lệch lạc và đáp ứng chiếm](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **lệch thẳng hàng hiến pháp** là phân kỳ quản trị có trách nhiệm và khuyến khích; nó không phải nhãn thay cho **không tuân thủ**; [Rủi ro dư / lệch thẳng hàng](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — rủi ro dư có giới hạn sau giảm thiểu; [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — cầu chứng nhận ở Chương Bảy, không phải phán không tuân thủ chung.
+- Đọc cùng: [Chương Một §11.3 Phát hiện lệch lạc](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) và [§11.4 Sửa lệch lạc và đáp ứng chiếm](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **lệch thẳng hàng hiến pháp** là phân kỳ quản trị có trách nhiệm và khuyến khích; nó không phải nhãn thay cho **không tuân thủ**; [Rủi ro dư / lệch thẳng hàng](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — rủi ro dư có giới hạn sau giảm thiểu; [Chứng nhận thẳng hàng hệ thống](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — cầu chứng nhận ở Chương Bảy, không phải phán không tuân thủ chung.
 
 </details>
 
@@ -30,7 +30,7 @@
     Hành vi lẩn tránh thu hẹp nghĩa đầy, đánh giá, hoặc yêu cầu đời thực của một định nghĩa được tính là không tuân thủ dưới [Chương Ba](../core_03_definition_integrity.md#chương-ba-tính-toàn-vẹn-định-nghĩa-lẩn-tránh-và-không-tuân-thủ). Cùng kỷ luật áp dụng cho nghĩa vụ hiến pháp ngoài một định nghĩa lá đơn nơi Chương Hai đến Bốn quản trị diễn giải, bằng chứng, và truy vết.
   - **Ngoài phạm vi:**
     - **lệch thẳng hàng hiến pháp** ở tầng quản trị có trách nhiệm và khuyến khích (Chương Một §11);
-    - [Rủi ro dư / lệch thẳng hàng](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) như một trạng thái rủi ro có giới hạn sau giảm thiểu;
+    - [Rủi ro dư / lệch thẳng hàng](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) như một trạng thái rủi ro có giới hạn sau giảm thiểu;
     - trạng thái chứng nhận thẳng hàng hệ thống dưới Chương Bảy; và
     - nhãn ô trục vi phạm Chương Tám (những cái đó phân loại phát hiện đã xác minh và không định nghĩa lại liệu một định nghĩa có được thỏa không).
 <a id="non-compliance-a"></a>

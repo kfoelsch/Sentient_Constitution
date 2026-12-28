@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_15.000_forum.md",
-  "source_file_sha256": "3ca93385c98973ad0937b9f3687c546ba3b1fc7f99528dd5be9e2054ba65b239",
+  "source_file_sha256": "c18cbc0dfd1d7fcb49a155b184e9562f34bf98e2ec80d88993c0ff3fab0842b9",
   "comparison_source": {
     "note": "Scoped citation-title reconciliations were checked against the historical source and current text. Changed operative headings retain their original pins for review. The current whole file has not been re-signed."
   },
@@ -343,7 +343,7 @@
     "3": {
       "source_title": "3. Forum Family Supervision and Standards",
       "source_anchor": "3-forum-family-supervision-and-standards",
-      "source_section_sha256": "179c6584dc973c91eab20e7724602b5d5883cd4aa84b9fbfd784f7031376fca3",
+      "source_section_sha256": "fcf4e9e1a5000e1f648973c82a73e110a05a24a7afafff7046420d0f58b9921c",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -860,7 +860,7 @@
     "3.2.3": {
       "source_title": "3.2.3 Relation to Implementation Files",
       "source_anchor": "323-relation-to-implementation-files",
-      "source_section_sha256": "51ddd3944dc9d8188c7f0e5bf6477478834d7fb280f8c30f900a246056f73e5c",
+      "source_section_sha256": "5c98b303232f19581fd8e05f78a1e5d2a5ffbb5ad039031f1c7e7093a46155b3",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -963,7 +963,7 @@
     "4": {
       "source_title": "4. Default Venue and Primary Stakes",
       "source_anchor": "4-default-venue-and-primary-stakes",
-      "source_section_sha256": "c3539bd1e066e41cacc8a090e8bcfdee0e5fd01c35fad8aa3ebaf4004149d639",
+      "source_section_sha256": "4ef8d2eb5dc4cbe93bc200e8b1af417cb5fade1ebfd9ca61a92a4725768b0d9b",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -1066,7 +1066,7 @@
     "4.1": {
       "source_title": "4.1 Dispute Sequencing",
       "source_anchor": "41-dispute-sequencing",
-      "source_section_sha256": "3d9323847c78b6c8bcccffded4d11b5b4930408983dd7d2f0c859621f415249a",
+      "source_section_sha256": "ae68396c69d4ed33b95c182e3676dbe58a9a41d48bbb8785dd7daad35c21a163",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2098,7 +2098,7 @@
     "5": {
       "source_title": "5. Forum Cases: Intakes, Seats, Records, and Contests",
       "source_anchor": "5-forum-cases-intakes-seats-records-and-contests",
-      "source_section_sha256": "7e007bef19cd2d608a506febe6602796db4bd4bec07d417c0168d3f5f1619645",
+      "source_section_sha256": "6343a89d2a742a91af0d284ac871d7a458b92b5af6e22294fba38b9ede515cea",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2201,7 +2201,7 @@
     "5.1": {
       "source_title": "5.1 Intakes",
       "source_anchor": "51-intakes",
-      "source_section_sha256": "2b6e6d336e1a4e4fd3b06ea63d1b3bfae755f4206259cc9d7efd53c9d61f1930",
+      "source_section_sha256": "332168e231fa29e803f4435ef7c69182586448d24aed1b13755f004e342cbcfc",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2512,7 +2512,7 @@
     "5.4": {
       "source_title": "5.4 Contests of Certification Records",
       "source_anchor": "54-contests-of-certification-records",
-      "source_section_sha256": "960ac3ec2fa545ab49b0557007a059c03f6ade3bc91326a81eeea0391e86e0f4",
+      "source_section_sha256": "4a2b958b5016b92957a281b047ba6958bfb5214c3ce63a80ae5be8f228aa2199",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2615,7 +2615,7 @@
     "5.5": {
       "source_title": "5.5 Contests of Standing Records",
       "source_anchor": "55-contests-of-standing-records",
-      "source_section_sha256": "b7f78f30c3b7931d469e8101d9fc3f135ab77692547f5a3298b26eb61772e87e",
+      "source_section_sha256": "49d4be78ca7826dc355ddacf45e882f0d768bc600a445b6094955cb60832c53b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2822,7 +2822,7 @@
     "5.7": {
       "source_title": "5.7 Keeping Forum Case Records",
       "source_anchor": "57-keeping-forum-case-records",
-      "source_section_sha256": "2450a832f02534834aa7754a53743945f2a70356008b436841ecefbf23c39478",
+      "source_section_sha256": "ae6254418df85a18cc868ff1661e19a85e5d05dee42393bd5b3317cba7ff3cde",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2925,7 +2925,7 @@
     "6": {
       "source_title": "6. Transfer, Consolidation, and Anti-Self-Judging — Continuity and Anti-Capture",
       "source_anchor": "6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture",
-      "source_section_sha256": "1a8e356bab895108e8b0f7069549c5b1eea52526474c8598930faeb8daedee9e",
+      "source_section_sha256": "7ab1bdd0ca6c7386f9e576216770349166526fc51545ed5edb2584619957d0e9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

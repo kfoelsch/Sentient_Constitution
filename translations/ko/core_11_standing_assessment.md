@@ -128,9 +128,9 @@
   - [제12장 §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*헌법 출처에 따른 분류*);
   - [제12장 §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*두 축에 적용되는 통합 비례 LEQU 척도*);
   - [제13장](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*질문 3*).
-- [중대성](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [중대성](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [피해](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [비례성](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [비례성](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -459,7 +459,7 @@ flowchart TB
   - [§5](#5-record-custody-and-opening-authority) (*기록 보관 및 개시 권한*);
   - [§6](#6-handling-a-standing-record) (*궤적 기록의 처리*);
   - [제12장 §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*질문 2*).
-- 함께 읽기: [CF-15.415 §8 제한 정보 권한](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents)에 명시된 공개 제한에 대한 분쟁의 첫 담당처*).
+- 함께 읽기: [CF-15.415 §8 제한 정보 권한](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*[§4.1](#41-minimum-record-contents)에 명시된 공개 제한에 대한 분쟁의 첫 담당처*).
 
 </details>
 
@@ -950,8 +950,8 @@ flowchart TB
 - 헌법 사원(四元)의 항목: **책무** (명시된 행위자가 모든 기재에 답함); **감독** (어느 당사자도 자기 주장을 검증하지 않음). 주요 목적: **번영** 및 **연속**.
 - 함께 읽기:
   - [제4장 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*검증 자리가 기록자 및 당사자의 진술에 적용하는 증거 기준*);
-  - [선의](../../definitions/truth_and_publication.md#good-faith) (*정직성 추정이지 정확성 추정이 아님*);
-  - [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability) 및
+  - [선의](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*정직성 추정이지 정확성 추정이 아님*);
+  - [다툴 수 있음](../../z_subcore_definitions/accountability_and_redress.md#contestability) 및
   - [제XIII-A조](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*궤적 기록에 제기된 이의는 제소 전에 기록하고 경로를 지정함*);
   - [제15장 §2.3](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*포럼에 도달한 궤적 기록에 대한 이의*);
   - [제15장 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*보관자가 연장할 수 없는 등급별 기간*) 및
@@ -974,7 +974,7 @@ flowchart TB
 - **뒷받침, 반박, 동의:** 이전 기록자의 뒷받침만으로 기여가 검증되지는 않습니다. 그 반박만으로 기여가 입증되지 않는 것도 아닙니다. 대상이나 이의 제기자에게 동의한다고 해서 그 자체로 무엇도 확정되지 않습니다.
 - **접근 가능성:** 이전 기록자가 접근 가능하거나 불가능하다는 이유로 궤적 기록이 동결되거나 완결되지는 않습니다. 이전 기록자에게 연락할 수 없으면 궤적 기록에 그 사실을 밝히고 남아 있는 검증 자료를 바탕으로 진행합니다.
 - **무게를 결정하는 주체:** 기록자 진술에 어느 정도 무게를 둘지는 제2장부터 제4장의 질문으로, 검증 자리가 결정합니다. 보관에 관한 질문이 아닙니다.
-- **선의와 정확성:** 반대 표시가 없는 한 검증 권한자는 [선의](../../definitions/truth_and_publication.md#good-faith)를 전제로 제시된 기록자 진술을 읽습니다. 그러나 선의는 정직성에 관한 것이지 정확성에 관한 것이 아닙니다. 정확성은 [제4장 §5 준수 증거 기준](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)에 따라 교차 확인하여 확립합니다.
+- **선의와 정확성:** 반대 표시가 없는 한 검증 권한자는 [선의](../../z_subcore_definitions/truth_and_publication.md#good-faith)를 전제로 제시된 기록자 진술을 읽습니다. 그러나 선의는 정직성에 관한 것이지 정확성에 관한 것이 아닙니다. 정확성은 [제4장 §5 준수 증거 기준](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)에 따라 교차 확인하여 확립합니다.
 - **교차 확인된 진술:** 동시기 로그, 이전 버전, 감사 또는 독립 검증과 부합하는 진술은 해당 자료만큼의 무게를 가집니다.
 - **단독으로 남는 진술:** 다른 뒷받침이 없는 진술은 확인 진술이며, 그것만으로 입증 책임을 충족하지 못합니다. 청구인, 대상, 이의 제기자 또는 그들의 통제선에 있는 사무소의 진술은 이 목적상 자기 확인 진술입니다.
 - **누락 사유를 설명하는 진술:** 진술이 궤적 기록이 그대로 남겨진 *이유*를 설명하는 경우 — 예를 들어 이전 기록자가 검증되지 않아 항목을 누락했다고 말하는 경우 — 해당 시점의 궤적 기록 상태와 그때 무엇이 검증되지 않았는지를 보여 주는 증거입니다. 이후 누락된 사실이 검증되었는지 여부를 결정하지는 않으며, 검증 자리가 현재 자료를 바탕으로 답합니다.
@@ -1001,8 +1001,8 @@ flowchart TB
 
 이의가 도착한 순간부터 다음 조건에 따라 처리합니다.
 
-- **정지 상태가 아닌 상태 표시:** [*이의 제기 중*](../../definitions/accountability_and_redress.md#under-challenge)은 정지가 아니라 상태입니다. 궤적 기록은 계속 점검할 수 있고 이전 버전은 그대로 유지됩니다. 제13장 효과에 이의 제기된 버전을 사용하는 일은 이의 심리 자리나 포럼이 그렇게 명령한 경우에만 중단됩니다.
-- **기록, 상태 설정, 통지, 경로 지정:** [다툴 수 있음](../../definitions/accountability_and_redress.md#contestability)은 포럼에 제기될 때 시작되는 것이 아닙니다. 영향을 받는 당사자가 보관자, 기록 개시 권한자 또는 기관의 어느 사무소에 궤적 기록, 버전 또는 그로부터 주장된 효과에 이의를 제기하면, 보관자는 접수 즉시 다음을 합니다:
+- **정지 상태가 아닌 상태 표시:** [*이의 제기 중*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge)은 정지가 아니라 상태입니다. 궤적 기록은 계속 점검할 수 있고 이전 버전은 그대로 유지됩니다. 제13장 효과에 이의 제기된 버전을 사용하는 일은 이의 심리 자리나 포럼이 그렇게 명령한 경우에만 중단됩니다.
+- **기록, 상태 설정, 통지, 경로 지정:** [다툴 수 있음](../../z_subcore_definitions/accountability_and_redress.md#contestability)은 포럼에 제기될 때 시작되는 것이 아닙니다. 영향을 받는 당사자가 보관자, 기록 개시 권한자 또는 기관의 어느 사무소에 궤적 기록, 버전 또는 그로부터 주장된 효과에 이의를 제기하면, 보관자는 접수 즉시 다음을 합니다:
   - **기록:** 위의 *귀속된 기재*에 따라 이의를 궤적 기록에 기록합니다;
   - **상태 설정:** **section 4.1**에 따른 검토 상태를 *이의 제기 중*으로 설정합니다;
   - **통지:** 대상과 모든 청구인에게 통지합니다; 그리고

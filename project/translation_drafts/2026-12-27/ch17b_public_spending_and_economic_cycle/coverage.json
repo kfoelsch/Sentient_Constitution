@@ -1,6 +1,6 @@
 {
   "source_file": "subcore_17.020_public_spending.md",
-  "source_file_sha256": "bd6aa37909cd6ad7a971673996f3ee33120cc3a2bd89b36cf1f9c8511bebfae5",
+  "source_file_sha256": "e7a81245d552d83b8d5cc8fca43fa7eda7b74a0b68a3f203378e525ce4b10523",
   "comparison_source": {
     "note": "The current source was signed by the custodian in move 2818 at a71b20e25b. Drafts cover only the listed headings and remain unreviewed."
   },
@@ -111,7 +111,7 @@
     "4.2": {
       "source_title": "4.2 Sorting the Budget",
       "source_anchor": "42-sorting-the-budget",
-      "source_section_sha256": "7b0210a2e0ad1e088b47ece2b3758e52bc880cd9d0797e8572cf73d01b04bf5b",
+      "source_section_sha256": "1f33bd3bb5e9d3398332dd73c4ddf7b7fba4e8eed7c2fc9118df99bf4b6e74b6",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -214,7 +214,7 @@
     "3.1": {
       "source_title": "3.1 A Quarter to a Half",
       "source_anchor": "31-a-quarter-to-a-half",
-      "source_section_sha256": "dd5d69774f0d99dfbece7e5b4655eae471d145f9195e88bf5becfdb3320390cd",
+      "source_section_sha256": "222291dbdc5dd52011b415f499b9ce8be1072bf29d6cc2c6c632438c9732c1a5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -317,7 +317,7 @@
     "3": {
       "source_title": "3. The Spending Range",
       "source_anchor": "3-the-spending-range",
-      "source_section_sha256": "a0a94b1bbae6e129c7c91e3fcd2992387b5892192e75c89a64769e5b1a718ecd",
+      "source_section_sha256": "6f0f304fed91bf06217b3609a2ca261eca6c2f18c3d3ec8ac9bf08477efd502f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -420,7 +420,7 @@
     "2": {
       "source_title": "2. Why This Subcore Exists",
       "source_anchor": "2-why-this-subcore-exists",
-      "source_section_sha256": "c60693974b663d6f888635c4f9f6c60a568cef773dffd003c5027ec372e8f56a",
+      "source_section_sha256": "8044aa4ba93c4377ccb0c749ec4100d3aab198382953c87dab44fdf976995d31",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -523,7 +523,7 @@
     "1": {
       "source_title": "1. Purpose, Role, and Scope",
       "source_anchor": "1-purpose-role-and-scope",
-      "source_section_sha256": "787d1834d9c33e08efed164cd4f2c42186e2d30e894d70a2399ad973b4c16992",
+      "source_section_sha256": "24f268d74c1c07bf3f86fab37b9c8ee1872570cc89b81e91743814da140250d1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -626,7 +626,7 @@
     "4": {
       "source_title": "4. Three Spending Groups",
       "source_anchor": "4-three-spending-groups",
-      "source_section_sha256": "4e5c98bdabdb80ad872ead482380db88fe23fd6759e9510ecc2adebae80a1df6",
+      "source_section_sha256": "f88ed2d0df6a31a6c82cd84f3ff603a3b62b5c9079bdb48eea02939435af1c17",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -729,7 +729,7 @@
     "5": {
       "source_title": "5. The Economic Gauges",
       "source_anchor": "5-the-economic-gauges",
-      "source_section_sha256": "824acb50d806f21bd08a44889ca91c497a78e20796ff860126dcf28cd42a2d2c",
+      "source_section_sha256": "cfcfd400cb803e805a9700371056655fa472d2af72e95ce8b29f3afa384831df",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -832,7 +832,7 @@
     "6": {
       "source_title": "6. How Spending Moves",
       "source_anchor": "6-how-spending-moves",
-      "source_section_sha256": "3c16bd771a18587980319ae58d2ee6fe2c11829181d8ff1879f8ce3d8a7f2f9a",
+      "source_section_sha256": "5cbf108e3998b80eb792e3e473d51fdaadd7a455c7b41f58780d63facd39a265",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -935,7 +935,7 @@
     "7": {
       "source_title": "7. Balancing Spending Between Regions",
       "source_anchor": "7-balancing-spending-between-regions",
-      "source_section_sha256": "91e94dcd1f5b94be566ceeb57d7d72aac0deca68641eb3b1092c749c06a725a2",
+      "source_section_sha256": "7049433f9fc82c2feccfcaed572725cd899a5c2ed756fe9b51a15bcf5d367c35",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1038,7 +1038,7 @@
     "8": {
       "source_title": "8. The Stabilization Reserve",
       "source_anchor": "8-the-stabilization-reserve",
-      "source_section_sha256": "122ff04a7d939462aca2273af85bbcfeea7d95e7ef51a404f244b599498ea4dc",
+      "source_section_sha256": "e459ec202f78458874d965a6b3b25f6451efef7ebe1c73af32b522646d439386",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1141,7 +1141,7 @@
     "5.5": {
       "source_title": "5.5 Moving Against the Economy Is the Default",
       "source_anchor": "55-moving-against-the-economy-is-the-default",
-      "source_section_sha256": "ffc166108585ad2a2881496c2ba071a896ef8895089268de218e19af5dea3f22",
+      "source_section_sha256": "af888e9dfbd9af2e01b257818be25eba27bdc40dfbc9b616bf516e72be3e65a5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1450,7 +1450,7 @@
     "6.3": {
       "source_title": "6.3 When Prices Rise in a Slump",
       "source_anchor": "63-when-prices-rise-in-a-slump",
-      "source_section_sha256": "e7bc5fff99fd8a0340146144cb462a8cff31c5fdc5525d63a88dd825a35aef76",
+      "source_section_sha256": "f0e28946c2d3220ef5009fd130bbe72918dc9aceac20ab7b9c48d1468d5358aa",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1656,7 +1656,7 @@
     "4.1": {
       "source_title": "4.1 The Groups",
       "source_anchor": "41-the-groups",
-      "source_section_sha256": "036f37c7fcfa590d62de7cff8e09a351452cf5d8ab3df5e4cee8f84e517335ee",
+      "source_section_sha256": "d754c6581ea4418d89f700c3efcbba91fe58a95d3b1c9dde80f57a7fdf354af0",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -1759,7 +1759,7 @@
     "5.1": {
       "source_title": "5.1 The Gauges and Their Marks",
       "source_anchor": "51-the-gauges-and-their-marks",
-      "source_section_sha256": "514c63def5717d1ee2e5f08e47b02ca1b4b08d76b94ec5c1a7c48f3d0c4b2989",
+      "source_section_sha256": "d16f3fbf077a4372a98887885c45e769ada5b63b5966d5c38dc35704663157d1",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -1862,7 +1862,7 @@
     "5.2": {
       "source_title": "5.2 How It Is Read",
       "source_anchor": "52-how-it-is-read",
-      "source_section_sha256": "479f10d9eb38b3fe2cc4f8838ceb198d367960888ea5a6b7557e507fdbd57ac4",
+      "source_section_sha256": "28b8989e51b804bd38af7419c3c9c07a589555a0808d3ff204c7a9d318ed1ff6",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -1965,7 +1965,7 @@
     "5.3": {
       "source_title": "5.3 What Follows the National Gauge",
       "source_anchor": "53-what-follows-the-national-gauge",
-      "source_section_sha256": "24e66ecf379053d8fc7fc46e687b685a9115ca7abd4be1a43ac6893a905056f5",
+      "source_section_sha256": "2edd667057a8e5454e1a11bb04a49495954697602cf01bbcb679d360e3a5becd",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -2274,7 +2274,7 @@
     "7.4": {
       "source_title": "7.4 Keeping It Fair",
       "source_anchor": "74-keeping-it-fair",
-      "source_section_sha256": "ff402236d04c5360a648678db5d6fca43e37bab1a43142eda6253fc9b237b054",
+      "source_section_sha256": "b5ef9cfe2846619de4ae0daaf65d1de6196e5f310d97a3576c80070c4ce3ebc8",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2583,7 +2583,7 @@
     "7.3": {
       "source_title": "7.3 Environmental Condition",
       "source_anchor": "73-environmental-condition",
-      "source_section_sha256": "91fc95ed29f8c9cea1b9df8307b13a691d6b33b7b222e5b56675073978dd1eb8",
+      "source_section_sha256": "3176439ec7050a5caf5b4a62d31b5716ec025389535352aff73c1d85cc451ad2",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2789,7 +2789,7 @@
     "8.2": {
       "source_title": "8.2 Its Target",
       "source_anchor": "82-its-target",
-      "source_section_sha256": "162b9a18078012229d81375acdc7db1e0019c3f07b2a23e774e43df01a6b3931",
+      "source_section_sha256": "ef1473820bb7f05d6e40fc35e6652f078534b22abbbd42b1011e43b3bfdc65f1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2892,7 +2892,7 @@
     "8.3": {
       "source_title": "8.3 Rules for Using It",
       "source_anchor": "83-rules-for-using-it",
-      "source_section_sha256": "72ccd774ef1b2c53cc05e7c6f3e7a1aa241eb809bffc9ce8be567bfcc05acf40",
+      "source_section_sha256": "89ce3569ff56882650e5f8f8b48b6c58ecf3739e6f7e3bd999ecf75e62ba1b27",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2995,7 +2995,7 @@
     "9": {
       "source_title": "9. Records, Audit, and Challenge",
       "source_anchor": "9-records-audit-and-challenge",
-      "source_section_sha256": "da446c861b9973d4767676b1337bd226252d0b907f82f483854e8ac8daaa45a4",
+      "source_section_sha256": "0d744e3999964a156aa3545ff6e05aa8c91bed3ad2ce1f0fcf6e10613eef3552",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -3098,7 +3098,7 @@
     "subcore": {
       "source_title": "SUBCORE 17-B: PUBLIC SPENDING AND THE ECONOMIC CYCLE",
       "source_anchor": "subcore-17-b-public-spending-and-the-economic-cycle",
-      "source_section_sha256": "aa78eff26c1bfd5afc032702a980443abd1ca27c264c378dbbeeff169bebe161",
+      "source_section_sha256": "4d98b1cf658819fb1a5001393a8df6611e727ee0877ad7a518c17eb1a8f35693",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {

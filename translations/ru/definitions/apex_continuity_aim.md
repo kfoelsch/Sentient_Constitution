@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Место в корпусе (неоперативное): структура файла и правила чтения</span></strong></summary>
 
-> Этот файл — **пилот читательского языка** [английской Главы пятой, конституционной цели Преемственности](../../../definitions/apex_continuity_aim.md). **Не** является связывающей частью Конституции сентентов. **Не** является второй конституцией. **Не** является изданием к отправке. **Закреплён** за `SC-Corpus-2026.08.09`. Если этот перевод и английский оригинал кажутся расходящимися, побеждает нумерованный файл [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md). Порядок чтения и метаданные издания ведутся в [README.md](../../../README.md). Метод и глоссарий: [translations/ru/README.md](../README.md).
+> Этот файл — **пилот читательского языка** [английской Главы пятой, конституционной цели Преемственности](../../../z_subcore_definitions/apex_continuity_aim.md). **Не** является связывающей частью Конституции сентентов. **Не** является второй конституцией. **Не** является изданием к отправке. **Закреплён** за `SC-Corpus-2026.08.09`. Если этот перевод и английский оригинал кажутся расходящимися, побеждает нумерованный файл [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md). Порядок чтения и метаданные издания ведутся в [README.md](../../../README.md). Метод и глоссарий: [translations/ru/README.md](../README.md).
 >
 > **Предыдущий (этот язык):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - Исход: [Компас Главы пятой](../core_05__definitions_home.md#компас-и-карта-определений-главы-пятой); [Две конституционные цели](../core_00_preamble.md#two-constitutional-aims); цель простым языком в [Преамбуле §1](../core_00_preamble.md#continuity).
 - Назначение: Принципы: [Глава первая §4.1 Устойчивость и самовосстанавливающийся дизайн](../core_01_a_values_principles.md#10-resilience-and-self-healing-design); [§12 Способность общих систем](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 Дисциплина заявлений о конституционных исходах](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Декомпозиция конституционной цели](apex_continuity_aim.md#continuity-aim-decomposition); тематические группы Преемственности в [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band).
-- Читать вместе с: [Ответственное управление](../../../core_05.040_band_continuity.md#stewardship), [Дефект ответственного управления](../../../core_05.040_band_continuity.md#stewardship-defect), [Экологическая целостность](../../../core_05.040_band_continuity.md#ecological-integrity), [Зависимость](../../../core_05.040_band_continuity.md#dependency), [Расхождение заместительных показателей](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Экзистенциальный риск](../../../core_05.040_band_continuity.md#existential-risk), [Каскадный сбой](../../../core_05.040_band_continuity.md#cascading-failure), [Расцвет](apex_flourishing_aim.md#flourishing-constitutional) (парная цель — ни одну нельзя преследовать за счёт другой; преследование краткосрочных выгод, которые выхолащивают **участие**, **надзор**, **подотчётность** или **своевременность** ниже того, что требует [материальная ставка](../core_00_preamble.md#material-stake), проваливает **Преемственность**, даже если ближние исходы растут), [Конституционная тетрада](../core_00_preamble.md#constitutional-tetrad), масштабированная к [материальной ставке](../core_00_preamble.md#material-stake) (как Преемственность остаётся легитимной — не пятый строительный блок), семья измерений Преемственности и [алфавитный каталог Главы пятой](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- Читать вместе с: [Ответственное управление](../../../core_05.040_band_continuity.md#stewardship), [Дефект ответственного управления](../../../core_05.040_band_continuity.md#stewardship-defect), [Экологическая целостность](../../../core_05.040_band_continuity.md#ecological-integrity), [Зависимость](../../../core_05.040_band_continuity.md#dependency), [Расхождение заместительных показателей](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Экзистенциальный риск](../../../core_05.040_band_continuity.md#existential-risk), [Каскадный сбой](../../../core_05.040_band_continuity.md#cascading-failure), [Расцвет](apex_flourishing_aim.md#flourishing-constitutional) (парная цель — ни одну нельзя преследовать за счёт другой; преследование краткосрочных выгод, которые выхолащивают **участие**, **надзор**, **подотчётность** или **своевременность** ниже того, что требует [материальная ставка](../core_00_preamble.md#material-stake), проваливает **Преемственность**, даже если ближние исходы растут), [Конституционная тетрада](../core_00_preamble.md#constitutional-tetrad), масштабированная к [материальной ставке](../core_00_preamble.md#material-stake) (как Преемственность остаётся легитимной — не пятый строительный блок), семья измерений Преемственности и [алфавитный каталог Главы пятой](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -56,7 +56,7 @@
   - **Первичный сбой:**
     - использовать **Преемственность**, чтобы навсегда откладывать исправления;
     - трактовать «стабильность» как соответствие, когда она покоится на скрытом сбросе риска, необратимом вреде или перекладывании экологических нагрузок на других;
-    - использовать обычную речь «держать свет включённым», чтобы блокировать [Оспоримость](../../../definitions/accountability_and_redress.md#contestability) или [Своевременное разрешение](../../../definitions/accountability_and_redress.md#timely-resolution); или
+    - использовать обычную речь «держать свет включённым», чтобы блокировать [Оспоримость](../../../z_subcore_definitions/accountability_and_redress.md#contestability) или [Своевременное разрешение](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution); или
     - преследовать **Преемственность** так, что это материально побеждает [Расцвет](apex_flourishing_aim.md#flourishing-constitutional) без ясного разрешения под [Главой первой §6 Разрешение процессуальных конфликтов](../core_01_b_interaction_interpretation.md).
 
 ---
@@ -118,7 +118,7 @@
 
 *Простыми словами: эти вопросы спрашивают, могут ли сентенты и живые системы, от которых они зависят, длиться — экологически, надёжно и сквозь сбой. Это дом Главы пятой для семьи измерений Преемственности; Преамбула §2 хранит вопрос категории простым языком, а таблица семьи и маршрутизация определений живут здесь.*
 
-*Материальность* ([Определение материальности](../../../definitions/materiality_and_scrutiny.md#materiality)) интегративная — не отдельная категория измерения. Она масштабирует, насколько сильно эта семья применяется под [материальной ставкой](../core_00_preamble.md#material-stake).
+*Материальность* ([Определение материальности](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) интегративная — не отдельная категория измерения. Она масштабирует, насколько сильно эта семья применяется под [материальной ставкой](../core_00_preamble.md#material-stake).
 
 | Подсемья | Простой вопрос | Главное конституционное использование |
 |---|---|---|
@@ -135,4 +135,4 @@
 
 **Следующий файл (на этом языке):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**Связывающий оригинал:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**Связывающий оригинал:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

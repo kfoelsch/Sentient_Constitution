@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_17.000_assemblies.md",
-  "source_file_sha256": "d07cc788ba9e13fab3d4b1fb3de32889a0728dd67991217387432cd575b1f506",
+  "source_file_sha256": "67dbaac967f69a54ec5331b20c0ba012af65bf419a247635c12008a304fa85a0",
   "comparison_source": {
     "note": "Scoped citation-title reconciliations were checked against the historical source and current text. Changed operative headings retain their original pins for review. The current whole file has not been re-signed."
   },
@@ -550,7 +550,7 @@
     "5": {
       "source_title": "5. How Assemblies Decide",
       "source_anchor": "5-how-assemblies-decide",
-      "source_section_sha256": "5740b4548b34e81adc8df827ac17297be8aed96403c78162ddc706934f8735e5",
+      "source_section_sha256": "8e60435a298d587514054bbba7d57a0a85db3d7efbd8035ec3bb0d028eefcc06",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -962,7 +962,7 @@
     "8.1": {
       "source_title": "8.1 Emergency Types and Their Powers",
       "source_anchor": "81-emergency-types-and-their-powers",
-      "source_section_sha256": "fc3cb19c0b20f3288554bab8c54ac9ad7fd55f9ecf8c7cf1cb0c9bfbbb643041",
+      "source_section_sha256": "fe8f119cc13effc1d88fa7ea1c44b22d92eb811fa1a9ed1648cd3877453722fd",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1168,7 +1168,7 @@
     "8.3": {
       "source_title": "8.3 Emergencies That Start Automatically",
       "source_anchor": "83-emergencies-that-start-automatically",
-      "source_section_sha256": "edf5691c8c60cadf245c3054ea30cebb6dddf9931cd4647d01b7f4c085f37d38",
+      "source_section_sha256": "0f7069a2771ae342206f65cca4cc0a6a35243a0b2ab522e829b9dd08c2b0c8b1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1582,7 +1582,7 @@
     "8.7": {
       "source_title": "8.7 What Is Never Allowed",
       "source_anchor": "87-what-is-never-allowed",
-      "source_section_sha256": "94275f2304f448f5f5bc435bcddfee057071f668dae4d4f19ea9614c9f067913",
+      "source_section_sha256": "744b86bba7b6b0646cfc48f9c9032dc792ccb57493477697dd3be4eb8b918a9c",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1995,7 +1995,7 @@
     "10.1": {
       "source_title": "10.1 The Three Parts",
       "source_anchor": "101-the-three-parts",
-      "source_section_sha256": "98889ebd3a6c035521321ef3f89bdf6a1067855cd3a84db2587a58cbcad0ea92",
+      "source_section_sha256": "6c25e0e602d6c200afd3f79c6962b8575abfeee63dca61176fb927d868b72497",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2408,7 +2408,7 @@
     "11": {
       "source_title": "11. Foreign Affairs, Treaties, and Diplomatic Service",
       "source_anchor": "11-foreign-affairs-treaties-and-diplomatic-service",
-      "source_section_sha256": "0540c0ded906623b92faa18af8eec83c32892bb4aad6aa7ef6646e5c28453261",
+      "source_section_sha256": "50f006b3eb63406c14537bf79eb2ecda0d73dc64f58c17d4209c6c9733fc203d",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2511,7 +2511,7 @@
     "11.1": {
       "source_title": "11.1 Conduct of Foreign Policy and Diplomatic Service",
       "source_anchor": "111-conduct-of-foreign-policy-and-diplomatic-service",
-      "source_section_sha256": "85cf0858e593a266713889494a3a945789d3fce9224b6846780199b0b8b2e91a",
+      "source_section_sha256": "55e7eaddc2f1a587a091539221bd39067183b144e9e0d595cdca501a37138764",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2718,7 +2718,7 @@
     "11.3": {
       "source_title": "11.3 Consular Protection Abroad",
       "source_anchor": "113-consular-protection-abroad",
-      "source_section_sha256": "876727ab2e5eb8470ec176d2eed3b24cb6c9cc2699c73bed846921bff21a01bd",
+      "source_section_sha256": "011f1ae31f00c45ff08262ed215fea5c78b68bfbe968988323b878a3582bf14d",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_02.010_process_monitoring_statistical_process_control.md",
-  "source_file_sha256": "3ed8a2f211d1b0cde2d2327b1ba1f664b244a672d6ec9edb087ad59d76a96688",
+  "source_file_sha256": "bdfcfbd26ec7dfe325903ab0c1c8afb918795bc481c32a5dafc8c7f9cea9cb00",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 40c669c5795c6bb0bf90ee6d7657cf2d0ed55e4b (move 2231) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },

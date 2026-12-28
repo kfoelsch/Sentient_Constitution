@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/sentience_and_personhood.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/sentience_and_personhood.md)
 
 # Sentience And Personhood
 

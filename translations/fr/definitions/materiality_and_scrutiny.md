@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -116,7 +116,7 @@
 - **Comment mesurer et évaluer**
   - **Mesure primaire :** [Famille de mesure Supervision](apex_oversight_leg.md#oversight-measurement-family) — *Les êtres sentients peuvent-ils voir, vérifier et s’appuyer sur ce que les systèmes représentent ?* Utilisez-la ici pour demander si oversight depth and verification burden match the system's real stake, impact, dependency, and risk — not a self-assigned low class.
 
-**Évaluation principale :** Utilisez la classe réelle selon les règles d'implémentation, lisez avec [Matérialité](../../../definitions/materiality_and_scrutiny.md#materiality) et [Intégrité des limites du système](../../../core_05.040_band_continuity.md#system-boundary-integrity). Une classe inférieure auto-attribuée ou informelle ne suffit pas lorsque les pleins effets du système nécessitent une [supervision](apex_oversight_leg.md#oversight-constitutional) ou une gouvernance plus forte. L'examen de l'ensemble du système dans le cadre du [Chapitre neuf §3 Évaluation de la certification du système complet] (../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation), [§4 Évaluations si impliquées] (../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated) et [§5 Évaluations des droits d'étage et de domaine] (../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) est évalué par classe :
+**Évaluation principale :** Utilisez la classe réelle selon les règles d'implémentation, lisez avec [Matérialité](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) et [Intégrité des limites du système](../../../core_05.040_band_continuity.md#system-boundary-integrity). Une classe inférieure auto-attribuée ou informelle ne suffit pas lorsque les pleins effets du système nécessitent une [supervision](apex_oversight_leg.md#oversight-constitutional) ou une gouvernance plus forte. L'examen de l'ensemble du système dans le cadre du [Chapitre neuf §3 Évaluation de la certification du système complet] (../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation), [§4 Évaluations si impliquées] (../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated) et [§5 Évaluations des droits d'étage et de domaine] (../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) est évalué par classe :
     - **Class A**, **Class B**, and **Class C** — full depth, mandatory;
     - **Class L** — mandatory, but sized to the impact; and
     - **Class P** — encouraged while the system is validly **Class P**.
@@ -231,9 +231,9 @@ Implication can exist without misalignment. Misalignment always implies material
       - **Non matériel :** une caisse commune des membres consacrée aux fournitures du groupe, ou une liste de contacts connue des membres et utilisée pour les avis du groupe.
       - **Responsables :** **Article II-E** (*Traitement des données et dépendance aux réseaux*), **Article IX** (*Image, données expérientielles et droits de publication*), **Article XVI** (*Audit, transparence et vérification indépendante*) et [Chapitre Dix §3.7 Garde des dossiers et autorité d’ouverture](../core_11_standing_assessment.md#5-record-custody-and-opening-authority).
     - <a id="domain-specific-materiality-information"></a>**Information et vérité.** *D’autres se fieront-ils à ce que dit l’Partie exploitante comme étant vrai pour décider de questions de sécurité, d’argent, de santé, de droits ou de statut ?*
-      - **Matériel lorsque :** l’Partie exploitante énonce, publie, évalue ou certifie quelque chose sur quoi d’autres personnes s’appuieront vraisemblablement comme vrai pour ces décisions, avec une portée dépassant les personnes qui connaissent la source ; ou il exploite une infrastructure de l’[Info-Sphère](../../../definitions/privacy_and_information.md#info-sphere), comme une plateforme, un index ou une notation, utilisée par d’autres pour trouver ou évaluer l’information.
+      - **Matériel lorsque :** l’Partie exploitante énonce, publie, évalue ou certifie quelque chose sur quoi d’autres personnes s’appuieront vraisemblablement comme vrai pour ces décisions, avec une portée dépassant les personnes qui connaissent la source ; ou il exploite une infrastructure de l’[Info-Sphère](../../../z_subcore_definitions/privacy_and_information.md#info-sphere), comme une plateforme, un index ou une notation, utilisée par d’autres pour trouver ou évaluer l’information.
       - **Non matériel :** les opinions, œuvres d’art, récits personnels et correspondances présentés comme tels, ainsi que les échanges exacts entre personnes qui connaissent la source.
-      - **Responsables :** [Vérité (contrainte constitutionnelle)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), **Article IX-C** (*Publication véridique et limites des publications à fort impact*), **Article XIII-C** (*Interdiction de la fausse confiance et de la dépendance trompeuse*) et **Article XV** (*Intégrité de l’Info-Sphère*).
+      - **Responsables :** [Vérité (contrainte constitutionnelle)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), **Article IX-C** (*Publication véridique et limites des publications à fort impact*), **Article XIII-C** (*Interdiction de la fausse confiance et de la dépendance trompeuse*) et **Article XV** (*Intégrité de l’Info-Sphère*).
     - <a id="domain-specific-materiality-dependence"></a>**Dépendance et possibilité de sortie.** *D’autres perdraient-ils quelque chose de réel s’ils quittaient l’Partie exploitante, le remplaçaient ou s’il échouait ?*
       - **Matériel lorsque :** d’autres en sont venus à dépendre de l’Partie exploitante au point qu’une réduction, un remplacement ou un départ leur coûterait de façon importante —accès, données, revenus, communauté ou temps difficile à récupérer— ; ou que sa défaillance ou son retrait se propagerait à d’autres ([Dépendance](../../../core_05.040_band_continuity.md#dependency), [défaillance en cascade](../../../core_05.040_band_continuity.md#cascading-failure)).
       - **Non matériel :** une dépendance dont on peut se dégager sans perte importante.
@@ -315,7 +315,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <summary><strong><span style="color: #2563eb;">Trace</span></strong></summary>
 
 - En aval : principes : [Chapitre neuf §3 Évaluation de la certification du système complet] (../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (9.000 §3) jusqu'à [§5 Évaluations des droits d'étage et de domaine] (../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) ; [2.1. Contraintes non négociables : sécurité et vérité](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**Chemins de dégradation Sécurité** / **Vérité**).
-- Lire avec : [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Matérialité systémique](../../../core_03.000_definitions_home.md#accountability-band), [Risque](../../../core_05.040_band_continuity.md#risk), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), and [Agence significative](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- Lire avec : [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité), [Matérialité systémique](../../../core_03.000_definitions_home.md#accountability-band), [Risque](../../../core_05.040_band_continuity.md#risk), [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), and [Agence significative](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -327,7 +327,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **Dans la portée :** A non-trivial drop in how well a protected constitutional condition holds, covering:
     - [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique); or
-    - [Agence significative](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Agence significative](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **Hors portée :** Trivial dips in operational metrics or system throughput, planned maintenance, or temporary blips that do not meaningfully reduce safety, epistemic integrity, or meaningful agency.
 <a id="material-degradation-a"></a>
 - **Comment mesurer et évaluer**
@@ -340,7 +340,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <a id="material-degradation-c"></a>
 - **Ce qui doit tenir**
   - **Défaillance primaire :** material degradation not treated as material under [Détermination de matérialité](materiality_and_scrutiny.md#détermination-de-matérialité).
-  - **Défaillance secondaire :** keeping proxy indicators looking stable while [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), or [Agence significative](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **Défaillance secondaire :** keeping proxy indicators looking stable while [Sécurité (contrainte)](../../../core_05.040_band_continuity.md#safety-constraint), [Intégrité épistémique](truth_and_publication.md#intégrité-épistémique), or [Agence significative](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_continuity_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_continuity_aim.md)
 
 <a id="continuity-aim-constitutional"></a>
 <a id="chapter-five-definitions-continuity-constitutional-aim"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Vị trí trong kho văn bản (không vận hành): cấu trúc tệp và quy tắc đọc</span></strong></summary>
 
-> Tệp này là một **thử nghiệm ngôn ngữ đọc** của [Chương Năm, mục tiêu Liên tục tiếng Anh](../../../definitions/apex_continuity_aim.md). **Không** phải phần ràng buộc của Hiến pháp Hữu tri. **Không** phải một hiến pháp thứ hai. **Không** phải một ấn bản phát hành. Nó được **ghim** vào `SC-Corpus-2026.08.09`. Nếu bản dịch này và nguyên bản tiếng Anh có vẻ lệch nhau, tệp đánh số [`core_05_apex_continuity_aim.md`](../../../definitions/apex_continuity_aim.md) thắng. Thứ tự đọc và siêu dữ liệu ấn bản được giữ ở [README.md](../../../README.md). Phương pháp và bảng thuật ngữ: [translations/vi/README.md](../README.md).
+> Tệp này là một **thử nghiệm ngôn ngữ đọc** của [Chương Năm, mục tiêu Liên tục tiếng Anh](../../../z_subcore_definitions/apex_continuity_aim.md). **Không** phải phần ràng buộc của Hiến pháp Hữu tri. **Không** phải một hiến pháp thứ hai. **Không** phải một ấn bản phát hành. Nó được **ghim** vào `SC-Corpus-2026.08.09`. Nếu bản dịch này và nguyên bản tiếng Anh có vẻ lệch nhau, tệp đánh số [`core_05_apex_continuity_aim.md`](../../../z_subcore_definitions/apex_continuity_aim.md) thắng. Thứ tự đọc và siêu dữ liệu ấn bản được giữ ở [README.md](../../../README.md). Phương pháp và bảng thuật ngữ: [translations/vi/README.md](../README.md).
 >
 > **Trước (ngôn ngữ này):** [core_05_apex_accountability_leg.md](apex_accountability_leg.md)
 >
@@ -24,7 +24,7 @@
 
 - Thượng nguồn: [La bàn Chương Năm](../core_05__definitions_home.md#la-bàn-và-bản-đồ-định-nghĩa-chương-năm); [Hai Mục tiêu Hiến pháp](../core_00_preamble.md#two-constitutional-aims); mục tiêu ngôn ngữ thường ở [Lời nói đầu §1](../core_00_preamble.md#continuity).
 - Hạ nguồn: Nguyên tắc: [Chương Một §4.1 Thiết kế khả năng phục hồi và tự chữa](../core_01_a_values_principles.md#10-resilience-and-self-healing-design); [§12 Năng lực hệ thống chung](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 Kỷ luật tuyên bố kết quả hiến pháp](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Phân rã Mục tiêu Hiến pháp](apex_continuity_aim.md#continuity-aim-decomposition); nhóm chủ đề Liên tục ở [core_05_band_continuity.md](../../../core_03.000_definitions_home.md#continuity-band).
-- Đọc cùng: [Quản trị có trách nhiệm](../../../core_05.040_band_continuity.md#stewardship), [Khiếm khuyết quản trị có trách nhiệm](../../../core_05.040_band_continuity.md#stewardship-defect), [Tính toàn vẹn sinh thái](../../../core_05.040_band_continuity.md#ecological-integrity), [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency), [Lệch chỉ số thay thế](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Rủi ro tồn vong](../../../core_05.040_band_continuity.md#existential-risk), [Sự cố lan](../../../core_05.040_band_continuity.md#cascading-failure), [Hưng thịnh](apex_flourishing_aim.md#flourishing-constitutional) (mục tiêu em cặp — không mục tiêu nào được đuổi với cái giá của cái kia; đuổi lợi ngắn hạn làm rỗng **tham gia**, **giám sát**, **trách nhiệm giải trình**, hoặc **kịp thời** xuống dưới mức [lợi hại vật chất](../core_00_preamble.md#material-stake) đòi thì thất **Liên tục**, dù kết quả gần hạn tăng), [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad) chia tỷ lệ theo [lợi hại vật chất](../core_00_preamble.md#material-stake) (cách Liên tục vẫn chính danh — không phải khối xây thứ năm), gia đình đo lường Liên tục, và [mục lục theo bảng chữ cái Chương Năm](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
+- Đọc cùng: [Quản trị có trách nhiệm](../../../core_05.040_band_continuity.md#stewardship), [Khiếm khuyết quản trị có trách nhiệm](../../../core_05.040_band_continuity.md#stewardship-defect), [Tính toàn vẹn sinh thái](../../../core_05.040_band_continuity.md#ecological-integrity), [Phụ thuộc](../../../core_05.040_band_continuity.md#dependency), [Lệch chỉ số thay thế](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Rủi ro tồn vong](../../../core_05.040_band_continuity.md#existential-risk), [Sự cố lan](../../../core_05.040_band_continuity.md#cascading-failure), [Hưng thịnh](apex_flourishing_aim.md#flourishing-constitutional) (mục tiêu em cặp — không mục tiêu nào được đuổi với cái giá của cái kia; đuổi lợi ngắn hạn làm rỗng **tham gia**, **giám sát**, **trách nhiệm giải trình**, hoặc **kịp thời** xuống dưới mức [lợi hại vật chất](../core_00_preamble.md#material-stake) đòi thì thất **Liên tục**, dù kết quả gần hạn tăng), [Tứ diện Hiến pháp](../core_00_preamble.md#constitutional-tetrad) chia tỷ lệ theo [lợi hại vật chất](../core_00_preamble.md#material-stake) (cách Liên tục vẫn chính danh — không phải khối xây thứ năm), gia đình đo lường Liên tục, và [mục lục theo bảng chữ cái Chương Năm](../core_05__definitions_home.md#chapter-five-alphabetical-directory).
 
 </details>
 
@@ -56,7 +56,7 @@
   - **Thất bại sơ cấp:**
     - dùng **Liên tục** để trì hoãn sửa chữa mãi mãi;
     - coi «ổn định» là tuân thủ khi nó dựa trên đổ rủi ro ẩn, hại không đảo ngược, hoặc chuyển gánh sinh thái sang người khác;
-    - dùng lời nói thường «giữ đèn sáng» để chặn [Khả năng tranh biện](../../../definitions/accountability_and_redress.md#contestability) hoặc [Giải quyết kịp thời](../../../definitions/accountability_and_redress.md#timely-resolution); hoặc
+    - dùng lời nói thường «giữ đèn sáng» để chặn [Khả năng tranh biện](../../../z_subcore_definitions/accountability_and_redress.md#contestability) hoặc [Giải quyết kịp thời](../../../z_subcore_definitions/accountability_and_redress.md#timely-resolution); hoặc
     - đuổi **Liên tục** theo cách đánh bại một cách vật chất [Hưng thịnh](apex_flourishing_aim.md#flourishing-constitutional) mà không có phép rõ dưới [Chương Một §6](../core_01_b_interaction_interpretation.md).
 
 ---
@@ -118,7 +118,7 @@
 
 *Nói thẳng: các câu này hỏi liệu các hữu tri và các hệ thống sống họ phụ thuộc có bền được không — về sinh thái, đáng tin, và qua sự cố. Đây là nhà Chương Năm cho gia đình đo lường Liên tục; Lời nói đầu §2 giữ câu hỏi nhóm ngôn ngữ thường, và bảng gia đình cùng định tuyến định nghĩa sống ở đây.*
 
-*Tính trọng yếu* ([Xác định tính trọng yếu](../../../definitions/materiality_and_scrutiny.md#materiality)) là Tích hợp — không phải một nhóm đo lường riêng. Nó chia tỷ lệ mức mạnh gia đình này áp dụng dưới [lợi hại vật chất](../core_00_preamble.md#material-stake).
+*Tính trọng yếu* ([Xác định tính trọng yếu](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) là Tích hợp — không phải một nhóm đo lường riêng. Nó chia tỷ lệ mức mạnh gia đình này áp dụng dưới [lợi hại vật chất](../core_00_preamble.md#material-stake).
 
 | Nhóm con | Câu hỏi thường | Dùng hiến pháp chính |
 |---|---|---|
@@ -135,4 +135,4 @@ Các quy tắc cách đo chi tiết sống ở mỗi định nghĩa được li�
 
 **Tệp tiếp theo (ngôn ngữ này):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 
-**Nguyên bản ràng buộc:** [core_05_apex_continuity_aim.md](../../../definitions/apex_continuity_aim.md)
+**Nguyên bản ràng buộc:** [core_05_apex_continuity_aim.md](../../../z_subcore_definitions/apex_continuity_aim.md)

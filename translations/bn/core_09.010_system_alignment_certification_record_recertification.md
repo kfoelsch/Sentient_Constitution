@@ -24,7 +24,7 @@
 
 **উপরের উৎস:** [অংশ A](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-part-a-system-alignment-certification--evaluation), [অংশ B](../../core_09.005_system_alignment_certification_record_process.md#chapter-nine-part-b-system-alignment-certification--forum-process-and-outcomes), অধ্যায় আটের স্বাধীনতা ও দায়িত্ব-বিভাজন, অধ্যায় পনেরোর ফোরাম তত্ত্বাবধান, অধ্যায় দুই–চারের যাচাই-শৃঙ্খলা। **পরবর্তী:** অধ্যায় এগারোর প্রস্থিতি নথি/যাচাইকৃত উপকরণ এবং অধ্যায় তেরোর প্রস্থিতি-প্রভাব।
 
-**ট্রেস:** অংশ A §1–§5; অংশ B §6 ফোরাম-প্রক্রিয়া ও §7 প্রত্যয়নের ফল; অধ্যায় আট §2-এর চার-আসন শর্ত; সাংবিধানিক Tetrad ও দুই সাংবিধানিক উদ্দেশ্য। এই ফাইলের §8–§11, অধ্যায় এগারো ও অধ্যায় পনেরোতে এর পরবর্তী ব্যবহার দেখায়। [CF-15.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) এবং [CF-15.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)-এর সঙ্গে পড়ুন।
+**ট্রেস:** অংশ A §1–§5; অংশ B §6 ফোরাম-প্রক্রিয়া ও §7 প্রত্যয়নের ফল; অধ্যায় আট §2-এর চার-আসন শর্ত; সাংবিধানিক Tetrad ও দুই সাংবিধানিক উদ্দেশ্য। এই ফাইলের §8–§11, অধ্যায় এগারো ও অধ্যায় পনেরোতে এর পরবর্তী ব্যবহার দেখায়। [CF-15.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) এবং [CF-15.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)-এর সঙ্গে পড়ুন।
 
 </details>
 
@@ -67,7 +67,7 @@
 <a id="814-rights-floor-and-domain-findings"></a>
 ##### 8.1.4 অধিকার-তল ও ক্ষেত্র-নির্ণয়
 
-- **পুরো-ব্যবস্থা মূল্যায়ন নির্ণয়:** [§3](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)-এর অধীনে বস্তুগত নির্ণয়, জড়িত থাকলে ব্যবস্থাগত পরিসর, প্রবেশযোগ্যতা, গোপনীয়তার যৌথ আহ্বান, প্রস্থান, সমাবেশ, সময়-সামঞ্জস্য, শাসন, প্রণোদনা ও চ্যালেঞ্জ-যোগ্যতা নির্ণয় সহ — এবং যেখানে [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors)-এর অধীনে ব্যবস্থাগত ঝুঁকি পরিসরে, [ঝুঁকি মূল্যায়ন](../../core_05.040_band_continuity.md#risk-evaluation) নির্ণয় [ঝুঁকি প্রকাশ](../../definitions/transparency_and_audit.md#risk-disclosure) ভঙ্গির সঙ্গে (শ্রোতা বা রাউটিং, সময়, আটকে রাখা ও স্থলাভিষিক্ত, এবং অমীমাংসিত ত্রুটি বা শর্ত), এই নথিতে বলা, আলাদা নামকৃত ঝুঁকি-প্রকাশ নথি হিসেবে নয়;
+- **পুরো-ব্যবস্থা মূল্যায়ন নির্ণয়:** [§3](../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)-এর অধীনে বস্তুগত নির্ণয়, জড়িত থাকলে ব্যবস্থাগত পরিসর, প্রবেশযোগ্যতা, গোপনীয়তার যৌথ আহ্বান, প্রস্থান, সমাবেশ, সময়-সামঞ্জস্য, শাসন, প্রণোদনা ও চ্যালেঞ্জ-যোগ্যতা নির্ণয় সহ — এবং যেখানে [§3.1](../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors)-এর অধীনে ব্যবস্থাগত ঝুঁকি পরিসরে, [ঝুঁকি মূল্যায়ন](../../core_05.040_band_continuity.md#risk-evaluation) নির্ণয় [ঝুঁকি প্রকাশ](../../z_subcore_definitions/transparency_and_audit.md#risk-disclosure) ভঙ্গির সঙ্গে (শ্রোতা বা রাউটিং, সময়, আটকে রাখা ও স্থলাভিষিক্ত, এবং অমীমাংসিত ত্রুটি বা শর্ত), এই নথিতে বলা, আলাদা নামকৃত ঝুঁকি-প্রকাশ নথি হিসেবে নয়;
 - **ব্যবস্থা শ্রেণিবিন্যাস নথি:** [ব্যবস্থা শ্রেণিবিন্যাস নথি](../../core_05.040_band_continuity.md#system-classification-record) — বা CS-3-এর অধীনে তার প্রয়োজনীয় বিষয়বস্তু — [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation) যা চায় তা অনুসারে, সহ:
   - ব্যবস্থা শ্রেণি বরাদ্দ;
   - নির্ভরতা প্রকার;
@@ -76,8 +76,8 @@
 - **ব্যবস্থা তথ্য-প্রকার নথি:** [ব্যবস্থা তথ্য-প্রকার নথি](../../core_05.040_band_continuity.md#system-data-types-record) — বা CS-2-এর অধীনে তার প্রয়োজনীয় বিষয়বস্তু — [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) যা চায় তা অনুসারে, সহ:
   - বস্তুগতভাবে পরিসরে তথ্য প্রকার এবং যে হ্যান্ডলিং, পৃথকীকরণ, জীবনচক্র ও অবকাঠামো-নিশ্চয়তা অনুমানের উপর নির্ভর করা হয়;
   - সবচেয়ে সাম্প্রতিক পর্যায়ক্রমিক তথ্য-প্রকার পুনর্মূল্যায়ন (তারিখ বা চক্র শনাক্তকারী, শ্রেণি ও প্রভাব অনুসারে স্কেল করা ছন্দ, এবং কোনো বস্তুগত পুনঃপ্রকার) **[CS-2 §5.2](../../corpus_systems/cs_06.305_information_types_and_handling.md#52-reclassification-and-lifecycle-governance)** ও **[CS-2 §8](../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-8-system-data-types-record-governance)**-এর অধীনে;
-  - [আরোপযোগ্য কাজ](../../definitions/accountability_and_redress.md#attributable-action) ও [আরোপ সততা](../../definitions/accountability_and_redress.md#attribution-integrity) সমর্থন করতে যথেষ্ট আরোপ ক্ষমতা; এবং
-  - যেখানে **Type O** ভিত্তিরেখা প্রযোজ্য, [সর্বজনীন তত্ত্বাবধান ভিত্তিরেখা প্রকাশ](../../definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) কীভাবে প্রত্যয়িত পরিসর ঢাকে (যে সনদ ক্ষেত্রের উপর নির্ভর, সীমানা নির্ণয়, এবং কোনো আচ্ছাদন ফাঁক বা শর্ত);
+  - [আরোপযোগ্য কাজ](../../z_subcore_definitions/accountability_and_redress.md#attributable-action) ও [আরোপ সততা](../../z_subcore_definitions/accountability_and_redress.md#attribution-integrity) সমর্থন করতে যথেষ্ট আরোপ ক্ষমতা; এবং
+  - যেখানে **Type O** ভিত্তিরেখা প্রযোজ্য, [সর্বজনীন তত্ত্বাবধান ভিত্তিরেখা প্রকাশ](../../z_subcore_definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) কীভাবে প্রত্যয়িত পরিসর ঢাকে (যে সনদ ক্ষেত্রের উপর নির্ভর, সীমানা নির্ণয়, এবং কোনো আচ্ছাদন ফাঁক বা শর্ত);
 - **পরিবেশগত পদচিহ্ন মূল্যায়ন:** আরোপযোগ্য পরিবেশগত ভার, জীবনচক্র ও নির্ভরতা আরোপ অনুমান, প্রকাশ ভঙ্গি, এবং [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation) যা চায় সেই পদচিহ্ন উপাদান নির্ণয়;
 - **আন্তঃব্যবস্থা সম্পদ দায়িত্বশীল ব্যবস্থাপনা মূল্যায়ন:** নির্ভরশীল-ব্যবস্থা-মানচিত্র ও সম্পদ-প্রবাহ নির্ণয়, [আনুপাতিক আন্তঃব্যবস্থা অবদান](../../core_05.040_band_continuity.md#proportionate-cross-system-support) পর্যাপ্ততা নির্ণয়, এবং **অনুচ্ছেদ IV** (*সম্পদ বরাদ্দ, নির্ভরতা ও বাস্তুতন্ত্র অর্থায়ন*) তাৎপর্য ট্রিগার প্রযোজ্য হলে [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation) যা চায় সেই আন্তঃব্যবস্থা ন্যায্যতা উপাদান নির্ণয়;
 <a id="815-technical-evidence-and-review-findings"></a>
@@ -203,18 +203,18 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সন্ধান</span></strong></summary>
 
-- ঊর্ধ্ব: [§11](#8-বযবসথ-পরতযযন-নথ) (*নথি বিষয়বস্তু*); [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation), [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation), [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation), [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation), [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation), [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation), [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation), এবং [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*শ্রেণি, তথ্য, পদচিহ্ন, আন্তঃব্যবস্থা সহায়তা, বৈষম্যহীনতা, প্রবেশযোগ্যতা, শিক্ষামূলক-ক্ষমতা ও বিশ্বাসযোগ্যতা মূল্যায়ন উপকরণ*); তত্ত্বাবধান পরিমাপ পরিবার (*সাংবিধানিক পরিমাপ হিসেবে সত্য ও জ্ঞানতাত্ত্বিক সততা*); সময়ানুবর্তিতা পরিমাপ পরিবার (*সময়মতো সমাধান ও দেরি-নিরোধ শৃঙ্খলা*); অধ্যায় দুই থেকে চার (*ভার, খুঁজে-পাওয়া, যাচাই ও প্রমাণ সংরক্ষণ*); [সাংবিধানিক চতুষ্ক](../../core_00.000_preamble.md#constitutional-tetrad) — **তত্ত্বাবধান**, **জবাবদিহি**, **অংশগ্রহণ**, এবং **সময়ানুবর্তিতা**; [**Def.O1** *স্বচ্ছতা, নিরীক্ষাযোগ্যতা ও যাচাই*](../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification); [চ্যালেঞ্জ-যোগ্যতা](../../definitions/accountability_and_redress.md#contestability)।
+- ঊর্ধ্ব: [§11](#8-বযবসথ-পরতযযন-নথ) (*নথি বিষয়বস্তু*); [§2](../../core_09.000_system_alignment_certification_evaluation.md#2-system-class-evaluation), [§4](../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation), [§5](../../core_09.000_system_alignment_certification_evaluation.md#51-ecological-footprint-evaluation), [§6](../../core_09.000_system_alignment_certification_evaluation.md#53-proportionate-cross-system-support-evaluation), [§7](../../core_09.000_system_alignment_certification_evaluation.md#54-nondiscrimination-evaluation), [§8](../../core_09.000_system_alignment_certification_evaluation.md#55-accessibility-evaluation), [§9](../../core_09.000_system_alignment_certification_evaluation.md#52-educational-capability-and-learning-system-integrity-evaluation), এবং [§10](../../core_09.000_system_alignment_certification_evaluation.md#56-trustworthiness-and-system-reliance-integrity-evaluation) (*শ্রেণি, তথ্য, পদচিহ্ন, আন্তঃব্যবস্থা সহায়তা, বৈষম্যহীনতা, প্রবেশযোগ্যতা, শিক্ষামূলক-ক্ষমতা ও বিশ্বাসযোগ্যতা মূল্যায়ন উপকরণ*); তত্ত্বাবধান পরিমাপ পরিবার (*সাংবিধানিক পরিমাপ হিসেবে সত্য ও জ্ঞানতাত্ত্বিক সততা*); সময়ানুবর্তিতা পরিমাপ পরিবার (*সময়মতো সমাধান ও দেরি-নিরোধ শৃঙ্খলা*); অধ্যায় দুই থেকে চার (*ভার, খুঁজে-পাওয়া, যাচাই ও প্রমাণ সংরক্ষণ*); [সাংবিধানিক চতুষ্ক](../../core_00.000_preamble.md#constitutional-tetrad) — **তত্ত্বাবধান**, **জবাবদিহি**, **অংশগ্রহণ**, এবং **সময়ানুবর্তিতা**; [**Def.O1** *স্বচ্ছতা, নিরীক্ষাযোগ্যতা ও যাচাই*](../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification); [চ্যালেঞ্জ-যোগ্যতা](../../z_subcore_definitions/accountability_and_redress.md#contestability)।
 - অধঃ: [§14](../../core_09.005_system_alignment_certification_record_process.md#63-contestability-chain) (*তত্ত্বাবধান ক্রম ও চ্যালেঞ্জ-যোগ্যতা শৃঙ্খল*); [§15](#11-পরসথতর-সঙগ-সমপরক) (*যাচাইকৃত-উপকরণ ফটক*); [অধ্যায় এগারো §2.3](../../core_15.000_forum.md#23-forum-case-records-standing-records-and-contests) (*মঞ্চ মামলা নথি, প্রস্থিতি-নথি চ্যালেঞ্জ*); [অধ্যায় এগারো §5](../../core_15.000_forum.md#5-escalation-and-questions-for-ruling) (*উত্তরণ ও প্রত্যয়ন বিস্তার*)।
-- সঙ্গে পড়ুন: [অনুচ্ছেদ XVI: নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification); [অনুচ্ছেদ XIII-B: চ্যালেঞ্জ, পর্যালোচনা ও প্রতিকারের অধিকার](../../core_06.010_rights_part_c.md); [প্রমাণ সংরক্ষণ](../../definitions/transparency_and_audit.md#evidence-preservation); [corpus_systems.md](../../corpus_systems.md), **CS-2 — Information types and handling** এবং **CS-3 — System classification and handling**; **CJS-3.4** (*স্তরীকৃত স্বচ্ছতা ও নিরীক্ষা-প্রবেশাধিকার শর্ত*)।
+- সঙ্গে পড়ুন: [অনুচ্ছেদ XVI: নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই](../../core_06.010_rights_part_c.md#article-xvi-audit-transparency-and-independent-verification); [অনুচ্ছেদ XIII-B: চ্যালেঞ্জ, পর্যালোচনা ও প্রতিকারের অধিকার](../../core_06.010_rights_part_c.md); [প্রমাণ সংরক্ষণ](../../z_subcore_definitions/transparency_and_audit.md#evidence-preservation); [corpus_systems.md](../../corpus_systems.md), **CS-2 — Information types and handling** এবং **CS-3 — System classification and handling**; **CJS-3.4** (*স্তরীকৃত স্বচ্ছতা ও নিরীক্ষা-প্রবেশাধিকার শর্ত*)।
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">সংজ্ঞা · মূল্যায়ন · অনুপালন</span></strong></summary>
 
-- [স্বচ্ছতা](../../definitions/transparency_and_audit.md#transparency) · [O](../../definitions/transparency_and_audit.md#transparency) · [M](../../definitions/transparency_and_audit.md#transparency-a) · [A](../../definitions/transparency_and_audit.md#transparency-a) · [C](../../definitions/transparency_and_audit.md#transparency-c)
-- [নিরীক্ষাযোগ্যতা](../../definitions/transparency_and_audit.md#auditability) · [O](../../definitions/transparency_and_audit.md#auditability) · [M](../../definitions/transparency_and_audit.md#auditability-a) · [A](../../definitions/transparency_and_audit.md#auditability-a) · [C](../../definitions/transparency_and_audit.md#auditability-c)
-- [চ্যালেঞ্জ-যোগ্যতা](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [স্বচ্ছতা](../../z_subcore_definitions/transparency_and_audit.md#transparency) · [O](../../z_subcore_definitions/transparency_and_audit.md#transparency) · [M](../../z_subcore_definitions/transparency_and_audit.md#transparency-a) · [A](../../z_subcore_definitions/transparency_and_audit.md#transparency-a) · [C](../../z_subcore_definitions/transparency_and_audit.md#transparency-c)
+- [নিরীক্ষাযোগ্যতা](../../z_subcore_definitions/transparency_and_audit.md#auditability) · [O](../../z_subcore_definitions/transparency_and_audit.md#auditability) · [M](../../z_subcore_definitions/transparency_and_audit.md#auditability-a) · [A](../../z_subcore_definitions/transparency_and_audit.md#auditability-a) · [C](../../z_subcore_definitions/transparency_and_audit.md#auditability-c)
+- [চ্যালেঞ্জ-যোগ্যতা](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 
 </details>
 
@@ -222,7 +222,7 @@
 
 *সহজ ভাষায়: প্রত্যয়ন নথি তখনই কাজ করে যখন সংজ্ঞ প্রাণী তা পড়তে, যাচাই করতে, এবং ভুল হলে ধাক্কা দিতে পারে। এই ধারা সেই তিন প্রয়োজনীয়তা — স্বচ্ছতা, নিরীক্ষাযোগ্যতা ও চ্যালেঞ্জ-যোগ্যতা — সরাসরি নথির উপর রাখে, বিমূর্ত আদর্শ হিসেবে নয়। **তত্ত্বাবধান** চতুষ্ক পার অধীনে তত্ত্বাবধান নিরীক্ষা চায়; ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন এক বিশেষ বড় নিরীক্ষা প্রক্রিয়া যা এখানে সেই তল পূরণ করতে হয় — এটি **অনুচ্ছেদ XVI** বা সহোদর নিরীক্ষা মোডের মালিক বা স্থলাভিষিক্ত নয়।*
 
-এই ধারা ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন নথিতে [স্বচ্ছতা](../../definitions/transparency_and_audit.md#transparency), [নিরীক্ষাযোগ্যতা](../../definitions/transparency_and_audit.md#auditability), এবং [চ্যালেঞ্জ-যোগ্যতা](../../definitions/accountability_and_redress.md#contestability) প্রয়োগ করে। প্রামাণিক পদ-ঘর ও মালিক সীমানা আছে [প্রস্তাবনা — সাংবিধানিক মালিক পঞ্জি](../../core_00.000_preamble.md#4-principles-definitions-and-rights) এবং [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](../../definitions/corpus_and_authority.md#owner-non-relocation)-এর অধীনে। [সাংবিধানিক চতুষ্ক](../../core_00.000_preamble.md#constitutional-tetrad)-এর অধীনে:
+এই ধারা ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন নথিতে [স্বচ্ছতা](../../z_subcore_definitions/transparency_and_audit.md#transparency), [নিরীক্ষাযোগ্যতা](../../z_subcore_definitions/transparency_and_audit.md#auditability), এবং [চ্যালেঞ্জ-যোগ্যতা](../../z_subcore_definitions/accountability_and_redress.md#contestability) প্রয়োগ করে। প্রামাণিক পদ-ঘর ও মালিক সীমানা আছে [প্রস্তাবনা — সাংবিধানিক মালিক পঞ্জি](../../core_00.000_preamble.md#4-principles-definitions-and-rights) এবং [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation)-এর অধীনে। [সাংবিধানিক চতুষ্ক](../../core_00.000_preamble.md#constitutional-tetrad)-এর অধীনে:
 
 - **স্বচ্ছতা** ও **নিরীক্ষাযোগ্যতা** **তত্ত্বাবধান** বাস্তবায়ন করে;
 - **চ্যালেঞ্জ-যোগ্যতা** **জবাবদিহি** বাস্তবায়ন করে এবং চ্যালেঞ্জ পথে **অংশগ্রহণ** ধরে রাখে;
@@ -238,13 +238,13 @@
   - শর্ত;
   - ফল; এবং
   - নির্ভরতার সীমা;
-- নিরাপত্তা- ও সুরক্ষা-যুক্ত সীমা শুধু তখন অনুমোদিত যেখানে [জ্ঞানতাত্ত্বিক সততা](../../definitions/truth_and_publication.md#epistemic-integrity) ও অধ্যায় এক প্রকাশ বন্ধনের সঙ্গে সামঞ্জস্যপূর্ণ;
+- নিরাপত্তা- ও সুরক্ষা-যুক্ত সীমা শুধু তখন অনুমোদিত যেখানে [জ্ঞানতাত্ত্বিক সততা](../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity) ও অধ্যায় এক প্রকাশ বন্ধনের সঙ্গে সামঞ্জস্যপূর্ণ;
 - আয়তন, বিন্যাস, বা কারিগরি অস্বচ্ছতা সিদ্ধান্ত-প্রাসঙ্গিক স্পষ্টতার স্থলাভিষিক্ত হতে পারে না;
-- অনলাইন-প্রকাশ ভিত্তিরেখা, [সর্বজনীন তত্ত্বাবধান ভিত্তিরেখা প্রকাশ](../../definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)-এর জন্য পেওয়াল নিষেধ, এবং সর্বোচ্চ-সম্ভব সর্বজনীন-স্থলাভিষিক্ত শৃঙ্খলা শাসিত হয় [স্বচ্ছতা](../../definitions/transparency_and_audit.md#transparency) ও [সর্বজনীন তত্ত্বাবধান ভিত্তিরেখা প্রকাশ](../../definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) দিয়ে, এবং **[corpus_systems.md](../../corpus_systems.md), CS-2 — Information types and handling**-এর অধীনে **Type O** তথ্য হিসেবে বাস্তবায়িত, **CJS-3.4** (*স্তরীকৃত স্বচ্ছতা ও নিরীক্ষা-প্রবেশাধিকার শর্ত*)-এর সঙ্গে পড়া।
+- অনলাইন-প্রকাশ ভিত্তিরেখা, [সর্বজনীন তত্ত্বাবধান ভিত্তিরেখা প্রকাশ](../../z_subcore_definitions/transparency_and_audit.md#public-oversight-baseline-disclosure)-এর জন্য পেওয়াল নিষেধ, এবং সর্বোচ্চ-সম্ভব সর্বজনীন-স্থলাভিষিক্ত শৃঙ্খলা শাসিত হয় [স্বচ্ছতা](../../z_subcore_definitions/transparency_and_audit.md#transparency) ও [সর্বজনীন তত্ত্বাবধান ভিত্তিরেখা প্রকাশ](../../z_subcore_definitions/transparency_and_audit.md#public-oversight-baseline-disclosure) দিয়ে, এবং **[corpus_systems.md](../../corpus_systems.md), CS-2 — Information types and handling**-এর অধীনে **Type O** তথ্য হিসেবে বাস্তবায়িত, **CJS-3.4** (*স্তরীকৃত স্বচ্ছতা ও নিরীক্ষা-প্রবেশাধিকার শর্ত*)-এর সঙ্গে পড়া।
 
 **নিরীক্ষাযোগ্যতা** — সংজ্ঞ প্রাণীকে নথি পুনর্গঠন ও পরীক্ষা করতে পেতে হয়:
 
-- প্রত্যয়ন নথিকে অধ্যায় দুই থেকে চার ও [প্রমাণ সংরক্ষণ](../../definitions/transparency_and_audit.md#evidence-preservation)-এর অধীনে আরোপযোগ্য, পুনর্গঠনযোগ্য, এবং স্বাধীনভাবে পর্যালোচনাযোগ্য হতে হয়;
+- প্রত্যয়ন নথিকে অধ্যায় দুই থেকে চার ও [প্রমাণ সংরক্ষণ](../../z_subcore_definitions/transparency_and_audit.md#evidence-preservation)-এর অধীনে আরোপযোগ্য, পুনর্গঠনযোগ্য, এবং স্বাধীনভাবে পর্যালোচনাযোগ্য হতে হয়;
 - একে চিহ্নিত করতে হয়:
   - কে প্রতি বস্তুগত উপাদান ইস্যু, গ্রহণ, রেফার, প্রত্যয়ন, [স্থগিত](../../core_05.035_band_accountability.md#stay), বা পর্যালোচনা করেছে;
   - কোন প্রমাণ বস্তুগতভাবে নির্ভর করা হয়েছে;
@@ -368,12 +368,12 @@
 
 প্রত্যয়ন দুটি মর্যাদার একটিতে থাকে। প্রতিটির প্রত্যয়ন-ব্যবধান আলাদা, যা [§8.1 নথির ন্যূনতম বিষয়বস্তু](#81-নথর-নযনতম-বষযবসত) অনুযায়ী System Certification Record-এ লেখা থাকবে:
 
-- **[অস্থায়ী প্রত্যয়ন](../../definitions/system_certification.md#provisional-certification)** হলো:
+- **[অস্থায়ী প্রত্যয়ন](../../z_subcore_definitions/system_certification.md#provisional-certification)** হলো:
   - কোনো ব্যবস্থার প্রথম প্রত্যয়নের মর্যাদা, নতুনভাবে চালু করা ব্যবস্থাসহ; এবং
   - পুনঃপ্রত্যয়নে ব্যর্থ হওয়ার পর, অথবা পুনরায় খোলা পর্যালোচনা বা নতুন পর্যালোচনায় অসামঞ্জস্য পাওয়ার পর প্রত্যয়িত ব্যবস্থার মর্যাদা।
 
   অস্থায়ী প্রত্যয়ন একই ব্যবস্থা-শ্রেণির পূর্ণ প্রত্যয়ন-ব্যবধানের চেয়ে ছোট ব্যবধানে চলে। নির্ভরতার সীমা System Certification Record-এ লেখা থাকবে।
-- **[পূর্ণ প্রত্যয়ন](../../definitions/system_certification.md#full-certification)** কেবল অস্থায়ী প্রত্যয়নধারী ব্যবস্থার পুনঃপ্রত্যয়নের সময় অর্জিত হতে পারে এবং কেবল নিচের তিনটি শর্ত পূরণ হলে:
+- **[পূর্ণ প্রত্যয়ন](../../z_subcore_definitions/system_certification.md#full-certification)** কেবল অস্থায়ী প্রত্যয়নধারী ব্যবস্থার পুনঃপ্রত্যয়নের সময় অর্জিত হতে পারে এবং কেবল নিচের তিনটি শর্ত পূরণ হলে:
   1. ব্যবস্থাটি প্রয়োজনীয় সংখ্যক ধারাবাহিক পরিষ্কার অস্থায়ী পুনঃপ্রত্যয়ন সম্পন্ন করেছে—কমপক্ষে একটি; উচ্চতর ব্যবস্থা-শ্রেণির জন্য গৃহীত নথিতে নির্ধারিত অতিরিক্ত সংখ্যাও লাগতে পারে;
   2. বর্তমানে কোনো অসামঞ্জস্য নেই: System Certification Record-এ খোলা অসামঞ্জস্য, অমীমাংসিত ত্রুটি, সময়োত্তীর্ণ পরীক্ষা বা ব্যর্থ রিগ্রেশন পরীক্ষা নেই; এবং
   3. আসন্ন অসামঞ্জস্যের কোনো পর্যবেক্ষণ-সূচক নেই: System Certification Record-এ লেখা পর্যবেক্ষণ-ট্রিগার ও প্রবণতা-মান কোনো সীমা অতিক্রম দেখায় না এবং সীমার দিকে কোনো প্রবণতাও দেখায় না।
@@ -427,7 +427,7 @@
 অসামঞ্জস্য নকশাজনিত হলে:
 
 - নতুন নকশা কার্যকর ও যাচাইকৃত না হওয়া পর্যন্ত পরিষ্কার পুনঃপ্রত্যয়নের গণনা শূন্য থাকবে;
-- কারণ নির্ধারণকারী ফোরাম, অথবা [Part B §6.2 তত্ত্বাবধানের ক্রম](../../core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence) অনুযায়ী পরের দায়িত্বপ্রাপ্ত ফোরাম, [সংশ্লিষ্ট গ্রহণ-লক্ষ্যসময়ের](../../definitions/timing_and_urgency.md#tier-window) মধ্যে নতুন নকশা যাচাই করবে; প্রথম অস্থায়ী পুনঃপ্রত্যয়নের সময়ও তা করা যেতে পারে;
+- কারণ নির্ধারণকারী ফোরাম, অথবা [Part B §6.2 তত্ত্বাবধানের ক্রম](../../core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence) অনুযায়ী পরের দায়িত্বপ্রাপ্ত ফোরাম, [সংশ্লিষ্ট গ্রহণ-লক্ষ্যসময়ের](../../z_subcore_definitions/timing_and_urgency.md#tier-window) মধ্যে নতুন নকশা যাচাই করবে; প্রথম অস্থায়ী পুনঃপ্রত্যয়নের সময়ও তা করা যেতে পারে;
 - নকশা যাচাইয়ের আগে সম্পন্ন **উপাদান মূল্যায়ন** (প্রত্যয়ন-ধাপে একটি উপাদানের অংশ, [Part B §6.1 ফোরাম তত্ত্বাবধান ও উপাদান-ভূমিকা](../../core_09.005_system_alignment_certification_record_process.md#61-forum-supervision-and-component-roles)-এ সংজ্ঞায়িত) যত পরিষ্কারই হোক, পরিষ্কার গণনায় ধরা হবে না; এবং
 - ব্যবস্থা কীভাবে চালানো হয় তা বদলালে এই শর্ত পূরণ হয় না।
 
@@ -482,7 +482,7 @@
 
 এই ধারা [§9 পুনঃপ্রত্যয়ন ও পুনরায় খোলা](#9-পনপরতযযন-ও-পনরয-খল)-এর সঙ্গে ষষ্ঠ পর্যায় (পরিচালনা)-এর উপপর্যায় VIa। এটি ব্যাখ্যা করে কীভাবে প্রভাবিত পক্ষ সিস্টেম প্রত্যয়ন নথিকে চ্যালেঞ্জ করবে। §10.1 অনুযায়ী ফলাফল প্রকাশের সময় প্রকাশিত নথি-চ্যালেঞ্জ পথ খোলে।
 
-সংবিধানিক Tetrad-এর অধীনে, [চ্যালেঞ্জযোগ্যতা](../../definitions/accountability_and_redress.md#contestability) **জবাবদিহি** বাস্তবায়ন করে এবং চ্যালেঞ্জ-পথে **অংশগ্রহণ** খোলা রাখে। [অনুচ্ছেদ XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)-এর চ্যালেঞ্জ-সময়সীমা **সময়ানুবর্তিতা** বাস্তবায়ন করে।
+সংবিধানিক Tetrad-এর অধীনে, [চ্যালেঞ্জযোগ্যতা](../../z_subcore_definitions/accountability_and_redress.md#contestability) **জবাবদিহি** বাস্তবায়ন করে এবং চ্যালেঞ্জ-পথে **অংশগ্রহণ** খোলা রাখে। [অনুচ্ছেদ XXVI-C](../../core_06.020_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor)-এর চ্যালেঞ্জ-সময়সীমা **সময়ানুবর্তিতা** বাস্তবায়ন করে।
 
 প্রভাবিত পক্ষের সিস্টেম প্রত্যয়ন নথিকে চ্যালেঞ্জ করার কার্যকর উপায় থাকতে হবে:
 
@@ -620,7 +620,7 @@
 **সীমানা** — প্রত্যয়ন প্রস্থিতি নয়:
 
 - প্রত্যয়ন নথি প্রস্থিতি প্রভাব **প্রয়োগ করে না**;
-- এই অধ্যায় শুধু **ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন ও সংশ্লিষ্ট নথি**-র মালিক — দেখুন [প্রস্তাবনা — সাংবিধানিক মালিক পঞ্জি](../../core_00.000_preamble.md#4-principles-definitions-and-rights), [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)-এর সঙ্গে পড়া;
+- এই অধ্যায় শুধু **ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন ও সংশ্লিষ্ট নথি**-র মালিক — দেখুন [প্রস্তাবনা — সাংবিধানিক মালিক পঞ্জি](../../core_00.000_preamble.md#4-principles-definitions-and-rights), [কর্তৃত্ব স্তূপ ও অভ্যন্তরীণ ক্রম](../../z_subcore_definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)-এর সঙ্গে পড়া;
 - [অধ্যায় আট](../../core_11.000_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened) প্রস্থিতি নথি ও অক্ষ-শুদ্ধ পরিমাপের মালিক;
 - [অধ্যায় নয়](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) প্রস্থিতি সমন্বয় ও প্রভাবের মালিক;
 - এই অধ্যায় শুধু উপরের ফটকের মধ্য দিয়ে যাচাইকৃত উপকরণ যোগাতে পারে;

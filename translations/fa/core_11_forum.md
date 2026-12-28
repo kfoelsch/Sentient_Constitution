@@ -91,7 +91,7 @@
 **خانواده‌های مجمع** نهادهای اولیه‌ای هستند که این ابزار از راه آن‌ها آن پیست‌ها را **نظارت می‌کند**. از ادارهٔ اجرایی روزمرهٔ قواعد وضع‌شده متمایزند.
 
 <a id="dispute-sequencing"></a>
-**توالی اختلاف.** درون نظام، نهاد، یا حوزهٔ تصمیم محدود ازپیش‌مجاز، اختلاف عادی نخست از مسیر اعتراض و فرایند عادلانهٔ منتشرشدهٔ [مشارکت سیستمی طرف‌های اثرپذیر](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) استفاده می‌کند. اگر آن مسیر نتیجه‌ای هنوز محل نزاع بدهد، غایب باشد، تسخیر شده باشد، یا نتواند قانوناً امداد لازم را بدهد، این فصل موضوع را با منافع اولیه زیر **بخش 2** مسیر می‌دهد. **یکپارچگی**، **حوزه‌های فنی مجمع**، **محیط**، و **قانون اساسی** خانواده‌های هدایت پیش‌فرض‌اند وقتی آن منافع اولیه است — نه استثناهایی که توالی را می‌پرند. فرایند درونی ناتمام، برچسب‌های استیفا، یا ادعای ناتمام بودن بازبینی درونی نباید آن هدایت‌ها را متوقف کند، ماهیت‌شان را جابه‌جا کند، یا ساعت‌های **اصل XXV-C** (*حل به‌هنگام و کف ضدتأخیر*) را بخورد. دسترسی مستقیم وقتی تأخیر حقوق، شاهد، استقلال، یا ترمیم عملی را از نظر مادی به خطر اندازد در دسترس می‌ماند.
+**توالی اختلاف.** درون نظام، نهاد، یا حوزهٔ تصمیم محدود ازپیش‌مجاز، اختلاف عادی نخست از مسیر اعتراض و فرایند عادلانهٔ منتشرشدهٔ [مشارکت سیستمی طرف‌های اثرپذیر](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) استفاده می‌کند. اگر آن مسیر نتیجه‌ای هنوز محل نزاع بدهد، غایب باشد، تسخیر شده باشد، یا نتواند قانوناً امداد لازم را بدهد، این فصل موضوع را با منافع اولیه زیر **بخش 2** مسیر می‌دهد. **یکپارچگی**، **حوزه‌های فنی مجمع**، **محیط**، و **قانون اساسی** خانواده‌های هدایت پیش‌فرض‌اند وقتی آن منافع اولیه است — نه استثناهایی که توالی را می‌پرند. فرایند درونی ناتمام، برچسب‌های استیفا، یا ادعای ناتمام بودن بازبینی درونی نباید آن هدایت‌ها را متوقف کند، ماهیت‌شان را جابه‌جا کند، یا ساعت‌های **اصل XXV-C** (*حل به‌هنگام و کف ضدتأخیر*) را بخورد. دسترسی مستقیم وقتی تأخیر حقوق، شاهد، استقلال، یا ترمیم عملی را از نظر مادی به خطر اندازد در دسترس می‌ماند.
 
 ```mermaid
 flowchart TD
@@ -485,7 +485,7 @@ flowchart TD
 - **ماهیت** **بوم‌شناختی** هم‌تراز.
 - این شامل شکست بوم‌شناختی **الگو** یا **سیستمی** است جایی که اندازه‌گیری **فصل هشتم**، اجرای کف حقوق **فصل ششم**، یا **فصل پنجم** (*یکپارچگی بوم‌شناختی*، *پیش‌شرط‌های محیطی*) به آن تعیین وابسته است.
 
-**ثبت نمایندگی.** پرونده‌ای که منافع اولیه‌اش [ردپای نظام‌های طبیعی](../../definitions/sentience_and_personhood.md#natural-systems-standing) یا یکپارچگی بوم‌شناختی است می‌تواند توسط نمایندهٔ منتشرشده — اجتماع اثرپذیر، نگهدارندهٔ پیوستگی بومی، یا قیم نام‌گذاری‌شده — به نفع خود نظام پشتیبان حیات گشوده شود. این نظام را حس‌مند نمی‌کند. انتصاب، کناره‌گیری، و انتشار نمایندگان در [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*عملیات مسیرگذاری، انتقال، گواهی، و رفتار نمایندگی*)) زندگی می‌کند و باید این کف را **پیاده کند، نه تنگ**.
+**ثبت نمایندگی.** پرونده‌ای که منافع اولیه‌اش [ردپای نظام‌های طبیعی](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) یا یکپارچگی بوم‌شناختی است می‌تواند توسط نمایندهٔ منتشرشده — اجتماع اثرپذیر، نگهدارندهٔ پیوستگی بومی، یا قیم نام‌گذاری‌شده — به نفع خود نظام پشتیبان حیات گشوده شود. این نظام را حس‌مند نمی‌کند. انتصاب، کناره‌گیری، و انتشار نمایندگان در [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*عملیات مسیرگذاری، انتقال، گواهی، و رفتار نمایندگی*)) زندگی می‌کند و باید این کف را **پیاده کند، نه تنگ**.
 
 **امور توضیحی.** این خانواده اعتراض‌ها بر این‌ها را در بر دارد:
 - خط‌پایه‌ها و نقض‌های یکپارچگی بوم‌شناختی یا پیش‌شرط محیطی؛
@@ -791,7 +791,7 @@ flowchart TD
 - بالادست: [اصل XXV-C](core_06_rights_part_d.md) (*کف به‌هنگام، کارآمد، و عادلانه*)؛ [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)؛ [اصل XIII-B](core_06_rights_part_c.md) (*دسترسی اعتراض و جبران*)؛ [اصل XXIV-D](core_06_rights_part_d.md) (*انضباط ادامه*)؛ [§5](#5-escalation-and-certification) (*ساعت‌های ارتقا و گواهی با آن تعامل می‌کنند*).
 - پایین‌دست: [§7](#7-forum-support-before-during-and-after-review) (*پشتیبانی بازرسی، کارشناسی تحلیلی، و پیگیری*)؛ [§5](#interim-protection) (*حفاظت موقت*)؛ [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*پنجره‌های هدف و کف‌های زمان‌بندی*))؛ [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*مسیرهای دسترس‌پذیر*))؛ [نمونه‌های کاربرد فصل‌های هشتم تا یازدهم](../../core_10.005_application_vignettes.md)؛ [اصل XXIV-D](core_06_rights_part_d.md) (*همان حدهای بیرونی به‌عنوان پنجره‌های پیش‌فرض ترمیم‌اعتراض*).
 - پای چهارگانه: **به‌هنگامی** (اجرای میان‌برشی)؛ **مشارکت** و **نظارت** (پذیرش دسترس‌پذیر و نقاط عطف منتشرشده). هدف(های) اصلی: **شکوفایی** و **پیوستگی**.
-- خوانده شود با: خانوادهٔ اندازه‌گیری به‌هنگامی (*حل به‌هنگام و انضباط ضدتأخیر و مسیر حل*)؛ [تعیین اهمیت مادی](definitions/materiality_and_scrutiny.md#materiality-determination)؛ [حل به‌هنگام](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)؛ [تسخیر مسیرهای حل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ [کارایی قانون اساسی](../../core_05.040_band_continuity.md#constitutional-efficiency).
+- خوانده شود با: خانوادهٔ اندازه‌گیری به‌هنگامی (*حل به‌هنگام و انضباط ضدتأخیر و مسیر حل*)؛ [تعیین اهمیت مادی](definitions/materiality_and_scrutiny.md#materiality-determination)؛ [حل به‌هنگام](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional)؛ [تسخیر مسیرهای حل](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)؛ [کارایی قانون اساسی](../../core_05.040_band_continuity.md#constitutional-efficiency).
 - درِ مدیریت مسئولانه (غیرعملیاتی): بیان گام بعدی الزام‌آور: [بیان عملیاتی مدیریت مسئولانه (اصل XXV-C)](core_06_rights_part_d.md). اشاره‌گرهای پشتیبانی نمی‌توانند تنگش کنند.
 
 </details>
@@ -799,9 +799,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">تعریف‌ها · ارزیابی · انطباق</span></strong></summary>
 
-- [حل به‌هنگام](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [حل به‌هنگام](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [تعیین اهمیت مادی](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [تسخیر مسیرهای حل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [تسخیر مسیرهای حل](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [کارایی قانون اساسی](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -824,7 +824,7 @@ flowchart TD
       - آسیب مانع مشارکت در بافت‌های نامتقارن وابستگی؛
       - بازبینی نهایی خانهٔ اثر **محور تخلف s = 7، 8، یا 9** فصل هشتم؛ یا
       - نام‌گذاری متناظر **فصل دهم** جایی که اعمال‌شدنی است.
-    - انتظار: **حفاظت موقت** قانونی باید بدون انتظار برای ماهیت کامل در دسترس باشد؛ پذیرش، تصدیق، و حفظ شاهد باید **درون روزها** آغاز شود، نه هفته‌ها، مگر [قوهٔ قاهره](../../definitions/accountability_and_redress.md#force-majeure-constitutional) یا قید ایمنی مستند مانع شود.
+    - انتظار: **حفاظت موقت** قانونی باید بدون انتظار برای ماهیت کامل در دسترس باشد؛ پذیرش، تصدیق، و حفظ شاهد باید **درون روزها** آغاز شود، نه هفته‌ها، مگر [قوهٔ قاهره](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) یا قید ایمنی مستند مانع شود.
   - **طبقهٔ B — اثر حقوق مادی، غیرقریب**
     - گسترهٔ آسیب: آسیب حقوق، ردپا، یا نهادی مادی که اکنون اهمیت دارد، اما هنوز آسیب جاری حاد فوریت طبقهٔ A نیست.
     - نمونه‌ها:
@@ -878,7 +878,7 @@ flowchart TD
   - رژیم‌های تأخیر طراحی‌شده برای خسته کردن مدعیان؛
   - تأخیر خودساخته، لایه‌بندی رویه‌ای، مجمع‌گردی، یا تکه‌تکه کردن سابقه به‌کاررفته برای کش دادن حل بدون توجیه نقطهٔ عطف؛
   - دانستن اتهامات به‌عنوان ورودی‌های ردپای راستی‌آزمایی‌شده برای خریدن زمان ([فصل هشتم §3.1](core_08_standing_assessment.md#verified-inputs-for-standing))؛
-  - [تسخیر مسیرهای حل](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) از راه تأخیر، کدورت، یا سوگیری حل‌کننده؛
+  - [تسخیر مسیرهای حل](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) از راه تأخیر، کدورت، یا سوگیری حل‌کننده؛
   - ادعاهای کارایی خلاف [§12.2 کارایی قانون اساسی](core_01_c_stewardship_capacity_principles.md) فصل یکم که:
     - راستی‌آزمایی واقعیت را بپرند؛
     - طرف غلط را کیفر دهند؛

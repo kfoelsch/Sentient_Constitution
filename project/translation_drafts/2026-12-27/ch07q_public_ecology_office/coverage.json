@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.170_public_ecology_office.md",
-  "source_file_sha256": "64bc764d6445509d6ec33c7d1f2f916cf5136f60d6d278b17efa62af3d930409",
+  "source_file": "z_subcore_offices/subcore_07.170_public_ecology_office.md",
+  "source_file_sha256": "2fa0bb838a3281cef124829a52bb1b5fb3c1a8a380fa68b38b6b1cfa02453142",
   "comparison_source": {
     "note": "Only unchanged heading-local text or citation/layout-only remaps from the custodian-signed revision at 3e5ca2f195e03c22465e1062fd7a955b30e2dbe1 (move 1746) are drafted. The current whole file has not been re-signed."
   },
@@ -31,7 +31,7 @@
     "6": {
       "source_title": "6. Ecological Integrity, Local Consultation, and Fair Work",
       "source_anchor": "6-ecological-integrity-local-consultation-and-fair-work",
-      "source_section_sha256": "bdd6fb713128ff141d8d3c0248ad06fbd69c10c3ca3d66ea5586a98d0c78cc77",
+      "source_section_sha256": "0e429d39f0e7118dbaf054ba2184180195f916a387fefe06e5e0184c982d5bea",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "2": {
       "source_title": "2. Why the Public Ecology Office Exists",
       "source_anchor": "2-why-the-public-ecology-office-exists",
-      "source_section_sha256": "0f688a09797cd3fd415561f7257ba60180f00102cf614f56804b68bac87b3070",
+      "source_section_sha256": "6c7ed0067f2c1edb1d494df0968b1e59233ea3937256a33f3ab14c5302c1fec3",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -237,7 +237,7 @@
     "4": {
       "source_title": "4. Ecological Monitoring and Restoration Shelf",
       "source_anchor": "4-ecological-monitoring-and-restoration-shelf",
-      "source_section_sha256": "f4ee3f8e54730c2d52ae62ef6022a8e5d23d09d818c89077acd770499f804498",
+      "source_section_sha256": "0cebdde2a055626cb6b33c4af598c8d5b24b15a7d1e036ecbedd724ecac86f0c",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -340,7 +340,7 @@
     "5.1": {
       "source_title": "5.1 Steady Ecological Baseline Floor",
       "source_anchor": "51-steady-ecological-baseline-floor",
-      "source_section_sha256": "757376abefbc7882b89932cfd4f532e7aa180b9ba93fa4e996b7376ba453ee3a",
+      "source_section_sha256": "f39a67320f742d58b4d324903ccbfe8b6823c948108499d96e44809fd4fab3c1",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {
@@ -443,7 +443,7 @@
     "5": {
       "source_title": "5. Countercyclical Restoration Engine and Reserve",
       "source_anchor": "5-countercyclical-restoration-engine-and-reserve",
-      "source_section_sha256": "5dd9b996afbcd69e910808e921a3aacaa14b34db3d4b4df6abc2f31470785579",
+      "source_section_sha256": "56009e4092a0db0255c22f8e1a775cd5cb6d58e47a408c7105c78c8de92b397c",
       "status": "drafted_unreviewed",
       "locales": {
         "es": {

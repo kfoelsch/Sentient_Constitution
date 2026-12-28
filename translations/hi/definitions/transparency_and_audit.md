@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - संवैधानिक ढाँचा: **निगरानी** टाँग; **समुन्नति** उद्देश्य (प्राथमिक); [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण) के माध्यम से [भौतिक दाँव](../core_00_preamble.md#material-stake) के साथ स्केल करता है।
 - अध्याय एक आधार: अध्याय एक §8.2, §4, §12.1, §12.2 (देखें [अध्याय पाँच दिक्सूचक](../core_05__definitions_home.md#अधयय-पच-दकसचक-और-परभष-मनचतर) मानचित्र)।
-- साथ पढ़ें: जहाँ तात्विक रूप से निहित हो वहाँ [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक निष्पक्षता](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [सुरक्षित रिपोर्टिंग (मुखबिर सुरक्षा)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [जोखिम](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और अध्याय दो से चार यांत्रिकी लागू करें।
+- साथ पढ़ें: जहाँ तात्विक रूप से निहित हो वहाँ [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक निष्पक्षता](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [सुरक्षित रिपोर्टिंग (मुखबिर सुरक्षा)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [जोखिम](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और अध्याय दो से चार यांत्रिकी लागू करें।
 
 </details>
 
@@ -72,7 +72,7 @@
 <summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
 
 - समूह घटक: [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)।
-- साथ पढ़ें: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) — **निगरानी** टाँग; [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), [पारदर्शिता](transparency_and_audit.md#परदरशत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [साक्ष्य संरक्षण](transparency_and_audit.md#सकषय-सरकषण), और [आकलन पूर्णता बंधन](transparency_and_audit.md#आकलन-परणत-बधन)।
+- साथ पढ़ें: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) — **निगरानी** टाँग; [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), [पारदर्शिता](transparency_and_audit.md#परदरशत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [साक्ष्य संरक्षण](transparency_and_audit.md#सकषय-सरकषण), और [आकलन पूर्णता बंधन](transparency_and_audit.md#आकलन-परणत-बधन)।
 - साथ पढ़ें: **अनुच्छेद XVI** (*लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन*); [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*निगरानी के अधीन एक विशेष रूप से बड़ी लेखापरीक्षा प्रक्रिया — एकमात्र लेखापरीक्षा घर नहीं*); [core_02_definition_structure.md](../core_02_definition_structure.md) अध्याय दो से चार में स्वामी-परत यांत्रिकी।
 - स्टीवर्ड डोर (नॉन-ऑपरेटिव): अगला चरण कार्ड: [ऑडिट](../../../implementation/STEWARD_ENTRY_DOORS.md#audit)। यह परिभाषा ऑडिट स्टैक की संपत्ति परत है; तीन-परत चित्र: [अनुच्छेद XVI](../core_06_rights_part_c.md#audit-three-layers) (*ऑडिट, पारदर्शिता और स्वतंत्र सत्यापन*)।
 
@@ -96,7 +96,7 @@
 - **कैसे मापें और आकलन करें**
   - **प्राथमिक माप:** [निगरानी मापन परिवार](apex_oversight_leg.md#oversight-measurement-family) — *क्या संज्ञ प्राणी देख, सत्यापित और भरोसा कर सकते हैं कि प्रणालियाँ क्या दर्शाती हैं?* इसे यहाँ पूछने के लिए इस्तेमाल करें कि बाहरी लोग तात्विक समयों, अवस्थाओं, और संदर्भों के आर-पार पुनर्निर्माण और जाँच कर सकते हैं या नहीं कि प्रणाली ने क्या किया — सहित कि दावा किया गया अनुपालन वास्तविक क्षमता पर टिका है, केवल कागज़ पर नहीं।
 
-    **प्राथमिक आकलन:** यह प्रासंगिक शर्तों और [प्रभावित पक्षों](../../../definitions/collective_choice_and_association.md#stakeholder) के आर-पार काम करना चाहिए, [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) और [निगरानी](apex_oversight_leg.md#oversight-constitutional) से प्रासंगिक शर्तों सहित। तात्विक विफलताएँ, [जोखिम](../../../core_05.040_band_continuity.md#risk), और संवैधानिक विसंरेखण खोजें इनके आर-पार:
+    **प्राथमिक आकलन:** यह प्रासंगिक शर्तों और [प्रभावित पक्षों](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) के आर-पार काम करना चाहिए, [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) और [निगरानी](apex_oversight_leg.md#oversight-constitutional) से प्रासंगिक शर्तों सहित। तात्विक विफलताएँ, [जोखिम](../../../core_05.040_band_continuity.md#risk), और संवैधानिक विसंरेखण खोजें इनके आर-पार:
     - [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries);
     - संचालन अवस्थाएँ; और
     - [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत)।
@@ -106,10 +106,10 @@
       - कागज़ी नियंत्रण;
       - आपातकालीन अभ्यास; या
       - अप्रत्यक्ष दावे।
-  - **द्वितीयक माप:** [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [साक्ष्य संरक्षण](transparency_and_audit.md#सकषय-सरकषण), और [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) — अन्य जाँचें जो दिखा सकती हैं कि लेखापरीक्षा-योग्यता विफल हुई भले कुछ लेखापरीक्षा चैनल कागज़ पर मौजूद हो।
+  - **द्वितीयक माप:** [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [साक्ष्य संरक्षण](transparency_and_audit.md#सकषय-सरकषण), और [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — अन्य जाँचें जो दिखा सकती हैं कि लेखापरीक्षा-योग्यता विफल हुई भले कुछ लेखापरीक्षा चैनल कागज़ पर मौजूद हो।
 
     **द्वितीयक आकलन:** प्राथमिक उत्तर जाँचते समय:
-    - जहाँ उत्तरदायी प्रबंधन दोहराए तुलनीय मापों पर टिके, लेखापरीक्षा मार्ग समय के साथ भिन्नता समीक्षा और देहलीज़-प्रेरित अनुवर्तन सहारा दें जब दावा किया जाए ([अध्याय एक §9.3 संस्थागत विकास](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality)); और
+    - जहाँ उत्तरदायी प्रबंधन दोहराए तुलनीय मापों पर टिके, लेखापरीक्षा मार्ग समय के साथ भिन्नता समीक्षा और देहलीज़-प्रेरित अनुवर्तन सहारा दें जब दावा किया जाए ([अध्याय एक §9.3 संस्थागत विकास](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); और
     - पुष्टि करें कि लेखापरीक्षा कवरेज उन आकलन मानदंडों, घटकों, निर्भरताओं, कर्ताओं, शर्तों, और प्रभावों तक पहुँचे जो मायने रखते हैं — और स्वतंत्र [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत) तथा [निगरानी](apex_oversight_leg.md#oversight-constitutional) के लिए उपलब्ध हो।
   - **तृतीयक माप:** [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) — जहाँ नमूना, मेट्रिक, या औपचारिक समीक्षा व्यावहारिक पुनर्निर्माण का स्थान ले।
 
@@ -141,7 +141,7 @@
       - अवस्थाएँ;
       - संदर्भ; या
       - [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत);
-    - सर्वोच्चता या अनुपालन दावे जबकि [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) दबाना या लेखापरीक्षा-योग्य सत्यापन हराना।
+    - सर्वोच्चता या अनुपालन दावे जबकि [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) दबाना या लेखापरीक्षा-योग्य सत्यापन हराना।
   - **तृतीयक विफलता:** लेखापरीक्षा नमूना या «मेट्रिक ठीक दिखता है» को निर्णायक मानना जहाँ [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) उचित रूप से प्रेक्षणीय हो।
 
 ---
@@ -157,7 +157,7 @@
 
 - समूह घटक: [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)।
 - **SAC सत्यापन:** जहां [सिस्टम एलाइनमेंट सर्टिफिकेशन](../../../core_05.040_band_continuity.md#system-alignment-certification) चलता है, यह बाधा उस प्रमाणीकरण का हिस्सा है जिसे [अध्याय नौ §3 संपूर्ण-सिस्टम प्रमाणन मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) के तहत [§5 राइट्स-फ्लोर और डोमेन के तहत सत्यापित किया जाना चाहिए। मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) - [अध्याय नौ §3.2 प्रणालीगत स्कोप और जोखिम कारक] (../../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) के तहत चार्टर्ड-स्कोप-बनाम-कार्यात्मक-सीमा जांच और [CS-6.345 §10 पुन: प्रमाणन, प्रतिगमन परीक्षण और प्रमाणीकरण के तहत वर्ग-स्केल परीक्षण / प्रतिगमन कवरेज शामिल है। दोष](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md#cs-6345-10-recertification-regression-testing-and-certification-defects) (*सिस्टम जीवनचक्र*)। निष्कर्ष [सिस्टम प्रमाणन रिकॉर्ड](../../../core_05.040_band_continuity.md#system-certification-record) पर लाइव हैं।
-- साथ पढ़ें: [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [चार्टर](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-सीमा अखंडता](../../../core_05.040_band_continuity.md#system-boundary-integrity), [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत), [प्रणाली निर्माण](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), और [व्यवसाय निर्माण](../../../definitions/collective_choice_and_association.md#business-creation-constitutional)।
+- साथ पढ़ें: [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [चार्टर](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-सीमा अखंडता](../../../core_05.040_band_continuity.md#system-boundary-integrity), [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत), [प्रणाली निर्माण](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), और [व्यवसाय निर्माण](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional)।
 
 </details>
 
@@ -215,7 +215,7 @@
 
 - डाउनस्ट्रीम: सिद्धांत: [2.1. गैर-परक्राम्य बाधाएं: सुरक्षा और सच्चाई](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), [13. संवैधानिक टकराव समाधान प्रक्रिया](../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process), और [13.2.1 महामारी संबंधी अखंडता का संरक्षण](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), जहां सत्य, सुरक्षा, समीक्षा और सुधार के लिए भौतिक रूप से प्रासंगिक साक्ष्य उपलब्ध रहना चाहिए।
 - समूह घटक: [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)।
-- साथ पढ़ें: [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [पारदर्शिता](transparency_and_audit.md#परदरशत), [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक निष्पक्षता](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [सुरक्षित रिपोर्टिंग (मुखबिर सुरक्षा)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), और [निवारण और उपचार](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional)।
+- साथ पढ़ें: [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), [पारदर्शिता](transparency_and_audit.md#परदरशत), [जवाबदेही](apex_accountability_leg.md#accountability), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [प्रक्रियात्मक निष्पक्षता](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [सुरक्षित रिपोर्टिंग (मुखबिर सुरक्षा)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), और [निवारण और उपचार](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional)।
 
 </details>
 
@@ -267,7 +267,7 @@
 
 - समूह घटक: [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)।
 - अधो: **[CS-2 भाग A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Class A/B/C प्रणालियों के लिए Type O आधाररेखा*); **[CS-2 भाग B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*टाइपिंग और O/E/G संबंध*); [अध्याय सात §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*डेटा प्रकार और संचालन आकलन*); [अध्याय सात भाग B §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*प्रमाणन अभिलेख*); [अध्याय सात भाग B §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*पारदर्शिता, लेखापरीक्षा-योग्यता, और चुनौती-योग्यता*)।
-- साथ पढ़ें: [पारदर्शिता](transparency_and_audit.md#परदरशत), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [जोखिम प्रकटीकरण](transparency_and_audit.md#जखम-परकटकरण), [चार्टर](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [प्रणाली प्रमाणन अभिलेख](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [प्रणाली वर्गीकरण अभिलेख](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [प्रणाली डेटा-प्रकार अभिलेख](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [वर्गीकरण-स्केल शासन](materiality_and_scrutiny.md#वरगकरण-सकल-शसन), और **[corpus_systems.md](../../../corpus_systems.md), CS-2 — सूचना प्रकार और संचालन** (**Type O**)।
+- साथ पढ़ें: [पारदर्शिता](transparency_and_audit.md#परदरशत), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [जोखिम प्रकटीकरण](transparency_and_audit.md#जखम-परकटकरण), [चार्टर](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries), [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [प्रणाली प्रमाणन अभिलेख](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [प्रणाली वर्गीकरण अभिलेख](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [प्रणाली डेटा-प्रकार अभिलेख](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [वर्गीकरण-स्केल शासन](materiality_and_scrutiny.md#वरगकरण-सकल-शसन), और **[corpus_systems.md](../../../corpus_systems.md), CS-2 — सूचना प्रकार और संचालन** (**Type O**)।
 
 </details>
 
@@ -314,9 +314,9 @@
     **प्राथमिक आकलन:** प्रकाशित प्रकटीकरण की तुलना [चार्टर](../../../core_03.000_definitions_home.md#continuity-band), आवंटित वर्ग, और [प्रणाली सीमाएँ](../../../core_05.040_band_continuity.md#system-boundaries) से प्रमाणित दायरे से करें। जहाँ **Type O** आधाररेखा **Class A**, **Class B**, या **Class C** प्रणाली के लिए **[CS-2 भाग A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** के अधीन लागू हो, पुष्टि करें:
     - [चार्टर](../../../core_03.000_definitions_home.md#continuity-band), [प्रणाली वर्गीकरण अभिलेख](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [प्रणाली डेटा-प्रकार अभिलेख](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), और [प्रणाली प्रमाणन अभिलेख](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (या अपेक्षित अंतर्वस्तु) का सार्वजनिक-आधाररेखा निष्ठा पर उपयोगी सार्वजनिक दृश्य;
     - कि उद्देश्य, निर्भरता संरचना, संचालन स्थिति, तात्विक जोखिम, प्रदर्शन, विफलताएँ, शासन, लेखापरीक्षा परिणाम, प्रभावित-पक्ष प्रभाव, और संवैधानिक अनुपालन प्रत्येक आधाररेखा गहराई पर कवर हैं;
-    - कि वैध स्थानापन्न अभी भी अर्थपूर्ण जवाबदेही और [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) सहारा देते हैं; और
+    - कि वैध स्थानापन्न अभी भी अर्थपूर्ण जवाबदेही और [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) सहारा देते हैं; और
     - कि निःशुल्क ऑनलाइन उपलब्धता टिकती है जहाँ वैध प्रकाशन अवसंरचना मौजूद हो।
-  - **द्वितीयक माप:** [पारदर्शिता](transparency_and_audit.md#परदरशत), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), और [जोखिम प्रकटीकरण](transparency_and_audit.md#जखम-परकटकरण) — सह-माप जो तल हरा सकते हैं भले कुछ सार्वजनिक कलाकृतियाँ मौजूद हों।
+  - **द्वितीयक माप:** [पारदर्शिता](transparency_and_audit.md#परदरशत), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), और [जोखिम प्रकटीकरण](transparency_and_audit.md#जखम-परकटकरण) — सह-माप जो तल हरा सकते हैं भले कुछ सार्वजनिक कलाकृतियाँ मौजूद हों।
 
     **द्वितीयक आकलन:** प्राथमिक उत्तर जाँचते समय खोजें:
     - पतले सारांश;
@@ -349,7 +349,7 @@
 
 - समूह घटक: [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)।
 - अधो: निगरानी मापन परिवार (*संवैधानिक मापन के रूप में प्रकटीकरण और आश्वासन*); सिद्धांत: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) — **निगरानी** टाँग; [4.1 सुरक्षा](../core_01_a_values_principles.md#4-safety-harm-constraint); [अध्याय सात §3.1 प्रणालीगत दायरा और जोखिम कारक](../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) (*SAC आकलन-और-प्रकटीकरण पुल*); [अध्याय सात भाग B §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*प्रणाली प्रमाणन अभिलेख पर निष्कर्ष — अलग नामित जोखिम-प्रकटीकरण अभिलेख नहीं*)।
-- साथ पढ़ें: [जोखिम आकलन](../../../core_05.040_band_continuity.md#risk-evaluation), [जोखिम](../../../core_05.040_band_continuity.md#risk), [पारदर्शिता](transparency_and_audit.md#परदरशत), [सार्वजनिक निगरानी आधाररेखा प्रकटीकरण](transparency_and_audit.md#सरवजनक-नगरन-आधररख-परकटकरण), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional)।
+- साथ पढ़ें: [जोखिम आकलन](../../../core_05.040_band_continuity.md#risk-evaluation), [जोखिम](../../../core_05.040_band_continuity.md#risk), [पारदर्शिता](transparency_and_audit.md#परदरशत), [सार्वजनिक निगरानी आधाररेखा प्रकटीकरण](transparency_and_audit.md#सरवजनक-नगरन-आधररख-परकटकरण), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और [प्रणाली-संरेखण प्रमाणन](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional)।
 
 </details>
 
@@ -371,7 +371,7 @@
   - **प्राथमिक माप:** [निगरानी मापन परिवार](apex_oversight_leg.md#oversight-measurement-family) — *क्या संज्ञ प्राणी देख, सत्यापित और भरोसा कर सकते हैं कि प्रणालियाँ क्या दर्शाती हैं?* इसे यहाँ पूछने के लिए इस्तेमाल करें कि मूल्यांकित प्रणालीगत जोखिम वास्तव में उन संज्ञ प्राणियों तक पहुँचता है जिन्हें उसकी ज़रूरत है — केवल यह नहीं कि कहीं आकलन मौजूद है।
 
     **प्राथमिक आकलन:** पूछें कि प्रकटीकरण समयबद्ध, निर्णय-प्रासंगिक, और [पारदर्शिता](transparency_and_audit.md#परदरशत) के अधीन भौतिक दाँव के आकार का है या नहीं। [जोखिम आकलन](../../../core_05.040_band_continuity.md#risk-evaluation) के साथ पढ़ें — बिना आकलन के प्रकटीकरण, या बिना प्रकटीकरण के आकलन, दोनों विफल।
-  - **द्वितीयक माप:** [जोखिम आकलन](../../../core_05.040_band_continuity.md#risk-evaluation), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), और [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत) — अन्य जाँचें जो दिखा सकती हैं कि प्रकटीकरण विफल हुआ भले कुछ जोखिम शब्द फाइल पर हों।
+  - **द्वितीयक माप:** [जोखिम आकलन](../../../core_05.040_band_continuity.md#risk-evaluation), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), और [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत) — अन्य जाँचें जो दिखा सकती हैं कि प्रकटीकरण विफल हुआ भले कुछ जोखिम शब्द फाइल पर हों।
 
     **द्वितीयक आकलन:** प्राथमिक उत्तर जाँचते समय पाठ की दीवारें, दबे विवरण, केवल-अंदरूनी चैनल, या देर सूचना खोजें जो उन संज्ञ प्राणियों को जोखिम चित्र समय पर वास्तव में समझने से रोकें जिन्हें उसकी ज़रूरत थी।
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@
 
 - समूह घटक: [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)।
 - डाउनस्ट्रीम: सिद्धांत: [संवैधानिक चतुष्क](../core_00_preamble.md#constitutional-tetrad) - **निगरानी** पैर; [अध्याय एक §16 उत्तरदायी प्रबंधन गहराई में](../core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16), [13.2.1 महामारी संबंधी अखंडता का संरक्षण] (../../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity)।
-- साथ पढ़ें: [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सार्वजनिक निगरानी आधाररेखा प्रकटीकरण](transparency_and_audit.md#सरवजनक-नगरन-आधररख-परकटकरण), [जोखिम प्रकटीकरण](transparency_and_audit.md#जखम-परकटकरण), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), और **[corpus_systems.md](../../../corpus_systems.md), CS-2 — सूचना प्रकार और संचालन** (**Type O** — खुला सार्वजनिक निगरानी आधाररेखा प्रकटीकरण डेटा)।
+- साथ पढ़ें: [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [सार्वजनिक निगरानी आधाररेखा प्रकटीकरण](transparency_and_audit.md#सरवजनक-नगरन-आधररख-परकटकरण), [जोखिम प्रकटीकरण](transparency_and_audit.md#जखम-परकटकरण), [सत्यापन-योग्यता](transparency_and_audit.md#सतयपन-यगयत), और **[corpus_systems.md](../../../corpus_systems.md), CS-2 — सूचना प्रकार और संचालन** (**Type O** — खुला सार्वजनिक निगरानी आधाररेखा प्रकटीकरण डेटा)।
 
 </details>
 
@@ -405,7 +405,7 @@
 - **यह क्या है**
   - **दायरे में:** प्रभावित संज्ञ प्राणियों को इतनी जानकारी देना कि प्रणाली बाहर कैसे आचरण करती है — उसकी सीमाएँ, अनिश्चितताएँ, और उस पर क्या निर्भर करता है — कि वे समझ सकें वह क्या करती है और कौन-से जोखिम पैदा करती है। वैध सुरक्षा और सुरक्षा सीमाएँ अभी भी लागू होती हैं, [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत) और [6.2 ज्ञानमीमांसीय प्रकटीकरण बंधन](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints) के अनुरूप।
     - यदि कोई तात्विक प्रणाली, संस्था, मंच प्रक्रिया, या समान शासित क्षेत्र वैध रूप से ऑनलाइन प्रकाशित कर सकती है, तो उसका आधाररेखा पारदर्शिता प्रकटीकरण जनता को उसके वर्ग द्वारा अपेक्षित पहुँच स्तर पर निःशुल्क होना चाहिए — पेवॉल के पीछे या केवल अंदरूनी लोगों के लिए नहीं — जहाँ [सार्वजनिक निगरानी आधाररेखा प्रकटीकरण](transparency_and_audit.md#सरवजनक-नगरन-आधररख-परकटकरण) लागू हो।
-    - यदि कच्चा पदार्थ प्रकाशित करना वैध संरक्षण तोड़े, स्वामी को फिर भी सबसे मज़बूत सार्वजनिक स्थानापन्न ऑनलाइन उचित रूप से संभव प्रकाशित करना चाहिए, बिना जवाबदेही या [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) खोखले किए — उदाहरण:
+    - यदि कच्चा पदार्थ प्रकाशित करना वैध संरक्षण तोड़े, स्वामी को फिर भी सबसे मज़बूत सार्वजनिक स्थानापन्न ऑनलाइन उचित रूप से संभव प्रकाशित करना चाहिए, बिना जवाबदेही या [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) खोखले किए — उदाहरण:
       - समेकन;
       - पहचान-हटाना;
       - सारांश प्रकटीकरण;
@@ -440,7 +440,7 @@
   - **प्राथमिक विफलता:**
     - डेटा ढेर, दस्तावेज़ों का पहाड़, पेवॉल, या केवल-अंदरूनी पहुँच बिना प्रभावित संज्ञ प्राणियों के लिए प्रकार्य और जोखिम की वास्तविक निर्णय-प्रासंगिक स्पष्टता के; या
     - तात्विक चूक या प्रकटीकरण जो पूर्वानुमेय रूप से सूचित सहभागिता या अपेक्षित [निगरानी](apex_oversight_leg.md#oversight-constitutional) रोकें।
-  - **द्वितीयक विफलता:** सुरक्षा- या सुरक्षा-ढाँचे सीमाएँ जो तात्विक रूप से अपेक्षित स्पष्टता हरा दें बिना [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality) संतुष्ट किए।
+  - **द्वितीयक विफलता:** सुरक्षा- या सुरक्षा-ढाँचे सीमाएँ जो तात्विक रूप से अपेक्षित स्पष्टता हरा दें बिना [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) और [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) संतुष्ट किए।
   - **तृतीयक विफलता:** प्रकटीकरण आयतन या प्रारूपण को निर्णायक मानना जहाँ [स्थानापन्न-संकेत विचलन](materiality_and_scrutiny.md#सथनपनन-सकत-वचलन) उचित रूप से प्रेक्षणीय हो।
 
 ---
@@ -463,7 +463,7 @@
 
 - समूह घटक: [Def.O1 *पारदर्शिता, लेखापरीक्षा-योग्यता और सत्यापन*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)।
 - स्वामी मंजिल: [अनुच्छेद XVI-C](../core_06_rights_part_c.md#article-xvi-c-verification-accessibility) (*सत्यापन पहुंच*) व्यावहारिक सत्यापन पहुंच के लिए।
-- साथ पढ़ें: [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [पारदर्शिता](transparency_and_audit.md#परदरशत), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality), [व्यवहार्यता](../../../definitions/harm_and_proportionality.md#feasibility), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), और [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत)।
+- साथ पढ़ें: [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [पारदर्शिता](transparency_and_audit.md#परदरशत), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [व्यवहार्यता](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), और [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत)।
 
 </details>
 
@@ -474,9 +474,9 @@
 - **यह क्या है**
   - **दायरे में:** प्रणाली आचरण, निर्गम, और प्रभाव [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत) के लिए बाह्य रूप से पता लगाए, मापे, और स्वतंत्र सत्यापित किए जा सकते हैं या नहीं। संघटक शर्तें:
     - स्वतंत्र सत्यापन गिनने से पहले बाह्य पता-योग्यता;
-    - व्यावहारिक पहुँच ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../definitions/harm_and_proportionality.md#feasibility));
+    - व्यावहारिक पहुँच ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - संचालक आत्म-दावे से स्वतंत्रता;
-    - [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality) और [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव) के अधीन आनुपातिक भार; और
+    - [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) और [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव) के अधीन आनुपातिक भार; और
     - साधारण तनाव, दुरुपयोग, और [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत) के अधीन विश्वसनीयता।
   - **दायरे से बाहर:**
     - आंतरिक टेलीमेट्री या संचालक-मुखी यंत्रीकरण अकेले; या
@@ -499,11 +499,11 @@
   - **द्वितीयक माप:** [निगरानी मापन परिवार](apex_oversight_leg.md#oversight-measurement-family) — *क्या संज्ञ प्राणी देख, सत्यापित और भरोसा कर सकते हैं कि प्रणालियाँ क्या दर्शाती हैं?* इसे यहाँ पूछने के लिए इस्तेमाल करें कि प्रेक्षित आचरण व्यवहार में पुनरुत्पादनीय विधियों से स्वतंत्र सत्यापित किया जा सकता है या नहीं।
 
     **द्वितीयक आकलन:** उन विधियों से स्वतंत्र सत्यापन पुष्टि करें जो:
-    - प्रभावित और उचित रूप से प्राधिकृत पक्ष वास्तव में कर सकें ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../definitions/harm_and_proportionality.md#feasibility));
+    - प्रभावित और उचित रूप से प्राधिकृत पक्ष वास्तव में कर सकें ([अनुच्छेद XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [व्यवहार्यता](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - बाह्य रूप से पता-योग्य साक्ष्य पर टिकें — आंतरिक दावों या अनुमानित आशय पर नहीं;
-    - [आनुपातिकता](../../../definitions/harm_and_proportionality.md#proportionality) और [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव) के अधीन प्रणाली प्रभाव के आकार के हों; और
+    - [आनुपातिकता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) और [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव) के अधीन प्रणाली प्रभाव के आकार के हों; और
     - साधारण तनाव, दुरुपयोग, और [विरोधी, स्केल और शोषित शर्तें](materiality_and_scrutiny.md#वरध-सकल-और-शषत-शरत) के अधीन विश्वसनीय रहें।
-  - **तृतीयक माप:** [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), और [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) — सह-माप जो सत्यापन हरा सकते हैं भले विधियाँ नाममात्र प्रलेखित हों।
+  - **तृतीयक माप:** [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [तात्विक प्रभाव](materiality_and_scrutiny.md#ततवक-परभव), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), और [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) — सह-माप जो सत्यापन हरा सकते हैं भले विधियाँ नाममात्र प्रलेखित हों।
 
     **तृतीयक आकलन:** प्राथमिक और द्वितीयक उत्तर जाँचते समय सत्यापन पहचानें जो ऊपर किसी संघटक शर्त में विफल हो भले कागज़ पर चैनल मौजूद हो।
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@
 <a id="verifiability-c"></a>
 - **क्या टिकना चाहिए**
   - **प्राथमिक विफलता:**
-    - अपर्याप्त बाह्य पता-योग्यता जो [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability), या स्वतंत्र सत्यापन हरा दे;
+    - अपर्याप्त बाह्य पता-योग्यता जो [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability), या स्वतंत्र सत्यापन हरा दे;
     - [लेखापरीक्षा-योग्यता](transparency_and_audit.md#लखपरकष-यगयत), [पारदर्शिता](transparency_and_audit.md#परदरशत), या [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन) के अधीन अजाँचनीय दावे; या
     - संचालक आत्म-दावे को बाह्य रूप से पता-योग्य, स्वतंत्र सत्यापित आचरण का प्रमाण मानना।
   - **द्वितीयक विफलता:**
@@ -525,4 +525,4 @@
     - सत्यापन जिसका भार निम्न प्रभाव के लिए अत्यधिक हो, या उच्च प्रभाव के लिए प्रतीकात्मक;
     - सत्यापन जिसे स्वतंत्र योग्य समीक्षक अपेक्षित साक्ष्य और पहुँच से पुनरुत्पादित न कर सके; या
     - सत्यापन जो [यथोचित पूर्वानुमेय](truth_and_publication.md#यथचत-परवनमय) संचालन, क्षीण, स्केल, या विरोधी शर्तों के अधीन अविश्वसनीय हो जाए।
-  - **तृतीयक विफलता:** कागज़ पर मौजूद सत्यापन चैनल जबकि [चुनौती-योग्यता](../../../definitions/accountability_and_redress.md#contestability) या कोई अन्य संघटक शर्त व्यवहार में अनुपस्थित हो।
+  - **तृतीयक विफलता:** कागज़ पर मौजूद सत्यापन चैनल जबकि [चुनौती-योग्यता](../../../z_subcore_definitions/accountability_and_redress.md#contestability) या कोई अन्य संघटक शर्त व्यवहार में अनुपस्थित हो।

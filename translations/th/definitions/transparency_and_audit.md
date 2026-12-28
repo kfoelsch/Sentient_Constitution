@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - กรอบทางรัฐธรรมนูญ: ขา **การกำกับดูแล**; เป้าประสงค์ **ความเจริญงอกงาม** (หลัก); ปรับตาม [ส่วนได้เสียที่เป็นสาระ](../core_00_preamble.md#material-stake) ผ่าน [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ)
 - ฐานบทที่หนึ่ง: บทที่หนึ่ง §8.2 §4 §12.1 §12.2 (ดูแผนที่ [เข็มทิศของบทที่ห้า](../core_05__definitions_home.md#เขมทศและแผนทบทนยามของบททหา))
-- อ่านคู่กับ: ในที่ที่ถูกพาดพิงเป็นสาระ ใช้ [ความรับผิดชอบ](apex_accountability_leg.md#accountability) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [ความเป็นธรรมเชิงวิธีดำเนินการ](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) [การรายงานที่คุ้มครอง (การเป่านกหวีด)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ) [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และเครื่องบทที่สองถึงสี่
+- อ่านคู่กับ: ในที่ที่ถูกพาดพิงเป็นสาระ ใช้ [ความรับผิดชอบ](apex_accountability_leg.md#accountability) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [ความเป็นธรรมเชิงวิธีดำเนินการ](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) [การรายงานที่คุ้มครอง (การเป่านกหวีด)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing) [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ) [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และเครื่องบทที่สองถึงสี่
 
 </details>
 
@@ -72,7 +72,7 @@
 <summary><strong><span style="color: #2563eb;">ตามรอย</span></strong></summary>
 
 - องค์ประกอบกลุ่ม: [Def.O1 *ความโปร่งใส ความสามารถในการตรวจ และการตรวจสอบ*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)
-- อ่านคู่กับ: [จตุรภาคทางรัฐธรรมนูญ](../core_00_preamble.md#constitutional-tetrad) — ขา **การกำกับดูแล**; [ความรับผิดชอบ](apex_accountability_leg.md#accountability) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) [การรักษาหลักฐาน](transparency_and_audit.md#การรกษาหลกฐาน) และ [ข้อจำกัดความครบถ้วนของการประเมิน](transparency_and_audit.md#ขอจำกดความครบถวนของการประเมน)
+- อ่านคู่กับ: [จตุรภาคทางรัฐธรรมนูญ](../core_00_preamble.md#constitutional-tetrad) — ขา **การกำกับดูแล**; [ความรับผิดชอบ](apex_accountability_leg.md#accountability) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) [การรักษาหลักฐาน](transparency_and_audit.md#การรกษาหลกฐาน) และ [ข้อจำกัดความครบถ้วนของการประเมิน](transparency_and_audit.md#ขอจำกดความครบถวนของการประเมน)
 - อ่านคู่กับ: **มาตรา XVI** (*การตรวจ ความโปร่งใส และการยืนยันอิสระ*); [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*หนึ่งกระบวนการตรวจที่ใหญ่เป็นพิเศษภายใต้การกำกับดูแล — ไม่ใช่บ้านตรวจเดียว*); [core_02_definition_structure.md](../core_02_definition_structure.md) เครื่องชั้นกำกับของบทที่สองถึงสี่
 - ประตูการบริหารอย่างรับผิดชอบ (ไม่ใช่บทบัญญัติที่ใช้บังคับ): บทนิยามนี้เป็นชั้นคุณสมบัติของกองการตรวจ คำแถลงขั้นถัดไปที่มีผลผูกพัน: [คำแถลงการบริหารอย่างรับผิดชอบที่ใช้บังคับ (มาตรา XVI)](../core_06_rights_part_c.md) ภาพสามชั้น: [มาตรา XVI](../../../core_06.010_rights_part_c.md#audit-three-layers)
 
@@ -96,7 +96,7 @@
 - **วิธีวัดและประเมิน**
   - **การวัดหลัก:** [ตระกูลการวัดการกำกับดูแล](apex_oversight_leg.md#oversight-measurement-family) — *ผู้มีความรู้สึกเห็น ตรวจสอบ และพึ่งสิ่งที่ระบบแสดงได้หรือไม่* ใช้ที่นี่เพื่อถามว่าจากนอก สร้างและตรวจสิ่งที่ระบบทำข้ามเวลา สถานะ และบริบทที่เป็นสาระได้หรือไม่ — รวมว่าการปฏิบัติตามที่แสดงวางบนขีดความสามารถจริง ไม่ใช่เอกสารอย่างเดียว
 
-    **การประเมินหลัก:** ต้องทำงานข้ามเงื่อนไขที่เกี่ยวข้องและ [ฝ่ายที่ได้รับผลกระทบ](../../../definitions/collective_choice_and_association.md#stakeholder) รวมเงื่อนไขที่เกี่ยวข้องกับ [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) และ [การกำกับดูแล](apex_oversight_leg.md#oversight-constitutional) หาความล้มเหลวที่เป็นสาระ [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) และความไม่สอดคล้องทางรัฐธรรมนูญข้าม:
+    **การประเมินหลัก:** ต้องทำงานข้ามเงื่อนไขที่เกี่ยวข้องและ [ฝ่ายที่ได้รับผลกระทบ](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) รวมเงื่อนไขที่เกี่ยวข้องกับ [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) และ [การกำกับดูแล](apex_oversight_leg.md#oversight-constitutional) หาความล้มเหลวที่เป็นสาระ [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) และความไม่สอดคล้องทางรัฐธรรมนูญข้าม:
     - [ขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundaries);
     - สถานะดำเนินงาน; และ
     - [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน)
@@ -106,10 +106,10 @@
       - การควบคุมบนเอกสาร;
       - วิธีปฏิบัติฉุกเฉิน; หรือ
       - ข้อกล่าวอ้างที่สังเกตไม่ได้
-  - **การวัดรอง:** [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) [การรักษาหลักฐาน](transparency_and_audit.md#การรกษาหลกฐาน) และ [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) — การตรวจอื่นที่อาจแสดงว่าความสามารถในการตรวจพ่ายแม้มีช่องตรวจบนเอกสาร
+  - **การวัดรอง:** [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) [การรักษาหลักฐาน](transparency_and_audit.md#การรกษาหลกฐาน) และ [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — การตรวจอื่นที่อาจแสดงว่าความสามารถในการตรวจพ่ายแม้มีช่องตรวจบนเอกสาร
 
     **การประเมินรอง:** เมื่อตรวจคำตอบหลัก:
-    - ในที่ที่การบริหารอย่างรับผิดชอบพึ่งการวัดที่เทียบได้และทำซ้ำได้ เส้นทางตรวจต้องทบทวนความผันตามกาล และค้ำการติดตามที่เปิดด้วยธรณีประตูในที่ที่ถูกแสดง ([บทที่หนึ่ง §9.3 การพัฒนาสถาบัน](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality)); และ
+    - ในที่ที่การบริหารอย่างรับผิดชอบพึ่งการวัดที่เทียบได้และทำซ้ำได้ เส้นทางตรวจต้องทบทวนความผันตามกาล และค้ำการติดตามที่เปิดด้วยธรณีประตูในที่ที่ถูกแสดง ([บทที่หนึ่ง §9.3 การพัฒนาสถาบัน](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); และ
     - ยืนยันว่าการครอบตรวจถึงเกณฑ์ประเมิน องค์ประกอบ การพึ่งพา ตัวกระทำการ เงื่อนไข ผลลัพธ์ที่สำคัญ และพร้อมแก่ [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) อิสระและ [การกำกับดูแล](apex_oversight_leg.md#oversight-constitutional)
   - **การวัดลำดับสาม:** [ความคลาดของตัวแทนวัด](materiality_and_scrutiny.md#ความคลาดของตวแทนวด) — ในที่ที่ตัวอย่าง มาตรวัด หรือการทบทวนพิธีแทนการสร้างใหม่ปฏิบัติ
 
@@ -141,7 +141,7 @@
       - สถานะ;
       - บริบท; หรือ
       - [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน);
-    - อ้างผลสูงสุดหรือการปฏิบัติตามขณะกด [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) หรือทำให้การยืนยันที่ตรวจได้พ่าย
+    - อ้างผลสูงสุดหรือการปฏิบัติตามขณะกด [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) หรือทำให้การยืนยันที่ตรวจได้พ่าย
   - **ความล้มเหลวลำดับสาม:** ปฏิบัติต่อตัวอย่างตรวจหรือ «มาตรวัดดูดี» ว่าชี้ขาดในที่ที่ [ความคลาดของตัวแทนวัด](materiality_and_scrutiny.md#ความคลาดของตวแทนวด) สังเกตได้อย่างสมเหตุ
 
 ---
@@ -157,7 +157,7 @@
 
 - องค์ประกอบกลุ่ม: [Def.O1 *ความโปร่งใส ความสามารถในการตรวจ และการตรวจสอบ*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)
 - ปลายทาง: ตระกูลการวัดการกำกับดูแล (*การครอบการประเมินในฐานะการวัดทางรัฐธรรมนูญ*); [บทที่เจ็ด §3 การประเมินการรับรองทั้งระบบ](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*การประเมินทั้งระบบ SAC*); [บทที่เจ็ด ส่วน ข §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*ข้อค้นพบบนบันทึกการรับรองระบบ*); [CS-5 — การออกแบบ การทดสอบ การตรวจสอบ และการนำไปใช้](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*การครอบทดสอบ ความกดดัน การถดถอย*)
-- อ่านคู่กับ: [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) [ตราสารกำหนดขอบเขต](../../../core_03.000_definitions_home.md#continuity-band) [ขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundaries) [ความครบถ้วนของขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundary-integrity) [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ) [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน) [การสร้างระบบ](../../../definitions/collective_choice_and_association.md#system-creation-constitutional) และ [การสร้างกิจการ](../../../definitions/collective_choice_and_association.md#business-creation-constitutional)
+- อ่านคู่กับ: [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) [ตราสารกำหนดขอบเขต](../../../core_03.000_definitions_home.md#continuity-band) [ขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundaries) [ความครบถ้วนของขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundary-integrity) [การกำหนดความเป็นสาระ](materiality_and_scrutiny.md#การกำหนดความเปนสาระ) [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน) [การสร้างระบบ](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional) และ [การสร้างกิจการ](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional)
 
 </details>
 
@@ -215,7 +215,7 @@
 
 - ปลายทาง: หลักการ: [4. ข้อจำกัดที่ต่อรองไม่ได้: ความปลอดภัยและความจริง](../core_01_a_values_principles.md) [6. การยุติความขัดแย้งของกระบวนการ](apex_oversight_leg.md) และ [10.2.1 การรักษาความครบถ้วนของความรู้](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity) ในที่ที่หลักฐานที่ถูกพาดพิงเป็นสาระต้องยังพร้อมแก่ความจริง ความปลอดภัย การทบทวน และการแก้ไข
 - องค์ประกอบกลุ่ม: [Def.O1 *ความโปร่งใส ความสามารถในการตรวจ และการตรวจสอบ*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)
-- อ่านคู่กับ: [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความรับผิดชอบ](apex_accountability_leg.md#accountability) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [ความเป็นธรรมเชิงวิธีดำเนินการ](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional) [การรายงานที่คุ้มครอง (การเป่านกหวีด)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing) และ [การเยียวยาและการแก้ไข](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional)
+- อ่านคู่กับ: [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความรับผิดชอบ](apex_accountability_leg.md#accountability) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [ความเป็นธรรมเชิงวิธีดำเนินการ](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional) [การรายงานที่คุ้มครอง (การเป่านกหวีด)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing) และ [การเยียวยาและการแก้ไข](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional)
 
 </details>
 
@@ -267,7 +267,7 @@
 
 - องค์ประกอบกลุ่ม: [Def.O1 *ความโปร่งใส ความสามารถในการตรวจ และการตรวจสอบ*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)
 - ปลายทาง: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*เส้นฐาน Type O สำหรับระบบ Class A/B/C*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*การจัดชนิดและความสัมพันธ์ O/E/G*); [บทที่เจ็ด §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*การประเมินชนิดข้อมูลและการปฏิบัติ*); [บทที่เจ็ด ส่วน ข §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*บันทึกการรับรอง*); [บทที่เจ็ด ส่วน ข §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*ความโปร่งใส ความสามารถในการตรวจ ความสามารถในการโต้แย้ง*)
-- อ่านคู่กับ: [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [การเปิดเผยความเสี่ยง](transparency_and_audit.md#การเปดเผยความเสยง) [ตราสารกำหนดขอบเขต](../../../core_03.000_definitions_home.md#continuity-band) [ขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundaries) [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) [บันทึกการรับรองระบบ](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) [บันทึกการจำแนกระบบ](../../../core_05.040_band_continuity.md#system-classification-record-constitutional) [บันทึกชนิดข้อมูลของระบบ](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional) [การปกครองที่ปรับตามการจำแนก](materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) และ **[corpus_systems.md](../../../corpus_systems.md) CS-2 — ชนิดข้อมูลและการปฏิบัติ** (**Type O**)
+- อ่านคู่กับ: [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [การเปิดเผยความเสี่ยง](transparency_and_audit.md#การเปดเผยความเสยง) [ตราสารกำหนดขอบเขต](../../../core_03.000_definitions_home.md#continuity-band) [ขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundaries) [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) [บันทึกการรับรองระบบ](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) [บันทึกการจำแนกระบบ](../../../core_05.040_band_continuity.md#system-classification-record-constitutional) [บันทึกชนิดข้อมูลของระบบ](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional) [การปกครองที่ปรับตามการจำแนก](materiality_and_scrutiny.md#การปกครองทปรบตามการจำแนก) และ **[corpus_systems.md](../../../corpus_systems.md) CS-2 — ชนิดข้อมูลและการปฏิบัติ** (**Type O**)
 
 </details>
 
@@ -314,9 +314,9 @@
     **การประเมินหลัก:** เทียบการเปิดเผยสาธารณะกับขอบเขตที่รับรองของ [ตราสารกำหนดขอบเขต](../../../core_03.000_definitions_home.md#continuity-band) ชั้นที่กำหนด [ขอบเขตระบบ](../../../core_05.040_band_continuity.md#system-boundaries) ในที่ที่เส้นฐาน **Type O** ใช้กับระบบ **Class A** **Class B** หรือ **Class C** ภายใต้ **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** ยืนยัน:
     - มุมมองสาธารณะที่ใช้ได้ของ [ตราสารกำหนดขอบเขต](../../../core_03.000_definitions_home.md#continuity-band) [บันทึกการจำแนกระบบ](../../../core_05.040_band_continuity.md#system-classification-record-constitutional) [บันทึกชนิดข้อมูลของระบบ](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional) [บันทึกการรับรองระบบ](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (หรือเนื้อหาที่ถูกขอ) อยู่ที่ความซื่อของเส้นฐานสาธารณะ;
     - จุดประสงค์ โครงสร้างการพึ่งพา สถานะดำเนินงาน ความเสี่ยงที่เป็นสาระ ผลงาน ความล้มเหลว การปกครอง ผลการตรวจ ผลต่อฝ่ายที่ได้รับผลกระทบ และการปฏิบัติตามทางรัฐธรรมนูญแต่ละข้อถูกครอบที่ความลึกเส้นฐาน;
-    - การแทนที่ที่ชอบยังค้ำความรับผิดชอบที่มีความหมายและ [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability); และ
+    - การแทนที่ที่ชอบยังค้ำความรับผิดชอบที่มีความหมายและ [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability); และ
     - ความพร้อมออนไลน์ฟรียังยืนในที่ที่มีโครงสร้างพื้นฐานเปิดเผยที่ชอบ
-  - **การวัดรอง:** [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) และ [การเปิดเผยความเสี่ยง](transparency_and_audit.md#การเปดเผยความเสยง) — การวัดร่วมที่อาจทำให้พื้นพ่ายแม้มีผลผลิตสาธารณะใด
+  - **การวัดรอง:** [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) และ [การเปิดเผยความเสี่ยง](transparency_and_audit.md#การเปดเผยความเสยง) — การวัดร่วมที่อาจทำให้พื้นพ่ายแม้มีผลผลิตสาธารณะใด
 
     **การประเมินรอง:** เมื่อตรวจคำตอบหลัก หา:
     - สรุปบาง;
@@ -349,7 +349,7 @@
 
 - องค์ประกอบกลุ่ม: [Def.O1 *ความโปร่งใส ความสามารถในการตรวจ และการตรวจสอบ*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)
 - ปลายทาง: ตระกูลการวัดการกำกับดูแล (*การเปิดเผยและประกันในฐานะการวัดทางรัฐธรรมนูญ*); หลักการ: [จตุรภาคทางรัฐธรรมนูญ](../core_00_preamble.md#constitutional-tetrad) — ขา **การกำกับดูแล**; [4.1 ความปลอดภัย](../core_01_a_values_principles.md#4-safety-harm-constraint); [บทที่เจ็ด §3.1 ขอบเขตเชิงระบบและปัจจัยความเสี่ยง](../../../core_09.000_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors) (*ขาประเมิน·เปิดเผย SAC*); [บทที่เจ็ด ส่วน ข §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*ข้อค้นพบบนบันทึกการรับรองระบบ — ไม่ใช่บันทึกเปิดเผยความเสี่ยงที่ตั้งชื่อแยก*)
-- อ่านคู่กับ: [การประเมินความเสี่ยง](../../../core_05.040_band_continuity.md#risk-evaluation) [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [การเปิดเผยเส้นฐานการกำกับดูแลสาธารณะ](transparency_and_audit.md#การเปดเผยเสนฐานการกำกบดแลสาธารณะ) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และ [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional)
+- อ่านคู่กับ: [การประเมินความเสี่ยง](../../../core_05.040_band_continuity.md#risk-evaluation) [ความเสี่ยง](../../../core_05.040_band_continuity.md#risk) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [การเปิดเผยเส้นฐานการกำกับดูแลสาธารณะ](transparency_and_audit.md#การเปดเผยเสนฐานการกำกบดแลสาธารณะ) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และ [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional)
 
 </details>
 
@@ -371,7 +371,7 @@
   - **การวัดหลัก:** [ตระกูลการวัดการกำกับดูแล](apex_oversight_leg.md#oversight-measurement-family) — *ผู้มีความรู้สึกเห็น ตรวจสอบ และพึ่งสิ่งที่ระบบแสดงได้หรือไม่* ใช้ที่นี่เพื่อถามว่าความเสี่ยงระบบที่ประเมินแล้วถึงผู้มีความรู้สึกที่ต้องการมันจริงหรือไม่ — ไม่ใช่เพียงว่าการประเมินอยู่ที่ไหนสักแห่ง
 
     **การประเมินหลัก:** ถามว่าการเปิดเผยทันเวลา เกี่ยวข้องกับการตัดสิน และถูกปรับขนาดตามส่วนได้เสียที่เป็นสาระภายใต้ [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) หรือไม่ อ่านคู่กับ [การประเมินความเสี่ยง](../../../core_05.040_band_continuity.md#risk-evaluation) — การเปิดเผยโดยไม่มีการประเมิน หรือการประเมินโดยไม่มีการเปิดเผย ทั้งคู่พ่าย
-  - **การวัดรอง:** [การประเมินความเสี่ยง](../../../core_05.040_band_continuity.md#risk-evaluation) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) และ [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) — การตรวจอื่นที่อาจแสดงว่าการเปิดเผยพ่ายแม้มีวลีความเสี่ยงในแฟ้ม
+  - **การวัดรอง:** [การประเมินความเสี่ยง](../../../core_05.040_band_continuity.md#risk-evaluation) [ความปลอดภัย (ข้อจำกัด)](../../../core_05.040_band_continuity.md#safety-constraint) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) และ [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) — การตรวจอื่นที่อาจแสดงว่าการเปิดเผยพ่ายแม้มีวลีความเสี่ยงในแฟ้ม
 
     **การประเมินรอง:** เมื่อตรวจคำตอบหลัก หาผนังข้อความ รายละเอียดถูกฝัง ช่องเฉพาะคนใน หรือการแจ้งช้าที่ทำให้ผู้มีความรู้สึกที่ต้องรู้ความเสี่ยงไม่เข้าใจจริงทันเวลา
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@
 
 - องค์ประกอบกลุ่ม: [Def.O1 *ความโปร่งใส ความสามารถในการตรวจ และการตรวจสอบ*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)
 - ปลายทาง: หลักการ: [จตุรภาคทางรัฐธรรมนูญ](../core_00_preamble.md#constitutional-tetrad) — ขา **การกำกับดูแล**; [§9 การบริหารอย่างรับผิดชอบและความเข้าใจที่กระจาย](../core_01_c_stewardship_capacity_principles.md) [10.2.1 การรักษาความครบถ้วนของความรู้](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity)
-- อ่านคู่กับ: [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [การเปิดเผยเส้นฐานการกำกับดูแลสาธารณะ](transparency_and_audit.md#การเปดเผยเสนฐานการกำกบดแลสาธารณะ) [การเปิดเผยความเสี่ยง](transparency_and_audit.md#การเปดเผยความเสยง) [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) และ **[corpus_systems.md](../../../corpus_systems.md) CS-2 — ชนิดข้อมูลและการปฏิบัติ** (**Type O** — ข้อมูลเปิดเผยเส้นฐานการกำกับดูแลสาธารณะแบบเปิด)
+- อ่านคู่กับ: [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [การเปิดเผยเส้นฐานการกำกับดูแลสาธารณะ](transparency_and_audit.md#การเปดเผยเสนฐานการกำกบดแลสาธารณะ) [การเปิดเผยความเสี่ยง](transparency_and_audit.md#การเปดเผยความเสยง) [ความสามารถในการตรวจสอบ](transparency_and_audit.md#ความสามารถในการตรวจสอบ) และ **[corpus_systems.md](../../../corpus_systems.md) CS-2 — ชนิดข้อมูลและการปฏิบัติ** (**Type O** — ข้อมูลเปิดเผยเส้นฐานการกำกับดูแลสาธารณะแบบเปิด)
 
 </details>
 
@@ -405,7 +405,7 @@
 - **มันคืออะไร**
   - **ในขอบเขต:** การให้ข้อมูลแก่ผู้มีความรู้สึกที่ได้รับผลกระทบเกี่ยวกับว่าระบบประพฤติภายนอกอย่างไร — ขีดจำกัด ความไม่แน่นอน และสิ่งที่พึ่งมัน — พอที่จะเข้าใจว่ามันทำอะไรและความเสี่ยงใดที่มันสร้าง ขีดจำกัดความปลอดภัยและความมั่นคงที่ชอบยังใช้บังคับ และต้องสอดคล้องกับ [ความครบถ้วนของความรู้](truth_and_publication.md#ความครบถวนของความร) และ [6.2 ข้อจำกัดการเปิดเผยเชิงความรู้](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints)
     - ถ้าระบบที่เป็นสาระ สถาบัน กระบวนการเวที หรือโดเมนที่ถูกปกครองที่เทียบได้เปิดเผยออนไลน์ได้อย่างชอบ การเปิดเผยความโปร่งใสเส้นฐานนั้นต้องฟรีแก่สาธารณะที่ระดับการเข้าถึงที่ชั้นขอในที่ที่ [การเปิดเผยเส้นฐานการกำกับดูแลสาธารณะ](transparency_and_audit.md#การเปดเผยเสนฐานการกำกบดแลสาธารณะ) ใช้บังคับ — ไม่ใช่หลังกำแพงจ่ายหรือเฉพาะคนใน
-    - ถ้าการเปิดเผยข้อมูลดิบจะทำลายการคุ้มครองที่ชอบ ผู้กำกับยังต้องเปิดเผยออนไลน์การแทนที่เปิดเผยที่เข้มที่สุดที่สมเหตุเป็นไปได้ โดยไม่เทความรับผิดชอบหรือ [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) — เช่น:
+    - ถ้าการเปิดเผยข้อมูลดิบจะทำลายการคุ้มครองที่ชอบ ผู้กำกับยังต้องเปิดเผยออนไลน์การแทนที่เปิดเผยที่เข้มที่สุดที่สมเหตุเป็นไปได้ โดยไม่เทความรับผิดชอบหรือ [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — เช่น:
       - การรวม;
       - การลบตัวตน;
       - การเปิดเผยสรุป;
@@ -440,7 +440,7 @@
   - **ความล้มเหลวหลัก:**
     - กองข้อมูล ภูเขาเอกสาร กำแพงจ่าย หรือการเข้าถึงเฉพาะคนใน โดยไม่มีความชัดที่เกี่ยวข้องกับการตัดสินจริงเกี่ยวกับหน้าที่และความเสี่ยงแก่ผู้มีความรู้สึกที่ได้รับผลกระทบ; หรือ
     - การขาดหรือการเปิดเผยที่เป็นสาระซึ่งปิดกั้นการมีส่วนร่วมที่มีข้อมูลหรือ [การกำกับดูแล](apex_oversight_leg.md#oversight-constitutional) อย่างคาดการณ์ได้ในที่ที่ถูกขอ
-  - **ความล้มเหลวรอง:** ขีดจำกัดของกรอบความปลอดภัย·ความมั่นคงที่ไม่สนอง [ความจำเป็น](../../../definitions/harm_and_proportionality.md#necessity) และ [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality) และทำให้ความชัดที่ถูกขอเป็นสาระพ่าย
+  - **ความล้มเหลวรอง:** ขีดจำกัดของกรอบความปลอดภัย·ความมั่นคงที่ไม่สนอง [ความจำเป็น](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) และ [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) และทำให้ความชัดที่ถูกขอเป็นสาระพ่าย
   - **ความล้มเหลวลำดับสาม:** ปฏิบัติต่อปริมาณหรือรูปแบบเปิดเผยว่าชี้ขาดในที่ที่ [ความคลาดของตัวแทนวัด](materiality_and_scrutiny.md#ความคลาดของตวแทนวด) สังเกตได้อย่างสมเหตุ
 
 ---
@@ -463,7 +463,7 @@
 
 - องค์ประกอบกลุ่ม: [Def.O1 *ความโปร่งใส ความสามารถในการตรวจ และการตรวจสอบ*](transparency_and_audit.md#transparency-auditability-and-verification-cluster)
 - พื้นกำกับ: [มาตรา XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility) (*การเข้าถึงการตรวจสอบ*) สำหรับการเข้าถึงการยืนยันปฏิบัติ
-- อ่านคู่กับ: [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality) [ความเป็นไปได้](../../../definitions/harm_and_proportionality.md#feasibility) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) และ [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน)
+- อ่านคู่กับ: [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) [ความเป็นไปได้](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility) [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) และ [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน)
 
 </details>
 
@@ -474,9 +474,9 @@
 - **มันคืออะไร**
   - **ในขอบเขต:** ว่าความประพฤติ ผลผลิต และผลลัพธ์ของระบบถูกรับรู้ วัด และยืนยันอิสระจากนอกเพื่อ [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) เงื่อนไของค์ประกอบ:
     - ความสามารถรับรู้นอกก่อนการยืนยันอิสระจะปรับความเข้ม;
-    - การเข้าถึงปฏิบัติ ([มาตรา XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [ความเป็นไปได้](../../../definitions/harm_and_proportionality.md#feasibility));
+    - การเข้าถึงปฏิบัติ ([มาตรา XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [ความเป็นไปได้](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - ความเป็นอิสระจากข้อกล่าวอ้างตนเองของผู้ดำเนินงาน;
-    - ภาระตามสัดส่วนภายใต้ [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality) และ [ผลกระทบที่เป็นสาระ](materiality_and_scrutiny.md#ผลกระทบทเปนสาระ); และ
+    - ภาระตามสัดส่วนภายใต้ [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) และ [ผลกระทบที่เป็นสาระ](materiality_and_scrutiny.md#ผลกระทบทเปนสาระ); และ
     - ความน่าเชื่อถือภายใต้ความกดดันธรรมดา การใช้ผิด [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน)
   - **นอกขอบเขต:**
     - โทรมาตรภายในหรือการวัดหน้าผู้ดำเนินงานอย่างเดียว; หรือ
@@ -499,11 +499,11 @@
   - **การวัดรอง:** [ตระกูลการวัดการกำกับดูแล](apex_oversight_leg.md#oversight-measurement-family) — *ผู้มีความรู้สึกเห็น ตรวจสอบ และพึ่งสิ่งที่ระบบแสดงได้หรือไม่* ใช้ที่นี่เพื่อถามว่าความประพฤติที่สังเกตถูกยืนยันอิสระด้วยวิธีที่ทำซ้ำได้ในการปฏิบัติหรือไม่
 
     **การประเมินรอง:** ยืนยันการยืนยันอิสระด้วยวิธีที่:
-    - ฝ่ายที่ได้รับผลกระทบและได้รับอำนาจอย่างเหมาะสมทำได้จริง ([มาตรา XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [ความเป็นไปได้](../../../definitions/harm_and_proportionality.md#feasibility));
+    - ฝ่ายที่ได้รับผลกระทบและได้รับอำนาจอย่างเหมาะสมทำได้จริง ([มาตรา XVI-C](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [ความเป็นไปได้](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - วางบนหลักฐานที่รับรู้นอก ไม่ใช่ข้อกล่าวอ้างภายในหรือเจตนาที่อนุมาน;
-    - ถูกปรับขนาดตามผลกระทบระบบภายใต้ [สัดส่วน](../../../definitions/harm_and_proportionality.md#proportionality) และ [ผลกระทบที่เป็นสาระ](materiality_and_scrutiny.md#ผลกระทบทเปนสาระ); และ
+    - ถูกปรับขนาดตามผลกระทบระบบภายใต้ [สัดส่วน](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) และ [ผลกระทบที่เป็นสาระ](materiality_and_scrutiny.md#ผลกระทบทเปนสาระ); และ
     - ยังน่าเชื่อภายใต้ความกดดันธรรมดา การใช้ผิด [เงื่อนไขเชิงปรปักษ์ ที่ถูกขยายขนาด และที่ถูกแสวงหาประโยชน์](materiality_and_scrutiny.md#เงอนไขเชงปรปกษ-ทถกขยายขนาด-และทถกแสวงหาประโยชน)
-  - **การวัดลำดับสาม:** [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ผลกระทบที่เป็นสาระ](materiality_and_scrutiny.md#ผลกระทบทเปนสาระ) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) และ [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) — การวัดร่วมที่อาจทำให้การยืนยันพ่ายแม้เมื่อวิธีถูกบันทึกตามชื่อ
+  - **การวัดลำดับสาม:** [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ผลกระทบที่เป็นสาระ](materiality_and_scrutiny.md#ผลกระทบทเปนสาระ) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) และ [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ) — การวัดร่วมที่อาจทำให้การยืนยันพ่ายแม้เมื่อวิธีถูกบันทึกตามชื่อ
 
     **การประเมินลำดับสาม:** เมื่อตรวจคำตอบหลักและรอง หาการยืนยันที่ช่องอยู่บนเอกสารแต่เงื่อนไของค์ประกอบใดข้างต้นพ่าย
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@
 <a id="verifiability-c"></a>
 - **สิ่งที่ต้องคงอยู่**
   - **ความล้มเหลวหลัก:**
-    - ความสามารถรับรู้นอกที่ไม่พอซึ่งทำให้ [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) หรือการยืนยันอิสระพ่าย;
+    - ความสามารถรับรู้นอกที่ไม่พอซึ่งทำให้ [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) หรือการยืนยันอิสระพ่าย;
     - ข้อกล่าวอ้างที่ยืนยันไม่ได้ภายใต้ [ความสามารถในการตรวจ](transparency_and_audit.md#ความสามารถในการตรวจ) [ความโปร่งใส](transparency_and_audit.md#ความโปรงใส) หรือ [ความจริง (ข้อจำกัดทางรัฐธรรมนูญ)](truth_and_publication.md#ความจรง-ขอจำกดทางรฐธรรมนญ); หรือ
     - ใช้ข้อกล่าวอ้างตนเองของผู้ดำเนินงานเป็นการพิสูจน์ความประพฤติที่รับรู้นอกและยืนยันอิสระแล้ว
   - **ความล้มเหลวรอง:**
@@ -525,4 +525,4 @@
     - การยืนยันที่ภาระเกินสำหรับผลกระทบต่ำ หรือเป็นพิธีสำหรับผลกระทบสูง;
     - การยืนยันที่ผู้ทบทวนอิสระและมีคุณสมบัติทำซ้ำด้วยหลักฐานและการเข้าถึงที่ถูกขอไม่ได้; หรือ
     - การยืนยันที่กลายเป็นไม่น่าเชื่อภายใต้การดำเนินงาน การเสื่อม การขยายขนาด หรือเงื่อนไขเชิงปรปักษ์ [ที่คาดการณ์ได้อย่างสมเหตุ](truth_and_publication.md#ทคาดการณไดอยางสมเหต)
-  - **ความล้มเหลวลำดับสาม:** ช่องยืนยันที่มีเฉพาะบนเอกสารขณะที่ [ความสามารถในการโต้แย้ง](../../../definitions/accountability_and_redress.md#contestability) หรือเงื่อนไของค์ประกอบอื่นขาดในการปฏิบัติ
+  - **ความล้มเหลวลำดับสาม:** ช่องยืนยันที่มีเฉพาะบนเอกสารขณะที่ [ความสามารถในการโต้แย้ง](../../../z_subcore_definitions/accountability_and_redress.md#contestability) หรือเงื่อนไของค์ประกอบอื่นขาดในการปฏิบัติ

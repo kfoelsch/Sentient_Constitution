@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -14,7 +14,7 @@
 - النتائج اللاحقة: أسرة قياس الرقابة (*الصدق والنزاهة المعرفية بوصفهما قياسًا دستوريًا*).
 - ملاحظة عابرة للأركان: متكامل مع **المساءلة** حيثما كان الطعن والتصحيح محلّين.
 - أساس الفصل الأول: الفصل الأول §§15.2 و5.1 و6 و19.1 و19.2 (انظر خريطة [بوصلـة الفصل الخامس](../core_05__definitions_home.md#بوصلة-الفصل-الخامس-وخريطة-التعريفات)).
-- يُقرأ مع: تطبيق [حسن النية](../../../definitions/truth_and_publication.md#good-faith)، و[الجوهرية](materiality_and_scrutiny.md#المادية)، و[التبعية](../../../core_05.040_band_continuity.md#dependency)، و[الشفافية](transparency_and_audit.md#الشفافية)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية التحقق](transparency_and_audit.md#قابلية-التحقق)، و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability)، و[السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)، و[المخاطر](../../../core_05.040_band_continuity.md#risk)، وآليات الفصول الثاني إلى الرابع حيث تكون ذات صلة جوهرية.
+- يُقرأ مع: تطبيق [حسن النية](../../../z_subcore_definitions/truth_and_publication.md#good-faith)، و[الجوهرية](materiality_and_scrutiny.md#المادية)، و[التبعية](../../../core_05.040_band_continuity.md#dependency)، و[الشفافية](transparency_and_audit.md#الشفافية)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[قابلية التحقق](transparency_and_audit.md#قابلية-التحقق)، و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability)، و[السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)، و[المخاطر](../../../core_05.040_band_continuity.md#risk)، وآليات الفصول الثاني إلى الرابع حيث تكون ذات صلة جوهرية.
 
 </details>
 
@@ -74,7 +74,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">التتبّع</span></strong></summary>
 
-- يُقرأ مع تطبيق [الجوهرية](materiality_and_scrutiny.md#المادية)، و[قيد اكتمال التقييم](transparency_and_audit.md#قيد-اكتمال-التقييم)، و[الظروف العدائية والمتوسعة والمستغلة](materiality_and_scrutiny.md#الظروف-الخصومية-والمتوسعة-النطاق-والمستغلة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[التناسب](../../../definitions/harm_and_proportionality.md#proportionality)، و[حدود النظام](../../../core_05.040_band_continuity.md#system-boundaries)، وآليات الفصول الثاني إلى الرابع حيث تكون ذات صلة جوهرية.
+- يُقرأ مع تطبيق [الجوهرية](materiality_and_scrutiny.md#المادية)، و[قيد اكتمال التقييم](transparency_and_audit.md#قيد-اكتمال-التقييم)، و[الظروف العدائية والمتوسعة والمستغلة](materiality_and_scrutiny.md#الظروف-الخصومية-والمتوسعة-النطاق-والمستغلة)، و[قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق)، و[التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)، و[حدود النظام](../../../core_05.040_band_continuity.md#system-boundaries)، وآليات الفصول الثاني إلى الرابع حيث تكون ذات صلة جوهرية.
 
 </details>
 
@@ -135,9 +135,9 @@
     - المكانة؛
     - النطاق؛ أو
     - التعقيد.
-  - **المقياس الثانوي:** [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية التحقق](transparency_and_audit.md#قابلية-التحقق) و[الشفافية](transparency_and_audit.md#الشفافية) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability) — مقاييس مشتركة قد تُفشل النزاهة حتى عندما تكون المناهج موثقة رسميًا.
+  - **المقياس الثانوي:** [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية التحقق](transparency_and_audit.md#قابلية-التحقق) و[الشفافية](transparency_and_audit.md#الشفافية) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — مقاييس مشتركة قد تُفشل النزاهة حتى عندما تكون المناهج موثقة رسميًا.
 
-    **التقييم الثانوي:** عند التحقق من الإجابة الأساسية، افحص أيضًا [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية التحقق](transparency_and_audit.md#قابلية-التحقق) و[قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability) حيثما تكون ذات صلة، وأدرج اختبار سوء الاستخدام المتوقع والاختبار العدائي بموجب [قابلية التوقع](truth_and_publication.md#foreseeability).
+    **التقييم الثانوي:** عند التحقق من الإجابة الأساسية، افحص أيضًا [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) و[قابلية التحقق](transparency_and_audit.md#قابلية-التحقق) و[قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability) حيثما تكون ذات صلة، وأدرج اختبار سوء الاستخدام المتوقع والاختبار العدائي بموجب [قابلية التوقع](truth_and_publication.md#foreseeability).
   - **المقياس الثالثي:** [تباعد المؤشر عن الواقع](materiality_and_scrutiny.md#تباعد-المؤشر-البديل) — عندما تحل السلطة أو غموض النموذج أو النطاق أو التعقيد محل النزاهة القابلة للإثبات.
 
     **التقييم الثالثي:** عندما يعتمد المشغلون على السلطة أو غموض النموذج أو التأكيد غير القابل للتحقق، طبّق [تباعد المؤشر عن الواقع](materiality_and_scrutiny.md#تباعد-المؤشر-البديل)، وميّز النزاهة المعرفية المستدامة من الشكل الإجرائي.
@@ -167,7 +167,7 @@
 
 - **ماهية التعريف**
   - **ما يدخل في النطاق:** معيار للتحليل المعقول المتناسب مع الأثر، ويشمل:
-    - عمق تحليل يتدرج مع [الأثر الجوهري](materiality_and_scrutiny.md#الأثر-المادي) و[المخاطر](../../../core_05.040_band_continuity.md#risk) و[التبعية](../../../core_05.040_band_continuity.md#dependency) وفق [التناسب](../../../definitions/harm_and_proportionality.md#proportionality)؛
+    - عمق تحليل يتدرج مع [الأثر الجوهري](materiality_and_scrutiny.md#الأثر-المادي) و[المخاطر](../../../core_05.040_band_continuity.md#risk) و[التبعية](../../../core_05.040_band_continuity.md#dependency) وفق [التناسب](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)؛
     - حدود التقييم المطلوبة، ومنها:
       - التفاعلات؛
       - التبعية؛
@@ -231,7 +231,7 @@
 *بعبارة بسيطة: قد يُقيّد النشر الصحيح أيضًا إذا كان يُتوقع منه على نحو معقول أن يتيح ضررًا مستهدفًا أو إكراهًا أو تنسيقًا ضارًا واسع النطاق أو إخفاقًا متسلسلًا.*
 
 - **ماهية التعريف**
-  - **ما يدخل في النطاق:** النشر عبر قنوات يمكنها التأثير على نطاق واسع في بيئة المعلومات المشتركة ([فضاء المعلومات](../../../definitions/privacy_and_information.md#info-sphere)) أو إحداث [ضرر](../../../core_05.035_band_accountability.md#harm) أو تشكيل كيفية تنسيق الكائنات الواعية.
+  - **ما يدخل في النطاق:** النشر عبر قنوات يمكنها التأثير على نطاق واسع في بيئة المعلومات المشتركة ([فضاء المعلومات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)) أو إحداث [ضرر](../../../core_05.035_band_accountability.md#harm) أو تشكيل كيفية تنسيق الكائنات الواعية.
   - **ما يخرج عن النطاق:** التقارير الصادقة المعتادة التي لا تنطوي على مسار متوقع للضرر النُظمي أو التنسيق الضار، أو نزاعات الصدق العادية التي يحكمها حد النشر المتهور.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **كيفية القياس والتقييم**
@@ -241,12 +241,12 @@
     - التنسيق؛
     - [السلامة (قيد دستوري)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)؛
     - استغلال مواطن الضعف؛ و
-    - نزاهة [فضاء المعلومات](../../../definitions/privacy_and_information.md#info-sphere).
+    - نزاهة [فضاء المعلومات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **ما يجب استيفاؤه**
   - يُقيّد النشر حتى إن كان صحيحًا من الناحية الواقعية، متى كان أثره الأساسي أو المتوقع على نحو [معقول](truth_and_publication.md#ما-يمكن-توقعه-على-نحو-معقول) هو إتاحة:
     - [ضرر](../../../core_05.035_band_accountability.md#harm) مستهدف؛
-    - [الإكراه والتلاعب](../../../definitions/agency_consent_expression.md#coercion-and-manipulation)؛
+    - [الإكراه والتلاعب](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation)؛
     - تنسيق ضار واسع النطاق؛
     - [إخفاق متسلسل](../../../core_05.040_band_continuity.md#cascading-failure)؛ أو
     - أنماط تُضعف [النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية) جوهريًا.
@@ -264,7 +264,7 @@
 *بعبارة بسيطة: لا تنشر بيانات مقيّدة ولا تكشف الحالات المعرفية أو العاطفية الداخلية المحمية لكائن واعٍ آخر.*
 
 - **ماهية التعريف**
-  - **ما يدخل في النطاق:** حدود نشر محتوى يخالف قواعد البيانات المقيّدة أو يكشف حالات داخلية محمية ضمن [فضاء المعلومات](../../../definitions/privacy_and_information.md#info-sphere).
+  - **ما يدخل في النطاق:** حدود نشر محتوى يخالف قواعد البيانات المقيّدة أو يكشف حالات داخلية محمية ضمن [فضاء المعلومات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **ما يخرج عن النطاق:** الوقائع العامة المعتادة، أو المعلومات المنشورة قانونًا، أو تقييد النشر لأسباب الضرر النُظمي لا بسبب البيانات المحمية أو كشف الحالة الداخلية.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **كيفية القياس والتقييم**
@@ -286,7 +286,7 @@
 *بعبارة بسيطة: إذا نشرت شيئًا على أنه حقيقة، فلا تكذب عن علم، ولا تتجاهل بتهور الدقة أو عدم اليقين أو السياق أو الحدود الجوهرية للتأويل.*
 
 - **ماهية التعريف**
-  - **ما يدخل في النطاق:** حدود السلوك الاتصالي عند نشر أو إيصال قول على أنه تقرير واقعي ضمن [فضاء المعلومات](../../../definitions/privacy_and_information.md#info-sphere).
+  - **ما يدخل في النطاق:** حدود السلوك الاتصالي عند نشر أو إيصال قول على أنه تقرير واقعي ضمن [فضاء المعلومات](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **ما يخرج عن النطاق:**
     - الرأي أو التعليق أو السخرية التي لا تُعرض على أنها تقرير واقعي؛ و
     - الخطأ حسن النية الذي لا ينطوي على كذب مع العلم أو تجاهل متهور للدقة أو عدم اليقين أو السياق أو الحدود الجوهرية للتأويل.
@@ -299,10 +299,10 @@
     - عدم اليقين؛
     - السياق؛ أو
     - الحدود الجوهرية للتأويل،
-    وبين الرصد حسن النية والتأويل المحدود، وفق [الصدق (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري) و[حسن النية](../../../definitions/truth_and_publication.md#good-faith).
+    وبين الرصد حسن النية والتأويل المحدود، وفق [الصدق (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري) و[حسن النية](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **ما يجب استيفاؤه**
-  - يخضع النشر حسن النية للملاحظات والأدلة والتأويلات المحدودة، بحسب الاقتضاء، للمواد **IX** و**XIII** و**XIV** من الفصل الثالث عشر، ويجب أن يستوفي هذه المجموعة بالاشتراك مع [الصدق (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري) و[حسن النية](../../../definitions/truth_and_publication.md#good-faith) و[النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية).
+  - يخضع النشر حسن النية للملاحظات والأدلة والتأويلات المحدودة، بحسب الاقتضاء، للمواد **IX** و**XIII** و**XIV** من الفصل الثالث عشر، ويجب أن يستوفي هذه المجموعة بالاشتراك مع [الصدق (قيد دستوري)](truth_and_publication.md#الصدق-قيد-دستوري) و[حسن النية](../../../z_subcore_definitions/truth_and_publication.md#good-faith) و[النزاهة المعرفية](truth_and_publication.md#النزاهة-المعرفية).
   - **الإخفاق الأساسي:** النشر الكاذب مع العلم، أو النشر المصحوب بتجاهل متهور لأي مما يلي:
     - الدقة؛
     - عدم اليقين؛
@@ -405,5 +405,5 @@
     - الإفصاح الانتقائي؛ أو
     - العرض المضلل بنيويًا،
     بما في ذلك استخدام اللباقة أو الشكل الإجرائي بديلًا عن المعالجة الصادقة لما هو معلوم ومجهول وغير يقيني.
-  - **الإخفاق الثانوي:** استخدام المصطلحات المتخصصة أو التعقيد المتراكم أو الغموض الإجرائي لإحباط [قابلية الطعن](../../../definitions/accountability_and_redress.md#contestability) أو [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) حيثما كان ذلك جوهريًا.
+  - **الإخفاق الثانوي:** استخدام المصطلحات المتخصصة أو التعقيد المتراكم أو الغموض الإجرائي لإحباط [قابلية الطعن](../../../z_subcore_definitions/accountability_and_redress.md#contestability) أو [قابلية التدقيق](transparency_and_audit.md#قابلية-التدقيق) حيثما كان ذلك جوهريًا.
   - **الإخفاق الثالثي:** اعتبار الأسعار أو الاحتمالات أو مصادر تسوية السوق كافية لاتخاذ قرارات الحقيقة المتعلقة بالحقوق أو السلامة أو الحوكمة حيث يحظر الفصل الأول هذا الاستبدال، أو رفض التصحيح بعد أن يصبح [تباعد المؤشر عن الواقع](materiality_and_scrutiny.md#تباعد-المؤشر-البديل) قابلًا للملاحظة على نحو معقول.

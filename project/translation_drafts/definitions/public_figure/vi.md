@@ -4,7 +4,7 @@ Bản dịch có AI hỗ trợ, chưa được rà soát. Nguồn tiếng Anh `d
 
 ## Truy xuất và liên hệ
 
-- Áp dụng tiếp theo: [Subcore 7-I §8 Privacy and What It Keeps](../../../../subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps), nơi người đó được nêu trong sổ đăng ký ảnh hưởng ngay cả khi chỉ phát biểu cho lợi ích của mình.
+- Áp dụng tiếp theo: [Subcore 7-I §8 Privacy and What It Keeps](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#8-privacy-and-what-it-keeps), nơi người đó được nêu trong sổ đăng ký ảnh hưởng ngay cả khi chỉ phát biểu cho lợi ích của mình.
 - Thành phần nhóm: [Governance Architecture, Decentralization, and Concentration](governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - Đọc cùng: [Interested Party](governance_architecture.md#defa-s46-interested-party), [Major Influencer](governance_architecture.md#defa-s47-major-influencer) và [Primary Role](governance_architecture.md#defa-s35-primary-role).
 - Tầng áp dụng: Tầng Hợp đồng Hiến pháp (CCL) và Sự tham gia của hệ thống bên liên quan (SSP) theo [Preamble §3.2](../../../../core_00.000_preamble.md#32-governance-layers).

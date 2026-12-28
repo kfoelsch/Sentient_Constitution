@@ -11,23 +11,23 @@
 
 <details>
 <summary><strong><span style="color: #2563eb;">Rastreabilidade</span></strong></summary>
-- Pisos de referência: [Artigo VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (serviços sexuais comerciais consensuais entre adultos e exploração sexual); [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (mercados vulneráveis de serviços pessoais, regulação geral e interface com o Artigo VII-E) para as vias antievasão citadas.
+- Pisos de referência: [Artigo VII-E](../../../../core_04.010_rights_part_b.md#article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation) (serviços sexuais comerciais consensuais entre adultos e exploração sexual); [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (mercados vulneráveis de serviços pessoais, regulação geral e interface com o Artigo VII-E) para as vias antievasão citadas.
 - A montante: princípios: [Capítulo Dois §3.1 Equidade](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1), especialmente [Capítulo Dois §3.1.3 Tratamento justo](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - A jusante:
   - Princípios:
     - [Artigo VI-C: Não discriminação](../../../../core_04.010_rights_part_b.md#article-vi-c-nondiscrimination)
     - [Artigo VII-A: Propriedade do próprio corpo](../../../../core_04.010_rights_part_b.md#article-vii-a-self-ownership-of-body) quando a inferência íntima envolve integridade corporal
     - [Artigo XVIII-A: Auditabilidade e evidência observável](../../../../core_04.030_rights_part_d.md#article-xviii-a-auditability-and-observable-evidence) para vias de evidência e observabilidade ligadas a fluxos de sinais íntimos.
-- Componente do grupo: [o grupo dependente Não discriminação, Características protegidas, Dignidade, Restrição de sinais íntimos e Status do Artigo VII-E](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Componente do grupo: [o grupo dependente Não discriminação, Características protegidas, Dignidade, Restrição de sinais íntimos e Status do Artigo VII-E](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Ler com:
-  - [Características protegidas](../../../../definitions/community_and_fairness.md#defp-s33-protected-characteristics),
-  - [Uso de características protegidas como indicadores e impacto desigual](../../../../definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
-  - [Consentimento](../../../../definitions/agency_consent_expression.md#defp-s12-consent),
-  - [Consentimento sexual](../../../../definitions/agency_consent_expression.md#defp-s13-consent-sexual),
-  - [Coerção e manipulação](../../../../definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
-  - [Dignidade e igual consideração moral](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
-  - [Equidade substantiva](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness), e
-  - [Limite dos estados internos protegidos e proibição de evasão do tipo N](../../../../definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
+  - [Características protegidas](../../../../z_subcore_definitions/community_and_fairness.md#defp-s33-protected-characteristics),
+  - [Uso de características protegidas como indicadores e impacto desigual](../../../../z_subcore_definitions/community_and_fairness.md#defp-s32-protected-characteristic-proxying-and-unequal-impact),
+  - [Consentimento](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s12-consent),
+  - [Consentimento sexual](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s13-consent-sexual),
+  - [Coerção e manipulação](../../../../z_subcore_definitions/agency_consent_expression.md#defp-s11-coercion-and-manipulation),
+  - [Dignidade e igual consideração moral](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing),
+  - [Equidade substantiva](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness), e
+  - [Limite dos estados internos protegidos e proibição de evasão do tipo N](../../../../z_subcore_definitions/privacy_and_information.md#defc2-privacy-informational--peer-level-cluster-head).
 </details>
 
 <br>
@@ -60,7 +60,7 @@ Em termos simples, mídias íntimas, histórico sexual e inferências íntimas s
 <a id="protected-commercial-sexual-services-status-and-article-vii-e-circumvention-a"></a>
 <a id="protected-intimate-signal-gating-and-article-vii-e-status-circumvention-a"></a>
 - **Como medir e avaliar**
-  - **Medida principal:** [Família de medição da participação](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Seres sencientes afetados podem participar de modo justo, com voz, acesso, deliberação honesta, aprendizagem e privacidade? Pergunte se ocorre o seguinte sem a justificativa limitada ou os pressupostos necessários:
+  - **Medida principal:** [Família de medição da participação](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Seres sencientes afetados podem participar de modo justo, com voz, acesso, deliberação honesta, aprendizagem e privacidade? Pergunte se ocorre o seguinte sem a justificativa limitada ou os pressupostos necessários:
     - uso de mídias íntimas, sinais de histórico sexual, inferências comparáveis ou status real ou percebido de serviços sexuais comerciais para filtrar:
       - emprego;
       - moradia;
@@ -71,13 +71,13 @@ Em termos simples, mídias íntimas, histórico sexual e inferências íntimas s
       - acesso semelhante; ou
     - regras «neutras» que oneram principalmente a conduta protegida pelo Artigo VII-E.
 
-    **Avaliação principal:** tratar processos que extraem, indexam, inferem ou pontuam mídias íntimas ou sinais de histórico sexual, inclusive para emprego, posição, reputação ou filtros semelhantes, como usos de alto risco de discriminação e dano pelo uso indevido de informações. Exige-se justificativa limitada segundo [Necessidade](../../../../definitions/harm_and_proportionality.md#defa-i6-necessity) e [Proporcionalidade](../../../../definitions/harm_and_proportionality.md#defa-i7-proportionality). Esses processos devem ser compatíveis com:
+    **Avaliação principal:** tratar processos que extraem, indexam, inferem ou pontuam mídias íntimas ou sinais de histórico sexual, inclusive para emprego, posição, reputação ou filtros semelhantes, como usos de alto risco de discriminação e dano pelo uso indevido de informações. Exige-se justificativa limitada segundo [Necessidade](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i6-necessity) e [Proporcionalidade](../../../../z_subcore_definitions/harm_and_proportionality.md#defa-i7-proportionality). Esses processos devem ser compatíveis com:
     - Artigo VII-A (Propriedade do próprio corpo);
     - Artigo XVIII-A (Auditabilidade e evidência observável);
-    - [Subcore 4-A — Tipos de dados](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) e [CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (tipos de informação e tratamento);
-    - [Dignidade e igual consideração moral](../../../../definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
-    - [Contestabilidade](../../../../definitions/accountability_and_redress.md#defa-s17-contestability);
-    - [Transparência](../../../../definitions/transparency_and_audit.md#defo17-transparency); e
+    - [Subcore 4-A — Tipos de dados](../../../../subcore_04.010_data_types.md#subcore-4-a-data-types) e [CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling) (tipos de informação e tratamento);
+    - [Dignidade e igual consideração moral](../../../../z_subcore_definitions/sentience_and_personhood.md#defp-i3-dignity-and-equal-moral-standing);
+    - [Contestabilidade](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability);
+    - [Transparência](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency); e
     - Artigo VI-C (Não discriminação).
 
     Ter especial cuidado com o status real ou percebido de trabalho em serviços sexuais comerciais no Artigo VII-E quando molda o acesso a:
@@ -95,7 +95,7 @@ Em termos simples, mídias íntimas, histórico sexual e inferências íntimas s
     - agenciamento; ou
     - dano independente.
 
-    Ler esses riscos sob as regras antievasão do artigo e [CI-4.240](../../../../corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (mercados vulneráveis de serviços pessoais, regulação geral e interface com o Artigo VII-E).
+    Ler esses riscos sob as regras antievasão do artigo e [CI-4.240](../../../../z_corpus_institutions/ci_04.240_vulnerable_personal_services_markets_article_viie_interface.md#ci-4240-vulnerable-personal-services-markets--general-regulation-and-article-vii-e-adult-consensual-commercial-sexual-services-and-sexual-exploitation-interface) (mercados vulneráveis de serviços pessoais, regulação geral e interface com o Artigo VII-E).
 
     Observar especialmente:
     - licenças;

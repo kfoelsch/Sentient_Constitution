@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/agency_consent_expression.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/agency_consent_expression.md)
 
 # Agency Consent Expression
 

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - 헌법 틀: **감독** 다리; **번영** 목적 (일차); [실질 이해관계](../core_00_preamble.md#material-stake)에 맞춰 [실질성 인정](materiality_and_scrutiny.md#실질성-인정)을 통해 세기 조절.
 - 제1장 근거: 제1장 §8.2, §4, §12.1, §12.2 ([제5장 나침반](../core_05__definitions_home.md#제5장-나침반과-정의-지도) 지도를 보라).
-- 함께 읽기: 실질로 연루되는 곳에서 [책무](apex_accountability_leg.md#accountability), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [절차 공정](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [보호 신고(내부고발)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [위험](../../../core_05.040_band_continuity.md#risk), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [인식 완전성](truth_and_publication.md#인식-완전성), 그리고 제2장부터 제4장 기계를 적용하라.
+- 함께 읽기: 실질로 연루되는 곳에서 [책무](apex_accountability_leg.md#accountability), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [절차 공정](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [보호 신고(내부고발)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [위험](../../../core_05.040_band_continuity.md#risk), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [인식 완전성](truth_and_publication.md#인식-완전성), 그리고 제2장부터 제4장 기계를 적용하라.
 
 </details>
 
@@ -72,7 +72,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 무리 구성 요소: [Def.O1 *투명, 감사 가능성, 확인*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- 함께 읽기: [헌법 사원(四元)](../core_00_preamble.md#constitutional-tetrad) — **감독** 다리; [책무](apex_accountability_leg.md#accountability), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [인식 완전성](truth_and_publication.md#인식-완전성), [투명](transparency_and_audit.md#투명), [확인 가능성](transparency_and_audit.md#확인-가능성), [증거 보존](transparency_and_audit.md#증거-보존), 그리고 [평가 완전성 제약](transparency_and_audit.md#평가-완전성-제약).
+- 함께 읽기: [헌법 사원(四元)](../core_00_preamble.md#constitutional-tetrad) — **감독** 다리; [책무](apex_accountability_leg.md#accountability), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [인식 완전성](truth_and_publication.md#인식-완전성), [투명](transparency_and_audit.md#투명), [확인 가능성](transparency_and_audit.md#확인-가능성), [증거 보존](transparency_and_audit.md#증거-보존), 그리고 [평가 완전성 제약](transparency_and_audit.md#평가-완전성-제약).
 - 함께 읽기: **제 XV조** (*감사, 투명, 독립 확인*); [체계 정합 인증](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) (*감독 아래 특히 큰 감사 과정 하나 — 유일한 감사 거처가 아님*); [core_02_definition_structure.md](../core_02_definition_structure.md) 제2장부터 제4장의 주관 층 기계.
 - 청지기 문(비작동): 다음 단계 카드: [감사](../../../implementation/STEWARD_ENTRY_DOORS.md#audit). 이 정의는 감사 스택의 속성 계층입니다. 3계층 그림: [제XVI조](../core_06_rights_part_c.md#audit-three-layers)(*감사, 투명성 및 독립적 검증*).
 
@@ -96,7 +96,7 @@
 - **어떻게 측정하고 평가하는가**
   - **일차 측정:** [감독 측정 가족](apex_oversight_leg.md#oversight-measurement-family) — *감지자는 체계가 내세우는 것을 보고, 확인하고, 의지할 수 있는가?* 여기서는 바깥에서 체계가 한 일을 실질 시간, 상태, 맥락을 가로질러 재구성하고 점검할 수 있는지 묻는다 — 내세운 준수가 실제 능력에 놓이는지, 서류만이 아닌지를 포함.
 
-    **일차 평가:** 관련 조건과 [영향받는 쪽](../../../definitions/collective_choice_and_association.md#stakeholder)을 가로질러 작동해야 한다. [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)과 [감독](apex_oversight_leg.md#oversight-constitutional)에 관련된 조건을 포함. 다음을 가로질러 실질 실패, [위험](../../../core_05.040_band_continuity.md#risk), 헌법 어긋남을 찾으라:
+    **일차 평가:** 관련 조건과 [영향받는 쪽](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder)을 가로질러 작동해야 한다. [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)과 [감독](apex_oversight_leg.md#oversight-constitutional)에 관련된 조건을 포함. 다음을 가로질러 실질 실패, [위험](../../../core_05.040_band_continuity.md#risk), 헌법 어긋남을 찾으라:
     - [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries);
     - 운영 상태; 그리고
     - [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건).
@@ -106,10 +106,10 @@
       - 서류 통제;
       - 비상 관행; 또는
       - 관찰할 수 없는 주장.
-  - **이차 측정:** [확인 가능성](transparency_and_audit.md#확인-가능성), [증거 보존](transparency_and_audit.md#증거-보존), 그리고 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability) — 어떤 감사 채널이 서류에 있어도 감사 가능성이 실패했음을 보일 수 있는 다른 점검.
+  - **이차 측정:** [확인 가능성](transparency_and_audit.md#확인-가능성), [증거 보존](transparency_and_audit.md#증거-보존), 그리고 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — 어떤 감사 채널이 서류에 있어도 감사 가능성이 실패했음을 보일 수 있는 다른 점검.
 
     **이차 평가:** 일차 답을 점검할 때:
-    - 책임 있는 관리가 반복 가능한 견줄 수 있는 측정에 기대는 곳, 감사 경로는 시간에 따른 변동을 검토하고, 내세워진 곳에서 문턱으로 켜진 후속을 받쳐야 한다 ([제1장 §9.3 제도 발전](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [비례](../../../definitions/harm_and_proportionality.md#proportionality)); 그리고
+    - 책임 있는 관리가 반복 가능한 견줄 수 있는 측정에 기대는 곳, 감사 경로는 시간에 따른 변동을 검토하고, 내세워진 곳에서 문턱으로 켜진 후속을 받쳐야 한다 ([제1장 §9.3 제도 발전](../core_01_c_stewardship_capacity_principles.md#162-institutional-development); [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)); 그리고
     - 감사 덮임이 중요한 평가 기준, 구성 요소, 의존, 행위자, 조건, 효과에 닿는지, 그리고 독립 [확인 가능성](transparency_and_audit.md#확인-가능성)과 [감독](apex_oversight_leg.md#oversight-constitutional)에 가용한지 확인하라.
   - **삼차 측정:** [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈) — 표본, 지표, 또는 의식 검토가 실무 재구성을 대신하는 곳.
 
@@ -141,7 +141,7 @@
       - 상태;
       - 맥락; 또는
       - [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건);
-    - [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)을 억누르거나 감사 가능한 확인을 꺾으면서 최고효력이나 준수를 주장함.
+    - [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)을 억누르거나 감사 가능한 확인을 꺾으면서 최고효력이나 준수를 주장함.
   - **삼차 실패:** [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈)이 합리적으로 관찰되는 곳에서 감사 표본이나 「지표가 괜찮아 보인다」를 결정적으로 다룸.
 
 ---
@@ -157,7 +157,7 @@
 
 - 무리 구성 요소: [Def.O1 *투명, 감사 가능성, 확인*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 하류: 감독 측정 가족 (*헌법 측정으로서의 평가 덮임*); [제7장 §3 전체 체계 인증 평가](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (*SAC 전체 체계 평가*); [제7장 B부분 §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*체계 인증 기록 위의 소견*); [CS-5 — 설계, 시험, 확인, 배치](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md) (*시험, 스트레스, 회귀 덮임*).
-- 함께 읽기: [감사 가능성](transparency_and_audit.md#감사-가능성), [체계 정합 인증](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [범위 증서](../../../core_03.000_definitions_home.md#continuity-band), [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries), [체계 경계 완전성](../../../core_05.040_band_continuity.md#system-boundary-integrity), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건), [체계 창설](../../../definitions/collective_choice_and_association.md#system-creation-constitutional), 그리고 [사업 창설](../../../definitions/collective_choice_and_association.md#business-creation-constitutional).
+- 함께 읽기: [감사 가능성](transparency_and_audit.md#감사-가능성), [체계 정합 인증](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [범위 증서](../../../core_03.000_definitions_home.md#continuity-band), [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries), [체계 경계 완전성](../../../core_05.040_band_continuity.md#system-boundary-integrity), [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건), [체계 창설](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation-constitutional), 그리고 [사업 창설](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation-constitutional).
 
 </details>
 
@@ -215,7 +215,7 @@
 
 - 다운스트림: 원칙: [2.1. 협상 불가능한 제약: 안전과 진실](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth), [13. 헌법 충돌 해결 프로세스](../core_01_b_interaction_interpretation.md#13-constitutional-collision-resolution-process) 및 [13.2.1 인식적 무결성 보존](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity), 여기서 중요한 관련 증거는 진실, 안전, 검토 및 수정을 위해 계속 사용할 수 있어야 합니다.
 - 무리 구성 요소: [Def.O1 *투명, 감사 가능성, 확인*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
-- 함께 읽기: [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [투명](transparency_and_audit.md#투명), [책무](apex_accountability_leg.md#accountability), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [절차 공정](../../../definitions/community_and_fairness.md#procedural-fairness-constitutional), [보호 신고(내부고발)](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing), 그리고 [구제와 시정](../../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
+- 함께 읽기: [감사 가능성](transparency_and_audit.md#감사-가능성), [확인 가능성](transparency_and_audit.md#확인-가능성), [투명](transparency_and_audit.md#투명), [책무](apex_accountability_leg.md#accountability), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [절차 공정](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness-constitutional), [보호 신고(내부고발)](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing), 그리고 [구제와 시정](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional).
 
 </details>
 
@@ -267,7 +267,7 @@
 
 - 무리 구성 요소: [Def.O1 *투명, 감사 가능성, 확인*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 하류: **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** (*Class A/B/C 체계를 위한 Type O 기준선*); **[CS-2 Part B — Type O](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)** (*유형화와 O/E/G 관계*); [제7장 §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation) (*데이터 유형과 취급 평가*); [제7장 B부분 §6](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record) (*인증 기록*); [제7장 B부분 §6.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability) (*투명, 감사 가능성, 다툴 수 있음*).
-- 함께 읽기: [투명](transparency_and_audit.md#투명), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [감사 가능성](transparency_and_audit.md#감사-가능성), [위험 공개](transparency_and_audit.md#위험-공개), [범위 증서](../../../core_03.000_definitions_home.md#continuity-band), [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries), [체계 정합 인증](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [체계 인증 기록](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [체계 분류 기록](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [체계 데이터 유형 기록](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [분류에 맞춰 세기 조절된 거버넌스](materiality_and_scrutiny.md#분류에-맞춰-세기-조절된-거버넌스), 그리고 **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 정보 유형과 취급** (**Type O**).
+- 함께 읽기: [투명](transparency_and_audit.md#투명), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [감사 가능성](transparency_and_audit.md#감사-가능성), [위험 공개](transparency_and_audit.md#위험-공개), [범위 증서](../../../core_03.000_definitions_home.md#continuity-band), [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries), [체계 정합 인증](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional), [체계 인증 기록](../../../core_05.040_band_continuity.md#system-certification-record-constitutional), [체계 분류 기록](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [체계 데이터 유형 기록](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [분류에 맞춰 세기 조절된 거버넌스](materiality_and_scrutiny.md#분류에-맞춰-세기-조절된-거버넌스), 그리고 **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 정보 유형과 취급** (**Type O**).
 
 </details>
 
@@ -314,9 +314,9 @@
     **일차 평가:** 공개된 공개를 [범위 증서](../../../core_03.000_definitions_home.md#continuity-band), 배정된 등급, [체계 경계](../../../core_05.040_band_continuity.md#system-boundaries)의 인증된 범위에 견주라. **[CS-2 Part A §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md)** 아래 **Class A**, **Class B**, 또는 **Class C** 체계에 **Type O** 기준선이 적용되는 곳, 확인하라:
     - [범위 증서](../../../core_03.000_definitions_home.md#continuity-band), [체계 분류 기록](../../../core_05.040_band_continuity.md#system-classification-record-constitutional), [체계 데이터 유형 기록](../../../core_05.040_band_continuity.md#system-data-types-record-constitutional), [체계 인증 기록](../../../core_05.040_band_continuity.md#system-certification-record-constitutional) (또는 요구되는 내용)의 쓸 수 있는 공개 보기가 공개 기준선 충실도에 있는지;
     - 목적, 의존 구조, 운영 상태, 실질 위험, 성과, 실패, 거버넌스, 감사 결과, 영향받는 쪽 효과, 헌법 준수가 각각 기준선 깊이로 덮이는지;
-    - 적법한 대체가 여전히 의미 있는 책무와 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)을 받치는지; 그리고
+    - 적법한 대체가 여전히 의미 있는 책무와 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)을 받치는지; 그리고
     - 적법한 공개 기반시설이 있는 곳에서 무료 온라인 가용성이 버티는지.
-  - **이차 측정:** [투명](transparency_and_audit.md#투명), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [인식 완전성](truth_and_publication.md#인식-완전성), [감사 가능성](transparency_and_audit.md#감사-가능성), 그리고 [위험 공개](transparency_and_audit.md#위험-공개) — 어떤 공개 산출물이 있어도 바닥을 꺾을 수 있는 동반 측정.
+  - **이차 측정:** [투명](transparency_and_audit.md#투명), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [인식 완전성](truth_and_publication.md#인식-완전성), [감사 가능성](transparency_and_audit.md#감사-가능성), 그리고 [위험 공개](transparency_and_audit.md#위험-공개) — 어떤 공개 산출물이 있어도 바닥을 꺾을 수 있는 동반 측정.
 
     **이차 평가:** 일차 답을 점검할 때 다음을 찾으라:
     - 얇은 요약;
@@ -349,7 +349,7 @@
 
 - 무리 구성 요소: [Def.O1 *투명, 감사 가능성, 확인*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 하류: 감독 측정 가족 (*헌법 측정으로서의 공개와 보증*); 원칙: [헌법 사원(四元)](../core_00_preamble.md#constitutional-tetrad) — **감독** 다리; [4.1 안전](../core_01_a_values_principles.md#4-safety-harm-constraint); [제7장 §3.1 체계 범위와 위험 요인](../core_09.000_system_alignment_certification_evaluation.md#32-systemic-scope-and-risk-factors) (*SAC 평가·공개 다리*); [제7장 B부분 §6.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents) (*체계 인증 기록 위의 소견 — 따로 이름 붙은 위험 공개 기록이 아님*).
-- 함께 읽기: [위험 평가](../../../core_05.040_band_continuity.md#risk-evaluation), [위험](../../../core_05.040_band_continuity.md#risk), [투명](transparency_and_audit.md#투명), [공개 감독 기준선 공개](transparency_and_audit.md#공개-감독-기준선-공개), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [인식 완전성](truth_and_publication.md#인식-완전성), 그리고 [체계 정합 인증](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
+- 함께 읽기: [위험 평가](../../../core_05.040_band_continuity.md#risk-evaluation), [위험](../../../core_05.040_band_continuity.md#risk), [투명](transparency_and_audit.md#투명), [공개 감독 기준선 공개](transparency_and_audit.md#공개-감독-기준선-공개), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [인식 완전성](truth_and_publication.md#인식-완전성), 그리고 [체계 정합 인증](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional).
 
 </details>
 
@@ -371,7 +371,7 @@
   - **일차 측정:** [감독 측정 가족](apex_oversight_leg.md#oversight-measurement-family) — *감지자는 체계가 내세우는 것을 보고, 확인하고, 의지할 수 있는가?* 여기서는 평가된 체계 위험이 실제로 그것이 필요한 감지자에게 닿는지 묻는다 — 평가가 어딘가에 있는지만이 아니다.
 
     **일차 평가:** 공개가 제때이고, 결정에 관련되며, [투명](transparency_and_audit.md#투명) 아래 실질 이해관계에 맞춰 크기 조절되는지 묻라. [위험 평가](../../../core_05.040_band_continuity.md#risk-evaluation)와 함께 읽으라 — 평가 없는 공개, 또는 공개 없는 평가, 둘 다 실패한다.
-  - **이차 측정:** [위험 평가](../../../core_05.040_band_continuity.md#risk-evaluation), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), 그리고 [인식 완전성](truth_and_publication.md#인식-완전성) — 어떤 위험 문구가 파일에 있어도 공개가 실패했음을 보일 수 있는 다른 점검.
+  - **이차 측정:** [위험 평가](../../../core_05.040_band_continuity.md#risk-evaluation), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), 그리고 [인식 완전성](truth_and_publication.md#인식-완전성) — 어떤 위험 문구가 파일에 있어도 공개가 실패했음을 보일 수 있는 다른 점검.
 
     **이차 평가:** 일차 답을 점검할 때, 위험을 알아야 했던 감지자가 제때에 실제로 이해하지 못하게 하는 텍스트 벽, 묻힌 세부, 내부자만의 채널, 또는 늦은 알림을 찾으라.
 <a id="risk-disclosure-c"></a>
@@ -394,7 +394,7 @@
 
 - 무리 구성 요소: [Def.O1 *투명, 감사 가능성, 확인*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 다운스트림: 원칙: [헌법 사원(四元)](../core_00_preamble.md#constitutional-tetrad) — **감독** 다리; [제1장 §16 책임 있는 관리 심층](../core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)(1.010 §16), [13.2.1 인식적 무결성 보존](../core_01_b_interaction_interpretation.md#1321-preservation-of-epistemic-integrity).
-- 함께 읽기: [인식 완전성](truth_and_publication.md#인식-완전성), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [감사 가능성](transparency_and_audit.md#감사-가능성), [공개 감독 기준선 공개](transparency_and_audit.md#공개-감독-기준선-공개), [위험 공개](transparency_and_audit.md#위험-공개), [확인 가능성](transparency_and_audit.md#확인-가능성), 그리고 **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 정보 유형과 취급** (**Type O** — 열린 공개 감독 기준선 공개 데이터).
+- 함께 읽기: [인식 완전성](truth_and_publication.md#인식-완전성), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [감사 가능성](transparency_and_audit.md#감사-가능성), [공개 감독 기준선 공개](transparency_and_audit.md#공개-감독-기준선-공개), [위험 공개](transparency_and_audit.md#위험-공개), [확인 가능성](transparency_and_audit.md#확인-가능성), 그리고 **[corpus_systems.md](../../../corpus_systems.md), CS-2 — 정보 유형과 취급** (**Type O** — 열린 공개 감독 기준선 공개 데이터).
 
 </details>
 
@@ -405,7 +405,7 @@
 - **그것이 무엇인가**
   - **범위 안:** 영향받는 감지자에게 체계가 바깥으로 어떻게 행동하는지 — 한계, 불확실성, 무엇이 그것에 의존하는지 — 에 대해, 그것이 무엇을 하고 어떤 위험을 만드는지를 이해할 만큼의 정보를 주는 일. 정당한 안전과 보안 한계는 여전히 적용되며, [인식 완전성](truth_and_publication.md#인식-완전성)과 [6.2 인식 공개 제약](../core_01_b_interaction_interpretation.md#132-epistemic-disclosure-constraints)과 일관되어야 한다.
     - 실질 체계, 제도, 포럼 과정, 또는 비슷한 다스려지는 영역이 적법하게 온라인으로 공개할 수 있으면, 그 기준선 투명 공개는 [공개 감독 기준선 공개](transparency_and_audit.md#공개-감독-기준선-공개)가 적용되는 곳에서 등급이 요구하는 접근 수준으로 공중에 무료여야 한다 — 유료 벽 뒤나 내부자에게만이 아니다.
-    - 원자료를 공개하면 적법한 보호를 깨뜨릴 경우, 주관자는 책무나 [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)을 비우지 않고, 합리적으로 가능한 가장 강한 공개 대체를 온라인으로 여전히 공개해야 한다 — 예를 들어:
+    - 원자료를 공개하면 적법한 보호를 깨뜨릴 경우, 주관자는 책무나 [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)을 비우지 않고, 합리적으로 가능한 가장 강한 공개 대체를 온라인으로 여전히 공개해야 한다 — 예를 들어:
       - 합산;
       - 식별 제거;
       - 요약 공개;
@@ -440,7 +440,7 @@
   - **일차 실패:**
     - 영향받는 감지자에게 기능과 위험에 대한 실제 결정 관련 명료 없이, 데이터 덤프, 문서 산, 유료 벽, 또는 내부자만의 접근; 또는
     - 요구되는 곳에서 정보에 기반한 참여나 [감독](apex_oversight_leg.md#oversight-constitutional)을 예견 가능하게 막는 실질 누락이나 공개.
-  - **이차 실패:** [필요성](../../../definitions/harm_and_proportionality.md#necessity)과 [비례](../../../definitions/harm_and_proportionality.md#proportionality)를 충족하지 않고, 실질로 요구되는 명료를 꺾는 안전·보안 틀의 한계.
+  - **이차 실패:** [필요성](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)과 [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)를 충족하지 않고, 실질로 요구되는 명료를 꺾는 안전·보안 틀의 한계.
   - **삼차 실패:** [대리지표 이탈](materiality_and_scrutiny.md#대리지표-이탈)이 합리적으로 관찰되는 곳에서 공개 양이나 형식을 결정적으로 다룸.
 
 ---
@@ -463,7 +463,7 @@
 
 - 무리 구성 요소: [Def.O1 *투명, 감사 가능성, 확인*](transparency_and_audit.md#transparency-auditability-and-verification-cluster).
 - 소유자 층: 실제 검증 액세스를 위한 [제XVI-C조](../core_06_rights_part_c.md#article-xvi-c-verification-accessibility)(*검증 접근성*).
-- 함께 읽기: [감사 가능성](transparency_and_audit.md#감사-가능성), [투명](transparency_and_audit.md#투명), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), [비례](../../../definitions/harm_and_proportionality.md#proportionality), [실행 가능성](../../../definitions/harm_and_proportionality.md#feasibility), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), 그리고 [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건).
+- 함께 읽기: [감사 가능성](transparency_and_audit.md#감사-가능성), [투명](transparency_and_audit.md#투명), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [실행 가능성](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility), [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약), 그리고 [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건).
 
 </details>
 
@@ -474,9 +474,9 @@
 - **그것이 무엇인가**
   - **범위 안:** 체계 행위, 산출, 효과가 [감사 가능성](transparency_and_audit.md#감사-가능성)을 위해 바깥에서 감지되고, 측정되고, 독립으로 확인될 수 있는지. 구성 조건:
     - 독립 확인이 세기 전의 바깥 감지 가능성;
-    - 실무 접근 ([제 XVI-C조](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [실행 가능성](../../../definitions/harm_and_proportionality.md#feasibility));
+    - 실무 접근 ([제 XVI-C조](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [실행 가능성](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - 운영자 자기주장으로부터의 독립;
-    - [비례](../../../definitions/harm_and_proportionality.md#proportionality)와 [실질 영향](materiality_and_scrutiny.md#실질-영향) 아래 비례하는 부담; 그리고
+    - [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)와 [실질 영향](materiality_and_scrutiny.md#실질-영향) 아래 비례하는 부담; 그리고
     - 평범한 스트레스, 오용, [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건) 아래 신뢰성.
   - **범위 밖:**
     - 내부 원격측정이나 운영자 대면 계측만; 또는
@@ -499,11 +499,11 @@
   - **이차 측정:** [감독 측정 가족](apex_oversight_leg.md#oversight-measurement-family) — *감지자는 체계가 내세우는 것을 보고, 확인하고, 의지할 수 있는가?* 여기서는 관찰된 행위가 실무에서 재현 가능한 방법으로 독립 확인될 수 있는지 묻는다.
 
     **이차 평가:** 다음을 하는 방법으로 독립 확인을 확인하라:
-    - 영향받고 적절히 수권된 쪽이 실제로 수행할 수 있음 ([제 XVI-C조](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [실행 가능성](../../../definitions/harm_and_proportionality.md#feasibility));
+    - 영향받고 적절히 수권된 쪽이 실제로 수행할 수 있음 ([제 XVI-C조](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility); [실행 가능성](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility));
     - 내부 주장이나 추론된 의도가 아니라, 바깥에서 감지되는 증거에 놓임;
-    - [비례](../../../definitions/harm_and_proportionality.md#proportionality)와 [실질 영향](materiality_and_scrutiny.md#실질-영향) 아래 체계 영향에 맞춰 크기 조절됨; 그리고
+    - [비례](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)와 [실질 영향](materiality_and_scrutiny.md#실질-영향) 아래 체계 영향에 맞춰 크기 조절됨; 그리고
     - 평범한 스트레스, 오용, [적대적·규모화된·착취된 조건](materiality_and_scrutiny.md#적대적규모화된착취된-조건) 아래 신뢰성 있게 남음.
-  - **삼차 측정:** [감사 가능성](transparency_and_audit.md#감사-가능성), [실질 영향](materiality_and_scrutiny.md#실질-영향), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), 그리고 [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약) — 방법이 명목으로 문서화되어도 확인을 꺾을 수 있는 동반 측정.
+  - **삼차 측정:** [감사 가능성](transparency_and_audit.md#감사-가능성), [실질 영향](materiality_and_scrutiny.md#실질-영향), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), 그리고 [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약) — 방법이 명목으로 문서화되어도 확인을 꺾을 수 있는 동반 측정.
 
     **삼차 평가:** 일차와 이차 답을 점검할 때, 채널이 서류에 있어도 위의 구성 조건 중 어느 것이든 실패하는 확인을 찾아라.
 <a id="observability-c"></a>
@@ -515,7 +515,7 @@
 <a id="verifiability-c"></a>
 - **무엇이 버티어야 하는가**
   - **일차 실패:**
-    - [감사 가능성](transparency_and_audit.md#감사-가능성), [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability), 또는 독립 확인을 꺾는 부족한 바깥 감지 가능성;
+    - [감사 가능성](transparency_and_audit.md#감사-가능성), [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability), 또는 독립 확인을 꺾는 부족한 바깥 감지 가능성;
     - [감사 가능성](transparency_and_audit.md#감사-가능성), [투명](transparency_and_audit.md#투명), 또는 [진실(헌법 제약)](truth_and_publication.md#진실헌법-제약) 아래 확인할 수 없는 주장; 또는
     - 바깥에서 감지되고 독립 확인된 행위의 증명으로 운영자 자기주장을 씀.
   - **이차 실패:**
@@ -525,4 +525,4 @@
     - 낮은 영향에 과도하거나, 높은 영향에 형식적인 부담의 확인;
     - 독립이고 자격 있는 검토자가 요구되는 증거와 접근으로 재현할 수 없는 확인; 또는
     - [합리적으로 예견 가능한](truth_and_publication.md#합리적으로-예견-가능한) 운영, 저하, 규모화, 또는 적대 조건 아래 신뢰할 수 없게 되는 확인.
-  - **삼차 실패:** [다툴 수 있음](../../../definitions/accountability_and_redress.md#contestability)이나 다른 구성 조건이 실무에서 빠진 채 서류에만 있는 확인 채널.
+  - **삼차 실패:** [다툴 수 있음](../../../z_subcore_definitions/accountability_and_redress.md#contestability)이나 다른 구성 조건이 실무에서 빠진 채 서류에만 있는 확인 채널.

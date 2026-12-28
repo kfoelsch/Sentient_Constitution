@@ -33,7 +33,7 @@
   - [§10](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) (*अभिलेख, पुनःप्रमाणन और स्थिति सेतु*);
   - [अध्याय दस](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement) (10.000);
   - [अध्याय तेरह](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (13.000)।
-- इसके साथ पढ़ें: **[CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*प्रचालन रूटिंग, हस्तांतरण, प्रमाणन और प्रतिनिधिक व्यवहार*) तथा **[CF-13.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*अखंडता सुरक्षा, कब्ज़ा-रोधी कार्यवाही और स्व-निर्णय-रोधी सहायता*)।
+- इसके साथ पढ़ें: **[CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*प्रचालन रूटिंग, हस्तांतरण, प्रमाणन और प्रतिनिधिक व्यवहार*) तथा **[CF-13.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*अखंडता सुरक्षा, कब्ज़ा-रोधी कार्यवाही और स्व-निर्णय-रोधी सहायता*)।
 
 </details>
 
@@ -144,7 +144,7 @@ flowchart TB
   - [अध्याय तेरह §4](core_11_forum.md#4-forum-family-definitions--accountability-through-adjudication) (*फोरम परिवार, अखंडता-नेतृत्व वाला संरेखण प्रमाणन, घटक संदर्भण और सत्यापन*);
   - [अध्याय तेरह §3](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture) (*अखंडता-नेतृत्व वाला संरेखण समन्वय और आत्म-निर्णय निषेध*); समयबद्धता मापन परिवार (*समय पर समाधान और विलंब-विरोधी अनुशासन*);
   - [संवैधानिक चतुष्टय](core_00_preamble.md#constitutional-tetrad): **भागीदारी**, **निगरानी**, **जवाबदेही** और **समयबद्धता**;
-  - [चुनौती-योग्यता](../../definitions/accountability_and_redress.md#contestability)।
+  - [चुनौती-योग्यता](../../z_subcore_definitions/accountability_and_redress.md#contestability)।
 - अनुवर्ती:
   - [§7](#7-certification-outcomes) (*परिणाम और संचालन-प्रारंभ द्वार*);
   - [भाग C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (*रिकॉर्ड की सामग्री और अखंडता*);
@@ -207,7 +207,7 @@ flowchart TB
 
 *सरल शब्दों में: किसी प्रणाली को संवैधानिक संरेखण पर खरा प्रमाणित करने के लिए साक्ष्य और हितधारकों की चिंताओं की स्वतंत्र समीक्षा चाहिए। अलग-अलग फोरम प्रकार काम के अपने नियत हिस्से संभालते हैं। प्रभावित संवेदनशील प्राणी परिणाम प्रकाशित होने से पहले साक्ष्य जोड़ सकते हैं और घटक तथा अखंडता चुनौती मार्गों से समीक्षा को चुनौती दे सकते हैं। कोई एक विशेषज्ञता पूरी प्रक्रिया नहीं चला सकती, यहाँ तक कि तकनीकी समीक्षा या अखंडता समन्वय भी नहीं।*
 
-यह अनुभाग प्रणाली-संरेखण प्रमाणन में हर फोरम परिवार की **घटक भूमिका** बताता है। इसमें प्रमाणन, सत्यापन या पुनःप्रमाणन का प्रत्येक दौर—वापसी या गैर-प्रमाणन पर समाप्त होने वाला दौर भी—और [भाग C §8 प्रणाली प्रमाणन रिकॉर्ड](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) के अधीन संबंधित रिकॉर्ड शामिल हैं। ये भूमिकाएँ [§6.2 पर्यवेक्षण क्रम](#62-supervisory-sequence) में योगदान देती हैं। फोरम की पूरी परिभाषाएँ और मार्ग-निर्धारण विवरण [अध्याय तेरह](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*फोरम गठन, फोरम संरचना मानचित्रण और कक्ष संरचना*) तथा [CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*संचालन मार्ग-निर्धारण, हस्तांतरण, प्रमाणन और प्रतिनिधि व्यवहार*) में रहते हैं। यहाँ हर परिवार को प्रमाणन रिकॉर्ड बनाने, पर्यवेक्षण करने या चुनौती देने की सीमित भूमिका मिलती है; कोई परिवार दूसरे का काम अपने में नहीं समेटता।
+यह अनुभाग प्रणाली-संरेखण प्रमाणन में हर फोरम परिवार की **घटक भूमिका** बताता है। इसमें प्रमाणन, सत्यापन या पुनःप्रमाणन का प्रत्येक दौर—वापसी या गैर-प्रमाणन पर समाप्त होने वाला दौर भी—और [भाग C §8 प्रणाली प्रमाणन रिकॉर्ड](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) के अधीन संबंधित रिकॉर्ड शामिल हैं। ये भूमिकाएँ [§6.2 पर्यवेक्षण क्रम](#62-supervisory-sequence) में योगदान देती हैं। फोरम की पूरी परिभाषाएँ और मार्ग-निर्धारण विवरण [अध्याय तेरह](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*फोरम गठन, फोरम संरचना मानचित्रण और कक्ष संरचना*) तथा [CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*संचालन मार्ग-निर्धारण, हस्तांतरण, प्रमाणन और प्रतिनिधि व्यवहार*) में रहते हैं। यहाँ हर परिवार को प्रमाणन रिकॉर्ड बनाने, पर्यवेक्षण करने या चुनौती देने की सीमित भूमिका मिलती है; कोई परिवार दूसरे का काम अपने में नहीं समेटता।
 
 <a id="611-four-seats-in-a-certification"></a>
 
@@ -382,10 +382,10 @@ flowchart TB
 
 समीक्षा के दौरान किया गया हर प्रस्तुतीकरण एक **समीक्षा प्रस्तुतीकरण लॉग** में जाता है, जिसे रिकॉर्ड-आसन धारक प्रणाली प्रमाणन रिकॉर्ड के भाग के रूप में रखता है। लॉग इस प्रकार काम करता है:
 
-- **प्रस्तुतीकरण कहाँ भेजें:** रिकॉर्ड-आसन धारक या किसी नियुक्त फोरम को। प्रस्तुति पाने वाला फोरम उसे प्रणाली के वर्ग से मेल खाने वाले Tier के intake target के भीतर रिकॉर्ड-आसन धारक तक पहुँचाता है ([CF-13.445 §3.1](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*चरण लक्ष्य और बाहरी सीमाएँ*)).
+- **प्रस्तुतीकरण कहाँ भेजें:** रिकॉर्ड-आसन धारक या किसी नियुक्त फोरम को। प्रस्तुति पाने वाला फोरम उसे प्रणाली के वर्ग से मेल खाने वाले Tier के intake target के भीतर रिकॉर्ड-आसन धारक तक पहुँचाता है ([CF-13.445 §3.1](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*चरण लक्ष्य और बाहरी सीमाएँ*)).
 - **रिकॉर्ड-आसन धारक क्या करता है:** प्रस्तुति की तारीख, स्रोत और संबंधित फोरम के साथ लॉग करता है; भेजने वाले को प्राप्ति की सूचना देता है, उसे उस फोरम तक भेजता है और बाद में फोरम ने क्या किया, यह दर्ज करता है।
 - **द्वारपालन नहीं:** रिकॉर्ड-आसन धारक प्रस्तुति की प्रासंगिकता या महत्त्व पर निर्णय नहीं करता और उसे अस्वीकार, हटाने या विलंबित करने से मना है।
-- **गुमनाम और गोपनीय प्रस्तुतियाँ:** भेजने वाला गुमनामी या गोपनीयता माँग सकता है। प्रमुख फोरम के निर्णय तक भेजने वाले की पहचान और प्रस्तुति में उसे उजागर करने वाली जानकारी सभी से—संचालक से भी—छिपी रहती है। यदि प्रमुख फोरम गोपनीयता उचित पाता है, [संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](../../definitions/timing_and_urgency.md#tier-window) में रिपोर्टर की रक्षा के समान, तो पहचान छिपी रहती है और प्रस्तुति फिर भी लॉग व अग्रेषित होती है। यदि गोपनीयता उचित न माने, तो कुछ भी बताने से पहले भेजने वाले को सूचित करता है; भेजने वाला प्रस्तुति वापस ले सकता है। भेजने वाले के विरुद्ध प्रतिशोध या प्रस्तुति में हस्तक्षेप [संरक्षित रिपोर्टिंग प्रतिशोध और पहुँच में हस्तक्षेप](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) है।
+- **गुमनाम और गोपनीय प्रस्तुतियाँ:** भेजने वाला गुमनामी या गोपनीयता माँग सकता है। प्रमुख फोरम के निर्णय तक भेजने वाले की पहचान और प्रस्तुति में उसे उजागर करने वाली जानकारी सभी से—संचालक से भी—छिपी रहती है। यदि प्रमुख फोरम गोपनीयता उचित पाता है, [संरक्षित रिपोर्टिंग (व्हिसलब्लोइंग)](../../z_subcore_definitions/timing_and_urgency.md#tier-window) में रिपोर्टर की रक्षा के समान, तो पहचान छिपी रहती है और प्रस्तुति फिर भी लॉग व अग्रेषित होती है। यदि गोपनीयता उचित न माने, तो कुछ भी बताने से पहले भेजने वाले को सूचित करता है; भेजने वाला प्रस्तुति वापस ले सकता है। भेजने वाले के विरुद्ध प्रतिशोध या प्रस्तुति में हस्तक्षेप [संरक्षित रिपोर्टिंग प्रतिशोध और पहुँच में हस्तक्षेप](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) है।
 - **लॉग कौन देख सकता है:** कोई भी। लॉग रिकॉर्ड के साथ प्रकाशित होता है और [भाग C §8.2 रिकॉर्ड की पारदर्शिता और ऑडिट-क्षमता](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) के प्रकटीकरण नियम लागू होते हैं; इसलिए केवल सुरक्षा या संरक्षा से उचित ठहराई गई सीमा ही किसी प्रविष्टि को देखने से रोक सकती है।
 
 <a id="63-contestability-chain"></a>
@@ -573,7 +573,7 @@ flowchart TB
 
 ##### 7.1.2 पायलट
 
-संचालन आरंभ का नियम [पायलट](../../definitions/system_certification.md#pilot) पर उसी तरह लागू होता है जैसे पूर्ण तैनाती पर। पायलट का प्रमाणन उसके अपने प्रणाली प्रमाणन प्रणाली प्रमाणन अभिलेख पर, [Part A §2.3 पायलट प्रमाणन](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) के अनुरूप दायरे में किया जाता है। उसका प्रमाणन केवल उस अभिलेख में बताए गए दायरे, जनसंख्या और अवधि को कवर करता है। पूर्ण तैनाती के लिए अपना प्रमाणन आवश्यक है, जो पायलट के अभिलेख का उपयोग कर सकता है।
+संचालन आरंभ का नियम [पायलट](../../z_subcore_definitions/system_certification.md#pilot) पर उसी तरह लागू होता है जैसे पूर्ण तैनाती पर। पायलट का प्रमाणन उसके अपने प्रणाली प्रमाणन प्रणाली प्रमाणन अभिलेख पर, [Part A §2.3 पायलट प्रमाणन](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification) के अनुरूप दायरे में किया जाता है। उसका प्रमाणन केवल उस अभिलेख में बताए गए दायरे, जनसंख्या और अवधि को कवर करता है। पूर्ण तैनाती के लिए अपना प्रमाणन आवश्यक है, जो पायलट के अभिलेख का उपयोग कर सकता है।
 
 <a id="72-certification-defects-and-correction"></a>
 
@@ -702,7 +702,7 @@ Part A के किसी भी मूल्यांकन में पा�
 
 ##### 7.4.1 अस्वीकृति और निरसन क्या हैं
 
-**अस्वीकृति** ([प्रमाणन अस्वीकृति](../../definitions/system_certification.md#certification-denial)) गैर-प्रमाणन का परिणाम ([§7 प्रमाणन के परिणाम](#7-certification-outcomes)) है, जो प्रमाणन देने से इनकार करके प्राप्त होता है। **निरसन** ([प्रमाणन निरसन](../../definitions/system_certification.md#certification-revocation)) वापसी का परिणाम है, जो पहले से प्राप्त प्रमाणन वापस लेकर प्राप्त होता है। ये [§7 प्रमाणन के परिणाम](#7-certification-outcomes) में पहले से सूचीबद्ध परिणामों के सरल नाम हैं।
+**अस्वीकृति** ([प्रमाणन अस्वीकृति](../../z_subcore_definitions/system_certification.md#certification-denial)) गैर-प्रमाणन का परिणाम ([§7 प्रमाणन के परिणाम](#7-certification-outcomes)) है, जो प्रमाणन देने से इनकार करके प्राप्त होता है। **निरसन** ([प्रमाणन निरसन](../../z_subcore_definitions/system_certification.md#certification-revocation)) वापसी का परिणाम है, जो पहले से प्राप्त प्रमाणन वापस लेकर प्राप्त होता है। ये [§7 प्रमाणन के परिणाम](#7-certification-outcomes) में पहले से सूचीबद्ध परिणामों के सरल नाम हैं।
 
 <a id="742-when-denial-or-revocation-is-required"></a>
 
@@ -775,7 +775,7 @@ Part A के किसी भी मूल्यांकन में पा�
 
 - **प्रेषण:** मुख्य मंच मामले को प्रमाणन की पहचानी गई समस्या के प्रकार पर अधिकार रखने वाले मंच को भेजता है। यह अध्याय उस मंच के किसी निर्णय को तय नहीं करता।
   - **नामित संज्ञेय व्यक्ति के अधिकार-क्षेत्र वाले मंच को:** जब प्रमाणन-निष्कर्ष इस पर आधारित हो कि किसी संज्ञेय व्यक्ति ने उल्लंघन करने के लिए सिस्टम का उपयोग किया, तो मुख्य मंच तथ्य उस व्यक्ति के अधिकार-क्षेत्र वाले मंच को भेजता है।
-  - **लॉक या अंतरिम रोक की ओर:** उल्लंघन का सत्यापित निष्कर्ष मिलने पर मामला [अध्याय तेरह §6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement) में दिए गए स्थिति-लॉक के पास जाता है। जहाँ केवल [अंतरिम रोक](../../definitions/accountability_and_redress.md#interim-hold) के आधार पूरे हों, वहाँ मामला [अध्याय पंद्रह §5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) के अंतर्गत जाता है।
+  - **लॉक या अंतरिम रोक की ओर:** उल्लंघन का सत्यापित निष्कर्ष मिलने पर मामला [अध्याय तेरह §6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement) में दिए गए स्थिति-लॉक के पास जाता है। जहाँ केवल [अंतरिम रोक](../../z_subcore_definitions/accountability_and_redress.md#interim-hold) के आधार पूरे हों, वहाँ मामला [अध्याय पंद्रह §5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway) के अंतर्गत जाता है।
 
 - **स्थिति-अधिकार:** अस्वीकृति या निरसन अपने-आप किसी की स्थिति नहीं बदलता। केवल [Chapter Eleven](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement) और [Chapter Eleven](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) इसका निर्णय करते हैं। इसके पीछे के तथ्य उल्लंघन-संबंधी स्थिति-अभिलेख में जा सकते हैं, लेकिन केवल [Part C §10 स्थिति से संबंध](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) और उसके सत्यापित-इनपुट द्वार से:
   - छिपाने, धोखाधड़ी वाले साक्ष्य, किसी शर्त के गंभीर उल्लंघन या प्रमाणित दायरे से बाहर संचालन के कारण निरसन वह इनपुट दे सकता है।

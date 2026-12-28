@@ -44,8 +44,8 @@
   - [제XI-E조](core_06_rights_part_b.md#article-xi-e-institutional-formation-and-business-creation) (*기관의 성립과 사업 창설*).
 - 하위 문서: [§1](#1-purpose-and-role)부터 [§11](#11-relationship-to-standing)까지; 제11장 ([11.000](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)); [제15장](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000).
 - 함께 읽을 문서:
-  - [기관 정렬 인증](../../definitions/institutional_certification.md#institutional-alignment-certification) 및
-  - [기관 인증 기록](../../definitions/institutional_certification.md#institutional-certification-record) (*제5장의 의미*);
+  - [기관 정렬 인증](../../z_subcore_definitions/institutional_certification.md#institutional-alignment-certification) 및
+  - [기관 인증 기록](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record) (*제5장의 의미*);
   - **CI-8.205 §6** (*시스템 및 기관 헌장의 내용, 검토, 성립 서식*);
   - **CF-14.425** (*무결성 보호 장치, 포획 방지 운영, 자기 심판 방지 지원*).
 
@@ -80,7 +80,7 @@
   - [기관](../../core_05.040_band_continuity.md#institution);
   - [기관 헌장](../../core_05.040_band_continuity.md#institutional-charter);
   - [시스템 헌장](../../core_05.040_band_continuity.md#system-charter);
-  - [사업 창설](../../definitions/collective_choice_and_association.md#business-creation).
+  - [사업 창설](../../z_subcore_definitions/collective_choice_and_association.md#business-creation).
 
 </details>
 
@@ -123,7 +123,7 @@ flowchart TB
 
 #### 1.1 누가 인증을 받는가
 
-등급 L 이상인 기관은 이 장의 적용 대상이며, 등급은 [§2.1 기관 등급](#21-institution-class)에 따라 정합니다. 여기에는 시스템을 전혀 운영하지 않는 기관도 포함됩니다. 인용할 시스템 인증 기록은 없으며, 기관 자체의 영향에 따라 등급이 정해집니다. 기관의 **포트폴리오**는 기관이 운영하거나, 책임 있게 관리하거나, 실질적으로 통제하는 시스템의 집합입니다([포트폴리오](../../definitions/efficiency_capacity_dependency.md#portfolio)).
+등급 L 이상인 기관은 이 장의 적용 대상이며, 등급은 [§2.1 기관 등급](#21-institution-class)에 따라 정합니다. 여기에는 시스템을 전혀 운영하지 않는 기관도 포함됩니다. 인용할 시스템 인증 기록은 없으며, 기관 자체의 영향에 따라 등급이 정해집니다. 기관의 **포트폴리오**는 기관이 운영하거나, 책임 있게 관리하거나, 실질적으로 통제하는 시스템의 집합입니다([포트폴리오](../../z_subcore_definitions/efficiency_capacity_dependency.md#portfolio)).
 
 - **등급 A, B, C 및 L:** 절차가 적용되며 [§2.2 등급별 규모 조정](#22-scaling-by-class)에 따라 규모를 조정합니다.
 - **등급 P:** 절차의 이용을 권장하며 자발적으로 이용할 수 있습니다. 등급 L 이상으로 재분류되거나 기관이 자발적으로 헌법 준수를 주장하면 의무가 됩니다. 새로운 실질 권한을 맡기로 한 등급 P 기관은 [§9.2.2 새로운 실질 권한에 따른 재인증](#922-recertification-for-new-material-authority)의 통지를 하는 시점에 최소 등급 L로 재분류됩니다. 그 권한은 정의상 실질적([§9.2.1 새로운 실질 권한에 해당하는 것](#921-what-counts-as-new-material-authority))이고, 어느 영역에서든 실질적인 기관은 최소 등급 L이기 때문입니다([§2.1 기관 등급](#21-institution-class), 항목 2). 이 재분류는 통지 시점부터 통지가 승인 전에 철회되거나, 해당 권한이 승인되지 않는 때까지 지속됩니다. 단, 그 권한이 한 번도 행사되지 않았어야 합니다. 그러면 기관은 등급 P로 돌아가며 제한적인 최초 인증 기간은 끝납니다. 새 통지를 하면 기간이 다시 시작됩니다. 승인 없이 권한을 행사하면 [§9.2.2 새로운 실질 권한에 따른 재인증](#922-recertification-for-new-material-authority)(*통지 없이 또는 승인 전에*)에 따른 판단 대상으로 남습니다. 이는 [제9장 A부 §1 목적과 역할](core_09.000_system_alignment_certification_evaluation.md#1-purpose-and-role)에 대응합니다.
@@ -285,7 +285,7 @@ flowchart TB
      - 실제로 직위 보유자를 지휘하는 자;
      - 직위 보유자가 급여와 승진을 받는 기준;
      - 직위 보유자가 해당 기능에서 검증 가능하게 수행한 일; 그리고
-     - 직위 보유자를 포함하여 [보호된 신고](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)를 했거나 위법·위헌 지시를 거부한 사람([제1장 §17.5 저항 의무](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))이 그 때문에 불이익을 받았는지.
+     - 직위 보유자를 포함하여 [보호된 신고](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)를 했거나 위법·위헌 지시를 거부한 사람([제1장 §17.5 저항 의무](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))이 그 때문에 불이익을 받았는지.
    - 적용 대상 직위가 없는 직원은 한 명씩 점검하지 않습니다. [제7장 §5.6 직원 보호 장치 점검](core_07_charters.md#56-staff-safeguards-check)에서 이들을 다루며, 포럼은 같은 방식으로 실제 운영에 비추어 이를 검증합니다. 다음을 묻습니다.
      - 기관의 임명, 급여, 승진, 해임 규칙이 명시된 목적에 반하는 업무를 보상하지 않는가;
      - 보호된 신고 경로가 존재하며, 그 경로를 이용했거나 위법·위헌 지시를 거부한 직원이 불이익을 받지 않았는가; 그리고
@@ -300,7 +300,7 @@ flowchart TB
    - 항목 3, 4, 5는 이 항목과 함께 검토하며, 그중 하나에서 확인한 사실을 다른 항목에서 다시 판단하지 않습니다.
 8. **기관 자체의 기관 의무:**
    - 채택된 기관 문서가 기관에 부과한 기관 의무의 준수 여부는 관찰된 운영으로 검사하며, 자기 확인 진술만으로 인정하지 않는다. 해당 의무는 **CI-8.210** (*이해상충 무결성, 포획 방지 및 반부패*), **CI-6.205** (*투명성, 참여, 접근 가능한 이의제기 및 서비스 경로*), **CI-6.215** (*자원 관리 및 유인 무결성*), **CI-13.205** (*구제 체계 및 기관의 시정 역량*)이다.
-   - 검사는 기관의 감독, 책임, 참여 및 적시성 경로가 존재하고 실제 사용 가능하며 기관이 스스로 명시한 기간 내에 응답하는지 묻는다. 해당 기간은 기관 등급의 최소 기간보다 길 수 없다([제XXVI-C조](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*적시 해결 및 지연 방지 기준선*) 및 [CF-15.445 §3.1 단계 목표 및 상한](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)의 해당 등급 목표). 이를 넘는 기간을 명시한 것 자체가 조사결과가 된다.
+   - 검사는 기관의 감독, 책임, 참여 및 적시성 경로가 존재하고 실제 사용 가능하며 기관이 스스로 명시한 기간 내에 응답하는지 묻는다. 해당 기간은 기관 등급의 최소 기간보다 길 수 없다([제XXVI-C조](core_06_rights_part_e.md#article-xxvi-c-timely-resolution-and-anti-delay-floor) (*적시 해결 및 지연 방지 기준선*) 및 [CF-15.445 §3.1 단계 목표 및 상한](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)의 해당 등급 목표). 이를 넘는 기간을 명시한 것 자체가 조사결과가 된다.
    - 서류상으로만 존재하는 경로, 접근할 수 없는 경로, 제때 응답하지 않는 경로는 각각 판단 사항입니다.
    - 의무는 해당 문서에 그대로 두고 인용할 뿐 다시 서술하지 않습니다. 항목 3부터 5까지에서 판단한 사실은 이 항목에서 다시 판단하지 않습니다.
 
@@ -693,7 +693,7 @@ flowchart TB
 
      해당 포럼만 정지, 관재, 구조적 분리, 해산을 결정합니다. 이 장은 그러한 조치를 만들지 않습니다.
    - **특정 지각 존재를 관할하는 포럼으로:** 인증 판단이 진정성이 없는 보유자 또는 지각 존재가 위반을 수행하기 위해 기관을 사용한 데 근거하는 경우, 주관 포럼은 해당 사실도 그 지각 존재를 관할하는 포럼에 회부한다.
-   - **잠금 또는 임시 보류로:** 위반 사실이 검증된 경우 사안은 [제13장 §6.5 특별 잠금](../../core_13.000_standing_integration.md#65-special-locks)에 따른 기관 권한 지위 잠금으로 간다. [임시 보류](../../definitions/accountability_and_redress.md#interim-hold)의 근거만 충족하는 경우 [제15장 §5 지정 지성체의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 따른 임시 보류로 간다. 보류는 해당 지성체의 권한에 근거하며, 기관에 근거하지 않는다.
+   - **잠금 또는 임시 보류로:** 위반 사실이 검증된 경우 사안은 [제13장 §6.5 특별 잠금](../../core_13.000_standing_integration.md#65-special-locks)에 따른 기관 권한 지위 잠금으로 간다. [임시 보류](../../z_subcore_definitions/accountability_and_redress.md#interim-hold)의 근거만 충족하는 경우 [제15장 §5 지정 지성체의 경로에 대한 임시 보류](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 따른 임시 보류로 간다. 보류는 해당 지성체의 권한에 근거하며, 기관에 근거하지 않는다.
 6. **궤적:** [§11 궤적과의 관계](#11-relationship-to-standing)를 통해서만 적용됩니다. 최초 인증의 거부도 마찬가지입니다. 그 근거가 된 판단은 다른 결과와 같은 조건으로 [§11.2 모든 인증 결과](#112-every-certification-outcome)에 따른 입력을 제공할 수 있습니다.
 
 인증되지 않음 상태인 기관도 존재하고, 기관 헌장을 공개하고, 운영하고, 제9장 B부 §7.4(*영구 금지 아님*)의 조건으로 다시 신청할 수 있습니다. 새로운 실질 권한은 재인증이 승인할 때까지 행사할 수 없습니다([§9.2.2 새로운 실질 권한에 따른 재인증](#922-recertification-for-new-material-authority)).
@@ -719,7 +719,7 @@ flowchart TB
   - [CS-6.310 B부 §9.3 O 유형](../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data).
 - 하위 문서: [§9](#9-recertification-and-reopening); [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing).
 - 함께 읽을 문서:
-  - [기관 인증 기록](../../definitions/institutional_certification.md#institutional-certification-record);
+  - [기관 인증 기록](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record);
   - [헌장 역할 지도](../../core_05.040_band_continuity.md#charter-role-map).
 
 </details>
@@ -783,9 +783,9 @@ flowchart TB
   - [제1장 §19.6 소유권 또는 구조가 바뀔 때 책임 유지하기](core_01_c_stewardship_capacity_principles.md#196-keeping-responsibility-when-ownership-or-structure-changes) (1.010 §19.6).
 - 하위 문서: [§10](#10-challenging-a-certification); [§11](#11-relationship-to-standing); [제15장](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000).
 - 함께 읽을 문서:
-  - [재인증](../../definitions/system_certification.md#recertification);
-  - [잠정 인증](../../definitions/system_certification.md#provisional-certification);
-  - [완전 인증](../../definitions/system_certification.md#full-certification);
+  - [재인증](../../z_subcore_definitions/system_certification.md#recertification);
+  - [잠정 인증](../../z_subcore_definitions/system_certification.md#provisional-certification);
+  - [완전 인증](../../z_subcore_definitions/system_certification.md#full-certification);
   - **CF-14.435 §6** (*자기 조사 금지*).
 
 </details>
@@ -844,7 +844,7 @@ flowchart TB
 - **직위 보유자 관련 사건:**
   - 적용 대상 직위 보유자의 변경;
   - 직위 보유자를 통제하는 자의 변경;
-  - 검증된 궤적 잠금 또는 직위 보유자에 대한 [임시 보류](../../definitions/accountability_and_redress.md#interim-hold); 또는
+  - 검증된 궤적 잠금 또는 직위 보유자에 대한 [임시 보류](../../z_subcore_definitions/accountability_and_redress.md#interim-hold); 또는
   - 성립 심사 진술이 거짓이거나 불완전하다는 판단.
 - **준비태세 사건:** [제9장 B부 §7.3 시정 준비태세: 의지와 시정 역량](core_09.005_system_alignment_certification_record_process.md#73-remediation-readiness-willingness-and-capacity-to-correct)에 따릅니다.
   - 증명 절차 또는 인증 조건의 기한을 놓친 경우; 또는
@@ -889,16 +889,16 @@ flowchart TB
   - **허가하되 거부하지 않음:** 자동화된 선별은 새 권한을 즉시 또는 현재 기관 인증 기록이 이미 뒷받침하는 인증 조건과 함께 허가할 수 있다. 선별만으로 장애 요소([§9.2.3 새로운 중대한 권한의 허가를 막는 장애 요소](#923-blockers-to-clearing-new-material-authority) 참조)를 제시하거나 허가를 거부할 수 없다. 선별은 잠재적 장애 요소를 표시할 수 있지만, 표시 내용을 살핀 뒤 선도 포럼의 지성체 검토자만 장애 요소를 제시할 수 있다.
   - **등급 A, B, C:** 주관 포럼의 감지자 검토자가 모든 승인 처리를 확인해야 공식 답변으로 인정됩니다. 이 등급의 기관과 새 권한에 따라 이 등급에 들어가는 기관에 모두 적용됩니다. 확인에도 접수 목표 기한이 적용됩니다. 검토자는 이미 검증 또는 승인 좌석을 보유한 주관 포럼에 속하며, [§6.1 기관 인증의 네 좌석](#61-four-seats-in-an-institutional-certification)에 따라 기관과 독립되어야 합니다.
   - **등급 L, P:** 자동 승인 처리는 확인 없이 공식 답변으로 인정됩니다. 등급 P 기관은 통지할 때 최소 등급 L로 재분류되므로([§1.1 누가 인증을 받는가](#11-who-is-certified)) 등급 L 규칙이 적용됩니다.
-  - **예외적인 상황:** 자동 검토가 차단 가능성을 표시하거나, 권한이 기존에 포함되었는지 또는 실질적인지 판단할 수 없거나, 기관 또는 영향받는 감지자가 검토를 요청하는 경우에는 모든 등급에서 감지자 검토자가 사안을 맡습니다. 검토 요청에는 요청일부터 계산한 [해당 접수 목표 기한](../../definitions/timing_and_urgency.md#tier-window) 안에 답변합니다. 이 요청은 등급별 기간을 연장하지 않습니다.
+  - **예외적인 상황:** 자동 검토가 차단 가능성을 표시하거나, 권한이 기존에 포함되었는지 또는 실질적인지 판단할 수 없거나, 기관 또는 영향받는 감지자가 검토를 요청하는 경우에는 모든 등급에서 감지자 검토자가 사안을 맡습니다. 검토 요청에는 요청일부터 계산한 [해당 접수 목표 기한](../../z_subcore_definitions/timing_and_urgency.md#tier-window) 안에 답변합니다. 이 요청은 등급별 기간을 연장하지 않습니다.
   - **동일한 기관 인증 기록과 동일한 시계:** 기관 인증 기록에는 수행된 점검이 기록되므로 자동 허가도 다른 결정처럼 이의를 제기할 수 있다. 자동화는 접수 목표나 등급별 기간을 연장하지 않는다. 선별 시스템이 중단되거나 응답하지 못하면 아래 항목에 따른 응답 누락이다. 포럼은 자신이 사용하는 다른 시스템과 마찬가지로 해당 선별 시스템에도 책임을 진다([§6.3 기관으로서의 포럼, 인증자 및 기록 사무소](#63-forums-certifiers-and-record-offices-as-institutions)).
 - **대기:** 재인증이 승인할 때까지 기관은 새 권한을 행사하지 않습니다.
   - **모든 등급에 대기 적용:** 예외 등급은 없으며 비상이나 긴급 상황도 대기를 해제하지 않습니다.
   - **나머지 활동은 계속:** 기관의 기존 활동은 계속됩니다([§1.2 설립 또는 운영에 대한 허가나 관문이 아님](#12-no-permission-and-no-gate-on-forming-or-running)).
   - **보호 조치는 기다리지 않음:** 영향받는 감지자에 대한 포럼의 긴급 보호는 재인증을 기다리지 않습니다([제9장 B부 §6.2 감독 순서](core_09.005_system_alignment_certification_record_process.md#62-supervisory-sequence)). 이는 감지자를 보호하는 조치이지 기관이 권한을 조기에 행사할 근거가 아닙니다.
-- **허가 시 공개:** 선도 포럼은 당장의 허가를 포함하여 허가할 때마다 즉시 공개하고 [§10 인증에 대한 이의제기](#10-challenging-a-certification)의 이의제기 경로를 연다. 기관은 허가 즉시 권한을 행사할 수 있으며 통지 기간이나 이의 결정까지 기다리지 않는다. 영향을 받는 지성체는 다른 결정과 마찬가지로 허가에 이의를 제기하고 정지 또는 임시 보호를 요청할 수 있으며, 그 요청은 기다리지 않는다([§9.2.2 새로운 중대한 권한에 따른 재인증](#922-recertification-for-new-material-authority), *보호는 기다리지 않는다*). 공개 시 선도 포럼은 알고 있는 영향을 받는 지성체와 관련 시스템의 포럼에 허가 사실도 통지한다. 정지 또는 임시 보호 요청은 해당 접수 목표([CF-15.445 §3.1 단계 목표 및 상한](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)) 또는 해당되는 경우 비상 설정의 한도 내에 답변한다.
+- **허가 시 공개:** 선도 포럼은 당장의 허가를 포함하여 허가할 때마다 즉시 공개하고 [§10 인증에 대한 이의제기](#10-challenging-a-certification)의 이의제기 경로를 연다. 기관은 허가 즉시 권한을 행사할 수 있으며 통지 기간이나 이의 결정까지 기다리지 않는다. 영향을 받는 지성체는 다른 결정과 마찬가지로 허가에 이의를 제기하고 정지 또는 임시 보호를 요청할 수 있으며, 그 요청은 기다리지 않는다([§9.2.2 새로운 중대한 권한에 따른 재인증](#922-recertification-for-new-material-authority), *보호는 기다리지 않는다*). 공개 시 선도 포럼은 알고 있는 영향을 받는 지성체와 관련 시스템의 포럼에 허가 사실도 통지한다. 정지 또는 임시 보호 요청은 해당 접수 목표([CF-15.445 §3.1 단계 목표 및 상한](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)) 또는 해당되는 경우 비상 설정의 한도 내에 답변한다.
 - **허가 추정:** 권한은 허가된 것으로 추정한다. 선도 포럼은 기관 인증 기록에 기재한 증거로 [§9.2.3 새로운 중대한 권한의 허가를 막는 장애 요소](#923-blockers-to-clearing-new-material-authority)에 열거된 장애 요소를 입증하는 경우에만 허가를 거부할 수 있다. 장애 요소에 연결된 인증 조건으로 문제를 억제할 수 있다면 권한은 거부되지 않고 해당 조건과 함께 허가된다.
 - **승인의 의미:** 재인증은 인증 조건을 붙이거나 붙이지 않은 잠정 또는 완전 인증으로 종결되며, 권한 행사 전에 충족해야 하는 인증 조건은 모두 독립적으로 검증됩니다.
-- **포럼이 기한 내 응답하지 않는 경우:** 선도 포럼은 해당 접수 목표([CF-15.445 §3.1 단계 목표 및 상한](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) 내에 공식 답변을 해야 한다. 답변은 권한을 허가하거나, 인증 조건과 함께 허가하거나, 근거 증거를 명시해 장애 요소를 제시한다. 장애 요소를 제시하는 답변은 기관에 답변할 기회를 주며 포럼은 위 등급별 기간 안에 결정한다.
+- **포럼이 기한 내 응답하지 않는 경우:** 선도 포럼은 해당 접수 목표([CF-15.445 §3.1 단계 목표 및 상한](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) 내에 공식 답변을 해야 한다. 답변은 권한을 허가하거나, 인증 조건과 함께 허가하거나, 근거 증거를 명시해 장애 요소를 제시한다. 장애 요소를 제시하는 답변은 기관에 답변할 기회를 주며 포럼은 위 등급별 기간 안에 결정한다.
   - **당분간 승인:** 접수 목표 기한까지 공식 답변이 없거나, 명시된 차단 요인을 등급별 기간 안에 결정하지 못하면 [제9장 B부 §7.2 인증 결함과 시정](core_09.005_system_alignment_certification_record_process.md#72-certification-defects-and-correction)에 따른 임시 보호와 의존 제한을 두고 권한을 당분간 승인합니다.
   - **포럼 결함:** 목표 또는 기간을 놓치는 것은 기관의 과실이 아니라 포럼의 결함이다. 이는 기록하고 시정하며 [제15장 §6 적시 해결, 중요도 단계 및 지연 방지 규율](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (*기한 초과 검토*)에 따라 검토한다.
   - **다른 포럼으로 이관:** 재인증 요청은 같은 계열의 다른 포럼으로 이관된다([제15장 §3 이관, 통합 및 조정](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture)). 해당 포럼은 이관일을 기준으로 기관 등급에 적용되는 정규 기간 안에 재인증을 진행한다.
@@ -950,7 +950,7 @@ flowchart TD
 - 포럼의 재인증 비용이나 업무량; 또는
 - 공개 경로를 통해 제기한 판단에 대한 선의의 이의([제9장 B부 §7.3.1 의지](core_09.005_system_alignment_certification_record_process.md#731-willingness)).
 
-**보류 및 잠금은 계속 적용된다.** **제XI-E조** (*기관 설립 및 사업 창출*)의 세 가지 좁은 관문은 각자 정한 조건에 따라 적용된다. [임시 보류](../../definitions/accountability_and_redress.md#interim-hold) 또는 특정 지성체에 대한 지위 잠금은 그 지성체가 관문이 설정된 경로에서 새 권한을 취하거나 행사하는 것을 금지한다. 금지는 지성체에 적용되며 기관에는 적용되지 않는다. 따라서 다른 보유자에 대해서는 권한을 여전히 허가할 수 있다.
+**보류 및 잠금은 계속 적용된다.** **제XI-E조** (*기관 설립 및 사업 창출*)의 세 가지 좁은 관문은 각자 정한 조건에 따라 적용된다. [임시 보류](../../z_subcore_definitions/accountability_and_redress.md#interim-hold) 또는 특정 지성체에 대한 지위 잠금은 그 지성체가 관문이 설정된 경로에서 새 권한을 취하거나 행사하는 것을 금지한다. 금지는 지성체에 적용되며 기관에는 적용되지 않는다. 따라서 다른 보유자에 대해서는 권한을 여전히 허가할 수 있다.
 
 포럼이 허가하지 않기로 결정하기 전에 기관에 장애 요소와 증거를 알리고 등급별 기간 안에 답변할 기회를 준다. 결정 이유는 기관 인증 기록에 명시한다([제9장 파트 C §8.1 최소 기록 내용](core_09.010_system_alignment_certification_record_recertification.md#81-minimum-record-contents)).
 
@@ -1066,7 +1066,7 @@ flowchart TD
 
 - **실질적인 경우만:** 판단이 기관 시스템에 미치는 영향에 따라 실질적이고 기관 등급에 비례하는 경우에만 시스템을 다시 엽니다. 최초 제출에서 기록하고 시정한 사소한 판단은 해당하지 않습니다.
 - **판단 하나당 한 번:** 판단 하나로 시스템마다 한 번씩만 다시 엽니다. 이 절에 따라 다시 열린 검토에서 내린 원인 판단이나 결함은 그 판단에 대한 이 절의 새 계기가 되지 않습니다. 아래의 통지를 하지 않은 것은 항목 3에 따른 결함이지 같은 판단에 대한 새 계기가 아닙니다. 재개 검토의 결과 시스템 인증이 실패하거나 철회되어도 해당 시스템 사건은 [§9.2 재개 계기](#92-reopening-triggers)와 [§9.5 시스템 인증에서 이어지는 연쇄](#95-cascade-from-system-certifications)에 따른 인용 시스템 사건입니다.
-- **즉시 통지:** 기관 인증이 거부되거나 취소된 경우 이는 [§7.5 기관에 대한 거부 및 취소의 효과](#75-effects-of-denial-and-revocation-for-an-institution) (항목 2)와 같은 통지다. 기관의 통치 권한자는 위반 사실을 각 해당 시스템 인증 심사의 선도 포럼에 알리고 시스템 검토 재개를 요청한다. 통지는 즉시 이루어진다. 통지가 없으면 결정을 내린 포럼이 기관 등급에 해당하는 접수 목표([CF-15.445 §3.1 단계 목표 및 상한](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)) 안에 결정 시점부터 각 해당 선도 포럼과 기관 심사 선도 포럼에 통지한다. 해당 선도 포럼이 없는 경우(P등급 기관, 첫 기간 안에 있는 기관 또는 시스템, 만료된 심사) 결정을 내린 포럼은 [§6.2 포럼 역할 및 순서](#62-forum-roles-and-sequence)에 따라 해당 심사를 맡게 될 포럼에 재개 검토를 회부한다. 통지하지 않은 통치 권한자는 항목 3(책임 있는 권한자)에 따른 결함이 있으며 [§9.4 회피 금지](#94-non-evasion)가 적용된다.
+- **즉시 통지:** 기관 인증이 거부되거나 취소된 경우 이는 [§7.5 기관에 대한 거부 및 취소의 효과](#75-effects-of-denial-and-revocation-for-an-institution) (항목 2)와 같은 통지다. 기관의 통치 권한자는 위반 사실을 각 해당 시스템 인증 심사의 선도 포럼에 알리고 시스템 검토 재개를 요청한다. 통지는 즉시 이루어진다. 통지가 없으면 결정을 내린 포럼이 기관 등급에 해당하는 접수 목표([CF-15.445 §3.1 단계 목표 및 상한](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)) 안에 결정 시점부터 각 해당 선도 포럼과 기관 심사 선도 포럼에 통지한다. 해당 선도 포럼이 없는 경우(P등급 기관, 첫 기간 안에 있는 기관 또는 시스템, 만료된 심사) 결정을 내린 포럼은 [§6.2 포럼 역할 및 순서](#62-forum-roles-and-sequence)에 따라 해당 심사를 맡게 될 포럼에 재개 검토를 회부한다. 통지하지 않은 통치 권한자는 항목 3(책임 있는 권한자)에 따른 결함이 있으며 [§9.4 회피 금지](#94-non-evasion)가 적용된다.
 - **재개 종료:** 시스템의 선도 포럼은 해당 결정이 그 시스템과 무관한 경우 기관 인증 기록에 간단한 메모를 남겨 해당 접수 목표 안에 재개를 종료할 수 있다.
 - **각 시스템의 재개 검토:** 각 시스템 인증 심사의 선도 포럼은 [제9장 파트 C §9.1 재인증 일정 및 새 시스템 인증 기록](core_09.010_system_alignment_certification_record_recertification.md#91-recertification-schedule-and-the-new-system-certification-record)에 따라 이전 기록과 연결된 새 시스템 인증 기록을 열어 재개 검토를 시작한다. 기관에 대한 결정은 [제9장 파트 A §3.1 거버넌스, 유인 및 이의제기 규율](core_09.000_system_alignment_certification_evaluation.md#31-governance-incentive-and-contestability-discipline)에 따른 증거이며, 검토는 위반이 해당 시스템에 미치는 영향을 살핀다. [제9장 파트 C §9.3.4 등급별 기간](core_09.010_system_alignment_certification_record_recertification.md#934-tier-windows)을 따르며, 원칙적으로 시스템 등급에 맞는 등급 기간을 적용한다.
 - **재검토이지 결과가 아님:** 재개로 시스템의 결과, 상태 또는 인증 조건을 바꾸지 않습니다. 후속 조치는 시스템 자체 인증 절차에서 자체 판단을 토대로 결정합니다.
@@ -1089,8 +1089,8 @@ flowchart TD
   - [영역별 실질성](definitions/materiality_and_scrutiny.md#domain-specific-materiality).
 - 하위 문서: [§11](#11-relationship-to-standing).
 - 함께 읽을 문서:
-  - [기관 인증 기록](../../definitions/institutional_certification.md#institutional-certification-record);
-  - [다툼 가능성](../../definitions/accountability_and_redress.md#contestability).
+  - [기관 인증 기록](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record);
+  - [다툼 가능성](../../z_subcore_definitions/accountability_and_redress.md#contestability).
 
 </details>
 
@@ -1114,7 +1114,7 @@ flowchart TD
 
 [제9장 C부 §10.1 경로가 열리는 때](core_09.010_system_alignment_certification_record_recertification.md#101-when-the-path-opens)를 적용하되 시스템을 기관으로 읽습니다. 경로가 열리는 시점과 열려 있는 기간은 다음과 같습니다.
 
-- **이미 이해관계자가 있는 기관:** 경로가 이미 열려 있거나 기관 인증 기록이 열릴 때 열린다. 이 규칙은 [제XXVIII-A조](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*단계적 도입 및 권리 기준선 연속성*)에 따른 도입 전환 기간의 기관과 [후속 인증 심사](../../definitions/system_certification.md#certification-pass) 중인 기관에 적용된다.
+- **이미 이해관계자가 있는 기관:** 경로가 이미 열려 있거나 기관 인증 기록이 열릴 때 열린다. 이 규칙은 [제XXVIII-A조](../../core_06.020_rights_part_e.md#xxviii-a-existing-instantiations-adoption-transition-window) (*단계적 도입 및 권리 기준선 연속성*)에 따른 도입 전환 기간의 기관과 [후속 인증 심사](../../z_subcore_definitions/system_certification.md#certification-pass) 중인 기관에 적용된다.
 - **아직 이해관계자가 없는 기관:** 결과와 관계없이 첫 인증 결과가 공개되면 공개 기록 이의제기 경로가 열린다. 따라서 처음부터 이의제기를 제출하고 의존을 보류할 수 있다. 그 전까지 기관 인증 기록에는 경로가 계속 명시되며([§6.2 포럼 역할 및 순서](#62-forum-roles-and-sequence)), [§10.2 이의제기 경로](#102-contestability-paths)의 다른 경로는 검토 기간 내내 이용할 수 있다.
 
 이 두 항목은 시스템의 운영 개시 시점에 따라 경로가 열리도록 한 제9장 파트 C §10.1 경로가 열리는 시점의 항목을 대체한다. 그 밖의 내용은 제9장 파트 C §10.1에 따른다. 이해관계자는 평가에서 확인한, 기관이 실질적으로 영향을 미치거나 실질적으로 의존하는 지성체를 뜻하며 기관이 직접 정한 사람을 뜻하지 않는다. 기관에 이해관계자가 있는 동안 경로는 계속 열린다. 인증 후 이해관계자가 생긴 기관은 [§9 재인증 및 재개](#9-recertification-and-reopening)에 따라 검토를 다시 연다. 이해관계자가 있는데 기관 인증 기록에 이의를 제기할 경로가 열려 있지 않다면 기관이 정렬되어 있다는 주장은 뒷받침되지 않는다.
@@ -1167,7 +1167,7 @@ flowchart TD
 
 #### 11.1 궤적으로 전달될 수 있는 사항
 
-사실을 지위로 전달할 수 있는 것은 [기관 인증 기록](../../definitions/institutional_certification.md#institutional-certification-record)뿐이며 어느 쪽으로 반영되는지는 [두 가지 헌정 목적](core_00_preamble.md#two-constitutional-aims)에 따른다. [제11장 §2.5 검증 입력 관문](core_11_standing_assessment.md#25-verified-input-gate)에 따른 검증 입력 관문을 통과하기 전에는 어떤 것도 집계되지 않는다. 아래 [§11.3 검증 입력 관문](#113-verified-input-gate)은 이를 설명한다:
+사실을 지위로 전달할 수 있는 것은 [기관 인증 기록](../../z_subcore_definitions/institutional_certification.md#institutional-certification-record)뿐이며 어느 쪽으로 반영되는지는 [두 가지 헌정 목적](core_00_preamble.md#two-constitutional-aims)에 따른다. [제11장 §2.5 검증 입력 관문](core_11_standing_assessment.md#25-verified-input-gate)에 따른 검증 입력 관문을 통과하기 전에는 어떤 것도 집계되지 않는다. 아래 [§11.3 검증 입력 관문](#113-verified-input-gate)은 이를 설명한다:
 
 - 기관 자체 행위가 권리 바닥에 실제로 부합함을 보여 주는 기관 인증 기록은 **기여 궤적 기록**([§11.4 기여 궤적 기록](#114-contribution-standing-record))을 위한 검증된 **번영** 측 입력을 제공할 수 있습니다.
 - 기관이 잘못 분류되었거나, 결함을 숨겼거나, 권리 바닥을 무너뜨리는 방식으로 운영했음을 기록한 기관 인증 기록은 **위반 궤적 기록**([§11.5 위반 궤적 기록](#115-violation-standing-record))을 위한 검증된 **책무** 측 입력을 제공할 수 있습니다.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_18.040_violence_risk_and_survivor_safeguards.md",
-  "source_file_sha256": "16b2a7ec2ab6b76367acece1837c84138b72561b45eb8ad985eb1c477886351f",
+  "source_file_sha256": "79e8691cc3b4e13c5961c7b5221d055b5463eb40ce869cf0f07ada3a9fb3d507",
   "comparison_source": {
     "note": "Current source pins refreshed after citation-label and placement changes. Previously drafted wording remains aligned; drafts remain unreviewed."
   },
@@ -31,7 +31,7 @@
     "subcore": {
       "source_title": "SUBCORE 18-D: SAFEGUARDS FOR THOSE AT RISK OF VIOLENCE AND SURVIVORS",
       "source_anchor": "subcore-18-d-safeguards-for-those-at-risk-of-violence-and-survivors",
-      "source_section_sha256": "b3363f750ced8afa314442df2d06dcc30df8f07ae0d2fa854e5f4a29f279b86f",
+      "source_section_sha256": "ebe39a94e7f3c619fe475ecd675e548839f361feb9fffb1426997f8403a866ec",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

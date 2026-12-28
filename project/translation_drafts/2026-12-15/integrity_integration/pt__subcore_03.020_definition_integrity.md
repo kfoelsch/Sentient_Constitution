@@ -383,7 +383,7 @@ Apliquem-se esses casos segundo os Subcores 10-B e 10-F. O perfil do achado auxi
 
 Um sistema também pode ser considerado em desconformidade com regras operacionais mais detalhadas do corpus de implementação conjunta. Para essas constatações, o corpus conjunto, e não este Subcore, sugere os perfis padrão (rótulos do tipo de problema, §5.5) e explica sua aplicação. Veja CJS-3.105, Biblioteca de Clusters Operacionais (oDef).
 
-[CJS-3.105](../../../../corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
+[CJS-3.105](../../../../z_corpus_joint_structure/cjs_03.105_cross_implementation_operational_terms.md#cjs-3105-operational-cluster-library-odef)
 
 <a id="55-finding-profiles"></a>
 #### 5.5 Perfis de constatação

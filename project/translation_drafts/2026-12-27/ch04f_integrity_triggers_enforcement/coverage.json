@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "subcore_04.060_integrity_triggers_enforcement.md",
-  "source_file_sha256": "1e6ff56ebbcf057bfe38fc241333f6c70621e46673b2c619096d4bd76cf5c2a8",
+  "source_file_sha256": "f56ffa95f850deab5c58a2dc4954c4862ab3aae2e05917b3c7918137ad941178",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 2d95a83e2cb504c52fa480e1e466734a24572217 (move 2537) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -237,7 +237,7 @@
     "6": {
       "source_title": "6. Gifts, Apparent Conflicts, and Funding Integrity",
       "source_anchor": "6-gifts-apparent-conflicts-and-funding-integrity",
-      "source_section_sha256": "e512d32d25c717fcb35d18de16f9eddf75a0ecd0ae9a14715d2849d25f9b180f",
+      "source_section_sha256": "6f163b11539d302639b07588222934f93afe591c7de1bd53565a23b637a483e1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -855,7 +855,7 @@
     "6.6": {
       "source_title": "6.6 Filing with the Public Disclosure Office",
       "source_anchor": "66-filing-with-the-public-disclosure-office",
-      "source_section_sha256": "a029a98d72a8ad312030b69016c38f568f476066c03e9e59771e8e747b80b820",
+      "source_section_sha256": "ca452d38bf7fd98786d51906e303c8156d758974032c60ed7bf9bb168c8d10ae",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1061,7 +1061,7 @@
     "8": {
       "source_title": "8. Disclosure Audits",
       "source_anchor": "8-disclosure-audits",
-      "source_section_sha256": "d4358cb1cb71093b0f51466bf9ea9e2a01eab102635956931e89206a8bd9e4a1",
+      "source_section_sha256": "64319ad27981b22b3446ef60b7f670a35335779922037f603c5440ced7b8c91a",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1370,7 +1370,7 @@
     "8.3": {
       "source_title": "8.3 Reconciliation Audits",
       "source_anchor": "83-reconciliation-audits",
-      "source_section_sha256": "0d207309669ac7965a9e920dede47fd7ca6c35b48e385ce1ef415a778a0c02ab",
+      "source_section_sha256": "28416da8cbee5cbfeb5b5193c5fcf701a1fb40426057cc72aab723c0a30bce6c",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

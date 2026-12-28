@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Letak dalam korpus (non-operatif): struktur berkas dan aturan baca</span></strong></summary>
 
-> Berkas ini adalah **uji coba bahasa pembaca** atas [Bab Lima, tujuan Berkembang bahasa Inggris](../../../definitions/apex_flourishing_aim.md). **Bukan** bagian mengikat Konstitusi Makhluk Sadar. **Bukan** konstitusi kedua. **Bukan** edisi kirim. **Disematkan** pada `SC-Corpus-2026.08.09`. Jika terjemahan ini dan sumber bahasa Inggris tampak berselisih, berkas bernomor [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md) yang menang. Urutan baca dan metadata edisi tetap di [README.md](../../../README.md). Metode dan glosarium: [translations/id/README.md](../README.md).
+> Berkas ini adalah **uji coba bahasa pembaca** atas [Bab Lima, tujuan Berkembang bahasa Inggris](../../../z_subcore_definitions/apex_flourishing_aim.md). **Bukan** bagian mengikat Konstitusi Makhluk Sadar. **Bukan** konstitusi kedua. **Bukan** edisi kirim. **Disematkan** pada `SC-Corpus-2026.08.09`. Jika terjemahan ini dan sumber bahasa Inggris tampak berselisih, berkas bernomor [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md) yang menang. Urutan baca dan metadata edisi tetap di [README.md](../../../README.md). Metode dan glosarium: [translations/id/README.md](../README.md).
 >
 > **Sebelumnya (lokal ini):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - Hulu: [Kompas Bab Lima](../core_05__definitions_home.md#kompas-dan-peta-definisi-bab-lima); [Dua Tujuan Konstitusional](../core_00_preamble.md#two-constitutional-aims); glosa lapisan-prinsip pada [Pembukaan §1](../core_00_preamble.md#flourishing).
 - Hilir: Prinsip: [§2 Tujuan Fondasional: Kesejahteraan](../core_01_a_values_principles.md); [§3 Batasan Prinsip yang Tidak Bisa Ditawar: Keselamatan dan Kebenaran](../core_01_a_values_principles.md); [§4 Kepercayaan](../core_01_a_values_principles.md); [§11.1.5 Disiplin Klaim Hasil Konstitusional](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Dekomposisi Tujuan Konstitusional](apex_flourishing_aim.md#flourishing-aim-decomposition); berkas pita Tetrad di mana **Berkembang** adalah tujuan primer menurut [Kompas Bab Lima](../core_05__definitions_home.md#kompas-dan-peta-definisi-bab-lima).
-- Baca bersama: [Kesejahteraan](../../../core_05.040_band_continuity.md#wellbeing), [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Kebenaran (batasan konstitusional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [Keterpercayaan](../../../core_05.040_band_continuity.md#trustworthiness), [Keagenan bermakna](../../../definitions/agency_consent_expression.md#meaningful-agency), [Divergensi indikator pengganti](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [Penguasaan sistem](../../../core_05.040_band_continuity.md#system-capture), [Kesinambungan (Tujuan Konstitusional)](apex_continuity_aim.md#continuity-aim-constitutional) (tujuan berpasangan — tidak satu pun boleh dikejar dengan mengorbankan yang lain), [Tetrad Konstitusional](../core_00_preamble.md#constitutional-tetrad) diskalakan ke [taruhan material](../core_00_preamble.md#material-stake) (bingkai keabsahan tujuan ini — bukan penyusun kelima), dan keluarga pengukuran Berkembang.
+- Baca bersama: [Kesejahteraan](../../../core_05.040_band_continuity.md#wellbeing), [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Kebenaran (batasan konstitusional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [Keterpercayaan](../../../core_05.040_band_continuity.md#trustworthiness), [Keagenan bermakna](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [Divergensi indikator pengganti](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [Penguasaan sistem](../../../core_05.040_band_continuity.md#system-capture), [Kesinambungan (Tujuan Konstitusional)](apex_continuity_aim.md#continuity-aim-constitutional) (tujuan berpasangan — tidak satu pun boleh dikejar dengan mengorbankan yang lain), [Tetrad Konstitusional](../core_00_preamble.md#constitutional-tetrad) diskalakan ke [taruhan material](../core_00_preamble.md#material-stake) (bingkai keabsahan tujuan ini — bukan penyusun kelima), dan keluarga pengukuran Berkembang.
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: Lindungi dan perbaiki kesejahteraan makhluk sadar — tujuan konstitusional yang dinamai entri ini.
   - **Dalam cakupan:** menilai sistem terhadap tujuan ini memakai blok bangunan Berkembang dan keluarga pengukuran yang didaftar di [Dekomposisi Tujuan Konstitusional](apex_flourishing_aim.md#flourishing-aim-decomposition).
   - **Bergantung pada:** blok bangunan yang dinamai di [Pembukaan §1](../core_00_preamble.md#flourishing). Cakupan rinci setiap istilah dan aturan cara-mengukur hidup pada definisinya sendiri; mulai dari [Dekomposisi Tujuan Konstitusional](apex_flourishing_aim.md#flourishing-aim-decomposition):
-    - [Kebenaran (batasan konstitusional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint);
+    - [Kebenaran (batasan konstitusional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint);
     - [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - [Keterpercayaan](../../../core_05.040_band_continuity.md#trustworthiness); dan
-    - [Keagenan bermakna](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Keagenan bermakna](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - Di luar cakupan: rincian definisi daun, tingkatan pengukuran, dan mekanika implementasi yang dimiliki berkas pita dan CJS.
 <a id="flourishing-constitutional-m"></a>
 - M: Bagaimana mengetahui apakah kesejahteraan makhluk sadar benar-benar dilindungi dan diperbaiki. Baris ini hanya menunjuk ke ukuran; aturan cara-mengukur duduk pada setiap definisi tertaut.
@@ -71,10 +71,10 @@ Definisi daun di bawah tujuan ini mewarisi cakupannya kecuali mereka secara tega
 
 **Penyusun** (dinamai di [Pembukaan §1](../core_00_preamble.md#flourishing)) — rumah definisi dan klaster pemanggilan bersama:
 
-- **Kebenaran** — [Kebenaran (batasan konstitusional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Kebenaran dan integritas epistemik*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **Kebenaran** — [Kebenaran (batasan konstitusional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *Kebenaran dan integritas epistemik*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **Keselamatan** — [Keselamatan (batasan)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint); [*Ketahanan, Keselamatan, Kebalikan, Pulih sendiri, Kegagalan berantai, Risiko eksistensial, Prasyarat lingkungan, dan Kesejahteraan*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **Keterpercayaan** — [Keterpercayaan](../../../core_05.040_band_continuity.md#trustworthiness); [Def.C4 *Kepercayaan dan keterpercayaan*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **Keagenan bermakna** — [Keagenan bermakna](../../../definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Penentuan diri, keagenan bermakna, ekspresi, keagenan pendidikan, dan integritas volisional*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **Keagenan bermakna** — [Keagenan bermakna](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *Penentuan diri, keagenan bermakna, ekspresi, keagenan pendidikan, dan integritas volisional*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **Klaster primer Berkembang lain** (panggil menurut cakupan penerimaan; tidak didaftar sebagai rumah penyusun di atas):
 
@@ -82,10 +82,10 @@ Definisi daun di bawah tujuan ini mewarisi cakupannya kecuali mereka secara tega
 - [Def.P2 *Pilihan mengikat pihak terdampak*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *Batas bahaya kolektif, bahaya, serta pelecehan dan perundungan*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *Keluarga forum dan perutean sengketa*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *Transparansi, dapat diaudit, dan verifikasi*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *Transparansi, dapat diaudit, dan verifikasi*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *Keadaan jejak, kontribusi, dan pelanggaran*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *Privasi (informasional)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *Korpus dan tumpukan wewenang*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *Korpus dan tumpukan wewenang*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@ Definisi daun di bawah tujuan ini mewarisi cakupannya kecuali mereka secara tega
 
 *Dalam bahasa sederhana: pertanyaan ini menanyakan apakah makhluk sadar benar-benar ditopang dalam kesejahteraan, keselamatan, dan keagenan — bukan keterlibatan indikator pengganti atau debit. Ini rumah Bab Lima bagi keluarga pengukuran Berkembang; Pembukaan §2 menyimpan pertanyaan kategori dalam bahasa sederhana, dan tabel keluarga serta perutean definisi hidup di sini.*
 
-*Materialitas* ([Penentuan materialitas](../../../definitions/materiality_and_scrutiny.md#materiality)) bersifat Integratif — bukan kategori pengukuran terpisah; ia menskala seberapa kuat keluarga ini berlaku di bawah [taruhan material](../core_00_preamble.md#material-stake).
+*Materialitas* ([Penentuan materialitas](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) bersifat Integratif — bukan kategori pengukuran terpisah; ia menskala seberapa kuat keluarga ini berlaku di bawah [taruhan material](../core_00_preamble.md#material-stake).
 
 | Subkeluarga | Pertanyaan sederhana | Penggunaan konstitusional utama |
 |---|---|---|
@@ -122,4 +122,4 @@ Tingkatan pengukuran operatif hidup pada rumah definisi itu.
 
 **Berkas berikutnya (bahasa ini):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**Sumber mengikat:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**Sumber mengikat:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

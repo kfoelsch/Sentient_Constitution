@@ -9,12 +9,12 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Komponen kelompok: [Dampak Sistemik dan Penangkapan](../../../../definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
+- Komponen kelompok: [Dampak Sistemik dan Penangkapan](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s10-systemic-effects-and-capture).
 - Baca bersama:
-  - [Materialitas Sistemik](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
-  - [Ketergantungan](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
-  - [Risiko](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk),
-  - [Kegagalan Berantai](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [Materialitas](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+  - [Materialitas Sistemik](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality),
+  - [Ketergantungan](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency),
+  - [Risiko](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk),
+  - [Kegagalan Berantai](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure), [Materialitas](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 
 </details>
 
@@ -24,7 +24,7 @@
 
 - **Pengertian**
   - **Dalam lingkup:**
-    - **Mencakup dampak interaksi sistem dan hubungan Ketergantungan, termasuk yang muncul dari [Ketergantungan](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
+    - **Mencakup dampak interaksi sistem dan hubungan Ketergantungan, termasuk yang muncul dari [Ketergantungan](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency):**
       - interaksi dua atau lebih komponen;
       - penyebaran antarsistem terkait ketergantungan;
       - umpan balik antara komponen dan ketergantungannya;
@@ -36,22 +36,22 @@
     - dampak tanpa penyebaran antarsistem terkait ketergantungan.
 <a id="systemic-a"></a>
 - **Pengukuran dan penilaian**
-  - **Ukuran utama:** [Keluarga pengukuran Kontinuitas](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Dapatkah makhluk dan sistem bertahan secara ekologis, andal, dan melintasi kegagalan?*
+  - **Ukuran utama:** [Keluarga pengukuran Kontinuitas](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Dapatkah makhluk dan sistem bertahan secara ekologis, andal, dan melintasi kegagalan?*
 
     **Penilaian utama: telusuri dampak interaksi antara**
     - komponen;
-    - hubungan Ketergantungan [Ketergantungan](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - hubungan Ketergantungan [Ketergantungan](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
     - lingkar umpan balik di antaranya.
 
     Terapkan penelusuran bila analisis terpisah meremehkan jalur interaksi material untuk:
-    - [Materialitas](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality);
-    - [Risiko](../../../../definitions/safety_resilience_emergency.md#defc-s65-risk);
-    - [Materialitas Sistemik](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
+    - [Materialitas](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality);
+    - [Risiko](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s65-risk);
+    - [Materialitas Sistemik](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality).
   - Ukuran sekunder: ukuran pendamping yang menunjukkan interaksi yang terlewat dalam analisis satu komponen:
-    - [Materialitas Sistemik](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
-    - [Ketergantungan](../../../../definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
-    - [Kegagalan Berantai](../../../../definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
-    - [Materialitas](../../../../definitions/materiality_and_scrutiny.md#defo-s16-materiality).
+    - [Materialitas Sistemik](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality);
+    - [Ketergantungan](../../../../z_subcore_definitions/efficiency_capacity_dependency.md#defc-s32-dependency);
+    - [Kegagalan Berantai](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s61-cascading-failure);
+    - [Materialitas](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s16-materiality).
 
     Penilaian sekunder: saat memeriksa temuan utama, gunakan setiap ukuran yang relevan dan masukkan temuan interaksi serta penyebaran ke tinjauan materialitas dan risiko. Jangan berhenti ketika setiap bagian tampak baik sendiri.
 <a id="systemic-c"></a>
@@ -60,6 +60,6 @@
     - penilaian per komponen tanpa menilai interaksi;
     - membiarkan penyebaran terkait ketergantungan tanpa penilaian;
     - menilai dampak di bawah ambang secara terpisah ketika akumulasinya material.
-  - Kegagalan sekunder: menutup penilaian pada analisis satu unsur ketika [Materialitas Sistemik](../../../../definitions/capture_and_resistance.md#defc-s104-systemic-materiality) atau disiplin kelompok bersama mengharuskan penilaian interaksi dan penyebaran.
+  - Kegagalan sekunder: menutup penilaian pada analisis satu unsur ketika [Materialitas Sistemik](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s104-systemic-materiality) atau disiplin kelompok bersama mengharuskan penilaian interaksi dan penyebaran.
 
 ---

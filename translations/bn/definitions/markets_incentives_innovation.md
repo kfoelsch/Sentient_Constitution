@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">সন্ধান</span></strong></summary>
 
 - [অধ্যায় এক §19.1.3 দায়িত্বশীল ব্যবস্থাপনা এবং অপারেটর অ্যাপ্লিকেশন](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) (1.010 §19.1.3); যেখানে একজন দাবিদার ক্ষমতা বা দক্ষতা লাভের দ্বারা এক্সক্লুসিভিটিকে ন্যায্যতা দেয়, সেই দাবিগুলি অবশ্যই ফলাফল-অনুসন্ধানযোগ্য থাকবে
-- সরাসরি সাংবিধানিক প্রভাবের উদ্ভাবনে, জনস্বার্থ [জীবনকাল সমতুল্য একক (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) দিয়ে অধ্যায় আটের অধীনে অবদানের মাত্রার এক মাপ হিসেবে মূল্যায়ন করা যেতে পারে।
+- সরাসরি সাংবিধানিক প্রভাবের উদ্ভাবনে, জনস্বার্থ [জীবনকাল সমতুল্য একক (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) দিয়ে অধ্যায় আটের অধীনে অবদানের মাত্রার এক মাপ হিসেবে মূল্যায়ন করা যেতে পারে।
 
 </details>
 
@@ -30,8 +30,8 @@
       - পর্যালোচনাযোগ্য; এবং
       - ন্যায্য।
     - কৃতিত্ব আরোপ বহিষ্করণ নয়; যেকোনো বহিষ্করণ শেষ হওয়ার পর কৃতিত্ব ও উৎস ইতিহাস থাকতে পারে।
-    - প্রযোজ্য যেখানে পুরস্কার কাঠামো [কল্যাণ](../../../core_05.040_band_continuity.md#wellbeing), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন) বা [অর্থপূর্ণ কর্তৃত্ব](../../../definitions/agency_consent_expression.md#meaningful-agency)-কে প্রভাবিত করতে পারে।
-  - **নির্ভর করে:** [প্রয়োজনীয়তা](../../../definitions/harm_and_proportionality.md#necessity), [আনুপাতিকতা](../../../definitions/harm_and_proportionality.md#proportionality) ও [ব্যবস্থাগত তালাবদ্ধতা](../../../core_05.040_band_continuity.md#systemic-lock-in) — গঠনমূলক সীমা। যেকোনো বহিষ্করণ প্রয়োজনীয়তা ও আনুপাতিকতায় ন্যায্য হতে হয়, এবং ব্যবহারের উপর নিয়ন্ত্রণ শক্ত হয়ে যেতে পারে না:
+    - প্রযোজ্য যেখানে পুরস্কার কাঠামো [কল্যাণ](../../../core_05.040_band_continuity.md#wellbeing), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন) বা [অর্থপূর্ণ কর্তৃত্ব](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)-কে প্রভাবিত করতে পারে।
+  - **নির্ভর করে:** [প্রয়োজনীয়তা](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [আনুপাতিকতা](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) ও [ব্যবস্থাগত তালাবদ্ধতা](../../../core_05.040_band_continuity.md#systemic-lock-in) — গঠনমূলক সীমা। যেকোনো বহিষ্করণ প্রয়োজনীয়তা ও আনুপাতিকতায় ন্যায্য হতে হয়, এবং ব্যবহারের উপর নিয়ন্ত্রণ শক্ত হয়ে যেতে পারে না:
     - স্থায়ী ঘাটতি;
     - ব্যবস্থাগত তালাবদ্ধতা; বা
     - মেরামত, আন্তঃকার্যক্ষমতা, শেখা, নিরাপত্তা কাজ, সত্য প্রকাশ, বা নিম্নধারার পরীক্ষা দমন।
@@ -49,7 +49,7 @@
     **প্রাথমিক মূল্যায়ন:** উদ্ভাবন-পুরস্কার দাবি এই ক্রমে মূল্যায়ন করুন:
     1. **আসল অবদান শনাক্ত করুন:** উন্নয়ন ভার, প্রকাশ যথেষ্টতা ও জনস্বার্থ মূল্যায়ন করুন। পুরস্কার চায় আসল অবদান এবং স্বাধীন বোঝাপড়া, নিরীক্ষা ও পরবর্তী বাস্তবায়নের জন্য যথেষ্ট প্রকাশ — শুধু ন্যায্য অস্থায়ী সীমার অধীনে।
     2. **কৃতিত্ব আরোপকে বহিষ্করণ থেকে আলাদা করুন:** কোনো দাবিদার যেকোনো বহিষ্করণ মেয়াদ শেষ হওয়ার পর কৃতিত্ব, উৎস ও স্বীকৃতি রাখতে পারে। এই স্বার্থ একা মেরামত, পুনর্ব্যবহার, সামঞ্জস্য, গবেষণা, শিক্ষা, স্থানান্তর বা জনস্বার্থ বাস্তবায়নের উপর নিয়ন্ত্রণ ন্যায্য করে না।
-    3. **প্রয়োজনীয়তা ও আনুপাতিকতা পরীক্ষা করুন:** জিজ্ঞাসা করুন একচেটিয়া কি আদৌ দরকার। জিজ্ঞাসা করুন একই বা বেশি জনস্বার্থ কি কম-সীমাবদ্ধ পুরস্কার সরঞ্জাম দিয়ে আসতে পারে। যেকোনো বহিষ্করণ [প্রয়োজনীয়তা](../../../definitions/harm_and_proportionality.md#necessity) ও [আনুপাতিকতা](../../../definitions/harm_and_proportionality.md#proportionality)-এর অধীনে সংকীর্ণ, সময়-আবদ্ধ ও পর্যালোচনাযোগ্য হতে হয়।
+    3. **প্রয়োজনীয়তা ও আনুপাতিকতা পরীক্ষা করুন:** জিজ্ঞাসা করুন একচেটিয়া কি আদৌ দরকার। জিজ্ঞাসা করুন একই বা বেশি জনস্বার্থ কি কম-সীমাবদ্ধ পুরস্কার সরঞ্জাম দিয়ে আসতে পারে। যেকোনো বহিষ্করণ [প্রয়োজনীয়তা](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) ও [আনুপাতিকতা](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)-এর অধীনে সংকীর্ণ, সময়-আবদ্ধ ও পর্যালোচনাযোগ্য হতে হয়।
     4. **প্রসঙ্গে স্কেল করুন:** বিশ্লেষণ মানিয়ে নিন:
        - ব্যবস্থা শ্রেণি;
        - [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - ডাউনস্ট্রিম: নীতিগুলি: [অধ্যায় এক §19.3 মিসালাইনমেন্ট সনাক্তকরণ](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) (1.010 §19.3)।
 - ডাউনস্ট্রিম: নীতিগুলি: [অধ্যায় এক §19.4 ভুল সংশোধন এবং ক্যাপচার প্রতিক্রিয়া](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) (1.010 §19.4)।
 - গুচ্ছ উপাদান: [প্রণোদনা সারিবদ্ধতা, স্থলাভিষিক্ত সততা ও শর্তসাপেক্ষ নিষ্পত্তি](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- সঙ্গে পড়ুন: [*শাসন স্থাপত্য, তত্ত্বাবধান, নির্ভরতা, বিকেন্দ্রীকরণ, ঘনত্ব, বাজার কাঠামো ও প্রস্থান-পথ সততা*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) যেখানে নির্ভরতা, ঘনত্ব, শাসন-রূপ প্রণোদনা, বা প্রস্থান-গুণ বিশ্লেষণ বস্তুগতভাবে জড়িত; [অধ্যায় পাঁচ *শর্তসাপেক্ষ দাবি, ঘটনা-চুক্তি বাজার, সুযোগের খেলা ও অভ্যন্তরীণ সুবিধা*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) যেখানে শর্তসাপেক্ষ কাঠামো বস্তুগতভাবে জড়িত; ব্যবস্থা দখল, স্থলাভিষিক্ত-সংকেত বিচ্যুতি, সত্য (সাংবিধানিক বন্ধন), জ্ঞানতাত্ত্বিক সততা ও অর্থপূর্ণ কর্তৃত্ব।
+- সঙ্গে পড়ুন: [*শাসন স্থাপত্য, তত্ত্বাবধান, নির্ভরতা, বিকেন্দ্রীকরণ, ঘনত্ব, বাজার কাঠামো ও প্রস্থান-পথ সততা*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) যেখানে নির্ভরতা, ঘনত্ব, শাসন-রূপ প্রণোদনা, বা প্রস্থান-গুণ বিশ্লেষণ বস্তুগতভাবে জড়িত; [অধ্যায় পাঁচ *শর্তসাপেক্ষ দাবি, ঘটনা-চুক্তি বাজার, সুযোগের খেলা ও অভ্যন্তরীণ সুবিধা*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) যেখানে শর্তসাপেক্ষ কাঠামো বস্তুগতভাবে জড়িত; ব্যবস্থা দখল, স্থলাভিষিক্ত-সংকেত বিচ্যুতি, সত্য (সাংবিধানিক বন্ধন), জ্ঞানতাত্ত্বিক সততা ও অর্থপূর্ণ কর্তৃত্ব।
 
 </details>
 
@@ -156,10 +156,10 @@
     - [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [ঝুঁকি](../../../core_05.040_band_continuity.md#risk);
     - [ক্ষতি](../../../core_05.035_band_accountability.md#harm); এবং
-    - [অর্থপূর্ণ কর্তৃত্ব](../../../definitions/agency_consent_expression.md#meaningful-agency)।
+    - [অর্থপূর্ণ কর্তৃত্ব](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)।
 
     এই গুচ্ছের অধীনে আরও নির্দিষ্ট সন্তান বিষয় বস্তুগতভাবে বাজিতে থাকলে, সেই সন্তানের মূল্যায়ন পথ অনুসরণ করুন।
-  - **দ্বিতীয় মাপ:** [কল্যাণ](../../../core_05.040_band_continuity.md#wellbeing), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত) ও [অর্থপূর্ণ কর্তৃত্ব](../../../definitions/agency_consent_expression.md#meaningful-agency) — সহ-মাপ যা নামমাত্র লক্ষ্য পূরণ দেখালেও সারিবদ্ধতা হারাতে পারে।
+  - **দ্বিতীয় মাপ:** [কল্যাণ](../../../core_05.040_band_continuity.md#wellbeing), [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [জ্ঞানতাত্ত্বিক সততা](truth_and_publication.md#জঞনতততবক-সতত) ও [অর্থপূর্ণ কর্তৃত্ব](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — সহ-মাপ যা নামমাত্র লক্ষ্য পূরণ দেখালেও সারিবদ্ধতা হারাতে পারে।
 
     **দ্বিতীয় মূল্যায়ন:** প্রাথমিক মাপ পরীক্ষা করার সময় জিজ্ঞাসা করুন এই সহ-মাপ কি এখনও অসারিবদ্ধতা দেখায় এমনকি সরকারি স্কোর ভালো দেখালেও। [ব্যবস্থা দখল](../../../core_05.040_band_continuity.md#system-capture) অন্তর্ভুক্ত করুন (ঘনীভূত বা আড়াল করা নিয়ন্ত্রণ কাঠামো যা চ্যালেঞ্জ বা তত্ত্বাবধান হারায় যেখানে বস্তুগতভাবে জড়িত)।
   - **তৃতীয় মাপ:** [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](materiality_and_scrutiny.md#সথলভষকত-সকত-বচযত) — যেখানে পুরস্কার পথ, মেট্রিক, বা শাসন সংকেত আসল সাংবিধানিক ফলের স্থলাভিষিক্ত হয়।
@@ -206,7 +206,7 @@
 
 - **এটি কী**
   - **পরিসরে:** এজেন্ট, পরিচালক বা উপাদান অংশের উপর কাজ করা প্রণোদনা কাঠামো — পুরস্কার পথ, লক্ষ্য, শাসন সংকেত ও তুলনীয় কাঠামো যা বিলম্বিত ও সমষ্টিগত ফল জুড়ে পূর্বানুমানযোগ্যভাবে আচরণ গড়ে।
-  - **নির্ভর করে:** [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন), [বিশ্বাস](../../../core_05.040_band_continuity.md#trust) ও [অর্থপূর্ণ কর্তৃত্ব](../../../definitions/agency_consent_expression.md#meaningful-agency) — গঠনমূলক সারিবদ্ধতা লক্ষ্য। প্রণোদনা কাঠামোকে এই সীমা এবং ন্যায্য [বিশ্বাস](../../../core_05.040_band_continuity.md#trust)-এ সহায়ক ব্যবস্থাগত স্থিতিশীলতার সঙ্গে সারিবদ্ধ হতে হয়।
+  - **নির্ভর করে:** [নিরাপত্তা (বন্ধন)](../../../core_05.040_band_continuity.md#safety-constraint), [সত্য (সাংবিধানিক বন্ধন)](truth_and_publication.md#সতয-সবধনক-বনধন), [বিশ্বাস](../../../core_05.040_band_continuity.md#trust) ও [অর্থপূর্ণ কর্তৃত্ব](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — গঠনমূলক সারিবদ্ধতা লক্ষ্য। প্রণোদনা কাঠামোকে এই সীমা এবং ন্যায্য [বিশ্বাস](../../../core_05.040_band_continuity.md#trust)-এ সহায়ক ব্যবস্থাগত স্থিতিশীলতার সঙ্গে সারিবদ্ধ হতে হয়।
   - **পরিসরের বাইরে:** স্বল্প-দিগন্ত স্থানীয় পুরস্কার টিউনিং যা নিরাপত্তা, সত্য, বিশ্বাস বা অর্থপূর্ণ কর্তৃত্ব সীমার বিরুদ্ধে বিলম্বিত বা সমষ্টিগত আচরণ গড়ে না।
   - **সঙ্গে পড়ুন:** [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](materiality_and_scrutiny.md#সথলভষকত-সকত-বচযত) যেখানে স্কোর বা মেট্রিক সেই সীমার বিরুদ্ধে আসল ফল ঢাকতে পারে — [প্রণোদনা সারিবদ্ধতা](markets_incentives_innovation.md#পরণদন-সরবদধত)-এর তৃতীয় স্তরে স্বত্বাধিকৃত।
 - **কীভাবে পরিমাপ ও মূল্যায়ন করতে হয়**
@@ -231,7 +231,7 @@
 
 - অধঃ: নীতি: [অধ্যায় এক §11.5 শর্তসাপেক্ষ দাবি, সুযোগের খেলা ও ঘটনা-চুক্তি বাজার](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)।
 - গুচ্ছ উপাদান: [প্রণোদনা সারিবদ্ধতা, স্থলাভিষিক্ত সততা ও শর্তসাপেক্ষ নিষ্পত্তি](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- সঙ্গে পড়ুন: [প্রণোদনা সারিবদ্ধতা](markets_incentives_innovation.md#পরণদন-সরবদধত); [শর্তসাপেক্ষ দাবি, ঘটনা-চুক্তি বাজার, সুযোগের খেলা ও অভ্যন্তরীণ সুবিধা](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)।
+- সঙ্গে পড়ুন: [প্রণোদনা সারিবদ্ধতা](markets_incentives_innovation.md#পরণদন-সরবদধত); [শর্তসাপেক্ষ দাবি, ঘটনা-চুক্তি বাজার, সুযোগের খেলা ও অভ্যন্তরীণ সুবিধা](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent)।
 
 </details>
 
@@ -240,7 +240,7 @@
 *সহজ ভাষায়: বাজি, পূর্বাভাস বাজার ও সুযোগভিত্তিক পেমেন্ট অবৈধ ক্ষতি, অভ্যন্তরীণ ক্ষমতা, বা জন বা বিশ্বস্ত সিদ্ধান্ত মোচড়ানো পুরস্কৃত করতে পারে না।*
 
 - **এটি কী**
-  - **পরিসরে:** [শর্তসাপেক্ষ দাবি](../../../definitions/markets_incentives_innovation.md#contingent-claim) কাঠামো, [সুযোগের খেলা](../../../definitions/markets_incentives_innovation.md#game-of-chance) ও [ঘটনা-চুক্তি বাজার](../../../definitions/markets_incentives_innovation.md#event-contract-market) রূপ সহ, যেখানে বস্তুগতভাবে প্রাসঙ্গিক।
+  - **পরিসরে:** [শর্তসাপেক্ষ দাবি](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) কাঠামো, [সুযোগের খেলা](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) ও [ঘটনা-চুক্তি বাজার](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) রূপ সহ, যেখানে বস্তুগতভাবে প্রাসঙ্গিক।
   - **পরিসরের বাইরে:**
     - সাধারণ স্থির-কর্তব্য চুক্তি বা বিনিময় যা শর্তসাপেক্ষ-দাবি, সুযোগের-খেলা, বা ঘটনা-চুক্তি রূপ নয়; বা
     - শুধু বাজার সংকেত হিসেবে নিষ্পত্তি মূল্য বা অডস —
@@ -250,20 +250,20 @@
   - **প্রাথমিক মাপ:** [জবাবদিহি পরিমাপ পরিবার](apex_accountability_leg.md#accountability-measurement-family) — *পুরস্কার কাঠামো, বাজার ক্ষমতা ও জবাব দেওয়ার বাধ্যবাধকতা কি কর্তব্যকে আসল রাখে?* এখানে জিজ্ঞাসা করতে ব্যবহার করুন বাজি, পূর্বাভাস বাজার ও সুযোগভিত্তিক পেমেন্ট কি অবৈধ ক্ষতি, অভ্যন্তরীণ ক্ষমতা, বা জন বা বিশ্বস্ত সিদ্ধান্ত মোচড়ানো পুরস্কৃত করা এড়ায়।
 
 **প্রাথমিক মূল্যায়ন:** এই ধরনের সিস্টেমগুলি অবশ্যই [অধ্যায় এক §19.5 আনুষঙ্গিক দাবি, গেমস অফ চান্স, এবং ইভেন্ট-কন্ট্রাক্ট মার্কেটস](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets), সহ:
-    - সংজ্ঞ প্রাণী যে অন্তর্নিহিত ঘটনায় বাজি ধরতে বা নিষ্পত্তি করতে পারে তাতে [প্রয়োজনীয়তা](../../../definitions/harm_and_proportionality.md#necessity) ও [আনুপাতিকতা](../../../definitions/harm_and_proportionality.md#proportionality) প্রয়োগ;
+    - সংজ্ঞ প্রাণী যে অন্তর্নিহিত ঘটনায় বাজি ধরতে বা নিষ্পত্তি করতে পারে তাতে [প্রয়োজনীয়তা](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) ও [আনুপাতিকতা](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) প্রয়োগ;
     - ফল নিষ্পত্তি ন্যায্য ও স্বাধীন রাখা — সম্ভব হলে একাধিক উৎস ব্যবহার, এবং বিরোধ পথ চ্যালেঞ্জের জন্য খোলা রাখা;
     - যেকোনো কর্তা কত ঘনত্ব, লিভারেজ ও এক্সপোজার নিতে পারে তা সীমাবদ্ধ করা, সংজ্ঞ প্রাণী ও বিস্তৃত ব্যবস্থা কত নাজুক তার স্কেলে;
     - সমন্বয় ও উচ্চ-স্কেল শর্তে অপব্যবহার পরীক্ষা; এবং
     - মূল্য ও অডসকে শুধু বাজার সংকেত গণ্য করা — একা সত্য বা অনুপালনের প্রমাণ নয়; অন্য উচ্চ-প্রভাব সিদ্ধান্তের মতো একই প্রমাণ মান ব্যবহার।
-  - **দ্বিতীয় মাপ:** [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), [সমাধান-পথের দখল](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) ও [অভ্যন্তরীণ সুবিধা](../../../definitions/markets_incentives_innovation.md#insider-advantage) — সততা ওভারলে যা §11.5 নকশা নিয়ন্ত্রণ পূরণ দেখালেও শর্তসাপেক্ষ-নিষ্পত্তি সারিবদ্ধতা হারাতে পারে।
+  - **দ্বিতীয় মাপ:** [ঝুঁকি](../../../core_05.040_band_continuity.md#risk), [সমাধান-পথের দখল](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) ও [অভ্যন্তরীণ সুবিধা](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — সততা ওভারলে যা §11.5 নকশা নিয়ন্ত্রণ পূরণ দেখালেও শর্তসাপেক্ষ-নিষ্পত্তি সারিবদ্ধতা হারাতে পারে।
 
     **দ্বিতীয় মূল্যায়ন:** প্রাথমিক মাপ পরীক্ষা করার সময় জিজ্ঞাসা করুন এই ওভারলে কি এখনও অসারিবদ্ধতা দেখায়:
     - ফল-হস্তক্ষেপের [ঝুঁকি](../../../core_05.040_band_continuity.md#risk);
-    - [সমাধান-পথের দখল](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); বা
-    - [অভ্যন্তরীণ সুবিধা](../../../definitions/markets_incentives_innovation.md#insider-advantage) বা অন্য সুবিধাপ্রাপ্ত-তথ্য পথ।
+    - [সমাধান-পথের দখল](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); বা
+    - [অভ্যন্তরীণ সুবিধা](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) বা অন্য সুবিধাপ্রাপ্ত-তথ্য পথ।
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **কী ধরে থাকতে হয়**
-  - **প্রাথমিক ব্যর্থতা:** [শর্তসাপেক্ষ দাবি](../../../definitions/markets_incentives_innovation.md#contingent-claim), [সুযোগের খেলা](../../../definitions/markets_incentives_innovation.md#game-of-chance), বা [ঘটনা-চুক্তি বাজার](../../../definitions/markets_incentives_innovation.md#event-contract-market)-এর ভিতরের নিষ্পত্তি কাঠামো যা পূর্বানুমানযোগ্যভাবে পুরস্কৃত করে:
+  - **প্রাথমিক ব্যর্থতা:** [শর্তসাপেক্ষ দাবি](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [সুযোগের খেলা](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance), বা [ঘটনা-চুক্তি বাজার](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market)-এর ভিতরের নিষ্পত্তি কাঠামো যা পূর্বানুমানযোগ্যভাবে পুরস্কৃত করে:
     - অবৈধ ক্ষতি;
     - অ-প্রকাশ্য ক্ষমতা থেকে দুর্নীতিগ্রস্ত সুবিধা; বা
     - বিশ্বস্ত বা জন সিদ্ধান্তের বস্তুগত বিকৃতি

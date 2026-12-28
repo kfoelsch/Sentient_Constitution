@@ -43,7 +43,7 @@
 
 <br>
 
-*सोप्या शब्दांत: एखाद्या घटनात्मक प्रक्रियेवर—किंवा आधीच अधिकृत प्रणाली, संस्था किंवा मर्यादित निर्णयक्षेत्रातील भागधारक-स्तरीय निर्णयावर—विश्वास ठेवण्यापूर्वी तिच्यातील कामे वेगळी केली पाहिजेत. ही किमान मर्यादा [घटनात्मक करार-स्तर](../../definitions/corpus_and_authority.md#constitutional-contract-layer) आणि [प्रणालीतील भागधारक सहभाग](../../core_05_band_participation.md#stakeholder-status-and-weight) या दोन्हींना लागू होते. एखादा संवेदनशील जीव, पद, AI प्रणाली, भागधारक संस्था किंवा प्रतिनिधी परिणाम मिळवू इच्छित असेल, तर तोच कथित स्वतंत्र तपास करू शकत नाही, त्या तपासाची अधिकृत नोंद नियंत्रित करू शकत नाही किंवा त्यावरील आक्षेपाचा निर्णय घेऊ शकत नाही.*
+*सोप्या शब्दांत: एखाद्या घटनात्मक प्रक्रियेवर—किंवा आधीच अधिकृत प्रणाली, संस्था किंवा मर्यादित निर्णयक्षेत्रातील भागधारक-स्तरीय निर्णयावर—विश्वास ठेवण्यापूर्वी तिच्यातील कामे वेगळी केली पाहिजेत. ही किमान मर्यादा [घटनात्मक करार-स्तर](../../z_subcore_definitions/corpus_and_authority.md#constitutional-contract-layer) आणि [प्रणालीतील भागधारक सहभाग](../../core_05_band_participation.md#stakeholder-status-and-weight) या दोन्हींना लागू होते. एखादा संवेदनशील जीव, पद, AI प्रणाली, भागधारक संस्था किंवा प्रतिनिधी परिणाम मिळवू इच्छित असेल, तर तोच कथित स्वतंत्र तपास करू शकत नाही, त्या तपासाची अधिकृत नोंद नियंत्रित करू शकत नाही किंवा त्यावरील आक्षेपाचा निर्णय घेऊ शकत नाही.*
 
 अध्याय पाचमध्ये परिभाषित केलेल्या प्रत्येक [वस्तुनिष्ठरीत्या बंधनकारक कृतीला](../../core_05_band_accountability.md#materially-binding-act) हा अध्याय लागू होतो; त्यात पुढील गोष्टींचा समावेश आहे:
 
@@ -351,7 +351,7 @@ flowchart TB
 
 - पूर्वस्रोत: [§1](#1-purpose-scope-and-owner-boundary) ते [§8](#8-act-records-and-attributable-handoffs).
 - पुढील: [अध्याय आठ](../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification); [अध्याय नऊ](../../core_10_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [अध्याय बारा](../../core_13_forum.md#chapter-thirteen-forums-and-jurisdiction); [अध्याय तेरा](../../core_14_governance.md#chapter-fourteen-constitutional-contract-legitimacy-authorization-and-stewardship).
-- सोबत वाचा: [अधिकार-स्तर आणि अंतर्गत श्रेणी](../../definitions/corpus_and_authority.md#owner-non-relocation) आणि [प्रस्तावनेतील स्वामी-नोंद](../../core_00_preamble.md#4-principles-definitions-and-rights).
+- सोबत वाचा: [अधिकार-स्तर आणि अंतर्गत श्रेणी](../../z_subcore_definitions/corpus_and_authority.md#owner-non-relocation) आणि [प्रस्तावनेतील स्वामी-नोंद](../../core_00_preamble.md#4-principles-definitions-and-rights).
 
 </details>
 

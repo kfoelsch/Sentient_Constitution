@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/truth_and_publication.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/truth_and_publication.md)
 
 # Truth And Publication
 
@@ -15,7 +15,7 @@
 - Hilir: Keluarga pengukuran Pengawasan (*Kebenaran dan integritas epistemik sebagai pengukuran konstitusional*).
 - Catatan lintas unsur: terintegrasi dengan **Akuntabilitas** ketika gugatan dan koreksi terimplikasi.
 - Dasar Bab Satu: Bab Satu §15.2, §5.1, §6, §19.1, §19.2 (lihat peta [kompas Bab Lima](../core_05__definitions_home.md#kompas-dan-peta-definisi-bab-lima)).
-- Baca bersama: Terapkan [Itikad Baik](../../../definitions/truth_and_publication.md#good-faith), [Materialitas](materiality_and_scrutiny.md#materialitas), [Ketergantungan](../../../core_05.040_band_continuity.md#dependency), [Transparansi](transparency_and_audit.md#transparansi), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Keterverifikasian](transparency_and_audit.md#keterverifikasian), [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability), [Keselamatan (Kendala Konstitusional)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Risiko](../../../core_05.040_band_continuity.md#risk), dan mekanisme Bab Dua hingga Empat ketika terimplikasi secara material.
+- Baca bersama: Terapkan [Itikad Baik](../../../z_subcore_definitions/truth_and_publication.md#good-faith), [Materialitas](materiality_and_scrutiny.md#materialitas), [Ketergantungan](../../../core_05.040_band_continuity.md#dependency), [Transparansi](transparency_and_audit.md#transparansi), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Keterverifikasian](transparency_and_audit.md#keterverifikasian), [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [Keselamatan (Kendala Konstitusional)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [Risiko](../../../core_05.040_band_continuity.md#risk), dan mekanisme Bab Dua hingga Empat ketika terimplikasi secara material.
 
 </details>
 
@@ -75,7 +75,7 @@ Subbagian bertingkat ini menjadi rumah bersama bagi ambang perilaku publikasi da
 <details>
 <summary><strong><span style="color: #2563eb;">Jejak</span></strong></summary>
 
-- Baca bersama: Terapkan [Materialitas](materiality_and_scrutiny.md#materialitas), [Kendala Kelengkapan Evaluasi](transparency_and_audit.md#kendala-kelengkapan-evaluasi), [Kondisi Adversarial, Berskala Besar, dan Dieksploitasi](materiality_and_scrutiny.md#kondisi-adversarial-berskala-besar-dan-dieksploitasi), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Proporsionalitas](../../../definitions/harm_and_proportionality.md#proportionality), [Batas Sistem](../../../core_05.040_band_continuity.md#system-boundaries), dan mekanisme Bab Dua hingga Empat ketika terimplikasi secara material.
+- Baca bersama: Terapkan [Materialitas](materiality_and_scrutiny.md#materialitas), [Kendala Kelengkapan Evaluasi](transparency_and_audit.md#kendala-kelengkapan-evaluasi), [Kondisi Adversarial, Berskala Besar, dan Dieksploitasi](materiality_and_scrutiny.md#kondisi-adversarial-berskala-besar-dan-dieksploitasi), [Keter-auditan](transparency_and_audit.md#keter-auditan), [Proporsionalitas](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [Batas Sistem](../../../core_05.040_band_continuity.md#system-boundaries), dan mekanisme Bab Dua hingga Empat ketika terimplikasi secara material.
 
 </details>
 
@@ -136,9 +136,9 @@ Lihat **Prinsip Anti-Segmentasi**.
     - reputasi;
     - skala; atau
     - kompleksitas.
-  - **Ukuran sekunder:** [Keter-auditan](transparency_and_audit.md#keter-auditan), [Keterverifikasian](transparency_and_audit.md#keterverifikasian), [Transparansi](transparency_and_audit.md#transparansi), dan [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability) — ukuran bersama yang dapat menggagalkan integritas meskipun metode didokumentasikan secara formal.
+  - **Ukuran sekunder:** [Keter-auditan](transparency_and_audit.md#keter-auditan), [Keterverifikasian](transparency_and_audit.md#keterverifikasian), [Transparansi](transparency_and_audit.md#transparansi), dan [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability) — ukuran bersama yang dapat menggagalkan integritas meskipun metode didokumentasikan secara formal.
 
-    **Penilaian sekunder:** Saat memeriksa jawaban utama, periksa juga [Keter-auditan](transparency_and_audit.md#keter-auditan), [Keterverifikasian](transparency_and_audit.md#keterverifikasian), dan [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability) di mana pun relevan — serta sertakan pengujian penyalahgunaan yang dapat diperkirakan dan pengujian adversarial berdasarkan [Keterdugaan](truth_and_publication.md#keterdugaan).
+    **Penilaian sekunder:** Saat memeriksa jawaban utama, periksa juga [Keter-auditan](transparency_and_audit.md#keter-auditan), [Keterverifikasian](transparency_and_audit.md#keterverifikasian), dan [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability) di mana pun relevan — serta sertakan pengujian penyalahgunaan yang dapat diperkirakan dan pengujian adversarial berdasarkan [Keterdugaan](truth_and_publication.md#keterdugaan).
   - **Ukuran tersier:** [Penyimpangan Proksi](materiality_and_scrutiny.md#penyimpangan-proksi) — ketika kewenangan, reputasi, skala, atau kompleksitas menggantikan integritas yang dapat dibuktikan.
 
     **Penilaian tersier:** Jika operator mengandalkan kewenangan, ketertutupan model, atau pernyataan yang tidak dapat diverifikasi, terapkan [Penyimpangan Proksi](materiality_and_scrutiny.md#penyimpangan-proksi) — pisahkan integritas epistemik yang bertahan lama dari bentuk prosedural.
@@ -169,7 +169,7 @@ Lihat **Prinsip Anti-Segmentasi**.
 
 - **Apa definisinya**
   - **Termasuk dalam cakupan:** Standar analisis wajar yang disesuaikan dengan dampak, mencakup:
-    - kedalaman analisis yang diskalakan menurut [Dampak Material](materiality_and_scrutiny.md#dampak-material), [Risiko](../../../core_05.040_band_continuity.md#risk), dan [Ketergantungan](../../../core_05.040_band_continuity.md#dependency) berdasarkan [Proporsionalitas](../../../definitions/harm_and_proportionality.md#proportionality);
+    - kedalaman analisis yang diskalakan menurut [Dampak Material](materiality_and_scrutiny.md#dampak-material), [Risiko](../../../core_05.040_band_continuity.md#risk), dan [Ketergantungan](../../../core_05.040_band_continuity.md#dependency) berdasarkan [Proporsionalitas](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality);
     - batas evaluasi wajib, termasuk:
       - interaksi;
       - ketergantungan;
@@ -233,7 +233,7 @@ Lihat **Prinsip Anti-Segmentasi**.
 *Dalam istilah sederhana: publikasi yang benar pun dapat dibatasi jika secara wajar memungkinkan kerugian tertarget, pemaksaan, koordinasi berbahaya berskala besar, atau kegagalan berantai.*
 
 - **Apa definisinya**
-  - **Termasuk dalam cakupan:** Publikasi melalui saluran yang dapat berdampak luas pada lingkungan informasi bersama ([Ruang Informasi](../../../definitions/privacy_and_information.md#info-sphere)), menimbulkan [Kerugian](../../../core_05.035_band_accountability.md#harm), atau membentuk cara para sentient berkoordinasi.
+  - **Termasuk dalam cakupan:** Publikasi melalui saluran yang dapat berdampak luas pada lingkungan informasi bersama ([Ruang Informasi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)), menimbulkan [Kerugian](../../../core_05.035_band_accountability.md#harm), atau membentuk cara para sentient berkoordinasi.
   - **Di luar cakupan:** Pelaporan benar biasa tanpa jalur kerugian sistemik atau koordinasi yang merugikan dan dapat diperkirakan, atau perselisihan kejujuran biasa berdasarkan ambang kecerobohan.
 <a id="high-impact-and-systemic-harm-publication-constraint-a"></a>
 - **Cara mengukur dan menilai**
@@ -243,12 +243,12 @@ Lihat **Prinsip Anti-Segmentasi**.
     - koordinasi;
     - [Keselamatan (Kendala Konstitusional)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - eksploitasi kerentanan; dan
-    - integritas [Ruang Informasi](../../../definitions/privacy_and_information.md#info-sphere).
+    - integritas [Ruang Informasi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
 <a id="high-impact-and-systemic-harm-publication-constraint-c"></a>
 - **Hal yang harus dipenuhi**
   - Bahkan publikasi yang akurat secara faktual dibatasi ketika dampak utamanya atau dampak [yang Dapat Diperkirakan Secara Wajar](truth_and_publication.md#dapat-diperkirakan-secara-wajar) memungkinkan:
     - [Kerugian](../../../core_05.035_band_accountability.md#harm) tertarget;
-    - [Pemaksaan dan Manipulasi](../../../definitions/agency_consent_expression.md#coercion-and-manipulation);
+    - [Pemaksaan dan Manipulasi](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation);
     - koordinasi berbahaya berskala besar;
     - [Kegagalan Berantai](../../../core_05.040_band_continuity.md#cascading-failure); atau
     - pola yang menurunkan [Integritas Epistemik](truth_and_publication.md#integritas-epistemik) secara material.
@@ -266,7 +266,7 @@ Lihat **Prinsip Anti-Segmentasi**.
 *Dalam istilah sederhana: jangan menerbitkan data terbatas atau menyingkap keadaan kognitif atau emosional batin sentient lain yang dilindungi.*
 
 - **Apa definisinya**
-  - **Termasuk dalam cakupan:** Batas publikasi konten yang melanggar aturan data terbatas atau menyingkap keadaan internal yang dilindungi dalam [Ruang Informasi](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Termasuk dalam cakupan:** Batas publikasi konten yang melanggar aturan data terbatas atau menyingkap keadaan internal yang dilindungi dalam [Ruang Informasi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Di luar cakupan:** Fakta publik biasa, informasi yang dirilis secara sah, atau publikasi yang dibatasi karena alasan kerugian sistemik, bukan karena data terlindungi atau penyingkapan keadaan internal.
 <a id="protected-data-and-internal-state-publication-constraint-a"></a>
 - **Cara mengukur dan menilai**
@@ -288,7 +288,7 @@ Lihat **Prinsip Anti-Segmentasi**.
 *Dalam istilah sederhana: jika menerbitkan sesuatu sebagai fakta, jangan berbohong dengan sengaja — dan jangan mengabaikan akurasi, ketidakpastian, konteks, atau batas penafsiran material secara ceroboh.*
 
 - **Apa definisinya**
-  - **Termasuk dalam cakupan:** Batas perilaku komunikasi ketika menerbitkan atau berkomunikasi sebagai pernyataan faktual dalam [Ruang Informasi](../../../definitions/privacy_and_information.md#info-sphere).
+  - **Termasuk dalam cakupan:** Batas perilaku komunikasi ketika menerbitkan atau berkomunikasi sebagai pernyataan faktual dalam [Ruang Informasi](../../../z_subcore_definitions/privacy_and_information.md#info-sphere).
   - **Di luar cakupan:**
     - opini, komentar, atau satire yang tidak disajikan sebagai pernyataan faktual; dan
     - kekeliruan beritikad baik yang bukan kepalsuan yang disengaja atau pengabaian secara ceroboh terhadap akurasi, ketidakpastian, konteks, atau batas penafsiran material.
@@ -301,10 +301,10 @@ Lihat **Prinsip Anti-Segmentasi**.
     - ketidakpastian;
     - konteks; atau
     - batas penafsiran material,
-    dari pengamatan beritikad baik dan penafsiran terbatas, berdasarkan [Kebenaran (Kendala Konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional) dan [Itikad Baik](../../../definitions/truth_and_publication.md#good-faith).
+    dari pengamatan beritikad baik dan penafsiran terbatas, berdasarkan [Kebenaran (Kendala Konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional) dan [Itikad Baik](../../../z_subcore_definitions/truth_and_publication.md#good-faith).
 <a id="publication-truthfulness-and-recklessness-floor-c"></a>
 - **Hal yang harus dipenuhi**
-  - Publikasi pengamatan, bukti, dan penafsiran terbatas yang beritikad baik diatur oleh **Pasal IX**, **XIII**, dan **XIV** Bab Tiga Belas sebagaimana berlaku, serta harus memenuhi klaster ini secara bersama berdasarkan [Kebenaran (Kendala Konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), [Itikad Baik](../../../definitions/truth_and_publication.md#good-faith), dan [Integritas Epistemik](truth_and_publication.md#integritas-epistemik).
+  - Publikasi pengamatan, bukti, dan penafsiran terbatas yang beritikad baik diatur oleh **Pasal IX**, **XIII**, dan **XIV** Bab Tiga Belas sebagaimana berlaku, serta harus memenuhi klaster ini secara bersama berdasarkan [Kebenaran (Kendala Konstitusional)](truth_and_publication.md#kebenaran-kendala-konstitusional), [Itikad Baik](../../../z_subcore_definitions/truth_and_publication.md#good-faith), dan [Integritas Epistemik](truth_and_publication.md#integritas-epistemik).
   - **Kegagalan utama:** Publikasi yang diketahui palsu atau dibuat dengan pengabaian secara ceroboh terhadap:
     - akurasi;
     - ketidakpastian;
@@ -407,5 +407,5 @@ Lihat **Prinsip Anti-Segmentasi**.
     - pengungkapan selektif; atau
     - penyajian terstruktur yang menyesatkan —
     termasuk penggunaan nada sopan atau bentuk prosedural sebagai pengganti perlakuan jujur terhadap hal yang diketahui, tidak diketahui, dan tidak pasti.
-  - **Kegagalan sekunder:** Jargon, kompleksitas bertumpuk, atau ketertutupan prosedural digunakan untuk menggagalkan [Kontestabilitas](../../../definitions/accountability_and_redress.md#contestability) atau [Keter-auditan](transparency_and_audit.md#keter-auditan) ketika relevan secara material.
+  - **Kegagalan sekunder:** Jargon, kompleksitas bertumpuk, atau ketertutupan prosedural digunakan untuk menggagalkan [Kontestabilitas](../../../z_subcore_definitions/accountability_and_redress.md#contestability) atau [Keter-auditan](transparency_and_audit.md#keter-auditan) ketika relevan secara material.
   - **Kegagalan tersier:** Harga, peluang, atau sumber penyelesaian pasar dianggap memadai untuk penentuan kebenaran tentang hak, keselamatan, atau tata kelola padahal Bab Satu melarang penggantian itu; atau koreksi ditolak setelah [Penyimpangan Proksi](materiality_and_scrutiny.md#penyimpangan-proksi) sewajarnya dapat diamati.

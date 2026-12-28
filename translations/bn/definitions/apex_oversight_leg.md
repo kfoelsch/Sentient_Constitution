@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_oversight_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_oversight_leg.md)
 
 <a id="oversight-constitutional"></a>
 <a id="chapter-five-definitions-oversight-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">করপাসে অবস্থান (অ-কার্যকরী): ফাইলের গঠন ও পড়ার নিয়ম</span></strong></summary>
 
-> এই ফাইল [ইংরেজি অধ্যায় পাঁচ, চতুষ্কের তত্ত্বাবধান পা](../../../definitions/apex_oversight_leg.md)-এর **পাঠক-ভাষার পাইলট**। এটি সংজ্ঞ সংবিধানের **বাধ্যতামূলক অংশ নয়**। এটি **দ্বিতীয় সংবিধান নয়**। এটি **প্রেরণ সংস্করণ নয়**। এটি `SC-Corpus-2026.08.09`-এ **পিন**। অনুবাদ ও ইংরেজি মূল যদি অমিল মনে হয়, ক্রমাঙ্কিত [`core_05_apex_oversight_leg.md`](../../../definitions/apex_oversight_leg.md) জিতবে। পড়ার ক্রম ও সংস্করণ মেটাডেটা [README.md](../../../README.md)-এ থাকে। পদ্ধতি ও শব্দতালিকা: [translations/bn/README.md](../README.md)।
+> এই ফাইল [ইংরেজি অধ্যায় পাঁচ, চতুষ্কের তত্ত্বাবধান পা](../../../z_subcore_definitions/apex_oversight_leg.md)-এর **পাঠক-ভাষার পাইলট**। এটি সংজ্ঞ সংবিধানের **বাধ্যতামূলক অংশ নয়**। এটি **দ্বিতীয় সংবিধান নয়**। এটি **প্রেরণ সংস্করণ নয়**। এটি `SC-Corpus-2026.08.09`-এ **পিন**। অনুবাদ ও ইংরেজি মূল যদি অমিল মনে হয়, ক্রমাঙ্কিত [`core_05_apex_oversight_leg.md`](../../../z_subcore_definitions/apex_oversight_leg.md) জিতবে। পড়ার ক্রম ও সংস্করণ মেটাডেটা [README.md](../../../README.md)-এ থাকে। পদ্ধতি ও শব্দতালিকা: [translations/bn/README.md](../README.md)।
 >
 > **আগেরটি (এই ভাষায়):** [core_05_apex_flourishing_aim.md](apex_flourishing_aim.md)
 >
@@ -25,7 +25,7 @@
 - ঊর্ধ্ব: [অধ্যায় পাঁচ কম্পাস](../core_05__definitions_home.md#অধযয-পচ-কমপস-ও-সজঞ-মনচতর); [সাংবিধানিক চতুষ্ক](../core_00_preamble.md#constitutional-tetrad) (তত্ত্বাবধান পা; [বস্তুগত বাজি](../core_00_preamble.md#material-stake) স্কেলিং); [দুই সাংবিধানিক উদ্দেশ্য](../core_00_preamble.md#two-constitutional-aims); প্রাথমিক উদ্দেশ্য [সমুন্নতি](../core_00_preamble.md#flourishing)।
 - অধঃ: নীতি: [§10 দায়িত্বশীল ব্যবস্থাপনা শৃঙ্খলার অধীনে শাসন](../core_01_c_stewardship_capacity_principles.md#18-governance-under-stewardship-discipline); [চতুষ্কের পার বিভাজন](apex_oversight_leg.md#oversight-tetrad-leg-decomposition); তত্ত্বাবধান পটির পাতা সংজ্ঞা [core_05_band_oversight.md](../../../core_03.000_definitions_home.md#oversight-band)-এ।
 - গুচ্ছ উপাদান: [শাসন স্থাপত্য, তত্ত্বাবধান, নির্ভরতা, বিকেন্দ্রীকরণ, ঘনত্ব, বাজার কাঠামো ও প্রস্থান-পথ সততা](../../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)।
-- সঙ্গে পড়ুন: [*বস্তুগত প্রভাব, তাৎপর্য নির্ণয়, শ্রেণিবিন্যাস-স্কেল করা শাসন, তত্ত্বাবধান ও ক্ষমতা প্রয়োজনীয়তা*](../../../definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity), [জবাবদিহি](apex_accountability_leg.md#accountability), [চ্যালেঞ্জ-যোগ্যতা](../../../definitions/accountability_and_redress.md#contestability), [স্বচ্ছতা](../../../definitions/transparency_and_audit.md#transparency), [নিরীক্ষাযোগ্যতা](../../../definitions/transparency_and_audit.md#auditability), [ব্যবস্থা দখল](../../../core_05.040_band_continuity.md#system-capture), এবং তত্ত্বাবধান পরিমাপ পরিবার।
+- সঙ্গে পড়ুন: [*বস্তুগত প্রভাব, তাৎপর্য নির্ণয়, শ্রেণিবিন্যাস-স্কেল করা শাসন, তত্ত্বাবধান ও ক্ষমতা প্রয়োজনীয়তা*](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity), [জবাবদিহি](apex_accountability_leg.md#accountability), [চ্যালেঞ্জ-যোগ্যতা](../../../z_subcore_definitions/accountability_and_redress.md#contestability), [স্বচ্ছতা](../../../z_subcore_definitions/transparency_and_audit.md#transparency), [নিরীক্ষাযোগ্যতা](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [ব্যবস্থা দখল](../../../core_05.040_band_continuity.md#system-capture), এবং তত্ত্বাবধান পরিমাপ পরিবার।
 
 </details>
 
@@ -37,17 +37,17 @@
 
 - O: ব্যবস্থা দেখা, পরীক্ষা করা ও সীমার ভিতরে রাখা — এই এন্ট্রি যে চতুষ্কের পা নাম করে।
   - **পরিসরে:**
-    - ব্যবস্থা কীভাবে আচরণ করে তা দেখা, পরীক্ষা, যাচাই ও সীমায় রাখা, করা [প্রভাবিত পক্ষ](../../../definitions/collective_choice_and_association.md#stakeholder), স্বাধীন কর্তা, বা প্রতিষ্ঠানের দ্বারা, এবং যেখানে কাজ চলে সেখানে বণ্টিত;
+    - ব্যবস্থা কীভাবে আচরণ করে তা দেখা, পরীক্ষা, যাচাই ও সীমায় রাখা, করা [প্রভাবিত পক্ষ](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder), স্বাধীন কর্তা, বা প্রতিষ্ঠানের দ্বারা, এবং যেখানে কাজ চলে সেখানে বণ্টিত;
     - উদ্দেশ্য: অ-অনুপালন ধরা ও সংশোধন করা, এবং অবহিত [শাসন](../../../core_05.035_band_accountability.md#governance) টিকিয়ে রাখা;
-    - তত্ত্বাবধান চায় [নিরীক্ষাযোগ্যতা](../../../definitions/transparency_and_audit.md#auditability) ও **অনুচ্ছেদ XVI**-এর অধীনে সংশ্লিষ্ট নিরীক্ষা যন্ত্র (*নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই*);
-    - কত তত্ত্বাবধান লাগে তা স্কেল হয় [বস্তুগত প্রভাব](../../../definitions/materiality_and_scrutiny.md#material-impact), [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency) ও [ঝুঁকি](../../../core_05.040_band_continuity.md#risk) অনুসারে; এবং
+    - তত্ত্বাবধান চায় [নিরীক্ষাযোগ্যতা](../../../z_subcore_definitions/transparency_and_audit.md#auditability) ও **অনুচ্ছেদ XVI**-এর অধীনে সংশ্লিষ্ট নিরীক্ষা যন্ত্র (*নিরীক্ষা, স্বচ্ছতা ও স্বাধীন যাচাই*);
+    - কত তত্ত্বাবধান লাগে তা স্কেল হয় [বস্তুগত প্রভাব](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact), [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency) ও [ঝুঁকি](../../../core_05.040_band_continuity.md#risk) অনুসারে; এবং
     - [ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন](../../../core_05.040_band_continuity.md#system-alignment-certification) সেই প্রয়োজনের অধীনে একটি বিশেষ বড়, উচ্চ-বাজির নিরীক্ষা প্রক্রিয়া — একমাত্র নিরীক্ষা প্রক্রিয়া নয়।
   - **নির্ভর করে:** এই পা কাজ করতে যে শর্ত ও খাল চায়। প্রতি পদের বিস্তারিত পরিসর ও কীভাবে-মাপার নিয়ম তার নিজের সংজ্ঞায় থাকে; শুরু করুন [চতুষ্কের পার বিভাজন](apex_oversight_leg.md#oversight-tetrad-leg-decomposition) থেকে:
-    - [বস্তুগত প্রভাব](../../../definitions/materiality_and_scrutiny.md#material-impact);
+    - [বস্তুগত প্রভাব](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact);
     - [নির্ভরতা](../../../core_05.040_band_continuity.md#dependency);
     - [ঝুঁকি](../../../core_05.040_band_continuity.md#risk);
-    - [স্বচ্ছতা](../../../definitions/transparency_and_audit.md#transparency); এবং
-    - [নিরীক্ষাযোগ্যতা](../../../definitions/transparency_and_audit.md#auditability)।
+    - [স্বচ্ছতা](../../../z_subcore_definitions/transparency_and_audit.md#transparency); এবং
+    - [নিরীক্ষাযোগ্যতা](../../../z_subcore_definitions/transparency_and_audit.md#auditability)।
   - **পরিসরের বাইরে:**
     - পাতা এন্ট্রি ও CJS যে পাতা-সংজ্ঞা বিস্তারিত, পরিমাপ স্তর ও বাস্তবায়ন যন্ত্রের স্বত্বাধিকারী; বা
     - [ব্যবস্থা-সারিবদ্ধতা প্রত্যয়ন](../../../core_05.040_band_continuity.md#system-alignment-certification) অন্যান্যের মধ্যে একটি উচ্চ-বাজির নিরীক্ষা প্রক্রিয়া হিসেবে —
@@ -59,10 +59,10 @@
   - [সাংবিধানিক চতুষ্ক](../core_00_preamble.md#constitutional-tetrad)-এর অধীনে বিচার করুন, [বস্তুগত বাজি](../core_00_preamble.md#material-stake)-তে স্কেল করা।
   - জিজ্ঞাসা করুন তত্ত্বাবধান আসল কি না — সমস্যা দেখতে ও ফল বদলাতে সক্ষম — শুধু আনুষ্ঠানিকতা নয়।
   - সঙ্গে পড়ুন:
-    - [নিরীক্ষাযোগ্যতা](../../../definitions/transparency_and_audit.md#auditability);
-    - [চ্যালেঞ্জ-যোগ্যতা](../../../definitions/accountability_and_redress.md#contestability);
-    - [স্বচ্ছতা](../../../definitions/transparency_and_audit.md#transparency); এবং
-    - [শ্রেণিবিন্যাস-স্কেল করা শাসন](../../../definitions/materiality_and_scrutiny.md#classification-scaled-governance)।
+    - [নিরীক্ষাযোগ্যতা](../../../z_subcore_definitions/transparency_and_audit.md#auditability);
+    - [চ্যালেঞ্জ-যোগ্যতা](../../../z_subcore_definitions/accountability_and_redress.md#contestability);
+    - [স্বচ্ছতা](../../../z_subcore_definitions/transparency_and_audit.md#transparency); এবং
+    - [শ্রেণিবিন্যাস-স্কেল করা শাসন](../../../z_subcore_definitions/materiality_and_scrutiny.md#classification-scaled-governance)।
 <a id="oversight-constitutional-c"></a>
 - C: অ-অনুপালনকারী যখন:
   - যেখানে বস্তুগতভাবে প্রয়োজন সেখানে আসল তত্ত্বাবধান পথ নেই;
@@ -85,12 +85,12 @@
 
 **নির্ভরশীল গুচ্ছ** (**Def.O1–Def.O2**) — যৌথ-আহ্বান ঘর:
 
-- **স্বচ্ছতা, নিরীক্ষাযোগ্যতা ও যাচাই** — [Def.O1 *স্বচ্ছতা, নিরীক্ষাযোগ্যতা ও যাচাই*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
-- **সত্য ও জ্ঞানতাত্ত্বিক সততা** — [Def.O2 *সত্য ও জ্ঞানতাত্ত্বিক সততা*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **স্বচ্ছতা, নিরীক্ষাযোগ্যতা ও যাচাই** — [Def.O1 *স্বচ্ছতা, নিরীক্ষাযোগ্যতা ও যাচাই*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- **সত্য ও জ্ঞানতাত্ত্বিক সততা** — [Def.O2 *সত্য ও জ্ঞানতাত্ত্বিক সততা*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 
 **আধা-স্বাধীন বিষয় গুচ্ছ** (গ্রহণ পরিসর অনুসারে আহ্বান করুন):
 
-- [তাৎপর্য, প্রভাব, ঝুঁকি ও স্থলাভিষিক্ত সততা](../../../definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity)
+- [তাৎপর্য, প্রভাব, ঝুঁকি ও স্থলাভিষিক্ত সততা](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-impact-risk-and-proxy-integrity)
 
 **স্বাধীন পদ** থাকে [তত্ত্বাবধান: স্বাধীন পদ](../../../core_03.000_definitions_home.md#oversight-band)-এর অধীনে।
 
@@ -105,7 +105,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">সন্ধান</span></strong></summary>
 
-- অধঃ: তত্ত্বাবধান পরিমাপ পরিবার — শুধু-লিঙ্ক রোলআপ; পদ অনুসারে স্তর পাতা সংজ্ঞায় থাকে — দেখুন [সত্য (সাংবিধানিক বন্ধন)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [জ্ঞানতাত্ত্বিক সততা](../../../definitions/truth_and_publication.md#epistemic-integrity), [স্বচ্ছতা](../../../definitions/transparency_and_audit.md#transparency), [নিরীক্ষাযোগ্যতা](../../../definitions/transparency_and_audit.md#auditability), [যাচাইযোগ্যতা](../../../definitions/transparency_and_audit.md#verifiability), [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [বিশ্বাসযোগ্যতা](../../../core_05.040_band_continuity.md#trustworthiness), এবং [তত্ত্বাবধান](apex_oversight_leg.md#oversight-constitutional) (শুধু-লিঙ্ক পা-প্রধান রোলআপ)।
+- অধঃ: তত্ত্বাবধান পরিমাপ পরিবার — শুধু-লিঙ্ক রোলআপ; পদ অনুসারে স্তর পাতা সংজ্ঞায় থাকে — দেখুন [সত্য (সাংবিধানিক বন্ধন)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [জ্ঞানতাত্ত্বিক সততা](../../../z_subcore_definitions/truth_and_publication.md#epistemic-integrity), [স্বচ্ছতা](../../../z_subcore_definitions/transparency_and_audit.md#transparency), [নিরীক্ষাযোগ্যতা](../../../z_subcore_definitions/transparency_and_audit.md#auditability), [যাচাইযোগ্যতা](../../../z_subcore_definitions/transparency_and_audit.md#verifiability), [স্থলাভিষিক্ত-সংকেত বিচ্যুতি](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [বিশ্বাসযোগ্যতা](../../../core_05.040_band_continuity.md#trustworthiness), এবং [তত্ত্বাবধান](apex_oversight_leg.md#oversight-constitutional) (শুধু-লিঙ্ক পা-প্রধান রোলআপ)।
 - সঙ্গে পড়ুন: **সত্য** ও **বিশ্বাসযোগ্যতা** [সমুন্নতি](../core_00_preamble.md#flourishing) উদ্দেশ্যের অধীনে।
 
 </details>
@@ -114,7 +114,7 @@
 
 *সহজ ভাষায়: এই প্রশ্নগুলো জিজ্ঞাসা করে সংজ্ঞ প্রাণী কি উচ্চ-প্রভাব ব্যবস্থা যা দেখায় তা দেখতে, যাচাই করতে ও তার উপর নির্ভর করতে পারে। এটি তত্ত্বাবধান পরিমাপ পরিবারের অধ্যায় পাঁচ ঘর; প্রস্তাবনা §2 সহজ-ভাষার শ্রেণি প্রশ্ন রাখে, এবং পরিবার সারণি ও সংজ্ঞা রাউটিং এখানে থাকে।*
 
-*তাৎপর্য* ([তাৎপর্য নির্ণয়](../../../definitions/materiality_and_scrutiny.md#materiality)) সমন্বিত — আলাদা পরিমাপ শ্রেণি নয়; এটি [বস্তুগত বাজি](../core_00_preamble.md#material-stake)-এর অধীনে এই পরিবার কত জোরে প্রযোজ্য তা স্কেল করে।
+*তাৎপর্য* ([তাৎপর্য নির্ণয়](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) সমন্বিত — আলাদা পরিমাপ শ্রেণি নয়; এটি [বস্তুগত বাজি](../core_00_preamble.md#material-stake)-এর অধীনে এই পরিবার কত জোরে প্রযোজ্য তা স্কেল করে।
 
 | পরিমাপ পরিবার | সহজ প্রশ্ন | প্রধান সাংবিধানিক ব্যবহার |
 |---|---|---|
@@ -130,4 +130,4 @@
 
 **পরের ফাইল (এই ভাষায়):** [core_05_apex_participation_leg.md](apex_participation_leg.md)
 
-**বাধ্যতামূলক মূল:** [core_05_apex_oversight_leg.md](../../../definitions/apex_oversight_leg.md)
+**বাধ্যতামূলক মূল:** [core_05_apex_oversight_leg.md](../../../z_subcore_definitions/apex_oversight_leg.md)

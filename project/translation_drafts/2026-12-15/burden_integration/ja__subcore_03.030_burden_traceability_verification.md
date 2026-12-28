@@ -221,7 +221,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 - 残る方法が、遵守判断に十分な認識論的完全性を保つ。
 
 **暗号技術および情報種別の取扱い：**
-- 憲法ならびに**[Subcore 4-A — データ型](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types)および[CS-4.305](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の種類と取扱い）**に適合しなければならない。
+- 憲法ならびに**[Subcore 4-A — データ型](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types)および[CS-4.305](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling)（情報の種類と取扱い）**に適合しなければならない。
 - 実質的に関連する場合、本章に基づく完全な遵守検証を引き続き可能にしなければならない。
 - [Truth (Constitutional Constraint)](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint)、[Safety (Constitutional Constraint)](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint)、または**§§4、5、もしくは6**の義務に代わるものとしてはならない。
 

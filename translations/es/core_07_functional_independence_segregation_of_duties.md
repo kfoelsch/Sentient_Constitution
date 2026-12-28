@@ -194,7 +194,7 @@ El piso funcional de cuatro puestos rige en todas las clases. La cuestión que e
 
 - Antecedentes: [§2](#2-four-seat-constitutional-requirement); [Responsabilidad a escala de autoridad](core_01_c_stewardship_capacity_principles.md#181-governance-as-authorized-structure); [Artículo XXIV](core_06_rights_part_d.md) (*Salvaguardas de interpretación constitucional, revisión y anticaptura*).
 - Consecuencias: [§4](#4-wrong-seat-routing); [§5](#5-published-placement-vacancy-and-substitution); [§8](#8-act-records-and-attributable-handoffs); funciones de certificación del Capítulo Ocho; custodia de registros del Capítulo Nueve; prevención de la autoadjudicación en foros del Capítulo Doce.
-- Leer con: [Línea de Control Material](../../core_05.035_band_accountability.md#material-control-line); [CI-5](../../corpus_institutions/ci_08.210_conflict_integrity_anti_capture_anti_corruption.md) (*Integridad frente a conflictos, anticaptura y anticorrupción*) y [CF-7](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md) (*Salvaguardas de integridad, operaciones anticaptura y apoyo contra la autoadjudicación*) para las salvaguardas operativas frente a conflictos y autoadjudicación.
+- Leer con: [Línea de Control Material](../../core_05.035_band_accountability.md#material-control-line); [CI-5](../../corpus_institutions/ci_08.210_conflict_integrity_anti_capture_anti_corruption.md) (*Integridad frente a conflictos, anticaptura y anticorrupción*) y [CF-7](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md) (*Salvaguardas de integridad, operaciones anticaptura y apoyo contra la autoadjudicación*) para las salvaguardas operativas frente a conflictos y autoadjudicación.
 
 </details>
 

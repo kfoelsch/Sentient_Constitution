@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/safety_resilience_emergency.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/safety_resilience_emergency.md)
 
 # Safety Resilience Emergency
 

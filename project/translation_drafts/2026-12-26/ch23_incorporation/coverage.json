@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_23.000_incorporation.md",
-  "source_file_sha256": "9a3a9df0b9dcb492d312a8ac4c49aa5fd02241d964959b0e6c8057fef8777a21",
+  "source_file_sha256": "049ae605a6dd5ac849f1b1295b16d82e7f772b795b559bef2bf4b8350faeae30",
   "comparison_source": {
     "note": "Scoped citation-title reconciliations were checked against the historical source and current text. Changed operative headings retain their original pins for review. The current whole file has not been re-signed."
   },
@@ -239,7 +239,7 @@
     "2": {
       "source_title": "2. Why Incorporation Exists",
       "source_anchor": "2-why-incorporation-exists",
-      "source_section_sha256": "78e16b699f314a4f02416d9f3a66c98d597d52f05ee3387ba0e67e16b8bed716",
+      "source_section_sha256": "f66c6d44ba5112ea6c3ef73a76fdd9f2fb112a7c6cdbba5cec4a9d3acc84e6f8",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -342,7 +342,7 @@
     "3": {
       "source_title": "3. Custody, Editions, and Operative Effect",
       "source_anchor": "3-custody-editions-and-operative-effect",
-      "source_section_sha256": "145c342eeaf36d397deb79c519da33e4a67e4dc2ef2843f10da206ebb5fa584a",
+      "source_section_sha256": "b8149c19769e51207c72ef018ae41d304fd2f05fd257268a528c4b4dde57751e",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -548,7 +548,7 @@
     "3.2": {
       "source_title": "3.2 Custody Chain",
       "source_anchor": "32-custody-chain",
-      "source_section_sha256": "119703c2108db40b1b09428723d99bc94e2e4fb6286ae62fc419dee71018984e",
+      "source_section_sha256": "77e8dfc6eecccc772c9f23f27b7e19ce229dff47d962367553b363d439c127d9",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -651,7 +651,7 @@
     "3.3": {
       "source_title": "3.3 Implementation-File Scope",
       "source_anchor": "33-implementation-file-scope",
-      "source_section_sha256": "b2159d90ead54e14a06f5be042bd4eacc67a6e1592a4d92e5827579d649efef4",
+      "source_section_sha256": "957425d994171a1a9af5b46799a497472f383d3c4f2be4cd4092ab138d338c45",
       "locales": {
         "ar": {
           "status": "drafted_unreviewed",
@@ -754,7 +754,7 @@
     "3.4": {
       "source_title": "3.4 Process-Layer Alignment",
       "source_anchor": "34-process-layer-alignment",
-      "source_section_sha256": "dc49d3980e557c3bb58a02d0ebe26d9367e6777b2f03252cbf4a77dbbe42cf5e",
+      "source_section_sha256": "c529704d18e99c49b83fbc27253c899c511de1ecd5d0f68d4ccc835628f5004c",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

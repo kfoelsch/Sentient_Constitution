@@ -44,11 +44,11 @@
 
 **คำถามข้อแรก:** ระบบล้มเหลวเมื่อสิ่งใดสิ่งหนึ่งต่อไปนี้ไม่ได้รับรางวัลหรือถูกลงโทษ ไม่ว่าจะโดยเปิดเผยหรือเงียบ ๆ:
 
-- รายงานปัญหาโดยสุจริต ([การรายงานที่ได้รับความคุ้มครอง (การแจ้งเบาะแส)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
+- รายงานปัญหาโดยสุจริต ([การรายงานที่ได้รับความคุ้มครอง (การแจ้งเบาะแส)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing))
 - โต้แย้งการตัดสินใจ
 - ปฏิเสธที่จะมีส่วนร่วมในการกระทำผิด ([บทที่หนึ่ง §17.5 หน้าที่ในการต่อต้าน](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist))
 
-การลงโทษอาจเป็นการกันออกไป การตอบโต้ ([การตอบโต้ผู้รายงานที่ได้รับความคุ้มครองและการแทรกแซงการเข้าถึง](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) หรือการบั่นทอนจนหมดแรง
+การลงโทษอาจเป็นการกันออกไป การตอบโต้ ([การตอบโต้ผู้รายงานที่ได้รับความคุ้มครองและการแทรกแซงการเข้าถึง](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)) หรือการบั่นทอนจนหมดแรง
 
 **คำถามข้อสอง:** ระบบล้มเหลวเมื่อสิ่งใดสิ่งหนึ่งต่อไปนี้ให้ผลตอบแทน ไม่ว่าจะโดยเปิดเผยหรือเงียบ ๆ:
 
@@ -106,10 +106,10 @@
 |---|---|---|
 | **[ความเจริญงอกงาม](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | ผู้มีความรู้สึกได้รับการค้ำจุนในชีวิต ความปลอดภัย และการเข้าถึงสิ่งจำเป็นจริงหรือไม่ | [ความผาสุก](../../core_05.040_band_continuity.md#wellbeing) · [ความปลอดภัย ภัย และความเสี่ยง](../../core_05.040_band_continuity.md#safety-constraint) · [การเข้าถึงพื้นการอยู่รอด](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[ความต่อเนื่อง](definitions/apex_continuity_aim.md#continuity-measurement-family)** | ผู้มีความรู้สึกและระบบยืนยาวได้หรือไม่ — ทางนิเวศ อย่างพึ่งได้ และข้ามความล้มเหลว | [รอยเท้าทางนิเวศและเงื่อนไขแวดล้อมล่วงหน้า](../../core_05.040_band_continuity.md#ecological-footprint) · [ความยืดหยุ่นคืนตัว ความสามารถในการย้อนกลับ และความเสี่ยงเชิงระบบ](../../core_05.040_band_continuity.md#reversibility-constitutional) · [การพึ่งพาและการไหลของทรัพยากร](../../core_05.040_band_continuity.md#dependency) · [การสนับสนุนข้ามระบบ](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[การมีส่วนร่วม](definitions/apex_participation_leg.md#participation-measurement-family)** | ผู้มีความรู้สึกที่ได้รับผลกระทบมีส่วนร่วมอย่างเป็นธรรมได้หรือไม่ — เสียง การเข้าถึง การเรียนรู้ และความเป็นส่วนตัว | [ความเป็นธรรม การเข้าถึง และพลังกระทำการ](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [ความเป็นส่วนตัวและการบริหารข้อมูลอย่างรับผิดชอบ](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[การมีส่วนร่วม](definitions/apex_participation_leg.md#participation-measurement-family)** | ผู้มีความรู้สึกที่ได้รับผลกระทบมีส่วนร่วมอย่างเป็นธรรมได้หรือไม่ — เสียง การเข้าถึง การเรียนรู้ และความเป็นส่วนตัว | [ความเป็นธรรม การเข้าถึง และพลังกระทำการ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [ความเป็นส่วนตัวและการบริหารข้อมูลอย่างรับผิดชอบ](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[การกำกับดูแล](definitions/apex_oversight_leg.md#oversight-measurement-family)** | ผู้มีความรู้สึกเห็น ตรวจสอบ และพึ่งสิ่งที่ระบบแสดงได้หรือไม่ | [ความจริงและความครบถ้วนของความรู้](definitions/truth_and_publication.md#truth-constitutional-constraint) · [ความน่าไว้วางใจ](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[ความรับผิดชอบ](definitions/apex_accountability_leg.md#accountability-measurement-family)** | โครงสร้างรางวัล อำนาจตลาด และการต้องตอบคำถามทำให้หน้าที่ยังจริงอยู่หรือไม่ | [ความสอดคล้องของสิ่งจูงใจและความครบถ้วนของตัวแทนวัด](definitions/markets_incentives_innovation.md#incentive-alignment) · [โครงสร้างตลาดและความสามารถในการโต้แย้ง](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[ความทันเวลา](definitions/apex_timeliness_leg.md#measuring-timeliness)** | ข้อพิพาท การแก้ไข และการเยียวยาได้รับการจัดการจนเสร็จขณะที่การเยียวยายังมีผลหรือไม่? | [การแก้ไขให้ทันเวลา](../../definitions/accountability_and_redress.md#timely-resolution) · [วินัยต่อต้านความล่าช้าและเส้นทางการแก้ไข](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[ความทันเวลา](definitions/apex_timeliness_leg.md#measuring-timeliness)** | ข้อพิพาท การแก้ไข และการเยียวยาได้รับการจัดการจนเสร็จขณะที่การเยียวยายังมีผลหรือไม่? | [การแก้ไขให้ทันเวลา](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) · [วินัยต่อต้านความล่าช้าและเส้นทางการแก้ไข](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
 | **[สมรรถนะทางรัฐธรรมนูญ](definitions/apex_constitutional_performance.md#performance-measurement-family)** | ผลลัพธ์ทางรัฐธรรมนูญถูกส่งมอบอย่างมีประสิทธิภาพโดยไม่มีของเสียไร้ประโยชน์หรือไม่ | [ประสิทธิภาพทางรัฐธรรมนูญ](../../core_05.040_band_continuity.md#constitutional-efficiency) · [ภาระที่หลีกเลี่ยงได้](../../core_05.040_band_continuity.md#avoidable-burden) · [ขีดความสามารถในการผลิต](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 หมวดการวัดเหล่านี้แสดงสิ่งที่สำคัญ — แต่ไม่ได้ตั้งทุกตัวเลข สูตรทุน กฎส่วนต่อประสาน รายการการปรับรอง ตัวชี้วัดทางเทคนิค หรือการออกแบบการประเมินด้วยตนเอง พวกมันมีผลผูกพันเมื่อบทเฉพาะหรือตราสารที่รับเป็นของตนกำหนดไว้โดยชัดเท่านั้น
@@ -141,7 +141,7 @@
 - **บันทึกสถานะ** ([บทที่สิบเอ็ด](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)) — เมื่อการกระทำหรือความเสียหายมีความสำคัญตามรัฐธรรมนูญ ให้บันทึกข้อเท็จจริงที่ตรวจสอบแล้วในสำนวนคดีการมีส่วนช่วยหรือการละเมิดอย่างเป็นทางการ ข่าวลือและชื่อเสียงไม่เพียงพอ
 - **การแก้ไขและการเยียวยา** ([บทที่สิบสาม §5.1 (*การเยียวยาและการแก้ไข*)](../../core_13.000_standing_integration.md#51-remedy-and-correction)) — แก้ไขความล้มเหลวที่เป็นต้นเหตุ และจัดให้มีการยอมรับ การซ่อมแซม การฟื้นฟู หรือค่าชดเชยที่ได้สัดส่วนแก่ผู้ได้รับความเสียหาย
 - **การพิจารณาของเวที** ([บทที่สิบห้า](core_11_forum.md#1-purpose-and-role--participation-architecture))
-  - ข้อพิพาทธรรมดาภายในระบบที่ได้รับอำนาจแล้วใช้เส้นทางโต้แย้งที่ประกาศไว้ของ [การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ก่อน
+  - ข้อพิพาทธรรมดาภายในระบบที่ได้รับอำนาจแล้วใช้เส้นทางโต้แย้งที่ประกาศไว้ของ [การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ก่อน
   - หากเส้นทางนั้นยังถูกโต้แย้ง ขาด ถูกยึดครอง หรือให้การเยียวยาไม่ได้ ให้จัดเส้นทางตามส่วนได้เสียหลักผ่านเวทีที่ถูกกำกับ
   - เวทีเหล่านั้นรองรับหลักฐาน การโอนที่ชอบด้วยกฎหมาย และนาฬิกาที่ทันเวลาภายใต้ **มาตรา XXV-C** (*พื้นการยุติที่ทันเวลาและต้านความล่าช้า*)
 <a id="33-governance-layers"></a>
@@ -152,13 +152,13 @@
 การปกครองเพื่อบรรลุ [**จตุรภาคทางรัฐธรรมนูญ**](#constitutional-tetrad) ภายใต้รัฐธรรมนูญของเรามีสองชั้นที่เกี่ยวแต่ต่างกัน:
 
 - [**ชั้นสัญญาทางรัฐธรรมนูญ**](definitions/corpus_and_authority.md#constitutional-contract-layer) กำกับอำนาจในการให้อำนาจปกครองเอง — ใครอาจปกครองได้ ด้วยกลไกความชอบธรรมใด และภายใต้ขอบเขตและเงื่อนไขที่ยืนยาวอย่างไร
-- [**การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) กำกับการมีส่วนร่วม การเป็นตัวแทน ความสามารถในการโต้แย้ง และ [กระบวนการที่ชอบธรรม](../../definitions/accountability_and_redress.md#due-process-constitutional) ที่พึงมีต่อผู้มีความรู้สึกที่ได้รับผลกระทบอย่างเป็นสาระจากระบบ สถาบัน และโดเมนการตัดสินที่มีขอบเขตที่ได้รับอำนาจแล้ว
+- [**การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) กำกับการมีส่วนร่วม การเป็นตัวแทน ความสามารถในการโต้แย้ง และ [กระบวนการที่ชอบธรรม](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) ที่พึงมีต่อผู้มีความรู้สึกที่ได้รับผลกระทบอย่างเป็นสาระจากระบบ สถาบัน และโดเมนการตัดสินที่มีขอบเขตที่ได้รับอำนาจแล้ว
 
 ชั้นเหล่านี้อาจทับซ้อนในทางปฏิบัติ การทับซ้อนนั้นไม่ทำให้มันรวมเป็นชั้นเดียว การมีส่วนร่วมระดับฝ่ายที่ได้รับผลกระทบในระบบที่ได้รับอำนาจแล้วไม่ใช่สิ่งทดแทนการให้อำนาจทางรัฐธรรมนูญ เส้นทางโต้แย้งที่ประกาศไว้ คะแนนโหวตการมีส่วนร่วม หรือคะแนนความไว้วางใจ ไม่ตัดสินด้วยตนเองว่าใครอาจปกครองได้
 
 ความสามารถในการโต้แย้งภายใต้ชั้นการมีส่วนร่วมเป็นขั้นแรกตามปกติสำหรับข้อพิพาทในระบบที่ได้รับอนุญาตแล้ว: ผู้มีความรู้สึกนึกคิดที่ได้รับผลกระทบใช้ช่องทางโต้แย้งที่เผยแพร่ไว้ก่อน การ[พิจารณาโดยเวทีที่เป็นอิสระ](core_11_forum.md#1-purpose-and-role--participation-architecture) ไม่ได้ใช้แทนช่องทางนั้น และช่องทางนั้นก็ไม่ได้ใช้แทนการพิจารณาของเวทีเมื่อข้อพิพาทยังถูกโต้แย้ง ช่องทางขาดหายหรือถูกครอบงำ หรือไม่สามารถให้การบรรเทาที่จำเป็นได้ [ลำดับการจัดการข้อพิพาท](core_11_forum.md#dispute-sequencing) ในบทที่สิบห้าระบุว่าเมื่อใดการส่งเรื่องให้เวทีจะเข้ามาดำเนินการ
 
-การให้อำนาจทางรัฐธรรมนูญก็ไม่ลบหน้าที่ที่พึงมีภายใต้ชั้น [การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) หน้าที่เหล่านั้นยังรวมการมีส่วนร่วม การเป็นตัวแทน [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability) และ [กระบวนการที่ชอบธรรม](../../definitions/accountability_and_redress.md#due-process-constitutional) สำหรับผู้มีความรู้สึกที่ได้รับผลกระทบอย่างเป็นสาระจากระบบ สถาบัน และโดเมนการตัดสินที่มีขอบเขตที่ได้รับอำนาจแล้ว
+การให้อำนาจทางรัฐธรรมนูญก็ไม่ลบหน้าที่ที่พึงมีภายใต้ชั้น [การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) หน้าที่เหล่านั้นยังรวมการมีส่วนร่วม การเป็นตัวแทน [ความสามารถในการโต้แย้ง](../../z_subcore_definitions/accountability_and_redress.md#contestability) และ [กระบวนการที่ชอบธรรม](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional) สำหรับผู้มีความรู้สึกที่ได้รับผลกระทบอย่างเป็นสาระจากระบบ สถาบัน และโดเมนการตัดสินที่มีขอบเขตที่ได้รับอำนาจแล้ว
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. หลักการ บทนิยาม และสิทธิ
 
@@ -372,7 +372,7 @@ flowchart TB
 **บทที่ยี่สิบ — สัญญารัฐธรรมนูญ ความชอบธรรม และการดูแลรับผิดชอบ** ([`core_16.000_governance.md`](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship))
 
 - **สิ่งที่เป็นเจ้าของ:** เป็นเจ้าของ [**ชั้นสัญญาทางรัฐธรรมนูญ**](definitions/corpus_and_authority.md#constitutional-contract-layer) — ใครอาจปกครองได้ ด้วยกลไกความชอบธรรมใด ภายใต้ขอบเขตและเงื่อนไขที่ยืนยาวอย่างไร และด้วยลักษณะการบริหารอย่างรับผิดชอบใดที่ต้องรักษาไว้
-- **สิ่งที่ผลิต:** ข้อกำหนดการให้อำนาจและความชอบธรรมที่ต่างจาก [**การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ในระบบที่ได้รับอำนาจแล้ว — กฎของอำนาจปกครองเอง ไม่ใช่เพียงการมีส่วนร่วมภายในนั้น
+- **สิ่งที่ผลิต:** ข้อกำหนดการให้อำนาจและความชอบธรรมที่ต่างจาก [**การมีส่วนร่วมในระบบของฝ่ายที่ได้รับผลกระทบ**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) ในระบบที่ได้รับอำนาจแล้ว — กฎของอำนาจปกครองเอง ไม่ใช่เพียงการมีส่วนร่วมภายในนั้น
 
 **บทที่สิบเจ็ด — การไม่ถดถอย** ([`core_17.000_non_regression.md`](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity))
 
@@ -403,7 +403,7 @@ flowchart TB
 - **[corpus_institutions](../../corpus_institutions.md)** — การก่อตั้งสถาบัน การปกครอง การกำกับดูแล สัดส่วน และวินัยการยุบ
 - **[corpus_forum](../../corpus_forum.md)** — การปฏิบัติการของเวที: การจัดคณะพิจารณา การถอนตัว ช่องทบทวน รายละเอียดการจัดเส้นทาง และการสนับสนุนทางนิติวิทยาศาสตร์
 
-เมื่อผู้รับรองนำสิ่งเหล่านี้เข้าใช้อย่างถูกต้องตาม[บทที่ยี่สิบ](../../core_20.000_incorporation.md) แฟ้มเหล่านี้จะมีผลผูกพันเป็นข้อความนำไปใช้ภายในขอบเขตการรับรอง ความหมายของรัฐธรรมนูญ Sentient ยังคงเป็นหลักควบคุม — เอกสารเหล่านี้**นำบทข้างต้นไปใช้ ไม่ได้จำกัด** การตรึงฉบับ โซ่การดูแล และกฎห้ามการคลาดเคลื่อนเงียบ ทำให้ติดตามข้อความที่รับรองแล้วกลับไปยังสิ่งที่ให้สัตยาบันจริงได้ รายการมาตรฐานและกฎขอบเขตอยู่ใน[บทที่ห้า — คลังเอกสาร](../../definitions/corpus_and_authority.md#corpus)
+เมื่อผู้รับรองนำสิ่งเหล่านี้เข้าใช้อย่างถูกต้องตาม[บทที่ยี่สิบ](../../core_20.000_incorporation.md) แฟ้มเหล่านี้จะมีผลผูกพันเป็นข้อความนำไปใช้ภายในขอบเขตการรับรอง ความหมายของรัฐธรรมนูญ Sentient ยังคงเป็นหลักควบคุม — เอกสารเหล่านี้**นำบทข้างต้นไปใช้ ไม่ได้จำกัด** การตรึงฉบับ โซ่การดูแล และกฎห้ามการคลาดเคลื่อนเงียบ ทำให้ติดตามข้อความที่รับรองแล้วกลับไปยังสิ่งที่ให้สัตยาบันจริงได้ รายการมาตรฐานและกฎขอบเขตอยู่ใน[บทที่ห้า — คลังเอกสาร](../../z_subcore_definitions/corpus_and_authority.md#corpus)
 
 หลักการ บทนิยาม สิทธิ สายกระบวนการ การปกครอง กฎการแก้ไขเพิ่มเติม และการนำไปใช้ที่นำเข้า ต้องอ่านด้วยกันเพื่อรักษาจุดประสงค์คุ้มครองของรัฐธรรมนูญ
 ---

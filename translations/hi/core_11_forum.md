@@ -91,7 +91,7 @@
 **मंच-परिवार** प्राथमिक संस्थाएँ हैं जिनसे यह लिखत उन पटरियों का **पर्यवेक्षण** करता है। वे अधिनियमित नियमों के दिन-प्रतिदिन कार्यकारी प्रशासन से भिन्न हैं।
 
 <a id="dispute-sequencing"></a>
-**विवाद अनुक्रम।** पहले से अधिकृत प्रणाली, संस्था, या सीमाबद्ध निर्णय-क्षेत्र के भीतर, साधारण विवाद पहले प्रकाशित [प्रभावित पक्षों की प्रणालीगत सहभागिता](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) चुनौती और उचित-प्रक्रिया पथ इस्तेमाल करता है। यदि वह पथ अभी भी विवादित परिणाम दे, गायब हो, कब्ज़ाशुदा हो, या आवश्यक राहत विधिपूर्वक न दे सके, यह अध्याय विषय को **अनुभाग 2** के अधीन प्राथमिक दाँव से मार्गित करता है। **अखंडता**, **तकनीकी मंच डोमेन**, **पर्यावरण**, और **संवैधानिक** तयशुदा नेतृत्व परिवार हैं जब वही प्राथमिक दाँव हो — अनुक्रम छोड़ने वाले अपवाद नहीं। अधूरी आंतरिक प्रक्रिया, निःशेषण लेबल, या यह दावा कि आंतरिक समीक्षा अधूरी है, उन नेतृत्वों को रोक, उनके गुण विस्थापित, या **अनुच्छेद XXV-C** (*समयबद्ध समाधान और देरी-निरोध तल*) घड़ियाँ खा नहीं सकते। प्रत्यक्ष पहुँच तब उपलब्ध रहती है जब देरी अधिकार, साक्ष्य, स्वतंत्रता, या व्यावहारिक पुनर्स्थापना तात्विक रूप से संकट में डाले।
+**विवाद अनुक्रम।** पहले से अधिकृत प्रणाली, संस्था, या सीमाबद्ध निर्णय-क्षेत्र के भीतर, साधारण विवाद पहले प्रकाशित [प्रभावित पक्षों की प्रणालीगत सहभागिता](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) चुनौती और उचित-प्रक्रिया पथ इस्तेमाल करता है। यदि वह पथ अभी भी विवादित परिणाम दे, गायब हो, कब्ज़ाशुदा हो, या आवश्यक राहत विधिपूर्वक न दे सके, यह अध्याय विषय को **अनुभाग 2** के अधीन प्राथमिक दाँव से मार्गित करता है। **अखंडता**, **तकनीकी मंच डोमेन**, **पर्यावरण**, और **संवैधानिक** तयशुदा नेतृत्व परिवार हैं जब वही प्राथमिक दाँव हो — अनुक्रम छोड़ने वाले अपवाद नहीं। अधूरी आंतरिक प्रक्रिया, निःशेषण लेबल, या यह दावा कि आंतरिक समीक्षा अधूरी है, उन नेतृत्वों को रोक, उनके गुण विस्थापित, या **अनुच्छेद XXV-C** (*समयबद्ध समाधान और देरी-निरोध तल*) घड़ियाँ खा नहीं सकते। प्रत्यक्ष पहुँच तब उपलब्ध रहती है जब देरी अधिकार, साक्ष्य, स्वतंत्रता, या व्यावहारिक पुनर्स्थापना तात्विक रूप से संकट में डाले।
 
 ```mermaid
 flowchart TD
@@ -485,7 +485,7 @@ flowchart TD
 - तुलनीय **पारिस्थितिक** **गुण**।
 - इसमें **पैटर्न** या **प्रणालीगत** पारिस्थितिक विफलता शामिल है जहाँ **अध्याय आठ** मापन, **अध्याय छह** अधिकार-तल प्रवर्तन, या **अध्याय पाँच** (*पारिस्थितिक अखंडता*, *पर्यावरणीय पूर्व शर्तें*) उस निर्धारण पर निर्भर करे।
 
-**प्रतिनिधि दाखिल।** मामला जिसका प्राथमिक दाँव [प्राकृतिक प्रणालियों की प्रस्थिति](../../definitions/sentience_and_personhood.md#natural-systems-standing) या पारिस्थितिक अखंडता हो, प्रकाशित प्रतिनिधि — प्रभावित समुदाय, देशज-सातत्य धारक, या नामित संरक्षक — जीवन-समर्थक प्रणाली के अपने हित में खोल सकता है। यह प्रणाली को संज्ञ नहीं बनाता। प्रतिनिधियों की नियुक्ति, परहेज, और प्रकाशन [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*मार्गन संचालन, स्थानांतरण, प्रमाणन, और प्रतिनिधि व्यवहार*)) में रहते हैं और इस तल को **लागू करें, संकीर्ण न करें**।
+**प्रतिनिधि दाखिल।** मामला जिसका प्राथमिक दाँव [प्राकृतिक प्रणालियों की प्रस्थिति](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) या पारिस्थितिक अखंडता हो, प्रकाशित प्रतिनिधि — प्रभावित समुदाय, देशज-सातत्य धारक, या नामित संरक्षक — जीवन-समर्थक प्रणाली के अपने हित में खोल सकता है। यह प्रणाली को संज्ञ नहीं बनाता। प्रतिनिधियों की नियुक्ति, परहेज, और प्रकाशन [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*मार्गन संचालन, स्थानांतरण, प्रमाणन, और प्रतिनिधि व्यवहार*)) में रहते हैं और इस तल को **लागू करें, संकीर्ण न करें**।
 
 **उदाहरण विषय।** इस परिवार में चुनौतियाँ शामिल हैं:
 - पारिस्थितिक अखंडता या पर्यावरणीय-पूर्वशर्त आधाररेखाएँ और भंग;
@@ -791,7 +791,7 @@ flowchart TD
 - ऊर्ध्व: [अनुच्छेद XXV-C](core_06_rights_part_d.md) (*समयबद्ध, कुशल, और न्याय तल*); [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [अनुच्छेद XIII-B](core_06_rights_part_c.md) (*चुनौती और उपचार पहुँच*); [अनुच्छेद XXIV-D](core_06_rights_part_d.md) (*निरंतरता अनुशासन*); [§5](#5-escalation-and-certification) (*उन्नयन और प्रमाणन घड़ियाँ अंतःक्रिया करती हैं*)।
 - अधो: [§7](#7-forum-support-before-during-and-after-review) (*निरीक्षण, न्यायिक-वैज्ञानिक, और अनुवर्तन सहारा*); [§5](#interim-protection) (*अंतरिम रक्षा*); [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*लक्ष्य खिड़कियाँ और समय तल*)); [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*सुगम मार्ग*)); [अध्याय आठ–ग्यारह अनुप्रयोग विग्नेट](../../core_10.005_application_vignettes.md); [अनुच्छेद XXIV-D](core_06_rights_part_d.md) (*पुनर्स्थापना-चुनौती तयशुदा के रूप में वही बाहरी सीमाएँ*)।
 - चतुष्क टाँग(एँ): **समयबद्धता** (अंतःकाट प्रवर्तन); **सहभागिता** और **निगरानी** (सुगम प्रवेश और प्रकाशित मीलपत्थर)। प्राथमिक उद्देश्य: **समुन्नति** और **सातत्य**।
-- साथ पढ़ें: समयबद्धता मापन परिवार (*समयबद्ध समाधान तथा देरी-निरोध और समाधान-मार्ग अनुशासन*); [तात्विकता निर्धारण](definitions/materiality_and_scrutiny.md#materiality-determination); [समयबद्ध समाधान](../../definitions/accountability_and_redress.md#timely-resolution-constitutional); [समाधान-मार्गों का कब्ज़ा](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); [संवैधानिक दक्षता](../../core_05.040_band_continuity.md#constitutional-efficiency)।
+- साथ पढ़ें: समयबद्धता मापन परिवार (*समयबद्ध समाधान तथा देरी-निरोध और समाधान-मार्ग अनुशासन*); [तात्विकता निर्धारण](definitions/materiality_and_scrutiny.md#materiality-determination); [समयबद्ध समाधान](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional); [समाधान-मार्गों का कब्ज़ा](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); [संवैधानिक दक्षता](../../core_05.040_band_continuity.md#constitutional-efficiency)।
 - प्रबंधक द्वार (गैर-संक्रियात्मक): बाध्यकारी अगला-कदम कथन: [संक्रियात्मक प्रबंधक कथन (अनुच्छेद XXV-C)](core_06_rights_part_d.md)। सहायक संकेत उसे संकीर्ण नहीं कर सकते।
 
 </details>
@@ -799,9 +799,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">परिभाषाएँ · आकलन · अनुपालन</span></strong></summary>
 
-- [समयबद्ध समाधान](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [समयबद्ध समाधान](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [तात्विकता निर्धारण](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [समाधान-मार्गों का कब्ज़ा](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [समाधान-मार्गों का कब्ज़ा](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [संवैधानिक दक्षता](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -824,7 +824,7 @@ flowchart TD
       - निर्भरता-विषम सेटिंग में सहभागिता-बाधा चोट;
       - अंतिम अध्याय आठ **उल्लंघन अक्ष s = 7, 8, या 9** प्रभाव-स्लॉट समीक्षा; या
       - जहाँ लागू हो मेल खाता **अध्याय दस** नामांकन।
-    - अपेक्षा: विधिपूर्ण **अंतरिम रक्षा** पूर्ण गुण की प्रतीक्षा बिना उपलब्ध हो; प्रवेश, अभिस्वीकृति, और साक्ष्य संरक्षण **दिनों** में शुरू हों, सप्ताहों में नहीं, जब तक [अप्रत्याशित घटना](../../definitions/accountability_and_redress.md#force-majeure-constitutional) या प्रलेखित सुरक्षा बंधन न रोके।
+    - अपेक्षा: विधिपूर्ण **अंतरिम रक्षा** पूर्ण गुण की प्रतीक्षा बिना उपलब्ध हो; प्रवेश, अभिस्वीकृति, और साक्ष्य संरक्षण **दिनों** में शुरू हों, सप्ताहों में नहीं, जब तक [अप्रत्याशित घटना](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) या प्रलेखित सुरक्षा बंधन न रोके।
   - **स्तर B — तात्विक अधिकार प्रभाव, गैर-आसन्न**
     - हानि का दायरा: तात्विक अधिकार, प्रस्थिति, या संस्थागत चोट जो अभी मायने रखे, पर अभी स्तर A तात्कालिकता की तीव्र चालू हानि न हो।
     - उदाहरण:
@@ -878,7 +878,7 @@ flowchart TD
   - दावेदारों को थकाने के लिए डिज़ाइन की गई देरी व्यवस्थाएँ;
   - स्व-निर्मित देरी, प्रक्रिया परत, मंच-खरीद, या अभिलेख विखंडन मीलपत्थर औचित्य बिना समाधान लंबा करने के लिए प्रयुक्त;
   - समय खरीदने के लिए आरोपों को सत्यापित प्रस्थिति निवेश मानना ([अध्याय आठ §3.1](core_08_standing_assessment.md#verified-inputs-for-standing));
-  - देरी, अपारदर्शिता, या निर्णायक पक्षपात से [समाधान-मार्गों का कब्ज़ा](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+  - देरी, अपारदर्शिता, या निर्णायक पक्षपात से [समाधान-मार्गों का कब्ज़ा](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
   - अध्याय एक [§12.2 संवैधानिक दक्षता](core_01_c_stewardship_capacity_principles.md) के विरुद्ध दक्षता दावे जो:
     - तथ्य-जाँच छोड़ें;
     - गलत पक्ष दंड दें;

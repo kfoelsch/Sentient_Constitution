@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -54,8 +54,8 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Componente de aglomerado: [*Impacto material, determinação de materialidade, governança escalada à classificação, supervisão e exigência de capacidade*](../../../definitions/materiality_and_scrutiny.md#materiality-semi-independent).
-- Ler com: [Impacto material](../../../definitions/materiality_and_scrutiny.md#material-impact), [Transparência](../../../definitions/transparency_and_audit.md#transparency) e [Limites do sistema](../../../core_05.040_band_continuity.md#system-boundaries).
+- Componente de aglomerado: [*Impacto material, determinação de materialidade, governança escalada à classificação, supervisão e exigência de capacidade*](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-semi-independent).
+- Ler com: [Impacto material](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact), [Transparência](../../../z_subcore_definitions/transparency_and_audit.md#transparency) e [Limites do sistema](../../../core_05.040_band_continuity.md#system-boundaries).
 
 </details>
 
@@ -72,7 +72,7 @@
     - documentos de desenho;
     - planos; ou
     - conduta pretendida.
-    Essa prova deve ser clara o bastante para a [Transparência](../../../definitions/transparency_and_audit.md#transparency) e para que quem está de fora avalie o [Impacto material](../../../definitions/materiality_and_scrutiny.md#material-impact).
+    Essa prova deve ser clara o bastante para a [Transparência](../../../z_subcore_definitions/transparency_and_audit.md#transparency) e para que quem está de fora avalie o [Impacto material](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact).
 <a id="capability-requirement-c"></a>
 - **O que deve sustentar-se**
   - O sistema deve alcançar de forma demonstrável o resultado especificado na prática dentro de [Limites do sistema](../../../core_05.040_band_continuity.md#system-boundaries) auditáveis.
@@ -90,8 +90,8 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Origem: Princípios: [Tétrade Constitucional](../core_00_preamble.md#constitutional-tetrad) — escalonamento pela [aposta material](../core_00_preamble.md#material-stake).
-- Componente de aglomerado: [*Impacto material, determinação de materialidade, governança escalada à classificação, supervisão e exigência de capacidade*](../../../definitions/materiality_and_scrutiny.md#materiality-semi-independent).
-- Ler com: [Dependência](../../../core_05.040_band_continuity.md#dependency), [Impacto material](../../../definitions/materiality_and_scrutiny.md#material-impact), [Risco](../../../core_05.040_band_continuity.md#risk), [Integridade do limite do sistema](../../../core_05.040_band_continuity.md#system-boundary-integrity) e [Supervisão](apex_oversight_leg.md#oversight-constitutional).
+- Componente de aglomerado: [*Impacto material, determinação de materialidade, governança escalada à classificação, supervisão e exigência de capacidade*](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-semi-independent).
+- Ler com: [Dependência](../../../core_05.040_band_continuity.md#dependency), [Impacto material](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact), [Risco](../../../core_05.040_band_continuity.md#risk), [Integridade do limite do sistema](../../../core_05.040_band_continuity.md#system-boundary-integrity) e [Supervisão](apex_oversight_leg.md#oversight-constitutional).
 - Destino: [Capítulo Sete §3 Avaliação de certificação do sistema inteiro](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) — dever de avaliação do sistema inteiro escalado à classe.
 
 </details>
@@ -102,7 +102,7 @@
 
 - **O que é**
   - **No âmbito:** Quão dura devem ser a [supervisão](apex_oversight_leg.md#oversight-constitutional), a verificação e a disciplina de processo — escaladas à [aposta material](../core_00_preamble.md#material-stake), cobrindo:
-    - o [impacto material](../../../definitions/materiality_and_scrutiny.md#material-impact);
+    - o [impacto material](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact);
     - a [dependência](../../../core_05.040_band_continuity.md#dependency); e
     - o [risco](../../../core_05.040_band_continuity.md#risk).
     A classe do sistema sob *[corpus_systems.md](../../../corpus_systems.md)*, CS-3 — Classificação e manejo de sistemas, e as regras afins fixam essa intensidade.
@@ -114,7 +114,7 @@
 - **Como medir e avaliar**
   - **Medida primária:** [Família de medição Supervisão](apex_oversight_leg.md#oversight-measurement-family) — *Podem os sencientes ver, verificar e confiar no que os sistemas representam?* Use-a aqui para perguntar se a profundidade de supervisão e a carga de verificação coincidem com a aposta, o impacto, a dependência e o risco reais do sistema — não com uma classe baixa autoatribuída.
 
-    **Avaliação primária:** Use a classe real sob as regras de implementação, lida com a [Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality-determination) e a [Integridade do limite do sistema](../../../core_05.040_band_continuity.md#system-boundary-integrity). Uma classe baixa autoatribuída ou informal não basta quando os efeitos plenos do sistema pedem [Supervisão](apex_oversight_leg.md#oversight-constitutional) ou governança mais fortes. A revisão do sistema inteiro sob [Capítulo Sete §3 Avaliação de certificação do sistema inteiro](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) escala por classe:
+    **Avaliação primária:** Use a classe real sob as regras de implementação, lida com a [Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality-determination) e a [Integridade do limite do sistema](../../../core_05.040_band_continuity.md#system-boundary-integrity). Uma classe baixa autoatribuída ou informal não basta quando os efeitos plenos do sistema pedem [Supervisão](apex_oversight_leg.md#oversight-constitutional) ou governança mais fortes. A revisão do sistema inteiro sob [Capítulo Sete §3 Avaliação de certificação do sistema inteiro](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) escala por classe:
     - **Class A**, **Class B** e **Class C** — profundidade plena, obrigatória;
     - **Class L** — obrigatória, mas dimensionada ao impacto; e
     - **Class P** — encorajada enquanto o sistema for validamente **Class P**.
@@ -124,7 +124,7 @@
     - supervisão de tamanho único que ignora diferenças reais de aposta;
     - um rótulo de classe que subestima a aposta, o impacto, a dependência ou o risco reais do sistema;
     - operar ou rotular um sistema abaixo do que seus efeitos plenos justificam; ou
-    - pular deveres baseados em classe quando o [Impacto material](../../../definitions/materiality_and_scrutiny.md#material-impact), a [Dependência](../../../core_05.040_band_continuity.md#dependency) ou o [Risco](../../../core_05.040_band_continuity.md#risk) exigem governança mais forte.
+    - pular deveres baseados em classe quando o [Impacto material](../../../z_subcore_definitions/materiality_and_scrutiny.md#material-impact), a [Dependência](../../../core_05.040_band_continuity.md#dependency) ou o [Risco](../../../core_05.040_band_continuity.md#risk) exigem governança mais forte.
 
 ---
 
@@ -198,9 +198,9 @@
   - **Responsáveis:** **Artigo II-E** (*Tratamento de dados e dependência de rede*), **Artigo IX** (*Imagem, dados experienciais e direitos de publicação*), **Artigo XVI** (*Auditoria, transparência e verificação independente*) e [Capítulo Dez §3.7 Custódia de registros e autoridade de abertura](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 <a id="domain-specific-materiality-information"></a>
 - **Informação e verdade:** *Outras pessoas confiarão no que a Parte Operadora diz como verdadeiro ao decidir sobre segurança, dinheiro, saúde, direitos ou posição social?*
-  - **É material quando:** é previsível que outras pessoas, além das que conhecem a fonte, confiarão como verdadeiro no que a Parte Operadora afirma, publica, avalia ou certifica para tomar essas decisões; ou a Parte Operadora opera infraestrutura da [Infoesfera](../../../definitions/privacy_and_information.md#info-sphere), como plataforma, índice ou sistema de classificação, que outras pessoas usam para encontrar ou avaliar informações.
+  - **É material quando:** é previsível que outras pessoas, além das que conhecem a fonte, confiarão como verdadeiro no que a Parte Operadora afirma, publica, avalia ou certifica para tomar essas decisões; ou a Parte Operadora opera infraestrutura da [Infoesfera](../../../z_subcore_definitions/privacy_and_information.md#info-sphere), como plataforma, índice ou sistema de classificação, que outras pessoas usam para encontrar ou avaliar informações.
   - **Não é material:** opinião, arte, relatos pessoais e correspondência apresentada como tal, bem como o compartilhamento correto entre pessoas que conhecem a fonte.
-  - **Responsáveis:** [Verdade (Restrição Constitucional)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), **Artigo IX-C** (*Publicação veraz e limites à publicação de alto impacto*), **Artigo XIII-C** (*Proibição de confiança falsa e dependência enganosa*) e **Artigo XV** (*Integridade da Infoesfera*).
+  - **Responsáveis:** [Verdade (Restrição Constitucional)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), **Artigo IX-C** (*Publicação veraz e limites à publicação de alto impacto*), **Artigo XIII-C** (*Proibição de confiança falsa e dependência enganosa*) e **Artigo XV** (*Integridade da Infoesfera*).
 <a id="domain-specific-materiality-dependence"></a>
 - **Dependência e saída:** *Outras pessoas perderiam algo real se deixassem a Parte Operadora, o substituíssem ou se ela falhasse?*
   - **É material quando:** outras pessoas passaram a depender da Parte Operadora e recusar, substituir ou deixar a Parte Operadora lhes custaria algo material (acesso, dados, renda, comunidade ou tempo que não conseguem recuperar facilmente); ou quando a falha ou retirada da Parte Operadora se propaga a outros ([Dependência](../../../core_05.040_band_continuity.md#dependency), [Falha em cascata](../../../core_05.040_band_continuity.md#cascading-failure)).

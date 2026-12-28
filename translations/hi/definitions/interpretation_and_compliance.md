@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -30,7 +30,7 @@
     बचाव आचरण जो किसी परिभाषा के पूर्ण अर्थ, आकलन, या वास्तविक-विश्व अपेक्षाओं को संकीर्ण करे, [अध्याय तीन](../core_03_definition_integrity.md#अधयय-तन-परभष-अखडत-बचव-और-गर-अनपलन) के अधीन गैर-अनुपालन गिनता है। वही अनुशासन एकल पत्ती परिभाषा के बाहर संवैधानिक कर्तव्यों पर लागू होता है जहाँ अध्याय दो से चार व्याख्या, साक्ष्य और पता-योग्यता शासित करते हैं।
   - **दायरे से बाहर:**
     - उत्तरदायी प्रबंधन और प्रोत्साहन परत पर **संवैधानिक विसंरेखण** (अध्याय एक §11);
-    - [अवशिष्ट जोखिम / विसंरेखण](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) न्यूनीकरण के बाद सीमाबद्ध जोखिम अवस्था के रूप में;
+    - [अवशिष्ट जोखिम / विसंरेखण](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) न्यूनीकरण के बाद सीमाबद्ध जोखिम अवस्था के रूप में;
     - अध्याय सात के अधीन प्रणाली-संरेखण प्रमाणन स्थिति; और
     - अध्याय आठ उल्लंघन-अक्ष स्लॉट लेबल (वे सत्यापित निष्कर्ष वर्गीकृत करते हैं और यह पुनर्परिभाषित नहीं करते कि परिभाषा पूरी हुई या नहीं)।
 <a id="non-compliance-a"></a>

@@ -46,7 +46,7 @@
 - بالادست: [گشایش فصل دوم](#فصل-دوم-ساختار-تعریف-و-الزامات-مؤلفهها) — تجزیهٔ O/M/A/C و الزام هم‌راستایی درونی.
 - پای(های) چهارگانه: **نظارت**، **پاسخگویی** (تعریف‌ها باید بر رفتار مشاهده‌پذیر قابل‌ارزیابی و قابل‌اجرا باشند). هدف(های) اصلی: **شکوفایی** و **پیوستگی**. مقیاس [منافع مادی](core_00_preamble.md#material-stake) در سراسر فصل اعمال می‌شود.
 - پایین‌دست: [§1.2 مؤلفه‌های اندازه‌گیری](#12-measurement-components) و [§1.3 مؤلفه‌های ارزیابی](#13-assessment-components) (*ثبت اندازه‌گیری (M) درهم‌تنیده با تکلیف ارزیابی؛ شکل ورودی O/M/A/C در این فصل*)؛ [§2 الزام یکپارچگی تعریف](#2-الزام-یکپارچگی-تعریف)؛ [فصل سوم، بخش 1 — یکپارچگی تعریف و قیدهای ضدگریز](core_03_definition_integrity.md#1-یکپارچگی-تعریف-و-قیدهای-ضدگریز)؛ [فصل چهارم، بخش 1 — اجرای انحصاری و تخصیص بار](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation)؛ [قطب‌نما و نقشهٔ تعریف فصل پنجم](core_05__definitions_home.md#قطبنما-و-نقشه-تعریف-فصل-پنجم).
-- خوانده شود با: [دیباچه — فهرست مثبت مالکان قانون اساسی](core_00_preamble.md#4-اصول-تعریفها-و-حقوق) و [پشتهٔ اختیار و سلسله‌مراتب درونی](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛ [قید قانون اساسی](../../definitions/corpus_and_authority.md#constitutional-constraint) — اجرا، حکمرانی، پیاده‌سازی، اندازه‌گیری، حسابرسی، و مکانیک طبقه‌بندی بعدی باید انطباق کنند؛ [CJS-5.105 §1 قطب‌نمای قانون اساسی و نقشهٔ خوشه](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — تعریف‌های عملیاتی اعمال می‌کنند، و نباید بازتعریف کنند، خانه‌های قانونی فصل پنجم را.
+- خوانده شود با: [دیباچه — فهرست مثبت مالکان قانون اساسی](core_00_preamble.md#4-اصول-تعریفها-و-حقوق) و [پشتهٔ اختیار و سلسله‌مراتب درونی](../../z_subcore_definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)؛ [قید قانون اساسی](../../z_subcore_definitions/corpus_and_authority.md#constitutional-constraint) — اجرا، حکمرانی، پیاده‌سازی، اندازه‌گیری، حسابرسی، و مکانیک طبقه‌بندی بعدی باید انطباق کنند؛ [CJS-5.105 §1 قطب‌نمای قانون اساسی و نقشهٔ خوشه](../../corpus_joint_structure/cjs_05.105_cross_implementation_operational_terms.md#cjs-31-constitutional-compass-and-cluster-map) — تعریف‌های عملیاتی اعمال می‌کنند، و نباید بازتعریف کنند، خانه‌های قانونی فصل پنجم را.
 
 </details>
 
@@ -60,7 +60,7 @@
 - **ارزیابی (A)** — اصطلاح چگونه باید ارزیابی شود. در تعریف‌های برگ فصل پنجم، ثبت **اندازه‌گیری (M)** در مؤلفهٔ **ارزیابی (A)** بافته شده است. ببینید [§1.3 مؤلفه‌های ارزیابی](#13-assessment-components).
 - **انطباق (C)** — چه باید در عمل راست باشد.
 
-آن بخش‌ها باید درون هر تعریف سازگار بمانند. اجرا، حکمرانی، پیاده‌سازی، عملیات اندازه‌گیری، حسابرسی، و مکانیک طبقه‌بندی فراتر از گسترهٔ تعریفی به فصل‌های بعدی تعلق دارند؛ باید با [قیدهای قانون اساسی](../../definitions/corpus_and_authority.md#constitutional-constraint) برقرارشده اینجا انطباق کنند.
+آن بخش‌ها باید درون هر تعریف سازگار بمانند. اجرا، حکمرانی، پیاده‌سازی، عملیات اندازه‌گیری، حسابرسی، و مکانیک طبقه‌بندی فراتر از گسترهٔ تعریفی به فصل‌های بعدی تعلق دارند؛ باید با [قیدهای قانون اساسی](../../z_subcore_definitions/corpus_and_authority.md#constitutional-constraint) برقرارشده اینجا انطباق کنند.
 
 هر تعریف باید برای کل سامانه، همان‌گونه که عملاً کار می‌کند، برآورده شود — از جمله سامانه‌هایی که میان sentientها، ماشین‌ها و مکان‌ها گسترده‌اند. بخش‌های O و M و A و C باید همگی با هم، در همان دامنهٔ ارزیابی و تحت همان شرایط آزمون، قبول شوند. قبولی یک بخش با حذف قسمت‌هایی از سامانه، محدود کردن آنچه محسوب می‌شود یا تضعیف بخش دیگر، قبولی به شمار نمی‌آید.
 
@@ -192,7 +192,7 @@
 
 - بالادست: [§1 مقصود و نقش](#1-مقصود-و-نقش) — ساختار مؤلفهٔ O/M/A/C و قاعدهٔ برآوردن مشترک کل‌نظام.
 - پایین‌دست: [§2.4 قاعدهٔ تفسیر زیر ابهام](#24-قاعده-تفسیر-زیر-ابهام)؛ [§3 سازگاری در سراسر پشتهٔ تعریف](#3-سازگاری-در-سراسر-پشته-تعریف)؛ [فصل سوم، بخش 1 — یکپارچگی تعریف و قیدهای ضدگریز](core_03_definition_integrity.md#1-یکپارچگی-تعریف-و-قیدهای-ضدگریز)؛ [فصل چهارم، بخش 1 — اجرای انحصاری و تخصیص بار](../../core_04.000_burden_traceability_verification.md#1-exclusive-enforcement-and-burden-allocation)؛ [فصل چهارم، بخش 5 — استاندارد شاهد انطباق](../../core_04.000_burden_traceability_verification.md#5-compliance-evidence-standard).
-- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../definitions/truth_and_publication.md#foreseeability) — معنای عملیاتی برای هر «به‌طور معقول پیش‌بینی‌پذیر» در فصل‌های دوم تا چهارم.
+- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../z_subcore_definitions/truth_and_publication.md#foreseeability) — معنای عملیاتی برای هر «به‌طور معقول پیش‌بینی‌پذیر» در فصل‌های دوم تا چهارم.
 
 </details>
 
@@ -241,11 +241,11 @@
 
 - بالادست: اصول: [§2 الزام یکپارچگی تعریف](#2-الزام-یکپارچگی-تعریف)؛ [§1 مقصود و نقش](#1-مقصود-و-نقش).
 - پایین‌دست: [فصل سوم، بخش 2 — عدم‌انطباق از رفتار مشاهده‌پذیر نظام](core_03_definition_integrity.md#2-عدمانطباق-از-رفتار-مشاهدهپذیر-نظام)؛ [فصل چهارم، بخش 2 — الزام ردگیری‌پذیری تعریف](../../core_04.000_burden_traceability_verification.md#2-definition-traceability-requirement)؛ بخش‌های **4.1**، **3**، **5**، و **6** فصل چهارم جایی که «به‌طور معقول پیش‌بینی‌پذیر» بدون اشاره‌گر درون‌خطی به فصل پنجم ظاهر می‌شود.
-- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../definitions/truth_and_publication.md#foreseeability) — قاعدهٔ حاکم برای هر «به‌طور معقول پیش‌بینی‌پذیر» در فصل‌های دوم تا چهارم؛ معنای عملیاتی در [به‌طور معقول پیش‌بینی‌پذیر](../../definitions/truth_and_publication.md#reasonably-foreseeable) (فصل پنجم، بخش 3 — خوشه‌های وابسته (خوشهٔ حقیقت و یکپارچگی معرفتی؛ کوشش پیش‌بینی‌پذیری)).
+- خوانده شود با: [تعریف‌های خوشه‌ای فصل پنجم (کوشش پیش‌بینی‌پذیری)](../../z_subcore_definitions/truth_and_publication.md#foreseeability) — قاعدهٔ حاکم برای هر «به‌طور معقول پیش‌بینی‌پذیر» در فصل‌های دوم تا چهارم؛ معنای عملیاتی در [به‌طور معقول پیش‌بینی‌پذیر](../../z_subcore_definitions/truth_and_publication.md#reasonably-foreseeable) (فصل پنجم، بخش 3 — خوشه‌های وابسته (خوشهٔ حقیقت و یکپارچگی معرفتی؛ کوشش پیش‌بینی‌پذیری)).
 
 </details>
 
-<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش‌بینی‌پذیری](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../definitions/truth_and_publication.md#foreseeability-diligence-c)
+<strong><span style="color: #2563eb;">تعریف:</span></strong> [پیش‌بینی‌پذیری](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [O](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [M](../../z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](../../z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](../../z_subcore_definitions/truth_and_publication.md#foreseeability-diligence-c)
 
 *به زبان ساده: تعریف فقط نباید روی کاغذ با هم برقرار بماند — باید در جهان واقعی در سراسر پشتهٔ تعریف با هم برقرار بماند. بخش‌هایش باید همان‌گونه هم‌خط شوند در سراسر عملیات عادی، فرسوده، و خصمانه، در طول زمان، در سراسر نظام‌های متصل، در هر وضعیتی که بتوانید به‌طور معقول پیش بیاید ببینید، و زیر هر خوانش منصفانه‌ای از واژه‌هایش.*
 

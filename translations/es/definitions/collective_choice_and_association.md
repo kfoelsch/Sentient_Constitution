@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/collective_choice_and_association.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/collective_choice_and_association.md)
 
 # Collective Choice And Association
 

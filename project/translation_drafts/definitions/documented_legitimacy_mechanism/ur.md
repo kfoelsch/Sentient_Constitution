@@ -19,10 +19,10 @@
   - [آرٹیکل X-B: حکمرانی میں شرکت اور ووٹ کا حق](../../../../core_04.010_rights_part_b.md#article-x-b-governance-participation-and-voting-entitlement)؛
   - [آرٹیکل XIV-A: نظام میں متعلقہ فریقوں کی شرکت اور نمائندگی](../../../../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation)۔
 - ساتھ پڑھیں:
-  - [آئینی معاہدے کی تہہ](../../../../definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)،
-  - [بنیادی آئینی انتخاب](../../../../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)،
-  - [حکمرانی](../../../../definitions/governance_architecture.md#defa-s43-governance)،
-  - [اعتراض پذیری](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)۔
+  - [آئینی معاہدے کی تہہ](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i4-constitutional-contract-layer)،
+  - [بنیادی آئینی انتخاب](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice)،
+  - [حکمرانی](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)،
+  - [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)۔
 - تہہ: **آئینی معاہدے کی تہہ (CCL)**۔ یہ پہلے سے مجاز نظاموں میں **متعلقہ فریقوں کی نظام میں شرکت (SSP)** سے الگ ہے۔
 
 </details>
@@ -44,27 +44,27 @@
     - **دفاع نہیں:** درج ذیل میں سے کوئی حکمرانی کی اجازت نہیں دیتا:
       - خاموشی، محض نظام کا استعمال، منڈی میں موجودگی یا تشہیری مطابقت؛ یا
       - غیر تحریری رسم یا غیر شائع شدہ قاعدہ۔
-  - **دائرے سے باہر:** پہلے سے مجاز نظاموں میں معمول کے متعلقہ فریقوں کے فیصلے، جو آرٹیکل X-C (متعلقہ فریقوں کا کردار اور شرکت کے حقوق) اور آرٹیکل XIV (نظام میں شرکت، نمائندگی اور واجب طریق کار) کے تحت [متعلقہ فریقوں کے وزن](../../../../definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) پر عمل کرتے ہیں۔
+  - **دائرے سے باہر:** پہلے سے مجاز نظاموں میں معمول کے متعلقہ فریقوں کے فیصلے، جو آرٹیکل X-C (متعلقہ فریقوں کا کردار اور شرکت کے حقوق) اور آرٹیکل XIV (نظام میں شرکت، نمائندگی اور واجب طریق کار) کے تحت [متعلقہ فریقوں کے وزن](../../../../z_subcore_definitions/collective_choice_and_association.md#defp-s62-stakeholder-weight) پر عمل کرتے ہیں۔
 <a id="documented-legitimacy-mechanism-a"></a>
 - **پیمائش اور جانچ کیسے کریں**
-  - **بنیادی پیمانہ:** [جوابدہی کی پیمائش کا خاندان](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — کیا انعامی ساختیں، منڈی کی طاقت اور جواب دہی کی ذمہ داری فرائض کو حقیقی رکھتی ہیں؟ یہاں پوچھیں کہ کیا حکمرانی کا دعویٰ کسی شائع شدہ قابل آڈٹ قاعدے سے جڑتا ہے جسے زیر حکومت لوگ جانچ اور چیلنج کر سکتے ہیں، نہ کہ حجم، مقبولیت یا کنٹرول سے۔
+  - **بنیادی پیمانہ:** [جوابدہی کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — کیا انعامی ساختیں، منڈی کی طاقت اور جواب دہی کی ذمہ داری فرائض کو حقیقی رکھتی ہیں؟ یہاں پوچھیں کہ کیا حکمرانی کا دعویٰ کسی شائع شدہ قابل آڈٹ قاعدے سے جڑتا ہے جسے زیر حکومت لوگ جانچ اور چیلنج کر سکتے ہیں، نہ کہ حجم، مقبولیت یا کنٹرول سے۔
 
     **بنیادی جانچ:**
     - **کیا معتبر طریقہ کار موجود ہے؟**
       - جانچیں کہ طریقہ کار موجود ہے، دانستہ منتخب ہوا ہے اور ایسی جگہ شائع ہے جہاں متاثرہ لوگ اسے پا سکیں۔
       - جانچیں کہ یہ [باب نوزدہم §3.1 طریقہ کار کے خاندان، آڈٹ کی قابلیت اور کثرتیت](../../../../core_19.000_governance.md#31-mechanism-families-auditability-and-pluralism) کے تسلیم شدہ خاندان میں ہے یا آرٹیکل XIV-A (نظام میں متعلقہ فریقوں کی شرکت اور نمائندگی) کی جواز جانچ سے گزرنے والا مخلوط طریقہ ہے۔
     - **کیا اس کا آڈٹ اور اعتراض ممکن ہے؟**
-      - آڈٹ کی قابلیت جانچیں: ریکارڈ نظام کی درجہ بندی اور [مادی اثر](../../../../definitions/materiality_and_scrutiny.md#defo-s14-material-impact) کے تناسب سے اختیار کی حد، تجدید یا دوبارہ منظوری کی کثرت اور تفویض شدہ طاقت کی مادی حدود دکھاتے ہیں۔
-      - جانچیں کہ منظوری متنازع ہونے، بھٹکنے یا قبضے میں آنے پر [اعتراض پذیر](../../../../definitions/accountability_and_redress.md#defa-s17-contestability) اپیل کے راستے اور جہاں ممکن ہو پرامن جانشینی یا دوبارہ منظوری کا راستہ موجود ہے۔
+      - آڈٹ کی قابلیت جانچیں: ریکارڈ نظام کی درجہ بندی اور [مادی اثر](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-s14-material-impact) کے تناسب سے اختیار کی حد، تجدید یا دوبارہ منظوری کی کثرت اور تفویض شدہ طاقت کی مادی حدود دکھاتے ہیں۔
+      - جانچیں کہ منظوری متنازع ہونے، بھٹکنے یا قبضے میں آنے پر [اعتراض پذیر](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability) اپیل کے راستے اور جہاں ممکن ہو پرامن جانشینی یا دوبارہ منظوری کا راستہ موجود ہے۔
     - **خصوصی صورتیں:**
-      - جب طریقہ کار [بنیادی آئینی انتخاب](../../../../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) طے کرے تو جانچیں کہ وہ سیاسی مساوات کی کم از کم حد کے تحت ہر اہل ذی احساس ہستی کو برابر ووٹ دیتا ہے ([باب نوزدہم §6.1 استحقاق اور اہلیت](../../../../core_19.000_governance.md#61-entitlement-and-eligibility))۔
+      - جب طریقہ کار [بنیادی آئینی انتخاب](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) طے کرے تو جانچیں کہ وہ سیاسی مساوات کی کم از کم حد کے تحت ہر اہل ذی احساس ہستی کو برابر ووٹ دیتا ہے ([باب نوزدہم §6.1 استحقاق اور اہلیت](../../../../core_19.000_governance.md#61-entitlement-and-eligibility))۔
       - قرعہ اندازی کے استعمال پر باب نوزدہم §3.1 (طریقہ کار کے خاندان، آڈٹ کی قابلیت اور کثرتیت) کی قرعہ اندازی کی دیانت کی کم از کم حد لاگو کریں۔
 <a id="documented-legitimacy-mechanism-c"></a>
 - **کیا قائم رہنا چاہیے**
   - **بنیادی ناکامی:** دستاویزی جواز کے طریقہ کار کے بغیر حکمرانی کے اختیار کا دعویٰ یا استعمال، یا خاموشی، استعمال، منڈی میں موجودگی یا برانڈ کو ایسا طریقہ سمجھنا۔
   - **ثانوی ناکامی:** ایسا طریقہ جس کا آڈٹ یا اعتراض نہ ہو سکے، جس کی شرائط غیر شائع شدہ ہوں، اپیل کے راستے نہ ہوں یا جہاں دوبارہ منظوری ممکن تھی وہاں اختیار کا تسلسل ناقابل جائزہ ہو۔
   - **تیسری ناکامی:**
-    - اثر کے لحاظ سے وزن کو طریقے میں شامل کر کے [بنیادی آئینی انتخاب](../../../../definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) کی سیاسی مساوات کی کم از کم حد سے بچنا؛ یا
+    - اثر کے لحاظ سے وزن کو طریقے میں شامل کر کے [بنیادی آئینی انتخاب](../../../../z_subcore_definitions/corpus_and_authority.md#defi-i7-foundational-constitutional-choice) کی سیاسی مساوات کی کم از کم حد سے بچنا؛ یا
     - قرعہ اندازی، مجالس یا شرکت کی دوسری صورتوں کو جواز کا تماشا بنانا جبکہ مفاد رکھنے والا اختیار ایجنڈا، شواہد، سہولت کاری یا جواب کنٹرول کرے۔
 
 ---

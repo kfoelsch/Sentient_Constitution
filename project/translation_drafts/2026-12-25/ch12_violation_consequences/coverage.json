@@ -2,7 +2,7 @@
   "schema_version": 1,
   "updated": "2026-12-27",
   "source_file": "core_12.000_violation_consequences.md",
-  "source_file_sha256": "b5166b1289bd69d91101d500cb22be6ee31cdc7f3e65b222304233414d40f4a1",
+  "source_file_sha256": "22592d7e4f0d2579ad1354f0e4479aeef98001d2e1b493855b7b85a0edb7bc1d",
   "comparison_source": {
     "note": "Scoped citation-title, link-target, and navigation changes were checked against the signed historical baseline. Changed operative headings retain their earlier source pins for review. The current whole file has not been re-signed."
   },
@@ -860,7 +860,7 @@
     "3.1.4": {
       "source_title": "3.1.4 Remedy and Correction Together",
       "source_anchor": "314-remedy-and-correction-together",
-      "source_section_sha256": "0d2f93721debf67947168600c404e9f1b96374064d333053822743249e41709a",
+      "source_section_sha256": "6df169927adab1f52f8983a0c8c52e2ac816683e680d4331dbdc0cdf4096ede5",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1066,7 +1066,7 @@
     "3.2.1": {
       "source_title": "3.2.1 What a Standing Lock Is",
       "source_anchor": "321-what-a-standing-lock-is",
-      "source_section_sha256": "a26898b0457c3c46f3056d2b14821b39a35a64bdfad10be1aa38ff6c2fdb941c",
+      "source_section_sha256": "53272eabe7cfe4d3c0676a6f599eae7f6ee0856ef37a7c98aa0817f1951066e7",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1169,7 +1169,7 @@
     "3.2.2": {
       "source_title": "3.2.2 Governance-Voting and Stakeholder-Participation Pathways",
       "source_anchor": "322-governance-voting-and-stakeholder-participation-pathways",
-      "source_section_sha256": "b59435053398b136d9bd085f0c97edce8b109b5b654a61e0aff7cee7a5dc1e8d",
+      "source_section_sha256": "7532562427164d476e9eb0349e70b72f10430e7ae3c59587e36afcd4fbb8f43d",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1788,7 +1788,7 @@
     "3.4.1": {
       "source_title": "3.4.1 Opened-Remedy Precondition",
       "source_anchor": "341-opened-remedy-precondition",
-      "source_section_sha256": "aa4d14eeda669d6f471cc715306523953a8bd05da0063c1a4e4852d7757adda3",
+      "source_section_sha256": "9ce646846bd3e6981854bbfdc30e9f26ab4b74f84ba838d93f55d854a47a7314",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2097,7 +2097,7 @@
     "3.4.4": {
       "source_title": "3.4.4 Measuring Remedy Parity",
       "source_anchor": "344-measuring-remedy-parity",
-      "source_section_sha256": "9b95fda0875b439247db70957f50c8b2c27be80d02c6083fafb3996bedf7f411",
+      "source_section_sha256": "7f8e9568411ee938d00d0ea1d55caa03fe546be12ba53809959697205bd7bcce",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -2509,7 +2509,7 @@
     "4.1.2": {
       "source_title": "4.1.2 What a Lock Attaches To",
       "source_anchor": "412-what-a-lock-attaches-to",
-      "source_section_sha256": "00555f254cedddc771d4eaaaffd68f481868ecb53586991781c6f49862ace6d8",
+      "source_section_sha256": "471a9d470ebd6cc7836a41dad9ac56839b44645bbbadd92058f42264498de27b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4057,7 +4057,7 @@
     "4.4.6": {
       "source_title": "4.4.6 Influence-Pathway Locks",
       "source_anchor": "446-influence-pathway-locks",
-      "source_section_sha256": "76ec54b6e06f7d786bf05b0642d67e99f29cdb41da0751f3dbaaaaa79971a60f",
+      "source_section_sha256": "5afb29d59b289636949f1cb5ccc519877b1875f691b723c04efd44692fb7ffe0",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4160,7 +4160,7 @@
     "4.4.7": {
       "source_title": "4.4.7 Capacity Locks",
       "source_anchor": "447-capacity-locks",
-      "source_section_sha256": "61514230a38fe78176e1e179e7da4a3dce5e5929b55f7d231f4cb3fcb2bb12d6",
+      "source_section_sha256": "e9a9e1444a78a6215035a7b56caa7b61e82a7e3bf87db64d00b52c24848bcb3b",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -4575,7 +4575,7 @@
     "4.5.2": {
       "source_title": "4.5.2 Stakeholder-Participation Standing Lock",
       "source_anchor": "452-stakeholder-participation-standing-lock",
-      "source_section_sha256": "c733e7becf2bdf70db00196b75f08c8cd55db8db63803c068ea3a27cd0c814b7",
+      "source_section_sha256": "7156f951162349e319ae879b89320146f8bad89ec2f8458691fb2c7d3c5d2069",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

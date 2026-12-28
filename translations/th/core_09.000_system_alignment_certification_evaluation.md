@@ -29,7 +29,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 > - **ผู้รับผิดชอบตามรัฐธรรมนูญ (ร่วมกับส่วน B และ C):** **การรับรองความสอดคล้องของระบบและระเบียนการรับรองระบบที่เกี่ยวข้อง** ภายใต้การกำกับดูแลของเวทีพิจารณา — ขอบเขตการประเมิน (ส่วน A); กระบวนการของเวที ลำดับการกำกับดูแล และผลการรับรองพร้อมด่านอนุญาตให้เริ่มใช้งาน (ส่วน B); หน้าที่เกี่ยวกับระเบียนการรับรองระบบ ช่องทางคัดค้าน การรับรองซ้ำและการเปิดพิจารณาใหม่ ตลอดจนสะพานข้อมูลนำเข้าที่ตรวจสอบแล้วไปยังบทที่สิบเอ็ด (ทั้งหมดอยู่ในส่วน C) ในองค์ประกอบ **การกำกับดูแล** ของเตตระด SAC เป็นหนึ่งในกระบวนการตรวจสอบที่มีขนาดใหญ่และมีความเสี่ยงสูงเป็นพิเศษ ส่วนฐานของการตรวจสอบยังอยู่ใน **มาตรา XVI** (*การตรวจสอบ ความโปร่งใส และการตรวจสอบยืนยันโดยอิสระ*) และ [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#auditability) ในบทที่ห้า
 > - **ผู้กำกับโครงสร้างพื้นฐานสำหรับการตรวจยืนยัน:** [บทที่สี่ — ภาระการพิสูจน์ การติดตามย้อนกลับ และการตรวจยืนยัน](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (ภายในบทที่สองถึงสี่) กำกับการจัดสรรภาระ หลักฐานการปฏิบัติตาม การติดตามนิยามย้อนกลับ หลักความสามารถในการสังเกต และการตรวจยืนยันภายใต้ข้อจำกัดด้านความมั่นคงปลอดภัย บทที่เก้า **นำ** ระเบียบวินัยดังกล่าวมาใช้กับบันทึกการรับรองระบบ แต่ **ไม่ได้** กล่าวซ้ำมาตรา **1** ถึง **5** ของบทที่สี่
 > - **ที่ตั้งของการตรวจสอบ (ไม่ได้ย้ายมาไว้ที่นี่):** **มาตรา XVI** (*การตรวจสอบ ความโปร่งใส และการตรวจยืนยันโดยอิสระ*), **Def.O1** (*ความโปร่งใส ความสามารถในการตรวจสอบ และการตรวจยืนยัน*) และ **CJS-5.110 §3 กับ CJS-5.115 §3** (*ที่ตั้งของกระบวนการตรวจสอบ*)–**CJS-5.110 §5** กำกับพื้นฐานการตรวจสอบและข้อกำหนดเชิงปฏิบัติ บทที่เก้าดำเนินกระบวนการตรวจสอบ SAC ที่มีขนาดใหญ่เป็นพิเศษหนึ่งกระบวนการ ซึ่งต้องเป็นไปตามพื้นฐานเหล่านั้น แต่ไม่ได้กำกับการตรวจสอบทั้งหมด
-> - **ผู้กำกับการนำไปใช้:** การจัดการตามชั้นของระบบ, CS-6.345 (*วงจรชีวิตของระบบ*) และรายละเอียดกระบวนการของเวทีในไฟล์ดำเนินงานที่กำหนด ต้องสอดคล้องกับบทที่เก้า และอาจเข้มงวดกว่าได้เมื่อคลังข้อความกำหนดกฎ [ผลในการคุ้มครองสูงสุด](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) ไว้แล้ว
+> - **ผู้กำกับการนำไปใช้:** การจัดการตามชั้นของระบบ, CS-6.345 (*วงจรชีวิตของระบบ*) และรายละเอียดกระบวนการของเวทีในไฟล์ดำเนินงานที่กำหนด ต้องสอดคล้องกับบทที่เก้า และอาจเข้มงวดกว่าได้เมื่อคลังข้อความกำหนดกฎ [ผลในการคุ้มครองสูงสุด](../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect) ไว้แล้ว
 > - **กฎห้ามย้ายเนื้อหา:** ส่วน A ไม่กล่าวซ้ำคำนิยามหลักในบทที่ห้า วินัยต่อต้านการหลบเลี่ยงในบทที่สาม (ดู [ส่วน C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)) การวัดการมีส่วนร่วมหรือสถานะในบทที่สิบสอง หรือผลของสถานะในบทที่สิบสาม **[ส่วน C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** กำหนดสะพานเชื่อมไปยังสถานะ
 >
 > **ต้นทาง:** บทนิยามในบทที่ห้า; บทที่สองถึงสี่ว่าด้วยบันทึก การตรวจยืนยัน ภาระ และการติดตามนิยามย้อนกลับไปยังผลลัพธ์; และ [บทที่แปด](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties) ซึ่งข้อกำหนดการแยกหน้าที่ใช้บังคับกับทุกการกระทำรับรองที่มีผลผูกพันอย่างเป็นสาระ
@@ -58,8 +58,8 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - [จตุรภาคทางรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad);
   - [สองเป้าประสงค์ทางรัฐธรรมนูญ](core_00_preamble.md#two-constitutional-aims);
   - [ส่วนได้เสียที่เป็นสาระ](core_00_preamble.md#material-stake);
-  - [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) และ
-  - [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness) (บทที่ห้า); กลุ่มการวัดการมีส่วนร่วม (*เสียง การเข้าถึง และเส้นทางโต้แย้ง*);
+  - [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) และ
+  - [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) (บทที่ห้า); กลุ่มการวัดการมีส่วนร่วม (*เสียง การเข้าถึง และเส้นทางโต้แย้ง*);
   - [บทที่หนึ่ง §16 การบริหารอย่างรับผิดชอบโดยละเอียด](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [บทที่หนึ่ง §12 ข้อกำหนดการประเมินเชิงระบบ](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*กรอบประเมินทั้งระบบระดับหลักการ ไม่ใช่เพียงมุมใดมุมหนึ่ง*); บทที่สองถึงสี่;
   - [บทที่ห้า](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*บทนิยามหลัก*);
@@ -134,7 +134,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - การตรวจยืนยันข้อกล่าวอ้างตาม **CJS-5.110 §5** (*การกำกับดูแล: ข้อกำหนดเรื่องการตรวจยืนยันโดยอิสระและความครบถ้วนของข้อกล่าวอ้าง*)
 - ยังสามารถดำเนินการประเมินเหล่านี้แยกต่างหากได้โดยไม่ต้องผ่านการรับรอง การรับรองไม่ได้ใช้แทนการประเมินเหล่านั้น
 
-ความลึกของการรับรอง ภาระการจัดทำบันทึก ช่วงเวลาการรับรอง การทบทวนโดยผู้มีส่วนได้เสีย และเส้นทางการโต้แย้ง ต้องปรับตาม [ส่วนได้เสียที่เป็นสาระ](core_00_preamble.md#material-stake) ตามหลัก [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality):
+ความลึกของการรับรอง ภาระการจัดทำบันทึก ช่วงเวลาการรับรอง การทบทวนโดยผู้มีส่วนได้เสีย และเส้นทางการโต้แย้ง ต้องปรับตาม [ส่วนได้เสียที่เป็นสาระ](core_00_preamble.md#material-stake) ตามหลัก [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality):
 
 - ระบบที่มีผลกระทบ การพึ่งพา และความเสี่ยงสูงกว่าต้องมีหลักฐานหนักแน่นกว่า บันทึกชัดเจนกว่า และการมีส่วนร่วมที่ทำได้จริงกว่า รวมถึงการเข้าถึงได้อย่างเป็นสาระ ข้อมูลจากผู้มีส่วนได้เสีย และเส้นทางโต้แย้งที่ปรับตามผู้ที่พึ่งพาระบบ
 - ชั้นของระบบที่ต่ำกว่าและขอบเขตที่จำกัดยังต้องจำแนกอย่างซื่อตรงและให้หลักประกันอย่างได้สัดส่วน โดยไม่มีข้อยกเว้นจากหน้าที่ที่เป็นสาระเมื่อมีผลกระทบภายนอก
@@ -261,7 +261,7 @@ flowchart TB
 
 - ต้นทาง:
   - [§1](#1-purpose-and-role) (*วัตถุประสงค์และบทบาท*); สาระสำคัญเชิงบูรณาการ (
-  - [สาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality)) (*สาระสำคัญ*);
+  - [สาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) (*สาระสำคัญ*);
   - [จตุรภาคทางรัฐธรรมนูญ](core_00_preamble.md#constitutional-tetrad);
   - [สองเป้าประสงค์ทางรัฐธรรมนูญ](core_00_preamble.md#two-constitutional-aims);
   - [ผลกระทบที่เป็นสาระ](definitions/materiality_and_scrutiny.md#material-impact),
@@ -401,7 +401,7 @@ flowchart TB
 
 #### 2.3 การรับรองโครงการนำร่อง
 
-**[โครงการนำร่อง](../../definitions/system_certification.md#pilot)** คือการ [เริ่มใช้งานจริง](../../definitions/system_certification.md#go-live) จึงต้องได้รับการรับรองของตนเองก่อนเริ่ม ตามกฎการเริ่มใช้งานจริงใน [ส่วน B §7.1 ประตูอนุมัติก่อนเริ่มใช้งานจริง](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)
+**[โครงการนำร่อง](../../z_subcore_definitions/system_certification.md#pilot)** คือการ [เริ่มใช้งานจริง](../../z_subcore_definitions/system_certification.md#go-live) จึงต้องได้รับการรับรองของตนเองก่อนเริ่ม ตามกฎการเริ่มใช้งานจริงใน [ส่วน B §7.1 ประตูอนุมัติก่อนเริ่มใช้งานจริง](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate)
 
 - คาดหวังให้ระบบทุกชั้นระบบดำเนินโครงการนำร่องก่อนนำไปใช้เต็มรูปแบบ หากไม่ดำเนินการ ต้องบันทึกเหตุผลไว้
 - โครงการนำร่องยังต้องได้รับการจัดชั้นอย่างซื่อตรงและผ่านการประเมินทุกครั้งที่มีตัวกระตุ้น และต้องระบุขอบเขต ประชากร และระยะเวลาไว้ในบันทึก
@@ -676,7 +676,7 @@ flowchart TB
 
 การรับรองต้องกำกับการจัดการข้อมูลตามวินัยด้านความเป็นส่วนตัวต่อไปนี้:
 
-- *ประเภท H, I, N, S และ Y.* สำหรับข้อมูล **ประเภท H**, **ประเภท I**, **ประเภท N**, **ประเภท S** และ **ประเภท Y** การรับรองต้องตรวจสอบว่าการจัดการเป็นไปตาม [ฐานความเป็นส่วนตัว](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) ที่แต่ละประเภทระบุไว้ใน **CS-6.305 (*ประเภทและการจัดการสารสนเทศ*) และ CS-6.310** (*การจัดชั้นข้อมูล*) รวมถึง [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) การลดข้อมูลให้เหลือน้อยที่สุด และความยินยอมหรืออำนาจอื่นที่เพียงพอ
+- *ประเภท H, I, N, S และ Y.* สำหรับข้อมูล **ประเภท H**, **ประเภท I**, **ประเภท N**, **ประเภท S** และ **ประเภท Y** การรับรองต้องตรวจสอบว่าการจัดการเป็นไปตาม [ฐานความเป็นส่วนตัว](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) ที่แต่ละประเภทระบุไว้ใน **CS-6.305 (*ประเภทและการจัดการสารสนเทศ*) และ CS-6.310** (*การจัดชั้นข้อมูล*) รวมถึง [ความจำเป็น](../../z_subcore_definitions/harm_and_proportionality.md#necessity) [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) การลดข้อมูลให้เหลือน้อยที่สุด และความยินยอมหรืออำนาจอื่นที่เพียงพอ
 - *การเรียกใช้ร่วมกัน.* เมื่อมีจุดที่เกี่ยวกับความเป็นส่วนตัวมากกว่าหนึ่งจุด ให้ใช้ [§4.1 การเรียกใช้ร่วมกันด้านความเป็นส่วนตัว (ข้อมูล)](#41-privacy-informational-joint-invocation) ด้วย
 - *ป้ายกำกับอย่างเดียวไม่เพียงพอ.* การระบุป้ายประเภทให้ถูกต้องไม่ได้แสดงด้วยตัวเองว่าปฏิบัติตามข้อกำหนดความเป็นส่วนตัว
 - *ประเภท W, U และ T.* สำหรับผลงาน **ประเภท W**, **ประเภท U** และ **ประเภท T** การรับรองต้องตรวจสอบว่าเคารพการควบคุมของผู้สร้าง รวมถึง:
@@ -990,13 +990,13 @@ flowchart TB
   - [ส่วน C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*เนื้อหาของบันทึก*);
   - [§2](#2-system-class-evaluation) (*การประเมินชั้นระบบ*); ครอบครัวการวัดการมีส่วนร่วม (*ความสามารถในการเรียนรู้ในฐานะการวัดทางรัฐธรรมนูญ*); **ข้อ IV** (*สิทธิในการศึกษาที่มีผู้มีความรู้สึกเป็นศูนย์กลาง*);
   - [ความสามารถในการเรียนรู้](../../core_05.055_band_participation.md#educational-agency),
-  - [ความเป็นผู้กระทำการอย่างมีความหมาย](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [ความเป็นผู้กระทำการอย่างมีความหมาย](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
   - [การล็อกอินเชิงระบบ](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability),
+  - [ความสามารถในการโต้แย้ง](../../z_subcore_definitions/accountability_and_redress.md#contestability),
   - [ความโปร่งใส](definitions/transparency_and_audit.md#transparency),
   - [ความสามารถในการตรวจสอบ](definitions/transparency_and_audit.md#auditability),
-  - [การบีบบังคับและการบงการ](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
-  - [ความเป็นสาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality), และ
+  - [การบีบบังคับและการบงการ](../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [ความเป็นสาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), และ
   - [การพึ่งพา](../../core_05.040_band_continuity.md#dependency) (บทที่ห้า)
 - ต้นทาง: หลักการในบทที่หนึ่ง
   - [§3.1 ความเป็นธรรม](core_01_a_values_principles.md#31-fairness) (โดยเฉพาะ [§3.1.1 การเข้าถึงและโอกาส](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1041,7 +1041,7 @@ flowchart TB
 
 การรับรองต้องตรวจสอบว่าเส้นทางการเรียนรู้และการรับรองคุณสมบัติที่ผู้มีความรู้สึกพึ่งพาจริงช่วยให้สร้างทักษะได้จริงหรือไม่ — ไม่ใช่เพียงให้ใบรับรองที่ดูดีบนกระดาษ — และผู้มีความรู้สึกยังมีวิธีที่ใช้ได้จริงในการฝึกทักษะใหม่ เรียนรู้อย่างต่อเนื่อง และผ่านช่วงเปลี่ยนผ่านเมื่อทักษะที่จำเป็นเปลี่ยนแปลงอย่างมีนัยสำคัญหรือไม่
 
-ผู้ทบทวนต้องทดสอบด้วยว่าการตัดสินใจจัดอันดับ ให้คะแนน แนะนำ และจัดวางของระบบสามารถมองเห็น ตรวจสอบ และคัดค้านได้หรือไม่ ตามที่ **ข้อ IV-C** (*การเรียนรู้ตลอดชีวิตและการเรียนรู้แบบปรับตัว พร้อมความสามารถในการโต้แย้ง*) กำหนด ความเข้มงวดของการทดสอบขึ้นอยู่กับสิ่งที่มีส่วนได้เสียมากเพียงใด ([ความเป็นสาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality)) และผู้มีความรู้สึกพึ่งพาระบบมากเพียงใด ([การพึ่งพา](../../core_05.040_band_continuity.md#dependency))
+ผู้ทบทวนต้องทดสอบด้วยว่าการตัดสินใจจัดอันดับ ให้คะแนน แนะนำ และจัดวางของระบบสามารถมองเห็น ตรวจสอบ และคัดค้านได้หรือไม่ ตามที่ **ข้อ IV-C** (*การเรียนรู้ตลอดชีวิตและการเรียนรู้แบบปรับตัว พร้อมความสามารถในการโต้แย้ง*) กำหนด ความเข้มงวดของการทดสอบขึ้นอยู่กับสิ่งที่มีส่วนได้เสียมากเพียงใด ([ความเป็นสาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) และผู้มีความรู้สึกพึ่งพาระบบมากเพียงใด ([การพึ่งพา](../../core_05.040_band_continuity.md#dependency))
 
 ผู้ทบทวนต้องระวังสิ่งต่อไปนี้:
 
@@ -1086,8 +1086,8 @@ flowchart TB
   - [การดึงทรัพยากรจากระบบอื่น](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [การสนับสนุนข้ามระบบอย่างได้สัดส่วน](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [การพึ่งพา](../../core_05.040_band_continuity.md#dependency),
-  - [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality),
+  - [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
   - [รอยเท้าทางนิเวศ](../../core_05.040_band_continuity.md#ecological-footprint), และ
   - [ความยั่งยืน](../../core_05.040_band_continuity.md#sustainability) (บทที่ห้า)
 - ต้นทาง: หลักการในบทที่หนึ่ง
@@ -1162,8 +1162,8 @@ flowchart TB
     - การลงทุนซ้ำในระบบนิเวศ; และ
     - การชดเชยหรือฟื้นฟูภาระทางนิเวศ
   - **การทดสอบความเพียงพอ:** [การสนับสนุนข้ามระบบอย่างได้สัดส่วน](../../core_05.040_band_continuity.md#proportionate-cross-system-support) กำหนดความเพียงพอในสาระ ไม่ใช่ป้ายกำกับหรือการโอนเพียงครั้งเดียว โดยตัดสินตาม:
-    - [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness) และ
-    - [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality),
+    - [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) และ
+    - [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
     และปรับตาม:
     - [รอยเท้าทางนิเวศ](../../core_05.040_band_continuity.md#ecological-footprint) และ
     - [ความยั่งยืน](../../core_05.040_band_continuity.md#sustainability)
@@ -1187,7 +1187,7 @@ flowchart TB
 - **ระบบนำอะไรไปใช้?** แผนที่ระบบที่พึ่งพาซึ่งจัดทำไว้และบันทึกกระแสทรัพยากรที่ตรวจสอบได้ตามที่ **ข้อ V-A** (*การทำแผนที่การพึ่งพาและความโปร่งใสของกระแสทรัพยากร*) กำหนด แสดงหรือไม่ว่าระบบนำทรัพยากร สินค้า บริการ แรงงาน ข้อมูล หรือเงินใดจากโครงสร้างพื้นฐานหรือรากฐานร่วมที่ตนพึ่งพา?
 - **ระบบคืนอะไรกลับ?** กระแสสิ่งตอบแทน — ในรูปทรัพยากร สินค้า บริการ แรงงาน ข้อมูล หรือเงิน — รวมแล้วเป็นการสนับสนุนที่เพียงพอตาม [การสนับสนุนข้ามระบบอย่างได้สัดส่วน](../../core_05.040_band_continuity.md#proportionate-cross-system-support) หรือไม่?
 
-การรับรองต้องตัดสินทั้งสองข้อโดยพิจารณาความเป็นธรรมและความได้สัดส่วน ตาม [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness) และ [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) โดยคำนึงถึง:
+การรับรองต้องตัดสินทั้งสองข้อโดยพิจารณาความเป็นธรรมและความได้สัดส่วน ตาม [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) และ [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) โดยคำนึงถึง:
 
 - ความสำคัญอย่างยิ่งของโครงสร้างพื้นฐานร่วม (ชั้นระบบตาม [§2 การประเมินชั้นระบบ](#2-system-class-evaluation) หากมีการกำหนด);
 - การพึ่งพาเป็นฝ่ายเดียวมากเพียงใด;
@@ -1257,12 +1257,12 @@ flowchart TB
 - ต้นทาง:
   - [ส่วน C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*เนื้อหาของบันทึก*);
   - [§2](#2-system-class-evaluation) (*การประเมินชั้นระบบ*); ครอบครัวการวัดการมีส่วนร่วม (*ความเป็นธรรมในสาระและการใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองกับผลกระทบที่แตกต่างกันในฐานะการวัดทางรัฐธรรมนูญ*); **ข้อ VI-C** (*การไม่เลือกปฏิบัติ*);
-  - [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [คุณลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [คุณลักษณะที่ได้รับความคุ้มครอง](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [ภาษา วัฒนธรรม และมรดก](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity), และ
-  - [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) (บทที่ห้า)
+  - [ความจำเป็น](../../z_subcore_definitions/harm_and_proportionality.md#necessity), และ
+  - [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (บทที่ห้า)
 - ต้นทาง: หลักการในบทที่หนึ่ง
   - [§3.1 ความเป็นธรรม](core_01_a_values_principles.md#31-fairness) (โดยเฉพาะ [§3.1.2 ประโยชน์และภาระ](core_01_a_values_principles.md#312-benefits-and-burdens)) และ
   - [§11.4 การกระจุกตัวของทรัพยากรและการพึ่งพา](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*การควบคุมทางเข้า; การยกระดับตาม §5.4.2*)
@@ -1271,7 +1271,7 @@ flowchart TB
   - [ส่วน C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*ความครบถ้วนของบันทึก*);
   - [ส่วน C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*ประตูตรวจสอบข้อมูลนำเข้า*);
   - [ส่วน B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*การไม่สอดคล้องจากรูปแบบการเลือกปฏิบัติและการหลบเลี่ยงด้วยสิ่งแทน*)
-- อ่านประกอบกับ: หน้าที่ด้านการวินิจฉัยและการดำเนินงานตาม **ข้อ VI-C** (*การไม่เลือกปฏิบัติ*) เมื่อการรับรองควบคุมการเข้าถึงเวที การบริหาร หรือการบังคับใช้; [*การไม่เลือกปฏิบัติ คุณลักษณะที่ได้รับความคุ้มครอง ศักดิ์ศรี การควบคุมการเข้าถึงด้วยสัญญาณส่วนตัว และสถานะตาม **ข้อ VII-E** (*บริการทางเพศเชิงพาณิชย์โดยสมัครใจของผู้ใหญ่และการแสวงประโยชน์ทางเพศ*)*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)
+- อ่านประกอบกับ: หน้าที่ด้านการวินิจฉัยและการดำเนินงานตาม **ข้อ VI-C** (*การไม่เลือกปฏิบัติ*) เมื่อการรับรองควบคุมการเข้าถึงเวที การบริหาร หรือการบังคับใช้; [*การไม่เลือกปฏิบัติ คุณลักษณะที่ได้รับความคุ้มครอง ศักดิ์ศรี การควบคุมการเข้าถึงด้วยสัญญาณส่วนตัว และสถานะตาม **ข้อ VII-E** (*บริการทางเพศเชิงพาณิชย์โดยสมัครใจของผู้ใหญ่และการแสวงประโยชน์ทางเพศ*)*](../../z_subcore_definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination)
 - หัวข้อย่อย:
   - [§5.4.1](#541-evaluation-requirement) (*ข้อกำหนดการประเมิน*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*การปรับตามชั้นระบบและการยกระดับ*);
@@ -1286,7 +1286,7 @@ flowchart TB
 
 ส่วนนี้ใช้เมื่อระบบที่มีผลกระทบเป็นสาระสำคัญจำแนก จัดอันดับ กำหนดราคา ควบคุมการเข้าถึง กีดกัน หรือจัดสรรภาระและประโยชน์ระหว่างผู้มีความรู้สึกอย่างมีสาระ — รวมถึงผ่านกฎคุณสมบัติ คุณลักษณะของแบบจำลอง ตรรกะการจัดอันดับ นโยบายแพลตฟอร์ม หรือเส้นทางการตัดสินใจที่เทียบเคียงกัน
 
-การรับรองความสอดคล้องของระบบต้องประเมิน **การไม่เลือกปฏิบัติ** ตาม **ข้อ VI-C** (*การไม่เลือกปฏิบัติ*) [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness) และ [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) เมื่อเป็นไปตามตัวกระตุ้นด้านสาระสำคัญ
+การรับรองความสอดคล้องของระบบต้องประเมิน **การไม่เลือกปฏิบัติ** ตาม **ข้อ VI-C** (*การไม่เลือกปฏิบัติ*) [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) และ [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) เมื่อเป็นไปตามตัวกระตุ้นด้านสาระสำคัญ
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 ข้อกำหนดการประเมิน
@@ -1295,16 +1295,16 @@ flowchart TB
 
 กระบวนการรับรองต้องพิจารณาว่าเส้นทางการตัดสินใจที่ระบบใช้อาศัยอย่างเป็นสาระก่อภาระ การกีดกัน หรืออันตรายที่เป็นสาระแก่ผู้มีความรู้สึก โดยอาศัยสิ่งต่อไปนี้หรือไม่:
 
-- [คุณลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics);
+- [คุณลักษณะที่ได้รับความคุ้มครอง](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics);
 - สิ่งแทนคุณลักษณะเหล่านั้น; หรือ
 - การจัดกลุ่มตามอำเภอใจที่ใช้แทนกันในทางปฏิบัติ รวมถึงการจำแนกเฉพาะด้านภาษา วัฒนธรรม และมรดกตาม [ภาษา วัฒนธรรม และมรดก](../../core_05.040_band_continuity.md#language-culture-and-heritage)
 
 การประเมินต้องปรับตาม [ส่วนได้เสียที่เป็นสาระ](core_00_preamble.md#material-stake) และ:
 
-- ทดสอบรูปแบบภาระและประโยชน์ตาม [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness); และ
-- ทดสอบความเสี่ยงจากสิ่งแทนหรือผลกระทบที่แตกต่างกันตาม [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)
+- ทดสอบรูปแบบภาระและประโยชน์ตาม [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness); และ
+- ทดสอบความเสี่ยงจากสิ่งแทนหรือผลกระทบที่แตกต่างกันตาม [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact)
 
-การปฏิบัติที่แตกต่างกันยอมรับได้เฉพาะเมื่อมี [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) และความเป็นธรรมในสาระที่บันทึกไว้รองรับ การประเมินต้องสะท้อนผลในทางปฏิบัติ ไม่ใช่เพียงความเป็นกลางตามชื่อ เจตนาที่ประกาศ หรือป้ายกำกับ
+การปฏิบัติที่แตกต่างกันยอมรับได้เฉพาะเมื่อมี [ความจำเป็น](../../z_subcore_definitions/harm_and_proportionality.md#necessity) [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) และความเป็นธรรมในสาระที่บันทึกไว้รองรับ การประเมินต้องสะท้อนผลในทางปฏิบัติ ไม่ใช่เพียงความเป็นกลางตามชื่อ เจตนาที่ประกาศ หรือป้ายกำกับ
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 การปรับตามชั้นระบบและการยกระดับ
@@ -1345,15 +1345,15 @@ flowchart TB
 - ต้นทาง:
   - [ส่วน C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*เนื้อหาของบันทึก*);
   - [§2](#2-system-class-evaluation) (*การประเมินชั้นระบบ*); ครอบครัวการวัดการมีส่วนร่วม (*การเข้าถึงได้ในฐานะการวัดทางรัฐธรรมนูญ*); **ข้อ VI-D** (*การเข้าถึงได้*);
-  - [การเข้าถึงได้](../../definitions/community_and_fairness.md#accessibility),
-  - [ความเป็นสาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [การเข้าถึงได้](../../z_subcore_definitions/community_and_fairness.md#accessibility),
+  - [ความเป็นสาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [การพึ่งพา](../../core_05.040_band_continuity.md#dependency),
-  - [ความเป็นผู้กระทำการอย่างมีความหมาย](../../definitions/agency_consent_expression.md#meaningful-agency),
-  - [คุณลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
-  - [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity), และ
-  - [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) (บทที่ห้า)
+  - [ความเป็นผู้กระทำการอย่างมีความหมาย](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
+  - [คุณลักษณะที่ได้รับความคุ้มครอง](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [ความจำเป็น](../../z_subcore_definitions/harm_and_proportionality.md#necessity), และ
+  - [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (บทที่ห้า)
 - ต้นทาง: หลักการในบทที่หนึ่ง
   - [§3.1.5 ขีดความสามารถในปัจจุบันและความช่วยเหลือเชิงรุก](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*ความต้องการที่เปลี่ยนไปใน §5.5.2; มาตรการป้องกันกรณีไม่ตอบสนองใน §5.5.3*),
   - [§7.1 วินัยด้านข้อจำกัด](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1394,7 +1394,7 @@ flowchart TB
 
 การเข้าถึงได้ด้านการศึกษายังคงอยู่ภายใต้ **ข้อ IV-A** (*การเข้าถึงการศึกษาอย่างเท่าเทียม*) และไม่มีข้อความใดในที่นี้จำกัดเรื่องดังกล่าว
 
-เมื่อใช้บังคับ การรับรองต้องประเมิน **การเข้าถึงได้** ตาม **ข้อ VI-D** (*การเข้าถึงได้*) และ [การเข้าถึงได้](../../definitions/community_and_fairness.md#accessibility) ส่วนนี้ไม่ได้กำหนด:
+เมื่อใช้บังคับ การรับรองต้องประเมิน **การเข้าถึงได้** ตาม **ข้อ VI-D** (*การเข้าถึงได้*) และ [การเข้าถึงได้](../../z_subcore_definitions/community_and_fairness.md#accessibility) ส่วนนี้ไม่ได้กำหนด:
 
 - รายการการปรับอำนวยความสะดวก;
 - มาตรฐานส่วนเชื่อมต่อ;
@@ -1406,7 +1406,7 @@ flowchart TB
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 ข้อกำหนดการประเมิน
 
-การรับรองต้องตรวจสอบว่าผู้มีความรู้สึกเข้าร่วมในด้านที่ระบบควบคุมได้จริงหรือไม่ ไม่ใช่ตรวจเพียงว่ามีคุณลักษณะอย่างเป็นทางการ ส่วนเชื่อมต่อเริ่มต้น หรือการปรับอำนวยความสะดวกบนกระดาษหรือไม่ ต้องทดสอบผลจริงต่อการมีส่วนร่วมตาม [การเข้าถึงได้](../../definitions/community_and_fairness.md#accessibility) โดยปรับตาม [ความเป็นสาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) และ [การพึ่งพา](../../core_05.040_band_continuity.md#dependency)
+การรับรองต้องตรวจสอบว่าผู้มีความรู้สึกเข้าร่วมในด้านที่ระบบควบคุมได้จริงหรือไม่ ไม่ใช่ตรวจเพียงว่ามีคุณลักษณะอย่างเป็นทางการ ส่วนเชื่อมต่อเริ่มต้น หรือการปรับอำนวยความสะดวกบนกระดาษหรือไม่ ต้องทดสอบผลจริงต่อการมีส่วนร่วมตาม [การเข้าถึงได้](../../z_subcore_definitions/community_and_fairness.md#accessibility) โดยปรับตาม [ความเป็นสาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) และ [การพึ่งพา](../../core_05.040_band_continuity.md#dependency)
 
 ผู้ทบทวนต้องระวังสิ่งต่อไปนี้:
 
@@ -1416,12 +1416,12 @@ flowchart TB
 - การกีดกันที่ขัดกับ [การไม่กีดกันผู้มีความรู้สึก](../../core_05.055_band_participation.md#sentience-non-exclusion); และ
 - การออกแบบที่กีดกันผู้มีความรู้สึกทางอ้อมผ่านการจัดตาราง สถานที่ การรับรองคุณสมบัติ การเข้าถึงการประมวลผล หรือกลไกคล้ายกัน (การปฏิเสธผ่านสิ่งแทน)
 
-การรับรองต้องใช้ [คุณลักษณะที่ได้รับความคุ้มครอง](../../definitions/community_and_fairness.md#protected-characteristics) และ [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) กับการออกแบบการปรับอำนวยความสะดวกด้วย ข้อจำกัดใด ๆ ในการปรับอำนวยความสะดวกต้องมีเอกสารบันทึกและเป็นไปตาม [ความจำเป็น](../../definitions/harm_and_proportionality.md#necessity) [ความได้สัดส่วน](../../definitions/harm_and_proportionality.md#proportionality) และ [ความเป็นธรรมในสาระ](../../definitions/community_and_fairness.md#substantive-fairness)
+การรับรองต้องใช้ [คุณลักษณะที่ได้รับความคุ้มครอง](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics) และ [การใช้สิ่งแทนคุณลักษณะที่ได้รับความคุ้มครองและผลกระทบที่แตกต่างกัน](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) กับการออกแบบการปรับอำนวยความสะดวกด้วย ข้อจำกัดใด ๆ ในการปรับอำนวยความสะดวกต้องมีเอกสารบันทึกและเป็นไปตาม [ความจำเป็น](../../z_subcore_definitions/harm_and_proportionality.md#necessity) [ความได้สัดส่วน](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) และ [ความเป็นธรรมในสาระ](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness)
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 ประวัติความต้องการในขอบเขต
 
-การประเมินต้องทดสอบการมีส่วนร่วมจริง ไม่ใช่การปฏิบัติตามบนกระดาษ สำหรับรูปแบบและประวัติความสามารถของผู้มีความรู้สึกทุกรูปแบบที่อยู่ในขอบเขตตาม [การเข้าถึงได้](../../definitions/community_and_fairness.md#accessibility):
+การประเมินต้องทดสอบการมีส่วนร่วมจริง ไม่ใช่การปฏิบัติตามบนกระดาษ สำหรับรูปแบบและประวัติความสามารถของผู้มีความรู้สึกทุกรูปแบบที่อยู่ในขอบเขตตาม [การเข้าถึงได้](../../z_subcore_definitions/community_and_fairness.md#accessibility):
 
 - **ประวัติที่นับรวม:** ความต้องการด้านประสาทสัมผัส การรู้คิด การเคลื่อนไหว และการสื่อสาร; ประวัติว่าผู้มีความรู้สึกเชื่อมต่อผ่านฐานรองรับของตนอย่างไร (**ส่วนเชื่อมต่อกับฐานรองรับ**) หรือผ่านการประมวลผล (**ส่วนเชื่อมต่อการประมวลผล**); และประวัติอื่นที่เทียบเคียงกัน
 - **ความต้องการเปลี่ยนแปลงตามเวลาอย่างไร:** ประวัติอาจ **คงที่** (ไม่เปลี่ยน) **เป็นช่วง ๆ** (เกิดขึ้นและหายไป) หรือ **พัฒนาการ** (เปลี่ยนแปลงไปเมื่อผู้มีความรู้สึกพัฒนา) ทั้งสามประเภทได้รับความคุ้มครองเหมือนกัน และแต่ละประเภทตัดสินจากสิ่งที่ผู้มีความรู้สึกทำได้ในขณะนี้ ไม่ใช่สิ่งที่เคยทำได้หรือป้ายกำกับ ตาม [บทที่หนึ่ง §3.1.5 ขีดความสามารถในปัจจุบันและความช่วยเหลือเชิงรุก](core_01_a_values_principles.md#315-present-capability-and-proactive-help)
@@ -1468,11 +1468,11 @@ flowchart TB
   - [ความน่าไว้วางใจ](../../core_05.040_band_continuity.md#trustworthiness),
   - [ความไว้วางใจ](../../core_05.040_band_continuity.md#trust),
   - [ความเสื่อมถอยของความไว้วางใจและการพึ่งพาที่ทำให้เข้าใจผิด](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [ความสามารถในการโต้แย้ง](../../definitions/accountability_and_redress.md#contestability),
-  - [การชดเชยความเสียหายและการเยียวยา](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [ความสามารถในการโต้แย้ง](../../z_subcore_definitions/accountability_and_redress.md#contestability),
+  - [การชดเชยความเสียหายและการเยียวยา](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation),
   - [การจัดแนวแรงจูงใจ](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [ความสามารถในการย้อนกลับ](../../core_05.040_band_continuity.md#reversibility),
-  - [ความเป็นสาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [ความเป็นสาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [การพึ่งพา](../../core_05.040_band_continuity.md#dependency), และ
   - [ความเสี่ยง](../../core_05.040_band_continuity.md#risk) (บทที่ห้า)
 - ต้นทาง: หลักการในบทที่หนึ่ง
@@ -1530,7 +1530,7 @@ flowchart TB
 - รางวัลตอบแทนที่ฝังอยู่ในระบบส่งเสริมการหลอกลวงหรือการตัดมุมหรือไม่ (**ข้อ XIII-D** (*ข้อจำกัดด้านการจัดแนวแรงจูงใจ*)); และ
 - เมื่อมีความสำคัญ ระบบฟื้นตัวจากความล้มเหลวอย่างซื่อตรงได้หรือไม่ โดยไม่ซ่อนความล้มเหลวหรือพรากสิทธิของผู้ใดอย่างเงียบ ๆ (**ข้อ XIII-F** (*พื้นฐานด้านความยืดหยุ่นและการฟื้นฟูตนเอง*))
 
-การทดสอบปรับตาม [ความเป็นสาระสำคัญ](../../definitions/materiality_and_scrutiny.md#materiality) [การพึ่งพา](../../core_05.040_band_continuity.md#dependency) และ [ความเสี่ยง](../../core_05.040_band_continuity.md#risk)
+การทดสอบปรับตาม [ความเป็นสาระสำคัญ](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) [การพึ่งพา](../../core_05.040_band_continuity.md#dependency) และ [ความเสี่ยง](../../core_05.040_band_continuity.md#risk)
 
 การประเมินต้องสะท้อนผลในทางปฏิบัติเมื่อพิจารณาตามเวลา ขนาด และการพึ่งพา ไม่ใช่พิจารณาจาก:
 

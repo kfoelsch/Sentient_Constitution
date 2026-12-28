@@ -35,7 +35,7 @@
   - [§10](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)（*記録、再認証、地位ブリッジ*）；
   - [第十章](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)（10.000）；
   - [第十三章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)（13.000）。
-- 併読：[CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)（*運用の振分け、移管、認証、代表的取扱い*）および[CF-13.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)（*完全性の保護、捕捉防止運用、自己判断防止の支援*）。
+- 併読：[CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)（*運用の振分け、移管、認証、代表的取扱い*）および[CF-13.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)（*完全性の保護、捕捉防止運用、自己判断防止の支援*）。
 
 </details>
 
@@ -146,7 +146,7 @@ flowchart TB
   - [第 13 章 §4](core_11_forum.md#4-forum-family-definitions--accountability-through-adjudication) (13.000 §4) (*フォーラムファミリー、Integrity 主導の調整認証、コンポーネントの紹介、および検証*);
   - [第 13 章 §3](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture) (13.000 §3) (*誠実さ主導の調整と反自己判断*);適時性測定ファミリー (*タイムリーな解決と遅延防止規律*)。
   - [憲法四分法](core_00_preamble.md#constitutional-tetrad) — **参加**、**監督**、**説明責任**、**適時性**;
-  - [争点](../../definitions/accountability_and_redress.md#contestability)。
+  - [争点](../../z_subcore_definitions/accountability_and_redress.md#contestability)。
 - 下流:
   - [§7](#7-certification-outcomes) (*結果と稼働開始ゲート*);
   - [パート C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (*内容と完全性を記録*);
@@ -206,7 +206,7 @@ flowchart TB
 
 *わかりやすく言うと、システムが憲法上の整合性を満たしていることを証明するには、証拠と利害関係者の懸念を独立して検討する必要があります。さまざまな種類のフォーラムがそれぞれ、その作業の割り当てられた部分を処理します。影響を受ける知覚者は、コンポーネントおよび完全性異議申し立てルートを通じて、結果が公開される前に証拠を追加してレビューに異議を申し立てることができます。技術レビューや整合性調整さえも含め、単一の専門分野が単独でプロセス全体を実行することはできません。*
 
-このセクションでは、システム調整認定における各フォーラム ファミリの**コンポーネントの役割**を示します。これには、取り消しまたは非認定で終了したパスを含む、認定、検証、または再認定のすべてのパスと、[パート C §8 システム認定記録](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)] に基づく関連記録が含まれます。これらの役割は、[§6.2 監視シーケンス](#62-supervisory-sequence)] の監視シーケンスにフィードされます。フォーラムの完全な定義とルーティングの詳細は、[第 13 章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)] および [CF-13.405](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*フォーラムの形成、フォーラムの構造マッピング、議場構造*) および [CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*ルーティング操作、転送、認証、および代表的な扱い*)] に記載されています。ここでは、各ファミリーは認定記録の作成、監督、または異議申し立てという限定された役割のみを担っており、他のファミリーに属する仕事を吸収するファミリーは存在しません。
+このセクションでは、システム調整認定における各フォーラム ファミリの**コンポーネントの役割**を示します。これには、取り消しまたは非認定で終了したパスを含む、認定、検証、または再認定のすべてのパスと、[パート C §8 システム認定記録](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)] に基づく関連記録が含まれます。これらの役割は、[§6.2 監視シーケンス](#62-supervisory-sequence)] の監視シーケンスにフィードされます。フォーラムの完全な定義とルーティングの詳細は、[第 13 章](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction)] および [CF-13.405](../../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*フォーラムの形成、フォーラムの構造マッピング、議場構造*) および [CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*ルーティング操作、転送、認証、および代表的な扱い*)] に記載されています。ここでは、各ファミリーは認定記録の作成、監督、または異議申し立てという限定された役割のみを担っており、他のファミリーに属する仕事を吸収するファミリーは存在しません。
 
 <a id="611-four-seats-in-a-certification"></a>
 
@@ -381,10 +381,10 @@ flowchart TB
 
 審査中に提出されたすべての申立ては、記録担当席の保持者がシステム認証記録の一部として保管する単一の**審査申立てログ**に記録する。ログは次のように運用する。
 
-- **申立ての送付先：** 記録担当席の保持者、または指定されたフォーラムのいずれか。申立てを受け取ったフォーラムは、システムのクラスに対応するティアの受付目標時間内に、記録担当席の保持者へ転送する（[CF-13.445 §3.1](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)（*段階目標と外縁*））。
+- **申立ての送付先：** 記録担当席の保持者、または指定されたフォーラムのいずれか。申立てを受け取ったフォーラムは、システムのクラスに対応するティアの受付目標時間内に、記録担当席の保持者へ転送する（[CF-13.445 §3.1](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)（*段階目標と外縁*））。
 - **記録担当席の保持者が行うこと：** 申立ての日付、出所、および関係するフォーラムとともにログへ記載する。受領したことを申立人に伝え、該当フォーラムへ送り、その後フォーラムが申立てに対して行ったことを記録する。
 - **受付拒否の禁止：** 記録担当席の保持者は申立ての関連性や重みを判断せず、申立てを拒否、削除、または遅延させてはならない。
-- **匿名および秘密の申立て：** 申立人は匿名または秘密扱いを求めることができる。主導フォーラムが決定するまで、申立人の身元、および身元を明らかにする申立て内の情報は、運営者を含むすべての者に対して伏せられる。主導フォーラムが、[保護された通報（内部告発）](../../definitions/timing_and_urgency.md#tier-window)が通報者を保護するのと同様に、秘密扱いが妥当と判断した場合、身元は伏せたままとし、申立ては引き続き記録して転送する。秘密扱いが妥当でないと判断した場合、情報を開示する前に申立人へ伝え、申立人は申立てを取り下げることができる。申立人への報復、または申立てへの妨害は、[保護された通報への報復およびアクセス妨害](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)に当たる。
+- **匿名および秘密の申立て：** 申立人は匿名または秘密扱いを求めることができる。主導フォーラムが決定するまで、申立人の身元、および身元を明らかにする申立て内の情報は、運営者を含むすべての者に対して伏せられる。主導フォーラムが、[保護された通報（内部告発）](../../z_subcore_definitions/timing_and_urgency.md#tier-window)が通報者を保護するのと同様に、秘密扱いが妥当と判断した場合、身元は伏せたままとし、申立ては引き続き記録して転送する。秘密扱いが妥当でないと判断した場合、情報を開示する前に申立人へ伝え、申立人は申立てを取り下げることができる。申立人への報復、または申立てへの妨害は、[保護された通報への報復およびアクセス妨害](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds)に当たる。
 - **ログを閲覧できる者：** 誰でも閲覧できる。ログはシステム認証システム認証記録とともに公開され、[パートC §8.2 記録の透明性と監査可能性](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record)の開示規則が適用される。安全またはセキュリティ上の正当な理由がある制限に限り、項目を非公開にできる。
 
 <a id="63-contestability-chain"></a>
@@ -573,7 +573,7 @@ flowchart TB
 
 ##### 7.1.2 パイロット
 
-稼働開始規則は、完全導入と同様に[パイロット](../../definitions/system_certification.md#pilot)にも適用する。パイロットは独自のシステム認証システム認証記録で認証し、[パートA §2.3 パイロット認証](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)に従って規模を調整する。その認証が対象とするのは、当該記録に示された範囲、対象集団、および期間だけである。完全導入には独自の認証が必要であり、その認証ではパイロットの記録を利用できる。
+稼働開始規則は、完全導入と同様に[パイロット](../../z_subcore_definitions/system_certification.md#pilot)にも適用する。パイロットは独自のシステム認証システム認証記録で認証し、[パートA §2.3 パイロット認証](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)に従って規模を調整する。その認証が対象とするのは、当該記録に示された範囲、対象集団、および期間だけである。完全導入には独自の認証が必要であり、その認証ではパイロットの記録を利用できる。
 
 <a id="72-certification-defects-and-correction"></a>
 
@@ -702,7 +702,7 @@ flowchart TB
 
 ##### 7.4.1 拒否および取消しとは
 
-**拒否**（[認証の拒否](../../definitions/system_certification.md#certification-denial)）は、認証を拒むことで到達する[認証の結果](#7-certification-outcomes)の非認証である。**取消し**（[認証の取消し](../../definitions/system_certification.md#certification-revocation)）は、すでに保持されている認証を取り消すことで到達する撤回の結果である。これらは、[§7 認証の結果](#7-certification-outcomes)にすでに掲げられた結果を平易に表す名称である。
+**拒否**（[認証の拒否](../../z_subcore_definitions/system_certification.md#certification-denial)）は、認証を拒むことで到達する[認証の結果](#7-certification-outcomes)の非認証である。**取消し**（[認証の取消し](../../z_subcore_definitions/system_certification.md#certification-revocation)）は、すでに保持されている認証を取り消すことで到達する撤回の結果である。これらは、[§7 認証の結果](#7-certification-outcomes)にすでに掲げられた結果を平易に表す名称である。
 
 <a id="742-when-denial-or-revocation-is-required"></a>
 
@@ -775,7 +775,7 @@ flowchart TB
 
 - **付託：** 主担当フォーラムは、特定された認証上の問題の種類を管轄するフォーラムに案件を付託する。本章は、そのフォーラムが下す判断を決定しない。
   - **指名されたsentientを管轄するフォーラムへ：** 認証判断が、sentientによる違反遂行のためのシステム利用に基づく場合、主担当フォーラムは事実をそのsentientを管轄するフォーラムに付託する。
-  - **ロックまたは暫定保留へ：** 違反が検証済みと認定された場合、案件は[第十三章§6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement)が定める地位ロックに送られる。[暫定保留](../../definitions/accountability_and_redress.md#interim-hold)の要件だけを満たす場合は、[第十五章§5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)に基づき暫定保留に付される。
+  - **ロックまたは暫定保留へ：** 違反が検証済みと認定された場合、案件は[第十三章§6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement)が定める地位ロックに送られる。[暫定保留](../../z_subcore_definitions/accountability_and_redress.md#interim-hold)の要件だけを満たす場合は、[第十五章§5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)に基づき暫定保留に付される。
 
 - **地位：** 拒否または取消しだけで誰かの地位が変わることはない。それを決めるのは[第十章](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)および[第十一章](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration)だけである。その背後の事実は違反に関する地位記録への入力になり得るが、[パートC §10 地位との関係](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)およびその検証済み入力ゲートを通じる場合に限る。
   - 隠蔽、証拠の偽造、重大な条件違反、または認証範囲外での運用を理由とする取消しは、その入力となり得る。

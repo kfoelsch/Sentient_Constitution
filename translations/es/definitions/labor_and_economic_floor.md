@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/labor_and_economic_floor.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/labor_and_economic_floor.md)
 
 # Labor And Economic Floor
 

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.040_public_information_office.md",
-  "source_file_sha256": "35be157af45ab9c5854afc086799b0cb875a020f12d61884539fd5d574a4df1a",
+  "source_file": "z_subcore_offices/subcore_07.040_public_information_office.md",
+  "source_file_sha256": "d8c3a8bf588f8e37c438b73d0adb68df790666ff736b13eef798a0de73a58b62",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at 63b281daa399af722e25e680184d14d86bd58598 (move 2113) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -31,7 +31,7 @@
     "5": {
       "source_title": "5. The Confidence Ladder",
       "source_anchor": "5-the-confidence-ladder",
-      "source_section_sha256": "5c0b57509a73d2780f43865b3c1ced27ca97b025286916fd20649455145725a9",
+      "source_section_sha256": "579df55fa37b97c8491e5ff0f1a82550f97b1c7152801abc540bd1d52e640ca1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -134,7 +134,7 @@
     "5.1": {
       "source_title": "5.1 The Nine Rungs",
       "source_anchor": "51-the-nine-rungs",
-      "source_section_sha256": "9104e8bdb536a0b443bd4a1a2223f6e38de52905a1e35901f27e52528dd3e574",
+      "source_section_sha256": "bb0253ee351933986d0fc5ce179de8b428ba7e3c482faf99df257c5fed6c1c8f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -649,7 +649,7 @@
     "2": {
       "source_title": "2. Why the Public Information Office Exists",
       "source_anchor": "2-why-the-public-information-office-exists",
-      "source_section_sha256": "83bd88356e22c0b15cc0b59e0e743481e0ab3edb20def026ea4b46e25e1ef0ec",
+      "source_section_sha256": "8faafdd5a7c0136cf08a8e693b850e1a221207fe78815b1e5252e87441ee2dc6",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -752,7 +752,7 @@
     "4": {
       "source_title": "4. Public Statistics and Methods",
       "source_anchor": "4-public-statistics-and-methods",
-      "source_section_sha256": "05f07fc4538d4a86df4337a82713ba639424df63bd883c7cbd0fd16873390bcd",
+      "source_section_sha256": "0a8763e3c31bd96ac7a4f33297876232baf438dd3bf68bc27a6fb1f5ad9d68a4",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -855,7 +855,7 @@
     "4.1": {
       "source_title": "4.1 Measuring Constitutional Results",
       "source_anchor": "41-measuring-constitutional-results",
-      "source_section_sha256": "03946fabc0f0f017bb82ae3051fe72c8d536d3305f556d312be036f673507fce",
+      "source_section_sha256": "433e48c24e547c459fbaf66f703012884789f974a4de5887246517dbdfc33bce",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -958,7 +958,7 @@
     "6": {
       "source_title": "6. Information Handling and Privacy",
       "source_anchor": "6-information-handling-and-privacy",
-      "source_section_sha256": "918630827f34ec78bcf82df26739c9dc5213e01dfcb7d95959a696ed4c06cbfa",
+      "source_section_sha256": "3ddc987e1dd23fa14e9437dcbc9e313b6e343e6a80a588b84d2bf3239d732207",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1061,7 +1061,7 @@
     "7": {
       "source_title": "7. Office of the Census",
       "source_anchor": "7-office-of-the-census",
-      "source_section_sha256": "edad90d6fbe45af15b30c663970997461181f2c05f2e3d907aaaba866f960147",
+      "source_section_sha256": "658ef732c5177d63ba2e034e264ac77eb54197591d1f4fcdc08c799a65dd1346",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1164,7 +1164,7 @@
     "8": {
       "source_title": "8. Records, Audit, and Challenge",
       "source_anchor": "8-records-audit-and-challenge",
-      "source_section_sha256": "253176a1bd8e36e34069375031bc4017dc611c283d1094759b6f980ff0020067",
+      "source_section_sha256": "6c9575f7bdf51a261ee3de71f78a06aeeacaad7d0dfb176bd72d01ea2392157f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

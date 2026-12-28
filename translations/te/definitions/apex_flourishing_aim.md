@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_flourishing_aim.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_flourishing_aim.md)
 
 <a id="flourishing-constitutional"></a>
 <a id="chapter-five-definitions-flourishing"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">సంకలనంలో స్థానం (అసంచాలకం): ఫైల్ నిర్మాణం మరియు చదివే నియమాలు</span></strong></summary>
 
-> ఈ ఫైల్ [ఆంగ్ల అధ్యాయం ఐదు, సమున్నతి రాజ్యాంగ లక్ష్యం](../../../definitions/apex_flourishing_aim.md)కు **పాఠక-భాష పైలట్**. ఇది సంజ్ఞ రాజ్యాంగంలో **బంధనీయ భాగం కాదు**. ఇది **రెండో రాజ్యాంగం కాదు**. ఇది **పంపిణీ సంచిక కాదు**. ఇది `SC-Corpus-2026.08.09`కు **పిన్**. ఈ అనువాదం, ఆంగ్ల మూలం వేరుగా కనిపిస్తే, సంఖ్యాత్మక [`core_05_apex_flourishing_aim.md`](../../../definitions/apex_flourishing_aim.md) గెలుస్తుంది. చదివే క్రమం, సంచిక మెటాడేటా [README.md](../../../README.md)లో ఉంటాయి. పద్ధతి, పదకోశం: [translations/te/README.md](../README.md).
+> ఈ ఫైల్ [ఆంగ్ల అధ్యాయం ఐదు, సమున్నతి రాజ్యాంగ లక్ష్యం](../../../z_subcore_definitions/apex_flourishing_aim.md)కు **పాఠక-భాష పైలట్**. ఇది సంజ్ఞ రాజ్యాంగంలో **బంధనీయ భాగం కాదు**. ఇది **రెండో రాజ్యాంగం కాదు**. ఇది **పంపిణీ సంచిక కాదు**. ఇది `SC-Corpus-2026.08.09`కు **పిన్**. ఈ అనువాదం, ఆంగ్ల మూలం వేరుగా కనిపిస్తే, సంఖ్యాత్మక [`core_05_apex_flourishing_aim.md`](../../../z_subcore_definitions/apex_flourishing_aim.md) గెలుస్తుంది. చదివే క్రమం, సంచిక మెటాడేటా [README.md](../../../README.md)లో ఉంటాయి. పద్ధతి, పదకోశం: [translations/te/README.md](../README.md).
 >
 > **మునుపటి (ఈ భాషలో):** [core_05_apex_continuity_aim.md](apex_continuity_aim.md)
 >
@@ -24,7 +24,7 @@
 
 - మూలం: [అధ్యాయం ఐదు దిక్సూచి](../core_05__definitions_home.md#అధయయ-ఐద-దకసచ-మరయ-నరవచన-మయప); [రెండు రాజ్యాంగ లక్ష్యాలు](../core_00_preamble.md#two-constitutional-aims); సూత్ర-పొర వివరణ [ప్రస్తావన §1](../core_00_preamble.md#flourishing)లో.
 - గమ్యం: సూత్రాలు: [§2 పునాది లక్ష్యం: శ్రేయస్సు](../core_01_a_values_principles.md); [§3 రాజీలేని సూత్ర పరిమితులు: భద్రత మరియు సత్యం](../core_01_a_values_principles.md); [§4 విశ్వాసం](../core_01_a_values_principles.md); [§11.1.5 రాజ్యాంగ ఫలిత వాదనల క్రమశిక్షణ](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [రాజ్యాంగ లక్ష్య విభజన](apex_flourishing_aim.md#flourishing-aim-decomposition); [అధ్యాయం ఐదు దిక్సూచి](../core_05__definitions_home.md#అధయయ-ఐద-దకసచ-మరయ-నరవచన-మయప) ప్రకారం **సమున్నతి** ప్రాథమిక లక్ష్యం అయిన చతుష్టయం బ్యాండ్ ఫైళ్ళు.
-- దీనితో చదవండి: [శ్రేయస్సు](../../../core_05.040_band_continuity.md#wellbeing), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), [నమ్మదగినతనం](../../../core_05.040_band_continuity.md#trustworthiness), [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency), [ప్రతినిధి విచలనం](../../../definitions/materiality_and_scrutiny.md#proxy-divergence), [వ్యవస్థ స్వాధీనం](../../../core_05.040_band_continuity.md#system-capture), [కొనసాగింపు (రాజ్యాంగ లక్ష్యం)](apex_continuity_aim.md#continuity-aim-constitutional) (జత లక్ష్యం — ఒకదాని ఖర్చుతో మరొకటి అనుసరించకూడదు), [రాజ్యాంగ చతుష్టయం](../core_00_preamble.md#constitutional-tetrad) [భౌతిక పందెం](../core_00_preamble.md#material-stake)కు స్కేల్ (ఈ లక్ష్యం ధర్మబద్ధత చట్రం — ఐదవ ఘటకం కాదు), మరియు సమున్నతి కొలత కుటుంబం.
+- దీనితో చదవండి: [శ్రేయస్సు](../../../core_05.040_band_continuity.md#wellbeing), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), [నమ్మదగినతనం](../../../core_05.040_band_continuity.md#trustworthiness), [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [ప్రతినిధి విచలనం](../../../z_subcore_definitions/materiality_and_scrutiny.md#proxy-divergence), [వ్యవస్థ స్వాధీనం](../../../core_05.040_band_continuity.md#system-capture), [కొనసాగింపు (రాజ్యాంగ లక్ష్యం)](apex_continuity_aim.md#continuity-aim-constitutional) (జత లక్ష్యం — ఒకదాని ఖర్చుతో మరొకటి అనుసరించకూడదు), [రాజ్యాంగ చతుష్టయం](../core_00_preamble.md#constitutional-tetrad) [భౌతిక పందెం](../core_00_preamble.md#material-stake)కు స్కేల్ (ఈ లక్ష్యం ధర్మబద్ధత చట్రం — ఐదవ ఘటకం కాదు), మరియు సమున్నతి కొలత కుటుంబం.
 
 </details>
 
@@ -37,10 +37,10 @@
 - O: సంజ్ఞ శ్రేయస్సును కాపాడండి, మెరుగుపరచండి — ఈ ప్రవేశం పేరుపెట్టే రాజ్యాంగ లక్ష్యం.
   - **పరిధిలో:** [రాజ్యాంగ లక్ష్య విభజన](apex_flourishing_aim.md#flourishing-aim-decomposition)లో జాబితా చేసిన సమున్నతి నిర్మాణ బ్లాకులు, కొలత కుటుంబాలతో ఈ లక్ష్యం పట్ల వ్యవస్థలను అంచనా వేయడం.
   - **దీనిపై ఆధారపడుతుంది:** [ప్రస్తావన §1](../core_00_preamble.md#flourishing)లో పేరుపెట్టిన నిర్మాణ బ్లాకులు. ప్రతి పదం వివరణాత్మక పరిధి, ఎలా-కొలవాలి నియమాలు దాని స్వంత నిర్వచనంలో ఉంటాయి; [రాజ్యాంగ లక్ష్య విభజన](apex_flourishing_aim.md#flourishing-aim-decomposition) నుండి మొదలుపెట్టండి:
-    - [సత్యం (రాజ్యాంగ పరిమితి)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint);
+    - [సత్యం (రాజ్యాంగ పరిమితి)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint);
     - [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint);
     - [నమ్మదగినతనం](../../../core_05.040_band_continuity.md#trustworthiness); మరియు
-    - [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - పరిధి బయట: ఆకు-నిర్వచన వివరాలు, కొలత స్థాయిలు, మరియు బ్యాండ్ ఫైళ్ళు, CJS సొంతం చేసుకునే అమలు యంత్రాంగం.
 <a id="flourishing-constitutional-m"></a>
 - M: సంజ్ఞ శ్రేయస్సు నిజంగా కాపాడబడి మెరుగుపడిందా అని ఎలా తెలుసుకోవాలి. ఈ పంక్తి కొలతల వైపు మాత్రమే చూపిస్తుంది; ఎలా-కొలవాలి నియమాలు ప్రతి లింక్ చేసిన నిర్వచనంపై ఉంటాయి.
@@ -71,10 +71,10 @@
 
 **ఘటకాలు** ([ప్రస్తావన §1](../core_00_preamble.md#flourishing)లో పేరుపెట్టినవి) — నిర్వచన ఇల్లు మరియు ఉమ్మడి-పిలుపు క్లస్టర్:
 
-- **సత్యం** — [సత్యం (రాజ్యాంగ పరిమితి)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *సత్యం మరియు జ్ఞాన సమగ్రత*](../../../definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
+- **సత్యం** — [సత్యం (రాజ్యాంగ పరిమితి)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint); [Def.O2 *సత్యం మరియు జ్ఞాన సమగ్రత*](../../../z_subcore_definitions/truth_and_publication.md#defo2-truth-and-epistemic-integrity)
 - **భద్రత** — [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constitutional-constraint); [*స్థితిస్థాపకత, భద్రత, తిరుగుదల, స్వయం-మరమ్మత్తు, క్యాస్కేడింగ్ వైఫల్యం, ఉనికి ప్రమాదం, పర్యావరణ పూర్వషరతులు, మరియు శ్రేయస్సు*](../../../core_05.040_band_continuity.md#resilience-safety-reversibility-self-healing-cascading-failure-existential-risk-environmental-preconditions-and-wellbeing)
 - **నమ్మదగినతనం** — [నమ్మదగినతనం](../../../core_05.040_band_continuity.md#trustworthiness); [Def.C4 *విశ్వాసం మరియు నమ్మదగినతనం*](../../../core_05.040_band_continuity.md#defc4-trust-and-trustworthiness)
-- **అర్థవంతమైన కర్తృత్వం** — [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *స్వయం-నిర్ణయం, అర్థవంతమైన కర్తృత్వం, వ్యక్తీకరణ, విద్యా కర్తృత్వం, మరియు సంకల్ప సమగ్రత*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
+- **అర్థవంతమైన కర్తృత్వం** — [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency); [Def.P3 *స్వయం-నిర్ణయం, అర్థవంతమైన కర్తృత్వం, వ్యక్తీకరణ, విద్యా కర్తృత్వం, మరియు సంకల్ప సమగ్రత*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity)
 
 **ఇతర సమున్నతి-ప్రాథమిక క్లస్టర్లు** (వాటి ప్రవేశ పరిధి వర్తించినప్పుడు వాడండి; పైన ఘటక ఇళ్ళుగా జాబితా కాలేదు):
 
@@ -82,10 +82,10 @@
 - [Def.P2 *బంధనీయ ప్రభావిత-పక్ష ఎంపిక*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - [Def.A1 *సామూహిక హాని సరిహద్దు, హాని, మరియు వేధింపు మరియు బెదిరింపు*](../../../core_05.035_band_accountability.md#defa1-collective-harm-boundary-harm-and-harassment-and-bullying)
 - [Def.A2 *వేదిక కుటుంబాలు మరియు వివాద మార్గనిర్దేశం*](../../../core_05.035_band_accountability.md#defa2-forum-families-and-dispute-routing)
-- [Def.O1 *పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ*](../../../definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
+- [Def.O1 *పారదర్శకత, ఆడిట్-యోగ్యత, మరియు ధృవీకరణ*](../../../z_subcore_definitions/transparency_and_audit.md#defo1-transparency-auditability-and-verification)
 - [Def.A3 *ప్రస్థితి స్థితి, సహకారం, మరియు ఉల్లంఘన*](../../../core_05.035_band_accountability.md#defa3-standing-state-contribution-and-violation)
 - [Def.C3 *గోప్యత (సమాచార)*](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head)
-- [Def.I1 *సంకలనం మరియు అధికార స్టాక్*](../../../definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
+- [Def.I1 *సంకలనం మరియు అధికార స్టాక్*](../../../z_subcore_definitions/corpus_and_authority.md#defi1-corpus-and-authority-stack)
 
 ---
 
@@ -106,7 +106,7 @@
 
 *సాధారణ మాటల్లో: ఈ ప్రశ్నలు సంజ్ఞ ప్రాణులు నిజంగా శ్రేయస్సు, భద్రత, కర్తృత్వంలో నిలబెట్టబడుతున్నారా అని అడుగుతాయి — ప్రతినిధి నిమగ్నత లేదా ప్రవాహం కాదు. ఇది సమున్నతి కొలత కుటుంబానికి అధ్యాయం ఐదు ఇల్లు; ప్రస్తావన §2 సాధారణ-భాష వర్గ ప్రశ్నను ఉంచుతుంది, మరియు కుటుంబ పట్టిక, నిర్వచన మార్గనిర్దేశం ఇక్కడ ఉంటాయి.*
 
-*భౌతికత* ([భౌతికత నిర్ణయం](../../../definitions/materiality_and_scrutiny.md#materiality)) సమగ్రం — వేరు కొలత వర్గం కాదు; [భౌతిక పందెం](../core_00_preamble.md#material-stake) కింద ఈ కుటుంబం ఎంత బలంగా వర్తిస్తుందో స్కేల్ చేస్తుంది.
+*భౌతికత* ([భౌతికత నిర్ణయం](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) సమగ్రం — వేరు కొలత వర్గం కాదు; [భౌతిక పందెం](../core_00_preamble.md#material-stake) కింద ఈ కుటుంబం ఎంత బలంగా వర్తిస్తుందో స్కేల్ చేస్తుంది.
 
 | ఉపకుటుంబం | సాధారణ ప్రశ్న | ప్రధాన రాజ్యాంగ వాడుక |
 |---|---|---|
@@ -122,4 +122,4 @@
 
 **తదుపరి ఫైల్ (ఈ భాషలో):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 
-**బంధనీయ మూలం:** [core_05_apex_flourishing_aim.md](../../../definitions/apex_flourishing_aim.md)
+**బంధనీయ మూలం:** [core_05_apex_flourishing_aim.md](../../../z_subcore_definitions/apex_flourishing_aim.md)

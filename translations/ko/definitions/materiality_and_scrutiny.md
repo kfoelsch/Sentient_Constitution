@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -114,7 +114,7 @@
 - **어떻게 측정하고 평가하는가**
   - **일차 측정:** [감독 측정 가족](apex_oversight_leg.md#oversight-measurement-family) — *감지자는 체계가 내세우는 것을 보고, 확인하고, 의지할 수 있는가?* 여기서는 감독 깊이와 확인 부담이 체계의 실제 이해관계, 영향, 의존, 위험에 맞는지 묻는다 — 스스로 붙인 낮은 등급이 아니다.
 
-**1차 평가:** 구현 규칙에 따라 실제 클래스를 사용하고 [중요성](../../../definitions/materiality_and_scrutiny.md#materiality) 및 [시스템 경계 무결성](../../../core_05.040_band_continuity.md#system-boundary-integrity)을 읽어보세요. 시스템의 전체 효과가 더 강력한 [감독](apex_oversight_leg.md#oversight-constitutional) 또는 거버넌스를 요구할 때 자체 할당 또는 비공식 낮은 클래스만으로는 충분하지 않습니다. [제9장 §3 전체 시스템 인증 평가](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation), [§4 관련 평가](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated) 및 [§5 권한 층 및 도메인 평가](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)에 따른 전체 시스템 검토는 클래스별로 확장됩니다.
+**1차 평가:** 구현 규칙에 따라 실제 클래스를 사용하고 [중요성](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) 및 [시스템 경계 무결성](../../../core_05.040_band_continuity.md#system-boundary-integrity)을 읽어보세요. 시스템의 전체 효과가 더 강력한 [감독](apex_oversight_leg.md#oversight-constitutional) 또는 거버넌스를 요구할 때 자체 할당 또는 비공식 낮은 클래스만으로는 충분하지 않습니다. [제9장 §3 전체 시스템 인증 평가](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation), [§4 관련 평가](../../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated) 및 [§5 권한 층 및 도메인 평가](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)에 따른 전체 시스템 검토는 클래스별로 확장됩니다.
     - **Class A**, **Class B**, **Class C** — 온전한 깊이, 의무;
     - **Class L** — 의무이되, 영향에 맞춰 크기 조절; 그리고
     - **Class P** — 체계가 유효하게 **Class P**인 동안 권장.
@@ -232,7 +232,7 @@
   - **소관:** **제II-E조** (*데이터 처리와 네트워크 의존*), **제IX조** (*초상, 경험 데이터 및 공표권*), **제XVI조** (*감사, 투명성 및 독립 검증*), [제10장 §3.7 기록 보관과 열람 권한](../core_11_standing_assessment.md#5-record-custody-and-opening-authority).
 <a id="domain-specific-materiality-information"></a>
 - **정보와 진실:** *다른 사람들은 안전, 돈, 건강, 권리 또는 지위에 관한 결정을 내릴 때 이 운영 주체의 말을 사실로 믿고 의존하는가?*
-  - **중요한 경우:** 운영 주체가 말하거나 공표하거나 평가하거나 인증한 내용을, 정보원을 아는 사람들의 범위를 넘어선 다른 사람들이 그러한 결정을 위해 사실로 의존할 것이 예견되는 경우; 또는 다른 사람들이 정보를 찾거나 판단하는 데 사용하는 [정보권](../../../definitions/privacy_and_information.md#info-sphere) 기반 시설(플랫폼, 색인 또는 평점 체계 등)을 운영하는 경우.
+  - **중요한 경우:** 운영 주체가 말하거나 공표하거나 평가하거나 인증한 내용을, 정보원을 아는 사람들의 범위를 넘어선 다른 사람들이 그러한 결정을 위해 사실로 의존할 것이 예견되는 경우; 또는 다른 사람들이 정보를 찾거나 판단하는 데 사용하는 [정보권](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) 기반 시설(플랫폼, 색인 또는 평점 체계 등)을 운영하는 경우.
   - **중요하지 않은 경우:** 의견, 예술, 개인 경험담 및 그러한 것으로 제시된 서신, 그리고 정보원을 아는 사람들 사이의 정확한 공유.
   - **소관:** [진실(헌법상 제약)](truth_and_publication.md#진실헌법-제약), **제IX-C조** (*진실한 공표와 고영향 공표의 제한*), **제XIII-C조** (*거짓 신뢰와 오도하는 의존의 금지*), **제XV조** (*정보권의 온전성*).
 <a id="domain-specific-materiality-dependence"></a>
@@ -319,7 +319,7 @@
 <summary><strong><span style="color: #2563eb;">추적</span></strong></summary>
 
 - 다운스트림: 원칙: [제9장 §3 전체 시스템 인증 평가](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)(9.000 §3) ~ [§5 권한 층 및 도메인 평가](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations); [2.1. 협상 불가능한 제약: 안전과 진실](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**안전** / **진실** 저하 경로).
-- 함께 읽기: [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [체계 실질성](../../../core_03.000_definitions_home.md#accountability-band), [위험](../../../core_05.040_band_continuity.md#risk), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [인식 완전성](truth_and_publication.md#인식-완전성), 그리고 [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- 함께 읽기: [실질성 인정](materiality_and_scrutiny.md#실질성-인정), [체계 실질성](../../../core_03.000_definitions_home.md#accountability-band), [위험](../../../core_05.040_band_continuity.md#risk), [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [인식 완전성](truth_and_publication.md#인식-완전성), 그리고 [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -331,7 +331,7 @@
   - **범위 안:** 보호되는 헌법 조건이 얼마나 잘 버티는지의 사소하지 않은 하락, 다음을 덮는다:
     - [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [인식 완전성](truth_and_publication.md#인식-완전성); 또는
-    - [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **범위 밖:** 운영 지표나 체계 처리량의 사소한 하락, 계획된 정비, 또는 안전, 인식 완전성, 의미 있는 행위주체성을 의미 있게 줄이지 않는 일시 깜빡임.
 <a id="material-degradation-a"></a>
 - **어떻게 측정하고 평가하는가**
@@ -344,7 +344,7 @@
 <a id="material-degradation-c"></a>
 - **무엇이 버티어야 하는가**
   - **일차 실패:** [실질성 인정](materiality_and_scrutiny.md#실질성-인정) 아래 실질로 다루지 않은 실질 저하.
-  - **이차 실패:** [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [인식 완전성](truth_and_publication.md#인식-완전성), 또는 [의미 있는 행위주체성](../../../definitions/agency_consent_expression.md#meaningful-agency)이 실질로 저하되는 동안 대리지표 표시를 안정해 보이게 유지함.
+  - **이차 실패:** [안전(제약)](../../../core_05.040_band_continuity.md#safety-constraint), [인식 완전성](truth_and_publication.md#인식-완전성), 또는 [의미 있는 행위주체성](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)이 실질로 저하되는 동안 대리지표 표시를 안정해 보이게 유지함.
 
 ---
 

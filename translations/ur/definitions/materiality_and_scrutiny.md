@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -234,7 +234,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **مادی نہیں:** گروہ کے اپنے سامان پر خرچ ہونے والی اراکین کی مشترکہ رقم؛ اراکین کے علم میں گروہ کے اپنے اعلانات کے لیے رکھی رابطہ فہرست۔
   - **ذمہ دار دفعات:** **Article II-E** (*ڈیٹا ہینڈلنگ اور نیٹ ورک انحصار*)، **Article IX** (*مشابہت، تجرباتی ڈیٹا اور اشاعت کے حقوق*)، **Article XVI** (*آڈٹ، شفافیت اور آزادانہ تصدیق*)، اور [باب دس §3.7 ریکارڈ کی تحویل اور کھولنے کا اختیار](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 - <a id="domain-specific-materiality-information"></a>**معلومات اور سچائی۔** *کیا دوسرے حفاظت، رقم، صحت، حقوق یا حیثیت کے فیصلوں میں گروہ کی بات کو سچ مان کر اس پر انحصار کریں گے؟*
-  - **مادی جب:** گروہ ایسی بات کہے، شائع کرے، درجہ دے یا تصدیق کرے جسے دوسرے ان فیصلوں کے لیے سچ مان کر انحصار کرنے کا امکان ہو، اور بات ماخذ جاننے والوں سے آگے پہنچے؛ یا وہ [اطلاعاتی دائرے](../../../definitions/privacy_and_information.md#info-sphere) کا بنیادی ڈھانچہ چلائے، جیسے پلیٹ فارم، اشاریہ یا درجہ بندی، جسے دوسرے معلومات ڈھونڈنے یا پرکھنے کے لیے استعمال کرتے ہیں۔
+  - **مادی جب:** گروہ ایسی بات کہے، شائع کرے، درجہ دے یا تصدیق کرے جسے دوسرے ان فیصلوں کے لیے سچ مان کر انحصار کرنے کا امکان ہو، اور بات ماخذ جاننے والوں سے آگے پہنچے؛ یا وہ [اطلاعاتی دائرے](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) کا بنیادی ڈھانچہ چلائے، جیسے پلیٹ فارم، اشاریہ یا درجہ بندی، جسے دوسرے معلومات ڈھونڈنے یا پرکھنے کے لیے استعمال کرتے ہیں۔
   - **مادی نہیں:** رائے، فن، ذاتی بیان اور اسی طور پر پیش کردہ خط و کتابت؛ ماخذ سے واقف لوگوں کے درمیان درست معلومات کا تبادلہ۔
   - **ذمہ دار دفعات:** [سچائی (آئینی پابندی)](truth_and_publication.md#سچائی-آئینی-پابندی)، **Article IX-C** (*سچی اشاعت اور زیادہ اثر والی اشاعت کی حدود*)، **Article XIII-C** (*جھوٹے اعتماد اور گمراہ کن انحصار کی ممانعت*)، اور **Article XV** (*اطلاعاتی دائرے کی دیانت*).
 <a id="domain-specific-materiality-dependence"></a>**انحصار اور نکلنے کا راستہ۔** *اگر دوسرے گروہ کو چھوڑیں، اس کا متبادل اختیار کریں، یا گروہ ناکام ہو جائے تو کیا وہ واقعی کچھ کھوئیں گے؟*
@@ -316,7 +316,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - زیریں: اصول: [§3](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation); [باب یکم §3 غیر مذاکرہ پذیر اصول پابندیاں: حفاظت اور سچائی](../core_01_a_values_principles.md) (**Safety** / **Truth** degradation paths).
-- ساتھ پڑھیں: [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین), [نظامی مادیت](../../../core_03.000_definitions_home.md#accountability-band), [خطرہ](../../../core_05.040_band_continuity.md#risk), [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint), [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت), and [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- ساتھ پڑھیں: [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین), [نظامی مادیت](../../../core_03.000_definitions_home.md#accountability-band), [خطرہ](../../../core_05.040_band_continuity.md#risk), [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint), [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت), and [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -328,7 +328,7 @@ Implication can exist without misalignment. Misalignment always implies material
   - **دائرے میں:** A non-trivial drop in how well a protected constitutional condition holds, covering:
     - [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت); or
-    - [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **دائرے سے باہر:** Trivial dips in operational metrics or system throughput, planned maintenance, or temporary blips that do not meaningfully reduce safety, epistemic integrity, or meaningful agency.
 <a id="material-degradation-a"></a>
 - **کیسے ناپیں اور جانچیں**
@@ -341,7 +341,7 @@ Implication can exist without misalignment. Misalignment always implies material
 <a id="material-degradation-c"></a>
 - **کیا قائم رہنا چاہیے**
   - **بنیادی ناکامی:** material degradation not treated as material under [مادیت کا تعین](materiality_and_scrutiny.md#مادیت-کا-تعین).
-  - **ثانوی ناکامی:** keeping proxy indicators looking stable while [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint), [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت), or [بامعنی فاعلیت](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **ثانوی ناکامی:** keeping proxy indicators looking stable while [حفاظت (پابندی)](../../../core_05.040_band_continuity.md#safety-constraint), [حقائق کی دیانت](truth_and_publication.md#حقائق-کی-دیانت), or [بامعنی فاعلیت](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

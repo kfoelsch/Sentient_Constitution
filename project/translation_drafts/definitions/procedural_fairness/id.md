@@ -12,15 +12,15 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - Dasar hulu: [Bab Dua §3.1 Keadilan](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [Bab Dua §3.1.3 Perlakuan Adil](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - Hubungan hilir: [12. Proses Penyelesaian Konflik Konstitusional](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) dan [Bab Dua §12.1.5 Uji Keputusan Konflik Hak](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) — Proses, alasan, dan peninjauan menjaga integritas penyelesaian konflik hak.
-- Komponen kelompok: [kelompok terkait Keadilan Substantif dan Prosedural](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- Komponen kelompok: [kelompok terkait Keadilan Substantif dan Prosedural](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - Baca bersama:
-  - [Proses Hukum yang Layak](../../../../definitions/accountability_and_redress.md#defa-s18-due-process),
-  - [Dapat Digugat](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Akuntabilitas](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Dapat Diaudit](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Ajudikasi dan Penyelesaian Sengketa](../../../../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [Pemulihan dan Perbaikan](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), dan
-  - [Keadilan Substantif](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - [Proses Hukum yang Layak](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process),
+  - [Dapat Digugat](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Akuntabilitas](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Dapat Diaudit](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Ajudikasi dan Penyelesaian Sengketa](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [Pemulihan dan Perbaikan](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), dan
+  - [Keadilan Substantif](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 </details>
 
@@ -35,21 +35,21 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
     - **Aturan:** Terapkan proses yang diwajibkan pada keputusan material yang memengaruhi hak dalam konteksnya.
     - **Bukan pembelaan:** Proses yang terdokumentasi secara formal tidak membuktikan keadilan bila perlindungan wajib gagal.
   - **Di luar cakupan:**
-    - [Keadilan Substantif](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness) sebagai perbandingan hasil saja; atau
+    - [Keadilan Substantif](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness) sebagai perbandingan hasil saja; atau
     - komunikasi sopan biasa di luar keputusan material yang memengaruhi hak.
 
 <a id="procedural-fairness-constitutional-a"></a>
 
 - **Ukuran utama**
-  - **keluarga pengukuran Partisipasi:** [keluarga pengukuran Partisipasi](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Dapatkah makhluk berperasaan yang terdampak berpartisipasi adil melalui suara, akses, deliberasi jujur, pembelajaran, dan privasi? Periksa apakah mereka dapat memahami, menggugat, dan memperoleh peninjauan.
+  - **keluarga pengukuran Partisipasi:** [keluarga pengukuran Partisipasi](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — Dapatkah makhluk berperasaan yang terdampak berpartisipasi adil melalui suara, akses, deliberasi jujur, pembelajaran, dan privasi? Periksa apakah mereka dapat memahami, menggugat, dan memperoleh peninjauan.
 
     **Penilaian utama:** Nilai apakah kemampuan itu nyata untuk keputusan tersebut.
 
   - **Ukuran sekunder:** Faktor ini dapat menggagalkan proses adil meskipun ada langkah formal.
-    - [Keadilan Substantif](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)
-    - [Dapat Digugat](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [Proses Hukum yang Layak](../../../../definitions/accountability_and_redress.md#defa-s18-due-process)
-    - [Dapat Diaudit](../../../../definitions/transparency_and_audit.md#defo11-auditability)
+    - [Keadilan Substantif](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+    - [Dapat Digugat](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
+    - [Proses Hukum yang Layak](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process)
+    - [Dapat Diaudit](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)
 
     **Penilaian sekunder:** Sesuaikan proses dengan dampak material, urgensi, ketergantungan, risiko, dan keterbalikan. Batas darurat atau kelayakan hanya mengubah waktu atau bentuk sejauh dibenarkan. Pertahankan peninjauan lanjutan, alasan, dan pemulihan bila diperlukan.
 

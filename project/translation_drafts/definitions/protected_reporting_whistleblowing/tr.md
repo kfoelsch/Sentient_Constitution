@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Alt kaynaklar: [2.1 Pazarlık edilemez sınırlar: güvenlik ve hakikat](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 Tüm sistem sertifikasyon değerlendirmesi](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 Hak tabanı ve alan değerlendirmeleri](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — bildirim güvenlik, hakikat, hesap verebilirlik veya maddi risk kanıtı sağladığında.
-- Grup bileşeni: [Korunan Bildirim ve Misilleme Karşıtlığı](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Grup bileşeni: [Korunan Bildirim ve Misilleme Karşıtlığı](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Birlikte okuyun:
-  - [Hesap Verebilirlik](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [İtiraz Edilebilirlik](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Denetlenebilirlik](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Kanıtın korunması](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Şeffaflık](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [Giderim ve düzeltme](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Korunan Bildirime Misilleme ve Erişime Müdahale](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [Hesap Verebilirlik](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Denetlenebilirlik](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Kanıtın korunması](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Şeffaflık](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [Giderim ve düzeltme](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Korunan Bildirime Misilleme ve Erişime Müdahale](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **Kapsam dışı:** Anayasal bildirim koruması talep etmeyen olağan işyeri geri bildirimi, öneri kutusu veya kişisel şikâyet.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **Ölçme ve değerlendirme**
-  - **Birincil ölçü:** [Hesap verebilirlik ölçüm ailesi](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — Duyarlı varlıkların ciddi kaygıları güvenle bildirebilmesini ve bildirimlerin alınıp korunup incelenmesini denetler.
+  - **Birincil ölçü:** [Hesap verebilirlik ölçüm ailesi](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Duyarlı varlıkların ciddi kaygıları güvenle bildirebilmesini ve bildirimlerin alınıp korunup incelenmesini denetler.
 
-    **Birincil değerlendirme:** Yalnızca adına değil bildirimin işlevine bakın. İç iletim, yetkili gözetim veya forum yollarıyla dış bildirim, kanıt koruma ve denetim ya da incelemeye iyi niyetli katılım dahildir. [Kanıtın korunması](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **İkincil ölçü:** [Hesap Verebilirlik](../../../../definitions/apex_accountability_leg.md#accountability), [İtiraz Edilebilirlik](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Kanıtın korunması](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [Denetlenebilirlik](../../../../definitions/transparency_and_audit.md#defo11-auditability) — Resmî kanallar bulunsa da bildirimi boşa çıkarabilen eşlikçi ölçüler.
+    **Birincil değerlendirme:** Yalnızca adına değil bildirimin işlevine bakın. İç iletim, yetkili gözetim veya forum yollarıyla dış bildirim, kanıt koruma ve denetim ya da incelemeye iyi niyetli katılım dahildir. [Kanıtın korunması](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **İkincil ölçü:** [Hesap Verebilirlik](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [İtiraz Edilebilirlik](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Kanıtın korunması](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [Denetlenebilirlik](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — Resmî kanallar bulunsa da bildirimi boşa çıkarabilen eşlikçi ölçüler.
 
     **İkincil değerlendirme:** Bildiren kişinin hukuki konuyu kusursuz ifade etmesi gerekmez. Makul dayanak ve koşullara uygun kanal varsa koruma uygulanır.
 <a id="protected-reporting-whistleblowing-c"></a>

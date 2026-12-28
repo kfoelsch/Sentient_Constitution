@@ -116,9 +116,9 @@
 
 - پیشین‌ها: [فصل یک §16 — سرپرستی در عمق](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth)؛ [فصل‌های دو تا چهار](core_02_definition_structure.md)؛ [فصل پنج](core_05__definitions_home.md#chapter-five-foundational-definitions).
 - پسین‌ها: [§2](#2-question-1--what-happened) (*پرسش 1*)؛ [§4](#4-standing-record-operational-requirements) (*الزامات راستی‌آزمایی و سابقه*)؛ [§5](#5-record-custody-and-opening-authority) (*نگهداری سابقه و اختیار گشودن آن*)؛ [§6](#6-handling-a-standing-record) (*رسیدگی به سابقهٔ وضعیت*)؛ [فصل دوازدهم §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*اندازه‌گیری پرسش 2*)؛ [فصل دوازدهم §2](core_12_standing_measurement.md#2-magnitude-and-severity-input-dimensions) (*ابعاد ورودی اندازه‌گیری*)؛ [فصل دوازدهم §3](core_12_standing_measurement.md#3-route-descriptor-catalogs-and-measurement-roles) (*فهرست توصیف‌گرهای مسیر*)؛ [فصل دوازدهم §4](core_12_standing_measurement.md#4-slot-grammar-and-shared-scaling) (*دستور جایگاه و مقیاس‌بندی مشترک*)؛ [فصل دوازدهم §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*ورودی‌های قانون اساسی برای تخصیص محور*)؛ [فصل دوازدهم §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*مقیاس تناسبی یکپارچهٔ LEQU برای هر دو محور*)؛ [فصل سیزدهم](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*پرسش 3*).
-- [اهمیت مادی](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [اهمیت مادی](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [آسیب](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [تناسب](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [تناسب](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -448,7 +448,7 @@ flowchart TB
   - [§۵](#5-record-custody-and-opening-authority) (*نگهداری سوابق و اختیار گشودن*);
   - [§۶](#6-handling-a-standing-record) (*رسیدگی به سابقهٔ جایگاه*);
   - [فصل دوازدهم §۱](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*پرسش ۲*).
-- همراه با این بخش خوانده شود: [CF-15.415 §8 اختیار اطلاعات محدودشده](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*نخستین مرجع برای اختلاف دربارهٔ محدودیت افشایی که ذیل [§۴.۱](#41-minimum-record-contents) بیان شده است*).
+- همراه با این بخش خوانده شود: [CF-15.415 §8 اختیار اطلاعات محدودشده](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*نخستین مرجع برای اختلاف دربارهٔ محدودیت افشایی که ذیل [§۴.۱](#41-minimum-record-contents) بیان شده است*).
 
 </details>
 
@@ -940,8 +940,8 @@ flowchart TB
 - پایه(های) چهارگانه: **پاسخگویی** (عامل نام‌برده برای هر مدخل پاسخگوست)؛ **نظارت** (هیچ طرفی ادعای خودش را راستی‌آزمایی نمی‌کند). هدف(های) اصلی: **شکوفایی** و **پیوستگی**.
 - همراه با این موارد خوانده شود:
   - [فصل چهارم §۵](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) (4.000 §5) (*معیار شواهدی که کرسی راستی‌آزمایی دربارهٔ اظهارات ثبت‌کننده و طرف اعمال می‌کند*);
-  - [حسن نیت](../../definitions/truth_and_publication.md#good-faith) (*فرض صراحت، نه دقت*);
-  - [قابلیت اعتراض](../../definitions/accountability_and_redress.md#contestability) و
+  - [حسن نیت](../../z_subcore_definitions/truth_and_publication.md#good-faith) (*فرض صراحت، نه دقت*);
+  - [قابلیت اعتراض](../../z_subcore_definitions/accountability_and_redress.md#contestability) و
   - [مادهٔ XIII-A](core_06_rights_part_c.md#article-xiii-a-reliability-and-trustworthiness-baseline) (*اعتراضی که در سابقهٔ جایگاه مطرح می‌شود، پیش از هر ثبت، ثبت و ارجاع می‌شود*);
   - [فصل پانزدهم §۲.۳](core_11_forum.md#23-forum-case-records-standing-records-and-contests) (15.000 §2.3) (*اعتراض به سوابق جایگاه پس از رسیدن آن‌ها به مجمع*);
   - [فصل پانزدهم §۶](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) (15.000 §6) (*مهلت‌های رده‌ای که نگهداری نمی‌تواند تمدید کند*) و
@@ -964,7 +964,7 @@ flowchart TB
 - **تأیید، رد و موافقت:** تأیید ثبت‌کنندهٔ پیشین به‌تنهایی مشارکت را راستی‌آزمایی نمی‌کند؛ رد او به‌تنهایی آن را بی‌اعتبار نمی‌کند؛ موافقت او با موضوع یا معترض نیز به‌تنهایی چیزی را فیصله نمی‌دهد.
 - **در دسترس بودن:** در دسترس بودن یا نبودن ثبت‌کنندهٔ پیشین نه سابقهٔ جایگاه را منجمد می‌کند و نه به تکمیل آن می‌انجامد: هرگاه نتوان به ثبت‌کنندهٔ پیشین دسترسی یافت، سابقهٔ جایگاه این موضوع را می‌گوید و بر پایهٔ مواد راستی‌آزمایی‌شدهٔ باقی‌مانده پیش می‌رود.
 - **چه کسی وزن را تعیین می‌کند:** اینکه به اظهارات ثبت‌کننده چه وزنی داده شود، پرسشی مربوط به فصل‌های دوم تا چهارم برای کرسی راستی‌آزمایی است، نه پرسشی دربارهٔ نگهداری.
-- **حسن نیت و دقت:** مرجع راستی‌آزماینده اظهارات ثبت‌کننده را در نبود نشانه‌ای خلاف آن با فرض [حسن نیت](../../definitions/truth_and_publication.md#good-faith) می‌خواند؛ اما حسن نیت به صراحت مربوط است، نه دقت. دقت با تأیید متقابل طبق [فصل چهارم §۵ معیار شواهد انطباق](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) احراز می‌شود.
+- **حسن نیت و دقت:** مرجع راستی‌آزماینده اظهارات ثبت‌کننده را در نبود نشانه‌ای خلاف آن با فرض [حسن نیت](../../z_subcore_definitions/truth_and_publication.md#good-faith) می‌خواند؛ اما حسن نیت به صراحت مربوط است، نه دقت. دقت با تأیید متقابل طبق [فصل چهارم §۵ معیار شواهد انطباق](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) احراز می‌شود.
 - **اظهاراتِ تأییدشده:** اظهاری که با گزارش‌های هم‌زمان، نسخه‌های پیشین، ممیزی‌ها یا اعتبارسنجی مستقل سازگار باشد، به اندازهٔ همان مواد وزن دارد.
 - **اظهاراتِ تنها:** اظهاری که تنها بماند، گواهی است و به‌تنهایی بار اثبات را برنمی‌دارد. برای این منظور، اظهارات مدعی، موضوع، معترض یا دفتری در خط کنترل آنان، خودگواهی محسوب می‌شود.
 - **اظهاراتی که ترک‌فعل را توضیح می‌دهند:** هرگاه اظهارات توضیح دهد *چرا* سابقهٔ جایگاه به همان شکل باقی مانده است — مثلاً ثبت‌کنندهٔ پیشین بگوید موردی به‌دلیل راستی‌آزمایی‌نشدن حذف شده — این اظهارات شاهدی بر وضعیت سابقهٔ جایگاه در آن زمان و بر آن چیزی است که آن زمان راستی‌آزمایی نشده بود؛ اما تعیین نمی‌کند که آیا واقعیت حذف‌شده از آن زمان تاکنون راستی‌آزمایی شده است یا نه. کرسی راستی‌آزمایی بر پایهٔ مواد کنونی به این پرسش پاسخ می‌دهد.
@@ -991,8 +991,8 @@ flowchart TB
 
 از لحظهٔ دریافت اعتراض، با آن بر اساس شرایط زیر رسیدگی می‌شود:
 
-- **وضعیت، نه تعلیق:** [*مورد اعتراض*](../../definitions/accountability_and_redress.md#under-challenge) یک وضعیت است، نه تعلیق: سابقهٔ جایگاه همچنان قابل بازرسی می‌ماند، نسخه‌های پیشین آن محفوظ می‌مانند و اتکا به نسخهٔ مورد اعتراض برای اثر فصل سیزدهم فقط هرگاه کرسی رسیدگی به اعتراض یا مجمع چنین دستوری دهد متوقف می‌شود.
-- **ثبت، تعیین وضعیت، آگاه‌سازی، ارجاع:** [قابلیت اعتراض](../../definitions/accountability_and_redress.md#contestability) با مراجعه به مجمع آغاز نمی‌شود. وقتی طرفی متأثر، دربارهٔ سابقهٔ جایگاه، نسخه‌ای از آن یا اثری که از آن ادعا شده اختلاف کند — نزد متولی، مرجع اختیار گشودن سابقه یا هر دفتر نهاد — متولی به‌محض دریافت:
+- **وضعیت، نه تعلیق:** [*مورد اعتراض*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) یک وضعیت است، نه تعلیق: سابقهٔ جایگاه همچنان قابل بازرسی می‌ماند، نسخه‌های پیشین آن محفوظ می‌مانند و اتکا به نسخهٔ مورد اعتراض برای اثر فصل سیزدهم فقط هرگاه کرسی رسیدگی به اعتراض یا مجمع چنین دستوری دهد متوقف می‌شود.
+- **ثبت، تعیین وضعیت، آگاه‌سازی، ارجاع:** [قابلیت اعتراض](../../z_subcore_definitions/accountability_and_redress.md#contestability) با مراجعه به مجمع آغاز نمی‌شود. وقتی طرفی متأثر، دربارهٔ سابقهٔ جایگاه، نسخه‌ای از آن یا اثری که از آن ادعا شده اختلاف کند — نزد متولی، مرجع اختیار گشودن سابقه یا هر دفتر نهاد — متولی به‌محض دریافت:
   - **ثبت می‌کند:** اعتراض را طبق *مدخلِ منتسب‌شده* در بالا روی سابقهٔ جایگاه ثبت می‌کند؛
   - **وضعیت را تعیین می‌کند:** وضعیت بازبینی را طبق **بخش ۴.۱** به *مورد اعتراض* تغییر می‌دهد؛
   - **آگاه می‌کند:** موضوع و هر مدعی را آگاه می‌کند؛ و

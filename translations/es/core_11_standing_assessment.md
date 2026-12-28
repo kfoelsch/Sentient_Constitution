@@ -127,7 +127,7 @@ La medición del Capítulo Doce **no** autoriza por sí misma el uso de la fuerz
   - [Capítulo Doce §5](core_12_standing_measurement.md#5-constitutional-inputs-to-axis-assignment) (*asignación según fuentes constitucionales*);
   - [Capítulo Doce §6](core_12_standing_measurement.md#6-unified-proportional-lequ-scale--contribution-and-violation-axes) (*escala LEQU proporcional unificada para ambos ejes*);
   - [Capítulo Trece](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration) (*Pregunta 3*).
-- [Materialidad](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [Materialidad](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [Daño](definitions/harm_and_proportionality.md#harm) · [O](definitions/harm_and_proportionality.md#harm) · [M](definitions/harm_and_proportionality.md#harm-a) · [A](definitions/harm_and_proportionality.md#harm-a) · [C](definitions/harm_and_proportionality.md#harm-c)
 - [Proporcionalidad](definitions/harm_and_proportionality.md#proportionality) · [O](definitions/harm_and_proportionality.md#proportionality) · [M](definitions/harm_and_proportionality.md#proportionality-a) · [A](definitions/harm_and_proportionality.md#proportionality-a) · [C](definitions/harm_and_proportionality.md#proportionality-c)
 
@@ -459,7 +459,7 @@ Cada fila de la tabla siguiente nombra una vía común de pérdida, peligro o in
   - [§5](#5-record-custody-and-opening-authority) (*custodia del registro y autoridad para abrirlo*);
   - [§6](#6-handling-a-standing-record) (*gestión de un registro de posición*);
   - [Capítulo Doce §1](core_12_standing_measurement.md#1-question-2--how-good-or-bad-was-it) (*Pregunta 2*).
-- Léase junto con: [CF-15.415 §8 Autoridad sobre información restringida](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*primer paso para una disputa sobre un límite de divulgación indicado conforme a [§4.1](#41-minimum-record-contents)*).
+- Léase junto con: [CF-15.415 §8 Autoridad sobre información restringida](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-8-restricted-information-authority) (*primer paso para una disputa sobre un límite de divulgación indicado conforme a [§4.1](#41-minimum-record-contents)*).
 
 </details>
 
@@ -1002,7 +1002,7 @@ Todo cambio en un registro de posición deja un historial conforme a estos térm
 
 Desde el momento en que se recibe, una impugnación se gestiona conforme a estos términos:
 
-- **Estado, no suspensión:** [*Impugnado*](../../definitions/accountability_and_redress.md#under-challenge) es un estado, no una suspensión: el registro de posición sigue siendo inspeccionable y sus versiones anteriores permanecen vigentes. La posibilidad de basarse en la versión impugnada para producir un efecto conforme al Capítulo Trece solo se suspende cuando así lo ordena el puesto que resuelve impugnaciones o un foro.
+- **Estado, no suspensión:** [*Impugnado*](../../z_subcore_definitions/accountability_and_redress.md#under-challenge) es un estado, no una suspensión: el registro de posición sigue siendo inspeccionable y sus versiones anteriores permanecen vigentes. La posibilidad de basarse en la versión impugnada para producir un efecto conforme al Capítulo Trece solo se suspende cuando así lo ordena el puesto que resuelve impugnaciones o un foro.
 - **Registrar, fijar el estado, notificar, derivar:** La [impugnabilidad](definitions/accountability_and_redress.md#contestability) no comienza al llegar a un foro. Cuando una parte afectada impugna un registro de posición, una versión o un efecto que se alega que deriva de este —ante el custodio, la autoridad para abrir el registro o cualquier oficina de la institución—, el custodio, en el momento de recibirla:
   - **Registra:** la impugnación en el registro conforme a *Anotación atribuida*, arriba;
   - **Fija el estado:** establece el estado de revisión de la **sección 4.1** como *impugnado*;

@@ -216,7 +216,7 @@ Subcore 3-C is the constitutional owner of **burden allocation, compliance evide
 
 **Криптография и обработка типов информации:**
 
-- должны соответствовать Конституции, [Subcore 4-A — Типы данных](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) и [CS-4.305 — Типы и обработка информации](../../../../corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling);
+- должны соответствовать Конституции, [Subcore 4-A — Типы данных](../../../../subcore_04.070_data_types.md#subcore-4-a-data-types) и [CS-4.305 — Типы и обработка информации](../../../../z_corpus_systems/cs_04.305_information_types_and_handling.md#cs-4305-information-types-and-handling);
 - должны по-прежнему позволять полную проверку соответствия по этому Subcore, когда это материально значимо; и
 - не должны заменять [Истину](../../../../subcore_03.085_band_oversight.md#truth-constitutional-constraint) или [Безопасность](../../../../subcore_03.075_band_continuity_2.md#safety-constitutional-constraint), а также обязанности по **§§4**, **5** или **6**.
 

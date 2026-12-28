@@ -12,16 +12,16 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 - पूर्व आधार: [अनुच्छेद XXXIII-A](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity); [अनुच्छेद XXXIII-E](../../../../core_04.060_rights_part_g.md#article-xxxiii-e-adoption-transition-authority-limits-and-reauthorization).
 - प्रामाणिक स्रोत: अंगीकरण संक्रमण द्वार के मानदंड.
 - साथ पढ़ें:
-  - [अंगीकरण संक्रमण द्वार](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [लेखापरीक्षणयोग्यता](../../../../definitions/transparency_and_audit.md#defo11-auditability), [चुनौतीयोग्यता](../../../../definitions/accountability_and_redress.md#defa-s17-contestability).
-  - [वर्गीकरण के अनुरूप शासन](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [प्रतिवर्तनीयता](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility).
+  - [अंगीकरण संक्रमण द्वार](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate), [लेखापरीक्षणयोग्यता](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [चुनौतीयोग्यता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability).
+  - [वर्गीकरण के अनुरूप शासन](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance), [प्रतिवर्तनीयता](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility).
 
 </details>
 
 <details>
 <summary><strong><span style="color: #2563eb;">कार्यान्वयन (गैर-संचालनात्मक)</span></strong></summary>
 
-- [अंगीकरण संक्रमण संविधान और प्रवासन शासन](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
-- [अंगीकरण संक्रमण शासन और संस्थागत विकास](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
+- [अंगीकरण संक्रमण संविधान और प्रवासन शासन](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)
+- [अंगीकरण संक्रमण शासन और संस्थागत विकास](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)
 
 </details>
 <br>
@@ -32,7 +32,7 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 - **यह क्या है**
   - **दायरे में:**
-    - **शामिल:** आगे बढ़ने या विस्तार की मापनीय शर्तें चरण से पहले प्रकाशित हों। {0} खोलने से पहले सत्यापित प्रमाण पूर्ति दिखाएँ। हर मानदंड माप, सीमा, उत्तरदायी और स्वतंत्र सत्यापक बताए। [अंगीकरण संक्रमण द्वार](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
+    - **शामिल:** आगे बढ़ने या विस्तार की मापनीय शर्तें चरण से पहले प्रकाशित हों। {0} खोलने से पहले सत्यापित प्रमाण पूर्ति दिखाएँ। हर मानदंड माप, सीमा, उत्तरदायी और स्वतंत्र सत्यापक बताए। [अंगीकरण संक्रमण द्वार](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate).
     - **नियम:** मानदंडों को महत्त्व के अनुरूप बनाएँ। आवश्यक सेवाओं और जीवन हेतु पहुँच की निरंतरता, निगरानी, लेखापरीक्षण और चुनौती की तैयारी, वापसी और विकल्प की व्यवहार्यता तथा {1} के तहत अधिकार न्यूनतम की प्राप्ति और प्रवर्तन तैयारी के पड़ाव शामिल करें।
   - **दायरे से बाहर:**
     - अमापनीय लक्ष्य या आकांक्षाएँ
@@ -42,11 +42,11 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 <a id="adoption-transition-gate-criteria-a"></a>
 
 - **मापन और मूल्यांकन**
-  - **मुख्य माप:** [निरीक्षण मापन परिवार](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
+  - **मुख्य माप:** [निरीक्षण मापन परिवार](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family).
 
     **मुख्य मूल्यांकन:** कार्य अभिलेख में चरण से पहले प्रकाशन, प्रत्येक का माप, सीमा, उत्तरदायी और स्वतंत्र सत्यापक, प्रमाण का स्वतंत्र सत्यापन तथा प्रभावितों की अंगीकरण से पहले टिप्पणी और बाद में प्रमाण व निर्णय देखने की क्षमता जाँचें।
 
-  - गौण माप: [लेखापरीक्षणयोग्यता](../../../../definitions/transparency_and_audit.md#defo11-auditability), [चुनौतीयोग्यता](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [वर्गीकरण के अनुरूप शासन](../../../../definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
+  - गौण माप: [लेखापरीक्षणयोग्यता](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability), [चुनौतीयोग्यता](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [वर्गीकरण के अनुरूप शासन](../../../../z_subcore_definitions/materiality_and_scrutiny.md#defo-i5-classification-scaled-governance).
 
     **गौण मूल्यांकन:** मुख्य आकलन के साथ जाँचें कि प्रणाली के वर्ग और नई जिम्मेदारियों या बदलाव के महत्त्व के लिए मानदंड पर्याप्त कठोर हैं और हर छूट को स्वतंत्र मंजूरी व समयबद्ध पूरक नियंत्रण मिले हैं।
 
@@ -64,4 +64,4 @@ AI-assisted, unreviewed translation draft. Source: definitions/adoption_and_tran
 
 ---
 
-[पिछली फ़ाइल](../../../../definitions/timing_and_urgency.md) | [अगली फ़ाइल](../../../../definitions/inter_adopter_relations.md)
+[पिछली फ़ाइल](../../../../z_subcore_definitions/timing_and_urgency.md) | [अगली फ़ाइल](../../../../z_subcore_definitions/inter_adopter_relations.md)

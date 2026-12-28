@@ -44,11 +44,11 @@
 
 **第一个问题：**如果以下任何行为没有得到奖励或遭到惩罚，无论公开还是暗中，系统就在此项上失败：
 
-- 善意报告问题（[受保护的报告（吹哨）](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)）
+- 善意报告问题（[受保护的报告（吹哨）](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)）
 - 质疑决定
 - 拒绝参与不当行为（[第一章 §17.5 抵制义务](core_01_c_stewardship_capacity_principles.md#175-duty-to-resist)）
 
-惩罚可能是边缘化、报复（[对受保护报告的报复与准入干扰](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)）或不断消耗其意志。
+惩罚可能是边缘化、报复（[对受保护报告的报复与准入干扰](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)）或不断消耗其意志。
 
 **第二个问题：**如果以下任何行为得到奖励，无论公开还是暗中，系统就在此项上失败：
 
@@ -106,10 +106,10 @@
 |---|---|---|
 | **[繁盛](definitions/apex_flourishing_aim.md#flourishing-measurement-family)** | 感知者是否真正在生命、安全与必要资源通路上得到支撑？ | [福祉](../../core_05.040_band_continuity.md#wellbeing) · [安全、伤害与风险](../../core_05.040_band_continuity.md#safety-constraint) · [生存底线通路](../../core_05.040_band_continuity.md#bodily-maintenance-access-constitutional) |
 | **[延续](definitions/apex_continuity_aim.md#continuity-measurement-family)** | 感知者与系统能否持久 — 在生态上、可靠地、并穿越失败？ | [生态足迹与环境前提](../../core_05.040_band_continuity.md#ecological-footprint) · [韧性、可逆性与系统风险](../../core_05.040_band_continuity.md#reversibility-constitutional) · [依赖与资源流](../../core_05.040_band_continuity.md#dependency) · [跨系统支持](../../core_05.040_band_continuity.md#proportionate-cross-system-support-constitutional) |
-| **[参与](definitions/apex_participation_leg.md#participation-measurement-family)** | 受影响的感知者能否公平参与 — 声音、通路、学习与隐私？ | [公平、通路与能动性](../../definitions/community_and_fairness.md#substantive-fairness-constitutional) · [隐私与数据的尽责管理](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
+| **[参与](definitions/apex_participation_leg.md#participation-measurement-family)** | 受影响的感知者能否公平参与 — 声音、通路、学习与隐私？ | [公平、通路与能动性](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness-constitutional) · [隐私与数据的尽责管理](../../core_05.040_band_continuity.md#privacy-informational-cluster) |
 | **[监督](definitions/apex_oversight_leg.md#oversight-measurement-family)** | 感知者能否看见、核实并信赖系统所声称的？ | [真理与事实诚实](definitions/truth_and_publication.md#truth-constitutional-constraint) · [可信](../../core_05.040_band_continuity.md#trustworthiness) |
 | **[问责](definitions/apex_accountability_leg.md#accountability-measurement-family)** | 奖惩结构、市场力量与应答义务是否让义务保持真实？ | [激励对齐与替代指标诚实](definitions/markets_incentives_innovation.md#incentive-alignment) · [市场结构与可竞争性](../../core_05.035_band_accountability.md#market-structure-constitutional) |
-| **[及时性](definitions/apex_timeliness_leg.md#measuring-timeliness)** | 争议、纠正和修复是否在补救仍有意义时得到解决？ | [及时解决](../../definitions/accountability_and_redress.md#timely-resolution) · [反拖延与解决路径纪律](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
+| **[及时性](definitions/apex_timeliness_leg.md#measuring-timeliness)** | 争议、纠正和修复是否在补救仍有意义时得到解决？ | [及时解决](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution) · [反拖延与解决路径纪律](../../core_05.040_band_continuity.md#capture-of-resolution-pathways) |
 | **[宪法绩效](definitions/apex_constitutional_performance.md#performance-measurement-family)** | 宪法成果是否高效交付且无无谓浪费？ | [宪法效率](../../core_05.040_band_continuity.md#constitutional-efficiency) · [可避免负担](../../core_05.040_band_continuity.md#avoidable-burden) · [生产能力](../../core_05.040_band_continuity.md#productive-capacity-constitutional) |
 
 这些测量类别显示什么要紧 — 但它们本身并不设定每一个数字、资金公式、界面规则、便利清单、技术指标或评估设计。只有当特定章节或已采纳文书明确要求时，它们才具约束力。
@@ -141,7 +141,7 @@
 - **持续记录**（[第十一章](core_11_standing_assessment.md#chapter-eleven-standing-records--question-1-what-happened)）——当行为或伤害在宪制上具有意义时，将经核实的事实写入正式的贡献或违规案卷；谣言和名声不足为据。
 - **纠正与补救**（[第十三章§5.1（*补救与纠正*）](../../core_13.000_standing_integration.md#51-remedy-and-correction)）——纠正根本失误，并为受害者提供相称的承认、修复、恢复或补偿。
 - **论坛审查**（[第十五章](core_11_forum.md#1-purpose-and-role--participation-architecture)）
-  - 已获授权系统内部的普通争议，先走[受影响方的系统参与](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)已公布的质疑路径
+  - 已获授权系统内部的普通争议，先走[受影响方的系统参与](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)已公布的质疑路径
   - 若该路径仍被争议、缺失、被俘获、或不能给予救济，则按首要利害经受监督的评议所路由
   - 这些评议所在 **第 XXV-C 条**（《及时解决与反拖延底线》）下支撑证据、合法移送与及时时限
 <a id="33-governance-layers"></a>
@@ -152,13 +152,13 @@
 在我们的宪法下，为履行[**宪法四元**](#constitutional-tetrad)的治理有两层相关但不同的层：
 
 - [**宪法契约层**](definitions/corpus_and_authority.md#constitutional-contract-layer)掌管治理权本身的授权 — 谁可以治理、凭何种正当性机制、在何种范围与持久条款之下。
-- [**受影响方的系统参与**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)治理对已获授权的系统、机构与有界决定域有实质影响之感知者所应得的参与、代表、可质疑性与[正当程序](../../definitions/accountability_and_redress.md#due-process-constitutional)。
+- [**受影响方的系统参与**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)治理对已获授权的系统、机构与有界决定域有实质影响之感知者所应得的参与、代表、可质疑性与[正当程序](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional)。
 
 这些层在实践中可能重叠。重叠并不把它们塌成一层。已获授权系统中受影响方层面的参与，不能替代宪法授权。已公布的质疑路径、参与投票或信任分数，本身并不决定谁可以治理。
 
 对已获授权系统内部的争议，参与层面的可质疑性是通常的第一步：受影响的感知主体先使用已公布的质疑途径。独立的[论坛审查](core_11_forum.md#1-purpose-and-role--participation-architecture)不取代该途径；若争议仍未解决、途径缺失或被控制，或无法给予所需救济，该途径也不取代论坛审查。[第十五章的争议顺序](core_11_forum.md#dispute-sequencing)说明何时转由论坛分流。
 
-宪法授权也不抹去[受影响方的系统参与](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)层下所欠的义务。这些义务仍包括参与、代表、[可质疑性](../../definitions/accountability_and_redress.md#contestability)与[正当程序](../../definitions/accountability_and_redress.md#due-process-constitutional)，适用于受已获授权系统、机构与有界决定域实质影响的感知者。
+宪法授权也不抹去[受影响方的系统参与](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)层下所欠的义务。这些义务仍包括参与、代表、[可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability)与[正当程序](../../z_subcore_definitions/accountability_and_redress.md#due-process-constitutional)，适用于受已获授权系统、机构与有界决定域实质影响的感知者。
 <a id="4-principles-definitions-and-rights"></a>
 ### 4. 原则、定义与权利
 
@@ -373,7 +373,7 @@ flowchart TB
 **第二十章——宪制契约、正当性与管理责任**（[`core_16.000_governance.md`](../../core_16.000_governance.md#chapter-sixteen-constitutional-contract-legitimacy-authorization-and-stewardship)）
 
 - **其职掌：** 掌管[**宪法契约层**](definitions/corpus_and_authority.md#constitutional-contract-layer) — 谁可以治理、凭何种正当性机制、在何种范围与持久条款之下，以及必须维持何种尽责管理品格。
-- **其产出：** 有别于已获授权系统中[**受影响方的系统参与**](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)的授权与正当性要求 — 治理权威本身的规则，而不只是其内部的参与。
+- **其产出：** 有别于已获授权系统中[**受影响方的系统参与**](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster)的授权与正当性要求 — 治理权威本身的规则，而不只是其内部的参与。
 
 **第十七章——不倒退**（[`core_17.000_non_regression.md`](../../core_17.000_non_regression.md#chapter-seventeen-non-regression-and-substantive-amendment-validity)）
 
@@ -404,7 +404,7 @@ flowchart TB
 - **[corpus_institutions](../../corpus_institutions.md)** — 机构组建、治理、监督、相称性与解散纪律。
 - **[corpus_forum](../../corpus_forum.md)** — 评议所运作：小组组成、回避、审查通道、路由细节与取证支持。
 
-采纳方依[第二十章](../../core_20.000_incorporation.md)有效纳入这些文件后，它们在采纳范围内作为实施文本具有约束力。仍以《Sentient Constitution》的含义为准——这些文件是**实施，而非缩窄**上述章节。版本固定、保管链和禁止无声偏移规则，确保已采纳文本可追溯至实际批准的内容。规范清单和边界规则见[第五章——语料库](../../definitions/corpus_and_authority.md#corpus)。
+采纳方依[第二十章](../../core_20.000_incorporation.md)有效纳入这些文件后，它们在采纳范围内作为实施文本具有约束力。仍以《Sentient Constitution》的含义为准——这些文件是**实施，而非缩窄**上述章节。版本固定、保管链和禁止无声偏移规则，确保已采纳文本可追溯至实际批准的内容。规范清单和边界规则见[第五章——语料库](../../z_subcore_definitions/corpus_and_authority.md#corpus)。
 
 原则、定义、权利、流程链、治理、修正规则与纳入的实施必须一并阅读，以保全宪法的保护目的。
 ---

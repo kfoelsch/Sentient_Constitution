@@ -29,7 +29,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
 > - **அரசியலமைப்புப் பொறுப்பாளர் (பகுதிகள் B, C உடன் கூட்டாக):** மன்றக் கண்காணிப்பின் கீழ் வரும் **System alignment certification மற்றும் தொடர்புடைய System Certification Records** — மதிப்பீட்டுத் துறைகள் (பகுதி A); மன்றச் செயல்முறை, கண்காணிப்பு வரிசை, go-live வாயிலுடன் கூடிய சான்றளிப்பு முடிவுகள் (பகுதி B); System Certification Record கடமைகள், சவால் பாதை, மறுசான்றளிப்பு மற்றும் மீண்டும் திறத்தல், அத்தியாயம் பதினொன்றுக்கான சரிபார்க்கப்பட்ட உள்ளீட்டுப் பாலம் (அனைத்தும் பகுதி C). **மேற்பார்வை** Tetrad காலின் கீழ், SAC என்பது பிற தணிக்கைச் செயல்முறைகளில் ஒன்றான, மிகப் பெரியதும் உயர்ந்த பங்குகள் கொண்டதுமான தணிக்கைச் செயல்முறை; தணிக்கையின் அடித்தளத் தேவைகள் **Article XVI** (*தணிக்கை, வெளிப்படைத்தன்மை, சுயாதீனச் சரிபார்ப்பு*) மற்றும் அத்தியாயம் ஐந்து [தணிக்கைத்திறன்](definitions/transparency_and_audit.md#auditability) ஆகியவற்றில் உள்ளன.
 > - **சரிபார்ப்புக்கான அடித்தளத்தின் உரிமையாளர்:** [அத்தியாயம் நான்கு — சான்றுச் சுமை, தடமறிதல், சரிபார்ப்பு](core_04_burden_traceability_verification.md#chapter-four-burden-of-proof-traceability-and-verification) (அத்தியாயங்கள் இரண்டு முதல் நான்கு வரை) சான்றுச் சுமை ஒதுக்கீடு, இணக்கத்திற்கான ஆதாரம், வரையறைகளைத் தடமறிதல், காணக்கூடிய தன்மை, பாதுகாப்பால் கட்டுப்படுத்தப்பட்ட சரிபார்ப்பு ஆகியவற்றின் உரிமையாளர். அத்தியாயம் ஒன்பது அந்த ஒழுங்கை அமைப்பு சான்றளிப்புப் பதிவுகளுக்குப் **பயன்படுத்துகிறது**; அத்தியாயம் நான்கின் **1** முதல் **5** வரையிலான பிரிவுகளை மீண்டும் கூறுவதில்லை.
 > - **தணிக்கையின் மையம் (இங்கு மாற்றப்படவில்லை):** **கட்டுரை XVI** (*தணிக்கை, வெளிப்படைத்தன்மை, சுயாதீனச் சரிபார்ப்பு*), **Def.O1** (*வெளிப்படைத்தன்மை, தணிக்கைத் தகுதி, சரிபார்ப்பு*), மற்றும் **CJS-5.110 §3, CJS-5.115 §3** (*தணிக்கைச் செயல்முறை மையம்*)–**CJS-5.110 §5** ஆகியவை தணிக்கைத் தளங்களுக்கும் செயல்பாட்டு விதிகளுக்கும் அதிகாரமுடையவை. அத்தியாயம் ஒன்பது அந்தத் தளங்களைப் பூர்த்தி செய்ய வேண்டிய, குறிப்பாகப் பெரிய SAC தணிக்கைச் செயல்முறையை நடத்துகிறது; எல்லாத் தணிக்கைகளுக்கும் அதிகாரமுடையதல்ல.
-> - **செயலாக்க உரிமையாளர்:** அமைப்பு-வகுப்பு கையாளுதல், CS-6.345 (*அமைப்பு வாழ்க்கைச் சுழற்சி*), நியமிக்கப்பட்ட செயலாக்கக் கோப்புகளிலுள்ள மன்றச் செயல்முறை விவரங்கள் ஆகியவை அத்தியாயம் ஒன்பதுடன் ஒத்திருக்க வேண்டும்; தொகுப்பில் ஏற்கெனவே உள்ள [முழுமையான பாதுகாப்பு விளைவு](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) விதி அவற்றை மேலும் கடுமையாக்கலாம்.
+> - **செயலாக்க உரிமையாளர்:** அமைப்பு-வகுப்பு கையாளுதல், CS-6.345 (*அமைப்பு வாழ்க்கைச் சுழற்சி*), நியமிக்கப்பட்ட செயலாக்கக் கோப்புகளிலுள்ள மன்றச் செயல்முறை விவரங்கள் ஆகியவை அத்தியாயம் ஒன்பதுடன் ஒத்திருக்க வேண்டும்; தொகுப்பில் ஏற்கெனவே உள்ள [முழுமையான பாதுகாப்பு விளைவு](../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect) விதி அவற்றை மேலும் கடுமையாக்கலாம்.
 > - **இடமாற்றம் செய்யத் தடை:** பகுதி A, அத்தியாயம் ஐந்தின் நிலையான வரையறைகளையோ, அத்தியாயம் மூன்றின் தவிர்ப்பு-எதிர்ப்பு ஒழுங்கையோ மீண்டும் கூறாது (பார்க்க [பகுதி C §9.4](core_09.010_system_alignment_certification_record_recertification.md#94-non-evasion)); அத்தியாயம் பன்னிரண்டின் பங்களிப்பு அல்லது நிலை அளவீட்டையோ, அத்தியாயம் பதின்மூன்றின் நிலை விளைவுகளையோ மீண்டும் கூறாது. நிலைப் பாலத்தை **[பகுதி C §11](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing)** குறிப்பிடுகிறது.
 >
 > **மேல்நோக்கி:** அத்தியாயம் ஐந்தின் வரையறைகள்; அத்தியாயங்கள் இரண்டு முதல் நான்குவரை பதிவுகள், சரிபார்ப்பு, சான்றுச் சுமை, வரையறைகளிலிருந்து முடிவுகளுக்கான தடமறிதல்; மேலும் [அத்தியாயம் எட்டு](../../core_08.000_functional_independence_separation_of_duties.md#chapter-eight-functional-independence-and-separation-of-duties), அதன் கடமைப் பிரிப்பு விதி பொருண்மையாகப் பிணைக்கும் ஒவ்வொரு சான்றளிப்பு நடவடிக்கையையும் ஆளுகிறது.
@@ -58,8 +58,8 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - [அரசியலமைப்பு நான்மம்](core_00_preamble.md#constitutional-tetrad);
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00_preamble.md#two-constitutional-aims);
   - [பொருள் பங்கு](core_00_preamble.md#material-stake);
-  - [விகிதாச்சாரம்](../../definitions/harm_and_proportionality.md#proportionality) மற்றும்
-  - [சாராம்ச நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness) (அத்தியாயம் ஐந்து); பங்கேற்பு அளவீட்டுக் குடும்பம் (*குரல், அணுகல், சவால் பாதைகள்*);
+  - [விகிதாச்சாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) மற்றும்
+  - [சாராம்ச நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) (அத்தியாயம் ஐந்து); பங்கேற்பு அளவீட்டுக் குடும்பம் (*குரல், அணுகல், சவால் பாதைகள்*);
   - [அத்தியாயம் ஒன்று §16 பொறுப்பான நிர்வாகம் விரிவாக](core_01_c_stewardship_capacity_principles.md#16-stewardship-in-depth) (1.010 §16);
   - [அத்தியாயம் ஒன்று §12 அமைப்புசார் மதிப்பீட்டுத் தேவை](core_01_a_values_principles.md#12-systemic-evaluation-requirement) (1.000 §12) (*கொள்கை அடுக்கிலான முழு-அமைப்பு மதிப்பீட்டுப் பார்வை — ஒரு மூலை மட்டும் அல்ல*); அத்தியாயங்கள் இரண்டு முதல் நான்கு வரை;
   - [அத்தியாயம் ஐந்து](core_05__definitions_home.md#chapter-five-foundational-definitions) (5.000) (*நிலையான வரையறைகள்*);
@@ -134,7 +134,7 @@ Source SHA-256: 3ff6a518d3c9d6779925a1daab6ad6c53abdbdabeeaad786ffafcdd1e6ac8b80
   - **CJS-5.110 §5** (*மேற்பார்வை: சுயாதீனச் சரிபார்ப்பு மற்றும் கூற்று-முழுமை விதிகள்*) இன் கீழ் கூற்று சரிபார்ப்பு
 - சான்றளிப்பு வழியாகச் செல்லாமல், இம்மதிப்பீடுகள் ஒவ்வொன்றையும் தனித்தனியாக நடத்தலாம். சான்றளிப்பு அவற்றை மாற்றுவதில்லை.
 
-சான்றளிப்பின் ஆழம், பதிவுச் சுமை, சான்றளிப்பு இடைவெளி, பங்குதாரர் மதிப்பாய்வு, சவால் பாதைகள் ஆகியவை [பொருள் பங்குக்கு](core_00_preamble.md#material-stake) ஏற்ப, [விகிதாச்சாரத்தின்](../../definitions/harm_and_proportionality.md#proportionality) கீழ் அளவாக்கப்பட வேண்டும்:
+சான்றளிப்பின் ஆழம், பதிவுச் சுமை, சான்றளிப்பு இடைவெளி, பங்குதாரர் மதிப்பாய்வு, சவால் பாதைகள் ஆகியவை [பொருள் பங்குக்கு](core_00_preamble.md#material-stake) ஏற்ப, [விகிதாச்சாரத்தின்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) கீழ் அளவாக்கப்பட வேண்டும்:
 
 - அதிக தாக்கம், அதிக சார்பு, அதிக இடர் கொண்ட அமைப்புகளுக்கு வலுவான ஆதாரம், தெளிவான பதிவுகள், நடைமுறையில் சாத்தியமான அதிக பங்கேற்பு தேவை — அமைப்பைச் சார்ந்திருப்போருக்கு ஏற்றவாறு பொருளுள்ள அணுகல்தகுதி, பங்குதாரர் உள்ளீடு, சவால் பாதைகள் உட்பட.
 - குறைந்த அமைப்பு வகுப்புகளும் வரையறுக்கப்பட்ட வரம்புகளும் நேர்மையான வகைப்பாடும் விகிதாச்சார உறுதிப்பாடும் தேவைப்படுத்துகின்றன; வெளிப்புற விளைவுகள் இருக்கும்போது அவை பொருண்மைக் கடமைகளிலிருந்து விலக்கு பெறுவதில்லை.
@@ -261,7 +261,7 @@ flowchart TB
 
 - மேல்நோக்கி:
   - [§1](#1-purpose-and-role) (*நோக்கமும் பங்கும்*); ஒருங்கிணைந்த பொருண்மைத்தன்மை (
-  - [பொருண்மைத்தன்மை](../../definitions/materiality_and_scrutiny.md#materiality)) (*பொருண்மைத்தன்மை*);
+  - [பொருண்மைத்தன்மை](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) (*பொருண்மைத்தன்மை*);
   - [அரசியலமைப்பு நான்மம்](core_00_preamble.md#constitutional-tetrad);
   - [இரண்டு அரசியலமைப்பு நோக்கங்கள்](core_00_preamble.md#two-constitutional-aims);
   - [பொருண்மையான தாக்கம்](definitions/materiality_and_scrutiny.md#material-impact),
@@ -401,7 +401,7 @@ flowchart TB
 
 #### 2.3 முன்னோட்டச் சான்றளிப்பு
 
-**[முன்னோட்டம்](../../definitions/system_certification.md#pilot)** என்பது [நேரடி செயல்பாட்டுத் தொடக்கம்](../../definitions/system_certification.md#go-live) என்பதால், அது தொடங்குவதற்கு முன் [பகுதி ஆ §7.1 நேரடி-செயலாக்க வாயில்](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) இன் விதிப்படி தனக்கெனச் சான்றளிப்பு தேவை.
+**[முன்னோட்டம்](../../z_subcore_definitions/system_certification.md#pilot)** என்பது [நேரடி செயல்பாட்டுத் தொடக்கம்](../../z_subcore_definitions/system_certification.md#go-live) என்பதால், அது தொடங்குவதற்கு முன் [பகுதி ஆ §7.1 நேரடி-செயலாக்க வாயில்](core_09.005_system_alignment_certification_record_process.md#71-go-live-gate) இன் விதிப்படி தனக்கெனச் சான்றளிப்பு தேவை.
 
 - எந்த அமைப்பு வகுப்பிலுள்ள அமைப்பும் முழுமையாகப் பயன்படுத்துவதற்கு முன் முன்னோட்டம் நடத்தும் என எதிர்பார்க்கப்படுகிறது; நடத்தாதது ஏன் என்பதைப் பதிவு செய்ய வேண்டும்.
 - முன்னோட்டத்துக்கும் நேர்மையான வகைப்பாடும், தூண்டுதல் நிபந்தனை பொருந்தும் ஒவ்வொரு மதிப்பீடும் தேவை; அதன் வரம்பு, மக்கள்தொகை, கால அளவு ஆகியவை பதிவில் குறிப்பிடப்பட வேண்டும்.
@@ -678,7 +678,7 @@ flowchart TB
 
 தரவு கையாளுதலைப் பின்வரும் தனியுரிமை ஒழுங்கின்படி சான்றளிப்பு கட்டுப்படுத்த வேண்டும்:
 
-- *வகைகள் H, I, N, S, Y.* **வகை H**, **வகை I**, **வகை N**, **வகை S**, **வகை Y** தரவுகளுக்கு, ஒவ்வொரு வகையும் **CS-6.305 (*தகவல் வகைகளும் கையாளுதலும்*) மற்றும் CS-6.310** (*தரவு வகைப்பாடுகள்*) இல் பெயரிடும் [தனியுரிமை ஆதாரங்கள்](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) பூர்த்தியாகின்றனவா என்பதைச் சான்றளிப்பு சரிபார்க்க வேண்டும்; இதில் [தேவை](../../definitions/harm_and_proportionality.md#necessity), [விகிதாச்சாரம்](../../definitions/harm_and_proportionality.md#proportionality), குறைத்தல், ஒப்புதல் அல்லது போதுமான பிற அதிகாரம் ஆகியவை அடங்கும்.
+- *வகைகள் H, I, N, S, Y.* **வகை H**, **வகை I**, **வகை N**, **வகை S**, **வகை Y** தரவுகளுக்கு, ஒவ்வொரு வகையும் **CS-6.305 (*தகவல் வகைகளும் கையாளுதலும்*) மற்றும் CS-6.310** (*தரவு வகைப்பாடுகள்*) இல் பெயரிடும் [தனியுரிமை ஆதாரங்கள்](../../corpus_systems/cs_06.310_data_classifications.md#privacy-link) பூர்த்தியாகின்றனவா என்பதைச் சான்றளிப்பு சரிபார்க்க வேண்டும்; இதில் [தேவை](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [விகிதாச்சாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality), குறைத்தல், ஒப்புதல் அல்லது போதுமான பிற அதிகாரம் ஆகியவை அடங்கும்.
 - *கூட்டு அழைப்பு.* ஒன்றுக்கு மேற்பட்ட தனியுரிமைத் தளங்கள் தொடர்புடைய இடங்களில் [§4.1 தனியுரிமை (தகவல்) கூட்டு அழைப்பு](#41-privacy-informational-joint-invocation) கூடப் பொருந்தும்.
 - *முத்திரைகள் மட்டும் போதாது.* சரியான வகை முத்திரை இருப்பது மட்டும் தனியுரிமை இணக்கத்தைக் காட்டாது.
 - *வகைகள் W, U, T.* **வகை W**, **வகை U**, **வகை T** படைப்புகளுக்கு, படைப்பாளரின் கட்டுப்பாடு மதிக்கப்படுகிறதா என்பதைச் சான்றளிப்பு சரிபார்க்க வேண்டும்; இதில்:
@@ -993,13 +993,13 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
   - [பகுதி இ §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*பதிவின் உள்ளடக்கம்*);
   - [§2](#2-system-class-evaluation) (*அமைப்பு வகுப்பு மதிப்பீடு*); பங்கேற்பு அளவீட்டுக் குடும்பம் (*அரசியலமைப்பு அளவீடாகக் கல்விச் செயலாண்மை*); **கட்டுரை IV** (*உணர்வுள்ளோரை மையப்படுத்திய கல்விக்கான உரிமை*);
   - [கல்விச் செயலாண்மை](../../core_05.055_band_participation.md#educational-agency),
-  - [பொருளுள்ள செயலாண்மை](../../definitions/agency_consent_expression.md#meaningful-agency),
+  - [பொருளுள்ள செயலாண்மை](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
   - [அமைப்புசார் பூட்டல்](../../core_05.040_band_continuity.md#systemic-lock-in),
-  - [சவால் செய்யத்தகுதி](../../definitions/accountability_and_redress.md#contestability),
+  - [சவால் செய்யத்தகுதி](../../z_subcore_definitions/accountability_and_redress.md#contestability),
   - [வெளிப்படைத்தன்மை](definitions/transparency_and_audit.md#transparency),
   - [தணிக்கைத் தகுதி](definitions/transparency_and_audit.md#auditability),
-  - [கட்டாயப்படுத்தலும் கையாளுதலும்](../../definitions/agency_consent_expression.md#coercion-and-manipulation),
-  - [பொருண்மைத்தன்மை](../../definitions/materiality_and_scrutiny.md#materiality), மற்றும்
+  - [கட்டாயப்படுத்தலும் கையாளுதலும்](../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation),
+  - [பொருண்மைத்தன்மை](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), மற்றும்
   - [சார்பு](../../core_05.040_band_continuity.md#dependency) (அத்தியாயம் ஐந்து)
 - மேல்நோக்கி: கொள்கைகள்: அத்தியாயம் ஒன்று
   - [§3.1 நியாயம்](core_01_a_values_principles.md#31-fairness) (குறிப்பாக [§3.1.1 அணுகலும் வாய்ப்பும்](core_01_a_values_principles.md#311-access-and-opportunity)),
@@ -1044,7 +1044,7 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 
 உணர்வுள்ளோர் உண்மையில் நம்பியிருக்கும் கற்றல் மற்றும் தகுதிச் சான்றுப் பாதைகள், காகிதத்தில் நன்றாகத் தோன்றும் சான்றிதழை மட்டும் வழங்காமல், திறன்களை வளர்த்துக்கொள்ள அவர்களுக்கு உண்மையான வழியை அளிக்கிறதா என்பதையும், அவர்களுக்குத் தேவையான திறன்கள் குறிப்பிடத்தக்க அளவில் மாறும்போது மீண்டும் பயிற்சி பெறவும், தொடர்ந்து கற்கவும், மாற்றக் கட்டங்களைச் சமாளிக்கவும் செயல்படக்கூடிய வழிகள் இன்னும் உள்ளனவா என்பதையும் சான்றளிப்பு சரிபார்க்க வேண்டும்.
 
-**Article IV-C** (*வாழ்நாள் மற்றும் தகவமைப்புக் கற்றலும் சவால் செய்யக்கூடிய தன்மையும்*) கோருவது போல, அமைப்பின் தரவரிசை, மதிப்பீடு, பரிந்துரை, பணியமர்த்தல் முடிவுகளைப் பார்க்கவும், தணிக்கை செய்யவும், சவால் செய்யவும் முடியுமா என்பதையும் மதிப்பாய்வாளர்கள் சோதிக்க வேண்டும். அந்தச் சோதனை எவ்வளவு கடுமையாக இருக்க வேண்டும் என்பது, எவ்வளவு முக்கியமானது ([பொருண்மை](../../definitions/materiality_and_scrutiny.md#materiality)) மற்றும் உணர்வுள்ளோர் அமைப்பை எந்த அளவுக்கு சார்ந்திருக்கிறார்கள் ([சார்பு](../../core_05.040_band_continuity.md#dependency)) என்பதைக் கொண்டது.
+**Article IV-C** (*வாழ்நாள் மற்றும் தகவமைப்புக் கற்றலும் சவால் செய்யக்கூடிய தன்மையும்*) கோருவது போல, அமைப்பின் தரவரிசை, மதிப்பீடு, பரிந்துரை, பணியமர்த்தல் முடிவுகளைப் பார்க்கவும், தணிக்கை செய்யவும், சவால் செய்யவும் முடியுமா என்பதையும் மதிப்பாய்வாளர்கள் சோதிக்க வேண்டும். அந்தச் சோதனை எவ்வளவு கடுமையாக இருக்க வேண்டும் என்பது, எவ்வளவு முக்கியமானது ([பொருண்மை](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) மற்றும் உணர்வுள்ளோர் அமைப்பை எந்த அளவுக்கு சார்ந்திருக்கிறார்கள் ([சார்பு](../../core_05.040_band_continuity.md#dependency)) என்பதைக் கொண்டது.
 
 மதிப்பாய்வாளர்கள் பின்வருவனவற்றைக் கவனிக்க வேண்டும்:
 
@@ -1089,8 +1089,8 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
   - [அமைப்புகளிடையேயான சுரண்டல்](../../core_05.040_band_continuity.md#cross-system-extraction),
   - [விகிதாசாரமான அமைப்புகளிடையேயான ஆதரவு](../../core_05.040_band_continuity.md#proportionate-cross-system-support),
   - [சார்பு](../../core_05.040_band_continuity.md#dependency),
-  - [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality),
+  - [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [விகிதாசாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
   - [சூழலியல் தடம்](../../core_05.040_band_continuity.md#ecological-footprint), மற்றும்
   - [நிலைத்தன்மை](../../core_05.040_band_continuity.md#sustainability) (அத்தியாயம் ஐந்து).
 - மேல்நிலை: கொள்கைகள்: அத்தியாயம் ஒன்று
@@ -1165,8 +1165,8 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
     - சூழலமைப்பில் மறுமுதலீடு; மற்றும்
     - சூழலியல் சுமையை ஈடுசெய்தல் அல்லது மீட்டமைத்தல்.
   - **போதுமானதற்கான சோதனை:** [விகிதாசாரமான அமைப்புகளிடையேயான ஆதரவு](../../core_05.040_band_continuity.md#proportionate-cross-system-support) பெயரளவிலான அல்லது ஒருமுறை வழங்கப்படும் மாற்றங்களை அல்ல, மெய்ப்பொருளான போதுமான தன்மையைக் கோருகிறது. இது பின்வருவனவற்றின் கீழ் மதிப்பிடப்படுகிறது:
-    - [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness) மற்றும்
-    - [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality),
+    - [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) மற்றும்
+    - [விகிதாசாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality),
     மேலும் பின்வருவனவற்றின்படி அளவிடப்படுகிறது:
     - [சூழலியல் தடம்](../../core_05.040_band_continuity.md#ecological-footprint) மற்றும்
     - [நிலைத்தன்மை](../../core_05.040_band_continuity.md#sustainability).
@@ -1190,7 +1190,7 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 - **அமைப்பு எதை எடுத்துக்கொள்கிறது?** சார்ந்திருக்கும் அமைப்புகளின் ஆவணப்படுத்தப்பட்ட வரைபடங்களும், **Article V-A** (*சார்பு வரைபடமிடலும் வள ஓட்ட வெளிப்படைத்தன்மையும்*) கோரும் தணிக்கக்கூடிய வள ஓட்டப் பதிவுகளும், அமைப்பு சார்ந்திருக்கும் பகிரப்பட்ட உள்கட்டமைப்பு அல்லது அடித்தளங்களிலிருந்து அது எடுக்கும் வளங்கள், பொருட்கள், சேவைகள், உழைப்பு, தகவல் அல்லது பணம் எவை என்பதைக் காட்டுகின்றனவா?
 - **அமைப்பு எதைத் திருப்பித் தருகிறது?** வளங்கள், பொருட்கள், சேவைகள், உழைப்பு, தகவல் அல்லது பணம் ஆகிய அதன் திருப்பி வழங்கும் ஓட்டங்கள், [விகிதாசாரமான அமைப்புகளிடையேயான ஆதரவு](../../core_05.040_band_continuity.md#proportionate-cross-system-support) இன் கீழ் போதுமான ஆதரவாக உண்மையில் அமைகின்றனவா?
 
-சான்றளிப்பு இரண்டையும் நியாயம் மற்றும் விகிதாசாரம் ஆகியவற்றின் அடிப்படையில், [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness) மற்றும் [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) ஆகியவற்றின்படி தீர்மானிக்க வேண்டும்; மேலும் பின்வருவனவற்றைக் கணக்கில் கொள்ள வேண்டும்:
+சான்றளிப்பு இரண்டையும் நியாயம் மற்றும் விகிதாசாரம் ஆகியவற்றின் அடிப்படையில், [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) மற்றும் [விகிதாசாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) ஆகியவற்றின்படி தீர்மானிக்க வேண்டும்; மேலும் பின்வருவனவற்றைக் கணக்கில் கொள்ள வேண்டும்:
 
 - பகிரப்பட்ட உள்கட்டமைப்பு எவ்வளவு முக்கியமானது ([§2 அமைப்பு வகுப்பு மதிப்பீடு](#2-system-class-evaluation) இன் கீழ் அதற்கு வகுப்பு ஒதுக்கப்பட்டிருந்தால்);
 - சார்பு எவ்வளவு ஒருதலைப்பட்சமானது;
@@ -1260,12 +1260,12 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 - மேல்நிலை:
   - [பகுதி C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*பதிவின் உள்ளடக்கம்*);
   - [§2](#2-system-class-evaluation) (*அமைப்பு வகுப்பு மதிப்பீடு*); பங்கேற்பு அளவீட்டுக் குடும்பம் (*மெய்ப்பொருள் நியாயம், பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகள், வேறுபட்ட தாக்கம் ஆகியவை அரசியலமைப்பு அளவீடாக*); **Article VI-C** (*பாகுபாடின்மை*);
-  - [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [பாதுகாக்கப்பட்ட பண்புகள்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
   - [மொழி, பண்பாடு மற்றும் மரபு](../../core_05.040_band_continuity.md#language-culture-and-heritage),
-  - [தேவையுடைமை](../../definitions/harm_and_proportionality.md#necessity), மற்றும்
-  - [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) (அத்தியாயம் ஐந்து).
+  - [தேவையுடைமை](../../z_subcore_definitions/harm_and_proportionality.md#necessity), மற்றும்
+  - [விகிதாசாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (அத்தியாயம் ஐந்து).
 - மேல்நிலை: கொள்கைகள்: அத்தியாயம் ஒன்று
   - [§3.1 நியாயம்](core_01_a_values_principles.md#31-fairness) (குறிப்பாக [§3.1.2 நன்மைகளும் சுமைகளும்](core_01_a_values_principles.md#312-benefits-and-burdens)) மற்றும்
   - [§11.4 வள மற்றும் சார்புக் குவிப்பு](core_01_a_values_principles.md#114-resource-and-dependency-concentration-adopter-tunable) (*வாயிற்காப்பு; §5.4.2 இல் தீவிரப்படுத்தல்*).
@@ -1274,7 +1274,7 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
   - [பகுதி C §8.2](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record) (9.010 §8.2) (*பதிவு ஒருமைப்பாடு*);
   - [பகுதி C §11.3](core_09.010_system_alignment_certification_record_recertification.md#113-verified-input-gate) (9.010 §11.3) (*சரிபார்க்கப்பட்ட உள்ளீட்டு வாயில்*);
   - [பகுதி B §7](core_09.005_system_alignment_certification_record_process.md#7-certification-outcomes) (9.005 §7) (*பாகுபாட்டு முறை ஒத்திசைவின்மையும் பதிலீடு மூலம் தவிர்த்தலும்*).
-- இதனுடன் வாசிக்க: சான்றளிப்பு மன்ற, நிர்வாக அல்லது அமலாக்க அணுகலைக் கட்டுப்படுத்தும் இடங்களில் **Article VI-C** (*பாகுபாடின்மை*) இன் தீர்ப்பளிப்பு மற்றும் செயல்பாட்டுக் கடமை; [*பாகுபாடின்மை, பாதுகாக்கப்பட்ட பண்புகள், கண்ணியம், நெருக்கமான சமிக்ஞை வாயிற்காப்பு மற்றும் **Article VII-E** (*வயது வந்தோரின் சம்மத வணிக பாலியல் சேவைகளும் பாலியல் சுரண்டலும்*) நிலை*](../../definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
+- இதனுடன் வாசிக்க: சான்றளிப்பு மன்ற, நிர்வாக அல்லது அமலாக்க அணுகலைக் கட்டுப்படுத்தும் இடங்களில் **Article VI-C** (*பாகுபாடின்மை*) இன் தீர்ப்பளிப்பு மற்றும் செயல்பாட்டுக் கடமை; [*பாகுபாடின்மை, பாதுகாக்கப்பட்ட பண்புகள், கண்ணியம், நெருக்கமான சமிக்ஞை வாயிற்காப்பு மற்றும் **Article VII-E** (*வயது வந்தோரின் சம்மத வணிக பாலியல் சேவைகளும் பாலியல் சுரண்டலும்*) நிலை*](../../z_subcore_definitions/community_and_fairness.md#fairness-protected-characteristics-and-nondiscrimination).
 - துணைப்பிரிவுகள்:
   - [§5.4.1](#541-evaluation-requirement) (*மதிப்பீட்டுத் தேவை*);
   - [§5.4.2](#542-system-class-scaling-and-escalation) (*அமைப்பு வகுப்பின்படி அளவிடலும் தீவிரப்படுத்தலும்*);
@@ -1289,7 +1289,7 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 
 பொருண்மையான தாக்கமுள்ள ஓர் அமைப்பு, தகுதிவிதிகள், மாதிரி அம்சங்கள், தரவரிசைத் தர்க்கம், தளக் கொள்கை அல்லது ஒப்பிடத்தக்க முடிவுப் பாதைகள் உள்ளிட்ட வழிகளில், உணர்வுள்ளோரிடையே பொருண்மையாக வகைப்படுத்தும்போதோ, தரவரிசைப்படுத்தும்போதோ, விலையை நிர்ணயிக்கும்போதோ, வாயிலிடும்போதோ, விலக்கும்போதோ, சுமைகளையும் நன்மைகளையும் ஒதுக்கும்போதோ இப்பிரிவு பொருந்தும்.
 
-பொருண்மைத் தூண்டி பொருந்தும்போது, அமைப்பு ஒத்திசைவு சான்றளிப்பு **Article VI-C** (*பாகுபாடின்மை*), [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness), [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) ஆகியவற்றின் கீழ் **பாகுபாடின்மையை** மதிப்பீடு செய்ய வேண்டும்.
+பொருண்மைத் தூண்டி பொருந்தும்போது, அமைப்பு ஒத்திசைவு சான்றளிப்பு **Article VI-C** (*பாகுபாடின்மை*), [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness), [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) ஆகியவற்றின் கீழ் **பாகுபாடின்மையை** மதிப்பீடு செய்ய வேண்டும்.
 
 <a id="541-evaluation-requirement"></a>
 ##### 5.4.1 மதிப்பீட்டுத் தேவை
@@ -1298,16 +1298,16 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 
 பின்வருவனவற்றின் அடிப்படையில் அமைப்பின் பொருண்மையாக நம்பப்படும் முடிவுப் பாதைகள் உணர்வுள்ளோர் மீது பொருண்மையான சுமைகள், விலக்கல்கள் அல்லது தீங்குகளை ஏற்படுத்துகின்றனவா என்பதைச் சான்றளிப்பு செயல்முறை தீர்மானிக்க வேண்டும்:
 
-- [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics);
+- [பாதுகாக்கப்பட்ட பண்புகள்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics);
 - அவற்றுக்கான பதிலீடுகள்; அல்லது
 - [மொழி, பண்பாடு மற்றும் மரபு](../../core_05.040_band_continuity.md#language-culture-and-heritage) இன் கீழ் உள்ள மொழி, பண்பாடு மற்றும் மரபுச் சிறப்பாக்கங்கள் உட்பட, செயல்பாட்டில் பதிலீடுகளாகப் பயன்படுத்தப்படும் தன்னிச்சையான குழுவாக்கங்கள்.
 
 [பொருண்மைத் தாக்கத்திற்கேற்ப](core_00_preamble.md#material-stake) அளவிட்டு, மதிப்பீடு பின்வருவனவற்றைச் செய்ய வேண்டும்:
 
-- [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness) இன் கீழ் சுமை-நன்மை முறைகளைச் சோதித்தல்; மற்றும்
-- [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) இன் கீழ் பதிலீடு அல்லது வேறுபட்ட தாக்க இடரைச் சோதித்தல்.
+- [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) இன் கீழ் சுமை-நன்மை முறைகளைச் சோதித்தல்; மற்றும்
+- [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) இன் கீழ் பதிலீடு அல்லது வேறுபட்ட தாக்க இடரைச் சோதித்தல்.
 
-ஆவணப்படுத்தப்பட்ட [தேவையுடைமை](../../definitions/harm_and_proportionality.md#necessity), [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality), மெய்ப்பொருள் நியாயம் ஆகியவை வேறுபட்ட நடத்தையை நியாயப்படுத்தும் இடங்களில் மட்டுமே அது ஏற்கத்தக்கது. பெயரளவிலான நடுநிலை, அறிவிக்கப்பட்ட நோக்கம் அல்லது பெயர்ப்பலகை மட்டுமல்ல; செயல்பாட்டு விளைவையே மதிப்பீடு பிரதிபலிக்க வேண்டும்.
+ஆவணப்படுத்தப்பட்ட [தேவையுடைமை](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [விகிதாசாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality), மெய்ப்பொருள் நியாயம் ஆகியவை வேறுபட்ட நடத்தையை நியாயப்படுத்தும் இடங்களில் மட்டுமே அது ஏற்கத்தக்கது. பெயரளவிலான நடுநிலை, அறிவிக்கப்பட்ட நோக்கம் அல்லது பெயர்ப்பலகை மட்டுமல்ல; செயல்பாட்டு விளைவையே மதிப்பீடு பிரதிபலிக்க வேண்டும்.
 
 <a id="542-system-class-scaling-and-escalation"></a>
 ##### 5.4.2 அமைப்பு வகுப்பின்படி அளவிடலும் தீவிரப்படுத்தலும்
@@ -1348,15 +1348,15 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 - மேல்நிலை:
   - [பகுதி C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record) (9.010 §8) (*பதிவின் உள்ளடக்கம்*);
   - [§2](#2-system-class-evaluation) (*அமைப்பு வகுப்பு மதிப்பீடு*); பங்கேற்பு அளவீட்டுக் குடும்பம் (*அரசியலமைப்பு அளவீடாக அணுகல்தன்மை*); **Article VI-D** (*அணுகல்தன்மை*);
-  - [அணுகல்தன்மை](../../definitions/community_and_fairness.md#accessibility),
-  - [பொருண்மை](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [அணுகல்தன்மை](../../z_subcore_definitions/community_and_fairness.md#accessibility),
+  - [பொருண்மை](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [சார்பு](../../core_05.040_band_continuity.md#dependency),
-  - [பொருளுள்ள முகமை](../../definitions/agency_consent_expression.md#meaningful-agency),
-  - [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics),
-  - [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
-  - [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness),
-  - [தேவையுடைமை](../../definitions/harm_and_proportionality.md#necessity), மற்றும்
-  - [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality) (அத்தியாயம் ஐந்து).
+  - [பொருளுள்ள முகமை](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency),
+  - [பாதுகாக்கப்பட்ட பண்புகள்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics),
+  - [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact),
+  - [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness),
+  - [தேவையுடைமை](../../z_subcore_definitions/harm_and_proportionality.md#necessity), மற்றும்
+  - [விகிதாசாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) (அத்தியாயம் ஐந்து).
 - மேல்நிலை: கொள்கைகள்: அத்தியாயம் ஒன்று
   - [§3.1.5 தற்போதைய திறனும் முனைப்பான உதவியும்](core_01_a_values_principles.md#315-present-capability-and-proactive-help) (*§5.5.2 இல் மாறும் தேவைகள்; §5.5.3 இல் பதிலின்மைக்கான பாதுகாப்புகள்*),
   - [§7.1 வரம்பு ஒழுங்கு](core_01_a_values_principles.md#71-limitation-discipline),
@@ -1397,7 +1397,7 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 
 கல்வியிலான அணுகல்தன்மை **Article IV-A** (*சமமான கல்வி அணுகல்*) இன் கீழ் தொடர்கிறது; இங்குள்ள எதுவும் அதைச் சுருக்காது.
 
-அது பொருந்தும் இடங்களில், சான்றளிப்பு **Article VI-D** (*அணுகல்தன்மை*) மற்றும் [அணுகல்தன்மை](../../definitions/community_and_fairness.md#accessibility) ஆகியவற்றின் கீழ் **அணுகல்தன்மையை** மதிப்பீடு செய்ய வேண்டும். இப்பிரிவு பின்வருவனவற்றை அமைப்பதில்லை:
+அது பொருந்தும் இடங்களில், சான்றளிப்பு **Article VI-D** (*அணுகல்தன்மை*) மற்றும் [அணுகல்தன்மை](../../z_subcore_definitions/community_and_fairness.md#accessibility) ஆகியவற்றின் கீழ் **அணுகல்தன்மையை** மதிப்பீடு செய்ய வேண்டும். இப்பிரிவு பின்வருவனவற்றை அமைப்பதில்லை:
 
 - வசதிப்படுத்தல்களின் பட்டியல்கள்;
 - இடைமுகத் தரநிலைகள்;
@@ -1409,7 +1409,7 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 <a id="551-evaluation-requirement"></a>
 ##### 5.5.1 மதிப்பீட்டுத் தேவை
 
-முறையான அம்சங்கள், இயல்புநிலை இடைமுகங்கள் அல்லது காகிதத்தில் உள்ள வசதிப்படுத்தல்கள் இருக்கின்றனவா என்பதை மட்டும் அல்லாமல், அமைப்பு கட்டுப்படுத்தும் துறைகளில் உணர்வுள்ளோர் உண்மையில் பங்கேற்க முடியுமா என்பதைச் சான்றளிப்பு சரிபார்க்க வேண்டும். [அணுகல்தன்மை](../../definitions/community_and_fairness.md#accessibility) இன் கீழ் பங்கேற்பில் ஏற்படும் உண்மையான விளைவை அது சோதிக்க வேண்டும்; [பொருண்மை](../../definitions/materiality_and_scrutiny.md#materiality) மற்றும் [சார்பு](../../core_05.040_band_continuity.md#dependency) ஆகியவற்றுக்கு ஏற்ப அளவிட வேண்டும்.
+முறையான அம்சங்கள், இயல்புநிலை இடைமுகங்கள் அல்லது காகிதத்தில் உள்ள வசதிப்படுத்தல்கள் இருக்கின்றனவா என்பதை மட்டும் அல்லாமல், அமைப்பு கட்டுப்படுத்தும் துறைகளில் உணர்வுள்ளோர் உண்மையில் பங்கேற்க முடியுமா என்பதைச் சான்றளிப்பு சரிபார்க்க வேண்டும். [அணுகல்தன்மை](../../z_subcore_definitions/community_and_fairness.md#accessibility) இன் கீழ் பங்கேற்பில் ஏற்படும் உண்மையான விளைவை அது சோதிக்க வேண்டும்; [பொருண்மை](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) மற்றும் [சார்பு](../../core_05.040_band_continuity.md#dependency) ஆகியவற்றுக்கு ஏற்ப அளவிட வேண்டும்.
 
 மதிப்பாய்வாளர்கள் பின்வருவனவற்றைக் கவனிக்க வேண்டும்:
 
@@ -1419,12 +1419,12 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 - [உணர்வுள்ளோர் விலக்கப்படாமை](../../core_05.055_band_participation.md#sentience-non-exclusion) உடன் முரண்படும் விலக்கல்; மற்றும்
 - கால அட்டவணை, இடத் தேர்வு, தகுதிச் சான்று, கணிப்பீட்டு அணுகல் அல்லது அதுபோன்ற வழிமுறைகளால் உணர்வுள்ளோரை மறைமுகமாக வெளியேற்றும் வடிவமைப்பு (பதிலீட்டின் வழியிலான மறுப்பு).
 
-வசதிப்படுத்தல்கள் எவ்வாறு வடிவமைக்கப்படுகின்றன என்பதற்கும் சான்றளிப்பு [பாதுகாக்கப்பட்ட பண்புகள்](../../definitions/community_and_fairness.md#protected-characteristics) மற்றும் [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) ஆகியவற்றைப் பயன்படுத்த வேண்டும். வசதிப்படுத்தலில் விதிக்கப்படும் எந்த வரம்பும் ஆவணப்படுத்தப்பட்டு, [தேவையுடைமை](../../definitions/harm_and_proportionality.md#necessity), [விகிதாசாரம்](../../definitions/harm_and_proportionality.md#proportionality), [மெய்ப்பொருள் நியாயம்](../../definitions/community_and_fairness.md#substantive-fairness) ஆகியவற்றைப் பூர்த்திசெய்ய வேண்டும்.
+வசதிப்படுத்தல்கள் எவ்வாறு வடிவமைக்கப்படுகின்றன என்பதற்கும் சான்றளிப்பு [பாதுகாக்கப்பட்ட பண்புகள்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristics) மற்றும் [பாதுகாக்கப்பட்ட பண்புகளுக்கான பதிலீடுகளும் வேறுபட்ட தாக்கமும்](../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact) ஆகியவற்றைப் பயன்படுத்த வேண்டும். வசதிப்படுத்தலில் விதிக்கப்படும் எந்த வரம்பும் ஆவணப்படுத்தப்பட்டு, [தேவையுடைமை](../../z_subcore_definitions/harm_and_proportionality.md#necessity), [விகிதாசாரம்](../../z_subcore_definitions/harm_and_proportionality.md#proportionality), [மெய்ப்பொருள் நியாயம்](../../z_subcore_definitions/community_and_fairness.md#substantive-fairness) ஆகியவற்றைப் பூர்த்திசெய்ய வேண்டும்.
 
 <a id="552-profiles-in-scope"></a>
 ##### 5.5.2 வரம்புக்குள் வரும் விவர்வடிவங்கள்
 
-[அணுகல்தன்மை](../../definitions/community_and_fairness.md#accessibility) இன் கீழ் வரம்புக்குள் வரும் உணர்வுள்ளோர் வடிவம் மற்றும் திறன் விவர்வடிவங்கள் ஒவ்வொன்றுக்கும், காகித இணக்கத்தை அல்ல; உண்மையான பங்கேற்பை மதிப்பீடு சோதிக்க வேண்டும்:
+[அணுகல்தன்மை](../../z_subcore_definitions/community_and_fairness.md#accessibility) இன் கீழ் வரம்புக்குள் வரும் உணர்வுள்ளோர் வடிவம் மற்றும் திறன் விவர்வடிவங்கள் ஒவ்வொன்றுக்கும், காகித இணக்கத்தை அல்ல; உண்மையான பங்கேற்பை மதிப்பீடு சோதிக்க வேண்டும்:
 
 - **கணக்கில் கொள்ளப்படும் விவர்வடிவங்கள்:** உணர்வு, அறிவாற்றல், நகர்திறன் மற்றும் தொடர்பாடல் விவர்வடிவங்கள்; ஓர் உணர்வுள்ளவர் தன் உடலமைப்பின் வழியாக (**உடலமைப்பு-இடைமுகம்**) அல்லது கணிப்பீட்டின் வழியாக (**கணிப்பீட்டு-இடைமுகம்**) எவ்வாறு இணைகிறார் என்பது குறித்த விவர்வடிவங்கள்; மேலும் ஒப்பிடத்தக்க விவர்வடிவங்கள்.
 - **காலப்போக்கில் தேவைகள் மாறும் விதம்:** விவர்வடிவங்கள் **நிலையானதாக** (மாறாமல்), **அத்தியாய நிகழ்வாக** (வந்து போகும்), அல்லது **வளர்ச்சிசார்** (உணர்வுள்ளவர் வளரும்போது மாறும்) இருக்கலாம். மூன்றும் ஒரே விதமாகக் கையாளப்படும்; [அத்தியாயம் ஒன்று §3.1.5 தற்போதைய திறனும் முனைப்பான உதவியும்](core_01_a_values_principles.md#315-present-capability-and-proactive-help) இன்படி, முன்பு என்ன செய்ய முடிந்தது அல்லது ஒரு பெயரிடல் என்பதன் அடிப்படையில் அல்ல; இப்போது உணர்வுள்ளவர் என்ன செய்ய முடிகிறது என்பதன் அடிப்படையில் ஒவ்வொன்றும் மதிப்பிடப்படும்.
@@ -1471,11 +1471,11 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
   - [நம்பகத்தன்மை](../../core_05.040_band_continuity.md#trustworthiness),
   - [நம்பிக்கை](../../core_05.040_band_continuity.md#trust),
   - [நம்பிக்கைச் சிதைவும் தவறாக வழிநடத்தும் சார்பும்](../../core_05.040_band_continuity.md#trust-degradation-and-misleading-reliance),
-  - [சவால் செய்யக்கூடிய தன்மை](../../definitions/accountability_and_redress.md#contestability),
-  - [குறைதீர்வும் சரிசெய்தலும்](../../definitions/accountability_and_redress.md#redress-and-remediation),
+  - [சவால் செய்யக்கூடிய தன்மை](../../z_subcore_definitions/accountability_and_redress.md#contestability),
+  - [குறைதீர்வும் சரிசெய்தலும்](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation),
   - [ஊக்க ஒத்திசைவு](definitions/markets_incentives_innovation.md#incentive-alignment),
   - [மீள்திருப்பத்தன்மை](../../core_05.040_band_continuity.md#reversibility),
-  - [பொருண்மை](../../definitions/materiality_and_scrutiny.md#materiality),
+  - [பொருண்மை](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality),
   - [சார்பு](../../core_05.040_band_continuity.md#dependency), மற்றும்
   - [இடர்](../../core_05.040_band_continuity.md#risk) (அத்தியாயம் ஐந்து).
 - மேல்நிலை: கொள்கைகள்: அத்தியாயம் ஒன்று
@@ -1533,7 +1533,7 @@ CS-6.305 (*தகவல் வகைகளும் கையாளுதலு�
 - அமைப்பில் உள்ள வெகுமதிகள் ஏமாற்றத்தையோ குறுக்குவழி எடுப்பதையோ ஊக்குவிக்கின்றனவா (**Article XIII-D** (*ஊக்க ஒத்திசைவுக் கட்டுப்பாடு*)); மற்றும்
 - பொருத்தமான இடங்களில், தோல்விகளை மறைக்காமல் அல்லது எவரது உரிமைகளையும் அமைதியாகப் பறிக்காமல் அமைப்பு நேர்மையாக மீள முடியுமா (**Article XIII-F** (*மீள்திறன் மற்றும் தன்னைத்தானே சரிசெய்யும் அடித்தளம்*)).
 
-சோதனை [பொருண்மை](../../definitions/materiality_and_scrutiny.md#materiality), [சார்பு](../../core_05.040_band_continuity.md#dependency), [இடர்](../../core_05.040_band_continuity.md#risk) ஆகியவற்றுக்கு ஏற்ப அளவிடப்படும்.
+சோதனை [பொருண்மை](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality), [சார்பு](../../core_05.040_band_continuity.md#dependency), [இடர்](../../core_05.040_band_continuity.md#risk) ஆகியவற்றுக்கு ஏற்ப அளவிடப்படும்.
 
 காலம், அளவு, சார்பு ஆகியவற்றின் வழியாகச் செயல்படும் விளைவையே மதிப்பீடு பிரதிபலிக்க வேண்டும்; பின்வருவனவற்றை அல்ல:
 

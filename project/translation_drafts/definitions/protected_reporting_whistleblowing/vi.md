@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">Truy vết</span></strong></summary>
 
 - Nguồn hạ nguồn: [2.1 Ràng buộc không thể thỏa hiệp: an toàn và sự thật](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 Đánh giá chứng nhận toàn hệ thống](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 Đánh giá sàn quyền và lĩnh vực](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — khi báo cáo cung cấp chứng cứ về an toàn, sự thật, trách nhiệm giải trình hoặc rủi ro đáng kể.
-- Thành phần nhóm: [Báo cáo được bảo vệ và chống trả đũa](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- Thành phần nhóm: [Báo cáo được bảo vệ và chống trả đũa](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - Đọc cùng:
-  - [Trách nhiệm giải trình](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [Khả năng khiếu nại](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [Khả năng kiểm toán](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [Bảo toàn chứng cứ](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [Minh bạch](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [Khắc phục và sửa chữa](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [Trả đũa báo cáo được bảo vệ và cản trở tiếp cận](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [Trách nhiệm giải trình](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [Khả năng khiếu nại](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [Khả năng kiểm toán](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [Bảo toàn chứng cứ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [Minh bạch](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [Khắc phục và sửa chữa](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [Trả đũa báo cáo được bảo vệ và cản trở tiếp cận](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **Ngoài phạm vi:** Phản hồi nơi làm việc thông thường, hộp góp ý hoặc khiếu nại cá nhân không yêu cầu bảo vệ báo cáo theo hiến pháp.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **Cách đo và đánh giá**
-  - **Thước đo chính:** [Nhóm đo trách nhiệm giải trình](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — Kiểm tra liệu sinh thể có cảm nhận có thể an toàn báo cáo quan ngại nghiêm trọng và báo cáo có được tiếp nhận, lưu giữ, xem xét hay không.
+  - **Thước đo chính:** [Nhóm đo trách nhiệm giải trình](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — Kiểm tra liệu sinh thể có cảm nhận có thể an toàn báo cáo quan ngại nghiêm trọng và báo cáo có được tiếp nhận, lưu giữ, xem xét hay không.
 
-    **Đánh giá chính:** Xem chức năng của báo cáo, không chỉ tên gọi. Bao gồm chuyển tiếp nội bộ, báo cáo bên ngoài qua kênh giám sát hoặc diễn đàn được phép, bảo toàn chứng cứ và tham gia thiện chí vào kiểm toán hoặc xem xét. [Bảo toàn chứng cứ](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **Thước đo phụ:** [Trách nhiệm giải trình](../../../../definitions/apex_accountability_leg.md#accountability), [Khả năng khiếu nại](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [Bảo toàn chứng cứ](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [Khả năng kiểm toán](../../../../definitions/transparency_and_audit.md#defo11-auditability) — Các thước đo đi kèm có thể làm thất bại việc báo cáo dù có kênh chính thức.
+    **Đánh giá chính:** Xem chức năng của báo cáo, không chỉ tên gọi. Bao gồm chuyển tiếp nội bộ, báo cáo bên ngoài qua kênh giám sát hoặc diễn đàn được phép, bảo toàn chứng cứ và tham gia thiện chí vào kiểm toán hoặc xem xét. [Bảo toàn chứng cứ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **Thước đo phụ:** [Trách nhiệm giải trình](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [Khả năng khiếu nại](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [Bảo toàn chứng cứ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [Khả năng kiểm toán](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — Các thước đo đi kèm có thể làm thất bại việc báo cáo dù có kênh chính thức.
 
     **Đánh giá phụ:** Người báo cáo không cần diễn đạt hoàn hảo vấn đề pháp lý. Bảo vệ áp dụng khi có cơ sở hợp lý và dùng kênh tương xứng với hoàn cảnh.
 <a id="protected-reporting-whistleblowing-c"></a>

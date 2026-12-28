@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">سراغ</span></strong></summary>
 
 - بعد کے ذرائع: [12. آئینی تصادم کے حل کا عمل](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process); [§17 نگہداشت کے نظم میں حکمرانی](../../../../core_02.050_governance_incentive_application.md#17-governance-under-stewardship-discipline) — جب انتقام یا رسائی کی رکاوٹ اعتراض اور جواب دہی کے راستوں کو بگاڑے۔
-- گروہی جزو: [محفوظ رپورٹنگ اور انتقامی کارروائی کی ممانعت](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- گروہی جزو: [محفوظ رپورٹنگ اور انتقامی کارروائی کی ممانعت](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - ساتھ پڑھیں:
-  - [محفوظ رپورٹنگ (بدعنوانی کا انکشاف)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
-  - [اعتراض پذیری](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [جواب دہی](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [شواہد کا تحفظ](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [طریقہ کار کی انصاف پسندی](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness),
-  - [ازالہ اور اصلاح](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [نظام پر قبضہ](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture).
+  - [محفوظ رپورٹنگ (بدعنوانی کا انکشاف)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing),
+  - [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [جواب دہی](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [شواہد کا تحفظ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [طریقہ کار کی انصاف پسندی](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness),
+  - [ازالہ اور اصلاح](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [نظام پر قبضہ](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture).
 
 </details>
 
@@ -28,13 +28,13 @@
 
 - **یہ کیا ہے**
   - **دائرے میں:**
-    - **شامل ہے:** محفوظ رپورٹنگ، شواہد کے تحفظ، آڈٹ میں شرکت، اعتراض، جائزے یا ازالے تک رسائی سے مادی طور پر متعلق کوئی انتقام، دھمکی، سزا، اخراج، ساکھ کو نقصان، رسائی سے انکار، ریکارڈ میں ہیر پھیر یا عمل میں رکاوٹ۔ [شواہد کا تحفظ](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
+    - **شامل ہے:** محفوظ رپورٹنگ، شواہد کے تحفظ، آڈٹ میں شرکت، اعتراض، جائزے یا ازالے تک رسائی سے مادی طور پر متعلق کوئی انتقام، دھمکی، سزا، اخراج، ساکھ کو نقصان، رسائی سے انکار، ریکارڈ میں ہیر پھیر یا عمل میں رکاوٹ۔ [شواہد کا تحفظ](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
     - **قاعدہ:** محفوظ رپورٹنگ یا جائزے میں شرکت سے مادی طور پر متعلق منفی کارروائی یا رکاوٹ روکیں۔
     - **دفاع نہیں:** انتقام مخالف نام مؤثر تحفظ ثابت نہیں کرتا۔
   - **دائرے سے باہر:** محفوظ رپورٹنگ یا جائزے میں شرکت سے مادی تعلق کے بغیر معمول کی کارکردگی، شیڈول یا وسائل کی تقسیم۔
 <a id="protected-reporting-retaliation-and-access-interference-a"></a>
 - **پیمائش اور جائزہ**
-  - **بنیادی پیمانہ:** [جواب دہی کی پیمائش کا خاندان](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — کیا انعامی ڈھانچے، بازار کی طاقت اور جواب دہی فرائض کو حقیقی رکھتے ہیں؟
+  - **بنیادی پیمانہ:** [جواب دہی کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — کیا انعامی ڈھانچے، بازار کی طاقت اور جواب دہی فرائض کو حقیقی رکھتے ہیں؟
 
     **بنیادی جائزہ:** بالواسطہ اور تاخیر سے ہونے والا انتقام شامل کریں۔ مثالیں
 
@@ -45,7 +45,7 @@
     - انحصار سے دباؤ ڈالنا
     - رازداری کا غلط استعمال
     - رپورٹ کنندہ یا دعوے دار کو تھکانے کے لیے عمل میں تاخیر
-  - **ثانوی پیمانہ:** [محفوظ رپورٹنگ (بدعنوانی کا انکشاف)](../../../../definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [اعتراض پذیری](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [طریقہ کار کی انصاف پسندی](../../../../definitions/community_and_fairness.md#defp-s31-procedural-fairness), [نظام پر قبضہ](../../../../definitions/capture_and_resistance.md#defc-s102-system-capture) — معاون پیمانے جو کاغذی پالیسیوں کے باوجود انتقام مخالف نظم کو ناکام کر سکتے ہیں۔
+  - **ثانوی پیمانہ:** [محفوظ رپورٹنگ (بدعنوانی کا انکشاف)](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s21-protected-reporting-whistleblowing), [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [طریقہ کار کی انصاف پسندی](../../../../z_subcore_definitions/community_and_fairness.md#defp-s31-procedural-fairness), [نظام پر قبضہ](../../../../z_subcore_definitions/capture_and_resistance.md#defc-s102-system-capture) — معاون پیمانے جو کاغذی پالیسیوں کے باوجود انتقام مخالف نظم کو ناکام کر سکتے ہیں۔
 
     **ثانوی جائزہ:** جب رسائی کی رکاوٹ واقعی رپورٹ، جائزہ یا ازالہ روکے تو اسے انتقام سے قریبی متعلق سمجھیں۔
 <a id="protected-reporting-retaliation-and-access-interference-c"></a>

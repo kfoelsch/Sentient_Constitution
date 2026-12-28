@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
 - దీనితో చదవండి: [ఉత్పాదక సామర్థ్యం](../../../core_05.040_band_continuity.md#productive-capacity-constitutional), [రాజ్యాంగ సమర్థత](../../../core_05.040_band_continuity.md#constitutional-efficiency), మరియు [నివారించదగిన భారం](../../../core_05.040_band_continuity.md#avoidable-burden) — [అధ్యాయం ఒకటి §11.1.3 బాధ్యతాయుత నిర్వహణ మరియు ఆపరేటర్ వర్తింపు](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) కింద ధర్మబద్ధ బహుమతి ట్రాకింగ్‌కు రాజ్యాంగ వారెంట్; ఒక వాది సామర్థ్యం లేదా సమర్థత లాభాలతో ప్రత్యేకతను సమర్థించిన చోట, ఆ వాదనలు [§11.1.5 రాజ్యాంగ ఫలిత వాదనల క్రమశిక్షణ](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline) కింద ఫలిత-జాడగా ఉండాలి.
-- ప్రత్యక్ష రాజ్యాంగ ప్రభావం ఉన్న ఆవిష్కరణలకు, ప్రజా ప్రయోజనాన్ని అధ్యాయం ఎనిమిది కింద సహకార పరిమాణం కొలతగా [జీవితకాల సమాన యూనిట్ (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ)తో అంచనా వేయవచ్చు.
+- ప్రత్యక్ష రాజ్యాంగ ప్రభావం ఉన్న ఆవిష్కరణలకు, ప్రజా ప్రయోజనాన్ని అధ్యాయం ఎనిమిది కింద సహకార పరిమాణం కొలతగా [జీవితకాల సమాన యూనిట్ (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ)తో అంచనా వేయవచ్చు.
 
 </details>
 
@@ -30,8 +30,8 @@
       - సమీక్ష-యోగ్యం; మరియు
       - సమర్థించబడినది.
     - ఆపాదన మినహాయింపు కాదు; క్రెడిట్, మూల చరిత్ర ఏ మినహాయింపు ముగిసిన తర్వాత కూడా ఉండవచ్చు.
-    - బహుమతి నిర్మాణాలు [శ్రేయస్సు](../../../core_05.040_band_continuity.md#wellbeing), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), లేదా [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency)ను ప్రభావితం చేయగల చోట వర్తిస్తుంది.
-  - **దీనిపై ఆధారపడుతుంది:** [ఆవశ్యకత](../../../definitions/harm_and_proportionality.md#necessity), [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality), మరియు [వ్యవస్థాగత లాక్-ఇన్](../../../core_05.040_band_continuity.md#systemic-lock-in) — నిర్మాణాత్మక పరిమితులు. ఏ మినహాయింపైనా ఆవశ్యకత, అనుపాతతతో సమర్థించబడాలి, మరియు వాడుకపై నియంత్రణ ఇలా గట్టిపడకూడదు:
+    - బహుమతి నిర్మాణాలు [శ్రేయస్సు](../../../core_05.040_band_continuity.md#wellbeing), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), లేదా [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)ను ప్రభావితం చేయగల చోట వర్తిస్తుంది.
+  - **దీనిపై ఆధారపడుతుంది:** [ఆవశ్యకత](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), మరియు [వ్యవస్థాగత లాక్-ఇన్](../../../core_05.040_band_continuity.md#systemic-lock-in) — నిర్మాణాత్మక పరిమితులు. ఏ మినహాయింపైనా ఆవశ్యకత, అనుపాతతతో సమర్థించబడాలి, మరియు వాడుకపై నియంత్రణ ఇలా గట్టిపడకూడదు:
     - శాశ్వత కొరత;
     - వ్యవస్థాగత లాక్-ఇన్; లేదా
     - మరమ్మత్తు, అంతర్‌చర్యాయోగ్యత, నేర్చుకోవడం, భద్రతా పని, సత్యబద్ధ బహిర్గతం, లేదా దిగువ ప్రయోగాన్ని అణచడం.
@@ -49,7 +49,7 @@
     **ప్రాథమిక అంచనా:** ఆవిష్కరణ-బహుమతి వాదనలను ఈ క్రమంలో అంచనా వేయండి:
     1. **నిజమైన సహకారం గుర్తించండి:** అభివృద్ధి భారం, బహిర్గతం సరిపోవడం, ప్రజా ప్రయోజనం అంచనా వేయండి. బహుమతికి నిజమైన సహకారం, స్వతంత్ర అవగాహన, ఆడిట్, తర్వాత అమలుకు తగిన బహిర్గతం కావాలి — సమర్థించబడిన తాత్కాలిక పరిమితులకు మాత్రమే లోబడి.
     2. **ఆపాదనను మినహాయింపు నుండి వేరు చేయండి:** ఒక వాది ఏ మినహాయింపు కాలం ముగిసిన తర్వాత క్రెడిట్, మూలం, గుర్తింపు ఉంచుకోవచ్చు. ఆ ఆసక్తులు స్వయంగా మరమ్మత్తు, పునర్వినియోగం, అనుకూలత, పరిశోధన, విద్య, వలస, లేదా ప్రజా-ప్రయోజన అమలుపై నియంత్రణను సమర్థించవు.
-    3. **ఆవశ్యకత, అనుపాతత పరీక్షించండి:** ప్రత్యేకత అసలు కావాలా అని అడగండి. అదే లేదా ఎక్కువ ప్రజా ప్రయోజనం తక్కువ-నియంత్రణ బహుమతి సాధనాల ద్వారా రాగలదా అని అడగండి. ఏ మినహాయింపైనా [ఆవశ్యకత](../../../definitions/harm_and_proportionality.md#necessity) మరియు [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality) కింద సంకుచితం, కాల-పరిమితం, సమీక్ష-యోగ్యం కావాలి.
+    3. **ఆవశ్యకత, అనుపాతత పరీక్షించండి:** ప్రత్యేకత అసలు కావాలా అని అడగండి. అదే లేదా ఎక్కువ ప్రజా ప్రయోజనం తక్కువ-నియంత్రణ బహుమతి సాధనాల ద్వారా రాగలదా అని అడగండి. ఏ మినహాయింపైనా [ఆవశ్యకత](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) మరియు [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) కింద సంకుచితం, కాల-పరిమితం, సమీక్ష-యోగ్యం కావాలి.
     4. **సందర్భానికి స్కేల్ చేయండి:** విశ్లేషణను ఇలా సర్దుబాటు చేయండి:
        - వ్యవస్థ వర్గం;
        - [ఆధారపడటం](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - అసమతుల్యత గుర్తింపు: [అధ్యాయం ఒకటి §11.3 అసమతుల్యత గుర్తింపు](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection).
 - క్రియాశీల సరిదిద్దు మరియు స్వాధీన పెంపు: [అధ్యాయం ఒకటి §11.4 అసమతుల్యత సరిదిద్దు మరియు స్వాధీన స్పందన](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response).
 - క్లస్టర్ భాగం: [ప్రోత్సాహక అనుగుణత, ప్రతినిధి సమగ్రత, మరియు ఆగంతుక సెటిల్‌మెంట్](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- దీనితో చదవండి: [*పాలన నిర్మాణం, పర్యవేక్షణ, ఆధారపడటం, వికేంద్రీకరణ, కేంద్రీకరణ, మార్కెట్ నిర్మాణం, మరియు నిష్క్రమణ-మార్గ సమగ్రత*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) ఆధారపడటం, కేంద్రీకరణ, పాలన-రూప ప్రోత్సాహకాలు, లేదా నిష్క్రమణ-నాణ్యత విశ్లేషణ భౌతికంగా పరిధిలో ఉన్న చోట; [అధ్యాయం ఐదు *ఆగంతుక వాదన, ఈవెంట్-ఒప్పంద మార్కెట్, అవకాశ ఆట, మరియు లోపలి ప్రయోజనం*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) ఆగంతుక నిర్మాణాలు భౌతికంగా పరిధిలో ఉన్న చోట; వ్యవస్థ స్వాధీనం, ప్రతినిధి విచలనం, సత్యం (రాజ్యాంగ పరిమితి), జ్ఞాన సమగ్రత, మరియు అర్థవంతమైన కర్తృత్వం.
+- దీనితో చదవండి: [*పాలన నిర్మాణం, పర్యవేక్షణ, ఆధారపడటం, వికేంద్రీకరణ, కేంద్రీకరణ, మార్కెట్ నిర్మాణం, మరియు నిష్క్రమణ-మార్గ సమగ్రత*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) ఆధారపడటం, కేంద్రీకరణ, పాలన-రూప ప్రోత్సాహకాలు, లేదా నిష్క్రమణ-నాణ్యత విశ్లేషణ భౌతికంగా పరిధిలో ఉన్న చోట; [అధ్యాయం ఐదు *ఆగంతుక వాదన, ఈవెంట్-ఒప్పంద మార్కెట్, అవకాశ ఆట, మరియు లోపలి ప్రయోజనం*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) ఆగంతుక నిర్మాణాలు భౌతికంగా పరిధిలో ఉన్న చోట; వ్యవస్థ స్వాధీనం, ప్రతినిధి విచలనం, సత్యం (రాజ్యాంగ పరిమితి), జ్ఞాన సమగ్రత, మరియు అర్థవంతమైన కర్తృత్వం.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [ప్రమాదం](../../../core_05.040_band_continuity.md#risk);
     - [హాని](../../../core_05.035_band_accountability.md#harm); మరియు
-    - [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     ఈ క్లస్టర్ కింద మరింత నిర్దిష్ట శిశు అంశం భౌతికంగా పందెంలో ఉన్నప్పుడు, ఆ శిశు అంచనా మార్గం అనుసరించండి.
-  - **ద్వితీయ కొలత:** [శ్రేయస్సు](../../../core_05.040_band_continuity.md#wellbeing), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency) — నామమాత్ర లక్ష్యాలు తీరినట్టు కనిపించినా అనుగుణతను ఓడించగల సహ-కొలతలు.
+  - **ద్వితీయ కొలత:** [శ్రేయస్సు](../../../core_05.040_band_continuity.md#wellbeing), [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [జ్ఞాన సమగ్రత](truth_and_publication.md#జఞన-సమగరత), మరియు [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — నామమాత్ర లక్ష్యాలు తీరినట్టు కనిపించినా అనుగుణతను ఓడించగల సహ-కొలతలు.
 
     **ద్వితీయ అంచనా:** ప్రాథమిక కొలత చూసేటప్పుడు, అధికారిక స్కోర్లు బాగుండినా ఈ సహ-కొలతలు ఇంకా అసమతుల్యత చూపిస్తున్నాయా అని అడగండి. [వ్యవస్థ స్వాధీనం](../../../core_05.040_band_continuity.md#system-capture) చేర్చండి (భౌతికంగా పరిధిలో ఉన్న చోట సవాలు లేదా పర్యవేక్షణను ఓడించే కేంద్రీకృత లేదా దాచిన నియంత్రణ నిర్మాణాలు).
   - **తృతీయ కొలత:** [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) — బహుమతి మార్గాలు, మెట్రిక్‌లు, లేదా పాలన సంకేతాలు నిజమైన రాజ్యాంగ ఫలితాలను భర్తీ చేసే చోట.
@@ -206,7 +206,7 @@
 
 - **అది ఏమిటి**
   - **పరిధిలో:** కర్తలు, ఆపరేటర్లు, లేదా ఘటక భాగాలపై పని చేసే ప్రోత్సాహక నిర్మాణాలు — ఆలస్య, సముదాయ ప్రభావాల అంతటా ప్రవర్తనను ఊహించదగిన విధంగా రూపొందించే బహుమతి మార్గాలు, లక్ష్యాలు, పాలన సంకేతాలు, సమాన నిర్మాణాలు.
-  - **దీనిపై ఆధారపడుతుంది:** [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [విశ్వాసం](../../../core_05.040_band_continuity.md#trust), మరియు [అర్థవంతమైన కర్తృత్వం](../../../definitions/agency_consent_expression.md#meaningful-agency) — నిర్మాణాత్మక అనుగుణత లక్ష్యాలు. ప్రోత్సాహక నిర్మాణాలు ఈ పరిమితులతో, సమర్థించదగిన [విశ్వాసం](../../../core_05.040_band_continuity.md#trust)కు అనుకూలమైన వ్యవస్థాగత స్థిరత్వంతో అనుగుణంగా ఉండాలి.
+  - **దీనిపై ఆధారపడుతుంది:** [భద్రత (పరిమితి)](../../../core_05.040_band_continuity.md#safety-constraint), [సత్యం (రాజ్యాంగ పరిమితి)](truth_and_publication.md#సతయ-రజయగ-పరమత), [విశ్వాసం](../../../core_05.040_band_continuity.md#trust), మరియు [అర్థవంతమైన కర్తృత్వం](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — నిర్మాణాత్మక అనుగుణత లక్ష్యాలు. ప్రోత్సాహక నిర్మాణాలు ఈ పరిమితులతో, సమర్థించదగిన [విశ్వాసం](../../../core_05.040_band_continuity.md#trust)కు అనుకూలమైన వ్యవస్థాగత స్థిరత్వంతో అనుగుణంగా ఉండాలి.
   - **పరిధి బయట:** భద్రత, సత్యం, విశ్వాసం, లేదా అర్థవంతమైన కర్తృత్వం పరిమితులకు వ్యతిరేకంగా ఆలస్య లేదా సముదాయ ప్రవర్తనను రూపొందించని స్వల్ప-క్షితిజ స్థానిక బహుమతి సర్దుబాటు.
   - **దీనితో చదవండి:** స్కోర్లు లేదా మెట్రిక్‌లు ఆ పరిమితులకు వ్యతిరేకంగా నిజమైన ఫలితాలను దాచగల చోట [ప్రతినిధి విచలనం](materiality_and_scrutiny.md#పరతనధ-వచలన) — [ప్రోత్సాహక అనుగుణత](markets_incentives_innovation.md#పరతసహక-అనగణత) తృతీయ స్థాయిలో యాజమాన్యం.
 - **కొలవడం మరియు అంచనా వేయడం ఎలా**
@@ -231,7 +231,7 @@
 
 - గమ్యం: సూత్రాలు: [అధ్యాయం ఒకటి §11.5 ఆగంతుక వాదనలు, అవకాశ ఆటలు, మరియు ఈవెంట్-ఒప్పంద మార్కెట్లు](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - క్లస్టర్ భాగం: [ప్రోత్సాహక అనుగుణత, ప్రతినిధి సమగ్రత, మరియు ఆగంతుక సెటిల్‌మెంట్](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- దీనితో చదవండి: [ప్రోత్సాహక అనుగుణత](markets_incentives_innovation.md#పరతసహక-అనగణత); [ఆగంతుక వాదన, ఈవెంట్-ఒప్పంద మార్కెట్, అవకాశ ఆట, మరియు లోపలి ప్రయోజనం](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- దీనితో చదవండి: [ప్రోత్సాహక అనుగుణత](markets_incentives_innovation.md#పరతసహక-అనగణత); [ఆగంతుక వాదన, ఈవెంట్-ఒప్పంద మార్కెట్, అవకాశ ఆట, మరియు లోపలి ప్రయోజనం](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *సాధారణ మాటల్లో: పందెాలు, అంచనా మార్కెట్లు, అవకాశ-ఆధారిత చెల్లింపులు చట్టవిరుద్ధ హాని, లోపలి శక్తి, లేదా ప్రజా లేదా ఫిడ్యూషరీ నిర్ణయాలను వంచడానికి బహుమతి ఇవ్వకూడదు.*
 
 - **అది ఏమిటి**
-  - **పరిధిలో:** భౌతికంగా సంబంధితమైన చోట [ఆగంతుక వాదన](../../../definitions/markets_incentives_innovation.md#contingent-claim) నిర్మాణాలు, [అవకాశ ఆట](../../../definitions/markets_incentives_innovation.md#game-of-chance) మరియు [ఈవెంట్-ఒప్పంద మార్కెట్](../../../definitions/markets_incentives_innovation.md#event-contract-market) రూపాలు సహా.
+  - **పరిధిలో:** భౌతికంగా సంబంధితమైన చోట [ఆగంతుక వాదన](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) నిర్మాణాలు, [అవకాశ ఆట](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) మరియు [ఈవెంట్-ఒప్పంద మార్కెట్](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) రూపాలు సహా.
   - **పరిధి బయట:**
     - ఆగంతుక-వాదన, అవకాశ-ఆట, లేదా ఈవెంట్-ఒప్పంద రూపాలు కాని సాధారణ స్థిర-కర్తవ్య ఒప్పందాలు లేదా మార్పిడులు; లేదా
     - మార్కెట్ సంకేతాలుగా మాత్రమే సెటిల్‌మెంట్ ధరలు లేదా ఆడ్స్ —
@@ -250,20 +250,20 @@
   - **ప్రాథమిక కొలత:** [జవాబుదారీతనం కొలత కుటుంబం](apex_accountability_leg.md#accountability-measurement-family) — *బహుమతి నిర్మాణాలు, మార్కెట్ శక్తి, సమాధానం చెప్పే తనం కర్తవ్యాలను నిజంగా ఉంచుతున్నాయా?* ఇక్కడ అడగండి పందెాలు, అంచనా మార్కెట్లు, అవకాశ-ఆధారిత చెల్లింపులు చట్టవిరుద్ధ హాని, లోపలి శక్తి, లేదా ప్రజా లేదా ఫిడ్యూషరీ నిర్ణయాలను వంచడానికి బహుమతి ఇవ్వకుండా ఉంటున్నాయా.
 
     **ప్రాథమిక అంచనా:** అలాంటి వ్యవస్థలు [అధ్యాయం ఒకటి §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets) తీరాలి, ఇందులో:
-    - సంజ్ఞ ప్రాణులు పందెం వేయగల లేదా సెటిల్ చేయగల అంతర్లీన ఈవెంట్‌లకు [ఆవశ్యకత](../../../definitions/harm_and_proportionality.md#necessity) మరియు [అనుపాతత](../../../definitions/harm_and_proportionality.md#proportionality) వర్తింపజేయండి;
+    - సంజ్ఞ ప్రాణులు పందెం వేయగల లేదా సెటిల్ చేయగల అంతర్లీన ఈవెంట్‌లకు [ఆవశ్యకత](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) మరియు [అనుపాతత](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) వర్తింపజేయండి;
     - ఫలిత-పరిష్కారం న్యాయంగా, స్వతంత్రంగా ఉంచండి — సాధ్యమైన చోట ఒకటి కంటే ఎక్కువ మూలం వాడండి, వివాద మార్గాలు సవాలుకు తెరిచి ఉంచండి;
     - ఏ కర్తైనా ఎంత కేంద్రీకరణ, లివరేజ్, బహిర్గతం తీసుకోగలరో పరిమితం చేయండి, సంజ్ఞ ప్రాణులు, విస్తృత వ్యవస్థ ఎంత హానితీయమో దానికి స్కేల్ చేసి;
     - సమన్వయం, అధిక-స్కేల్ షరతుల కింద దుర్వినియోగం చూడండి; మరియు
     - ధరలు, ఆడ్స్‌ను మార్కెట్ సంకేతాలుగా మాత్రమే పరిగణించండి — స్వయంగా సత్యం లేదా అనుసరణ రుజువుగా కాదు; ఇతర అధిక-ప్రభావ నిర్ణయాలే సాక్ష్యం ప్రమాణాలు వాడండి.
-  - **ద్వితీయ కొలత:** [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [పరిష్కార మార్గాల స్వాధీనం](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), మరియు [లోపలి ప్రయోజనం](../../../definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 రూపకల్పన నియంత్రణలు తీరినట్టు కనిపించినా ఆగంతుక-సెటిల్‌మెంట్ అనుగుణతను ఓడించగల సమగ్రత ఓవర్‌లేలు.
+  - **ద్వితీయ కొలత:** [ప్రమాదం](../../../core_05.040_band_continuity.md#risk), [పరిష్కార మార్గాల స్వాధీనం](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), మరియు [లోపలి ప్రయోజనం](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 రూపకల్పన నియంత్రణలు తీరినట్టు కనిపించినా ఆగంతుక-సెటిల్‌మెంట్ అనుగుణతను ఓడించగల సమగ్రత ఓవర్‌లేలు.
 
     **ద్వితీయ అంచనా:** ప్రాథమిక కొలత చూసేటప్పుడు, ఈ ఓవర్‌లేలు ఇంకా అసమతుల్యత చూపిస్తున్నాయా అని అడగండి:
     - ఫలిత-మానిప్యులేషన్ [ప్రమాదం](../../../core_05.040_band_continuity.md#risk);
-    - [పరిష్కార మార్గాల స్వాధీనం](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); లేదా
-    - [లోపలి ప్రయోజనం](../../../definitions/markets_incentives_innovation.md#insider-advantage) లేదా ఇతర ప్రత్యేక-సమాచార మార్గాలు.
+    - [పరిష్కార మార్గాల స్వాధీనం](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); లేదా
+    - [లోపలి ప్రయోజనం](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) లేదా ఇతర ప్రత్యేక-సమాచార మార్గాలు.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **ఏది నిలవాలి**
-  - **ప్రాథమిక వైఫల్యం:** [ఆగంతుక వాదన](../../../definitions/markets_incentives_innovation.md#contingent-claim), [అవకాశ ఆట](../../../definitions/markets_incentives_innovation.md#game-of-chance), లేదా [ఈవెంట్-ఒప్పంద మార్కెట్](../../../definitions/markets_incentives_innovation.md#event-contract-market) లోపల సెటిల్‌మెంట్ నిర్మాణాలు ఊహించదగిన విధంగా బహుమతి ఇచ్చేవి:
+  - **ప్రాథమిక వైఫల్యం:** [ఆగంతుక వాదన](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [అవకాశ ఆట](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance), లేదా [ఈవెంట్-ఒప్పంద మార్కెట్](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) లోపల సెటిల్‌మెంట్ నిర్మాణాలు ఊహించదగిన విధంగా బహుమతి ఇచ్చేవి:
     - చట్టవిరుద్ధ హాని;
     - ప్రజా-కాని శక్తి నుండి అవినీతి ప్రయోజనం; లేదా
     - ఫిడ్యూషరీ లేదా ప్రజా నిర్ణయాల భౌతిక వక్రీకరణ

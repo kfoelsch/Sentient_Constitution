@@ -12,15 +12,15 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
 
 - بالائی حوالے: [باب دوم §3.1 انصاف](../../../../core_02.000_values_principles.md#31-fairness) (2.000 §3.1) — [باب دوم §3.1.3 منصفانہ سلوک](../../../../core_02.000_values_principles.md#313-fair-treatment) (2.000 §3.1.3).
 - زیریں روابط: [12. آئینی تصادم کے حل کا عمل](../../../../core_02.020_interaction_interpretation.md#12-constitutional-collision-resolution-process) اور [باب دوم §12.1.5 حقوق کے تصادم کے فیصلے کا امتحان](../../../../core_02.020_interaction_interpretation.md#1215-rights-collision-decision-test) (2.020 §12.1.5) — عمل، وجوہ اور نظرثانی حقوق کے تصادم کے فیصلے کی سالمیت برقرار رکھتے ہیں۔
-- گروہ کا جزو: [تابع گروہ موضوعی اور طریقہ کار کا انصاف](../../../../definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
+- گروہ کا جزو: [تابع گروہ موضوعی اور طریقہ کار کا انصاف](../../../../z_subcore_definitions/community_and_fairness.md#defp-s3-fairness-protected-characteristics-and-nondiscrimination).
 - ساتھ پڑھیں:
-  - [مناسب قانونی عمل](../../../../definitions/accountability_and_redress.md#defa-s18-due-process),
-  - [اعتراض پذیری](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [جواب دہی](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [آڈٹ پذیری](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [فیصلہ اور تنازع حل](../../../../definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
-  - [ازالہ اور اصلاح](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), اور
-  - [موضوعی انصاف](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness).
+  - [مناسب قانونی عمل](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process),
+  - [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [جواب دہی](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [آڈٹ پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [فیصلہ اور تنازع حل](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s11-adjudication-and-dispute-resolution),
+  - [ازالہ اور اصلاح](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation), اور
+  - [موضوعی انصاف](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness).
 
 </details>
 
@@ -35,21 +35,21 @@ AI-assisted, unreviewed translation draft. Source: definitions/community_and_fai
     - **قاعدہ:** سیاق میں حقوق کو نمایاں طور پر متاثر کرنے والے فیصلوں پر مطلوبہ عمل لاگو کریں۔
     - **دفاع نہیں:** مطلوبہ تحفظ ناکام ہوں تو رسمی طور پر درج عمل انصاف ثابت نہیں کرتا۔
   - **دائرے سے باہر:**
-    - صرف نتائج کا تقابل کرنے والا [موضوعی انصاف](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)؛ یا
+    - صرف نتائج کا تقابل کرنے والا [موضوعی انصاف](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)؛ یا
     - حقوق کو نمایاں متاثر کرنے والے فیصلے سے باہر معمول کی شائستہ گفتگو۔
 
 <a id="procedural-fairness-constitutional-a"></a>
 
 - **بنیادی پیمانہ**
-  - **شرکت کی پیمائش کا خاندان:** [شرکت کی پیمائش کا خاندان](../../../../definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — کیا متاثرہ ذی احساس ہستیاں آواز، رسائی، دیانت دار مشاورت، سیکھنے اور رازداری کے ذریعے منصفانہ حصہ لے سکتی ہیں؟ دیکھیں کہ وہ عملاً فیصلہ سمجھ، چیلنج اور نظرثانی حاصل کر سکتی ہیں۔
+  - **شرکت کی پیمائش کا خاندان:** [شرکت کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_participation_leg.md#measuring-participation-preamble-measurement-family) — کیا متاثرہ ذی احساس ہستیاں آواز، رسائی، دیانت دار مشاورت، سیکھنے اور رازداری کے ذریعے منصفانہ حصہ لے سکتی ہیں؟ دیکھیں کہ وہ عملاً فیصلہ سمجھ، چیلنج اور نظرثانی حاصل کر سکتی ہیں۔
 
     **بنیادی جائزہ:** اس فیصلے میں ان صلاحیتوں کا عملی جائزہ لیں۔
 
   - **ثانوی پیمانہ:** رسمی مراحل موجود ہوں تب بھی یہ عوامل منصفانہ عمل کو ناکام کر سکتے ہیں۔
-    - [موضوعی انصاف](../../../../definitions/community_and_fairness.md#defp-s35-substantive-fairness)
-    - [اعتراض پذیری](../../../../definitions/accountability_and_redress.md#defa-s17-contestability)
-    - [مناسب قانونی عمل](../../../../definitions/accountability_and_redress.md#defa-s18-due-process)
-    - [آڈٹ پذیری](../../../../definitions/transparency_and_audit.md#defo11-auditability)
+    - [موضوعی انصاف](../../../../z_subcore_definitions/community_and_fairness.md#defp-s35-substantive-fairness)
+    - [اعتراض پذیری](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability)
+    - [مناسب قانونی عمل](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s18-due-process)
+    - [آڈٹ پذیری](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability)
 
     **ثانوی جائزہ:** عمل کو نمایاں اثر، عجلت، انحصار، خطرے اور واپس پلٹنے کی صلاحیت کے مطابق رکھیں۔ ہنگامی یا عملی حدود وقت یا صورت کو صرف جائز حد تک بدل سکتی ہیں۔ جہاں لازم ہو بعد کی نظرثانی، وجوہ اور بحالی محفوظ رکھیں۔
 

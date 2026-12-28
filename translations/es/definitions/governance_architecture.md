@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/governance_architecture.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/governance_architecture.md)
 
 # Governance Architecture
 

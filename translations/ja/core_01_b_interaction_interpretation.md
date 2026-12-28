@@ -23,17 +23,17 @@
 
 - [憲法上の四本柱](core_00_preamble.md#constitutional-tetrad) — [重要な利害の大きさ](core_00_preamble.md#material-stake)に応じて調整される**参加**、**監督**、**説明責任**、**適時性**
 - [二つの憲法上の目的](core_00_preamble.md#two-constitutional-aims) — [繁栄](core_00_preamble.md#flourishing)と[継続性](core_00_preamble.md#continuity)（コーパスの他所にある運用上またはプロトコル上の継続性とは異なる、憲法上の**継続性の目的**）
-- [重要な利害の大きさ](core_00_preamble.md#material-stake) — 四本柱の義務に関する影響、依存、リスクの尺度。統合的な重要性（[重要性](../../definitions/materiality_and_scrutiny.md#materiality)）および以下の第5章の項目と併せて読むこと
+- [重要な利害の大きさ](core_00_preamble.md#material-stake) — 四本柱の義務に関する影響、依存、リスクの尺度。統合的な重要性（[重要性](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)）および以下の第5章の項目と併せて読むこと
 
 **第5章の代理定義**（O/M/A/Cの充足 — 実質的に関連する場合は第2章から第4章にわたって追跡すること）：
 
 - [ウェルビーイング](../../core_05.040_band_continuity.md#wellbeing)（繁栄の目的）
-- [監督](../../definitions/apex_oversight_leg.md#oversight)、[説明責任](definitions/apex_accountability_leg.md#accountability)、[異議申立可能性](../../definitions/accountability_and_redress.md#contestability)、[ガバナンス](../../core_05.035_band_accountability.md#governance)、[分類に応じたガバナンス](definitions/materiality_and_scrutiny.md#分類に応じた統治)
-- [重要な](definitions/materiality_and_scrutiny.md#実質)、[重要な影響](definitions/materiality_and_scrutiny.md#実質的影響)、[重要なリスク](definitions/materiality_and_scrutiny.md#実質的リスク)、[重要性](../../definitions/materiality_and_scrutiny.md#materiality)（ウィジェットでは**重要性**と表示）、[システム上の重要性](../../core_05.040_band_continuity.md#systemic-materiality) — クラスター：[重要性、影響、リスク、代理指標の完全性](definitions/materiality_and_scrutiny.md#実質性影響リスクおよび代替指標の誠実性)
+- [監督](../../z_subcore_definitions/apex_oversight_leg.md#oversight)、[説明責任](definitions/apex_accountability_leg.md#accountability)、[異議申立可能性](../../z_subcore_definitions/accountability_and_redress.md#contestability)、[ガバナンス](../../core_05.035_band_accountability.md#governance)、[分類に応じたガバナンス](definitions/materiality_and_scrutiny.md#分類に応じた統治)
+- [重要な](definitions/materiality_and_scrutiny.md#実質)、[重要な影響](definitions/materiality_and_scrutiny.md#実質的影響)、[重要なリスク](definitions/materiality_and_scrutiny.md#実質的リスク)、[重要性](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)（ウィジェットでは**重要性**と表示）、[システム上の重要性](../../core_05.040_band_continuity.md#systemic-materiality) — クラスター：[重要性、影響、リスク、代理指標の完全性](definitions/materiality_and_scrutiny.md#実質性影響リスクおよび代替指標の誠実性)
 
 **第5章§3の主要な依存クラスター**（共同適用グループ — 実質的に関連する場合は第2章から第4章と併せて読むこと）：
 
-- [ステークホルダーの地位と重み](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight)（ステークホルダー・システム参加レイヤー）
+- [ステークホルダーの地位と重み](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight)（ステークホルダー・システム参加レイヤー）
 - [憲法上の契約レイヤー](definitions/corpus_and_authority.md#憲法契約層)および[ガバナンス構造、監督、依存、分散化、集中、マーケット構造、退出経路の完全性](../../core_05.035_band_accountability.md#governance-architecture-decentralization-and-concentration)
 - [コーパスと権限の序列](definitions/corpus_and_authority.md#defi1-コーパスと権限スタック)
 - [説明責任、異議申立可能性、集団的説明責任の不全](definitions/apex_accountability_leg.md#accountability)
@@ -167,8 +167,8 @@ flowchart TB
 
 *適用範囲。* [§13.1 中核的なトレードオフ原則](#131-中核的なトレードオフ原則) — トレードオフの手順における必要性、損害の最小化、損害の定義。
 
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [損害の最小化（トレードオフの選択）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [損害の最小化（トレードオフの選択）](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [損害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 
 </details>
@@ -228,10 +228,10 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [実行可能性](../../definitions/harm_and_proportionality.md#feasibility) · [O](../../definitions/harm_and_proportionality.md#feasibility) · [M](../../definitions/harm_and_proportionality.md#feasibility-a) · [A](../../definitions/harm_and_proportionality.md#feasibility-a) · [C](../../definitions/harm_and_proportionality.md#feasibility-c)
-- [自由（境界づけられた行為主体性）](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../definitions/agency_consent_expression.md#freedom-bounded-agency-c)
-- [実質的な行為主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [実行可能性](../../z_subcore_definitions/harm_and_proportionality.md#feasibility) · [O](../../z_subcore_definitions/harm_and_proportionality.md#feasibility) · [M](../../z_subcore_definitions/harm_and_proportionality.md#feasibility-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#feasibility-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#feasibility-c)
+- [自由（境界づけられた行為主体性）](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency) · [O](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency) · [M](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency-c)
+- [実質的な行為主体性](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [O](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [M](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -254,7 +254,7 @@ flowchart TB
 - 権利に実質的な影響が及ぶ場合の、コスト削減だけを理由とする説明；
 - 制限がすでに存在しているという事実。
 
-**適用範囲。** 本項は、あらゆる憲法上の制限に適用される — [§13.1.5 権利衝突手続](#1315-rights-collision-decision-test)に基づく憲法上の衝突状況だけに限られない。制限によって[自由（境界づけられた行為主体性）](../../definitions/agency_consent_expression.md#freedom-bounded-agency)、[実質的な行為主体性](../../definitions/agency_consent_expression.md#meaningful-agency)または[同意](../../definitions/agency_consent_expression.md#consent)に実質的な負担が生じる場合、必要性の立証もそれに応じて厳格でなければならない。
+**適用範囲。** 本項は、あらゆる憲法上の制限に適用される — [§13.1.5 権利衝突手続](#1315-rights-collision-decision-test)に基づく憲法上の衝突状況だけに限られない。制限によって[自由（境界づけられた行為主体性）](../../z_subcore_definitions/agency_consent_expression.md#freedom-bounded-agency)、[実質的な行為主体性](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)または[同意](../../z_subcore_definitions/agency_consent_expression.md#consent)に実質的な負担が生じる場合、必要性の立証もそれに応じて厳格でなければならない。
 <a id="1312-harm-minimization"></a>
 ##### 13.1.2 害の最小化
 <details>
@@ -267,7 +267,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [害の最小化（トレードオフの選択）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [害の最小化（トレードオフの選択）](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [生態系の完全性](../../core_05.040_band_continuity.md#ecological-integrity) · [O](../../core_05.040_band_continuity.md#ecological-integrity) · [M](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-integrity-constitutional-c)
 - [生態系の回復能力](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [O](../../core_05.040_band_continuity.md#ecological-recovery-capacity) · [M](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [A](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-a) · [C](../../core_05.040_band_continuity.md#ecological-recovery-capacity-constitutional-c)
@@ -320,7 +320,7 @@ flowchart TB
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 - [リスク](../../core_05.040_band_continuity.md#risk) · [O](../../core_05.040_band_continuity.md#risk) · [M](../../core_05.040_band_continuity.md#risk-a) · [A](../../core_05.040_band_continuity.md#risk-a) · [C](../../core_05.040_band_continuity.md#risk-c)
 - [不可逆的な損害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [存亡に関わるリスク](../../core_05.040_band_continuity.md#existential-risk) · [O](../../core_05.040_band_continuity.md#existential-risk) · [M](../../core_05.040_band_continuity.md#existential-risk-a) · [A](../../core_05.040_band_continuity.md#existential-risk-a) · [C](../../core_05.040_band_continuity.md#existential-risk-c)
@@ -337,13 +337,13 @@ flowchart TB
 
 *平たく言えば、比例性とは、制限の規模が対処する損害の規模に見合っているかを確かめるものです。必要で損害を最小化する選択肢でも、その適用範囲、期間、強度が実際にかかっている利害に対して過剰なら、適切とはいえません。リスクが不可逆的、システム的、または依存関係を生み出すものであるほど、より強い正当化と精査が求められます。同じガバナンス不足を防ぐ原則は権力にも適用されます。認可された権限や重大な結果を伴う役割が大きいほど、説明責任と監督は強化されるべきであり、弱めてはなりません。*
 
-憲法上の**価値**に対する制限は、**第六章**の**権利の最低保障**を含み、[§13 憲法上の衝突を解決する手続](#13-憲法上の衝突解決プロセス)に基づく比較衡量の対象となるその他の原則および保障を含め、正当に対処される**損害**または**システムへの影響**の規模と可能性に比例し、**第五章**の[比例性](../../definitions/harm_and_proportionality.md#proportionality)と整合していなければなりません。
+憲法上の**価値**に対する制限は、**第六章**の**権利の最低保障**を含み、[§13 憲法上の衝突を解決する手続](#13-憲法上の衝突解決プロセス)に基づく比較衡量の対象となるその他の原則および保障を含め、正当に対処される**損害**または**システムへの影響**の規模と可能性に比例し、**第五章**の[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)と整合していなければなりません。
 
 **分類の最低基準。** いかなるシステムも、適用される最高分類が求める水準を下回るガバナンスを受けてはなりません。より低い行政上の表示によって、適用される最高のリスク、依存関係、権利、またはシステムへの影響の分類が要求する精査を軽減することはできません。
 
 **権限に応じた説明責任。** 比例性は、より大きな認可権限、重大な結果を伴う役割、または制度的影響力を持つ者へのガバナンス不足も禁じます。[説明責任](definitions/apex_accountability_leg.md#accountability)と[監督](definitions/apex_oversight_leg.md#oversight-constitutional)の強度は、その権限に応じて高めなければならず、低下させてはなりません。
 
-**強化された閾値。** 行為が不可逆的な損害、システム上の固定化、存亡に関わるリスク、または生態系回復能力の不可逆的な喪失のリスクをもたらす場合、システムは[強化審査](../../definitions/materiality_and_scrutiny.md#heightened-scrutiny)を適用し、実行可能な範囲で、正当化と可逆性について強化された閾値を設けなければなりません。
+**強化された閾値。** 行為が不可逆的な損害、システム上の固定化、存亡に関わるリスク、または生態系回復能力の不可逆的な喪失のリスクをもたらす場合、システムは[強化審査](../../z_subcore_definitions/materiality_and_scrutiny.md#heightened-scrutiny)を適用し、実行可能な範囲で、正当化と可逆性について強化された閾値を設けなければなりません。
 
 **さらなる引き上げ。** 次のような実質的に関連する指標が当てはまる場合、これらの閾値をさらに引き上げなければなりません。
 - 不可逆性への曝露
@@ -365,12 +365,12 @@ flowchart TB
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
-- [尊厳と平等な道徳的地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
+- [尊厳と平等な道徳的地位](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [O](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing) · [M](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [A](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-a) · [C](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing-c)
 - [残虐行為](../../core_05.035_band_accountability.md#cruelty) · [O](../../core_05.035_band_accountability.md#cruelty) · [M](../../core_05.035_band_accountability.md#cruelty-a) · [A](../../core_05.035_band_accountability.md#cruelty-a) · [C](../../core_05.035_band_accountability.md#cruelty-c)
 - [害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
 - [不可逆の害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -386,7 +386,7 @@ flowchart TB
 
 ###### 尊厳の諸原則
 
-**尊厳原則**は、続く二つの原則、すなわち[権利の床の最低基準原則](#rights-floor-minimums-principle)と[品位を損なう手続の禁止原則](#anti-degrading-process-principle)である。両者は[尊厳と平等な道徳的地位](../../definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing)を絶対的な最低線として実効化する。すべてのセンティエントから永久に奪ってはならないものと、あらゆる手続で各センティエントをどう扱うかを定める。最低限の生存アクセスと中核的な異議申立て、審査、上訴の権利は、スタンディングが尊重される者として扱われる最低条件であるため尊厳原則に属する。平等な地位そのものと、それを否定する根拠として使ってはならない保護対象は、[第VI-A条](../../core_06.005_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing)（*尊厳と平等な道徳的地位*）に定める。
+**尊厳原則**は、続く二つの原則、すなわち[権利の床の最低基準原則](#rights-floor-minimums-principle)と[品位を損なう手続の禁止原則](#anti-degrading-process-principle)である。両者は[尊厳と平等な道徳的地位](../../z_subcore_definitions/sentience_and_personhood.md#dignity-and-equal-moral-standing)を絶対的な最低線として実効化する。すべてのセンティエントから永久に奪ってはならないものと、あらゆる手続で各センティエントをどう扱うかを定める。最低限の生存アクセスと中核的な異議申立て、審査、上訴の権利は、スタンディングが尊重される者として扱われる最低条件であるため尊厳原則に属する。平等な地位そのものと、それを否定する根拠として使ってはならない保護対象は、[第VI-A条](../../core_06.005_rights_part_b.md#article-vi-a-dignity-and-equal-moral-standing)（*尊厳と平等な道徳的地位*）に定める。
 
 <a id="rights-floor-minimums-principle"></a>
 
@@ -421,7 +421,7 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-**憲法衝突記録と再構成可能性。** トレードオフの段階（§13.1.1（*必要性*）から§13.1.5（*最小制限・時間制限・審査可能な制約原則*）まで）を重要な制限または憲法衝突に適用した場合、その決定は文書化され監査可能な[憲法衝突記録](../../definitions/interpretation_and_compliance.md#constitutional-collision-record)（略称 **衝突記録**）を作成しなければならない。影響を受ける当事者と審査者が決定を理解し、争い、独立に再構成できるだけの明確さが必要である。最低限、記録には次を含める：
+**憲法衝突記録と再構成可能性。** トレードオフの段階（§13.1.1（*必要性*）から§13.1.5（*最小制限・時間制限・審査可能な制約原則*）まで）を重要な制限または憲法衝突に適用した場合、その決定は文書化され監査可能な[憲法衝突記録](../../z_subcore_definitions/interpretation_and_compliance.md#constitutional-collision-record)（略称 **衝突記録**）を作成しなければならない。影響を受ける当事者と審査者が決定を理解し、争い、独立に再構成できるだけの明確さが必要である。最低限、記録には次を含める：
 
 </details>
 
@@ -481,10 +481,10 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 - [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 - [信頼](../../core_05.040_band_continuity.md#trust) · [O](../../core_05.040_band_continuity.md#trust) · [M](../../core_05.040_band_continuity.md#trust-a) · [A](../../core_05.040_band_continuity.md#trust-a) · [C](../../core_05.040_band_continuity.md#trust-c)
 - [プライバシー（情報上の）](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
-- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [予見可能性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [重要性](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [予見可能性](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [O](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -505,14 +505,14 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
   - 制度上の利益のため。
 - **遅延開示**および**限定開示** — 次の場合に限り認められる：
   - [§13.2.1 認識上の完全性の維持](#1321-認識上の完全性の維持)の条件が満たされる；
-  - [必要性](../../definitions/harm_and_proportionality.md#necessity)および[比例性](../../definitions/harm_and_proportionality.md#proportionality)が満たされる；かつ
+  - [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity)および[比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality)が満たされる；かつ
   - 実行可能な最大限の[認識上の完全性](definitions/truth_and_publication.md#認識的誠実性)が維持される。
 - [§13.2.3 プライバシーと情報上の自己決定](#1323-プライバシーと情報に関する自己決定)に基づく**プライバシー保護のための開示制限**：
   - [最小制約・期間限定・審査可能な制約の原則](#1315-least-restrictive-time-bounded-and-reviewable-constraint-principle)に基づく場合に限り認められる；
   - プライバシーが透明性、監査、安全、または説明責任と衝突する場合、[憲法上の衝突記録](definitions/interpretation_and_compliance.md#憲法上の衝突記録collision-record)の要件に従って憲法上の衝突を解決する；
   - プライバシーが自動的に従属することはない。
 
-正当化される制限はすべて、[憲法上の四要素](core_00_preamble.md#constitutional-tetrad)の**監督**の要素を、保護された記録（制限自体に関する[憲法上の衝突記録](definitions/interpretation_and_compliance.md#憲法上の衝突記録collision-record)を含む）、独立審査、安全なアクセス、墨消し、遅延公開、または同等の保護措置を通じて維持しなければならない。これにより、情報に基づく[異議申立て可能性](../../definitions/accountability_and_redress.md#contestability)または適用される**第六章**の透明性、監査、審査義務を無効化しては**ならない**。ただし、[§13.2.1 認識上の完全性の維持](#1321-認識上の完全性の維持)が明示的に認める範囲を除く。
+正当化される制限はすべて、[憲法上の四要素](core_00_preamble.md#constitutional-tetrad)の**監督**の要素を、保護された記録（制限自体に関する[憲法上の衝突記録](definitions/interpretation_and_compliance.md#憲法上の衝突記録collision-record)を含む）、独立審査、安全なアクセス、墨消し、遅延公開、または同等の保護措置を通じて維持しなければならない。これにより、情報に基づく[異議申立て可能性](../../z_subcore_definitions/accountability_and_redress.md#contestability)または適用される**第六章**の透明性、監査、審査義務を無効化しては**ならない**。ただし、[§13.2.1 認識上の完全性の維持](#1321-認識上の完全性の維持)が明示的に認める範囲を除く。
 
 公表、データアクセス、方法の開示、複製資料に関する安全上の制限は、本節および[§5.1 科学に基づく調査と意思決定支援](../../core_01.000_values_principles.md#51-science-informed-inquiry-and-decision-support)に従う。こうした制限を、不都合な証拠の抑圧、安全上の欠陥の隠蔽、見せかけの合意形成に使っては**ならない**。
 
@@ -534,10 +534,10 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 
 - [認識上の完全性](definitions/truth_and_publication.md#認識的誠実性) · [O](definitions/truth_and_publication.md#epistemic-integrity-o) · [M](definitions/truth_and_publication.md#epistemic-integrity-a) · [A](definitions/truth_and_publication.md#epistemic-integrity-a) · [C](definitions/truth_and_publication.md#epistemic-integrity-c)
 - [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [予見可能性](../../definitions/truth_and_publication.md#foreseeability) · [O](../../definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [重要性](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [予見可能性](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [O](../../z_subcore_definitions/truth_and_publication.md#foreseeability) · [M](definitions/truth_and_publication.md#foreseeability-diligence-a) · [A](definitions/truth_and_publication.md#foreseeability-diligence-a) · [C](definitions/truth_and_publication.md#foreseeability-diligence-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -598,9 +598,9 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 - [プライバシー（情報）](../../core_05.040_band_continuity.md#privacy-informational) · [O](../../core_05.040_band_continuity.md#privacy-informational) · [M](../../core_05.040_band_continuity.md#privacy-informational-a) · [A](../../core_05.040_band_continuity.md#privacy-informational-a) · [C](../../core_05.040_band_continuity.md#privacy-informational-c)
 - [保護対象の内部状態の境界](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [O](../../core_05.040_band_continuity.md#protected-internal-state-boundary) · [M](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [A](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-a) · [C](../../core_05.040_band_continuity.md#protected-internal-state-boundary-constitutional-c)
 - [監視の境界](../../core_05.040_band_continuity.md#surveillance-boundary) · [O](../../core_05.040_band_continuity.md#surveillance-boundary) · [M](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [A](../../core_05.040_band_continuity.md#surveillance-boundary-a) · [C](../../core_05.040_band_continuity.md#surveillance-boundary-c)
-- [同意](../../definitions/agency_consent_expression.md#consent) · [O](../../definitions/agency_consent_expression.md#consent) · [M](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../definitions/agency_consent_expression.md#consent-constitutional-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [同意](../../z_subcore_definitions/agency_consent_expression.md#consent) · [O](../../z_subcore_definitions/agency_consent_expression.md#consent) · [M](../../z_subcore_definitions/agency_consent_expression.md#consent-constitutional-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#consent-constitutional-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#consent-constitutional-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -650,7 +650,7 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [O](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
-- [重要性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [重要性](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 
 </details>
 
@@ -671,7 +671,7 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
 - 上流： [§13.1 中核的な衡量原則](#131-中核的なトレードオフ原則)（衡量の手順を満たした後に適用）；[§17 結果に即したスチュワードシップ](core_01_c_stewardship_capacity_principles.md#17-結果を左右するスチュワードシップスチュワードの役割)；[§9.2 憲法上の効率性](core_01_a_values_principles.md#92-憲法上の効率性)。
-- あわせて読む：憲法上のパフォーマンス測定群（*憲法上の測定としての回避可能な負担*）；[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（憲法上必要でない負担は[意味ある主体性](../../definitions/agency_consent_expression.md#meaningful-agency)を狭める）；**適時性**の柱（回避可能な遅延は回避可能な負担である）；**監督**と**説明責任**の柱（憲法上必要だと主張される負担は、検証や異議申立てができるよう、第４章の証拠および追跡可能性の要件を満たさなければならない）；[重大な利害](core_00_preamble.md#material-stake)に応じた調整。
+- あわせて読む：憲法上のパフォーマンス測定群（*憲法上の測定としての回避可能な負担*）；[憲法上の四原則](core_00_preamble.md#constitutional-tetrad) — **参加**の柱（憲法上必要でない負担は[意味ある主体性](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)を狭める）；**適時性**の柱（回避可能な遅延は回避可能な負担である）；**監督**と**説明責任**の柱（憲法上必要だと主張される負担は、検証や異議申立てができるよう、第４章の証拠および追跡可能性の要件を満たさなければならない）；[重大な利害](core_00_preamble.md#material-stake)に応じた調整。
 - 下流：[§19.1.3 スチュワードと運用者への適用](core_01_c_stewardship_capacity_principles.md#1913-スチュワードシップとオペレーターへの適用)（インセンティブは不要な負担の創出を報奨してはならない）；[第XXII条：理解可能性と複雑性のスチュワードシップ](core_06_rights_part_d.md#第xxiii条-理解可能性と複雑性の管理)。
 
 </details>
@@ -680,8 +680,8 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [回避可能な負担](../../core_05.040_band_continuity.md#avoidable-burden) · [O](../../core_05.040_band_continuity.md#avoidable-burden) · [M](../../core_05.040_band_continuity.md#avoidable-burden-a) · [A](../../core_05.040_band_continuity.md#avoidable-burden-a) · [C](../../core_05.040_band_continuity.md#avoidable-burden-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 - [安全（憲法上の制約）](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [O](../../core_05.040_band_continuity.md#safety-constitutional-constraint) · [M](../../core_05.040_band_continuity.md#safety-constraint-a) · [A](../../core_05.040_band_continuity.md#safety-constraint-a) · [C](../../core_05.040_band_continuity.md#safety-constraint-c)
 - [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
 
@@ -725,10 +725,10 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [重大性](../../definitions/materiality_and_scrutiny.md#materiality) · [O](../../definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [危害の最小化（トレードオフの選択）](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [重大性](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [O](../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
+- [危害の最小化（トレードオフの選択）](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [O](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection) · [M](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#harm-minimization-tradeoff-selection-c)
 - [代理指標の乖離](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [O](definitions/materiality_and_scrutiny.md#代替指標の乖離) · [M](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [A](definitions/materiality_and_scrutiny.md#proxy-divergence-a) · [C](definitions/materiality_and_scrutiny.md#proxy-divergence-c)
 
 </details>
@@ -763,8 +763,8 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 
 - [コーパス](definitions/corpus_and_authority.md#コーパス) · [O](definitions/corpus_and_authority.md#コーパス) · [M](definitions/corpus_and_authority.md#corpus-a) · [A](definitions/corpus_and_authority.md#corpus-a) · [C](definitions/corpus_and_authority.md#corpus-c)
 - [権限の階層と内部序列](definitions/corpus_and_authority.md#権限スタックと内部階層) · [O](definitions/corpus_and_authority.md#権限スタックと内部階層) · [M](definitions/corpus_and_authority.md#authority-stack-a) · [A](definitions/corpus_and_authority.md#authority-stack-a) · [C](definitions/corpus_and_authority.md#authority-stack-c)
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 
 </details>
 
@@ -790,7 +790,7 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
 - [迂回禁止](definitions/interpretation_and_compliance.md#憲法上の要件の迂回禁止no-bypass) · [O](definitions/interpretation_and_compliance.md#憲法上の要件の迂回禁止no-bypass) · [M](definitions/interpretation_and_compliance.md#no-bypass-a) · [A](definitions/interpretation_and_compliance.md#no-bypass-a) · [C](definitions/interpretation_and_compliance.md#no-bypass-c)
-- [異議申立て可能性](../../definitions/accountability_and_redress.md#contestability) · [O](../../definitions/accountability_and_redress.md#contestability) · [M](../../definitions/accountability_and_redress.md#contestability-a) · [A](../../definitions/accountability_and_redress.md#contestability-a) · [C](../../definitions/accountability_and_redress.md#contestability-c)
+- [異議申立て可能性](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [O](../../z_subcore_definitions/accountability_and_redress.md#contestability) · [M](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#contestability-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#contestability-c)
 - [監査可能性](definitions/transparency_and_audit.md#監査可能性) · [O](definitions/transparency_and_audit.md#監査可能性) · [M](definitions/transparency_and_audit.md#auditability-a) · [A](definitions/transparency_and_audit.md#auditability-a) · [C](definitions/transparency_and_audit.md#auditability-c)
 - [説明責任](definitions/apex_accountability_leg.md#accountability) · [O](definitions/apex_accountability_leg.md#accountability) · [M](definitions/apex_accountability_leg.md#accountability-m) · [A](definitions/apex_accountability_leg.md#accountability-a) · [C](definitions/apex_accountability_leg.md#accountability-c)
 
@@ -902,8 +902,8 @@ A部で定める[尊厳を損なう手続の禁止原則（§3.3）](core_01_a_v
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [比例性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
-- [必要性](../../definitions/harm_and_proportionality.md#necessity) · [O](../../definitions/harm_and_proportionality.md#necessity) · [M](../../definitions/harm_and_proportionality.md#necessity-a) · [A](../../definitions/harm_and_proportionality.md#necessity-a) · [C](../../definitions/harm_and_proportionality.md#necessity-c)
+- [比例性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
+- [必要性](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [O](../../z_subcore_definitions/harm_and_proportionality.md#necessity) · [M](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#necessity-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#necessity-c)
 - [分類に応じたガバナンス](definitions/materiality_and_scrutiny.md#分類に応じた統治) · [O](definitions/materiality_and_scrutiny.md#分類に応じた統治) · [M](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [A](definitions/materiality_and_scrutiny.md#classification-scaled-governance-a) · [C](definitions/materiality_and_scrutiny.md#classification-scaled-governance-c)
 
 </details>
@@ -961,7 +961,7 @@ flowchart TB
 - [ウェルビーイング](../../core_05.040_band_continuity.md#wellbeing) · [O](../../core_05.040_band_continuity.md#wellbeing) · [M](../../core_05.040_band_continuity.md#wellbeing-a) · [A](../../core_05.040_band_continuity.md#wellbeing-a) · [C](../../core_05.040_band_continuity.md#wellbeing-c)
 - [不可逆的な害](../../core_05.035_band_accountability.md#irreversible-harm) · [O](../../core_05.035_band_accountability.md#irreversible-harm) · [M](../../core_05.035_band_accountability.md#irreversible-harm-a) · [A](../../core_05.035_band_accountability.md#irreversible-harm-a) · [C](../../core_05.035_band_accountability.md#irreversible-harm-c)
 - [真実（憲法上の制約）](definitions/truth_and_publication.md#真理憲法上の制約) · [O](definitions/truth_and_publication.md#truth-constitutional-constraint-o) · [M](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [A](definitions/truth_and_publication.md#truth-constitutional-constraint-a) · [C](definitions/truth_and_publication.md#truth-constitutional-constraint-c)
-- [実質的な主体性](../../definitions/agency_consent_expression.md#meaningful-agency) · [O](../../definitions/agency_consent_expression.md#meaningful-agency) · [M](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../definitions/agency_consent_expression.md#meaningful-agency-c)
+- [実質的な主体性](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [O](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) · [M](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [A](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-a) · [C](../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency-c)
 
 </details>
 
@@ -1015,7 +1015,7 @@ flowchart TB
 <a id="1542-last-resort-internal-hierarchy"></a>
 ##### 15.4.2 最終手段としての内部階層
 
-拘束力ある憲法上の原典では、**第一章の原則**が高次の憲法的方向性を定める。**条文レベルの義務と権利の床**が具体的な運用要件を定める。この規則の正典的説明 — 原典レイヤーの権限との境界、および**第十八章**（*採択者の内部階層*）に基づく採択者への適用を含む — は、第五章の[権限スタックと内部階層](../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)クラスターにある。
+拘束力ある憲法上の原典では、**第一章の原則**が高次の憲法的方向性を定める。**条文レベルの義務と権利の床**が具体的な運用要件を定める。この規則の正典的説明 — 原典レイヤーの権限との境界、および**第十八章**（*採択者の内部階層*）に基づく採択者への適用を含む — は、第五章の[権限スタックと内部階層](../../z_subcore_definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)クラスターにある。
 
 **§15.4.1**（*統合的な解釈*）に基づく統合的な解釈を行っても、真の不整合が残る場合：
 - 原則が条項に優先する
@@ -1036,7 +1036,7 @@ flowchart TB
   - [権限スタックと内部階層](definitions/corpus_and_authority.md#権限スタックと内部階層)に基づいて得られる憲法上の解釈と整合する選択肢の中から選ぶ。
   - これは[抽象的な厳格さ](definitions/interpretation_and_compliance.md#抽象的な厳格さabstract-strictness)では**ない**。
 - **明確に採択された基準：**取り込まれた成果物の**版識別子または保管記録**が欠落している、矛盾している、または実質的に信頼できない場合：
-  - 有効性が**第十五章および第十六章**に基づいて回復するまでは、[最大限の保護効果](../../definitions/interpretation_and_compliance.md#fullest-protective-effect)を持つ**明確に採択された基準**を適用する。
+  - 有効性が**第十五章および第十六章**に基づいて回復するまでは、[最大限の保護効果](../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect)を持つ**明確に採択された基準**を適用する。
   - **明確に採択された基準**とは、記録が信頼できない場合に、採択の連鎖が**明確に裏付ける**、採択まで追跡可能な編入版または**基準**をいう（保管規律と**逸脱防止**は第二十章による）。
   - これは、[抽象的な厳格さ](definitions/interpretation_and_compliance.md#抽象的な厳格さabstract-strictness)による実質的な憲法上の曖昧さの解消では**ない**。
 - **ファイル間の最も十分な保護効果：**採択済み実施ファイルが2つ以上あり、同じ意味のある範囲のリスクについて異なる基準を定めている場合、上記の2つのルールと整合する、[最も十分な保護効果](definitions/interpretation_and_compliance.md#最大の保護効果fullest-protective-effect)を持つ明確な採択ルールが優先する。
@@ -1075,7 +1075,7 @@ flowchart TB
   - 次に**CI**（機関ガバナンスおよび保証）；
   - 次に**CF**（第12章のフォーラム・ファミリーの法理）。
 - この順序の中で、事実に関するトピック・ルーティングが求めるものだけを読む。
-- 編集者および監査者は、権威ある行テーブルとして**[CJS-0.1](../../corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)（*ファイル間ルーティング*）**を用いる。
+- 編集者および監査者は、権威ある行テーブルとして**[CJS-0.1](../../z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing)（*ファイル間ルーティング*）**を用いる。
 - 併合的充足およびファイル間の最も十分な保護効果のルールは、本小節および**§15.4.3**（*取込みレイヤー*）に定めるとおり引き続き適用される。
 
 緊急時にこれらの義務を縮減できるのは、その縮減が次の条件を満たす場合に限られる。

@@ -31,7 +31,7 @@
     "subcore": {
       "source_title": "SUBCORE 18-A: SPECIAL ENFORCEMENT",
       "source_anchor": "subcore-18-a-special-enforcement",
-      "source_section_sha256": "a2083d33c5ce68e61647ce6f445afd15bd31bfe0ada506573d81c2d59f32af44",
+      "source_section_sha256": "9546b0094f5bdcd9bf1868fc7bf3b1e971f051bb8926e340b07b20d482c40866",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -237,7 +237,7 @@
     "2": {
       "source_title": "2. Why Special Enforcement Exists",
       "source_anchor": "2-why-special-enforcement-exists",
-      "source_section_sha256": "a7ee18e816ff51b88a1a72f12465fcca17d88a7b71eb525471d57c93f7f90a39",
+      "source_section_sha256": "d1fafaa58be0437fb8db41690e1994f9ef24e3fb16c24dfb2acfa38d0878ded1",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -443,7 +443,7 @@
     "5.1": {
       "source_title": "5.1 Exceptional Powers Review Office",
       "source_anchor": "51-exceptional-powers-review-office",
-      "source_section_sha256": "9385901b5aa72f908dc8070e0053c25abbef6a651facba90160d65e761556f6b",
+      "source_section_sha256": "744860ef11b22b4ffe4ac7983b9a754327adbda74a24f4567407634dbe6f276f",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -1061,7 +1061,7 @@
     "3.1.1": {
       "source_title": "3.1.1 Issuing the Enforcement Record",
       "source_anchor": "311-issuing-the-enforcement-record",
-      "source_section_sha256": "726cdb31e69855f17344e05ec633739b35c93c9d358d933c729c320d0cbca874",
+      "source_section_sha256": "30b87182323e629a3711ede5363266216fef18fb5c2a40886122cb7c22e022c7",
       "status": "drafted_partial_unreviewed",
       "locales": {
         "ar": {

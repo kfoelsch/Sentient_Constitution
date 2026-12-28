@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Birlikte oku: [Üretken kapasite](../../../core_05.040_band_continuity.md#productive-capacity-constitutional), [Anayasal verimlilik](../../../core_05.040_band_continuity.md#constitutional-efficiency) ve [Önlenebilir yük](../../../core_05.040_band_continuity.md#avoidable-burden) — [Birinci Bölüm §11.1.3 Sorumlu yönetim ve işletici uygulaması](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) altında meşru ödül izlemesi için anayasal dayanak; bir talepçi münhasırlığı kapasite ya da verimlilik kazançlarıyla gerekçelendiriyorsa, o iddialar [§11.1.5 Anayasal sonuç iddiaları disiplini](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline) altında sonuca izlenebilir kalmalıdır.
-- Doğrudan anayasal etkisi olan yenilikler için kamusal yarar, Sekizinci Bölüm altında katkı büyüklüğünün bir ölçüsü olarak [Yaşam süresi eşdeğer birimi (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) kullanılarak değerlendirilebilir.
+- Doğrudan anayasal etkisi olan yenilikler için kamusal yarar, Sekizinci Bölüm altında katkı büyüklüğünün bir ölçüsü olarak [Yaşam süresi eşdeğer birimi (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) kullanılarak değerlendirilebilir.
 
 </details>
 
@@ -30,8 +30,8 @@
       - incelenebilir; ve
       - gerekçeli.
     - Atıf dışlama değildir; kredi ve kaynak geçmişi herhangi bir dışlama bittikten sonra sürebilir.
-    - Ödül yapılarının [Esenlik](../../../core_05.040_band_continuity.md#wellbeing), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt) ya da [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency)ni etkileyebileceği yerde uygulanır.
-  - **Bağlıdır:** [Gereklilik](../../../definitions/harm_and_proportionality.md#necessity), [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality) ve [Sistemik kilitlenme](../../../core_05.040_band_continuity.md#systemic-lock-in) — kurucu sınırlar. Herhangi bir dışlama gereklilik- ve orantılılık-gerekçeli olmalıdır ve kullanım üzerindeki denetim şunlara sertleşmemelidir:
+    - Ödül yapılarının [Esenlik](../../../core_05.040_band_continuity.md#wellbeing), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt) ya da [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)ni etkileyebileceği yerde uygulanır.
+  - **Bağlıdır:** [Gereklilik](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) ve [Sistemik kilitlenme](../../../core_05.040_band_continuity.md#systemic-lock-in) — kurucu sınırlar. Herhangi bir dışlama gereklilik- ve orantılılık-gerekçeli olmalıdır ve kullanım üzerindeki denetim şunlara sertleşmemelidir:
     - kalıcı kıtlık;
     - Sistemik kilitlenme; ya da
     - onarımın, birlikte işlerliğin, öğrenmenin, güvenlik çalışmasının, doğru açıklamanın ya da aşağı-akış deneyinin baskılanması.
@@ -49,7 +49,7 @@
     **Birincil değerlendirme:** Yenilik-ödülü iddialarını bu sırada değerlendirin:
     1. **Gerçek katkıyı saptayın:** Geliştirme yükünü, açıklama yeterliliğini ve kamusal yararı değerlendirin. Ödül, gerçek bir katkı ve bağımsız anlama, denetim ve sonraki uygulama için yeterli açıklama ister — yalnızca gerekçeli geçici sınırlara tabi.
     2. **Atfı dışlamadan ayırın:** Bir talepçi, herhangi bir dışlama süresi bittikten sonra krediyi, kökeni ve tanımayı tutabilir. Bu çıkarlar tek başına onarım, yeniden kullanım, uyumluluk, araştırma, eğitim, göç ya da kamu-yararı uygulama üzerindeki denetimi gerekçelendirmez.
-    3. **Gereklilik ve orantılılığı sınayın:** Münhasırlığın hiç gerekip gerekmediğini sorun. Aynı ya da daha büyük kamusal yararın daha az kısıtlayıcı ödül araçlarından gelip gelemeyeceğini sorun. Herhangi bir dışlama [Gereklilik](../../../definitions/harm_and_proportionality.md#necessity) ve [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality) altında dar, süreyle sınırlı ve incelenebilir olmalıdır.
+    3. **Gereklilik ve orantılılığı sınayın:** Münhasırlığın hiç gerekip gerekmediğini sorun. Aynı ya da daha büyük kamusal yararın daha az kısıtlayıcı ödül araçlarından gelip gelemeyeceğini sorun. Herhangi bir dışlama [Gereklilik](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) ve [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) altında dar, süreyle sınırlı ve incelenebilir olmalıdır.
     4. **Bağlama ölçekleyin:** Analizi şunlar için ayarlayın:
        - sistem sınıfı;
        - [Bağımlılık](../../../core_05.040_band_continuity.md#dependency);
@@ -128,7 +128,7 @@
 - Yanlış hizalanma saptaması: [Birinci Bölüm §11.3 Yanlış hizalanma saptaması](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection).
 - Etkin düzeltme ve ele geçirme yükseltmesi: [Birinci Bölüm §11.4 Yanlış hizalanma düzeltmesi ve ele geçirme yanıtı](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response).
 - Küme bileşeni: [Teşvik hizalaması, vekil bütünlüğü ve koşullu tasfiye](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Birlikte oku: [*Yönetişim mimarisi, gözetim, bağımlılık, merkezsizleşme, yoğunlaşma, piyasa yapısı ve çıkış yolu bütünlüğü*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) bağımlılık, yoğunlaşma, yönetişim-biçimi teşvikleri ya da çıkış-niteliği analizinin maddeten içerildiği yerde; [Beşinci Bölüm *Koşullu talep, olay-sözleşme piyasası, şans oyunu ve içeriden avantaj*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) koşullu yapıların maddeten içerildiği yerde; Sistem ele geçirmesi, Vekil sapması, Doğruluk (Anayasal kısıt), Epistemik bütünlük ve Anlamlı eylem yetisi.
+- Birlikte oku: [*Yönetişim mimarisi, gözetim, bağımlılık, merkezsizleşme, yoğunlaşma, piyasa yapısı ve çıkış yolu bütünlüğü*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) bağımlılık, yoğunlaşma, yönetişim-biçimi teşvikleri ya da çıkış-niteliği analizinin maddeten içerildiği yerde; [Beşinci Bölüm *Koşullu talep, olay-sözleşme piyasası, şans oyunu ve içeriden avantaj*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) koşullu yapıların maddeten içerildiği yerde; Sistem ele geçirmesi, Vekil sapması, Doğruluk (Anayasal kısıt), Epistemik bütünlük ve Anlamlı eylem yetisi.
 
 </details>
 
@@ -156,10 +156,10 @@
     - [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Risk](../../../core_05.040_band_continuity.md#risk);
     - [Zarar](../../../core_05.035_band_accountability.md#harm); ve
-    - [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     Bu küme altında daha özgül bir çocuk konu maddeten söz konusu olduğunda, o çocuğun değerlendirme yolunu izleyin.
-  - **İkincil ölçü:** [Esenlik](../../../core_05.040_band_continuity.md#wellbeing), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük) ve [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency) — nominal hedefler karşılanmış görünse bile hizalamayı bozabilen eş-ölçüler.
+  - **İkincil ölçü:** [Esenlik](../../../core_05.040_band_continuity.md#wellbeing), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük) ve [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — nominal hedefler karşılanmış görünse bile hizalamayı bozabilen eş-ölçüler.
 
     **İkincil değerlendirme:** Birincil ölçüyü denetlerken, resmi skorlar iyi görünse bile bu eş-ölçülerin hâlâ yanlış hizalanma gösterip göstermediğini sorun. [Sistem ele geçirmesi](../../../core_05.040_band_continuity.md#system-capture)ni dahil edin (maddeten içerildiği yerde itirazı ya da gözetimi bozan yoğunlaşmış ya da gizlenmiş denetim yapıları).
   - **Üçüncül ölçü:** [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) — ödül yollarının, metriklerin ya da yönetişim sinyallerinin gerçek anayasal sonuçların yerine geçtiği yerde.
@@ -206,7 +206,7 @@
 
 - **Nedir**
   - **Kapsamda:** Aracılar, işleticiler ya da kurucu bileşenler üzerinde işleyen teşvik yapıları — gecikmiş ve toplanmış etkiler boyunca davranışı öngörülebilir biçimde şekillendiren ödül yolları, hedefler, yönetişim sinyalleri ve karşılaştırılabilir yapılar.
-  - **Bağlıdır:** [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [Güven](../../../core_05.040_band_continuity.md#trust) ve [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency) — kurucu hizalama hedefleri. Teşvik yapıları bu sınırlarla ve gerekçeli [Güven](../../../core_05.040_band_continuity.md#trust)e elverişli sistemik istikrarla hizalanmalıdır.
+  - **Bağlıdır:** [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Doğruluk (Anayasal kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), [Güven](../../../core_05.040_band_continuity.md#trust) ve [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — kurucu hizalama hedefleri. Teşvik yapıları bu sınırlarla ve gerekçeli [Güven](../../../core_05.040_band_continuity.md#trust)e elverişli sistemik istikrarla hizalanmalıdır.
   - **Kapsam dışında:** Güvenlik, Doğruluk, Güven ya da Anlamlı eylem yetisi sınırlarına karşı gecikmiş ya da toplanmış davranışı şekillendirmeyen kısa-ufuklu yerel ödül ayarı.
   - **Birlikte oku:** skorların ya da metriklerin o sınırlara karşı gerçek sonuçları maskeleyebildiği yerde [Vekil sapması](materiality_and_scrutiny.md#vekil-sapması) — [Teşvik hizalaması](markets_incentives_innovation.md#teşvik-hizalaması) üçüncül kademesinde sahiplenilir.
 - **Nasıl ölçülür ve değerlendirilir**
@@ -231,7 +231,7 @@
 
 - Aşağı: İlkeler: [Birinci Bölüm §11.5 Koşullu talepler, şans oyunları ve olay-sözleşme piyasaları](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - Küme bileşeni: [Teşvik hizalaması, vekil bütünlüğü ve koşullu tasfiye](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- Birlikte oku: [Teşvik hizalaması](markets_incentives_innovation.md#teşvik-hizalaması); [Koşullu talep, olay-sözleşme piyasası, şans oyunu ve içeriden avantaj](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- Birlikte oku: [Teşvik hizalaması](markets_incentives_innovation.md#teşvik-hizalaması); [Koşullu talep, olay-sözleşme piyasası, şans oyunu ve içeriden avantaj](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -240,7 +240,7 @@
 *Yalın dille: bahisler, tahmin piyasaları ve şansa dayalı ödemeler hukuka aykırı zararı, içeriden gücü ya da kamusal veya emanet-ödevi kararlarının çarpıtılmasını ödüllendirmemelidir.*
 
 - **Nedir**
-  - **Kapsamda:** Maddeten ilgili olduğu yerde [Şans oyunu](../../../definitions/markets_incentives_innovation.md#game-of-chance) ve [Olay-sözleşme piyasası](../../../definitions/markets_incentives_innovation.md#event-contract-market) biçimleri dahil [Koşullu talep](../../../definitions/markets_incentives_innovation.md#contingent-claim) yapıları.
+  - **Kapsamda:** Maddeten ilgili olduğu yerde [Şans oyunu](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) ve [Olay-sözleşme piyasası](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) biçimleri dahil [Koşullu talep](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) yapıları.
   - **Kapsam dışında:**
     - koşullu-talep, şans-oyunu ya da olay-sözleşme biçimleri olmayan sıradan sabit-yükümlülük sözleşmeleri ya da değiş-tokuşlar; ya da
     - tek başına piyasa sinyalleri olarak tasfiye fiyatları ya da oranlar —
@@ -250,20 +250,20 @@
   - **Birincil ölçü:** [Hesap verebilirlik ölçüm ailesi](apex_accountability_leg.md#accountability-measurement-family) — *Ödül yapıları, piyasa gücü ve yanıt verebilirlik ödevleri gerçek tutuyor mu?* Bunu burada, bahislerin, tahmin piyasalarının ve şansa dayalı ödemelerin hukuka aykırı zararı, içeriden gücü ya da kamusal veya emanet-ödevi kararlarının çarpıtılmasını ödüllendirmekten kaçınıp kaçınmadığını sormak için kullanın.
 
     **Birincil değerlendirme:** Böyle sistemler [Birinci Bölüm §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets)i karşılamalıdır, şunlar dahil:
-    - algılayanların bahis oynayabileceği ya da karşısında tasfiye edebileceği altta yatan olaylara [Gereklilik](../../../definitions/harm_and_proportionality.md#necessity) ve [Orantılılık](../../../definitions/harm_and_proportionality.md#proportionality) uygulayın;
+    - algılayanların bahis oynayabileceği ya da karşısında tasfiye edebileceği altta yatan olaylara [Gereklilik](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) ve [Orantılılık](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) uygulayın;
     - sonuç-çözümünü adil ve bağımsız tutun — olanaklıysa birden çok kaynak kullanın ve uyuşmazlık yollarını itiraza açık tutun;
     - herhangi bir aktörün üstlenebileceği yoğunlaşma, kaldıraç ve maruziyeti, algılayanların ve daha geniş sistemin ne kadar kırılgan olduğuna ölçekleyerek sınırlayın;
     - eşgüdüm ve yüksek-ölçek koşulları altında kötüye kullanımı denetleyin; ve
     - fiyatları ve oranları yalnızca piyasa sinyalleri olarak ele alın — tek başlarına doğruluk ya da uyum kanıtı olarak değil; diğer yüksek-etkili kararlarla aynı kanıt standartlarını kullanın.
-  - **İkincil ölçü:** [Risk](../../../core_05.040_band_continuity.md#risk), [Çözüm yollarının ele geçirilmesi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) ve [İçeriden avantaj](../../../definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 tasarım denetimleri karşılanmış görünse bile koşullu-tasfiye hizalamasını bozabilen bütünlük katmanları.
+  - **İkincil ölçü:** [Risk](../../../core_05.040_band_continuity.md#risk), [Çözüm yollarının ele geçirilmesi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) ve [İçeriden avantaj](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — §11.5 tasarım denetimleri karşılanmış görünse bile koşullu-tasfiye hizalamasını bozabilen bütünlük katmanları.
 
     **İkincil değerlendirme:** Birincil ölçüyü denetlerken, bu katmanların hâlâ yanlış hizalanma gösterip göstermediğini sorun:
     - sonuç-manipülasyonu [Risk](../../../core_05.040_band_continuity.md#risk)i;
-    - [Çözüm yollarının ele geçirilmesi](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); ya da
-    - [İçeriden avantaj](../../../definitions/markets_incentives_innovation.md#insider-advantage) ya da diğer ayrıcalıklı-bilgi yolları.
+    - [Çözüm yollarının ele geçirilmesi](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); ya da
+    - [İçeriden avantaj](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) ya da diğer ayrıcalıklı-bilgi yolları.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **Neyin geçerli kalması gerekir**
-  - **Birincil başarısızlık:** [Koşullu talep](../../../definitions/markets_incentives_innovation.md#contingent-claim), [Şans oyunu](../../../definitions/markets_incentives_innovation.md#game-of-chance) ya da [Olay-sözleşme piyasası](../../../definitions/markets_incentives_innovation.md#event-contract-market) içindeki, öngörülebilir biçimde şunları ödüllendiren tasfiye yapıları:
+  - **Birincil başarısızlık:** [Koşullu talep](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [Şans oyunu](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) ya da [Olay-sözleşme piyasası](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) içindeki, öngörülebilir biçimde şunları ödüllendiren tasfiye yapıları:
     - hukuka aykırı zarar;
     - kamuya açık olmayan güçten gelen yoz avantaj; ya da
     - emanet-ödevi ya da kamusal kararların maddi çarpıtılması

@@ -11,12 +11,12 @@
 
 - 正規の所管：[第XXXIII条](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（採択移行の統治、継続性および基準の再設定）。
 - クラスター構成要素：なし。この項目は継続性の帯域で独立している。
-- 下流の根拠：[第XXXIII-A条](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（段階的採択と権利の最低基準の継続性）；[CS-4.350](../../../../corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)（採択移行の憲法と移行管理）；[CI-4.275](../../../../corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)（採択移行の統治と制度の進化）。
+- 下流の根拠：[第XXXIII-A条](../../../../core_04.060_rights_part_g.md#article-xxxiii-a-phased-adoption-and-rights-floor-continuity)（段階的採択と権利の最低基準の継続性）；[CS-4.350](../../../../z_corpus_systems/cs_04.350_adoption_transition_constitution_migration_governance.md#cs-4350-adoption-transition-constitution-and-migration-governance)（採択移行の憲法と移行管理）；[CI-4.275](../../../../z_corpus_institutions/ci_04.275_adoption_transition_governance_institutional_evolution.md#ci-4275-adoption-transition-governance-and-institutional-evolution)（採択移行の統治と制度の進化）。
 - 併読：
-  - [稼働開始](../../../../definitions/system_certification.md#defc-i18-go-live)、
-  - [採択移行の関門](../../../../definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)、
-  - [採択移行の関門基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、および
-  - [可逆性](../../../../definitions/safety_resilience_emergency.md#defc-s64-reversibility)。
+  - [稼働開始](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live)、
+  - [採択移行の関門](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i1-adoption-transition-gate)、
+  - [採択移行の関門基準](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)、および
+  - [可逆性](../../../../z_subcore_definitions/safety_resilience_emergency.md#defc-s64-reversibility)。
 
 </details>
 
@@ -38,20 +38,20 @@
       - **権限と是正措置：**
         - 暫定権限、その限界および再承認；
         - 失敗時の退出経路と基準の再設定、および
-        - 採択移行に限定された[資産是正](../../../../definitions/reopening_and_review.md#defc-i4-asset-remediation)。
+        - 採択移行に限定された[資産是正](../../../../z_subcore_definitions/reopening_and_review.md#defc-i4-asset-remediation)。
     - 規則：[第XXXIII条](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（採択移行の統治、継続性および基準の再設定）に従い、採択文書の発効日から従来の運営から憲法上の運営への移行を追跡する。
     - 抗弁にならないこと：通常の運用変更は採択移行を成立させない。
   - **範囲外：**
     - より高い影響区分へのシステムの移行は第XXIII-C条（より高い義務制度への移行）が規律し、本項の対象外である；
-    - 新システムの稼働開始または実質的拡張は[稼働開始](../../../../definitions/system_certification.md#defc-i18-go-live)が規律する；
+    - 新システムの稼働開始または実質的拡張は[稼働開始](../../../../z_subcore_definitions/system_certification.md#defc-i18-go-live)が規律する；
     - 継続性運用のモードや状態の変更、供給者や形式間の通常の移行、運用者間の権限変更、および
     - 労働の置換と個人の転職は、
     それぞれの規定に属する。
-  - 依存先：[採択移行の関門基準](../../../../definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)。
+  - 依存先：[採択移行の関門基準](../../../../z_subcore_definitions/adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)。
   - 運用規則は[第XXXIII条](../../../../core_04.060_rights_part_g.md#article-xxxiii-adoption-transition-governance-continuity-and-re-baselining)（採択移行の統治、継続性および基準の再設定）とその下位条項に定める。本項は第三章（基礎定義）の意味のみを示す。本文書で単独の「移行」は通常の意味を持ち、定義語は常に「採択移行」と書く。
 <a id="adoption-transition-a"></a>
 - **測定と評価の方法**
-  - 主要な測定：[継続性の測定群](../../../../definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — 感覚を有する存在とシステムは、生態学的に、確実に、障害を越えて存続できるか。
+  - 主要な測定：[継続性の測定群](../../../../z_subcore_definitions/apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — 感覚を有する存在とシステムは、生態学的に、確実に、障害を越えて存続できるか。
 
     主要評価：次を評価する。
     1. 採択移行は公開された段階計画に従い、経過時間、便宜、圧力によらず、検証済み証拠により公開基準を満たしたときに関門が開くか。

@@ -35,7 +35,7 @@
   - [§10](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) (*기록, 재인증, 지위 연결부*);
   - [제10장](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement) (10.000);
   - [제15장](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction) (15.000).
-- 함께 읽을 것: **[CF-15.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*라우팅 작업, 이관, 판결 요청 사항 및 대표자 처리*) 및 **[CF-15.425](../../corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*무결성 보호, 포획 방지 작업 및 자기판단 방지 지원*).
+- 함께 읽을 것: **[CF-15.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment)** (*라우팅 작업, 이관, 판결 요청 사항 및 대표자 처리*) 및 **[CF-15.425](../../z_corpus_forum/cf_15.425_integrity_safeguards_anti_capture_anti_self_judging.md#cf-15425-integrity-safeguards-anti-capture-operations-and-anti-self-judging-support)** (*무결성 보호, 포획 방지 작업 및 자기판단 방지 지원*).
 
 </details>
 
@@ -146,7 +146,7 @@ flowchart TB
   - [제15장 §4](core_11_forum.md#4-forum-family-definitions--accountability-through-adjudication) (15.000 §4) (*포럼 계열, 무결성 주도 정렬 인증, 구성요소 회부 및 검증*);
   - [제15장 §3](core_11_forum.md#3-transfer-consolidation-and-coordination--continuity-and-anti-capture) (15.000 §3) (*무결성 주도의 정렬 조정 및 자기판단 방지*); 적시성 측정 계열 (*적시 해결 및 지연 방지 규율*);
   - [헌법적 테트라드](core_00_preamble.md#constitutional-tetrad) — **참여**, **감독**, **책임**, **적시성**;
-  - [경쟁가능성](../../definitions/accountability_and_redress.md#contestability).
+  - [경쟁가능성](../../z_subcore_definitions/accountability_and_redress.md#contestability).
 - 다운스트림:
   - [§7](#7-certification-outcomes) (*결과 및 실행 게이트*);
   - [파트 C §8](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)(*기록 내용 및 무결성*);
@@ -206,7 +206,7 @@ flowchart TB
 
 *쉬운 말로: 시스템이 헌법적 정렬을 충족한다고 인증하려면 증거와 이해관계자의 우려를 독립적으로 살펴야 한다. 서로 다른 유형의 포럼이 각각 지정된 업무 일부를 맡는다. 영향을 받는 지각 존재자는 결과가 공개되기 전에 증거를 더하고 구성요소 및 무결성 이의제기 경로를 통해 검토에 이의를 제기할 수 있다. 기술 검토나 무결성 조정도 포함해 어느 한 전문 분야도 전체 절차를 혼자 수행할 수 없다.*
 
-이 절은 시스템 정렬 인증에서 각 포럼 계열의 **구성요소 역할**을 정한다. 인증, 검증 또는 재인증의 모든 회차와 철회나 인증 불가로 끝나는 회차, 그리고 [Part C §8 시스템 인증 기록](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)에 따른 관련 기록이 포함된다. 이러한 역할은 [§6.2 감독 순서](#62-supervisory-sequence)에 반영된다. 포럼의 전체 정의와 라우팅 세부사항은 [제13장](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*포럼 구성, 포럼 구조 매핑 및 심의실 구조*) 및 [CF-13.415](../../corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*운영 라우팅, 이전, 인증 및 대표적 처리*)에 남는다. 여기서 각 계열은 인증 기록의 작성, 감독 또는 이의제기에 관한 한정된 역할만 맡고, 다른 계열의 업무를 흡수하지 않는다.
+이 절은 시스템 정렬 인증에서 각 포럼 계열의 **구성요소 역할**을 정한다. 인증, 검증 또는 재인증의 모든 회차와 철회나 인증 불가로 끝나는 회차, 그리고 [Part C §8 시스템 인증 기록](core_09.010_system_alignment_certification_record_recertification.md#8-system-certification-record)에 따른 관련 기록이 포함된다. 이러한 역할은 [§6.2 감독 순서](#62-supervisory-sequence)에 반영된다. 포럼의 전체 정의와 라우팅 세부사항은 [제13장](../../core_15.000_forum.md#chapter-fifteen-forums-and-jurisdiction), [CF-13.405](../../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*포럼 구성, 포럼 구조 매핑 및 심의실 구조*) 및 [CF-13.415](../../z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md#cf-15415-routing-operations-transfer-questions-for-ruling-and-representative-treatment) (*운영 라우팅, 이전, 인증 및 대표적 처리*)에 남는다. 여기서 각 계열은 인증 기록의 작성, 감독 또는 이의제기에 관한 한정된 역할만 맡고, 다른 계열의 업무를 흡수하지 않는다.
 
 <a id="611-four-seats-in-a-certification"></a>
 
@@ -381,10 +381,10 @@ flowchart TB
 
 심사 중에 제출된 모든 신청은 기록석 보유자가 시스템 인증 기록의 일부로 보관하는 단일 **심사 제출 로그**에 들어간다. 로그는 다음과 같이 운영된다.
 
-- **제출처:** 기록석 보유자 또는 지정된 포럼 중 어느 곳에든 제출한다. 제출을 받은 포럼은 시스템 등급에 맞는 티어의 접수 목표 시간 안에 기록석 보유자에게 전달한다([CF-13.445 §3.1](../../corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*단계 목표와 외곽 한계*)).
+- **제출처:** 기록석 보유자 또는 지정된 포럼 중 어느 곳에든 제출한다. 제출을 받은 포럼은 시스템 등급에 맞는 티어의 접수 목표 시간 안에 기록석 보유자에게 전달한다([CF-13.445 §3.1](../../z_corpus_forum/cf_15.445_performance_backlog_publication_accessibility.md#cf-15445-31-stage-targets-and-outer-bounds) (*단계 목표와 외곽 한계*)).
 - **기록석 보유자의 조치:** 제출 날짜, 출처, 관련 포럼과 함께 로그에 기록한다. 제출자에게 접수 사실을 알리고, 해당 포럼으로 전달한 뒤, 포럼이 취한 조치를 나중에 기록한다.
 - **접수 관문 금지:** 기록석 보유자는 제출의 관련성이나 비중을 판단하지 않으며, 제출을 거부하거나 누락시키거나 지연해서는 안 된다.
-- **익명 및 비밀 제출:** 제출자는 익명 또는 비밀 처리를 요청할 수 있다. 주도 포럼이 결정할 때까지 제출자의 신원과 제출 내용 중 신원을 드러낼 수 있는 모든 정보는 운영자를 포함한 누구에게도 공개하지 않는다. 주도 포럼이 [보호된 신고(내부고발)](../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)가 신고자를 보호하는 방식에 따라 비밀 유지가 타당하다고 판단하면 신원은 계속 공개되지 않으며, 제출은 계속 기록되고 전달된다. 비밀 유지가 타당하지 않다고 판단하면 정보 공개 전에 제출자에게 알리고, 제출자는 신청을 철회할 수 있다. 제출자에 대한 보복이나 제출 방해는 [보호된 신고에 대한 보복 및 접근 방해](../../definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)에 해당한다.
+- **익명 및 비밀 제출:** 제출자는 익명 또는 비밀 처리를 요청할 수 있다. 주도 포럼이 결정할 때까지 제출자의 신원과 제출 내용 중 신원을 드러낼 수 있는 모든 정보는 운영자를 포함한 누구에게도 공개하지 않는다. 주도 포럼이 [보호된 신고(내부고발)](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)가 신고자를 보호하는 방식에 따라 비밀 유지가 타당하다고 판단하면 신원은 계속 공개되지 않으며, 제출은 계속 기록되고 전달된다. 비밀 유지가 타당하지 않다고 판단하면 정보 공개 전에 제출자에게 알리고, 제출자는 신청을 철회할 수 있다. 제출자에 대한 보복이나 제출 방해는 [보호된 신고에 대한 보복 및 접근 방해](../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-retaliation-and-access-interference)에 해당한다.
 - **누가 기록을 볼 수 있는가:** 누구나 볼 수 있다. 기록은 시스템 인증 기록과 함께 공개되고 [C부 §8.2 시스템 인증 기록의 투명성과 감사가능성](core_09.010_system_alignment_certification_record_recertification.md#82-transparency-and-auditability-of-the-system-certification-record)의 공개 규칙을 따른다. 따라서 안전 또는 보안에 근거한 제한만 기록을 공개 대상에서 제외할 수 있다.
 
 <a id="63-contestability-chain"></a>
@@ -519,7 +519,7 @@ flowchart TB
 
 *쉽게 말해, 가동 개시는 별도의 작업 단계가 아니라 허가다. 시스템이 인증되고, 통지 기간이 지나며, 가동 개시 전에 필요한 조건이 독립적으로 검증되면 허가된다. 조건에는 운영 전에 해야 할 일, 운영 중 지켜야 할 사항, 제한된 범위 안에서 나중에 수행할 수 있는 시정 작업이 명시된다.*
 
-**인증 전에는 [가동 개시](../../definitions/system_certification.md#go-live)할 수 없다.** 지각 존재에게 중대한 영향을 주거나 지각 존재가 중대하게 의존할 시스템은 다음 조건을 모두 충족하기 전에는 가동을 개시해서는 안 된다.
+**인증 전에는 [가동 개시](../../z_subcore_definitions/system_certification.md#go-live)할 수 없다.** 지각 존재에게 중대한 영향을 주거나 지각 존재가 중대하게 의존할 시스템은 다음 조건을 모두 충족하기 전에는 가동을 개시해서는 안 된다.
 
 - **인증됨:** 시스템 인증 기록에 조건의 유무와 관계없이 잠정 또는 완전 인증이 기재되어 있다.
 - **공개되고 이의제기 경로가 열려 있음:** 완료된 결과가 접근 가능한 방식으로 공개되었고, [파트 C §9.1 인증에 대한 이의제기](core_09.010_system_alignment_certification_record_recertification.md#10-challenging-a-certification)에 따른 공개 기록 이의제기 경로가 열려 있다. 가동 개시는 결과 이후에 이루어진다. 따라서 결과가 공개될 때 이의제기 경로를 열어 시스템이 가동되기 전에 이의제기를 제출하고 의존을 정지할 수 있는 시간을 확보한다.
@@ -573,7 +573,7 @@ flowchart TB
 
 ##### 7.1.2 파일럿
 
-가동 규칙은 전체 배포와 마찬가지로 [파일럿](../../definitions/system_certification.md#pilot)에도 적용된다. 파일럿은 자체 시스템 인증 기록을 바탕으로 [A부 §2.3 파일럿 인증](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)에 따라 규모를 조정해 인증받는다. 해당 인증은 그 기록에 명시된 인증 범위, 대상 인구, 기간에만 적용된다. 전체 배포에는 별도 인증이 필요하며 파일럿 기록을 참고할 수 있다.
+가동 규칙은 전체 배포와 마찬가지로 [파일럿](../../z_subcore_definitions/system_certification.md#pilot)에도 적용된다. 파일럿은 자체 시스템 인증 기록을 바탕으로 [A부 §2.3 파일럿 인증](core_09.000_system_alignment_certification_evaluation.md#23-pilot-certification)에 따라 규모를 조정해 인증받는다. 해당 인증은 그 기록에 명시된 인증 범위, 대상 인구, 기간에만 적용된다. 전체 배포에는 별도 인증이 필요하며 파일럿 기록을 참고할 수 있다.
 
 <a id="72-certification-defects-and-correction"></a>
 
@@ -702,7 +702,7 @@ flowchart TB
 
 ##### 7.4.1 거부와 철회의 의미
 
-**거부**([인증 거부](../../definitions/system_certification.md#certification-denial))는 인증을 거부함으로써 도달하는 [인증 결과](#7-certification-outcomes)의 미인증이다. **철회**([인증 철회](../../definitions/system_certification.md#certification-revocation))는 이미 보유한 인증을 거둬들임으로써 도달하는 철회 결과다. 두 용어는 [§7 인증 결과](#7-certification-outcomes)에 이미 열거된 결과를 쉽게 부르는 이름이다.
+**거부**([인증 거부](../../z_subcore_definitions/system_certification.md#certification-denial))는 인증을 거부함으로써 도달하는 [인증 결과](#7-certification-outcomes)의 미인증이다. **철회**([인증 철회](../../z_subcore_definitions/system_certification.md#certification-revocation))는 이미 보유한 인증을 거둬들임으로써 도달하는 철회 결과다. 두 용어는 [§7 인증 결과](#7-certification-outcomes)에 이미 열거된 결과를 쉽게 부르는 이름이다.
 
 <a id="742-when-denial-or-revocation-is-required"></a>
 
@@ -775,7 +775,7 @@ flowchart TB
 
 - **회부:** 주관 포럼은 확인된 인증 문제의 유형을 관할하는 포럼에 사안을 회부한다. 이 장은 그 포럼이 내릴 결정을 정하지 않는다.
   - **특정 지각 존재를 관할하는 포럼으로:** 인증 판단이 지각 존재가 위반을 수행하기 위해 시스템을 사용한 데 근거하는 경우, 주관 포럼은 해당 사실을 그 지각 존재를 관할하는 포럼에 회부한다.
-  - **잠금 또는 임시 보류로:** 위반이 검증되면 사안은 [제13장 §6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement)이 정한 상태 잠금 절차로 간다. [임시 보류](../../definitions/accountability_and_redress.md#interim-hold)의 근거만 충족되는 경우에는 [제15장 §5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 따른다.
+  - **잠금 또는 임시 보류로:** 위반이 검증되면 사안은 [제13장 §6](../../core_13.000_standing_integration.md#6-lock-design-and-enforcement)이 정한 상태 잠금 절차로 간다. [임시 보류](../../z_subcore_definitions/accountability_and_redress.md#interim-hold)의 근거만 충족되는 경우에는 [제15장 §5](../../core_15.000_forum.md#interim-hold-on-a-named-sentients-pathway)에 따른다.
 
 - **지위:** 거부나 철회 자체가 누구의 지위도 바꾸지 않는다. [제10장](core_11_standing_assessment.md#chapter-eleven-contribution-violation-and-standing-model--measurement)과 [제11장](../../core_13.000_standing_integration.md#chapter-thirteen-standing-effects-and-integration)만이 이를 결정한다. 그 배경 사실은 위반 지위 기록의 입력이 될 수 있으나, [파트 C §10 지위와의 관계](core_09.010_system_alignment_certification_record_recertification.md#11-relationship-to-standing) 및 검증된 입력 관문을 통할 때만 가능하다.
   - 은폐, 사기성 증거, 중대한 조건 위반 또는 인증 범위 밖의 운영에 따른 철회는 해당 입력을 제공할 수 있다.

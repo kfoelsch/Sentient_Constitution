@@ -12,11 +12,11 @@ Traduction assistée par IA, brouillon non révisé. Source anglaise `definition
   - de [l’Article XV-A](../../../../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Structure de non-captation*) à [l’Article XV-C](../../../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Révocation pour motif valable et revalidation*) ;
   - de [l’Article XVI-A](../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*Limites des contacts d’influence et du lobbying*) à [l’Article XVI-D](../../../../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*Voix authentiques et influence médiatisée par le système*) ; et
   - [Sous-noyau 4-B](../../../../subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*Déclencheurs d’intégrité et mise en application*).
-- Composante du groupe : [Architecture de gouvernance, décentralisation et concentration](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- Composante du groupe : [Architecture de gouvernance, décentralisation et concentration](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - À lire avec :
-  - [Partie intéressée](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [Indépendance](../../../../definitions/governance_architecture.md#independence), et
-  - [Rôle principal](../../../../definitions/governance_architecture.md#defa-s35-primary-role).
+  - [Partie intéressée](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [Indépendance](../../../../z_subcore_definitions/governance_architecture.md#independence), et
+  - [Rôle principal](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role).
 - Couche : s’applique à la fois dans la **Couche du contrat constitutionnel (CCL)** et dans la **Participation au système des parties prenantes (SSP)** selon le [Préambule §3.2](../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -34,7 +34,7 @@ Traduction assistée par IA, brouillon non révisé. Source anglaise `definition
   - **Dépend de :** [Enjeu matériel](../../../../core_00.000_preamble.md#material-stake), qui détermine la proportion des exigences applicables à un organisme concerné.
 <a id="covered-body-a"></a>
 - **Mesure et évaluation**
-  - **Mesure principale :** [Famille de mesures de responsabilité](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — sert à vérifier que chaque organisme exerçant un pouvoir décisionnel, juridictionnel ou interprétatif sur autrui a été identifié et soumis aux seuils minimaux de non-captation et de protection contre l’influence applicables aux organismes concernés.
+  - **Mesure principale :** [Famille de mesures de responsabilité](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — sert à vérifier que chaque organisme exerçant un pouvoir décisionnel, juridictionnel ou interprétatif sur autrui a été identifié et soumis aux seuils minimaux de non-captation et de protection contre l’influence applicables aux organismes concernés.
 
     **Évaluation principale :** Évaluer si :
     1. chaque organisme qui décide, juge ou interprète pour autrui a été identifié comme concerné, quel que soit son nom ou sa forme juridique ; et

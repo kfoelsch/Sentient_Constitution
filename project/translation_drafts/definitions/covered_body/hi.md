@@ -12,11 +12,11 @@ AI-सहायता से अनुवादित, असमीक्षि�
   - [अनुच्छेद XV-A](../../../../core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*पद पर कब्ज़ा रोकने की संरचना*) से [अनुच्छेद XV-C](../../../../core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*उचित कारण से हटाना और पुनः सत्यापन*) तक;
   - [अनुच्छेद XVI-A](../../../../core_04.020_rights_part_c.md#article-xvi-a-influence-contact-and-lobbying-boundaries) (*प्रभाव-संपर्क और लॉबिंग की सीमाएँ*) से [अनुच्छेद XVI-D](../../../../core_04.020_rights_part_c.md#article-xvi-d-authentic-voices-and-system-mediated-influence) (*प्रामाणिक आवाज़ें और प्रणाली-माध्यमित प्रभाव*) तक; और
   - [सबकोर 4-B](../../../../subcore_04.080_integrity_triggers_enforcement.md#subcore-4-b-integrity-triggers-and-enforcement) (*अखंडता के ट्रिगर और प्रवर्तन*)।
-- समूह घटक: [शासन संरचना, विकेंद्रीकरण और संकेंद्रण](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
+- समूह घटक: [शासन संरचना, विकेंद्रीकरण और संकेंद्रण](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration)।
 - इनके साथ पढ़ें:
-  - [हितधारी पक्ष](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [स्वतंत्रता](../../../../definitions/governance_architecture.md#independence), और
-  - [प्राथमिक भूमिका](../../../../definitions/governance_architecture.md#defa-s35-primary-role)।
+  - [हितधारी पक्ष](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [स्वतंत्रता](../../../../z_subcore_definitions/governance_architecture.md#independence), और
+  - [प्राथमिक भूमिका](../../../../z_subcore_definitions/governance_architecture.md#defa-s35-primary-role)।
 - स्तर: [प्रस्तावना §3.2](../../../../core_00.000_preamble.md#32-governance-layers) के अंतर्गत **संवैधानिक अनुबंध स्तर (CCL)** और **हितधारक प्रणाली भागीदारी (SSP)**—दोनों में लागू।
 
 </details>
@@ -34,7 +34,7 @@ AI-सहायता से अनुवादित, असमीक्षि�
   - **निर्भर करता है:** [भौतिक हित](../../../../core_00.000_preamble.md#material-stake) पर, जिसके अनुसार आच्छादित निकाय की आवश्यकताओं का स्तर तय होता है।
 <a id="covered-body-a"></a>
 - **मापन और आकलन कैसे करें**
-  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — यह जाँचने के लिए कि दूसरों पर निर्णयात्मक, न्यायनिर्णय-संबंधी या व्याख्यात्मक अधिकार रखने वाले हर निकाय की पहचान हुई और उसे आच्छादित निकायों पर लागू कब्ज़ा-रोधी तथा प्रभाव-रोधी न्यूनतम मानकों के अधीन रखा गया।
+  - **प्राथमिक माप:** [जवाबदेही मापन परिवार](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — यह जाँचने के लिए कि दूसरों पर निर्णयात्मक, न्यायनिर्णय-संबंधी या व्याख्यात्मक अधिकार रखने वाले हर निकाय की पहचान हुई और उसे आच्छादित निकायों पर लागू कब्ज़ा-रोधी तथा प्रभाव-रोधी न्यूनतम मानकों के अधीन रखा गया।
 
     **प्राथमिक आकलन:** जाँचें कि:
     1. दूसरों के लिए निर्णय करने, न्यायनिर्णय करने या व्याख्या करने वाले हर निकाय की, उसके नाम या कानूनी रूप की परवाह किए बिना, आच्छादित निकाय के रूप में पहचान हुई; और

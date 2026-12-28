@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -116,7 +116,7 @@
 - **कैसे मापें और आकलन करें**
   - **प्राथमिक माप:** [निगरानी मापन परिवार](apex_oversight_leg.md#oversight-measurement-family) — *क्या संज्ञ प्राणी देख, सत्यापित और भरोसा कर सकते हैं कि प्रणालियाँ क्या दर्शाती हैं?* इसे यहाँ पूछने के लिए इस्तेमाल करें कि निगरानी गहराई और सत्यापन भार प्रणाली के वास्तविक दाँव, प्रभाव, निर्भरता, और जोखिम से मेल खाते हैं या नहीं — स्वयं-आवंटित नीची वर्ग से नहीं।
 
-**प्राथमिक मूल्यांकन:** कार्यान्वयन नियमों के तहत वास्तविक वर्ग का उपयोग करें, [भौतिकता](../../../definitions/materiality_and_scrutiny.md#materiality) और [सिस्टम सीमा अखंडता](../../../core_05.040_band_continuity.md#system-boundary-integrity) के साथ पढ़ें। जब सिस्टम के पूर्ण प्रभाव मजबूत [निगरानी](apex_oversight_leg.md#oversight-constitutional) या शासन की मांग करते हैं तो एक स्व-निर्धारित या अनौपचारिक निम्न वर्ग पर्याप्त नहीं है। [अध्याय नौ §3 संपूर्ण-प्रणाली प्रमाणन मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation), [§4 मूल्यांकन जहां लागू किया गया] (../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated), और [§5 अधिकार-तल और डोमेन मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) के तहत संपूर्ण-प्रणाली की समीक्षा कक्षा के अनुसार होती है:
+**प्राथमिक मूल्यांकन:** कार्यान्वयन नियमों के तहत वास्तविक वर्ग का उपयोग करें, [भौतिकता](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality) और [सिस्टम सीमा अखंडता](../../../core_05.040_band_continuity.md#system-boundary-integrity) के साथ पढ़ें। जब सिस्टम के पूर्ण प्रभाव मजबूत [निगरानी](apex_oversight_leg.md#oversight-constitutional) या शासन की मांग करते हैं तो एक स्व-निर्धारित या अनौपचारिक निम्न वर्ग पर्याप्त नहीं है। [अध्याय नौ §3 संपूर्ण-प्रणाली प्रमाणन मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation), [§4 मूल्यांकन जहां लागू किया गया] (../../core_09.000_system_alignment_certification_evaluation.md#4-evaluations-where-implicated), और [§5 अधिकार-तल और डोमेन मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations) के तहत संपूर्ण-प्रणाली की समीक्षा कक्षा के अनुसार होती है:
     - **Class A**, **Class B**, और **Class C** — पूर्ण गहराई, अनिवार्य;
     - **Class L** — अनिवार्य, पर प्रभाव के आकार की; और
     - **Class P** — प्रोत्साहित जब तक प्रणाली वैध रूप से **Class P** रहे।
@@ -222,9 +222,9 @@
       - **महत्त्वपूर्ण नहीं:** सदस्यों की साझा राशि जो समूह की अपनी सामग्री पर खर्च हो, और सदस्यों की जानकारी में रखी संपर्क-सूची जिसका उपयोग समूह के अपने संदेशों के लिए हो।
       - **उत्तरदायी:** **अनुच्छेद II-E** (*डेटा प्रबंधन और नेटवर्क निर्भरता*), **अनुच्छेद IX** (*सदृश्यता, अनुभव-संबंधी डेटा और प्रकाशन-अधिकार*), **अनुच्छेद XVI** (*लेखापरीक्षा, पारदर्शिता और स्वतंत्र सत्यापन*), और [अध्याय दस §3.7 अभिलेख अभिरक्षा और खोलने का अधिकार](../core_11_standing_assessment.md#5-record-custody-and-opening-authority)।
     - <a id="domain-specific-materiality-information"></a>**सूचना और सत्य।** *क्या सुरक्षा, धन, स्वास्थ्य, अधिकार या हैसियत पर निर्णय लेते समय दूसरे लोग संचालन पक्ष की बात को सच मानकर उस पर निर्भर होंगे?*
-      - **तभी महत्त्वपूर्ण जब:** संचालन पक्ष कुछ कहता, प्रकाशित करता, रेट करता या प्रमाणित करता हो जिस पर दूसरे उन निर्णयों के लिए सच मानकर संभावित रूप से निर्भर होंगे, और उसका प्रसार स्रोत को जानने वालों से आगे हो; या वह [सूचना-क्षेत्र](../../../definitions/privacy_and_information.md#info-sphere) का ढाँचा—जैसे मंच, सूचकांक या रेटिंग—चलाता हो, जिसका उपयोग दूसरे सूचना खोजने या परखने के लिए करते हैं।
+      - **तभी महत्त्वपूर्ण जब:** संचालन पक्ष कुछ कहता, प्रकाशित करता, रेट करता या प्रमाणित करता हो जिस पर दूसरे उन निर्णयों के लिए सच मानकर संभावित रूप से निर्भर होंगे, और उसका प्रसार स्रोत को जानने वालों से आगे हो; या वह [सूचना-क्षेत्र](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) का ढाँचा—जैसे मंच, सूचकांक या रेटिंग—चलाता हो, जिसका उपयोग दूसरे सूचना खोजने या परखने के लिए करते हैं।
       - **महत्त्वपूर्ण नहीं:** राय, कला, व्यक्तिगत विवरण और पत्राचार जिन्हें उसी रूप में प्रस्तुत किया गया हो; तथा स्रोत को जानने वालों के बीच सही जानकारी साझा करना।
-      - **उत्तरदायी:** [सत्य (संवैधानिक प्रतिबंध)](../../../definitions/truth_and_publication.md#truth-constitutional-constraint), **अनुच्छेद IX-C** (*सत्यनिष्ठ प्रकाशन और उच्च-प्रभाव प्रकाशन की सीमाएँ*), **अनुच्छेद XIII-C** (*झूठे भरोसे और भ्रामक निर्भरता का निषेध*) और **अनुच्छेद XV** (*सूचना-क्षेत्र की अखंडता*)।
+      - **उत्तरदायी:** [सत्य (संवैधानिक प्रतिबंध)](../../../z_subcore_definitions/truth_and_publication.md#truth-constitutional-constraint), **अनुच्छेद IX-C** (*सत्यनिष्ठ प्रकाशन और उच्च-प्रभाव प्रकाशन की सीमाएँ*), **अनुच्छेद XIII-C** (*झूठे भरोसे और भ्रामक निर्भरता का निषेध*) और **अनुच्छेद XV** (*सूचना-क्षेत्र की अखंडता*)।
     - <a id="domain-specific-materiality-dependence"></a>**निर्भरता और बाहर निकलना।** *यदि दूसरे लोग संचालन पक्ष छोड़ें, उसे बदलें या वह विफल हो जाए, तो क्या वे कोई वास्तविक चीज़ खोएँगे?*
       - **तभी महत्त्वपूर्ण जब:** दूसरे संचालन पक्ष पर इस तरह निर्भर हो गए हों कि उसका घट जाना, बदला जाना या छोड़ना उन्हें ठोस लागत दे—पहुँच, डेटा, आय, समुदाय या ऐसा समय जिसे आसानी से वापस न पाया जा सके—या उसकी विफलता/वापसी दूसरों तक फैल जाए ([निर्भरता](../../../core_05.040_band_continuity.md#dependency), [श्रृंखलाबद्ध विफलता](../../../core_05.040_band_continuity.md#cascading-failure))।
       - **महत्त्वपूर्ण नहीं:** ऐसी निर्भरता जिसे दूसरे ठोस हानि के बिना छोड़ सकें।
@@ -306,7 +306,7 @@
 <summary><strong><span style="color: #2563eb;">अनुरेख</span></strong></summary>
 
 - डाउनस्ट्रीम: सिद्धांत: [अध्याय नौ §3 संपूर्ण-सिस्टम प्रमाणन मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation) (9.000 §3) से [§5 राइट्स-फ्लोर और डोमेन मूल्यांकन] (../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations); [2.1. गैर-परक्राम्य बाधाएं: सुरक्षा और सच्चाई](../core_01_a_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth) (**सुरक्षा** / **सच्चाई** गिरावट के रास्ते)।
-- साथ पढ़ें: [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [प्रणालीगत तात्विकता](../../../core_03.000_definitions_home.md#accountability-band), [जोखिम](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और [अर्थपूर्ण अभिकर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency)।
+- साथ पढ़ें: [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण), [प्रणालीगत तात्विकता](../../../core_03.000_definitions_home.md#accountability-band), [जोखिम](../../../core_05.040_band_continuity.md#risk), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), और [अर्थपूर्ण अभिकर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)।
 
 </details>
 
@@ -318,7 +318,7 @@
   - **दायरे में:** संरक्षित संवैधानिक दशा कितनी अच्छी टिकती है उसमें गैर-तुच्छ गिरावट, कवर करते हुए:
     - [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत); या
-    - [अर्थपूर्ण अभिकर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency)।
+    - [अर्थपूर्ण अभिकर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency)।
   - **दायरे से बाहर:** संचालन मेट्रिक या प्रणाली थ्रूपुट में तुच्छ गिरावट, नियोजित रखरखाव, या अस्थायी झटके जो सुरक्षा, ज्ञानमीमांसीय अखंडता, या अर्थपूर्ण अभिकर्तृत्व अर्थपूर्ण रूप से न घटाएँ।
 <a id="material-degradation-a"></a>
 - **कैसे मापें और आकलन करें**
@@ -331,7 +331,7 @@
 <a id="material-degradation-c"></a>
 - **क्या टिकना चाहिए**
   - **प्राथमिक विफलता:** तात्विक क्षरण जिसे [तात्विकता निर्धारण](materiality_and_scrutiny.md#ततवकत-नरधरण) के अधीन तात्विक न माना जाए।
-  - **द्वितीयक विफलता:** स्थानापन्न संकेतक स्थिर दिखाना जबकि [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), या [अर्थपूर्ण अभिकर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) तात्विक रूप से क्षीण हो।
+  - **द्वितीयक विफलता:** स्थानापन्न संकेतक स्थिर दिखाना जबकि [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानमीमांसीय अखंडता](truth_and_publication.md#जञनममसय-अखडत), या [अर्थपूर्ण अभिकर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) तात्विक रूप से क्षीण हो।
 
 ---
 

@@ -5,15 +5,15 @@ AI உதவியுடன் செய்யப்பட்ட மொழிப
 <details>
 <summary>தடமறிதல்</summary>
 
-- மேல்நிலை: [Subcore 7-I §7.1 முக்கிய செல்வாக்குச் செலுத்துநர் யார்](../../../../subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1); இது வரம்புகளை நிர்ணயிக்கிறது.
+- மேல்நிலை: [Subcore 7-I §7.1 முக்கிய செல்வாக்குச் செலுத்துநர் யார்](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#71-who-is-a-major-influencer) (S7-I §7.1); இது வரம்புகளை நிர்ணயிக்கிறது.
 - கீழ்நிலை:
-  - [Subcore 7-I §7.2 முக்கிய செல்வாக்குச் செலுத்துநர் பதிவு](../../../../subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); மற்றும்
+  - [Subcore 7-I §7.2 முக்கிய செல்வாக்குச் செலுத்துநர் பதிவு](../../../../z_subcore_offices/subcore_07.090_public_disclosure_office.md#72-the-major-influencer-record) (S7-I §7.2); மற்றும்
   - [Subcore 15-D §4 தக்கவைப்பு வகைகளும் இயற்பியல் காப்புப்பிரதியும்](../../../../subcore_16.040_forum_record_retention_custody.md#4-retention-classes-and-physical-backup); இது முக்கிய செல்வாக்குச் செலுத்துநர் பதிவை அத்தியாவசியப் பதிவுகளில் ஒன்றாகக் குறிப்பிடுகிறது.
-- தொகுதிக் கூறு: [ஆளுகைக் கட்டமைப்பு, பரவலாக்கம் மற்றும் செறிவு](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- தொகுதிக் கூறு: [ஆளுகைக் கட்டமைப்பு, பரவலாக்கம் மற்றும் செறிவு](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - இவற்றுடன் வாசிக்கவும்:
-  - [ஆர்வமுள்ள தரப்பு](../../../../definitions/governance_architecture.md#defa-s46-interested-party),
-  - [உள்ளடக்கப்படும் அமைப்பு](../../../../definitions/governance_architecture.md#defa-s41-covered-body), மற்றும்
-  - [அத்தியாவசியப் பதிவு](../../../../definitions/forums_and_routing.md#defa24-essential-record).
+  - [ஆர்வமுள்ள தரப்பு](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party),
+  - [உள்ளடக்கப்படும் அமைப்பு](../../../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), மற்றும்
+  - [அத்தியாவசியப் பதிவு](../../../../z_subcore_definitions/forums_and_routing.md#defa24-essential-record).
 - அடுக்கு: [முன்னுரை §3.2](../../../../core_00.000_preamble.md#32-governance-layers) இன் கீழ் அரசியலமைப்பு ஒப்பந்த அடுக்கு (CCL) மற்றும் பங்குதாரர் அமைப்பு பங்கேற்பு (SSP) ஆகிய இரண்டிலும் பொருந்தும்.
 </details>
 
@@ -25,10 +25,10 @@ AI உதவியுடன் செய்யப்பட்ட மொழிப
     - **விதி:** பரிசுத் தொகுப்புக் காலம் முழுவதும் ஒன்றாகவோ இடைத்தரகர்கள் மூலமாகவோ செயல்படும் தரப்புகளின் செலவுகளைத் தொகுத்து, குறிப்பிடப்பட்ட வரம்புகளுடன் ஒப்பிடுக.
     - **பாதுகாப்பாகாது:** ஒருவரின் சொந்த நலனுக்காக மட்டுமே ஊதியமின்றி வாதிடுவது மட்டும் முக்கிய செல்வாக்குச் செலுத்துநர் நிலையை நிறுவாது.
   - **வரம்புக்கு வெளியே:** தனது சொந்த நலனுக்காக மட்டுமே, ஊதியமின்றி, வேறு எவருக்காகவும் அல்லாமல் பேசும் sentient. ஒரு முழுப் பரிசுத் தொகுப்புக் காலம் முழுவதும் எல்லா வரம்புகளுக்கும் கீழே இருக்கும் தரப்பு இனி தற்போதைய முக்கிய செல்வாக்குச் செலுத்துநராக இருக்காது; இருப்பினும் அதன் பதிவு பாதுகாக்கப்படும்.
-  - **சார்ந்தவை:** [ஆர்வமுள்ள தரப்பு](../../../../definitions/governance_architecture.md#defa-s46-interested-party); [முக்கியமான பங்கு](../../../../core_00.000_preamble.md#material-stake), இதன் அடிப்படையில் ஏற்றுக்கொள்பவர் குறைந்த வரம்புகளை அமைக்கலாம்.
+  - **சார்ந்தவை:** [ஆர்வமுள்ள தரப்பு](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party); [முக்கியமான பங்கு](../../../../core_00.000_preamble.md#material-stake), இதன் அடிப்படையில் ஏற்றுக்கொள்பவர் குறைந்த வரம்புகளை அமைக்கலாம்.
 <a id="major-influencer-a"></a>
 - **அளவிடுதல் மற்றும் மதிப்பீடு**
-  - **முதன்மை அளவீடு:** [பொறுப்புடைமை அளவீட்டுக் குடும்பம்](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — வரம்பை மீறிய ஒவ்வொரு தரப்பும் அடையாளம் காணப்பட்டு ஆவணப்படுத்தப்பட்டுள்ளதா என்பதைச் சோதிக்கப் பயன்படும்.
+  - **முதன்மை அளவீடு:** [பொறுப்புடைமை அளவீட்டுக் குடும்பம்](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — வரம்பை மீறிய ஒவ்வொரு தரப்பும் அடையாளம் காணப்பட்டு ஆவணப்படுத்தப்பட்டுள்ளதா என்பதைச் சோதிக்கப் பயன்படும்.
     **முதன்மை மதிப்பீடு:** பின்வருவனவற்றை மதிப்பிடுக:
     1. அனைத்து உள்ளடக்கப்படும் அமைப்புகளிலும் செலவும் முயற்சியும் கணக்கிடப்பட்டுள்ளனவா; அதனுடன் செயல்படும் அல்லது இடைத்தரகர்கள் மூலம் செயல்படும் தரப்புகளும் சேர்க்கப்பட்டுள்ளனவா; மற்றும்
     2. ஒவ்வொரு முக்கிய செல்வாக்குச் செலுத்துநரின் பதிவும் அத்தியாவசியப் பதிவாகப் பாதுகாக்கப்பட்டுள்ளதா; தனித்தனி பகுதிகளில், வெவ்வேறு பாதுகாவலர்களிடம் இயற்பியல் காப்புப்பிரதிகள் உள்ளனவா.

@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/privacy_and_information.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/privacy_and_information.md)
 
 # Privacy And Information
 
@@ -29,7 +29,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">追跡</span></strong></summary>
 
-- クラスター構成要素： [情報圏](../../../definitions/privacy_and_information.md#info-sphere)
+- クラスター構成要素： [情報圏](../../../z_subcore_definitions/privacy_and_information.md#info-sphere)
 
 </details>
 
@@ -43,7 +43,7 @@
     - 情報源の保護；
     - 調査；および
     - 公表。
-    Sentients doing that work exercise the [表現](../../../core_05.055_band_participation.md#expression-constitutional) and [結社](../../../definitions/collective_choice_and_association.md#assembly-constitutional) 権利の床, with heightened-scrutiny protection under [Article V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*Expression, Assembly, and Press*) against state and operator actions meant to impair that activity.
+    Sentients doing that work exercise the [表現](../../../core_05.055_band_participation.md#expression-constitutional) and [結社](../../../z_subcore_definitions/collective_choice_and_association.md#assembly-constitutional) 権利の床, with heightened-scrutiny protection under [Article V-H](../../../core_06.005_rights_part_b.md#article-xi-c-press-and-journalistic-activity) (*Expression, Assembly, and Press*) against state and operator actions meant to impair that activity.
   - **範囲外：** press credentials, institutional titles, or ordinary commercial speech that is not newsgathering, investigation, or publication functioning as journalism.
 <a id="press-and-journalistic-activity-constitutional-a"></a>
 - **測定と評価の仕方**
@@ -54,9 +54,9 @@
     - 情報源の保護；
     - investigation; or
     - publication that serves the information environment.
-    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XIV-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article V-H** (*Expression, Assembly, and Press*). Apply heightened [必要性](../../../definitions/harm_and_proportionality.md#necessity) and [比例性](../../../definitions/harm_and_proportionality.md#proportionality) scrutiny, and keep any limit narrowly tailored.
+    Spot actions that impair the press by their real effect, and treat press-directed character as an aggravating factor under **Article XIV-A** (*Security, Intelligence, and Covert-Power Limits*) and **Article V-H** (*Expression, Assembly, and Press*). Apply heightened [必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) and [比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) scrutiny, and keep any limit narrowly tailored.
 <a id="press-and-journalistic-activity-constitutional-c"></a>
 - **成り立たねばならないこと**
   - **第一次の失敗：** state or operator actions meant to impair journalistic activity that fail heightened-scrutiny limits analysis;
-  - **第二次の失敗：** stretching [善意](../../../definitions/truth_and_publication.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so those standards block lawful critical reporting, investigative publication, or dissent;
+  - **第二次の失敗：** stretching [善意](../../../z_subcore_definitions/truth_and_publication.md#good-faith) or **Article IX-C** (*Truthful Publication and High-Impact Publication Limits*) so those standards block lawful critical reporting, investigative publication, or dissent;
   - **第三次の失敗：** credentials, institutional status, or ordinary commercial speech used as the journalism test while newsgathering, investigation, or publication that functions as journalism is absent.

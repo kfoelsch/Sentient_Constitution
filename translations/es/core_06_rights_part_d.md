@@ -885,7 +885,7 @@ Este artículo establece los pisos para las auditorías de complejidad, modulari
   - **[corpus_systems.md](../../corpus_systems.md), CS-6 — *Comprensibilidad y gestión de la complejidad***;
   - Adoptó requisitos de implementación de arquitectura y presentación.
 
-  Cuando CS-6 (*Administración de comprensibilidad y complejidad*) y la implementación incorporada entran en conflicto, el requisito aplicable con el [Máximo efecto protector](../../definitions/interpretation_and_compliance.md#fullest-protective-effect) gobierna.
+  Cuando CS-6 (*Administración de comprensibilidad y complejidad*) y la implementación incorporada entran en conflicto, el requisito aplicable con el [Máximo efecto protector](../../z_subcore_definitions/interpretation_and_compliance.md#fullest-protective-effect) gobierna.
 
 <a id="article-xxiii-root-cause-analysis-and-adaptive-response"></a>
 

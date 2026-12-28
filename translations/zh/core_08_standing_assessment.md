@@ -95,7 +95,7 @@
 - 下游：[§2](#2-standing-records)（*问题 1*）；[§3](#3-standing-record-operational-requirements)（*核验与记录要求*）；[§4](#4-standing-measurement-evaluation-dimensions)（*问题 2 测量*）；[§5](#5-slot-grammar-and-lequ-calibration)（*槽位语法与共享标尺*）；[§6](#6-constitutional-inputs-to-axis-assignment)（*宪法来源路由*）；[§7](#7-unified-proportional-lequ-scale)（*两轴统一比例 LEQU 标尺*）；[第九章](../../core_11_standing_integration.md#chapter-eleven-standing-effects-and-integration)（*问题 3*）。
 - [实质性判定](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
 - [伤害](../../core_05.035_band_accountability.md#harm) · [O](../../core_05.035_band_accountability.md#harm) · [M](../../core_05.035_band_accountability.md#harm-a) · [A](../../core_05.035_band_accountability.md#harm-a) · [C](../../core_05.035_band_accountability.md#harm-c)
-- [相称性](../../definitions/harm_and_proportionality.md#proportionality) · [O](../../definitions/harm_and_proportionality.md#proportionality) · [M](../../definitions/harm_and_proportionality.md#proportionality-a) · [A](../../definitions/harm_and_proportionality.md#proportionality-a) · [C](../../definitions/harm_and_proportionality.md#proportionality-c)
+- [相称性](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [O](../../z_subcore_definitions/harm_and_proportionality.md#proportionality) · [M](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [A](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-a) · [C](../../z_subcore_definitions/harm_and_proportionality.md#proportionality-c)
 
 </details>
 
@@ -412,7 +412,7 @@
 
 - 上游：[第一章 §10.2 *职责分离*](core_01_c_stewardship_capacity_principles.md)（*本节适用于轨迹记录的原则层底线；不得在此收窄*）；[第一章 §11.3 *多元检测与审查*](core_01_c_stewardship_capacity_principles.md#193-misalignment-detection)；[§2.1](#21-silence-is-the-default)（*经核实触发；通知对象*）；[§3.1](#31-minimum-record-contents)（*最低内容与经核实输入门*）；[§3.4](#34-versioning)（*版本管理*）；[§3.6](#36-forum-boundary)（*评议所可以打开、更新、更正或搁置*）；[第二至四章](core_02_definition_structure.md)（*记录、核验与可追溯性*）；[证据保全](definitions/transparency_and_audit.md#evidence-preservation)（*证据保管链*）。
 - 四元腿：**问责**（每一条目由具名行动者负责）；**监督**（任何一方不核验自身主张）。首要宗旨：**繁盛**与**延续**。
-- 一并阅读：[第五章 *章程*](../../core_03.000_definitions_home.md#continuity-band)（*公布的范围文书，为章程范围具名或指向开档机关与保管人*）；**CI-3.6**（*章程内容 — 轨迹记录保管字段*）；[**CJS-3.11** *宪法车道与功能分离*](../../corpus_joint_structure/cjs_05.125_accountability_operations.md#constitutional-lane-and-functional-separation)（*记录职责所落入的五条车道；职责分离*）；**CI-3.2**（*功能分离车道 — 已公布车道图，章程沉默时的回退*）；**CI-3.3**（*权威链与委托控制*）；**CI-4.6**（*席位目录 — 四个记录席位作为席位类型 1–4，连同错席规则*）；**CF-9.6**（*无自我调查*）与 **CF-9.8**（*经核实认定移交*）；[第十一章 §2.1](core_11_forum.md#21-lead-default-limits)（*反自我裁判备用*）；[CS-4 §10](../../corpus_systems/cs_14.305_critical_system_stewardship.md#cs-14305-103-inspectable-attributable-action)（*谁授权；日志不是记录*）；[第九章 §5.4](../../core_11_standing_integration.md#54-duty-to-resist-unlawful-or-unconstitutional-instructions)（*停止、拒绝、记录、升级*）；[第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)（*核验席位对记录员与当事方陈述适用的证据标准*）；[善意](../../definitions/truth_and_publication.md#good-faith)（*坦诚推定，不是准确性*）；[可质疑性](../../definitions/accountability_and_redress.md#contestability) 与 [Article XIII-B](core_06_rights_part_c.md)（*记录上提出的质疑在任何提交之前被记入并路由*）；[第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（*轨迹记录一旦到达评议所后的质疑*）。
+- 一并阅读：[第五章 *章程*](../../core_03.000_definitions_home.md#continuity-band)（*公布的范围文书，为章程范围具名或指向开档机关与保管人*）；**CI-3.6**（*章程内容 — 轨迹记录保管字段*）；[**CJS-3.11** *宪法车道与功能分离*](../../corpus_joint_structure/cjs_05.125_accountability_operations.md#constitutional-lane-and-functional-separation)（*记录职责所落入的五条车道；职责分离*）；**CI-3.2**（*功能分离车道 — 已公布车道图，章程沉默时的回退*）；**CI-3.3**（*权威链与委托控制*）；**CI-4.6**（*席位目录 — 四个记录席位作为席位类型 1–4，连同错席规则*）；**CF-9.6**（*无自我调查*）与 **CF-9.8**（*经核实认定移交*）；[第十一章 §2.1](core_11_forum.md#21-lead-default-limits)（*反自我裁判备用*）；[CS-4 §10](../../corpus_systems/cs_14.305_critical_system_stewardship.md#cs-14305-103-inspectable-attributable-action)（*谁授权；日志不是记录*）；[第九章 §5.4](../../core_11_standing_integration.md#54-duty-to-resist-unlawful-or-unconstitutional-instructions)（*停止、拒绝、记录、升级*）；[第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard)（*核验席位对记录员与当事方陈述适用的证据标准*）；[善意](../../z_subcore_definitions/truth_and_publication.md#good-faith)（*坦诚推定，不是准确性*）；[可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability) 与 [Article XIII-B](core_06_rights_part_c.md)（*记录上提出的质疑在任何提交之前被记入并路由*）；[第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（*轨迹记录一旦到达评议所后的质疑*）。
 - 下游：[§4](#4-standing-measurement-evaluation-dimensions)（*问题 2 只测量按本节写入的记录*）；[第九章](../../core_11_standing_integration.md#chapter-eleven-standing-effects-and-integration)（*问题 3 效果追溯到一份已归因记录*）。
 
 </details>
@@ -469,7 +469,7 @@
 
 **记录员陈述是输入。** 打开、核验或先前持有记录的感知者或办公室日后作出的陈述 — 支持或反驳所主张的贡献、所指控的遗漏或一项质疑 — 按**第 3.1 节**作为核验材料进入记录，并与任何其他输入一样通过同一经核实输入门。先前记录员是记录的证人，不是它的裁判。其支持本身不核验一项贡献；其反驳本身不证伪一项贡献；其与对象或与质疑者的一致本身不解决任何事。其可及或不可及既不冻结也不完成记录：当先前记录员无法被联系到时，记录如实说明并依据剩余经核实材料继续。
 
-记录员陈述有多重，是核验席位的第二至四章问题，不是保管问题。核验者在无相反迹象时按[善意](../../definitions/truth_and_publication.md#good-faith)把它当作所提供的来读，但善意关乎坦诚，不关乎准确性；准确性由[第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) 下的佐证确立。与同时期日志、先前版本、审计或独立核验相一致的陈述，带着那些材料的重量。单独成立的陈述是一项证明，本身不承担该负担。来自主张者、对象、质疑者或其控制线内办公室的陈述，就此目的是自我证明。当陈述解释记录*为何*被留成当时那样 — 例如先前记录员说某项被省略是因为它尚未被核实 — 它是当时记录状态以及当时何者为未核实的证据；它不决定被省略的事实此后是否已被核实，后者由核验席位依据当前材料作答。
+记录员陈述有多重，是核验席位的第二至四章问题，不是保管问题。核验者在无相反迹象时按[善意](../../z_subcore_definitions/truth_and_publication.md#good-faith)把它当作所提供的来读，但善意关乎坦诚，不关乎准确性；准确性由[第四章 §5](core_04_burden_traceability_verification.md#5-compliance-evidence-standard) 下的佐证确立。与同时期日志、先前版本、审计或独立核验相一致的陈述，带着那些材料的重量。单独成立的陈述是一项证明，本身不承担该负担。来自主张者、对象、质疑者或其控制线内办公室的陈述，就此目的是自我证明。当陈述解释记录*为何*被留成当时那样 — 例如先前记录员说某项被省略是因为它尚未被核实 — 它是当时记录状态以及当时何者为未核实的证据；它不决定被省略的事实此后是否已被核实，后者由核验席位依据当前材料作答。
 
 <a id="375-attributed-entry"></a>
 
@@ -477,7 +477,7 @@
 
 <a id="37-challenge-received-on-the-record"></a>
 
-**记录上收到的质疑。** [可质疑性](../../definitions/accountability_and_redress.md#contestability) 不以评议所为起点。当受影响方就一份记录、一个版本或从中主张的效果提出争议 — 向保管人、向开档机关，或向该机构的任何办公室 — 保管人按上文*已归因写入*在收到的那一刻把质疑记入记录，把**第 3.1 节**下的审查状态设为*正在被质疑*，通知对象与任何主张者，并把它路由到质疑席位：**CI-3.2**（《功能分离车道》）下持有质疑与审查车道的办公室，或**第 3.6 节**与[第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（《轨迹记录的质疑》）下有管辖权的评议所，以记录已公布质疑路径所具名为准。该已公布路径是[争议排序](core_11_forum.md#dispute-sequencing) 下的普通第一步；当该路径仍有争议、缺失、被俘获或不能给予所需救济时，有管辖权的评议所仍然可用。保管人与机关不决定该质疑。*正在被质疑*是一种状态，不是中止：记录保持可检查，其先前版本保持原位，对被质疑版本用于第九章效果的依赖，仅在质疑席位或评议所如此命令时暂停。质疑不是更正请求，也不冻结更正：质疑者的记述，如同主张者的记述，是*记录员陈述是输入*与**第 3.1 节**下核验的输入，绝不是核验；任何一方都不得把待决质疑当作写入、或拒绝写入开档机关在其他方面已核验的版本的理由。[第十一章 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) 与 [Article XXV-C](core_06_rights_part_d.md) 下的层级时限自收到起算。因未具名质疑席位而无法路由的质疑，是记入记录并按**第 3.6 节**路由到监督评议所的 **CI-3.6** 字段 11 缺陷；它不因缺少场所而关闭，以此为由关闭它构成 [Article XIII-B](core_06_rights_part_c.md) 与 **第 2.3.2 节**（《阻碍问责》）下的阻碍。
+**记录上收到的质疑。** [可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability) 不以评议所为起点。当受影响方就一份记录、一个版本或从中主张的效果提出争议 — 向保管人、向开档机关，或向该机构的任何办公室 — 保管人按上文*已归因写入*在收到的那一刻把质疑记入记录，把**第 3.1 节**下的审查状态设为*正在被质疑*，通知对象与任何主张者，并把它路由到质疑席位：**CI-3.2**（《功能分离车道》）下持有质疑与审查车道的办公室，或**第 3.6 节**与[第十一章 §2.3](core_11_forum.md#23-forum-records-standing-records-and-contests)（《轨迹记录的质疑》）下有管辖权的评议所，以记录已公布质疑路径所具名为准。该已公布路径是[争议排序](core_11_forum.md#dispute-sequencing) 下的普通第一步；当该路径仍有争议、缺失、被俘获或不能给予所需救济时，有管辖权的评议所仍然可用。保管人与机关不决定该质疑。*正在被质疑*是一种状态，不是中止：记录保持可检查，其先前版本保持原位，对被质疑版本用于第九章效果的依赖，仅在质疑席位或评议所如此命令时暂停。质疑不是更正请求，也不冻结更正：质疑者的记述，如同主张者的记述，是*记录员陈述是输入*与**第 3.1 节**下核验的输入，绝不是核验；任何一方都不得把待决质疑当作写入、或拒绝写入开档机关在其他方面已核验的版本的理由。[第十一章 §6](core_11_forum.md#6-timely-resolution-materiality-tiers-and-anti-delay-discipline) 与 [Article XXV-C](core_06_rights_part_d.md) 下的层级时限自收到起算。因未具名质疑席位而无法路由的质疑，是记入记录并按**第 3.6 节**路由到监督评议所的 **CI-3.6** 字段 11 缺陷；它不因缺少场所而关闭，以此为由关闭它构成 [Article XIII-B](core_06_rights_part_c.md) 与 **第 2.3.2 节**（《阻碍问责》）下的阻碍。
 
 <a id="376-custody-is-not-delay"></a>
 
@@ -513,7 +513,7 @@
 
 **全生命当量宪法受益**指经核实受益，可比于保全、恢复或解放一名感知者一生非琐碎、与权利一致的福祉。**全生命当量宪法损失**指经核实伤害、浪费、毁灭、封死、剥夺或风险实现，可比于毁掉、不正当消耗或阻止一份全生命当量宪法受益。**寿命当量单位**（**LEQU**）是当已采纳实施需要数字校准时，该全生命当量宪法受益或损失的简写单位。该单位与基质无关。现行采纳者可以把普通人类寿命作为生物人类语境的校准例子，但有约束力的基线是感知者与宪法的，不是物种绑定的。
 
-**感知地位桥（与 Article V-E 一并阅读）。** 轨迹测量**不**决定一个实体是否为**感知者**。地位争议路由到[感知地位裁断](../../core_05.055_band_participation.md#sentience-status-adjudication-constitutional)与 [Article V-E](core_06_rights_part_b.md)（《感知地位裁断底线》），而不是 LEQU 分数或分类记录。当地位在[争议感知生命](../../core_05.055_band_participation.md#contested-sentient-life-constitutional)下被实时争议时，Article V-E 的默认纳入保全轨迹测量资格与轨迹记录开档能力直至裁断 — 运营者不得把未决地位单独当作轨迹不合格。经确认的[感知者](../../core_05.055_band_participation.md#sentient)地位，或裁断后可审查的收窄或恢复，向前更新轨迹记录对象身份；不正当排除不得被回溯以抹去期间轨迹测量资格，除非经过[补救与修复](../../definitions/accountability_and_redress.md#redress-and-remediation-constitutional)。
+**感知地位桥（与 Article V-E 一并阅读）。** 轨迹测量**不**决定一个实体是否为**感知者**。地位争议路由到[感知地位裁断](../../core_05.055_band_participation.md#sentience-status-adjudication-constitutional)与 [Article V-E](core_06_rights_part_b.md)（《感知地位裁断底线》），而不是 LEQU 分数或分类记录。当地位在[争议感知生命](../../core_05.055_band_participation.md#contested-sentient-life-constitutional)下被实时争议时，Article V-E 的默认纳入保全轨迹测量资格与轨迹记录开档能力直至裁断 — 运营者不得把未决地位单独当作轨迹不合格。经确认的[感知者](../../core_05.055_band_participation.md#sentient)地位，或裁断后可审查的收窄或恢复，向前更新轨迹记录对象身份；不正当排除不得被回溯以抹去期间轨迹测量资格，除非经过[补救与修复](../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation-constitutional)。
 
 **使用 LEQU 的重要限度：**
 
@@ -865,11 +865,11 @@
 | [轨迹状态、贡献与违规](../../core_05.035_band_accountability.md#standing-state-contribution-and-violation-cluster) | 供给贡献性质、经核实输入与轴纯轨迹记录的联合定义接口。 | 供给违规性质、轨迹记录与反宪法不当行为审查路由的联合定义接口。 |
 | [问责](definitions/apex_accountability_leg.md#accountability) | 检验所主张的尽责管理或修复是否保全与影响相称的归因、可问责性、审查、补救与纠正。 | 辨认归因与可问责性失败，包括责任是否在组织或形式结构变化中仍保持功能。 |
 | [伤害](../../core_05.035_band_accountability.md#harm) | 外部化或隐蔽伤害可以封顶或取消所主张受益；经核实伤害修复在被独立展示时可以支撑受益。 | 定义进入损失与严重性测量的直接、间接、延迟、累积、跨系统与心理中介不利效果。 |
-| [实质性判定](definitions/materiality_and_scrutiny.md#materiality-determination) 与 [寿命当量单位（LEQU）](../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) | 缩放经核实受益、范围、脆弱性、持续与适用 LEQU 校准。 | 缩放经核实损失、危险、范围、脆弱性、持续、不可逆与适用 LEQU 校准。 |
+| [实质性判定](definitions/materiality_and_scrutiny.md#materiality-determination) 与 [寿命当量单位（LEQU）](../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) | 缩放经核实受益、范围、脆弱性、持续与适用 LEQU 校准。 | 缩放经核实损失、危险、范围、脆弱性、持续、不可逆与适用 LEQU 校准。 |
 | [贡献性质](../../core_05.035_band_accountability.md#contribution-nature) | 供给贡献轴指派所要求的仅正面分类与可展示经核实贡献记录基础。 | 不把不利认定分类，也不降低违规严重性。 |
 | [违规性质](../../core_05.035_band_accountability.md#violation-nature-chapter-six) | 不变成负面贡献，也不抹去无关的经核实受益。 | 供给违规轴指派所要求的不利分类与经核实违规认定基础。 |
 | [宪法约束](definitions/corpus_and_authority.md#constitutional-constraint)、[权威栈与内部层级](definitions/corpus_and_authority.md#authority-stack) 与 [可审计性](definitions/transparency_and_audit.md#auditability) | 防止所主张受益落在宪法击败、规避、被收窄的权利底线或仅纸面合规上。 | 辨认与实质严重性相关的实质约束、至上性效果、反规避或可执行性击败。 |
-| [可审计性](definitions/transparency_and_audit.md#auditability) 与 [可质疑性](../../definitions/accountability_and_redress.md#contestability) | 要求可展示、可审查的受益与功能质疑路径。 | 要求可审计、可质疑的认定，并防止指控或不透明标签供给严重性。 |
+| [可审计性](definitions/transparency_and_audit.md#auditability) 与 [可质疑性](../../z_subcore_definitions/accountability_and_redress.md#contestability) | 要求可展示、可审查的受益与功能质疑路径。 | 要求可审计、可质疑的认定，并防止指控或不透明标签供给严重性。 |
 
 <a id="62-principle-inputs"></a>
 

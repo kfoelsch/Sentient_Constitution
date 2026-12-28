@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/markets_incentives_innovation.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/markets_incentives_innovation.md)
 
 # Markets Incentives Innovation
 
@@ -12,7 +12,7 @@
 <summary><strong><span style="color: #2563eb;">मागोवा</span></strong></summary>
 
 - सोबत वाचा: [उत्पादक क्षमता](../../../core_05.040_band_continuity.md#productive-capacity-constitutional), [संवैधानिक कार्यक्षमता](../../../core_05.040_band_continuity.md#constitutional-efficiency), आणि [टाळता येणारा भार](../../../core_05.040_band_continuity.md#avoidable-burden) — [अध्याय एक §11.1.3 उत्तरदायी व्यवस्थापन आणि संचालक अनुप्रयोग](../core_01_c_stewardship_capacity_principles.md#1913-stewardship-and-operator-application) खाली वैध बक्षीस मागासाठी संवैधानिक आधार; दावाकर्ता क्षमता किंवा कार्यक्षमता लाभाने एकाधिकार न्यायोचित ठरवतो तिथे, ते दावे [§11.1.5 संवैधानिक निकाल-दावा शिस्त](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline) खाली निकाल-माग काढता येणारे राहिले पाहिजेत.
-- थेट संवैधानिक प्रभाव असलेल्या नवोपक्रमांसाठी, सार्वजनिक लाभ अध्याय आठखाली योगदान परिमाणाचे एक माप म्हणून [आयुर्मान समतुल्य एकक (LEQU)](../../../definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) वापरून मूल्यमापन करता येतो.
+- थेट संवैधानिक प्रभाव असलेल्या नवोपक्रमांसाठी, सार्वजनिक लाभ अध्याय आठखाली योगदान परिमाणाचे एक माप म्हणून [आयुर्मान समतुल्य एकक (LEQU)](../../../z_subcore_definitions/sentience_and_personhood.md#lifespan-equivalent-unit-lequ) वापरून मूल्यमापन करता येतो.
 
 </details>
 
@@ -31,8 +31,8 @@
       - न्यायोचित
       आहे.
     - आरोपण वर्जन नाही; कोणतेही वर्जन संपल्यानंतर श्रेय आणि स्रोत इतिहास टिकू शकतात.
-    - लागू होते जिथे बक्षीस रचना [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), किंवा [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) प्रभावित करू शकते.
-  - **यावर अवलंबून:** [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality), आणि [प्रणालीगत कुलूपबंदी](../../../core_05.040_band_continuity.md#systemic-lock-in) — रचनात्मक सीमा. कोणतेही वर्जन आवश्यकता- आणि प्रमाणबद्धता-न्यायोचित हवे, आणि वापरावरील नियंत्रण यांत घट्ट होऊ नये:
+    - लागू होते जिथे बक्षीस रचना [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), किंवा [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) प्रभावित करू शकते.
+  - **यावर अवलंबून:** [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity), [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality), आणि [प्रणालीगत कुलूपबंदी](../../../core_05.040_band_continuity.md#systemic-lock-in) — रचनात्मक सीमा. कोणतेही वर्जन आवश्यकता- आणि प्रमाणबद्धता-न्यायोचित हवे, आणि वापरावरील नियंत्रण यांत घट्ट होऊ नये:
     - कायम कमतरता;
     - प्रणालीगत कुलूपबंदी; किंवा
     - दुरुस्ती, आंतरकार्यक्षमता, शिक्षण, सुरक्षा काम, सत्य प्रकटीकरण, किंवा उत्तरवर्ती प्रयोग दाबणे.
@@ -50,7 +50,7 @@
     **प्राथमिक मूल्यमापन:** नवोपक्रम-बक्षीस दावे या क्रमाने मूल्यमापन करा:
     1. **खरे योगदान ओळखा:** विकास भार, प्रकटीकरण पर्याप्तता आणि सार्वजनिक लाभ मूल्यमापन करा. बक्षीसाला खरे योगदान आणि स्वतंत्र समज, लेखापरीक्षा आणि नंतरची अंमलबजावणी पुरेशी प्रकटीकरण हवी — फक्त न्यायोचित तात्पुरत्या मर्यादांच्या अधीन.
     2. **आरोपण वर्जनापासून वेगळे करा:** दावाकर्ता कोणतीही वर्जन मुदत संपल्यानंतर श्रेय, उत्पत्ती आणि मान्यता ठेवू शकतो. हे हित स्वतः दुरुस्ती, पुनर्वापर, सुसंगतता, संशोधन, शिक्षण, स्थलांतर, किंवा सार्वजनिक-हित अंमलबजावणीवरील नियंत्रण न्यायोचित ठरवत नाहीत.
-    3. **आवश्यकता आणि प्रमाणबद्धता तपासा:** एकाधिकार अजिबात हवा का विचारा. तोच किंवा जास्त सार्वजनिक लाभ कमी-निर्बंध बक्षीस साधनांतून मिळू शकतो का विचारा. कोणतेही वर्जन [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) आणि [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality) खाली संकुचित, कालबद्ध आणि समीक्षायोग्य हवे.
+    3. **आवश्यकता आणि प्रमाणबद्धता तपासा:** एकाधिकार अजिबात हवा का विचारा. तोच किंवा जास्त सार्वजनिक लाभ कमी-निर्बंध बक्षीस साधनांतून मिळू शकतो का विचारा. कोणतेही वर्जन [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) आणि [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) खाली संकुचित, कालबद्ध आणि समीक्षायोग्य हवे.
     4. **संदर्भाप्रमाणे प्रमाणित करा:** मूल्यमापन यांसाठी समायोजित करा:
        - प्रणाली वर्ग;
        - [अवलंबित्व](../../../core_05.040_band_continuity.md#dependency);
@@ -129,7 +129,7 @@
 - विसंरेखन पकडणे: [अध्याय एक §11.3 विसंरेखन पकडणे](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection).
 - सक्रिय सुधार आणि ताबा अधिरोहण: [अध्याय एक §11.4 विसंरेखन सुधार आणि ताबा प्रतिक्रिया](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response).
 - समूह घटक: [प्रोत्साहन संरेखन, प्रतिनिधी सचोटी आणि आकस्मिक समझोता](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- सोबत वाचा: [*शासन वास्तुकला, देखरेख, अवलंबित्व, विकेंद्रीकरण, संकेंद्रण, बाजार रचना आणि निर्गमन-मार्ग सचोटी*](../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) जिथे अवलंबित्व, संकेंद्रण, शासन-रूप प्रोत्साहने, किंवा निर्गमन-गुणवत्ता मूल्यमापन भौतिक रीतीने संबंधित असेल; [अध्याय पाच *आकस्मिक दावा, घटना-करार बाजार, संयोग खेळ आणि अंतर्गत लाभ*](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) जिथे आकस्मिक रचना भौतिक रीतीने संबंधित असतील; प्रणाली ताबा, प्रतिनिधी-सूचक विचलन, सत्य (संवैधानिक बंधन), ज्ञानविषयक अखंडता आणि अर्थपूर्ण कर्तृत्व.
+- सोबत वाचा: [*शासन वास्तुकला, देखरेख, अवलंबित्व, विकेंद्रीकरण, संकेंद्रण, बाजार रचना आणि निर्गमन-मार्ग सचोटी*](../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) जिथे अवलंबित्व, संकेंद्रण, शासन-रूप प्रोत्साहने, किंवा निर्गमन-गुणवत्ता मूल्यमापन भौतिक रीतीने संबंधित असेल; [अध्याय पाच *आकस्मिक दावा, घटना-करार बाजार, संयोग खेळ आणि अंतर्गत लाभ*](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent) जिथे आकस्मिक रचना भौतिक रीतीने संबंधित असतील; प्रणाली ताबा, प्रतिनिधी-सूचक विचलन, सत्य (संवैधानिक बंधन), ज्ञानविषयक अखंडता आणि अर्थपूर्ण कर्तृत्व.
 
 </details>
 
@@ -157,10 +157,10 @@
     - [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [धोका](../../../core_05.040_band_continuity.md#risk);
     - [हानी](../../../core_05.035_band_accountability.md#harm); आणि
-    - [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
     या समूहाखालील अधिक विशिष्ट बाल-विषय भौतिक रीतीने दावावर असेल, तर त्या बालकाचा मूल्यमापन मार्ग अनुसरा.
-  - **दुय्यम माप:** [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) — सह-मापे जी नाममात्र लक्ष्ये पूर्ण दिसली तरीही संरेखन हरवू शकतात.
+  - **दुय्यम माप:** [कल्याण](../../../core_05.040_band_continuity.md#wellbeing), [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [ज्ञानविषयक अखंडता](truth_and_publication.md#जञनवषयक-अखडत), आणि [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — सह-मापे जी नाममात्र लक्ष्ये पूर्ण दिसली तरीही संरेखन हरवू शकतात.
 
     **दुय्यम मूल्यमापन:** प्राथमिक माप तपासताना, विचारा की ही सह-मापे अधिकृत गुण चांगले दिसले तरीही विसंरेखन दाखवतात का. [प्रणाली ताबा](../../../core_05.040_band_continuity.md#system-capture) धरा (संकेंद्रित किंवा झाकलेल्या नियंत्रण रचना ज्या आव्हान किंवा देखरेख हरवतात जिथे भौतिक रीतीने संबंधित).
   - **तृतीय माप:** [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) — जिथे बक्षीस मार्ग, मापे, किंवा शासन संकेत खऱ्या संवैधानिक निकालांची जागा घेतात.
@@ -207,7 +207,7 @@
 
 - **ते काय आहे**
   - **व्याप्तीत:** कर्ते, संचालक, किंवा घटक घटकांवर काम करणाऱ्या प्रोत्साहन रचना — बक्षीस मार्ग, लक्ष्ये, शासन संकेत, आणि तुलनात्मक रचना जे विलंबित आणि एकत्रित परिणामांवर वर्तन अपेक्षित रीतीने आकार देतात.
-  - **यावर अवलंबून:** [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [विश्वास](../../../core_05.040_band_continuity.md#trust), आणि [अर्थपूर्ण कर्तृत्व](../../../definitions/agency_consent_expression.md#meaningful-agency) — रचनात्मक संरेखन लक्ष्ये. प्रोत्साहन रचना या सीमांशी आणि न्यायोचित [विश्वास](../../../core_05.040_band_continuity.md#trust) ला अनुकूल प्रणालीगत स्थैर्याशी संरेखित हवीत.
+  - **यावर अवलंबून:** [सुरक्षा (बंधन)](../../../core_05.040_band_continuity.md#safety-constraint), [सत्य (संवैधानिक बंधन)](truth_and_publication.md#सतय-सवधनक-बधन), [विश्वास](../../../core_05.040_band_continuity.md#trust), आणि [अर्थपूर्ण कर्तृत्व](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) — रचनात्मक संरेखन लक्ष्ये. प्रोत्साहन रचना या सीमांशी आणि न्यायोचित [विश्वास](../../../core_05.040_band_continuity.md#trust) ला अनुकूल प्रणालीगत स्थैर्याशी संरेखित हवीत.
   - **व्याप्तीबाहेर:** अल्पकालीन स्थानिक बक्षीस समायोजन जे सुरक्षा, सत्य, विश्वास, किंवा अर्थपूर्ण कर्तृत्व सीमांविरुद्ध विलंबित किंवा एकत्रित वर्तन आकार देत नाही.
   - **सोबत वाचा:** [प्रतिनिधी-सूचक विचलन](materiality_and_scrutiny.md#परतनध-सचक-वचलन) जिथे गुण किंवा मापे त्या सीमांविरुद्ध खरे निकाल झाकू शकतात — [प्रोत्साहन संरेखन](markets_incentives_innovation.md#परतसहन-सरखन) तृतीय स्तरावर मालकीचे.
 - **कसे मापावे आणि मूल्यमापन करावे**
@@ -232,7 +232,7 @@
 
 - पुढे: तत्त्वे: [अध्याय एक §11.5 आकस्मिक दावे, संयोग खेळ आणि घटना-करार बाजार](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets).
 - समूह घटक: [प्रोत्साहन संरेखन, प्रतिनिधी सचोटी आणि आकस्मिक समझोता](markets_incentives_innovation.md#incentive-alignment-semi-independent)
-- सोबत वाचा: [प्रोत्साहन संरेखन](markets_incentives_innovation.md#परतसहन-सरखन); [आकस्मिक दावा, घटना-करार बाजार, संयोग खेळ आणि अंतर्गत लाभ](../../../definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
+- सोबत वाचा: [प्रोत्साहन संरेखन](markets_incentives_innovation.md#परतसहन-सरखन); [आकस्मिक दावा, घटना-करार बाजार, संयोग खेळ आणि अंतर्गत लाभ](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claims-games-of-chance-and-event-contract-markets-semi-independent).
 
 </details>
 
@@ -241,7 +241,7 @@
 *सोप्या भाषेत: पैज, भविष्यवाणी बाजार आणि संयोग-आधारित भुगतान बेकायदेशीर हानी, अंतर्गत शक्ती, किंवा सार्वजनिक किंवा विश्वस्त निर्णयांच्या वाकवण्याला बक्षीस देऊ नयेत.*
 
 - **ते काय आहे**
-  - **व्याप्तीत:** [आकस्मिक दावा](../../../definitions/markets_incentives_innovation.md#contingent-claim) रचना, [संयोग खेळ](../../../definitions/markets_incentives_innovation.md#game-of-chance) आणि [घटना-करार बाजार](../../../definitions/markets_incentives_innovation.md#event-contract-market) रूपे धरून, जिथे भौतिक रीतीने संबंधित.
+  - **व्याप्तीत:** [आकस्मिक दावा](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim) रचना, [संयोग खेळ](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance) आणि [घटना-करार बाजार](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) रूपे धरून, जिथे भौतिक रीतीने संबंधित.
   - **व्याप्तीबाहेर:**
     - सामान्य स्थिर-कर्तव्य करार किंवा देवाणघेवाण जे आकस्मिक-दावा, संयोग-खेळ, किंवा घटना-करार रूप नाहीत; किंवा
     - केवळ बाजार संकेत म्हणून समझोता किंमती किंवा गुणोत्तर —
@@ -251,20 +251,20 @@
   - **प्राथमिक माप:** [उत्तरदायित्व मापन कुटुंब](apex_accountability_leg.md#accountability-measurement-family) — *बक्षीस रचना, बाजार शक्ती आणि उत्तर देण्याची जबाबदारी कर्तव्ये खरी ठेवतात का?* येथे विचारा की पैज, भविष्यवाणी बाजार आणि संयोग-आधारित भुगतान बेकायदेशीर हानी, अंतर्गत शक्ती, किंवा सार्वजनिक किंवा विश्वस्त निर्णयांच्या वाकवण्याला बक्षीस देणे टाळतात का.
 
     **प्राथमिक मूल्यमापन:** अशा प्रणालींनी [अध्याय एक §11.5](../core_01_c_stewardship_capacity_principles.md#195-contingent-claims-games-of-chance-and-event-contract-markets) पूर्ण केले पाहिजे, ज्यात:
-    - संज्ञ प्राणी पैज लावू शकतात किंवा ज्याविरुद्ध समझोता करू शकतात त्या अंतर्गत घटनांना [आवश्यकता](../../../definitions/harm_and_proportionality.md#necessity) आणि [प्रमाणबद्धता](../../../definitions/harm_and_proportionality.md#proportionality) लागू करा;
+    - संज्ञ प्राणी पैज लावू शकतात किंवा ज्याविरुद्ध समझोता करू शकतात त्या अंतर्गत घटनांना [आवश्यकता](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) आणि [प्रमाणबद्धता](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality) लागू करा;
     - निकाल-निराकरण न्याय्य आणि स्वतंत्र ठेवा — व्यवहार्य असेल तिथे एकाहून अधिक स्रोत वापरा, आणि विवाद मार्ग आव्हानाला खुले ठेवा;
     - कोणताही कर्ता किती संकेंद्रण, लाभ आणि प्रदर्शन घेऊ शकतो ते मर्यादित करा, संज्ञ प्राणी आणि व्यापक प्रणाली किती असुरक्षित आहेत याच्या प्रमाणात;
     - समन्वय आणि उच्च-प्रमाण अटींखाली दुरुपयोग तपासा; आणि
     - किंमती आणि गुणोत्तर फक्त बाजार संकेत माना — स्वतः सत्य किंवा अनुपालनाचा पुरावा नाही; इतर उच्च-प्रभाव निर्णयांसारखेच पुरावा मानक वापरा.
-  - **दुय्यम माप:** [धोका](../../../core_05.040_band_continuity.md#risk), [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways), आणि [अंतर्गत लाभ](../../../definitions/markets_incentives_innovation.md#insider-advantage) — सचोटी आवरणे जी §11.5 रचना नियंत्रणे पूर्ण दिसली तरीही आकस्मिक-समझोता संरेखन हरवू शकतात.
+  - **दुय्यम माप:** [धोका](../../../core_05.040_band_continuity.md#risk), [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways), आणि [अंतर्गत लाभ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) — सचोटी आवरणे जी §11.5 रचना नियंत्रणे पूर्ण दिसली तरीही आकस्मिक-समझोता संरेखन हरवू शकतात.
 
     **दुय्यम मूल्यमापन:** प्राथमिक माप तपासताना, विचारा की ही आवरणे अजून विसंरेखन दाखवतात का:
     - निकाल-हाताळणी [धोका](../../../core_05.040_band_continuity.md#risk);
-    - [निराकरण-मार्गांचा ताबा](../../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); किंवा
-    - [अंतर्गत लाभ](../../../definitions/markets_incentives_innovation.md#insider-advantage) किंवा इतर विशेषाधिकार-माहिती मार्ग.
+    - [निराकरण-मार्गांचा ताबा](../../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); किंवा
+    - [अंतर्गत लाभ](../../../z_subcore_definitions/markets_incentives_innovation.md#insider-advantage) किंवा इतर विशेषाधिकार-माहिती मार्ग.
 <a id="incentive-alignment-contingent-claims-games-of-chance-and-event-contract-markets-c"></a>
 - **काय टिकले पाहिजे**
-  - **प्राथमिक अपयश:** [आकस्मिक दावा](../../../definitions/markets_incentives_innovation.md#contingent-claim), [संयोग खेळ](../../../definitions/markets_incentives_innovation.md#game-of-chance), किंवा [घटना-करार बाजार](../../../definitions/markets_incentives_innovation.md#event-contract-market) मधील समझोता रचना ज्या अपेक्षित रीतीने बक्षीस देतात:
+  - **प्राथमिक अपयश:** [आकस्मिक दावा](../../../z_subcore_definitions/markets_incentives_innovation.md#contingent-claim), [संयोग खेळ](../../../z_subcore_definitions/markets_incentives_innovation.md#game-of-chance), किंवा [घटना-करार बाजार](../../../z_subcore_definitions/markets_incentives_innovation.md#event-contract-market) मधील समझोता रचना ज्या अपेक्षित रीतीने बक्षीस देतात:
     - बेकायदेशीर हानी;
     - बिगर-सार्वजनिक शक्तीतून भ्रष्ट लाभ; किंवा
     - विश्वस्त किंवा सार्वजनिक निर्णयांचे भौतिक वाकवणे

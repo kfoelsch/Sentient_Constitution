@@ -4,15 +4,15 @@
 
 ### Def.A-S4 حکمرانی، نهادهای مشمول و نفوذ
 
-[قاعدهٔ مشترک حکمرانی](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) دامنهٔ این گروه و شرایط فراخوان مشترک هر سه جزء آن را تعیین می‌کند.
+[قاعدهٔ مشترک حکمرانی](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration) دامنهٔ این گروه و شرایط فراخوان مشترک هر سه جزء آن را تعیین می‌کند.
 
-- [نهاد مشمول](../../../../definitions/governance_architecture.md#defa-s41-covered-body)
-- [عدم تمرکز](../../../../definitions/governance_architecture.md#defa-s42-decentralization)
-- [حکمرانی](../../../../definitions/governance_architecture.md#defa-s43-governance)
-- [استقلال](../../../../definitions/governance_architecture.md#defa-s44-independence)
-- [محرک یکپارچگی](../../../../definitions/governance_architecture.md#defa-s45-integrity-trigger)
-- [طرف ذی‌نفع](../../../../definitions/governance_architecture.md#defa-s46-interested-party)
-- [نفوذگر اصلی](../../../../definitions/governance_architecture.md#defa-s47-major-influencer)
-- [خط کنترل مادی](../../../../definitions/governance_architecture.md#defa-s48-material-control-line)
-- [چهرهٔ عمومی](../../../../definitions/governance_architecture.md#defa-s49-public-figure)
-- [استانداردسازی](../../../../definitions/governance_architecture.md#defa-s410-standardization)
+- [نهاد مشمول](../../../../z_subcore_definitions/governance_architecture.md#defa-s41-covered-body)
+- [عدم تمرکز](../../../../z_subcore_definitions/governance_architecture.md#defa-s42-decentralization)
+- [حکمرانی](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)
+- [استقلال](../../../../z_subcore_definitions/governance_architecture.md#defa-s44-independence)
+- [محرک یکپارچگی](../../../../z_subcore_definitions/governance_architecture.md#defa-s45-integrity-trigger)
+- [طرف ذی‌نفع](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)
+- [نفوذگر اصلی](../../../../z_subcore_definitions/governance_architecture.md#defa-s47-major-influencer)
+- [خط کنترل مادی](../../../../z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line)
+- [چهرهٔ عمومی](../../../../z_subcore_definitions/governance_architecture.md#defa-s49-public-figure)
+- [استانداردسازی](../../../../z_subcore_definitions/governance_architecture.md#defa-s410-standardization)

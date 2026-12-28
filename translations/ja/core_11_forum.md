@@ -91,7 +91,7 @@
 **フォーラム群**は、この文書がそれらの軌道を**監督**する第一次の制度である。制定された規則の日常の執行管理とは別である。
 
 <a id="dispute-sequencing"></a>
-**紛争の順序づけ。** すでに授権されたシステム、制度、または有界な決定領域の内側では、通常の紛争は、まず公表された [影響を受ける側のシステム参加](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) の異議と適正手続の経路を用いる。その経路がなお争われた結果を産出し、欠け、捕捉され、または必要な救済を適法に与えられないなら、本章は **第 2 節** のもとで第一次利害により事案を経路づける。**誠実性**、**技術フォーラム領域**、**環境**、および**憲法**は、それが第一次利害であるときの既定の主導群である — 順序づけを飛ばす例外ではない。未了の内部過程、尽尽のラベル、または内部審査が未了であるとの主張は、それらの主導を停滞させ、その本案を押しのけ、または **Article XXV-C**（《適時の解決と遅延防止の床》）の時計を食ってはならない。遅れが権利、証拠、独立、または実務上の復元を実質的に危うくするときは、直接アクセスが残る。
+**紛争の順序づけ。** すでに授権されたシステム、制度、または有界な決定領域の内側では、通常の紛争は、まず公表された [影響を受ける側のシステム参加](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) の異議と適正手続の経路を用いる。その経路がなお争われた結果を産出し、欠け、捕捉され、または必要な救済を適法に与えられないなら、本章は **第 2 節** のもとで第一次利害により事案を経路づける。**誠実性**、**技術フォーラム領域**、**環境**、および**憲法**は、それが第一次利害であるときの既定の主導群である — 順序づけを飛ばす例外ではない。未了の内部過程、尽尽のラベル、または内部審査が未了であるとの主張は、それらの主導を停滞させ、その本案を押しのけ、または **Article XXV-C**（《適時の解決と遅延防止の床》）の時計を食ってはならない。遅れが権利、証拠、独立、または実務上の復元を実質的に危うくするときは、直接アクセスが残る。
 
 ```mermaid
 flowchart TD
@@ -484,7 +484,7 @@ flowchart TD
 - 比較可能な**生態**の**本案**。
 - これには、**第八章**の測定、**第六章**の権利の床の執行、または**第五章**（《生態的誠実性》、《環境的前提条件》）がその決定に依るところでの**パターン**または**システム的**な生態的失敗を含む。
 
-**代表による申立て。** 第一次利害が [自然システムの軌跡](../../definitions/sentience_and_personhood.md#natural-systems-standing) または生態的誠実性である事件は、公表された代表 — 影響を受ける共同体、先住民継続の保有者、または指定された守護者 — が、生命を支えるシステム自身の利益において開いてよい。これはそのシステムを感知者にはしない。代表の任命、忌避、および公表は [`corpus_forum.md`](../../corpus_forum.md)（**CF-5**（《経路づけの運用、移管、認証、代表的取扱い》））に住み、この床を**実施し、狭めてはならない**。
+**代表による申立て。** 第一次利害が [自然システムの軌跡](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) または生態的誠実性である事件は、公表された代表 — 影響を受ける共同体、先住民継続の保有者、または指定された守護者 — が、生命を支えるシステム自身の利益において開いてよい。これはそのシステムを感知者にはしない。代表の任命、忌避、および公表は [`corpus_forum.md`](../../corpus_forum.md)（**CF-5**（《経路づけの運用、移管、認証、代表的取扱い》））に住み、この床を**実施し、狭めてはならない**。
 
 **例示的事案。** この群は次についての異議を含む：
 - 生態的誠実性または環境的前提条件の基線と侵害；
@@ -790,7 +790,7 @@ flowchart TD
 - 上流：[Article XXV-C](core_06_rights_part_d.md)（*適時、効率的、かつ公正な床*）；[README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums)；[Article XIII-B](core_06_rights_part_c.md)（*異議と是正へのアクセス*）；[Article XXIV-D](core_06_rights_part_d.md)（*継続の規律*）；[§5](#5-escalation-and-certification)（*拡大と認証の時計が相互作用する*）。
 - 下流：[§7](#7-forum-support-before-during-and-after-review)（*点検、鑑識、および追跡の支え*）；[§5](#interim-protection)（*暫定保護*）；[corpus_forum.md](../../corpus_forum.md)（**CF-11.3.1**（《目標窓と時期の床》））；[corpus_institutions.md](../../corpus_institutions.md)（**CI-8**（《到達可能な経路》））；[第八–第十一章の適用ヴィニエット](../../core_10.005_application_vignettes.md)；[Article XXIV-D](core_06_rights_part_d.md)（*既定の修復・異議窓と同一の外縁*）。
 - 四元の脚：**適時性**（横断する執行）；**参加**と**監督**（到達可能な受付と公表された里程標）。第一次の目的：**繁栄**と**継続**。
-- あわせて読む：適時性の測定ファミリー（《適時の解決と遅延防止および解決経路の規律》）；[実質性の判定](definitions/materiality_and_scrutiny.md#materiality-determination)；[適時の解決](../../definitions/accountability_and_redress.md#timely-resolution-constitutional)；[解決経路の捕捉](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)；[憲法上の効率](../../core_05.040_band_continuity.md#constitutional-efficiency)。
+- あわせて読む：適時性の測定ファミリー（《適時の解決と遅延防止および解決経路の規律》）；[実質性の判定](definitions/materiality_and_scrutiny.md#materiality-determination)；[適時の解決](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional)；[解決経路の捕捉](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)；[憲法上の効率](../../core_05.040_band_continuity.md#constitutional-efficiency)。
 - 責務ある管理の入口（非操作性）：拘束力ある次の一歩の声明：[操作性の責務ある管理の声明（Article XXV-C）](core_06_rights_part_d.md)。支援ポインタはそれを狭められない。
 
 </details>
@@ -798,9 +798,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">定義 · 評価 · 遵守</span></strong></summary>
 
-- [適時の解決](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [適時の解決](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [実質性の判定](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [解決経路の捕捉](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [解決経路の捕捉](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [憲法上の効率](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -823,7 +823,7 @@ flowchart TD
       - 依存非対称の設定における参加障壁の傷害；
       - 最終の第八章 **違反軸 s = 7、8、または 9** の影響箱審査；または
       - 適用されるところでの対応する**第十章**指定。
-    - 期待：適法な**暫定保護**は、十分な本案を待たずに利用可能でなければならない；受付、受領、および証拠保全は、[不可抗力](../../definitions/accountability_and_redress.md#force-majeure-constitutional) または文書化された安全制約が妨げない限り、数週間ではなく**数日以内**に始まらなければならない。
+    - 期待：適法な**暫定保護**は、十分な本案を待たずに利用可能でなければならない；受付、受領、および証拠保全は、[不可抗力](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) または文書化された安全制約が妨げない限り、数週間ではなく**数日以内**に始まらなければならない。
   - **段階 B — 実質的な権利の影響、差し迫っていない**
     - 危害の範囲：いま意味ある実質的な権利、軌跡、または制度の傷害であるが、段階 A の緊急の急性の継続危害ではない。
     - 例：
@@ -877,7 +877,7 @@ flowchart TD
   - 申立人を尽尽させるように設計された遅れの体制；
   - 里程標の正当化なしに解決を長引かせるために用いられる、自らつくった遅れ、手続の層重ね、フォーラム漁り、または記録の断片化；
   - 時間を買うために申立てを検証済み軌跡入力として扱うこと（[第八章 §3.1](core_08_standing_assessment.md#verified-inputs-for-standing)）；
-  - 遅れ、不透明、または解決者の偏りを通じた [解決経路の捕捉](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways)；
+  - 遅れ、不透明、または解決者の偏りを通じた [解決経路の捕捉](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways)；
   - 第一章 [§12.2 憲法上の効率](core_01_c_stewardship_capacity_principles.md) に反する効率の主張であって、次を行うもの：
     - 事実確認を飛ばす；
     - 誤った側を罰する；

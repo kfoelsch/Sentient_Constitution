@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/transparency_and_audit.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/transparency_and_audit.md)
 
 # Transparency And Audit
 
@@ -14,7 +14,7 @@
 
 - 宪法框架：**监督**一柱；主要关联**繁盛**目标；依[实质性](materiality_and_scrutiny.md#实质性)按[实质利害](../../../core_00.000_preamble.md#material-stake)分级。
 - 第一章依据：第一章 §15.2、§6、§19.1、§19.2（参见[第五章导航图](../../../core_05.000_definitions_home.md#chapter-five-compass-and-definition-map)）。
-- 配合阅读：适用[问责](../../../definitions/apex_accountability_leg.md#accountability)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[程序公平](../../../definitions/community_and_fairness.md#procedural-fairness)、[受保护报告（举报）](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)、[实质性](materiality_and_scrutiny.md#实质性)、[风险](../../../core_05.040_band_continuity.md#risk)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真相（宪法约束）](truth_and_publication.md#真相宪法约束)、[认识完整性](truth_and_publication.md#认识完整性)，以及在实质牵涉时适用的第二至第四章机制。
+- 配合阅读：适用[问责](../../../z_subcore_definitions/apex_accountability_leg.md#accountability)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[程序公平](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness)、[受保护报告（举报）](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)、[实质性](materiality_and_scrutiny.md#实质性)、[风险](../../../core_05.040_band_continuity.md#risk)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[真相（宪法约束）](truth_and_publication.md#真相宪法约束)、[认识完整性](truth_and_publication.md#认识完整性)，以及在实质牵涉时适用的第二至第四章机制。
 
 </details>
 
@@ -71,7 +71,7 @@
 <summary><strong><span style="color: #2563eb;">追溯</span></strong></summary>
 
 - 集群组成部分：[Def.O1 *透明度、可审计性与核验*](transparency_and_audit.md#defo1-透明度可审计性与核验)。
-- 配合阅读：[宪法四元结构](../../../core_00.000_preamble.md#constitutional-tetrad)中的**监督**一柱；[问责](../../../definitions/apex_accountability_leg.md#accountability)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[认识完整性](truth_and_publication.md#认识完整性)、[透明度](transparency_and_audit.md#透明度)、[可核验性](transparency_and_audit.md#可核验性)、[证据保全](transparency_and_audit.md#证据保全)和[评估完整性约束](transparency_and_audit.md#评估完整性约束)。
+- 配合阅读：[宪法四元结构](../../../core_00.000_preamble.md#constitutional-tetrad)中的**监督**一柱；[问责](../../../z_subcore_definitions/apex_accountability_leg.md#accountability)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[认识完整性](truth_and_publication.md#认识完整性)、[透明度](transparency_and_audit.md#透明度)、[可核验性](transparency_and_audit.md#可核验性)、[证据保全](transparency_and_audit.md#证据保全)和[评估完整性约束](transparency_and_audit.md#评估完整性约束)。
 - 配合阅读：**第 XVI 条**（*审计、透明度与独立核验*）；[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)（*监督下的一种规模特别大的审计程序，不是唯一的审计规范*）；[core_02_definition_structure.md](../../../core_02.000_definition_structure.md)第二至第四章的规范主体层机制。
 - 管理人员入口（不具规范效力）：后续步骤卡片：[审计](../../../implementation/STEWARD_ENTRY_DOORS.md#audit)。本定义是审计体系的属性层；三层图示见[第 XVI 条](../../../core_06.010_rights_part_c.md#audit-three-layers)（*审计、透明度与独立核验*）。
 
@@ -85,16 +85,16 @@
   - **适用范围：**外部人士能否通过足够的[可核验性](transparency_and_audit.md#可核验性)，系统检查、重构和评估系统行为，包括外部可观察性和独立核验。
     - **覆盖范围：**须涵盖所有具有实质意义的时间、状态和交互情境，不得只涵盖单一快照或顺利运行样本。
     - **监督作用：**依四元结构的**监督**一柱，监督要求具备此项属性；[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)是若干相关审计方式中的一种规模特别大、利害特别高且依赖此属性的程序。
-    - **运行能力：**有约束力的义务要求具备运行能力时，可审计性包括核查合规主张是否建立在真实、可重构的能力上，而非仅有文本、断言或尚未实施的控制措施（[权限层级与内部等级](../../../definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)的优先效力）。
+    - **运行能力：**有约束力的义务要求具备运行能力时，可审计性包括核查合规主张是否建立在真实、可重构的能力上，而非仅有文本、断言或尚未实施的控制措施（[权限层级与内部等级](../../../z_subcore_definitions/corpus_and_authority.md#authority-stack-and-internal-hierarchy)的优先效力）。
   - **不适用范围：**
     - 单独的原始日志或[可核验性](transparency_and_audit.md#可核验性)外部可观察性；
     - 单独的[透明度](transparency_and_audit.md#透明度)或[公共监督基线披露](transparency_and_audit.md#公共监督基线披露)；或
     - 由[可核验性](transparency_and_audit.md#可核验性)、[证据保全](transparency_and_audit.md#证据保全)和 CJS 规定的叶级衡量层级及实施机制——这些事项各有其规范，本身不等于可重构的可审计性。
 <a id="auditability-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验外部人士能否重构和核验系统在所有相关实质性时间、状态和情境中的行为，包括核查合规主张是否建立在真实能力而非纸面材料上。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验外部人士能否重构和核验系统在所有相关实质性时间、状态和情境中的行为，包括核查合规主张是否建立在真实能力而非纸面材料上。
 
-    **主要评估：**须涵盖相关条件和[利益相关方](../../../definitions/collective_choice_and_association.md#stakeholder)，包括与[可质疑性](../../../definitions/accountability_and_redress.md#contestability)和[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)有关的条件。检查以下方面是否存在实质失效、[风险](../../../core_05.040_band_continuity.md#risk)及宪法失准：
+    **主要评估：**须涵盖相关条件和[利益相关方](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder)，包括与[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)和[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)有关的条件。检查以下方面是否存在实质失效、[风险](../../../core_05.040_band_continuity.md#risk)及宪法失准：
     - [系统边界](../../../core_05.040_band_continuity.md#system-boundaries)；
     - 运行状态；以及
     - [对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)。
@@ -104,11 +104,11 @@
       - 纸面控制措施；
       - 紧急情形下的做法；或
       - 无法观察的主张。
-  - **次要衡量指标：**[可核验性](transparency_and_audit.md#可核验性)、[证据保全](transparency_and_audit.md#证据保全)和[可质疑性](../../../definitions/accountability_and_redress.md#contestability)——即使纸面上存在一些审计渠道，这些检查仍可揭示可审计性不足。
+  - **次要衡量指标：**[可核验性](transparency_and_audit.md#可核验性)、[证据保全](transparency_and_audit.md#证据保全)和[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)——即使纸面上存在一些审计渠道，这些检查仍可揭示可审计性不足。
 
     **次要评估：**核对主要结论时：
-    - 守护工作依赖反复进行且可比较的衡量时，审计途径应支持审查随时间的变化，并在声称已达到门槛时核查后续处理（[第一章 §16.2 制度发展](../../../core_01.010_stewardship_capacity_principles.md#162-institutional-development)；[比例性](../../../definitions/harm_and_proportionality.md#proportionality)）；以及
-    - 确认审计范围覆盖相关评估标准、组成部分、依赖关系、行为者、条件和影响，并可用于独立[核验](transparency_and_audit.md#可核验性)及[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)。
+    - 守护工作依赖反复进行且可比较的衡量时，审计途径应支持审查随时间的变化，并在声称已达到门槛时核查后续处理（[第一章 §16.2 制度发展](../../../core_01.010_stewardship_capacity_principles.md#162-institutional-development)；[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)）；以及
+    - 确认审计范围覆盖相关评估标准、组成部分、依赖关系、行为者、条件和影响，并可用于独立[核验](transparency_and_audit.md#可核验性)及[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)。
   - **第三层衡量指标：**[代理指标偏离](materiality_and_scrutiny.md#代理指标偏离)——抽样、指标或仪式性审查代替实际重构时。
 
     **第三层评估：**运营者依赖只为勾选合规项而设的审计渠道或过于稀疏的抽样时，适用[代理指标偏离](materiality_and_scrutiny.md#代理指标偏离)，检验外部人士能否真正重构经过，或审查是否只是做样子。
@@ -139,7 +139,7 @@
       - 状态；
       - 情境；或
       - [对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)；
-    - 声称具有优先效力或已经合规，却压制[可质疑性](../../../definitions/accountability_and_redress.md#contestability)或妨碍可审计核验。
+    - 声称具有优先效力或已经合规，却压制[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)或妨碍可审计核验。
   - **第三层失效：**[代理指标偏离](materiality_and_scrutiny.md#代理指标偏离)已可合理观察，却仍将审计抽样或“指标看起来正常”视为决定性依据。
 
 ---
@@ -155,7 +155,7 @@
 
 - 集群组成部分：[Def.O1 *透明度、可审计性与核验*](transparency_and_audit.md#defo1-透明度可审计性与核验)。
 - 下游：监督衡量体系（*作为宪法衡量的评估覆盖范围*）；[第九章 §3 全系统认证评估](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation)至[§5 权利底线与领域评估](../../../core_09.000_system_alignment_certification_evaluation.md#5-rights-floor-and-domain-evaluations)（*SAC 全系统评估*）；[第九章 B 部分 §8.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents)（*系统认证记录中的认定*）；[CS-5——设计、测试、核验与部署](../../../corpus_systems/cs_06.345_design_testing_verification_deployment.md)（*测试、压力测试与回归测试覆盖*）。
-- 配合阅读：[可审计性](transparency_and_audit.md#可审计性)、[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)、[系统章程](../../../core_05.040_band_continuity.md#system-charter)、[系统边界](../../../core_05.040_band_continuity.md#system-boundaries)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[实质性](materiality_and_scrutiny.md#实质性)、[对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)、[系统创建](../../../definitions/collective_choice_and_association.md#system-creation)和[企业创建](../../../definitions/collective_choice_and_association.md#business-creation)。
+- 配合阅读：[可审计性](transparency_and_audit.md#可审计性)、[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)、[系统章程](../../../core_05.040_band_continuity.md#system-charter)、[系统边界](../../../core_05.040_band_continuity.md#system-boundaries)、[系统边界完整性](../../../core_05.040_band_continuity.md#system-boundary-integrity)、[实质性](materiality_and_scrutiny.md#实质性)、[对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)、[系统创建](../../../z_subcore_definitions/collective_choice_and_association.md#system-creation)和[企业创建](../../../z_subcore_definitions/collective_choice_and_association.md#business-creation)。
 
 </details>
 
@@ -178,7 +178,7 @@
     - 未被用作完整宪法评估的一般单元测试或功能测试。
 <a id="evaluation-completeness-constraint-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验评估是否涵盖可信的失效、误用、交互及对抗路径，而非仅检查精选的演示场景。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验评估是否涵盖可信的失效、误用、交互及对抗路径，而非仅检查精选的演示场景。
 
     **主要评估：**按照系统影响、[依赖关系](../../../core_05.040_band_continuity.md#dependency)和[风险](../../../core_05.040_band_continuity.md#risk)确定规模，充分覆盖可信风险路径，包括：
     - 失效；
@@ -213,7 +213,7 @@
 
 - 下游：原则：[2.1 不可协商的约束：安全与真相](../../../core_01.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth)、[13 宪法冲突解决程序](../../../core_01.005_interaction_interpretation.md#13-constitutional-collision-resolution-process)和[13.2.1 维护认识完整性](../../../core_01.005_interaction_interpretation.md#1321-preservation-of-epistemic-integrity)；在实质相关时，为维护真相、安全、审查和纠正，须确保相关证据仍可获取。
 - 集群组成部分：[Def.O1 *透明度、可审计性与核验*](transparency_and_audit.md#defo1-透明度可审计性与核验)。
-- 配合阅读：[可审计性](transparency_and_audit.md#可审计性)、[可核验性](transparency_and_audit.md#可核验性)、[透明度](transparency_and_audit.md#透明度)、[问责](../../../definitions/apex_accountability_leg.md#accountability)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[程序公平](../../../definitions/community_and_fairness.md#procedural-fairness)、[受保护报告（举报）](../../../definitions/accountability_and_redress.md#protected-reporting-whistleblowing)和[救济与补救](../../../definitions/accountability_and_redress.md#redress-and-remediation)。
+- 配合阅读：[可审计性](transparency_and_audit.md#可审计性)、[可核验性](transparency_and_audit.md#可核验性)、[透明度](transparency_and_audit.md#透明度)、[问责](../../../z_subcore_definitions/apex_accountability_leg.md#accountability)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[程序公平](../../../z_subcore_definitions/community_and_fairness.md#procedural-fairness)、[受保护报告（举报）](../../../z_subcore_definitions/accountability_and_redress.md#protected-reporting-whistleblowing)和[救济与补救](../../../z_subcore_definitions/accountability_and_redress.md#redress-and-remediation)。
 
 </details>
 
@@ -234,7 +234,7 @@
   - **不适用范围：**一般运营留存或备份，若其未能保护、维护并提供审查、质疑、救济或地位衡量所需的实质材料。
 <a id="evidence-preservation-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验实质相关证据是否持续受到保护并可供审查，用于审计、质疑、救济和地位衡量。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验实质相关证据是否持续受到保护并可供审查，用于审计、质疑、救济和地位衡量。
 
     **主要评估：**保全须及时，按实质性和风险确定范围，能够追踪保管链，在可行时具备防篡改能力，并保护隐私、安全、保密和受保护报告。一旦合理知悉或理应知悉存在实质性宪法问题，即须防止：
     - 删除；
@@ -265,7 +265,7 @@
 
 - 集群组成部分：[Def.O1 *透明度、可审计性与核验*](transparency_and_audit.md#defo1-透明度可审计性与核验)。
 - 下游：**[CS-2 A 部分 §7](../../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**（*A/B/C 类系统的 O 类基线*）；**[CS-2 B 部分 §9.3 O 类（开放、公共监督基线披露数据）](../../../corpus_systems/cs_06.310_data_classifications.md#93-type-o-open-public-oversight-baseline-disclosure-data)**（*分类及 O/E/G 关系*）；[第九章 §3.4](../../../core_09.000_system_alignment_certification_evaluation.md#34-data-types-and-handling-evaluation)（*数据类型与处理评估*）；[第九章 B 部分 §8](../../../core_09.005_system_alignment_certification_record_process.md#8-system-certification-record)（*认证记录*）；[第九章 B 部分 §8.2](../../../core_09.005_system_alignment_certification_record_process.md#82-record-integrity-transparency-and-auditability)（*记录完整性：透明度与可审计性*）以及[§9.1](../../../core_09.005_system_alignment_certification_record_process.md#91-challenging-a-certification)（*质疑认证*）。
-- 配合阅读：[透明度](transparency_and_audit.md#透明度)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[可审计性](transparency_and_audit.md#可审计性)、[风险披露](transparency_and_audit.md#风险披露)、[系统章程](../../../core_05.040_band_continuity.md#system-charter)、[系统边界](../../../core_05.040_band_continuity.md#system-boundaries)、[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)、[系统认证记录](../../../core_05.040_band_continuity.md#system-certification-record)、[系统分类记录](../../../core_05.040_band_continuity.md#system-classification-record)、[系统数据类型记录](../../../core_05.040_band_continuity.md#system-data-types-record)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)以及**[corpus_systems.md](../../../corpus_systems.md)**、CS-2——信息类型与处理方式（**O 类**）。
+- 配合阅读：[透明度](transparency_and_audit.md#透明度)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[可审计性](transparency_and_audit.md#可审计性)、[风险披露](transparency_and_audit.md#风险披露)、[系统章程](../../../core_05.040_band_continuity.md#system-charter)、[系统边界](../../../core_05.040_band_continuity.md#system-boundaries)、[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)、[系统认证记录](../../../core_05.040_band_continuity.md#system-certification-record)、[系统分类记录](../../../core_05.040_band_continuity.md#system-classification-record)、[系统数据类型记录](../../../core_05.040_band_continuity.md#system-data-types-record)、[按分类分级的治理](materiality_and_scrutiny.md#按分类分级的治理)以及**[corpus_systems.md](../../../corpus_systems.md)**、CS-2——信息类型与处理方式（**O 类**）。
 
 </details>
 
@@ -306,14 +306,14 @@
     - 向需要了解者披露已评估的系统性风险的[风险披露](transparency_and_audit.md#风险披露)——这些事项各有其规范。
 <a id="public-oversight-baseline-disclosure-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验公共披露底线是否确实发布，且可用于监督和质疑；原始记录受限制时，包括提供合法替代内容。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验公共披露底线是否确实发布，且可用于监督和质疑；原始记录受限制时，包括提供合法替代内容。
 
     **主要评估：**将已发布披露内容与依[系统章程](../../../core_05.040_band_continuity.md#system-charter)、指定类别及[系统边界](../../../core_05.040_band_continuity.md#system-boundaries)认证的范围进行比较。若 **A 类**、**B 类**或**C 类**系统适用 **[CS-2 A 部分 §7 A/B/C 类系统 O 类基线](../../../corpus_systems/cs_06.305_information_types_and_handling.md#cs-6305-7-type-o-baseline-for-class-abc-systems)**，则确认：
     - [系统章程](../../../core_05.040_band_continuity.md#system-charter)、[系统分类记录](../../../core_05.040_band_continuity.md#system-classification-record)、[系统数据类型记录](../../../core_05.040_band_continuity.md#system-data-types-record)和[系统认证记录](../../../core_05.040_band_continuity.md#system-certification-record)（或规定内容）均有达到公共基线忠实程度且可用的公共版本；
     - 目的、依赖结构、运行状态、实质风险、表现、失效、治理、审计结果、利益相关方影响及宪法合规性均以基线深度得到涵盖；
-    - 合法替代内容仍支持有意义的问责和[可质疑性](../../../definitions/accountability_and_redress.md#contestability)；以及
+    - 合法替代内容仍支持有意义的问责和[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)；以及
     - 存在合法发布基础设施时，内容可免费在线获取。
-  - **次要衡量指标：**[透明度](transparency_and_audit.md#透明度)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[认识完整性](truth_and_publication.md#认识完整性)、[可审计性](transparency_and_audit.md#可审计性)和[风险披露](transparency_and_audit.md#风险披露)——即使存在部分公共材料，这些共同指标仍可揭示披露底线不足。
+  - **次要衡量指标：**[透明度](transparency_and_audit.md#透明度)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[认识完整性](truth_and_publication.md#认识完整性)、[可审计性](transparency_and_audit.md#可审计性)和[风险披露](transparency_and_audit.md#风险披露)——即使存在部分公共材料，这些共同指标仍可揭示披露底线不足。
 
     **次要评估：**核对主要结论时，查找：
     - 内容单薄的摘要；
@@ -346,7 +346,7 @@
 
 - 集群组成部分：[Def.O1 *透明度、可审计性与核验*](transparency_and_audit.md#defo1-透明度可审计性与核验)。
 - 下游：监督衡量体系（*作为宪法衡量的披露与保证*）；原则：[宪法四元结构](../../../core_00.000_preamble.md#constitutional-tetrad)中的**监督**一柱；[4 安全](../../../core_01.000_values_principles.md#4-safety-harm-constraint)；[第九章 §3.1 系统范围与风险因素](../../../core_09.000_system_alignment_certification_evaluation.md#31-systemic-scope-and-risk-factors)（*SAC 评估与披露的衔接*）；[第九章 B 部分 §8.1](../../../core_09.005_system_alignment_certification_record_process.md#81-minimum-record-contents)（*系统认证记录中的认定——并无另设具名风险披露记录*）。
-- 配合阅读：[风险评估](../../../core_05.040_band_continuity.md#risk-evaluation)、[风险](../../../core_05.040_band_continuity.md#risk)、[透明度](transparency_and_audit.md#透明度)、[公共监督基线披露](transparency_and_audit.md#公共监督基线披露)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[认识完整性](truth_and_publication.md#认识完整性)和[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)。
+- 配合阅读：[风险评估](../../../core_05.040_band_continuity.md#risk-evaluation)、[风险](../../../core_05.040_band_continuity.md#risk)、[透明度](transparency_and_audit.md#透明度)、[公共监督基线披露](transparency_and_audit.md#公共监督基线披露)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[认识完整性](truth_and_publication.md#认识完整性)和[系统一致性认证](../../../core_05.040_band_continuity.md#system-alignment-certification)。
 
 </details>
 
@@ -364,10 +364,10 @@
     - 将认定记入[系统认证记录](../../../core_05.040_band_continuity.md#system-certification-record)，而非另立一种与[系统分类记录](../../../core_05.040_band_continuity.md#system-classification-record)或[系统数据类型记录](../../../core_05.040_band_continuity.md#system-data-types-record)并列的记录——这些事项各由其自身条目规定。
 <a id="risk-disclosure-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验已评估的系统性风险是否真正传达到需要了解的有感知者，而不只是某处存有一份评估。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验已评估的系统性风险是否真正传达到需要了解的有感知者，而不只是某处存有一份评估。
 
     **主要评估：**判断披露是否及时、与决策有关，并依[透明度](transparency_and_audit.md#透明度)按实质利害适当安排。配合[风险评估](../../../core_05.040_band_continuity.md#risk-evaluation)阅读——没有评估的披露，或没有披露的评估，都会失效。
-  - **次要衡量指标：**[风险评估](../../../core_05.040_band_continuity.md#risk-evaluation)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)和[认识完整性](truth_and_publication.md#认识完整性)——即使档案中存在一些风险措辞，这些其他检查仍可揭示披露失效。
+  - **次要衡量指标：**[风险评估](../../../core_05.040_band_continuity.md#risk-evaluation)、[安全（宪法约束）](../../../core_05.040_band_continuity.md#safety-constitutional-constraint)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)和[认识完整性](truth_and_publication.md#认识完整性)——即使档案中存在一些风险措辞，这些其他检查仍可揭示披露失效。
 
     **次要评估：**核对主要结论时，查找大段文字、细节深埋、仅供内部人员使用的渠道或迟延通知，导致需要了解风险图景的有感知者无法及时理解风险的情形。
 <a id="risk-disclosure-c"></a>
@@ -390,7 +390,7 @@
 
 - 集群组成部分：[Def.O1 *透明度、可审计性与核验*](transparency_and_audit.md#defo1-透明度可审计性与核验)。
 - 下游：原则：[宪法四元结构](../../../core_00.000_preamble.md#constitutional-tetrad)中的**监督**一柱；[第一章 §16 深入探讨守护](../../../core_01.010_stewardship_capacity_principles.md#16-stewardship-in-depth)、[13.2.1 维护认识完整性](../../../core_01.005_interaction_interpretation.md#1321-preservation-of-epistemic-integrity)。
-- 配合阅读：[认识完整性](truth_and_publication.md#认识完整性)、[真相（宪法约束）](truth_and_publication.md#真相宪法约束)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[可审计性](transparency_and_audit.md#可审计性)、[公共监督基线披露](transparency_and_audit.md#公共监督基线披露)、[风险披露](transparency_and_audit.md#风险披露)、[可核验性](transparency_and_audit.md#可核验性)，以及**[corpus_systems.md](../../../corpus_systems.md)**、CS-2——信息类型与处理方式（**O 类**——开放的公共监督基线披露数据）。
+- 配合阅读：[认识完整性](truth_and_publication.md#认识完整性)、[真相（宪法约束）](truth_and_publication.md#真相宪法约束)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[可审计性](transparency_and_audit.md#可审计性)、[公共监督基线披露](transparency_and_audit.md#公共监督基线披露)、[风险披露](transparency_and_audit.md#风险披露)、[可核验性](transparency_and_audit.md#可核验性)，以及**[corpus_systems.md](../../../corpus_systems.md)**、CS-2——信息类型与处理方式（**O 类**——开放的公共监督基线披露数据）。
 
 </details>
 
@@ -401,7 +401,7 @@
 - **定义**
   - **适用范围：**向受影响的有感知者提供足够信息，说明系统对外的行为、限制、不确定性及其依赖关系，使他们能够理解系统做什么、产生什么风险。仍可依法适用正当的安全与保密限制，并须符合[认识完整性](truth_and_publication.md#认识完整性)和[13.2 认识披露约束](../../../core_01.005_interaction_interpretation.md#132-epistemic-disclosure-constraints)。
     - 若实质性系统、机构、论坛程序或类似受治理领域依法可在线发布信息，则在[公共监督基线披露](transparency_and_audit.md#公共监督基线披露)适用之处，其基线透明度披露须按该类别要求免费向公众开放，不得设付费墙或仅供内部人员获取。
-    - 若发布原始材料会违反合法保护，规范主体仍须尽可能在线发布最充分的公共替代内容，不得削弱问责或[可质疑性](../../../definitions/accountability_and_redress.md#contestability)，例如：
+    - 若发布原始材料会违反合法保护，规范主体仍须尽可能在线发布最充分的公共替代内容，不得削弱问责或[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)，例如：
       - 汇总；
       - 去标识化；
       - 汇总披露；
@@ -413,7 +413,7 @@
     - 与受影响方的决策无关的一般商业营销披露——这些事项依其各自规范或一般商业言论处理。
 <a id="transparency-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验受影响方是否获得与决策有关的功能、限制和风险说明，而不是信息量、噪音或仅供内部人员查阅的内容。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验受影响方是否获得与决策有关的功能、限制和风险说明，而不是信息量、噪音或仅供内部人员查阅的内容。
 
     **主要评估：**将披露内容与[实质影响](materiality_and_scrutiny.md#实质影响)和[依赖关系](../../../core_05.040_band_continuity.md#dependency)进行比较。
   - **次要衡量指标：**[认识完整性](truth_and_publication.md#认识完整性)、[实质影响](materiality_and_scrutiny.md#实质影响)、[依赖关系](../../../core_05.040_band_continuity.md#dependency)、[可审计性](transparency_and_audit.md#可审计性)和[可核验性](transparency_and_audit.md#可核验性)——即使披露量很大，这些共同指标仍可揭示透明度不足。
@@ -434,8 +434,8 @@
 - **必须满足的条件**
   - **主要失效：**
     - 向受影响的有感知者倾倒数据、提供大堆文件、设置付费墙或仅限内部人员访问，却未就功能和风险提供真正与决策有关的清晰说明；或
-    - 作出实质遗漏或披露，且可预见地阻碍知情参与，或在必要时妨碍[监督](../../../definitions/apex_oversight_leg.md#oversight-constitutional)。
-  - **次要失效：**以安全或保密为由限制必要的实质说明，却不符合[必要性](../../../definitions/harm_and_proportionality.md#necessity)和[比例性](../../../definitions/harm_and_proportionality.md#proportionality)。
+    - 作出实质遗漏或披露，且可预见地阻碍知情参与，或在必要时妨碍[监督](../../../z_subcore_definitions/apex_oversight_leg.md#oversight-constitutional)。
+  - **次要失效：**以安全或保密为由限制必要的实质说明，却不符合[必要性](../../../z_subcore_definitions/harm_and_proportionality.md#necessity)和[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)。
   - **第三层失效：**[代理指标偏离](materiality_and_scrutiny.md#代理指标偏离)已可合理观察，却仍把披露量或格式视为决定性依据。
 
 ---
@@ -458,7 +458,7 @@
 
 - 集群组成部分：[Def.O1 *透明度、可审计性与核验*](transparency_and_audit.md#defo1-透明度可审计性与核验)。
 - 规范主体底线：[第 XVI-C 条](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility)（*核验可及性*）规定实际核验访问。
-- 配合阅读：[可审计性](transparency_and_audit.md#可审计性)、[透明度](transparency_and_audit.md#透明度)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)、[比例性](../../../definitions/harm_and_proportionality.md#proportionality)、[可行性](../../../definitions/harm_and_proportionality.md#feasibility)、[真相（宪法约束）](truth_and_publication.md#真相宪法约束)和[对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)。
+- 配合阅读：[可审计性](transparency_and_audit.md#可审计性)、[透明度](transparency_and_audit.md#透明度)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)、[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)、[可行性](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility)、[真相（宪法约束）](truth_and_publication.md#真相宪法约束)和[对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)。
 
 </details>
 
@@ -469,9 +469,9 @@
 - **定义**
   - **适用范围：**能否为实现[可审计性](transparency_and_audit.md#可审计性)，从外部观察、衡量并独立核实系统行为、输出和影响。构成条件包括：
     - 外部可观察性是独立核验的前提；
-    - 实际访问（[第 XVI-C 条](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility)（*核验可及性*）；[可行性](../../../definitions/harm_and_proportionality.md#feasibility)）；
+    - 实际访问（[第 XVI-C 条](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility)（*核验可及性*）；[可行性](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility)）；
     - 独立于运营者自我声明；
-    - 依据[比例性](../../../definitions/harm_and_proportionality.md#proportionality)和[实质影响](materiality_and_scrutiny.md#实质影响)确定适当负担；以及
+    - 依据[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)和[实质影响](materiality_and_scrutiny.md#实质影响)确定适当负担；以及
     - 在一般压力、误用及[对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)下保持可靠。
   - **不适用范围：**
     - 单独的内部遥测或面向运营者的仪器；或
@@ -484,20 +484,20 @@
 <a id="verification-robustness-a"></a>
 <a id="verifiability-a"></a>
 - **衡量与评估方式**
-  - **主要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验系统行为是否可由外部观察和衡量，从而支持[可审计性](transparency_and_audit.md#可审计性)。
+  - **主要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验系统行为是否可由外部观察和衡量，从而支持[可审计性](transparency_and_audit.md#可审计性)。
 
     **主要评估：**确认系统在[可审计性](transparency_and_audit.md#可审计性)和[合理可预见](truth_and_publication.md#合理可预见)的运行情境下可由外部观察，包括：
     - 正常；
     - 退化；以及
     - 对抗情境。
-  - **次要衡量指标：**[监督衡量体系](../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验能否在实践中以可重复方法独立核验观察到的行为。
+  - **次要衡量指标：**[监督衡量体系](../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family)——*有感知者能否看见、核实并信赖系统所呈现的内容？*在此检验能否在实践中以可重复方法独立核验观察到的行为。
 
     **次要评估：**确认独立核验采用的方法：
-    - 受影响方及获得适当授权者实际能够执行（[第 XVI-C 条](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility)（*核验可及性*）；[可行性](../../../definitions/harm_and_proportionality.md#feasibility)）；
+    - 受影响方及获得适当授权者实际能够执行（[第 XVI-C 条](../../../core_06.010_rights_part_c.md#article-xvi-c-verification-accessibility)（*核验可及性*）；[可行性](../../../z_subcore_definitions/harm_and_proportionality.md#feasibility)）；
     - 依据外部可观察证据，而非内部主张或推断意图；
-    - 按[比例性](../../../definitions/harm_and_proportionality.md#proportionality)和[实质影响](materiality_and_scrutiny.md#实质影响)匹配系统影响；以及
+    - 按[比例性](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality)和[实质影响](materiality_and_scrutiny.md#实质影响)匹配系统影响；以及
     - 在一般压力、误用及[对抗、扩展及受操纵条件](materiality_and_scrutiny.md#对抗规模化与遭利用的条件)下仍然可靠。
-  - **第三层衡量指标：**[可审计性](transparency_and_audit.md#可审计性)、[实质影响](materiality_and_scrutiny.md#实质影响)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)和[真相（宪法约束）](truth_and_publication.md#真相宪法约束)——即使方法名义上有记录，这些共同指标仍可揭示核验不足。
+  - **第三层衡量指标：**[可审计性](transparency_and_audit.md#可审计性)、[实质影响](materiality_and_scrutiny.md#实质影响)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)和[真相（宪法约束）](truth_and_publication.md#真相宪法约束)——即使方法名义上有记录，这些共同指标仍可揭示核验不足。
 
     **第三层评估：**核对主要和次要结论时，识别是否存在纸面上有核验渠道，却未满足上述任何构成条件的情况。
 <a id="observability-c"></a>
@@ -509,7 +509,7 @@
 <a id="verifiability-c"></a>
 - **必须满足的条件**
   - **主要失效：**
-    - 外部可观察性不足，妨碍[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../definitions/accountability_and_redress.md#contestability)或独立核验；
+    - 外部可观察性不足，妨碍[可审计性](transparency_and_audit.md#可审计性)、[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)或独立核验；
     - 依据[可审计性](transparency_and_audit.md#可审计性)、[透明度](transparency_and_audit.md#透明度)或[真相（宪法约束）](truth_and_publication.md#真相宪法约束)提出的主张无法核验；或
     - 将运营者自我声明用作系统行为具备外部可观察性且经独立核验的证明。
   - **次要失效：**
@@ -519,4 +519,4 @@
     - 对低影响事项要求过重，或对高影响事项要求流于形式的核验负担；
     - 独立且合格的审查者无法凭要求提供的证据和权限重现核验结果；或
     - 在[合理可预见](truth_and_publication.md#合理可预见)的运行、退化、扩展或对抗条件下核验会变得不可靠。
-  - **第三层失效：**纸面上存在核验渠道，但实践中缺少[可质疑性](../../../definitions/accountability_and_redress.md#contestability)或其他构成条件。
+  - **第三层失效：**纸面上存在核验渠道，但实践中缺少[可质疑性](../../../z_subcore_definitions/accountability_and_redress.md#contestability)或其他构成条件。

@@ -91,7 +91,7 @@
 **포럼 가족**은 이 문서가 그 궤도를 **감독**하는 일차 제도입니다. 제정된 규칙의 일상 집행 행정과 구별됩니다.
 
 <a id="dispute-sequencing"></a>
-**다툼 순서.** 이미 수권된 체계, 제도, 또는 한정된 결정 영역 안에서, 보통 분쟁은 먼저 공표된 [영향받는 쪽의 체계 참여](../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) 다툼과 적법절차 경로를 씁니다. 그 경로가 아직 다툰 결과를 내거나, 없거나, 포획되었거나, 필요한 구제를 적법하게 줄 수 없으면, 이 장은 **2절** 아래 일차 이해관계로 일을 라우팅합니다. **완전성**, **기술 포럼 영역**, **환경**, **헌법**은 그것이 일차 이해관계일 때의 기본 주관 가족입니다 — 순서를 건너뛰는 예외가 아닙니다. 끝나지 않은 내부 과정, 소진 꼬리표, 또는 내부 검토가 끝나지 않았다는 주장은 그 주관을 멈추거나, 본안을 밀어내거나, **제 XXV-C조** (*제때 해결과 지연 금지 바닥*) 시계를 먹어 치워서는 안 됩니다. 지연이 권리, 증거, 독립, 또는 실무 복원을 실질로 위태롭게 할 때 직접 접근은 남아 있습니다.
+**다툼 순서.** 이미 수권된 체계, 제도, 또는 한정된 결정 영역 안에서, 보통 분쟁은 먼저 공표된 [영향받는 쪽의 체계 참여](../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight-cluster) 다툼과 적법절차 경로를 씁니다. 그 경로가 아직 다툰 결과를 내거나, 없거나, 포획되었거나, 필요한 구제를 적법하게 줄 수 없으면, 이 장은 **2절** 아래 일차 이해관계로 일을 라우팅합니다. **완전성**, **기술 포럼 영역**, **환경**, **헌법**은 그것이 일차 이해관계일 때의 기본 주관 가족입니다 — 순서를 건너뛰는 예외가 아닙니다. 끝나지 않은 내부 과정, 소진 꼬리표, 또는 내부 검토가 끝나지 않았다는 주장은 그 주관을 멈추거나, 본안을 밀어내거나, **제 XXV-C조** (*제때 해결과 지연 금지 바닥*) 시계를 먹어 치워서는 안 됩니다. 지연이 권리, 증거, 독립, 또는 실무 복원을 실질로 위태롭게 할 때 직접 접근은 남아 있습니다.
 
 ```mermaid
 flowchart TD
@@ -484,7 +484,7 @@ flowchart TD
 - 견줄 **생태** **본안**.
 - 이것은 **제8장** 측정, **제6장** 권리 바닥 집행, 또는 **제5장** (*생태 완전성*, *환경 전제*)가 그 결정에 의존하는 곳의 **패턴** 또는 **체계적** 생태 실패를 포함합니다.
 
-**대표 제기.** 일차 이해관계가 [자연 체계의 궤적](../../definitions/sentience_and_personhood.md#natural-systems-standing) 또는 생태 완전성인 사건은 공표된 대표 — 영향받는 공동체, 원주민 연속 보유자, 또는 지정된 수호자 — 가 생명을 받치는 체계 자신의 이익으로 열 수 있습니다. 이것은 그 체계를 감지자로 만들지 않습니다. 대표 임명, 기피, 공표는 [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*라우팅 운영, 이전, 인증, 대표 취급*))에 살며, 이 바닥을 **시행하고, 좁혀서는 안 됩니다**.
+**대표 제기.** 일차 이해관계가 [자연 체계의 궤적](../../z_subcore_definitions/sentience_and_personhood.md#natural-systems-standing) 또는 생태 완전성인 사건은 공표된 대표 — 영향받는 공동체, 원주민 연속 보유자, 또는 지정된 수호자 — 가 생명을 받치는 체계 자신의 이익으로 열 수 있습니다. 이것은 그 체계를 감지자로 만들지 않습니다. 대표 임명, 기피, 공표는 [`corpus_forum.md`](../../corpus_forum.md) (**CF-5** (*라우팅 운영, 이전, 인증, 대표 취급*))에 살며, 이 바닥을 **시행하고, 좁혀서는 안 됩니다**.
 
 **예시 일.** 이 가족은 다음에 대한 다툼을 포함합니다:
 - 생태 완전성 또는 환경 전제 기준선과 침해;
@@ -790,7 +790,7 @@ flowchart TD
 - 상류: [제 XXV-C조](core_06_rights_part_d.md) (*제때, 효율, 정의로운 바닥*); [README — Standing pipeline and forums](../../README.md#standing-pipeline-and-forums); [제 XIII-B조](core_06_rights_part_c.md) (*다툼과 시정 접근*); [제 XXIV-D조](core_06_rights_part_d.md) (*계속 규율*); [§5](#5-escalation-and-certification) (*격상과 인증 시계가 맞물림*).
 - 하류: [§7](#7-forum-support-before-during-and-after-review) (*점검, 포렌식, 추적 받침*); [§5](#interim-protection) (*잠정 보호*); [corpus_forum.md](../../corpus_forum.md) (**CF-11.3.1** (*목표 창과 시기 바닥*)); [corpus_institutions.md](../../corpus_institutions.md) (**CI-8** (*닿을 수 있는 경로*)); [제8–11장 적용 비네트](../../core_10.005_application_vignettes.md); [제 XXIV-D조](core_06_rights_part_d.md) (*기본 회복-다툼 창과 같은 바깥 한도*).
 - 사원(四元) 다리: **적시성** (가로지르는 집행); **참여**와 **감독** (닿을 수 있는 접수와 공표된 이정표). 일차 목적: **번영**과 **연속**.
-- 함께 읽기: 적시성 측정 가족 (*제때 해결과 지연 금지 및 해결 경로 규율*); [실질성 인정](definitions/materiality_and_scrutiny.md#materiality-determination); [제때 해결](../../definitions/accountability_and_redress.md#timely-resolution-constitutional); [해결 경로의 포획](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways); [헌법 효율](../../core_05.040_band_continuity.md#constitutional-efficiency).
+- 함께 읽기: 적시성 측정 가족 (*제때 해결과 지연 금지 및 해결 경로 규율*); [실질성 인정](definitions/materiality_and_scrutiny.md#materiality-determination); [제때 해결](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional); [해결 경로의 포획](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways); [헌법 효율](../../core_05.040_band_continuity.md#constitutional-efficiency).
 - 책임 있는 관리 문(비운영): 구속력 있는 다음 걸음 진술: [운영 책임 있는 관리 진술 (제 XXV-C조)](core_06_rights_part_d.md). 지원 포인터는 그것을 좁힐 수 없습니다.
 
 </details>
@@ -798,9 +798,9 @@ flowchart TD
 <details>
 <summary><strong><span style="color: #2563eb;">정의 · 평가 · 준수</span></strong></summary>
 
-- [제때 해결](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
+- [제때 해결](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [O](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional) · [M](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [A](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-a) · [C](../../z_subcore_definitions/accountability_and_redress.md#timely-resolution-constitutional-c)
 - [실질성 인정](definitions/materiality_and_scrutiny.md#materiality-determination) · [O](definitions/materiality_and_scrutiny.md#materiality-determination) · [M](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [A](definitions/materiality_and_scrutiny.md#materiality-determination-a) · [C](definitions/materiality_and_scrutiny.md#materiality-determination-c)
-- [해결 경로의 포획](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
+- [해결 경로의 포획](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [O](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways) · [M](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [A](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-a) · [C](../../core_05.035_band_accountability.md#capture-of-resolution-pathways-c)
 - [헌법 효율](../../core_05.040_band_continuity.md#constitutional-efficiency) · [O](../../core_05.040_band_continuity.md#constitutional-efficiency) · [M](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [A](../../core_05.040_band_continuity.md#constitutional-efficiency-a) · [C](../../core_05.040_band_continuity.md#constitutional-efficiency-c)
 
 </details>
@@ -823,7 +823,7 @@ flowchart TD
       - 의존 비대칭 설정의 참여 장벽 상해;
       - 최종 제8장 **위반 축 s = 7, 8, 또는 9** 영향 슬롯 검토; 또는
       - 적용되는 곳의 짝 **제10장** 지정.
-    - 기대: 적법한 **잠정 보호**는 충분한 본안을 기다리지 않고 이용 가능해야 합니다; 접수, 수령, 증거 보존은 [불가항력](../../definitions/accountability_and_redress.md#force-majeure-constitutional) 또는 문서화된 안전 제약이 막지 않는 한 몇 주가 아니라 **며칠 안에** 시작해야 합니다.
+    - 기대: 적법한 **잠정 보호**는 충분한 본안을 기다리지 않고 이용 가능해야 합니다; 접수, 수령, 증거 보존은 [불가항력](../../z_subcore_definitions/accountability_and_redress.md#force-majeure-constitutional) 또는 문서화된 안전 제약이 막지 않는 한 몇 주가 아니라 **며칠 안에** 시작해야 합니다.
   - **층 B — 실질 권리 영향, 임박하지 않음**
     - 해의 범위: 지금 의미 있는 실질 권리, 궤적, 또는 제도 상해이지만, 층 A 긴급의 급성 계속 해는 아님.
     - 예:
@@ -877,7 +877,7 @@ flowchart TD
   - 주장자를 소진하도록 설계된 지연 체제;
   - 이정표 정당화 없이 해결을 늘리려고 쓰이는 스스로 만든 지연, 절차 겹침, 포럼 고르기, 또는 기록 조각냄;
   - 시간을 벌려고 주장을 확인된 궤적 입력으로 다루는 것 ([제8장 §3.1](core_08_standing_assessment.md#verified-inputs-for-standing));
-  - 지연, 불투명, 또는 해결자 편향을 통한 [해결 경로의 포획](../../definitions/capture_and_resistance.md#capture-of-resolution-pathways);
+  - 지연, 불투명, 또는 해결자 편향을 통한 [해결 경로의 포획](../../z_subcore_definitions/capture_and_resistance.md#capture-of-resolution-pathways);
   - 제1장 [§12.2 헌법 효율](core_01_c_stewardship_capacity_principles.md)에 어긋난 효율 주장으로서 다음을 하는 것:
     - 사실 점검을 건너뜀;
     - 잘못된 쪽을 벌함;

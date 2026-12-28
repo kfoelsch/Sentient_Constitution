@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/materiality_and_scrutiny.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/materiality_and_scrutiny.md)
 
 # Materiality And Scrutiny
 
@@ -234,7 +234,7 @@
   - **Maddi olmadığı durum:** Grubun kendi malzemelerine harcanan üye ortak kasası ve üyelerin bildiği, grubun kendi duyuruları için tutulan iletişim listesi.
   - **Sahip hükümler:** **Article II-E** (*Veri İşleme ve Ağ Bağımlılığı*), **Article IX** (*Benzerlik, Deneyimsel Veri ve Yayın Hakları*), **Article XVI** (*Denetim, Şeffaflık ve Bağımsız Doğrulama*) ve [Bölüm On §3.7 Kayıtların Saklanması ve Açma Yetkisi](../../../core_10.000_standing_assessment.md#37-record-custody-and-opening-authority).
 - <a id="domain-specific-materiality-information"></a>**Bilgi ve doğruluk.** *Başkaları güvenlik, para, sağlık, haklar veya statü hakkında karar verirken grubun söylediklerine doğruymuş gibi güvenir mi?*
-  - **Maddi olduğu durum:** Grup, kaynağı bilenlerin ötesine ulaşarak, başkalarının bu kararlar için doğru kabul edip güvenmesi öngörülebilir bir şeyi belirtir, yayımlar, derecelendirir veya onaylar; ya da başkalarının bilgiyi bulup değerlendirmek için kullandığı platform, dizin veya derecelendirme gibi [Info-Sphere](../../../definitions/privacy_and_information.md#info-sphere) altyapısını işletir.
+  - **Maddi olduğu durum:** Grup, kaynağı bilenlerin ötesine ulaşarak, başkalarının bu kararlar için doğru kabul edip güvenmesi öngörülebilir bir şeyi belirtir, yayımlar, derecelendirir veya onaylar; ya da başkalarının bilgiyi bulup değerlendirmek için kullandığı platform, dizin veya derecelendirme gibi [Info-Sphere](../../../z_subcore_definitions/privacy_and_information.md#info-sphere) altyapısını işletir.
   - **Maddi olmadığı durum:** Görüş, sanat, kişisel anlatılar ve bu şekilde sunulan yazışmalar; kaynağı bilenler arasındaki doğru paylaşım.
   - **Sahip hükümler:** [Doğruluk (Anayasal Kısıt)](truth_and_publication.md#doğruluk-anayasal-kısıt), **Article IX-C** (*Doğru Yayın ve Yüksek Etkili Yayın Sınırları*), **Article XIII-C** (*Sahte Güven ve Yanıltıcı Dayanmayı Yasaklama*) ve **Article XV** (*Info-Sphere Bütünlüğü*).
 <a id="domain-specific-materiality-dependence"></a>**Bağımlılık ve çıkış.** *Başkaları gruptan ayrılsa, grubu ikame etse ya da grup başarısız olsa gerçekten bir şey kaybeder mi?*
@@ -316,7 +316,7 @@
 <summary><strong><span style="color: #2563eb;">İz</span></strong></summary>
 
 - Aşağı: Principles: [Yedinci Bölüm §3 Bütün-sistem belgelendirme değerlendirmesi](../../../core_09.000_system_alignment_certification_evaluation.md#3-whole-system-certification-evaluation); [§3 Pazarlığa kapalı ilke kısıtları: Güvenlik ve Doğruluk](../core_01_a_values_principles.md) (**Safety** / **Truth** degradation paths).
-- Birlikte oku: [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Sistemik maddilik](../../../core_03.000_definitions_home.md#accountability-band), [Risk](../../../core_05.040_band_continuity.md#risk), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), ve [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency).
+- Birlikte oku: [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination), [Sistemik maddilik](../../../core_03.000_definitions_home.md#accountability-band), [Risk](../../../core_05.040_band_continuity.md#risk), [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), ve [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
 
 </details>
 
@@ -328,7 +328,7 @@
   - **Kapsamda:** Korunan bir anayasal koşulun ne kadar iyi tutulduğunda önemsiz-olmayan bir düşüş, şunları kapsayarak:
     - [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint);
     - [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük); or
-    - [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency).
+    - [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency).
   - **Kapsam dışında:** Güvenliği, epistemik bütünlüğü ya da anlamlı failliği anlamlı biçimde azaltmayan işletme ölçütleri ya da sistem çıktısındaki önemsiz düşüşler, planlı bakım ya da geçici kıpırtılar.
 <a id="material-degradation-a"></a>
 - **Nasıl ölçülür ve değerlendirilir**
@@ -341,7 +341,7 @@
 <a id="material-degradation-c"></a>
 - **Neyin geçerli kalması gerekir**
   - **Birincil başarısızlık:** material degradation not treated as material under [Maddilik belirlemesi](materiality_and_scrutiny.md#maddiity-determination).
-  - **İkincil başarısızlık:** keeping proxy indicators looking stable while [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), or [Anlamlı eylem yetisi](../../../definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
+  - **İkincil başarısızlık:** keeping proxy indicators looking stable while [Güvenlik (Kısıt)](../../../core_05.040_band_continuity.md#safety-constraint), [Epistemik bütünlük](truth_and_publication.md#epistemik-bütünlük), or [Anlamlı eylem yetisi](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency) materially degrades.
 
 ---
 

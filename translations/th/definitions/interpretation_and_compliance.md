@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/interpretation_and_compliance.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/interpretation_and_compliance.md)
 
 # Interpretation And Compliance
 
@@ -13,7 +13,7 @@
 
 - ต้นทาง: [บทที่สอง §1 — จุดประสงค์และบทบาท](../core_02_definition_structure.md#1-จดประสงคและบทบาท); [บทที่สอง §2 ข้อกำหนดความครบถ้วนของบทนิยาม](../core_02_definition_structure.md#2-ขอกำหนดความครบถวนของบทนยาม); [บทที่สาม §2 — การไม่ปฏิบัติตามจากความประพฤติของระบบที่สังเกตได้](../core_03_definition_integrity.md#2-การไมปฏบตตามจากความประพฤตของระบบทสงเกตได)
 - ปลายทาง: [บทที่สี่ §§1 และ 4 — การบังคับใช้เฉพาะและการจัดสรรภาระ; มาตรฐานหลักฐานการปฏิบัติตาม](../core_04_burden_traceability_verification.md#1-การบงคบใชเฉพาะและการจดสรรภาระ); [บทที่แปด — แบบจำลองการมีส่วนช่วย การละเมิด และร่องรอย](../../../core_10.000_standing_assessment.md#chapter-ten-contribution-violation-and-standing-model--measurement); [โปรไฟล์ข้อค้นพบการไม่ปฏิบัติตาม](../../../core_05.035_band_accountability.md#non-compliance-finding-profile)
-- อ่านคู่กับ: [บทที่หนึ่ง §11.3 การตรวจจับความไม่สอดคล้อง](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) และ [§11.4 การแก้ความไม่สอดคล้องและการตอบการยึดครอง](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **ความไม่สอดคล้องทางรัฐธรรมนูญ** คือการแยกของการบริหารอย่างรับผิดชอบและของสิ่งจูงใจ ไม่ใช่ป้ายทดแทน **การไม่ปฏิบัติตาม**; [ความเสี่ยงคงเหลือ / ความไม่สอดคล้อง](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — ความเสี่ยงคงเหลือที่มีขอบหลังการลด; [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — สะพานการรับรองในบทที่เจ็ด ไม่ใช่คำตัดสินการไม่ปฏิบัติตามทั่วไป
+- อ่านคู่กับ: [บทที่หนึ่ง §11.3 การตรวจจับความไม่สอดคล้อง](../core_01_c_stewardship_capacity_principles.md#193-misalignment-detection) และ [§11.4 การแก้ความไม่สอดคล้องและการตอบการยึดครอง](../core_01_c_stewardship_capacity_principles.md#194-misalignment-correction-and-capture-response) — **ความไม่สอดคล้องทางรัฐธรรมนูญ** คือการแยกของการบริหารอย่างรับผิดชอบและของสิ่งจูงใจ ไม่ใช่ป้ายทดแทน **การไม่ปฏิบัติตาม**; [ความเสี่ยงคงเหลือ / ความไม่สอดคล้อง](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) — ความเสี่ยงคงเหลือที่มีขอบหลังการลด; [การรับรองความสอดคล้องของระบบ](../../../core_05.040_band_continuity.md#system-alignment-certification-constitutional) — สะพานการรับรองในบทที่เจ็ด ไม่ใช่คำตัดสินการไม่ปฏิบัติตามทั่วไป
 
 </details>
 
@@ -30,7 +30,7 @@
     ความประพฤติหลบที่ทำให้ความหมายเต็ม การประเมิน หรือข้อกำหนดโลกจริงของบทนิยามแคบลง นับเป็นการไม่ปฏิบัติตามภายใต้ [บทที่สาม](../core_03_definition_integrity.md#บททสาม-ความครบถวนของบทนยาม-การหลบ-และการไมปฏบตตาม) วินัยเดียวกันใช้กับภาระผูกพันทางรัฐธรรมนูญนอกบทนิยามใบเดียวในที่ที่บทที่สองถึงสี่กำกับตีความ หลักฐาน และความสามารถในการตามรอย
   - **นอกขอบเขต:**
     - **ความไม่สอดคล้องทางรัฐธรรมนูญ** ที่ชั้นการบริหารอย่างรับผิดชอบและสิ่งจูงใจ (บทที่หนึ่ง §11);
-    - [ความเสี่ยงคงเหลือ / ความไม่สอดคล้อง](../../../definitions/materiality_and_scrutiny.md#residual-risk--misalignment) ในฐานะสภาวะความเสี่ยงที่มีขอบหลังการลด;
+    - [ความเสี่ยงคงเหลือ / ความไม่สอดคล้อง](../../../z_subcore_definitions/materiality_and_scrutiny.md#residual-risk--misalignment) ในฐานะสภาวะความเสี่ยงที่มีขอบหลังการลด;
     - สถานะการรับรองความสอดคล้องของระบบภายใต้บทที่เจ็ด; และ
     - ป้ายช่องแกนการละเมิดของบทที่แปด (พวกนั้นจำแนกข้อค้นพบที่ตรวจสอบแล้ว และไม่ได้นิยามใหม่ว่าบทนิยามถูกสนองหรือไม่)
 <a id="non-compliance-a"></a>

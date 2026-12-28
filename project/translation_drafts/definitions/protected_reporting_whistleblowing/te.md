@@ -10,15 +10,15 @@
 <summary><strong><span style="color: #2563eb;">జాడ</span></strong></summary>
 
 - దిగువ మూలాలు: [2.1 రాజీ లేని పరిమితులు: భద్రత మరియు సత్యం](../../../../core_02.000_values_principles.md#21-non-negotiable-principle-constraints-safety-and-truth); [S8-B §4 మొత్తం వ్యవస్థ ధ్రువీకరణ అంచనా](../../../../subcore_08.020_system_alignment_certification_evaluation.md#4-whole-system-certification-evaluation); [S8-B §6 హక్కుల పునాది మరియు రంగాల అంచనాలు](../../../../subcore_08.020_system_alignment_certification_evaluation.md#6-rights-floor-and-domain-evaluations) — నివేదన భద్రత, సత్యం, జవాబుదారీతనం లేదా వాస్తవ ప్రమాదానికి సాక్ష్యం ఇచ్చినప్పుడు.
-- సమూహ భాగం: [రక్షిత నివేదన మరియు ప్రతీకార నిరోధం](../../../../definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
+- సమూహ భాగం: [రక్షిత నివేదన మరియు ప్రతీకార నిరోధం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s2-protected-reporting-and-anti-retaliation).
 - దీనితో చదవండి:
-  - [జవాబుదారీతనం](../../../../definitions/apex_accountability_leg.md#accountability),
-  - [సవాలు చేయగలగడం](../../../../definitions/accountability_and_redress.md#defa-s17-contestability),
-  - [తనిఖీ చేయగలగడం](../../../../definitions/transparency_and_audit.md#defo11-auditability),
-  - [సాక్ష్య భద్రత](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation),
-  - [పారదర్శకత](../../../../definitions/transparency_and_audit.md#defo17-transparency),
-  - [పరిహారం మరియు సవరణ](../../../../definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
-  - [రక్షిత నివేదనపై ప్రతీకారం మరియు ప్రవేశ ఆటంకం](../../../../definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
+  - [జవాబుదారీతనం](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability),
+  - [సవాలు చేయగలగడం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability),
+  - [తనిఖీ చేయగలగడం](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability),
+  - [సాక్ష్య భద్రత](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation),
+  - [పారదర్శకత](../../../../z_subcore_definitions/transparency_and_audit.md#defo17-transparency),
+  - [పరిహారం మరియు సవరణ](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s119-redress-and-remediation),
+  - [రక్షిత నివేదనపై ప్రతీకారం మరియు ప్రవేశ ఆటంకం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s22-protected-reporting-retaliation-and-access-interference).
 
 </details>
 
@@ -34,10 +34,10 @@
   - **పరిధి వెలుపల:** రాజ్యాంగ నివేదన రక్షణను కోరని సాధారణ కార్యాలయ అభిప్రాయం, సూచన పెట్టె లేదా వ్యక్తిగత ఫిర్యాదు.
 <a id="protected-reporting-whistleblowing-a"></a>
 - **కొలత మరియు అంచనా**
-  - **ప్రాథమిక కొలత:** [జవాబుదారీతన కొలతల కుటుంబం](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — సంవేదనగల జీవులు తీవ్రమైన ఆందోళనలను సురక్షితంగా నివేదించగలరా, నివేదికలు స్వీకరించి, భద్రపరచి, సమీక్షిస్తున్నారా అని చూస్తుంది.
+  - **ప్రాథమిక కొలత:** [జవాబుదారీతన కొలతల కుటుంబం](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — సంవేదనగల జీవులు తీవ్రమైన ఆందోళనలను సురక్షితంగా నివేదించగలరా, నివేదికలు స్వీకరించి, భద్రపరచి, సమీక్షిస్తున్నారా అని చూస్తుంది.
 
-    **ప్రాథమిక అంచనా:** పేరును మాత్రమే కాక నివేదిక చేసే పనిని చూడండి. అంతర్గత పంపడం, అధీకృత పర్యవేక్షణ లేదా వేదిక మార్గాల ద్వారా బాహ్య నివేదన, సాక్ష్య భద్రత, తనిఖీ లేదా సమీక్షలో సద్భావ పాల్గొనడం ఇందులో ఉంటాయి. [సాక్ష్య భద్రత](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation)
-  - **ద్వితీయ కొలత:** [జవాబుదారీతనం](../../../../definitions/apex_accountability_leg.md#accountability), [సవాలు చేయగలగడం](../../../../definitions/accountability_and_redress.md#defa-s17-contestability), [సాక్ష్య భద్రత](../../../../definitions/transparency_and_audit.md#defo13-evidence-preservation), [తనిఖీ చేయగలగడం](../../../../definitions/transparency_and_audit.md#defo11-auditability) — అధికారిక మార్గాలు ఉన్నా నివేదనను విఫలం చేయగల అనుబంధ కొలతలు.
+    **ప్రాథమిక అంచనా:** పేరును మాత్రమే కాక నివేదిక చేసే పనిని చూడండి. అంతర్గత పంపడం, అధీకృత పర్యవేక్షణ లేదా వేదిక మార్గాల ద్వారా బాహ్య నివేదన, సాక్ష్య భద్రత, తనిఖీ లేదా సమీక్షలో సద్భావ పాల్గొనడం ఇందులో ఉంటాయి. [సాక్ష్య భద్రత](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation)
+  - **ద్వితీయ కొలత:** [జవాబుదారీతనం](../../../../z_subcore_definitions/apex_accountability_leg.md#accountability), [సవాలు చేయగలగడం](../../../../z_subcore_definitions/accountability_and_redress.md#defa-s17-contestability), [సాక్ష్య భద్రత](../../../../z_subcore_definitions/transparency_and_audit.md#defo13-evidence-preservation), [తనిఖీ చేయగలగడం](../../../../z_subcore_definitions/transparency_and_audit.md#defo11-auditability) — అధికారిక మార్గాలు ఉన్నా నివేదనను విఫలం చేయగల అనుబంధ కొలతలు.
 
     **ద్వితీయ అంచనా:** నివేదించేవారు న్యాయ అంశాన్ని పరిపూర్ణంగా చెప్పనవసరం లేదు. సమంజసమైన ఆధారం, పరిస్థితులకు తగిన మార్గం ఉంటే రక్షణ వర్తిస్తుంది.
 <a id="protected-reporting-whistleblowing-c"></a>

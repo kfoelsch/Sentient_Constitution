@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/apex_participation_leg.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/apex_participation_leg.md)
 
 <a id="participation-constitutional"></a>
 <a id="chapter-five-definitions-participation-tetrad-leg"></a>
@@ -10,7 +10,7 @@
 <details>
 <summary><strong><span style="color: #2563eb;">Lugar no corpus (não operativo): estrutura do arquivo e regras de leitura</span></strong></summary>
 
-> Este arquivo é um **piloto de idioma de leitura** do [Capítulo Cinco, perna Participação da Tétrade em inglês](../../../definitions/apex_participation_leg.md). **Não** é parte vinculante da Constituição Senciente. **Não** é uma segunda constituição. **Não** é uma edição de envio. Está **fixado** a `SC-Corpus-2026.08.09`. Se esta tradução e o original em inglês parecerem discordar, ganha o arquivo numerado [`core_05_apex_participation_leg.md`](../../../definitions/apex_participation_leg.md). A ordem de leitura e os metadados de edição ficam em [README.md](../../../README.md). Método e glossário: [translations/pt/README.md](../README.md).
+> Este arquivo é um **piloto de idioma de leitura** do [Capítulo Cinco, perna Participação da Tétrade em inglês](../../../z_subcore_definitions/apex_participation_leg.md). **Não** é parte vinculante da Constituição Senciente. **Não** é uma segunda constituição. **Não** é uma edição de envio. Está **fixado** a `SC-Corpus-2026.08.09`. Se esta tradução e o original em inglês parecerem discordar, ganha o arquivo numerado [`core_05_apex_participation_leg.md`](../../../z_subcore_definitions/apex_participation_leg.md). A ordem de leitura e os metadados de edição ficam em [README.md](../../../README.md). Método e glossário: [translations/pt/README.md](../README.md).
 >
 > **Anterior (este idioma):** [core_05_apex_oversight_leg.md](apex_oversight_leg.md)
 >
@@ -23,8 +23,8 @@
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
 - Origem: [Bússola do Capítulo Cinco](../core_05__definitions_home.md#bússola-e-mapa-de-definições-do-capítulo-cinco); [Tétrade Constitucional](../core_00_preamble.md#constitutional-tetrad) (perna de participação; escalonamento pela [aposta material](../core_00_preamble.md#material-stake)); [Dois Fins Constitucionais](../core_00_preamble.md#two-constitutional-aims); fim primário [Florescimento](../core_00_preamble.md#flourishing).
-- Destino: Princípios: [Preâmbulo §1 O modelo](../core_00_preamble.md#the-model); [Capítulo Um §5 Liberdade](../core_01_a_values_principles.md#7-freedom-bounded-agency); [§9 Administração responsável e compreensão distribuída](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 Disciplina de pretensões de resultado constitucional](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Participação Sistêmica das Partes Afetadas](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) onde se aplica a camada de Participação Sistêmica das Partes Afetadas; [Decomposição da perna da Tétrade](apex_participation_leg.md#participation-tetrad-leg-decomposition); definições-folha da faixa Participação em [core_05_band_participation.md](../../../core_03.000_definitions_home.md#participation-band).
-- Ler com: [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency), [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability) (fronteira participação/prestação de contas), [Acessibilidade](../../../definitions/community_and_fairness.md#accessibility), [Equidade substantiva](../../../definitions/community_and_fairness.md#substantive-fairness), [Escolha vinculante das partes afetadas](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice), [Atuação em tempo](apex_timeliness_leg.md#timeliness-constitutional) (participação em tempo), [Governança escalada à classificação](../../../definitions/materiality_and_scrutiny.md#classification-scaled-governance), e família de medição de Participação.
+- Destino: Princípios: [Preâmbulo §1 O modelo](../core_00_preamble.md#the-model); [Capítulo Um §5 Liberdade](../core_01_a_values_principles.md#7-freedom-bounded-agency); [§9 Administração responsável e compreensão distribuída](../core_01_c_stewardship_capacity_principles.md); [§11.1.5 Disciplina de pretensões de resultado constitucional](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline); [Participação Sistêmica das Partes Afetadas](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight) onde se aplica a camada de Participação Sistêmica das Partes Afetadas; [Decomposição da perna da Tétrade](apex_participation_leg.md#participation-tetrad-leg-decomposition); definições-folha da faixa Participação em [core_05_band_participation.md](../../../core_03.000_definitions_home.md#participation-band).
+- Ler com: [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability) (fronteira participação/prestação de contas), [Acessibilidade](../../../z_subcore_definitions/community_and_fairness.md#accessibility), [Equidade substantiva](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness), [Escolha vinculante das partes afetadas](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice), [Atuação em tempo](apex_timeliness_leg.md#timeliness-constitutional) (participação em tempo), [Governança escalada à classificação](../../../z_subcore_definitions/materiality_and_scrutiny.md#classification-scaled-governance), e família de medição de Participação.
 
 </details>
 
@@ -34,18 +34,18 @@
 
 *Em termos simples: dê aos sencientes afetados voz real nos sistemas que os afetam — escalada a quanto está em jogo, não consulta nominal.*
 
-- O: Dar aos sencientes afetados e às [Partes afetadas](../../../definitions/collective_choice_and_association.md#stakeholder) voz real nos sistemas que os afetam — a perna da Tétrade que esta entrada nomeia.
+- O: Dar aos sencientes afetados e às [Partes afetadas](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder) voz real nos sistemas que os afetam — a perna da Tétrade que esta entrada nomeia.
   - **No âmbito:**
     - voz;
     - representação;
     - vias impugnáveis; e
     - acesso proporcionado a papéis de consequência em sistemas que os afetam de forma material — escalado com a [aposta material](../core_00_preamble.md#material-stake).
-    Distinto da camada operativa de [Participação Sistêmica das Partes Afetadas](../../../definitions/collective_choice_and_association.md#stakeholder-status-and-weight) onde a autoridade de governar já está autorizada.
+    Distinto da camada operativa de [Participação Sistêmica das Partes Afetadas](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-status-and-weight) onde a autoridade de governar já está autorizada.
   - **Depende de:** as condições de que esta perna precisa para funcionar. O âmbito detalhado de cada termo e as regras de como medir vivem na sua própria definição; comece pela [Decomposição da perna da Tétrade](apex_participation_leg.md#participation-tetrad-leg-decomposition):
-    - [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency);
-    - [Acessibilidade](../../../definitions/community_and_fairness.md#accessibility);
-    - [Equidade substantiva](../../../definitions/community_and_fairness.md#substantive-fairness); e
-    - [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability).
+    - [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency);
+    - [Acessibilidade](../../../z_subcore_definitions/community_and_fairness.md#accessibility);
+    - [Equidade substantiva](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness); e
+    - [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability).
   - Fora do âmbito: os detalhes de definição-folha, os níveis de medição e a mecânica de implementação de que são titulares as entradas-folha e o CJS.
 <a id="participation-constitutional-m"></a>
 - M: Podem de fato ser ouvidos, tratados com equidade e tomar parte os sencientes afetados? Esta linha só nomeia o que olhar; as regras de como medir vivem em cada definição ligada. Mapa de temas: [Decomposição da perna da Tétrade](apex_participation_leg.md#participation-tetrad-leg-decomposition).
@@ -59,11 +59,11 @@
     - alcançar papéis com efeito real
     em condições normais, degradadas e adversárias.
   - Ler com:
-    - [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency);
-    - [Impugnabilidade](../../../definitions/accountability_and_redress.md#contestability);
-    - [Acessibilidade](../../../definitions/community_and_fairness.md#accessibility);
-    - [Equidade substantiva](../../../definitions/community_and_fairness.md#substantive-fairness);
-    - [Peso das partes afetadas](../../../definitions/collective_choice_and_association.md#stakeholder-weight);
+    - [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency);
+    - [Impugnabilidade](../../../z_subcore_definitions/accountability_and_redress.md#contestability);
+    - [Acessibilidade](../../../z_subcore_definitions/community_and_fairness.md#accessibility);
+    - [Equidade substantiva](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness);
+    - [Peso das partes afetadas](../../../z_subcore_definitions/collective_choice_and_association.md#stakeholder-weight);
     - [Captura do sistema](../../../core_05.040_band_continuity.md#system-capture); e
     - [Capítulo Um §11.1.5](../core_01_c_stewardship_capacity_principles.md#1915-constitutional-outcome-claims-discipline).
 <a id="participation-constitutional-c"></a>
@@ -73,7 +73,7 @@
   - rótulos ou cerimônias que de fato não mudam os resultados de participação;
   - as vias de impugnação são inacessíveis, capturadas ou ineficazes onde a participação é materialmente exigida;
   - o acesso a papéis está bloqueado por uma filtragem arbitrária desproporcional à [aposta material](../core_00_preamble.md#material-stake); ou
-  - a capacidade de participação se degrada por [Coerção e manipulação](../../../definitions/agency_consent_expression.md#coercion-and-manipulation) ou [Captura do sistema](../../../core_05.040_band_continuity.md#system-capture) sem exceção justificada sob [Necessidade](../../../definitions/harm_and_proportionality.md#necessity) e [Proporcionalidade](../../../definitions/harm_and_proportionality.md#proportionality).
+  - a capacidade de participação se degrada por [Coerção e manipulação](../../../z_subcore_definitions/agency_consent_expression.md#coercion-and-manipulation) ou [Captura do sistema](../../../core_05.040_band_continuity.md#system-capture) sem exceção justificada sob [Necessidade](../../../z_subcore_definitions/harm_and_proportionality.md#necessity) e [Proporcionalidade](../../../z_subcore_definitions/harm_and_proportionality.md#proportionality).
 
 ---
 
@@ -93,7 +93,7 @@ As definições-folha sob esta perna herdam o seu âmbito a menos que o estreite
 - **Escolha vinculante das partes afetadas** — [Def.P2 *Escolha vinculante das partes afetadas*](../../../core_05.055_band_participation.md#defp2-binding-stakeholder-choice)
 - **Autodeterminação, agência significativa, expressão, agência educacional e integridade volitiva** — [Def.P3 *Autodeterminação, agência significativa, expressão, agência educacional e integridade volitiva*](../../../core_05.055_band_participation.md#defp3-self-determination-meaningful-agency-expression-educational-agency-and-volitional-integrity):
     - [Autodeterminação](../../../core_05.055_band_participation.md#self-determination);
-    - [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency);
+    - [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency);
     - [Expressão](../../../core_05.055_band_participation.md#expression);
     - [Agência educacional](../../../core_05.055_band_participation.md#educational-agency); e
     - [Integridade volitiva](../../../core_05.055_band_participation.md#volitional-integrity).
@@ -110,7 +110,7 @@ Os **termos independentes** vivem sob [Participação: termos independentes](../
 <details>
 <summary><strong><span style="color: #2563eb;">Rastro</span></strong></summary>
 
-- Destino: família de medição Participação — rollup só-enlace; os níveis por termo vivem nas definições-folha — veja [Equidade substantiva](../../../definitions/community_and_fairness.md#substantive-fairness), [Uso de substitutos de características protegidas e impacto dispar](../../../definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact), [Acessibilidade](../../../definitions/community_and_fairness.md#accessibility), [Agência educacional](../../../core_05.055_band_participation.md#educational-agency), [Agência significativa](../../../definitions/agency_consent_expression.md#meaningful-agency), e o aglomerado [Privacidade (informacional)](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) na faixa Continuidade.
+- Destino: família de medição Participação — rollup só-enlace; os níveis por termo vivem nas definições-folha — veja [Equidade substantiva](../../../z_subcore_definitions/community_and_fairness.md#substantive-fairness), [Uso de substitutos de características protegidas e impacto dispar](../../../z_subcore_definitions/community_and_fairness.md#protected-characteristic-proxying-and-disparate-impact), [Acessibilidade](../../../z_subcore_definitions/community_and_fairness.md#accessibility), [Agência educacional](../../../core_05.055_band_participation.md#educational-agency), [Agência significativa](../../../z_subcore_definitions/agency_consent_expression.md#meaningful-agency), e o aglomerado [Privacidade (informacional)](../../../core_05.040_band_continuity.md#defc3-privacy-informational--peer-level-cluster-head) na faixa Continuidade.
 - Ler com: Capítulo Seis, [Capítulo Sete](../../../core_09.000_system_alignment_certification_evaluation.md#chapter-nine-system-alignment-certification), ou instrumentos incorporados — os requisitos vinculantes de não discriminação, acomodação, educação ou privacidade surgem quando esses instrumentos os exigem de forma expressa.
 
 </details>
@@ -119,7 +119,7 @@ Os **termos independentes** vivem sob [Participação: termos independentes](../
 
 *Em termos simples: estas perguntas perguntam se as partes afetadas obtêm de fato voz, acesso e uma oportunidade justa de impugnar — não consulta simbólica. Este é o lar do Capítulo Cinco para a família de medição Participação; o Preâmbulo §2 conserva a pergunta de categoria em linguagem simples, e a tabela de família e o roteamento de definições vivem aqui.*
 
-A *Materialidade* ([Determinação de materialidade](../../../definitions/materiality_and_scrutiny.md#materiality)) é Integrativa — não uma categoria de medição separada; escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
+A *Materialidade* ([Determinação de materialidade](../../../z_subcore_definitions/materiality_and_scrutiny.md#materiality)) é Integrativa — não uma categoria de medição separada; escala com que força esta família se aplica sob [aposta material](../core_00_preamble.md#material-stake).
 
 | Família de medição | Pergunta simples | Uso constitucional principal |
 |---|---|---|
@@ -134,4 +134,4 @@ A *Materialidade* ([Determinação de materialidade](../../../definitions/materi
 
 **Próximo arquivo (este idioma):** [core_05_apex_timeliness_leg.md](apex_timeliness_leg.md)
 
-**Original vinculante:** [core_05_apex_participation_leg.md](../../../definitions/apex_participation_leg.md)
+**Original vinculante:** [core_05_apex_participation_leg.md](../../../z_subcore_definitions/apex_participation_leg.md)

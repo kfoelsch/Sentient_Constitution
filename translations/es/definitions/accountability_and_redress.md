@@ -1,4 +1,4 @@
-> Unreviewed migration preview. [English source](../../../definitions/accountability_and_redress.md)
+> Unreviewed migration preview. [English source](../../../z_subcore_definitions/accountability_and_redress.md)
 
 # Accountability And Redress
 

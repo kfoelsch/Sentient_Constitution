@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "updated": "2026-12-27",
-  "source_file": "subcore_07.010_electoral_office.md",
-  "source_file_sha256": "4e4f44bb10867d2365be39eac00bac5f999bd6797cc44a0121fd038e829fd7f3",
+  "source_file": "z_subcore_offices/subcore_07.010_electoral_office.md",
+  "source_file_sha256": "ac38b07e02436475e4c43dfc5d00446f17c5b60cf270c504c3fcb636f30c8f29",
   "comparison_source": {
     "note": "Only heading-local text matching the custodian-signed revision at bc7e1a5453 (move 1992) is drafted. Where noted, differences are citation-label or target remaps only. The current file as a whole has changed and is not newly signed."
   },
@@ -237,7 +237,7 @@
     "4.1": {
       "source_title": "4.1 Eligibility and Entries",
       "source_anchor": "41-eligibility-and-entries",
-      "source_section_sha256": "3a3e5299faf44a8d3ff2770e918782378d28a4ae14dcfa13b6736206f631064a",
+      "source_section_sha256": "5daf42dd083ac56712d3ed0cb0e8fa66ad29265073eed8110ca4d40e55fd8eae",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -340,7 +340,7 @@
     "4.2": {
       "source_title": "4.2 Entries Not Yet Settled or Limited",
       "source_anchor": "42-entries-not-yet-settled-or-limited",
-      "source_section_sha256": "94710d06bcafcc27f0cb6b0518b9f9de845a91cdbb86a78902992e715b5b0990",
+      "source_section_sha256": "a96839d7b5999363dc82c40c5a8d6d857b08a4c748e7adf1c2cc0f9d2b723f84",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -443,7 +443,7 @@
     "5.1": {
       "source_title": "5.1 Before and During the Vote",
       "source_anchor": "51-before-and-during-the-vote",
-      "source_section_sha256": "8076fcf7a066958ca6d056ad9f4585600d32ce8dcc0dc78f5107e15189b4daa3",
+      "source_section_sha256": "7a716acaa13f4f1ea331b1de9e7f634eaaa97c2985c505a44ece35a4639b0629",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -546,7 +546,7 @@
     "5.3": {
       "source_title": "5.3 Checking the Result",
       "source_anchor": "53-checking-the-result",
-      "source_section_sha256": "a7d3b602291f580c68f450d8723b86fd5eeaff83d81933201d283b0e3f4e56ab",
+      "source_section_sha256": "38b6745b0649856155e37b1c7266dc0404ab795220ff8ba3e524df1c4bce2a88",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -649,7 +649,7 @@
     "4": {
       "source_title": "4. The Electorate Roll",
       "source_anchor": "4-the-electorate-roll",
-      "source_section_sha256": "7913476b98975766c192c5e02b566ac6c338ebb86dffd9756c6a16bda11dcb80",
+      "source_section_sha256": "3c03a303977568d831bc65eac24689df538ca85c41da3d01f2ac4f799e14a05e",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {
@@ -752,7 +752,7 @@
     "5": {
       "source_title": "5. Running and Counting Votes",
       "source_anchor": "5-running-and-counting-votes",
-      "source_section_sha256": "d45e45f356d3064e421d909ae813e4b34de006bba571162e721f8d77e777b100",
+      "source_section_sha256": "96a00971c5fb352a47919d76b6cd596b705269600a892b923fb93c55e09f8684",
       "status": "drafted_unreviewed",
       "locales": {
         "ar": {

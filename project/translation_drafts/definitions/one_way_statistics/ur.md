@@ -7,9 +7,9 @@
 - مستند مالک: [باب سات §3 کسی ادارے کو خودمختار کیا بناتا ہے](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*معلومات کا انتظام اور رازداری*).
 - کلسٹر جزو: کوئی نہیں۔
 - ساتھ پڑھیں:
-  - [سب کور 7-D](../../../../subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*عوامی معلومات کا دفتر*),
-  - [سب کور 7-E](../../../../subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*عوامی خطرات کا دفتر*), اور
-  - [سب کور 7-F](../../../../subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*عوامی تحفظ کا دفتر*).
+  - [سب کور 7-D](../../../../z_subcore_offices/subcore_07.040_public_information_office.md#subcore-7-d-public-information-office) (*عوامی معلومات کا دفتر*),
+  - [سب کور 7-E](../../../../z_subcore_offices/subcore_07.050_public_risk_office.md#subcore-7-e-public-risk-office) (*عوامی خطرات کا دفتر*), اور
+  - [سب کور 7-F](../../../../z_subcore_offices/subcore_07.060_public_safety_office.md#subcore-7-f-public-safety-office) (*عوامی تحفظ کا دفتر*).
 
 </details>
 
@@ -30,7 +30,7 @@
   - یہ اصول [باب سات §3 کسی ادارے کو خودمختار کیا بناتا ہے](../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*معلومات کا انتظام اور رازداری*) میں بیان ہے؛ یہ اندراج صرف باب تین کا مفہوم بیان کرتا ہے۔
 <a id="one-way-statistics-rule-a"></a>
 - **پیمائش اور جائزہ**
-  - **بنیادی پیمانہ:** [نگرانی کی پیمائش کا خاندان](../../../../definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *کیا ذی شعور وجود نظاموں کی پیش کردہ باتیں دیکھ، تصدیق اور ان پر بھروسا کر سکتے ہیں؟*
+  - **بنیادی پیمانہ:** [نگرانی کی پیمائش کا خاندان](../../../../z_subcore_definitions/apex_oversight_leg.md#measuring-oversight-preamble-measurement-family) — *کیا ذی شعور وجود نظاموں کی پیش کردہ باتیں دیکھ، تصدیق اور ان پر بھروسا کر سکتے ہیں؟*
 
     **بنیادی جائزہ:** جانچیں کہ آیا شماریات، تحقیق یا پیمائش کے لیے محفوظ ڈیٹا کو ان ذی شعور وجودوں کے بارے میں فیصلوں سے الگ رکھا جاتا ہے جن کی وہ شناخت کرتا ہے، ہر منتقلی درج ہوتی ہے، اور ذی شعور وجود کے خلاف کارروائیاں شماریاتی نقول کے بجائے اصل ریکارڈ پر مبنی ہوتی ہیں۔
 <a id="one-way-statistics-rule-c"></a>

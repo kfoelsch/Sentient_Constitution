@@ -12,13 +12,13 @@
   - [الفصل الثاني §17.9 الأدوار الأساسية الخاصة](../../../../../../../core_02.050_governance_incentive_application.md#179-private-primary-roles) (2.050 §17.9)؛
   - [الفصل الثاني §17.7 الإفصاح والتنحّي](../../../../../../../core_02.050_governance_incentive_application.md#177-disclosure-and-recusal) (2.050 §17.7)؛
   - [الفصل السابع §3 ما الذي يجعل هيئة مستقلة](../../../../../../../core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (7.000 §3) (*لا ازدواج للأدوار*).
-- مكوّن المجموعة: [هندسة الحوكمة واللامركزية والتركيز](../../../../definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
+- مكوّن المجموعة: [هندسة الحوكمة واللامركزية والتركيز](../../../../z_subcore_definitions/governance_architecture.md#governance-architecture-decentralization-and-concentration).
 - يُقرأ مع:
-  - [مقعد التحقق أو الإذن](../../../../definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)،
-  - [مقعد الاعتراض](../../../../definitions/governance_architecture.md#defa-s31-contest-seat)،
-  - [الطرف المعني](../../../../definitions/governance_architecture.md#defa-s46-interested-party)،
-  - [الحوكمة](../../../../definitions/governance_architecture.md#defa-s43-governance)، و
-  - [المؤسسة](../../../../definitions/systems_institutions_charters.md#defc-s95-institution).
+  - [مقعد التحقق أو الإذن](../../../../z_subcore_definitions/governance_architecture.md#defa-s39-verify-or-authorize-seat)،
+  - [مقعد الاعتراض](../../../../z_subcore_definitions/governance_architecture.md#defa-s31-contest-seat)،
+  - [الطرف المعني](../../../../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party)،
+  - [الحوكمة](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)، و
+  - [المؤسسة](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution).
 - الطبقة: ينطبق ضمن كل من **طبقة العقد الدستوري (CCL)** و**مشاركة نظام أصحاب المصلحة (SSP)** بموجب [الديباجة §3.2](../../../../../../../core_00.000_preamble.md#32-governance-layers).
 
 </details>
@@ -39,11 +39,11 @@
     - **ليس دفاعًا:** لا تثبت الوظيفة العادية، من دون تلك السلطة، وجود دور أساسي.
   - **خارج النطاق:** الوظيفة العادية التي لا تمارس تلك السلطة، والعمل التطوعي، والخدمة لمرة واحدة بالقرعة في مسألة واحدة ليست أدوارًا أساسية. والدور الذي لا يُشغل إلا بوصفه جزءًا من دور أساسي آخر في المؤسسة نفسها، مثل مقعد لجنة ضمن الجمعية التي ينتمي إليها الشخص، جزء من ذلك الدور وليس دورًا ثانيًا.
   - **يعتمد على:**
-    - [الحوكمة](../../../../definitions/governance_architecture.md#defa-s43-governance)
-    - [المؤسسة](../../../../definitions/systems_institutions_charters.md#defc-s95-institution)
+    - [الحوكمة](../../../../z_subcore_definitions/governance_architecture.md#defa-s43-governance)
+    - [المؤسسة](../../../../z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution)
 <a id="primary-role-a"></a>
 - **كيفية القياس والتقييم**
-  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../definitions/apex_accountability_leg.md#measuring-accountability) — لاختبار ما إذا كانت خريطة المقاعد المنشورة للمؤسسة تحدد الأدوار الأساسية وفق السلطة الفعلية لكل مقعد.
+  - **المقياس الأساسي:** [عائلة قياس المساءلة](../../../../z_subcore_definitions/apex_accountability_leg.md#measuring-accountability) — لاختبار ما إذا كانت خريطة المقاعد المنشورة للمؤسسة تحدد الأدوار الأساسية وفق السلطة الفعلية لكل مقعد.
 
     **التقييم الأساسي:** قيّم ما إذا كان:
     1. تصنيف كل مقعد استند إلى سلطته الفعلية على الآخرين، لا إلى لقبه أو أجره أو التسمية التي تمنحها المؤسسة له؛
