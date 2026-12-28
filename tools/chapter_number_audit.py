@@ -10,7 +10,8 @@ from corpus_paths import DEFINITIONS_DIR
 
 
 
-from corpus_paths import numbered_subcore_paths, DEFINITIONS_DIR, FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, SYSTEMS_DIR
+from corpus_paths import numbered_subcore_paths, DEFINITIONS_DIR, FORUM_DIR, INSTITUTIONS_DIR, JOINT_STRUCTURE_DIR, SYSTEMS_DIR, OFFICES_DIR
+from office_naming_audit import CATEGORIES
 
 import argparse
 import audit_baseline
@@ -53,6 +54,25 @@ LEGACY_SUBCORE_ID_RE = re.compile(r"^\s*\((\d{1,2}\.\d{3})(?:\s+§[^)]*)?\)")
 
 def display(number: str) -> str:
     return f"{int(number[:2])}.{number[2:]}"
+
+
+def named_office_problems(row: dict) -> list[str]:
+    """Validate a title-based office row without weakening numbered subcores."""
+    title = row.get("office_title", "")
+    category = row.get("office_category", "")
+    destination = row.get("destination_file", "")
+    problems = []
+    if (row.get("core_home") != "07" or not row.get("machine_number", "").startswith("07")
+            or category not in CATEGORIES
+            or not re.fullmatch(r"(?:Public )?[A-Z][A-Za-z -]* Office", title)):
+        return [f"{destination}: invalid named office title, category, or chapter"]
+    key = re.sub(r"[ -]+", "_", re.sub(r"^Public ", "", title).removesuffix(" Office").lower())
+    expected = f"{OFFICES_DIR}/subcore_07.{category}_{key}.md"
+    if destination != expected:
+        problems.append(f"{destination}: office filename must be {expected}")
+    if row.get("display_id") != title:
+        problems.append(f"{destination}: office display id must be its title")
+    return problems
 
 
 def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
@@ -102,7 +122,10 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
             # Subcore files (2026-11-20): numbered inside their chapter's home, displayed as S<chapter>-<letter>.
             if machine_id != f"SUB-{number}":
                 problems.append(f"{number}: subcore machine id should be SUB-{number}")
-            if not re.fullmatch(rf"S{int(number[:2])}-[A-Z]{{1,2}}", row.get("display_id", "")):
+            named_office = "office_title" in row
+            if named_office:
+                problems.extend(named_office_problems(row))
+            elif not re.fullmatch(rf"S{int(number[:2])}-[A-Z]{{1,2}}", row.get("display_id", "")):
                 problems.append(f"{machine_id}: subcore display id must be S<chapter>-<letter>")
             band = row.get("definition_band")
             apex = row.get("apex_id")
@@ -121,7 +144,7 @@ def run(root: Path, fail: bool, *, shrink: bool = False) -> int:
                         or not destination.startswith(f"{DEFINITIONS_DIR}/apex_")):
                     problems.append(f"{machine_id}: invalid apex home for {apex}")
                 registered.add(destination)
-            elif not Path(destination).name.startswith(f"subcore_{number[:2]}.{number[2:]}_"):
+            elif not named_office and not Path(destination).name.startswith(f"subcore_{number[:2]}.{number[2:]}_"):
                 problems.append(f"{destination}: filename must start with subcore_{number[:2]}.{number[2:]}_")
             if destination in seen_files:
                 problems.append(f"{destination}: duplicate destination file")
