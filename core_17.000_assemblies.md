@@ -281,10 +281,10 @@ Every tier that may declare an emergency keeps an **emergency response reserve**
 
 Each tier builds and protects its emergency response reserve as follows:
 
-- **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the safeguards of *Keeping it safe* in [Chapter Seven §5.2 The Reserve](core_07.000_independent_bodies.md#52-the-reserve). Outside an emergency it is not lent, pledged, or spent;
+- **Held apart and never raided:** the [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, under the rules of [Chapter Seven §5.2.6 One Standard for Every Public Reserve](core_07.000_independent_bodies.md#526-one-standard-for-every-public-reserve). Outside an emergency it is not lent, pledged, or spent;
 - **Two-year minimum:** it holds at least the **emergency reserve minimum**, which is two years of the tier's expected response costs. The tier may set a higher target, never a lower one;
 - **Sized by evidence:** expected costs follow a published method based on what past emergencies cost and what likely ones would cost, counting rare and severe ones, and verified by the Public Audit Office; and
-- **Built month by month:** it reaches the minimum by equal monthly contributions, on the schedule *Building up* in [Chapter Seven §5.2 The Reserve](core_07.000_independent_bodies.md#52-the-reserve) sets for a body's reserve.
+- **Built month by month:** it reaches the minimum by the end of the third funding cycle, by monthly contributions made as [Chapter Seven §5.2.2 Building and Restoring the Reserve](core_07.000_independent_bodies.md#522-building-and-restoring-the-reserve) sets out for a body's reserve.
 
 <a id="862-unlocking-it"></a>
 ##### 8.6.2 Unlocking It

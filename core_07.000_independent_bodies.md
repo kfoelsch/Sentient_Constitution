@@ -370,7 +370,7 @@ Drawn members serve fixed, non-renewable terms without external veto:
 <a id="5-protected-funding"></a>
 ### 5. Protected Funding
 
-*In plain terms: whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least one cycle's spending and is built up to three by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.*
+*In plain terms: whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least three cycles' spending and is built up to five by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.*
 
 Every Independent Body named under [§3 What Makes a Body Independent](#3-what-makes-a-body-independent) meets the three subsections below, in addition to the rest of the standard requirements. Its funding is adequate to its duties and is protected so that whoever pays it cannot steer it.
 
@@ -400,8 +400,8 @@ The body holds one reserve, which buffers it against the fiscal failures of whoe
 
 The reserve has a binding minimum and a published multi-cycle target:
 
-- **Minimum:** the reserve holds at least the body's full yearly spending for one funding cycle. Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
-- **Target:** the published target is, by default, the body's full yearly spending for three funding cycles, counting rare and severe years in what its programs are expected to cost. A separate program reserve that a designating text sets up counts toward it. A designating text may set a higher target, never a lower one; and
+- **Minimum:** the reserve holds at least the body's full yearly spending for three funding cycles. Once the reserve has first reached its minimum, a reserve below it is a shortfall in the body's funding;
+- **Target:** the published target is, by default, the body's full yearly spending for five funding cycles, counting rare and severe years in what its programs are expected to cost. A separate program reserve that a designating text sets up counts toward it. A designating text may set a higher target, never a lower one; and
 - **At target:** once the reserve reaches its target, scheduled contributions stop. They resume only to restore the reserve after a draw, or to bring it up to a higher target when the spending rises, and returns earned on the reserve stay in it.
 
 <a id="522-building-and-restoring-the-reserve"></a>
@@ -409,8 +409,10 @@ The reserve has a binding minimum and a published multi-cycle target:
 
 Contributions are made on a regular monthly schedule and treated as protected commitments paid first:
 
-- **Building up:** from the time the body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, in equal monthly amounts on a published schedule that reaches the minimum by the end of the third funding cycle and the target by the end of the eighth;
-- **No lump sums:** the monthly amount may be raised only by a published change that holds for a whole funding cycle, never by a one-off lump sum, and a missed month is not made good by a later lump sum alone;
+- **Building up:**
+  - **Every month:** from the time the body begins its work, whoever pays it makes a contribution to the Public Reserve Office every month, on a published schedule that reaches the minimum by the end of the fifth funding cycle and the target by the end of the eighth;
+  - **Faster in good years:** the monthly amount is the same all through a funding cycle, and is set for each cycle by the gauge under [§5.2.6 One Standard for Every Public Reserve](#526-one-standard-for-every-public-reserve); and
+  - **No lump sums:** the monthly amount may be raised only by a published change that holds for a whole funding cycle, never by a one-off lump sum, and a missed month is not made good by a later lump sum alone;
 - **Paid first:** each contribution is a protected commitment paid first under [Subcore 7-H §6 Protected Commitments Paid First](z_subcore_offices/subcore_07.080_public_tax_office.md#6-protected-commitments-paid-first), and a missed contribution is a missed window under Chapter Two §15.7 (*Missed Windows Escalate*); and
 - **Restored:** after a draw, it is restored by monthly contributions on a published schedule, in the same way, before any increase above the floor.
 
@@ -441,6 +443,21 @@ Taking money from the reserve for a purpose these rules do not allow, or holding
 - **Interference:** is interference under *Pattern evidence* in [§3.3 Independence from Control](#33-independence-from-control);
 - **An integrity trigger:** is an integrity trigger under [Subcore 4-F §3 Integrity Trigger Categories](subcore_04.060_integrity_triggers_enforcement.md#3-integrity-trigger-categories); and
 - **Anti-constitutional misconduct:** where done knowingly, or as part of a pattern that starves Independent Bodies of the means to work, may be anti-constitutional misconduct under [Chapter Fourteen Anti-Constitutional Misconduct Designation](core_14.000_misconduct_designation.md#chapter-fourteen-anti-constitutional-misconduct-designation), judged on its criteria.
+
+<a id="526-one-standard-for-every-public-reserve"></a>
+##### 5.2.6 One Standard for Every Public Reserve
+
+A body's reserve, a tier's emergency response reserve, and a tier's stabilization reserve all work by the same rules. For a tier's reserve, the tier stands in the place of the body:
+
+- **The same for all:**
+  - **Kept safe:** each is held as [§5.2.3 Keeping the Reserve Safe](#523-keeping-the-reserve-safe) sets out, and is never lent, pledged, or spent on anything its own rules do not allow;
+  - **Sized in public:** each has a published target, and a published minimum where its own rules set one;
+  - **Filled with the economy:** each fills faster while the gauge that its tier follows under [Subcore 17-B §5 The Economic Gauges](subcore_17.020_public_spending.md#5-the-economic-gauges) is above the normal mark, and slower while it is below. A reserve with a deadline for reaching its minimum or target still meets it; and
+  - **Refilled after use:** each is refilled on a published schedule or at the flow its own rules set, and every draw is published; and
+- **Different for each:** what a reserve is measured against, and what opens it, follow the risk it covers:
+  - **A body's reserve:** measured against its own yearly spending, and opened under [§5.2.4 What the Reserve May Pay For](#524-what-the-reserve-may-pay-for);
+  - **Emergency response reserve:** measured against expected response costs, and opened by an emergency under [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding); and
+  - **Stabilization reserve:** measured against trend output, and opened by the gauge under [Subcore 17-B §8 The Stabilization Reserve](subcore_17.020_public_spending.md#8-the-stabilization-reserve).
 
 <a id="53-shortfalls"></a>
 #### 5.3 Shortfalls

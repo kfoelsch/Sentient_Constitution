@@ -461,6 +461,7 @@ The reserve is opened by that gauge, not by a vote:
 - **Its place among other money:**
   - **Before borrowing:** borrowing under [Subcore 7-H §8 Pause in an Emergency or Recession](z_subcore_offices/subcore_07.080_public_tax_office.md#8-pause-in-an-emergency-or-recession) covers only what the reserve flow cannot. An office with a countercyclical reserve of its own draws on that one first.
   - **Kept safe:** [Subcore 7-U Public Reserve Office](z_subcore_offices/subcore_07.210_public_reserve_office.md#subcore-7-u-public-reserve-office) holds it in the tier's name, apart from the emergency response reserve of [Chapter Seventeen §8.6 Unlocking Reserve Funding](core_17.000_assemblies.md#86-unlocking-reserve-funding). It is never lent, pledged, or spent on anything else.
+  - **The same standard as other reserves:** it follows [Chapter Seven §5.2.6 One Standard for Every Public Reserve](core_07.000_independent_bodies.md#526-one-standard-for-every-public-reserve).
 
 <a id="9-records-audit-and-challenge"></a>
 ### 9. Records, Audit, and Challenge

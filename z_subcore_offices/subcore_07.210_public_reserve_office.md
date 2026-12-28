@@ -44,7 +44,7 @@ Subcore 7-U is the constitutional owner of the **custody of every Independent Bo
 
 - **Its work:**
   - holds each body's reserves in its own account within one pool (§4 *Holding the Reserves*);
-  - holds these reserves of each tier, on the same terms as a body's reserve, with the tier in the place of the body:
+  - holds these reserves of each tier, on the same terms as a body's reserve, under [Chapter Seven §5.2.6 One Standard for Every Public Reserve](../core_07.000_independent_bodies.md#526-one-standard-for-every-public-reserve):
     - the emergency response reserve under [Chapter Seventeen §8.6 Unlocking Reserve Funding](../core_17.000_assemblies.md#86-unlocking-reserve-funding); and
     - the stabilization reserve under [Subcore 17-B §8 The Stabilization Reserve](../subcore_17.020_public_spending.md#8-the-stabilization-reserve);
   - receives and tracks each scheduled contribution, and watches whether each tier's emergency money is ready (§5 *Receiving Contributions*); and

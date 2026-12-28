@@ -6,7 +6,7 @@ Corpus edition: `SC-Corpus-2026.11.25` · effective **2026-11-25**
 
 > **Reader guidance (non-operative).** This page lists every core heading, the section's *In plain terms* gloss where one exists, and one link to the authentic source span. It copies **nothing else**. Glosses are reading aids already present in the source; they do not add, remove, or narrow obligations. Where a gloss and the source differ, the source binds ([Chapter Twenty-Two](../../core_22.000_expansion_supremacy.md); [README — Binding vs support](../../README.md#binding-vs-support)). A heading without a gloss is listed with its link only.
 
-Coverage: **547** of **1010** headings carry a gloss (54%).
+Coverage: **547** of **1011** headings carry a gloss (54%).
 
 ## Contents
 
@@ -28,7 +28,7 @@ Coverage: **547** of **1010** headings carry a gloss (54%).
 - [CHAPTER FOUR: FOUNDATIONAL RIGHTS](#chapter-four-foundational-rights) — `core_04.060_rights_part_g.md` (18/20 glossed)
 - [CHAPTER FIVE: SYSTEM AND INSTITUTIONAL CHARTERS](#chapter-five-system-and-institutional-charters) — `core_05.000_charters.md` (9/68 glossed)
 - [CHAPTER SIX: FUNCTIONAL INDEPENDENCE AND SEPARATION OF DUTIES](#chapter-six-functional-independence-and-separation-of-duties) — `core_06.000_functional_independence_separation_of_duties.md` (11/25 glossed)
-- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (24/63 glossed)
+- [CHAPTER SEVEN: INDEPENDENT BODIES](#chapter-seven-independent-bodies) — `core_07.000_independent_bodies.md` (24/64 glossed)
 - [CHAPTER EIGHT: SYSTEM ALIGNMENT CERTIFICATION](#chapter-eight-system-alignment-certification) — `core_08.000_system_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER NINE: INSTITUTIONAL ALIGNMENT CERTIFICATION](#chapter-nine-institutional-alignment-certification) — `core_09.000_institutional_alignment_certification_evaluation.md` (0/6 glossed)
 - [CHAPTER TEN: STANDING ASSESSMENT](#chapter-ten-standing-assessment) — `core_10.000_standing_assessment.md` (0/6 glossed)
@@ -3330,7 +3330,7 @@ later chapters tell each process what to evaluate, record, decide, and remedy. T
 
 ## CHAPTER SEVEN: INDEPENDENT BODIES
 
-Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 24/63 headings glossed
+Source file: [`core_07.000_independent_bodies.md`](../../core_07.000_independent_bodies.md) · 24/64 headings glossed
 
 #### 1. Purpose, Role, and Scope
 
@@ -3448,7 +3448,7 @@ when too few qualified sentients come forward, the search widens, first at home 
 
 #### 5. Protected Funding
 
-whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least one cycle's spending and is built up to three by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
+whoever pays a body could steer it, so its funding floor is set by a published formula for each yearly funding cycle (the adopter's fiscal year). A change to the formula takes effect only in the next cycle. One reserve covers everything the body spends, its own costs and its programs alike. It holds at least three cycles' spending and is built up to five by default. It keeps the body and its programs paid in a shortfall while the payer raises the money, by standby taxes if the assembly does not act. It also pays for surges in its work and for years when a program costs more than planned, down to its minimum. The floor is cut during a cycle only as a last resort, under a rule published in advance that applies to every funded body alike. The Public Reserve Office holds every body's reserve, out of reach of whoever pays it.
 
 [Source](../../core_07.000_independent_bodies.md#5-protected-funding)
 
@@ -3493,6 +3493,12 @@ whoever pays a body could steer it, so its funding floor is set by a published f
 *(no plain-terms gloss in source)*
 
 [Source](../../core_07.000_independent_bodies.md#525-misuse-and-withheld-contributions)
+
+###### 5.2.6 One Standard for Every Public Reserve
+
+*(no plain-terms gloss in source)*
+
+[Source](../../core_07.000_independent_bodies.md#526-one-standard-for-every-public-reserve)
 
 ##### 5.3 Shortfalls
 
