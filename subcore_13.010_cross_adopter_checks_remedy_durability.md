@@ -188,7 +188,7 @@ Child protection, environmental enforcement, benefits administration, detention 
 
 #### 4.2 Standards, Accountability, and Durability Failures
 
-Remedy systems must meet the standards below, and each body has its own role:
+Remedy systems must meet the standards below, and each institution has its own role:
 
 - **Timing:** the [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline](core_16.000_forum_families_escalation_timeliness_support.md#5-timely-resolution-materiality-tiers-and-anti-delay-discipline) tier milestones and pipeline-stage windows.
 - **Capacity and measurement:** the published capacity, measurement, and milestone standards under [Technical Forum Domains](core_16.000_forum_families_escalation_timeliness_support.md#32-technical-forum-domains). Technical Forums set and maintain those standards; they are not the command hierarchy for remedy systems or institutions.

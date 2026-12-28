@@ -989,12 +989,12 @@ Evaluators assess this pattern as follows:
 - **Intent, falsification, and cause:**
   - **Criterion 1** (*Willful deceptive intent*) — where the actor means to deceive others about how a seat was filled, or to get around the safeguards of the draw.
   - **Criterion 2** (*Knowing falsification or suppression*) — where a pool list, code, certificate, seal, or recording is falsified, hidden, or destroyed.
-  - **Criteria 3 and 4** (*Material rollback effect* and *Causally significant conduct*) — where the tampering weakens the independence of the body whose seat is filled, or contributes to an unlawful seating.
+  - **Criteria 3 and 4** (*Material rollback effect* and *Causally significant conduct*) — where the tampering weakens the independence of the institution whose seat is filled, or contributes to an unlawful seating.
 - **Force and nullification:**
   - **Criterion 5** (*Insurrection or material forcible subversion*) — where unlawful force or coercion is used on the draw to take over constitutional authority.
   - **Criterion 6** (*Operative nullification*) — only where **Chapter Fourteen section 5** and **Chapter Fourteen section 7** substantiation shows that selection by lot became unusable in practice.
 - **Slot, lock, and limits:**
-  - **Measured on what was at stake:** only Subcore 10-D sets the Violation Axis slot, under [Subcore 10-D §6.2.5 Gaming a Constitutional Process](subcore_10.040_standing_measurement.md#625-gaming-a-constitutional-process). The Standing Record it works from states which seat, and which body's power over sentients, the tampering put at risk.
+  - **Measured on what was at stake:** only Subcore 10-D sets the Violation Axis slot, under [Subcore 10-D §6.2.5 Gaming a Constitutional Process](subcore_10.040_standing_measurement.md#625-gaming-a-constitutional-process). The Standing Record it works from states which seat, and which institution's power over sentients, the tampering put at risk.
   - **Trust Lock at any slot:** a verified violation finding of this conduct brings the [Subcore 12-A §3.5 Anti-Constitutional Trust Lock](subcore_12.010_special_locks.md#35-anti-constitutional-trust-lock) whether or not a final ACMD follows. The ACMD itself still needs slot 7, 8, or 9.
   - **Not enough alone:** a broken rule of the draw, without knowledge or intent, is not sufficient for final ACMD.
 
@@ -1453,8 +1453,8 @@ Sometimes the sentients who refused to act cannot fairly investigate themselves,
   - closely aligned actors.
 
 In that case, the matter must still be able to go to someone else, by any of these routes:
-- transfer to another body;
-- co-assignment with another body;
+- transfer to another forum or institution;
+- co-assignment with another forum or institution;
 - participation by outside parties; or
 - an anti-self-judging backup.
 

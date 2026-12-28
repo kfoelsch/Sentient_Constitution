@@ -32,7 +32,7 @@ Subcore 16-D is the constitutional owner of **access to, retention of, and custo
 
 *In plain terms: a Forum Case Record the deciding body can lose, hide, or rewrite cannot protect anyone. Fixed rules on access, backup, and custody keep every decision open to later review.*
 
-Review, appeal, and later reconstruction all depend on records that survive. If the body that made a Forum Case Record entry could choose who sees it, skip its backup, or keep it under its own control, a capture or an outage could erase the evidence of its own conduct.
+Review, appeal, and later reconstruction all depend on records that survive. If the institution that made a Forum Case Record entry could choose who sees it, skip its backup, or keep it under its own control, a capture or an outage could erase the evidence of its own conduct.
 
 **Grounded in:**
 

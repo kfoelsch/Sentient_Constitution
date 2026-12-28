@@ -319,7 +319,7 @@ A contest of an entry in an adopter's [Adoption Charter](z_subcore_definitions/a
 
 This section sets who reviews a forum decision. The [binding orders](z_subcore_definitions/accountability_and_redress.md#defa-s14-binding-order) a review body may issue, and the records of appeal and secondary review, are in **CF-15.420 §4.5** (*Appeal Outcomes, Remedies, and Reviewable Forum Case Records*).
 
-**Review-body assignment.** Adopting documents must publish which body hears each appeal, secondary review, emergency review, and manifest-constitutional-error review. The assignment must identify the reviewer by forum family, panel type, appointing or selection method, and independence safeguards. Unless a more specific constitutional rule controls:
+**Review-body assignment.** Adopting documents must publish which review body hears each appeal, secondary review, emergency review, and manifest-constitutional-error review. The assignment must identify the reviewer by forum family, panel type, appointing or selection method, and independence safeguards. Unless a more specific constitutional rule controls:
 
 - ordinary party-bound appeals may be heard by a conflict-screened appellate or secondary-review panel within the same forum family, if that panel did not participate in the challenged decision and has authority to correct material error;
 - high-impact, Rights-Floor, constitutional, structurally precedential, or hard-to-reverse determinations must be reviewed by a meaningfully independent secondary-review body, ordinarily in the same forum family when an independent panel can be constituted;

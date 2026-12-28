@@ -46,7 +46,7 @@ Subcore 4-F is the constitutional owner of:
 
 **Role:** **Subcore 4-F** carries out the integrity floors of [Chapter Four Foundational Rights](core_04.000_rights_part_a.md#chapter-four-foundational-rights). Each institution's named role holders, local records, and escalation routes stay in the institutions corpus. Standing Records, measurement, Question 3 consequences, and the separate misconduct designation keep their own owners; this file only routes to them.
 
-**Subcore scope:** Every [covered body](z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), its members, panelists, officers, and staff; those who fund it or seek to influence it; and any other body or matter where this Constitution names an act as an integrity trigger.
+**Subcore scope:** Every [covered body](z_subcore_definitions/governance_architecture.md#defa-s41-covered-body), its members, panelists, officers, and staff; those who fund it or seek to influence it; and any other institution or matter where this Constitution names an act as an integrity trigger.
 
 ### 2. Why Integrity Rules Are the Same Everywhere
 
@@ -62,13 +62,13 @@ Subcore 4-F is the constitutional owner of:
 
 *In plain terms: if each adopter could define corruption its own way, or keep gift records its own way, the rules against buying influence would be only as strong as the weakest adopter.*
 
-Capture rarely announces itself. It arrives as a gift, a funding cut after an unwelcome ruling, a conflict nobody recorded, or a crowd of supporters who do not exist. Shared trigger categories mean the same failure is recognized and routed the same way everywhere. One shared enforcement path means the sentient or body accused gets the same fair process everywhere, and no body judges its own. Shared registers and logs mean anyone can see whether a decision-maker was offered something or a body was punished through its budget.
+Capture rarely announces itself. It arrives as a gift, a funding cut after an unwelcome ruling, a conflict nobody recorded, or a crowd of supporters who do not exist. Shared trigger categories mean the same failure is recognized and routed the same way everywhere. One shared enforcement path means the sentient or institution accused gets the same fair process everywhere, and no institution judges its own. Shared registers and logs mean anyone can see whether a decision-maker was offered something or a covered body was punished through its budget.
 
 **Grounded in:**
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad): the legs this file carries:
-    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): offers, conflicts, and funding changes are recorded against named sentients and bodies, and a verified trigger has consequences;
+    - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): offers, conflicts, and funding changes are recorded against named sentients and institutions, and a verified trigger has consequences;
     - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): public registers and logs let anyone see whether influence was bought;
   - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): both aims, which this file serves:
     - [Flourishing](core_00.000_preamble.md#flourishing): decisions about sentients are made on the merits, not for the giver;
@@ -146,13 +146,13 @@ These categories cover a sentient who holds a seat or office:
 
 ##### 3.1.2 Capture of Process
 
-*In plain terms: the steps that should keep a body honest are bent toward one side.*
+*In plain terms: the steps that should keep an institution honest are bent toward one side.*
 
-These categories cover how a body buys, checks, runs, and staffs its work:
+These categories cover how an institution buys, checks, runs, and staffs its work:
 
 - **Procurement capture** ([Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*)): steering a procurement toward a party;
 - **Assurance capture** ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*)): capture of an audit, review, or certification;
-- **Procedural gaming** ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*)): using vacancies, rotation, or recusal to stall a body or control it covertly; and
+- **Procedural gaming** ([Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*)): using vacancies, rotation, or recusal to stall a covered body or control it covertly; and
 - **Pretextual removal** ([Article XV-C](core_04.020_rights_part_c.md#article-xv-c-removal-for-cause-and-revalidation) (*Removal for Cause and Revalidation*), its anti-pretext floor): using removal, an interim hold, restructuring, or redesign to defeat independence, end a pending review, retaliate for dissent, or narrow challenge rights.
 
 <a id="313-records-and-reporting"></a>
@@ -314,7 +314,7 @@ Leaving a trigger out of the log, or altering an entry, to hide it is itself an 
 </details>
 <br>
 
-*In plain terms: when a trigger is reported, someone independent looks into it. The sentient or body accused is told what is alleged, can answer, and can contest the result. Until something is proven, the only step allowed is stepping aside from that one matter. A proven trigger leads to correction, ordinary consequences, a violation Standing Record, or a referral.*
+*In plain terms: when a trigger is reported, someone independent looks into it. The sentient or institution accused is told what is alleged, can answer, and can contest the result. Until something is proven, the only step allowed is stepping aside from that one matter. A proven trigger leads to correction, ordinary consequences, a violation Standing Record, or a referral.*
 
 These floors apply to every integrity trigger, whoever reports it and whichever body it concerns.
 
@@ -326,8 +326,8 @@ These floors apply to every integrity trigger, whoever reports it and whichever 
 
 A trigger is investigated by one of these:
 
-- **Independent seat by default:** The integrity seat of the body concerned investigates. That seat is outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of every sentient and body the trigger concerns and kept apart under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
-- **Integrity Forum:** The matter goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the body has no seat independent of those the trigger concerns. Where the trigger concerns an Integrity Forum or its panelist, the backup routing of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) applies instead.
+- **Independent seat by default:** The integrity seat of the covered body concerned investigates. That seat is outside the [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line) of every sentient and institution the trigger concerns and kept apart under [Chapter Six Functional Independence and Separation of Duties](core_06.000_functional_independence_separation_of_duties.md#chapter-six-functional-independence-and-separation-of-duties).
+- **Integrity Forum:** The matter goes to an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums) instead where anyone involved contests the seat's handling or result, or where the covered body has no seat independent of those the trigger concerns. Where the trigger concerns an Integrity Forum or its panelist, the backup routing of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) applies instead.
 
 <a id="42-urgent-notice"></a>
 
@@ -339,7 +339,7 @@ Where a trigger meets a [Notification Urgency](z_subcore_definitions/timing_and_
 
 - **Who is told:** those the band names. A public declaration is required only for **NU-1**.
 - **Not a finding:** a notice given before a verified finding says that nothing has been proven.
-- **During a lawful delay:** while notice to the sentient or body concerned is delayed to protect evidence, the notice leaves out what would defeat the delay. It is still given on time.
+- **During a lawful delay:** while notice to the sentient or institution concerned is delayed to protect evidence, the notice leaves out what would defeat the delay. It is still given on time.
 
 <a id="43-a-fair-hearing"></a>
 
@@ -349,7 +349,7 @@ Where a trigger meets a [Notification Urgency](z_subcore_definitions/timing_and_
 
 Every investigation follows these process floors:
 
-- **Notice and answer:** The sentient or body concerned is told the facts alleged and the evidence relied on, and may answer, before any finding.
+- **Notice and answer:** The sentient or institution concerned is told the facts alleged and the evidence relied on, and may answer, before any finding.
 - **Delayed notice to protect evidence:** The investigating seat may delay notice and the chance to answer only where giving notice would risk the destruction of, or tampering with, evidence.
   - **how long:** no longer than the evidence needs, and never past the 14-day **notice-delay limit**, counted from the day the seat decides to delay;
   - **renewal:** only an Integrity Forum, or the backup forum of [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing) where that applies, may renew the delay, with stated reasons and for no more than one further notice-delay limit at a time;
@@ -365,11 +365,11 @@ Every investigation follows these process floors:
 
 #### 4.4 No Self-Judging, and Review
 
-*In plain terms: no body has the last word on its own members, and every finding can be contested.*
+*In plain terms: no covered body has the last word on its own members, and every finding can be contested.*
 
 These process floors apply to every decision on a trigger:
 
-- **No self-judging:** No body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
+- **No self-judging:** No covered body may be the only final forum deciding an integrity trigger about its own members or staff, including whether its own member should have stepped aside and whether its own members or staff were improperly approached.
 - **Contest and review:** A finding can be contested under [Chapter Fifteen §4 Default Venue and Primary Stakes](core_15.000_forum.md#4-default-venue-and-primary-stakes), and review follows [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing).
 
 <a id="45-before-a-verified-finding"></a>
@@ -494,7 +494,7 @@ Entries are made within the 30-day **gift-register entry window**, counted from 
 
 #### 6.2 Gift Threshold
 
-*In plain terms: the adopter sets one value for all its decision-making bodies, and a gift above it may not be accepted, even from someone with no matter before the body. No body sets its own limit. Small gifts from one source are added together.*
+*In plain terms: the adopter sets one value for all its decision-making bodies, and a gift above it may not be accepted, even from someone with no matter before the covered body. No covered body sets its own limit. Small gifts from one source are added together.*
 
 The adopter publishes one gift threshold for all its covered bodies, in its own currency, and reviews it at least once in each three-year **gift-threshold review period**. No covered body or other institution sets its own.
 
@@ -510,10 +510,10 @@ The adopter publishes one gift threshold for all its covered bodies, in its own 
 
 The following could not reasonably be seen as given to influence, so they are not barred benefits under **Article XVI-B** (*Conflicts of Interest, Gifts, and Benefits*). That holds only while they could not reasonably be seen that way in the case at hand, and each is still recorded where this section or another rule requires it:
 
-- ordinary pay, expenses, and benefits from the body itself;
+- ordinary pay, expenses, and benefits from the covered body itself;
 - gifts from family or close personal friends, given for personal reasons and not connected to any matter. Such gifts are still barred where the giver is an interested party with a pending or foreseeable matter;
 - refreshments and materials offered on equal terms to every participant in a meeting or event; and
-- public awards made openly by a body with no matter before the recipient.
+- public awards made openly by a covered body with no matter before the recipient.
 
 <a id="64-apparent-conflict-clearance"></a>
 
@@ -532,7 +532,7 @@ A member or panelist who discloses an apparent conflict under **Article XVI-B** 
 
 *In plain terms: those who fund a decision-making body publish every change to its money and why, so no one can punish a decision by cutting funds unseen.*
 
-Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that body's funding, with the date, the amount, and the published reason. Entries are made within the gift-register entry window, counted from the change. The log must let a reader see whether a change followed a decision adverse to the funder.
+Each funder, budget authority, or paying body of a covered body keeps a public funding-change log of every change to that covered body's funding, with the date, the amount, and the published reason. Entries are made within the gift-register entry window, counted from the change. The log must let a reader see whether a change followed a decision adverse to the funder.
 
 <a id="66-filing-with-the-public-disclosure-office"></a>
 
@@ -573,7 +573,7 @@ A violation of these rules:
 
 <br>
 
-*In plain terms: when a member should have stepped aside and did not, the case goes first to an Integrity Forum, never only to the member's own body. When the case is about an Integrity Forum or one of its own panelists, it goes to a different forum family.*
+*In plain terms: when a member should have stepped aside and did not, the case goes first to an Integrity Forum, never only to the member's own covered body. When the case is about an Integrity Forum or one of its own panelists, it goes to a different forum family.*
 
 These rules carry:
 
@@ -609,7 +609,7 @@ The rules are as follows:
 
 <br>
 
-*In plain terms: members and panelists say what ties and stakes they have, and bodies and interested parties file what influence was sought. The Public Audit Office checks some of these at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
+*In plain terms: members and panelists say what ties and stakes they have, and covered bodies and interested parties file what influence was sought. The Public Audit Office checks some of these at random, and checks others when there is a stated reason to. An Integrity Forum decides what happens if something was hidden.*
 
 The Public Audit Office audits the disclosures that members and panelists of covered bodies make under [Article XV-A](core_04.020_rights_part_c.md#article-xv-a-non-capture-structure) (*Non-Capture Structure*), as [Subcore 7-G §4 What It Verifies](z_subcore_offices/subcore_07.070_public_audit_office.md#4-what-it-verifies). For an appointing authority or adopting institution, the audits reach only the members and officers who take part in seating, rotating, or removing members.
 
@@ -621,7 +621,7 @@ The Public Audit Office audits the disclosures that members and panelists of cov
 
 Audits are chosen in two ways:
 
-- **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
+- **Random audits:** each year the office draws disclosures by lot, at a published rate that rises with the covered body's material stake. Every covered body has disclosures audited at least once between its external reviews under [Article XV-B](core_04.020_rights_part_c.md#article-xv-b-procedural-integrity-and-external-review) (*Procedural Integrity and External Review*).
 - **Pinpointed audits:** only on a stated trigger of a published kind, such as:
   - one of the integrity trigger categories of [§3 Integrity Trigger Categories](#3-integrity-trigger-categories);
   - a pattern in the gift register or the funding-change log;
@@ -658,7 +658,7 @@ The office also audits whether the influence filings of covered bodies and the d
 
 Audits are carried out and acted on as follows:
 
-- **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the body audited.
+- **Fieldwork:** the office may give the fieldwork to qualified auditors drawn by lot from every sentient who holds a competency clearance for auditing, leaving out anyone with a conflict in the covered body audited.
 - **Outcome:** the office publishes each result and refers an undisclosed conflict to an **Integrity** forum under [§7 Recusal Failures and Review Routing](#7-recusal-failures-and-review-routing). The forum decides recusal and its consequences. The office decides nothing and sanctions no one.
 
 ---

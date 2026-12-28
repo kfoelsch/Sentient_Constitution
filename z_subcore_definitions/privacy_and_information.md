@@ -412,7 +412,7 @@ See **Anti-Segmentation Principle**.
   - **In scope:**
     - **Covers:** a written decision of an independent forum, made before the act, that allows one named search or seizure under [Article VII-F](../core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*).
     - **Rule:** a decision is a warrant only when all of these hold:
-      - **independent:** the forum is separate from the body that asks and gains nothing from the result;
+      - **independent:** the forum is separate from the institution that asks and gains nothing from the result;
       - **reasoned:** it states the verified facts it rests on, and why less intrusive means would not work; and
       - **limited:** it names the place, who or what may be looked for or taken, who may act, and when it expires.
     - **Judged by what it does:** a decision that meets this test is a warrant whatever it is called, and one that fails it is not a warrant even if it is called one.
@@ -432,7 +432,7 @@ See **Anti-Segmentation Principle**.
 <a id="warrant-c"></a>
 - **What must hold**
   - **Primary failure:** Non-compliant when:
-    - a warrant is given after the act, or by the body that asked for it;
+    - a warrant is given after the act, or by the institution that asked for it;
     - it rests on a rumor, a risk score, a group the sentient belongs to, or protected activity;
     - it is open-ended, or covers a whole group or area; or
     - those who act under it go beyond what it names, or act after it expires.

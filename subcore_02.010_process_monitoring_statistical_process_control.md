@@ -163,13 +163,13 @@ Each assessment is stated, published, and used on these terms:
 
 <br>
 
-*In plain terms: each process is watched at the class its own risk would earn, but never above the class of the body that runs it. A hospital's surgery is watched closely; its parking lot is not.*
+*In plain terms: each process is watched at the class its own risk would earn, but never above the class of the institution that runs it. A hospital's surgery is watched closely; its parking lot is not.*
 
 Each process has a **monitoring class**, set as follows:
 
 - **Process class:** apply the class tests of [Subcore 8-A §§4–5](subcore_08.010_system_classification.md#4-finding-the-system-class), including the risk line, to the process alone, as if it were a System of its own.
 - **Ceiling:** the monitoring class is never higher than the class of the System or Institution that runs the process.
-- **Burden:** a process placed below the class of the body that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
+- **Burden:** a process placed below the class of the institution that runs it needs a published showing of why, under §3 (*Measuring a Process's Risk*).
 
 **Keeping the classification accurate:**
 

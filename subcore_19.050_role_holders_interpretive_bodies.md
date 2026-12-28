@@ -12,7 +12,7 @@
 
 <br>
 
-Subcore 19-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for bodies that interpret the Constitution**, and of the **registers, default thresholds, and vacating rule for private Primary Roles** ([§5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](#5-private-primary-roles-registers-thresholds-and-vacating-a-seat)).
+Subcore 19-E is the constitutional owner of the **published rules for role holders** (who qualifies for a role, who is disqualified, who succeeds, when holders rotate, how they are removed, and what they may do after leaving) and of the **composition controls for interpretive bodies**, and of the **registers, default thresholds, and vacating rule for private Primary Roles** ([§5 Private Primary Roles: Registers, Thresholds, and Vacating a Seat](#5-private-primary-roles-registers-thresholds-and-vacating-a-seat)).
 
 ---
 
@@ -27,7 +27,7 @@ Subcore 19-E is the constitutional owner of the **published rules for role holde
 
 <br>
 
-*In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the bodies that interpret the Constitution must not be stacked by one group.*
+*In plain terms: every institution, everywhere, has to say in public who can hold its important jobs and how they can be removed, and the interpretive bodies must not be stacked by one group.*
 
 **Purpose:** Subcore 19-E establishes public role criteria, appointment and removal standards, interpretive-body safeguards, and private primary-role registers.
 
@@ -51,9 +51,9 @@ Staffing depth, periodic review, and each institution's role map stay in [CI-19.
 
 <br>
 
-*In plain terms: if an adopter could keep its qualifications secret or let one bloc fill an interpretive body, it could quietly take over the bodies meant to check it.*
+*In plain terms: if an adopter could keep its qualifications secret or let one bloc fill an interpretive body, it could quietly take over the institutions meant to check it.*
 
-Who holds a role decides how power is used. If role criteria, removal pathways, and post-service limits were optional, an institution could appoint loyalists, remove critics without due process, and reward decision-makers afterward with jobs from the parties they favored. A body that interprets the Constitution is the most valuable to capture of all. Rules that every adopter shares keep these routes closed everywhere.
+Who holds a role decides how power is used. If role criteria, removal pathways, and post-service limits were optional, an institution could appoint loyalists, remove critics without due process, and reward decision-makers afterward with jobs from the parties they favored. An interpretive body is the most valuable to capture of all. Rules that every adopter shares keep these routes closed everywhere.
 
 **Grounded in:**
 
@@ -118,9 +118,9 @@ These rules implement the post-service conflicts in [**Article XVI-B**](core_04.
 
 <br>
 
-*In plain terms: bodies that interpret the constitution face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
+*In plain terms: interpretive bodies face extra rules. Terms must be fixed and public, members must rotate, no single appointing bloc may control back-to-back cycles, conflicts must be disclosed, and members who hide bias, abuse recusal, or carry capture risk can be challenged and removed.*
 
-The composition controls in the subsections below apply to bodies that interpret the Constitution under **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+The composition controls in the subsections below apply to interpretive bodies under **Article XXXI** (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
 
 <a id="41-terms-and-appointment"></a>
 

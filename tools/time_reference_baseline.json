@@ -111,6 +111,102 @@
       "snippet": "*In plain terms: if power runs on a term or stretch between real votes, the written rules should say whether the community can end it early—"
     },
     {
+      "key": "subcore_04.050_data_types_creative_works_and_grants.md::duration::b383ad888e5e",
+      "snippet": "Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of three year"
+    },
+    {
+      "key": "subcore_04.070_adoption_transition_architecture.md::duration::2e27c304e582",
+      "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::duration::32ddc9d2956a",
+      "snippet": "Forum chambers: for a forum chamber, one calendar year is treated as the ordinary maximum for a single rotating attachment spell unless the "
+    },
+    {
+      "key": "subcore_06.010_constitutional_lanes.md::duration::8192ae3aa51c",
+      "snippet": "*In plain terms: rotation limits apply to voting and deciding members rather than support staff; every forum chamber and public institution "
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::0611efa5d411",
+      "snippet": "No shelving: The registrar enters a received result in the register within seven days of receipt."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::5f1e95668667",
+      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the filing counts as received on the day it was lodged."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::718d600cc6a4",
+      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the result counts as received on the day it was lodged."
+    },
+    {
+      "key": "subcore_10.020_standing_assessment.md::duration::de8f6ef99d28",
+      "snippet": "Incomplete lodging: The date of first lodging stands if the missing items are supplied within the time the registrar states, which is never "
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::12a7796938cd",
+      "snippet": "| 6 | About 16–80 years | Major Stewardship-Positive Contribution — major verified benefit approaching one LEQU. | Major Constitutional Impa"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::2d0110b5ac47",
+      "snippet": "| 5 | About 3.2–16 years | Serious Stewardship-Positive Contribution — durable stewardship, coordination, maintenance, repair, or comparable"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::39152d693011",
+      "snippet": "| 3 | About 47 days–8 months | Substantial Positive Contribution — demonstrable benefit beyond baseline at this impact level. | Substantial "
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::6daa38086d4c",
+      "snippet": "| 7 | About 1–5 lifetimes (80–400 years) | Recognized Champion — at least one LEQU of verified, constitutionally aligned benefit. | Severe C"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::924dae311eb3",
+      "snippet": "| 8 | About 5–25 lifetimes (400–2,000 years) | Distinguished Champion — verified benefit materially exceeding s = 7. | Grave Constitutional "
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::bebb6fa984fc",
+      "snippet": "| 4 | About 8 months–3.2 years | Significant Positive Contribution — deeper, lasting, repeated, vulnerability-responsive, or broader verifie"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::c0db1e3c21d2",
+      "snippet": "| 1 | Less than about 9 days | Minor Baseline Contribution — verified satisfaction of the constitutional floor for the assessed scope; any m"
+    },
+    {
+      "key": "subcore_10.040_standing_measurement.md::duration::de807a3ddaed",
+      "snippet": "| 2 | About 9–47 days | Small Baseline Contribution — reliable, bounded performance above the minimum floor within this impact level. | Smal"
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::duration::7be096add4d0",
+      "snippet": "*In plain terms: older contribution counts for less, halving every ten years, and stops counting toward clearance after fifty."
+    },
+    {
+      "key": "subcore_11.010_recency_competency_clearance.md::duration::cf2c20419d9b",
+      "snippet": "After 50 years, a contribution remains in the historical record but supplies no current clearance weight."
+    },
+    {
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::1166b5787e60",
+      "snippet": "Those outer bounds implement [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline] (7 / 14 / 30 / 60 / 90 day"
+    },
+    {
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::1f24f5b20505",
+      "snippet": "In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of th"
+    },
+    {
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::40c90d93d8dc",
+      "snippet": "They must finish within 3 calendar days of the start of the measure or of the deferral, whichever is earlier."
+    },
+    {
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::895a8e06d4f8",
+      "snippet": "At the Emergency setting the default restore-challenge window is 3 calendar days."
+    },
+    {
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::ad88a551471f",
+      "snippet": "Independent review of the measure must begin sooner, inside the prompt-review window of 24 hours (see Prompt review below)."
+    },
+    {
+      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::b590baa8728b",
+      "snippet": "At the Emergency setting it stays at the Tier A figure of 24 hours."
+    },
+    {
       "key": "z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md::duration::eb4fab594c8f",
       "snippet": "the attachment-publication requirements in CJS-23.110 §1.2 (*Attachment publication*), within the one-year ordinary maximum for a rotating s"
     },
@@ -221,102 +317,6 @@
     {
       "key": "z_corpus_joint_structure/cjs_14.105_application_vignettes.md::duration::fa682cd5c881",
       "snippet": "| Intake acknowledgment | ≤ 24 hours |"
-    },
-    {
-      "key": "subcore_04.050_data_types_creative_works_and_grants.md::duration::b383ad888e5e",
-      "snippet": "Where the rights-holder has neither made the work available nor offered it for use on reasonable terms for a continuous period of three year"
-    },
-    {
-      "key": "subcore_04.070_adoption_transition_architecture.md::duration::2e27c304e582",
-      "snippet": "Major progress report: at least every three months, and at every phase gate, the institution publishes a report that explains the ledger."
-    },
-    {
-      "key": "subcore_06.010_constitutional_lanes.md::duration::32ddc9d2956a",
-      "snippet": "Forum chambers: for a forum chamber, one calendar year is treated as the ordinary maximum for a single rotating attachment spell unless the "
-    },
-    {
-      "key": "subcore_06.010_constitutional_lanes.md::duration::6c6ed6303f7c",
-      "snippet": "*In plain terms: rotation limits apply to voting and deciding members rather than support staff; every forum chamber and public institution "
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::duration::0611efa5d411",
-      "snippet": "No shelving: The registrar enters a received result in the register within seven days of receipt."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::duration::5f1e95668667",
-      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the filing counts as received on the day it was lodged."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::duration::718d600cc6a4",
-      "snippet": "Silence is receipt: If the registrar gives no receipt within seven days, the result counts as received on the day it was lodged."
-    },
-    {
-      "key": "subcore_10.020_standing_assessment.md::duration::de8f6ef99d28",
-      "snippet": "Incomplete lodging: The date of first lodging stands if the missing items are supplied within the time the registrar states, which is never "
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::12a7796938cd",
-      "snippet": "| 6 | About 16–80 years | Major Stewardship-Positive Contribution — major verified benefit approaching one LEQU. | Major Constitutional Impa"
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::2d0110b5ac47",
-      "snippet": "| 5 | About 3.2–16 years | Serious Stewardship-Positive Contribution — durable stewardship, coordination, maintenance, repair, or comparable"
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::39152d693011",
-      "snippet": "| 3 | About 47 days–8 months | Substantial Positive Contribution — demonstrable benefit beyond baseline at this impact level. | Substantial "
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::6daa38086d4c",
-      "snippet": "| 7 | About 1–5 lifetimes (80–400 years) | Recognized Champion — at least one LEQU of verified, constitutionally aligned benefit. | Severe C"
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::924dae311eb3",
-      "snippet": "| 8 | About 5–25 lifetimes (400–2,000 years) | Distinguished Champion — verified benefit materially exceeding s = 7. | Grave Constitutional "
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::bebb6fa984fc",
-      "snippet": "| 4 | About 8 months–3.2 years | Significant Positive Contribution — deeper, lasting, repeated, vulnerability-responsive, or broader verifie"
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::c0db1e3c21d2",
-      "snippet": "| 1 | Less than about 9 days | Minor Baseline Contribution — verified satisfaction of the constitutional floor for the assessed scope; any m"
-    },
-    {
-      "key": "subcore_10.040_standing_measurement.md::duration::de807a3ddaed",
-      "snippet": "| 2 | About 9–47 days | Small Baseline Contribution — reliable, bounded performance above the minimum floor within this impact level. | Smal"
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::duration::7be096add4d0",
-      "snippet": "*In plain terms: older contribution counts for less, halving every ten years, and stops counting toward clearance after fifty."
-    },
-    {
-      "key": "subcore_11.010_recency_competency_clearance.md::duration::cf2c20419d9b",
-      "snippet": "After 50 years, a contribution remains in the historical record but supplies no current clearance weight."
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::1166b5787e60",
-      "snippet": "Those outer bounds implement [Chapter Sixteen §5 Timely Resolution, Materiality Tiers, and Anti-Delay Discipline] (7 / 14 / 30 / 60 / 90 day"
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::1f24f5b20505",
-      "snippet": "In Tiers C, L, and P, intake, Question 2, and remedy commencement take 4, 8, and 12 days, and Question 1 and Question 3 each take half of th"
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::40c90d93d8dc",
-      "snippet": "They must finish within 3 calendar days of the start of the measure or of the deferral, whichever is earlier."
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::895a8e06d4f8",
-      "snippet": "At the Emergency setting the default restore-challenge window is 3 calendar days."
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::ad88a551471f",
-      "snippet": "Independent review of the measure must begin sooner, inside the prompt-review window of 24 hours (see Prompt review below)."
-    },
-    {
-      "key": "subcore_16.020_stage_targets_outer_bounds.md::duration::b590baa8728b",
-      "snippet": "At the Emergency setting it stays at the Tier A figure of 24 hours."
     }
   ]
 }

@@ -961,7 +961,7 @@ Cross-institution coordination and escalation chain
     **Primary assessment:** Evaluation must verify conflict-order handling, deadlock-breaker path, evidence-sharing boundaries, accountability assignment, external-review triggers for persistent internal deadlock, independent-investigative-service backup routing under [**CF-15.435**](../z_corpus_forum/cf_15.435_independent_investigative_service_prosecution_interface.md#cf-15435-independent-investigative-service-and-prosecution-interface) (*Independent investigative service and prosecution interface*), cross-forum anti-self-judging routing under `core_15.000_forum.md` **Chapter Fifteen** (*Standards, Routing, and Forum Cases*), and records sufficient to review transfer, recusal, unavailability, backup designation, and lawful-panel formation.
 <a id="cross-institution-coordination-and-escalation-chain-c"></a>
 - **What must hold**
-  - **Primary failure:** Leave shared jurisdiction without a usable escalation path, to resolve deadlock through the body whose independence is materially contested, to transfer matters without a reasoned record, or to let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing.
+  - **Primary failure:** Leave shared jurisdiction without a usable escalation path, to resolve deadlock through the institution whose independence is materially contested, to transfer matters without a reasoned record, or to let emergency incapacity, concentration, capture indicators, local enforcement involvement, security-service involvement, private-contractor involvement, or parallel-body involvement defeat independent backup routing.
 
 <a id="external-assurance-trigger-minimum"></a>
 External assurance trigger minimum
@@ -1022,19 +1022,19 @@ Influence-contact and lobbying boundaries
 - **What it is**
   - **In scope:** Where an [interested party](../z_subcore_definitions/governance_architecture.md#defa-s46-interested-party) could materially shape a governing, adjudicative, interpretive, oversight, procurement, audit, agenda-setting, or appointment decision through contact with a member, panelist, staff member, facilitator, briefing source, or appointing authority, the owner text must maintain:
     - published contact rules, an independent contact record, disclosure of material contacts in the matter record, and routing of offers and pressure as integrity triggers;
-    - post-service and prospective-role conflict rules, rules for contact made by, through, or at the scale of a system (including approach aimed at systems the body uses), and a lawful-advocacy carve-out.
+    - post-service and prospective-role conflict rules, rules for contact made by, through, or at the scale of a system (including approach aimed at systems the covered body uses), and a lawful-advocacy carve-out.
   - **Out of scope:** open advocacy, petition, and public comment made on the matter record; ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in influence-contact and lobbying boundaries.
 <a id="influence-contact-and-lobbying-boundaries-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** published contact rules by body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available
+  - **Primary measure:** published contact rules by covered body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available
 
-    **Primary assessment:** Evaluation must verify the published contact rules by body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available, and that a sample of decisions can be reconstructed against the contact record.
+    **Primary assessment:** Evaluation must verify the published contact rules by covered body and matter type, the independent influence-contact record, time from contact to disclosure in the matter record, routed offers and pressure incidents, post-service and prospective-role disclosures and clearances, system-attributed contacts, the verified-distinct count for each bulk campaign, automated contact blocked on private channels, disclosures of inbound material that reached decision-support systems, and the open advocacy channels kept available, and that a sample of decisions can be reconstructed against the contact record.
 <a id="influence-contact-and-lobbying-boundaries-c"></a>
 - **What must hold**
   - **Primary failure:** Treat influence-contact boundaries as satisfied when:
     - the contact record is kept by the member or staff member contacted without an independence safeguard, material contacts surface only after the decision, or an offer of benefit or a threat is handled as ordinary correspondence;
     - a decision relies on evidence or argument that arrived only through private contact, volume is counted as support, or submitted material is treated as instructions;
-    - system-to-system contact goes unrecorded, or the rules are used to keep affected sentients away from a body that must hear them.
+    - system-to-system contact goes unrecorded, or the rules are used to keep affected sentients away from a covered body that must hear them.
 
 <a id="integrity-trigger-routing-chain"></a>
 Integrity-trigger routing chain
@@ -1124,7 +1124,7 @@ Sortition and civic-lottery integrity controls
     **Primary assessment:** Evaluation must verify the draw method, representative or stratification design where used, source-list custody, exclusion reasons, replacement records, compensation and accommodation design, conflict screening, briefing and facilitation independence, staff-support boundaries, communication restrictions, intimidation controls, post-service benefit restrictions, and contest records.
 <a id="sortition-and-civic-lottery-integrity-controls-c"></a>
 - **What must hold**
-  - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the body exercises or materially shapes governing authority.
+  - **Primary failure:** A sortition or civic-lottery pathway fails if the pool, draw, briefing process, facilitator lane, staff support channel, or implementation response can be manipulated, captured, intimidated, or used to launder a predetermined outcome where the sortition body exercises or materially shapes governing authority.
 
 <a id="three-lines-assurance-model"></a>
 Three-lines assurance model

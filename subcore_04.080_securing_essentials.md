@@ -176,9 +176,9 @@ The measures are taken on these terms:
 The **supply ladder** has six steps:
 
 1. **Leave it to the market:** where all five answers are yes, the office only watches. <!-- structure-density: keep -->
-2. **Clear the way:** where something blocks supply, the office asks the body that can remove it to act:
+2. **Clear the way:** where something blocks supply, the office asks the institution that can remove it to act:
    - a dominant firm goes to [Subcore 7-AD Public Market Integrity Office](z_subcore_offices/subcore_07.300_public_market_integrity_office.md#subcore-7-ad-public-market-integrity-office);
-   - a slow or needless permit or license goes to the body that requires it, which answers in public; and
+   - a slow or needless permit or license goes to the institution that requires it, which answers in public; and
    - a missing road, pipe, or line goes to [Subcore 7-P Public Infrastructure Office](z_subcore_offices/subcore_07.160_public_infrastructure_office.md#subcore-7-p-public-infrastructure-office).
 3. **Help sentients pay:** where supply is there but the price is out of reach, [Subcore 7-AF Public Support and Care Office](z_subcore_offices/subcore_07.320_public_support_and_care_office.md#subcore-7-af-public-support-and-care-office) adds to what sentients have to spend. Where supply is short as well, step 4 is taken at the same time, so that the money does not simply raise the price.
 4. **Pay for more supply:** the office publishes the work on the needed-work list of section 7, and buys ahead through open standing contracts under [Subcore 7-R §4.1 Standing Contracts](z_subcore_offices/subcore_07.180_public_contracting_office.md#41-standing-contracts), with at least two suppliers wherever enough qualify.
@@ -261,7 +261,7 @@ Each responsible office keeps a public **needed-work list** for its essentials:
 The list is kept honest on these terms:
 
 - **From shortages, not favors:** an entry rests on the five measures or an early warning. Anyone may propose an entry, and the office answers in public.
-- **Separate hands:** the office that lists the work does not verify the result. [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), or an independent body it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate bodies in the same way.
+- **Separate hands:** the office that lists the work does not verify the result. [Subcore 7-G Public Audit Office](z_subcore_offices/subcore_07.070_public_audit_office.md#subcore-7-g-public-audit-office), or an independent body it accepts, does. Standard measures under [Subcore 10-D §9 Standard Contribution Measures](subcore_10.040_standing_measurement.md#9-standard-contribution-measures) are set and verified by separate institutions in the same way.
 - **Measures retired:** a measure that stops tracking real supply is changed or dropped, as [Proxy Divergence](z_subcore_definitions/materiality_and_scrutiny.md#defo-s19-proxy-divergence) requires.
 - **Taken down when done:** an entry comes off the list when the need is met. Contracts and awards already made are honored.
 

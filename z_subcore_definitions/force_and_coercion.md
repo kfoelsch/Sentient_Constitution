@@ -563,26 +563,26 @@ See **Anti-Segmentation Principle**.
 
 <br>
 
-*In plain terms: **Exceptional Powers Oversight** is the one set of rules that every body able to use force, hold sentients, or work in secret must live under: a civilian in command, an assembly panel that sees everything, approval before intrusive steps, review by an office the body does not control, records that cannot be erased, secrets that run out, safe reporting, and a remedy for those harmed. A body that holds such powers is an **exceptional-powers body**, whatever it is called.*
+*In plain terms: **Exceptional Powers Oversight** is the one set of rules that every public body able to use force, hold sentients, or work in secret must live under: a civilian in command, an assembly panel that sees everything, approval before intrusive steps, review by an office the public body does not control, records that cannot be erased, secrets that run out, safe reporting, and a remedy for those harmed. An organized body that holds such powers is an **exceptional-powers body**, whatever it is called.*
 
 - **What it is**
   - **In scope:**
     - **Covers:** The standard of civilian command, assembly oversight, prior authorization, independent review, Act Records with expiring secrecy, protected reporting, notice and remedy, and renewal of powers that applies to every exceptional-powers body.
-    - **Exceptional-powers body:** a body whose designating text or practice lets it use or threaten force, detain, use a covert or secrecy-constrained measure, or compel access without consent, together with anyone doing such work for it.
-    - **Rule:** Coverage follows the powers a body holds or uses, never its name or its designating text alone.
+    - **Exceptional-powers body:** an organized body whose designating text or practice lets it use or threaten force, detain, use a covert or secrecy-constrained measure, or compel access without consent, together with anyone doing such work for it.
+    - **Rule:** Coverage follows the powers an organized body holds or uses, never its name or its designating text alone.
   - **Out of scope:**
     - the limits on the powers themselves, which the Articles on force and covert power in Chapter Four, Part E, set;
-    - each body's own duties, which its own subcore sets.
+    - each covered body's own duties, which its own subcore sets.
   - **Depends on:** [Use of Force](force_and_coercion.md#defa45-use-of-force).
   - The rules are stated in [Subcore 18-F Exceptional Powers Oversight](../subcore_18.060_exceptional_powers_oversight.md#subcore-18-f-exceptional-powers-oversight); this entry gives only the meaning of the term.
 <a id="exceptional-powers-oversight-a"></a>
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Evaluate whether every body that holds or uses exceptional powers is covered, has a named civilian commanding authority, is fully visible to its oversight panel and the review office, and keeps Act Records whose withheld details carry release dates.
+    **Primary assessment:** Evaluate whether every organized body that holds or uses exceptional powers is covered, has a named civilian commanding authority, is fully visible to its oversight panel and the review office, and keeps Act Records whose withheld details carry release dates.
 <a id="exceptional-powers-oversight-c"></a>
 - **What must hold**
-  - **Primary failure:** a body that uses force, detention, or covert measures outside the oversight standard, whether by being left off the covered list, by hiding a power or program from its oversight panel, or by working through a body that is not covered.
+  - **Primary failure:** an organized body that uses force, detention, or covert measures outside the oversight standard, whether by being left off the covered list, by hiding a power or program from its oversight panel, or by working through an organized body that is not covered.
 
 ---
 

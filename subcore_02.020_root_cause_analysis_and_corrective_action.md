@@ -184,7 +184,7 @@ The analysis distinguishes primary and contributing causes, including direct, in
 
 <br>
 
-*In plain terms: whoever made, ran, or approved what failed cannot lead the inquiry into why it failed. Only the smallest operations, Class P and L, may choose their own lead, and even they lose that choice when the failure is serious. From Class C up, every analysis is led from outside the body, by a lead an independent office assigns by lot.*
+*In plain terms: whoever made, ran, or approved what failed cannot lead the inquiry into why it failed. Only the smallest operations, Class P and L, may choose their own lead, and even they lose that choice when the failure is serious. From Class C up, every analysis is led from outside the institution, by a lead an independent office assigns by lot.*
 
 <a id="71-lead-evaluator"></a>
 #### 7.1 Lead Evaluator
@@ -214,7 +214,7 @@ The lead must be outside the Operating Party's [Material Control Line](z_subcore
 - **Harm, recurrence, and institutional involvement:**
   - **Serious harm:** the trigger under §4 (*Mandatory and Discretionary Triggers*) is a death, serious bodily injury, or severe psychological harm, or a near miss of one;
   - **Failed correction:** an earlier internal analysis of the same problem was followed by recurrence or a failed correction;
-  - **The body may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the body itself may be implicated under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation);
+  - **The institution may be a cause:** its leadership, governance, funding, or incentives may be a cause, or the institution itself may be implicated under [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation);
 - **Capacity, challenges, and sampling:**
   - **No one unconflicted inside:** no unconflicted lead is available within the Operating Party;
   - **Challenge upheld:** a forum upholds a challenge under §12 (*Oversight, Challenge, and Escalation*) that the analysis is conflicted; or
@@ -255,7 +255,7 @@ Enforcement evaluations always have an independent lead under [Subcore 18-B §5 
 
 The Operating Party must document a corrective and preventive action plan and carry out the measures within its authority:
 
-- **Match action to cause:** explain what each change addresses, what resources it needs, who is responsible, when it is due, and how effectiveness will be tested. Refer decisions beyond the operator's authority to the body that can make them.
+- **Match action to cause:** explain what each change addresses, what resources it needs, who is responsible, when it is due, and how effectiveness will be tested. Refer decisions beyond the operator's authority to the institution that can make them.
 - **Prevent recurrence:** examine other operations exposed to the same cause and extend applicable safeguards to them. If the cause is uncertain, assign further investigation, maintain interim protection, and specify the next review.
 - **Deadlines:** observe every applicable deadline for protection, reporting, investigation, correction, and review. The plan cannot extend those deadlines or replace a binding order.
 
@@ -375,7 +375,7 @@ Affected sentients and protected reporters may challenge a missing, delayed, con
 
 - **Monitoring failures:** apply the Integrity Forum referral rules in [Subcore 2-A §6 Reading the Measures](subcore_02.010_process_monitoring_statistical_process_control.md#6-reading-the-measures) whenever their criteria are met. Other matters follow the ordinary forum and review rules.
 - **Certification and recertification:** the reviewing forum must examine required analyses, missed triggers, overdue work, recurrence, and evidence that corrective measures worked. Document unresolved risks and follow-up in the System Certification Record or Institutional Certification Record, as applicable. Existing certification and reopening rules govern the outcome.
-- **Special procedures:** a body must still make any required referral and comply with any independent evaluation or corrective order. Neither certification nor an internal review replaces those duties.
+- **Special procedures:** an institution must still make any required referral and comply with any independent evaluation or corrective order. Neither certification nor an internal review replaces those duties.
 
 ---
 

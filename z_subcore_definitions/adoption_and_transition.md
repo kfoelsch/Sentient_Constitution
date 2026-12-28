@@ -46,7 +46,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
   - [Public Oversight Baseline Disclosure](transparency_and_audit.md#defo15-public-oversight-baseline-disclosure),
   - [Privacy (Informational)](privacy_and_information.md#defc22-privacy-informational), and
   - [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations).
-- Distinguish: an Adoption Charter is not the document by which a body adopts this Constitution (the adoption document), not the running record of the Adoption Transition (the [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record)), and not a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter).
+- Distinguish: an Adoption Charter is not the document by which an organized body adopts this Constitution (the adoption document), not the running record of the Adoption Transition (the [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record)), and not a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter).
 
 </details>
 
@@ -76,7 +76,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - **Rule:** Publish the adopter's post-transition document after the final Adoption Transition gate has passed.
     - **Not a defense:** An adopting document alone does not establish a completed transition.
   - **Out of scope:**
-    - the adoption document by which a body adopts this Constitution;
+    - the adoption document by which an organized body adopts this Constitution;
     - the [Adoption Transition Record](adoption_and_transition.md#defc-i3-adoption-transition-record), which governs the transition and is closed and archived when the Adoption Charter takes over;
     - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or a [Constitutional Charter](systems_institutions_charters.md#defc-s94-constitutional-charter); and
     - the meaning of each entry it states, which the [Inter-Adopter Relations](inter_adopter_relations.md#defc-s11-inter-adopter-relations) definitions own.
@@ -194,7 +194,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - [Adoption Transition Gate](adoption_and_transition.md#defo-i1-adoption-transition-gate)
     - [Adoption Transition Gate Criteria](adoption_and_transition.md#defo-i2-adoption-transition-gate-criteria)
     - [Go-Live](system_certification.md#defc-i18-go-live)
-- Distinguish: the Adoption Transition Record is not the document by which a body adopts this Constitution (the adoption document) and not the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states the settled arrangements after the transition ends.
+- Distinguish: the Adoption Transition Record is not the document by which an organized body adopts this Constitution (the adoption document) and not the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states the settled arrangements after the transition ends.
 
 </details>
 
@@ -222,7 +222,7 @@ This file is the constitutional owner of definitions on **adoption and transitio
     - **Rule:** Publish the adopter’s record of the transition from the date its adopting document takes effect.
     - **Not a defense:** An Adoption Charter alone does not replace the Adoption Transition Record.
   - **Out of scope:**
-    - the adoption document by which a body adopts this Constitution;
+    - the adoption document by which an organized body adopts this Constitution;
     - the [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which begins when the transition ends;
     - a [Go-Live](system_certification.md#defc-i18-go-live) record for a new system or a material expansion; or
     - a stewardship self-application declaration, which is not phase entry, gate evidence, or valid adoption.

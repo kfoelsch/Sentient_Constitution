@@ -182,16 +182,16 @@ Urgent safeguards, contestability, and anti-bypass rules apply throughout:
 
 #### 3.3 Forums, Certifiers, and Record Offices as Institutions
 
-*In plain terms: the bodies that do the certifying are institutions too, so they cannot certify each other in a circle. A body that is itself Not Certified gives up its seats in other certifications.*
+*In plain terms: the certifying bodies are institutions too, so they cannot certify each other in a circle. An institution that is itself Not Certified gives up its seats in other certifications.*
 
-A forum host, a certifying body, an Institutional Certification Record office, a verifying authority, or any other body that takes part in certifications is an [Institution](z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution) where it meets that definition, and this file applies to it as to any other Institution of its class.
+A forum host, a certifying body, an Institutional Certification Record office, a verifying authority, or any other organized body that takes part in certifications is an [Institution](z_subcore_definitions/systems_institutions_charters.md#defc-s95-institution) where it meets that definition, and this file applies to it as to any other Institution of its class.
 
 - **No self-judging:** Its own pass is led and reviewed by a forum outside it and outside its [Material Control Line](z_subcore_definitions/governance_architecture.md#defa-s48-material-control-line). Where the question is the forum family's own bias, capture, conflict, or process abuse, the backup routing of the [Chapter Fifteen §6 Transfer, consolidation, and anti-self-judging](core_15.000_forum.md#6-transfer-consolidation-and-anti-self-judging--continuity-and-anti-capture) cross-forum anti-self-judging rule and [Subcore 6-A §9 No Self-Investigation](subcore_06.010_constitutional_lanes.md#9-no-self-investigation) applies.
-- **No circle:** A body does not hold a seat in the certification of a body that holds a seat in its own, directly or through a chain of bodies that returns to the first within one recertification cycle. A certification pass that would close a circle routes to a body outside it.
-- **Seats stay apart:** Taking part in another body's certification, including by holding a seat in it, gives a body no advantage of its own.
-  - **No hold over the other body:** it gives no power over how that body responds to its certification, such as its answer to findings, certification conditions, or challenges.
-  - **No preference in its own certification:** it gives no favorable treatment in the body's own certification.
-- **No seat while Not Certified:** While an Institution is Not Certified ([§4 Certification Outcomes](#4-certification-outcomes)), it may not hold the verify-or-authorize, record, or contest seat in another body's certification, and it may not host a forum or certifying body. Any seat placements it holds are moved elsewhere in a new, dated version of the Role Map.
+- **No circle:** A participating body does not hold a seat in the certification of an institution that holds a seat in its own, directly or through a chain of institutions that returns to the first within one recertification cycle. A certification pass that would close a circle routes to an institution outside it.
+- **Seats stay apart:** Taking part in another institution's certification, including by holding a seat in it, gives a participating body no advantage of its own.
+  - **No hold over the other institution:** it gives no power over how that institution responds to its certification, such as its answer to findings, certification conditions, or challenges.
+  - **No preference in its own certification:** it gives no favorable treatment in the participating body's own certification.
+- **No seat while Not Certified:** While an Institution is Not Certified ([§4 Certification Outcomes](#4-certification-outcomes)), it may not hold the verify-or-authorize, record, or contest seat in another institution's certification, and it may not host a forum or certifying body. Any seat placements it holds are moved elsewhere in a new, dated version of the Role Map.
 
 <a id="4-certification-outcomes"></a>
 
@@ -221,7 +221,7 @@ A forum host, a certifying body, an Institutional Certification Record office, a
 
 <br>
 
-*In plain terms: a certification review ends with a published outcome for the Institution. The outcome never decides whether the Institution may exist or operate. It decides what the Institution may say about itself, who is warned, and how much the outcome counts when the Institution's Systems are reviewed. The forums can also limit the specific practice or authority the review found wrong, and a Not Certified Institution may not hold a seat in another body's certification. They cannot bar the Institution from operating or from forming Systems.*
+*In plain terms: a certification review ends with a published outcome for the Institution. The outcome never decides whether the Institution may exist or operate. It decides what the Institution may say about itself, who is warned, and how much the outcome counts when the Institution's Systems are reviewed. The forums can also limit the specific practice or authority the review found wrong, and a Not Certified Institution may not hold a seat in another institution's certification. They cannot bar the Institution from operating or from forming Systems.*
 
 This section is **Phase IV, Decide** for an Institution: the forums reach the outcome here, after the review in [§3 Forum Process](#3-forum-process).
 
@@ -378,7 +378,7 @@ Single-System Institutions are evaluated on separate denial or revocation ground
    - The status is adverse evidence under [Subcore 8-B §4.1 Governance, Incentive, and Contestability Discipline](subcore_08.020_system_alignment_certification_evaluation.md#41-governance-incentive-and-contestability-discipline) when each System in its portfolio is certified.
    - For a new System's go-live or a material expansion, the proponent must show that the institutional facts it relies on are enough despite the finding.
    - The status does not certify or block any System by itself. The System's own certification pass decides.
-4. **Seats in other bodies' certifications:** The Institution gives them up while it is Not Certified, as [§3.3 Forums, Certifiers, and Record Offices as Institutions](#33-forums-certifiers-and-record-offices-as-institutions) provides.
+4. **Seats in other institutions' certifications:** The Institution gives them up while it is Not Certified, as [§3.3 Forums, Certifiers, and Record Offices as Institutions](#33-forums-certifiers-and-record-offices-as-institutions) provides.
 5. **Referral:** Route each disputed institutional certification issue to the forum family with jurisdiction over that question. There are three routes:
    - **To the forum that decides failure and sanctions:** The lead forum refers the matter to the forum with jurisdiction under [Subcore 12-C Consequence Orders and Dissolution](subcore_12.030_consequence_orders_dissolution.md#subcore-12-c-consequence-orders-and-dissolution) where:
      - the finding is able and not willing;

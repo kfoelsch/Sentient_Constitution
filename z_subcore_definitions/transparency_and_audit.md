@@ -366,13 +366,13 @@ See **Anti-Segmentation Principle**.
 *In plain terms: data flows into statistics from anywhere, including violations, so that they are counted. It never flows back out to be used against anyone it describes. Whoever wants to act on a violation works from the original case file, not from the statistics.*
 
 - **What it is**
-  - **In scope:** The rule that any source, including violation findings and case files, may be counted in statistics, research, or measurement, and that data held for those purposes is never used to decide about, or as evidence against, the sentient who gave it or anyone it identifies, by any body that holds or receives it, unless the sentient concerned consents.
+  - **In scope:** The rule that any source, including violation findings and case files, may be counted in statistics, research, or measurement, and that data held for those purposes is never used to decide about, or as evidence against, the sentient who gave it or anyone it identifies, by any institution that holds or receives it, unless the sentient concerned consents.
     - **Covers:** counting data from any source, including violation findings and case files, in statistics, research, or measurement.
-    - **Rule:** data held for statistics, research, or measurement must never be used to decide about, or as evidence against, the sentient who gave it or anyone it identifies, by any body that holds or receives it, unless the sentient concerned consents.
+    - **Rule:** data held for statistics, research, or measurement must never be used to decide about, or as evidence against, the sentient who gave it or anyone it identifies, by any institution that holds or receives it, unless the sentient concerned consents.
     - **Not a defense:** holding or receiving data for statistics, research, or measurement does not authorize its use against a sentient it identifies without that sentient's consent.
   - **Out of scope:**
     - the uses that an original record, such as a violation finding or a case file, keeps under its own duties and review routes;
-    - published totals that identify no sentient, and totals about a named body acted on through that body's ordinary routes —
+    - published totals that identify no sentient, and totals about a named institution acted on through that institution's ordinary routes —
     those sit under their own homes, not under this entry.
   - **Depends on:** none.
   - The rule is stated in [Chapter Seven §7.1 Information Handling and Privacy](../core_07.000_independent_bodies.md#71-information-handling-and-privacy); this entry is the Chapter Three (*Foundational Definitions*) meaning only.
@@ -383,7 +383,7 @@ See **Anti-Segmentation Principle**.
     **Primary assessment:** Evaluate whether data held for statistics, research, or measurement is kept apart from decisions about the sentients it identifies, whether every transfer of it is logged, and whether actions against a sentient rest on original records rather than statistical copies.
 <a id="one-way-statistics-rule-c"></a>
 - **What must hold**
-  - **Primary failure:** using statistical, research, or measurement data to decide about or act against a sentient it identifies, passing it to a body that does so, or overriding the rule by order without the sentient's consent.
+  - **Primary failure:** using statistical, research, or measurement data to decide about or act against a sentient it identifies, passing it to an institution that does so, or overriding the rule by order without the sentient's consent.
 
 ---
 

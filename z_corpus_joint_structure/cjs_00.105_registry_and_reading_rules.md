@@ -350,7 +350,7 @@ When **CS**, **CI**, or **CF** cite **oDef** / [CJS-3.105 Operational Cluster Li
 | **Certification interval** | interval | Between full certifications or recertifications | Review cadence; [Subcore 8-F §4.3 Provisional and Full Certification](../subcore_08.060_system_alignment_certification_records_recertification.md#43-provisional-and-full-certification) |
 | **Provisional interval** | interval | Between recertifications while certification is provisional | Review cadence; Subcore 8-F §4.3 (*Provisional and Full Certification*) |
 | **Audit midpoint** | interval | The audit that falls half-way between certification passes | Review cadence |
-| **Audit advance allowance** | interval | How far a body may move its own audit earlier | Review cadence |
+| **Audit advance allowance** | interval | How far an institution may move its own audit earlier | Review cadence |
 
 **B. The response window and the resolution window** (owners: [Chapter Five §3.6 If a System Charter or Institutional Charter Is Missing](../core_05.000_charters.md#36-if-a-system-charter-or-institutional-charter-is-missing) and [Chapter Five §8 When a Holder Fails the Formation Check](../core_05.000_charters.md#8-when-a-holder-fails-the-formation-check); [Subcore 12-C §5 Notice, Response, and Resolution](../subcore_12.030_consequence_orders_dissolution.md#5-notice-response-and-resolution))
 

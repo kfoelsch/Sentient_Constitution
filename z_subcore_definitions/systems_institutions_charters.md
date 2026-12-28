@@ -378,13 +378,13 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - [Institution](systems_institutions_charters.md#defc-s95-institution),
   - [System Charter](systems_institutions_charters.md#defc-s911-system-charter), and
   - [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter).
-- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), which state the scope of a system or institution, it is not an [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work, and it is not the document by which a body adopts this Constitution ([Chapter Twenty-One §12 Ratification and Adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12)).
+- Distinguish: a Constitutional Charter authorizes a political community to govern. It is not a [System Charter](systems_institutions_charters.md#defc-s911-system-charter) or an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), which state the scope of a system or institution, it is not an [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter), which states how a settled adopter's forum, custodian, and trust arrangements work, and it is not the document by which an organized body adopts this Constitution ([Chapter Twenty-One §12 Ratification and Adoption](../core_21.000_amendment_ratification.md#12-ratification-and-adoption) (21.000 §12)).
 
 </details>
 
 <br>
 
-*In plain terms: a **Constitutional Charter** is the founding document by which a political community authorizes those who govern it. It answers "by what right does this body govern?" A System Charter or Institutional Charter answers a different question: "what does this system or institution say it does?"*
+*In plain terms: a **Constitutional Charter** is the founding document by which a political community authorizes those who govern it. It answers "by what right does this government rule?" A System Charter or Institutional Charter answers a different question: "what does this system or institution say it does?"*
 
 - **What it is**
   - **In scope:**
@@ -393,7 +393,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
     - **Not a defense:** An ordinary operating document does not establish a Constitutional Charter.
   - **Out of scope:**
     - a [System Charter](systems_institutions_charters.md#defc-s911-system-charter), an [Institutional Charter](systems_institutions_charters.md#defc-s96-institutional-charter), or an [Adoption Charter](adoption_and_transition.md#defc-i1-adoption-charter);
-    - the document by which a body adopts this Constitution; or
+    - the document by which an organized body adopts this Constitution; or
     - silence, mere usage, or branding offered in place of recorded assent.
 <a id="constitutional-charter-a"></a>
 - **How to measure and assess**
@@ -408,7 +408,7 @@ This file is the constitutional owner of definitions on **systems, institutions,
   - A governing body's authority rests on a Constitutional Charter, or on another documented legitimacy mechanism, whose assent is recorded and whose rules can be checked.
   - **Primary failure:**
     - Treating silence, mere usage, or branding as assent.
-    - Offering a System Charter or Institutional Charter as authority for a body to govern.
+    - Offering a System Charter or Institutional Charter as authority for an institution to govern.
   - **Secondary failure:** assent that is unrecorded or cannot be verified, or a Constitutional Charter with no working path to challenge, renew, or replace the authorization.
 
 ---

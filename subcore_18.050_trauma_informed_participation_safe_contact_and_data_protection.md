@@ -32,7 +32,7 @@ Subcore 18-E is the constitutional owner of **trauma-informed participation, saf
 
 **Purpose:** This Subcore protects sentients from avoidable trauma and exposure when they seek help, participate in proceedings, or receive protection or remedies.
 
-**Role:** This Subcore sets common duties. Each body remains responsible for the tasks assigned to it. These safeguards confer no new power to compel participation, use force, monitor a sentient, or share case files.
+**Role:** This Subcore sets common duties. Each office and institution remains responsible for the tasks assigned to it. These safeguards confer no new power to compel participation, use force, monitor a sentient, or share case files.
 
 **Subcore scope:** Apply the following rules according to the task:
 
@@ -54,7 +54,7 @@ Subcore 18-E is the constitutional owner of **trauma-informed participation, saf
 
 *In plain terms: even a helpful act can cause harm. A routine callback can expose a request for shelter, and repeating an account of violence can make it harder to participate.*
 
-A sentient may move between a crisis service, an investigator, a forum, and a remedy provider. Each handoff can expose information or require another painful account. Each body must keep the safeguards in place when responsibility changes.
+A sentient may move between a crisis service, an investigator, a forum, and a remedy provider. Each handoff can expose information or require another painful account. Each responsible body must keep the safeguards in place when responsibility changes.
 
 **Grounded in:**
 
@@ -271,14 +271,14 @@ Each responsible body must examine the effects of its practices on participants 
 
 <br>
 
-*In plain terms: every body that contacts survivors or holds their information tracks over time how often contact was unsafe or information got out, and fixes the causes.*
+*In plain terms: every responsible body that contacts survivors or holds their information tracks over time how often contact was unsafe or information got out, and fixes the causes.*
 
-Each body with duties under this Subcore applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to the processes that carry them out, at the monitoring class each process earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
+Each responsible body with duties under this Subcore applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to the processes that carry them out, at the monitoring class each process earns under [Subcore 2-A §4 Monitoring Class](subcore_02.010_process_monitoring_statistical_process_control.md#4-monitoring-class).
 
 <a id="121-processes-watched"></a>
 #### 12.1 Processes Watched
 
-Each body watches at least these processes:
+Each responsible body watches at least these processes:
 
 - **Exposure:** suspected exposures of protection data and near misses, per contact and per record held, and the time from discovery to containment and to a safe warning under [§9 Response to Suspected Exposure](#9-response-to-suspected-exposure);
 - **Unsafe contact:** messages, notices, and service sent through a channel the sentient had not identified as safe, under [§4 Safe Contact and Communication](#4-safe-contact-and-communication);
@@ -291,7 +291,7 @@ Each body watches at least these processes:
 Sparse data and coordination with specialized protection services follow these rules:
 
 - **Rare events and small groups:** where events are rare or data are sparse, examine each event and near miss directly. Results are reported under the confidentiality rules of [§10 Continuing Protection and Safe Follow-Up](#10-continuing-protection-and-safe-follow-up), with small groups combined or withheld.
-- **Protection services:** these bodies count the processes above in their own sections, and this section adds no second count:
+- **Protection services:** these services count the processes above in their own sections, and this section adds no second count:
   - **Domestic Enforcement Office:** [Subcore 18-C §6.3 Statistical Process Control and Correction](subcore_18.030_domestic_violence_and_coercive_control.md#63-statistical-process-control-and-correction);
   - **Special Enforcement Office:** [Subcore 18-A §3.5.3 Statistical Process Control and Independent Checks](subcore_18.010_special_enforcement.md#353-statistical-process-control-and-independent-checks); and
   - **Protection service for sentients at risk of violence:** [Subcore 18-D §6 Statistical Process Control in Protection Services](subcore_18.040_violence_risk_and_survivor_safeguards.md#6-statistical-process-control-in-protection-services).

@@ -7,7 +7,7 @@
 >
 > **Upstream:** [Article XXVI-D](core_04.040_rights_part_e.md#article-xxvi-d-act-records-for-exceptional-powers) (*Act Records for Exceptional Powers*) and [Article XXVII-F](core_04.040_rights_part_e.md#article-xxvii-f-covert-power-accountability-and-remedy) (*Covert-Power Accountability and Remedy*).
 > **Read with:** [Subcore 6-A §8.3 Separation of Enforcement Offices](subcore_06.010_constitutional_lanes.md#83-separation-of-enforcement-offices) and [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office).
-> **Downstream:** adopted implementation text that names each body's commanding authority, seats the oversight panel, and sets the authorization forms, the release schedules, and the renewal dates.
+> **Downstream:** adopted implementation text that names each covered body's commanding authority, seats the oversight panel, and sets the authorization forms, the release schedules, and the renewal dates.
 
 </details>
 
@@ -15,7 +15,7 @@
 
 ---
 
-Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)**: the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every body that holds force or covert power.
+Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_subcore_definitions/force_and_coercion.md#defa47-exceptional-powers-oversight)**: the one standard of civilian command, assembly oversight, prior authorization, independent review, expiring secrecy, protected reporting, and remedy that applies to every organized body that holds force or covert power.
 
 <a id="1-purpose-role-and-scope"></a>
 ### 1. Purpose, Role, and Scope
@@ -29,19 +29,19 @@ Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_s
 
 <br>
 
-*In plain terms: the bodies that can use force, hold sentients, or work in secret are the most dangerous a government has. Every one of them answers to the same rules: an accountable civilian commander, an oversight panel of the assembly that sees everything, approval before intrusive steps, review by an office it does not control, records that cannot be erased, secrecy that runs out, safe channels for staff who see wrongdoing, and a remedy for those harmed.*
+*In plain terms: the public bodies that can use force, hold sentients, or work in secret are the most dangerous a government has. Every one of them answers to the same rules: an accountable civilian commander, an oversight panel of the assembly that sees everything, approval before intrusive steps, review by an office it does not control, records that cannot be erased, secrecy that runs out, safe channels for staff who see wrongdoing, and a remedy for those harmed.*
 
-**Purpose:** Subcore 18-F gives one standard for overseeing every body that holds exceptional powers, so that no such body escapes oversight because of its name, its secrecy, or the urgency of its work.
+**Purpose:** Subcore 18-F gives one standard for overseeing every organized body that holds exceptional powers, so that no public body escapes oversight because of its name, its secrecy, or the urgency of its work.
 
 **Role:** Where it sits:
 
-- **The limits:** the Articles on force and covert power in [Chapter Four, Part E](core_04.040_rights_part_e.md) set what exceptional powers may and may not do. This Subcore sets who commands and oversees the bodies that use them, and does not narrow those limits.
-- **The bodies:** each covered body's own subcore sets its duties and adds rules of its own. Where a body's subcore and this Subcore differ, the stricter rule applies.
+- **The limits:** the Articles on force and covert power in [Chapter Four, Part E](core_04.040_rights_part_e.md) set what exceptional powers may and may not do. This Subcore sets who commands and oversees the covered bodies that use them, and does not narrow those limits.
+- **The covered bodies:** each covered body's own subcore sets its duties and adds rules of its own. Where a covered body's subcore and this Subcore differ, the stricter rule applies.
 - **Review and decision:** forums decide disputes and authorize intrusive steps, and the review office and the Public Audit Office review. This Subcore says what each of them must be able to see and do.
 
 **Subcore scope:** This Subcore sets:
 
-- **Coverage:** which bodies are covered (§3 *Which Bodies It Covers*);
+- **Coverage:** which public bodies are covered (§3 *Which Bodies It Covers*);
 - **Command:** civilian command (§4 *Civilian Command*) and assembly oversight (§5 *The Oversight Panel*);
 - **Approval and review:** authorization in advance (§6 *Authorization in Advance*) and independent review (§7 *Independent Review*);
 - **Records and reporting:** Act Records and expiring secrecy (§8 *Act Records and Expiring Secrecy*), and protected reporting (§9 *Protected Reporting*);
@@ -66,9 +66,9 @@ Subcore 18-F is the constitutional owner of **[Exceptional Powers Oversight](z_s
 
 <br>
 
-*In plain terms: force and secrecy are where abuse is easiest and hardest to see. When each body is overseen by its own rules, the weakest set becomes the route around the others.*
+*In plain terms: force and secrecy are where abuse is easiest and hardest to see. When each security body is overseen by its own rules, the weakest set becomes the route around the others.*
 
-Bodies that can use force, detain, or work in secret can do grave harm before anyone outside knows. History shows the same failures again and again: security bodies that set their own tasks, oversight committees that see only what they are shown, secrecy kept long after any need, investigations of a body run by the body itself, and staff punished for reporting what they saw. Where each body has its own oversight rules, work moves to whichever body is watched least. One standard, applied by the powers a body holds rather than by its name, closes that route.
+Public bodies that can use force, detain, or work in secret can do grave harm before anyone outside knows. History shows the same failures again and again: security bodies that set their own tasks, oversight committees that see only what they are shown, secrecy kept long after any need, investigations that a security body runs on itself, and staff punished for reporting what they saw. Where each security body has its own oversight rules, work moves to whichever one is watched least. One standard, applied by the powers an organized body holds rather than by its name, closes that route.
 
 **Grounded in:**
 
@@ -90,33 +90,33 @@ Bodies that can use force, detain, or work in secret can do grave harm before an
 
 <br>
 
-*In plain terms: what counts is what a body can do, not what it is called. Any body that can use force, hold sentients, or collect information in secret is covered.*
+*In plain terms: what counts is what an organized body can do, not what it is called. Any organized body that can use force, hold sentients, or collect information in secret is covered.*
 
 Coverage is set under the two subsections below.
 
 <a id="31-by-power-not-by-name"></a>
 #### 3.1 By Power, Not by Name
 
-A body is an **exceptional-powers body** when its designating text, or its practice, lets it do any of the following:
+An organized body is an **exceptional-powers body** when its designating text, or its practice, lets it do any of the following:
 
 - **Force:** use or threaten force, or deploy an autonomous coercion tool or autonomous lethal system;
 - **Holding sentients:** detain, arrest, or hold any sentient against its will;
 - **Covert measures:** collect information in secret, infiltrate, intercept communications, or use any other covert or secrecy-constrained measure under [Article XXVII-A](core_04.040_rights_part_e.md#article-xxvii-a-security-intelligence-and-covert-power-limits) (*Security, Intelligence, and Covert-Power Limits*); or
 - **Compelled access:** enter premises or systems, or compel the production of information, without the consent of those it concerns.
 
-A body that does any of these in practice is covered from the day it first does so, whatever its designating text says. A contractor, partner, or other body that does any of these for a covered body is covered for that work.
+An organized body that does any of these in practice is covered from the day it first does so, whatever its designating text says. A contractor, partner, or other organized body that does any of these for a covered body is covered for that work.
 
 <a id="32-the-covered-bodies"></a>
 #### 3.2 The Covered Bodies
 
-These bodies are covered now, each for the exceptional powers it holds:
+These covered bodies are named now, each for the exceptional powers it holds:
 
 - **Enforcement:**
   - ordinary enforcement under [Chapter Eighteen §4 Who Carries Out Binding Orders](core_18.000_enforcement.md#4-who-carries-out-binding-orders);
   - the Special Enforcement Office under [Subcore 18-A §3.4 Special Enforcement Office](subcore_18.010_special_enforcement.md#34-special-enforcement-office); and
   - the Domestic Enforcement Office under [Subcore 18-C §5.1 Domestic Enforcement Office](subcore_18.030_domestic_violence_and_coercive_control.md#51-domestic-enforcement-office);
 - **Defense:** the defense forces under [Subcore 18-G Defense](subcore_18.070_defense.md#subcore-18-g-defense);
-- **Intelligence and security:** the [Subcore 7-X Public Intelligence Office](z_subcore_offices/subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office), for its protective-security work, and every body with a counter-espionage function under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
+- **Intelligence and security:** the [Subcore 7-X Public Intelligence Office](z_subcore_offices/subcore_07.240_public_intelligence_office.md#subcore-7-x-public-intelligence-office), for its protective-security work, and every public body with a counter-espionage function under [Article XXVII-B](core_04.040_rights_part_e.md#article-xxvii-b-counter-espionage-scope-and-pre-crisis-protocols) (*Counter-Espionage Scope and Pre-Crisis Protocols*); and
 - **Review:** the Exceptional Powers Review Office, for its own investigative powers, under §7.3 (*Who Reviews the Reviewer*).
 
 <a id="4-civilian-command"></a>
@@ -131,7 +131,7 @@ These bodies are covered now, each for the exceptional powers it holds:
 
 <br>
 
-*In plain terms: every body that holds these powers has a named civilian in charge who answers to the assembly. No such body decides its own targets or orders itself into action.*
+*In plain terms: every covered body has a named civilian in charge who answers to the assembly. None of them decides its own targets or orders itself into action.*
 
 Command is set under the three subsections below.
 
@@ -140,9 +140,9 @@ Command is set under the three subsections below.
 
 Each covered body answers to one civilian authority:
 
-- **Named in advance:** the designating text names the office within the executive that commands the body, and the body's chain of command is published down to the rank or role that approves each kind of exceptional power;
-- **Civilian:** the commanding authority holds no rank in, and draws no pay from, the body it commands; and
-- **Answerable:** the commanding authority answers the assembly's questions about the body, and the assembly may remove it as [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) provides.
+- **Named in advance:** the designating text names the office within the executive that commands the covered body, and the covered body's chain of command is published down to the rank or role that approves each kind of exceptional power;
+- **Civilian:** the commanding authority holds no rank in, and draws no pay from, the covered body it commands; and
+- **Answerable:** the commanding authority answers the assembly's questions about the covered body, and the assembly may remove it as [Chapter Seventeen §6 Executives](core_17.000_assemblies.md#6-executives) provides.
 
 The Exceptional Powers Review Office and the Public Intelligence Office are Independent Bodies and take no direction from the executive about their findings. For them, the oversight panel of §5 (*The Oversight Panel*) takes the place of a commanding authority.
 
@@ -151,9 +151,9 @@ The Exceptional Powers Review Office and the Public Intelligence Office are Inde
 
 A covered body acts on tasks it is given, not tasks it sets for itself:
 
-- **Published priorities:** the commanding authority sets the body's standing priorities in writing, and publishes them except for details whose release would put a sentient or a lawful operation at risk;
+- **Published priorities:** the commanding authority sets the covered body's standing priorities in writing, and publishes them except for details whose release would put a sentient or a lawful operation at risk;
 - **Each operation traceable:** every operation traces to a published priority, a forum order, or an emergency recorded under [Chapter Six §8 Emergency and Urgent Action](core_06.000_functional_independence_separation_of_duties.md#8-emergency-and-urgent-action); and
-- **No hidden budget:** every source of the body's money is in the budget the assembly adopts. A covered body may not fund itself from seized assets, fees, sales, or gifts.
+- **No hidden budget:** every source of the covered body's money is in the budget the assembly adopts. A covered body may not fund itself from seized assets, fees, sales, or gifts.
 
 <a id="43-unlawful-orders"></a>
 #### 4.3 Unlawful Orders
@@ -176,7 +176,7 @@ No member of a covered body may carry out an order that breaks the Articles on f
 
 <br>
 
-*In plain terms: each assembly that commands such a body seats a panel that can see everything the body does, including its secrets. Members who sit in opposition and members drawn by lot sit on it, so that the governing majority cannot keep it quiet.*
+*In plain terms: each assembly that commands a covered body seats a panel that can see everything the covered body does, including its secrets. Members who sit in opposition and members drawn by lot sit on it, so that the governing majority cannot keep it quiet.*
 
 Assembly oversight is set under the three subsections below.
 
@@ -195,7 +195,7 @@ Each assembly whose executive commands a covered body seats one Exceptional Powe
 
 The panel's access is complete:
 
-- **Everything:** the panel may see any Act Record, file, budget line, system, or premises of a covered body, and question any member, without notice and without the body's leave;
+- **Everything:** the panel may see any Act Record, file, budget line, system, or premises of a covered body, and question any member, without notice and without the covered body's leave;
 - **Live operations:** the panel is told of each live operation of a kind its published rules name within a short published time, and of every other operation once it ends;
 - **No hidden powers:** a covered body that holds a power, a program, or a partner arrangement the panel has not been told of acts outside its authority for as long as it is hidden; and
 - **Its own staff:** the panel has its own vetted staff and protected funding, and no covered body controls either.
@@ -222,15 +222,15 @@ The panel watches and reports; it does not command:
 
 <br>
 
-*In plain terms: an intrusive step needs a forum's approval first. In a real emergency a body may act first, but a forum reviews it at once, and a body that keeps acting first without good reason loses the shortcut.*
+*In plain terms: an intrusive step needs a forum's approval first. In a real emergency a covered body may act first, but a forum reviews it at once, and a covered body that keeps acting first without good reason loses the shortcut.*
 
 Intrusive steps are approved on these terms:
 
 - **Who approves:** a covert or intrusive measure, a detention beyond the first hours, and any use of force that is planned rather than immediate is authorized in advance by a forum, never by the covered body or its commanding authority;
   - **Searches and seizures:** entering a home, or searching or taking what belongs to a sentient, also meets [Article VII-F](core_04.010_rights_part_b.md#article-vii-f-freedom-from-unreasonable-search-and-seizure) (*Freedom from Unreasonable Search and Seizure*). The forum's approval for it is a [warrant](z_subcore_definitions/privacy_and_information.md#defo-i9-warrant);
 - **What the request shows:** each request shows the facts, the authority, why less intrusive means will not do, how long the measure lasts, and who it reaches;
-- **Emergencies:** where delay would defeat the purpose, the body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows, and the measure ends unless a forum confirms it within the prompt-review window; and
-- **Repeated emergencies:** where a body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*), the oversight panel publishes the finding and the body may not act first until a forum restores the shortcut.
+- **Emergencies:** where delay would defeat the purpose, the covered body may act first only as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-E (*Safeguards on Covert Measures*) allows, and the measure ends unless a forum confirms it within the prompt-review window; and
+- **Repeated emergencies:** where a covered body's emergency uses are found unjustified, or rise out of control on its charts under §13 (*Statistical Process Control*), the oversight panel publishes the finding and the covered body may not act first until a forum restores the shortcut.
 
 <a id="7-independent-review"></a>
 ### 7. Independent Review
@@ -244,7 +244,7 @@ Intrusive steps are approved on these terms:
 
 <br>
 
-*In plain terms: one independent office reviews how every covered body uses its powers. No body investigates itself, and the review office is itself watched.*
+*In plain terms: one independent office reviews how every covered body uses its powers. No covered body investigates itself, and the review office is itself watched.*
 
 Review is set under the three subsections below.
 
@@ -253,7 +253,7 @@ Review is set under the three subsections below.
 
 The [Subcore 7-W Exceptional Powers Review Office](z_subcore_offices/subcore_07.230_exceptional_powers_review_office.md#subcore-7-w-exceptional-powers-review-office) reviews every covered body:
 
-- **What it reviews:** every use or threat of force, every death or serious injury in a body's custody or caused by its acts, every complaint of abuse, and a sample of covert measures and their Act Records;
+- **What it reviews:** every use or threat of force, every death or serious injury in a covered body's custody or caused by its acts, every complaint of abuse, and a sample of covert measures and their Act Records;
 - **Its access:** it has the same access as the oversight panel under §5.2 (*What It May See*); and
 - **What follows:** it reports to the forums and the panel, and publishes its findings with privacy protections.
 
@@ -272,7 +272,7 @@ The review office holds investigative powers of its own, and is checked as follo
 
 - **The panel:** the oversight panel oversees the review office as it does any covered body;
 - **Audit:** the Public Audit Office audits it; and
-- **Complaints:** a complaint against the review office goes to an Integrity Forum, which names an independent investigator from outside the office and outside every body the office reviews.
+- **Complaints:** a complaint against the review office goes to an Integrity Forum, which names an independent investigator from outside the office and outside every covered body the office reviews.
 
 <a id="8-act-records-and-expiring-secrecy"></a>
 ### 8. Act Records and Expiring Secrecy
@@ -292,9 +292,9 @@ Act Records and secrecy are kept on these terms:
 
 - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Article XXVI** (*Use of Force, Military Power, and Autonomous Coercive Systems*)-D (*Act Records for Exceptional Powers*) requires;
 - **A release date for every secret:** each withheld detail carries a release date when it is marked, no later than a published maximum for its kind;
-- **Release or justify again:** on that date the detail is released, unless the body shows the oversight panel that release would still put a sentient or a live operation at risk, in which case a new date is set and the extension is counted and published;
+- **Release or justify again:** on that date the detail is released, unless the covered body shows the oversight panel that release would still put a sentient or a live operation at risk, in which case a new date is set and the extension is counted and published;
 - **No secret law:** the rules, limits, and authorities under which a covered body acts are always public, even when an operation is not; and
-- **Who may not mark:** a body may not withhold a detail to hide its own unlawful act, its error, or its embarrassment.
+- **Who may not mark:** a covered body may not withhold a detail to hide its own unlawful act, its error, or its embarrassment.
 
 <a id="9-protected-reporting"></a>
 ### 9. Protected Reporting
@@ -308,13 +308,13 @@ Act Records and secrecy are kept on these terms:
 
 <br>
 
-*In plain terms: anyone inside one of these bodies who sees wrongdoing can always tell the panel or the review office, safely, even about secret work.*
+*In plain terms: anyone inside a covered body who sees wrongdoing can always tell the panel or the review office, safely, even about secret work.*
 
 Reporting from inside is protected on these terms:
 
 - **Always open:** any member, contractor, or partner of a covered body may report suspected wrongdoing, including in secret work, to the oversight panel, the review office, or an Integrity Forum, without going through its chain of command;
-- **Secrets travel safely:** a report to those bodies that contains withheld details never violates secrecy rules;
-- **No retaliation:** no reporter may be dismissed, demoted, reassigned, investigated, or vetted again because of a good-faith report, and an act against a reporter within a published period after the report is presumed to be retaliation unless the body shows otherwise; and
+- **Secrets travel safely:** a report to the panel, the review office, or an Integrity Forum that contains withheld details never violates secrecy rules;
+- **No retaliation:** no reporter may be dismissed, demoted, reassigned, investigated, or vetted again because of a good-faith report, and an act against a reporter within a published period after the report is presumed to be retaliation unless the covered body shows otherwise; and
 - **Duty to report cruelty:** the mandatory reporting duty of **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-F (*Covert-Power Accountability and Remedy*) applies to every covered body.
 
 <a id="10-notice-and-remedy"></a>
@@ -335,7 +335,7 @@ Those affected are told and can seek a remedy on these terms:
 
 - **Notice:** a sentient subject to a covert measure is told what was done, by whom, and how to challenge it once the measure's release date under §8 (*Act Records and Expiring Secrecy*) arrives, unless the oversight panel extends it on the same terms;
 - **Cleared sentients:** where an investigation closes without a finding against the sentient, it is told so, and its access, standing, and Act Records are restored as **Article XXVII** (*Security, Intelligence, Covert Power, and Counter-Espionage*)-B (*Counter-Espionage Scope and Pre-Crisis Protocols*) requires;
-- **Challenge:** any sentient affected may challenge a covered body's act before the forum the matter belongs to, and the body may not answer only that the matter is secret; and
+- **Challenge:** any sentient affected may challenge a covered body's act before the forum the matter belongs to, and the covered body may not answer only that the matter is secret; and
 - **Remedy:** a remedy ordered is tracked to delivery by the Public Remedy and Restoration Office.
 
 <a id="11-powers-that-expire"></a>
@@ -449,15 +449,15 @@ For each act on the list:
 
 <br>
 
-*In plain terms: the panel and the review office track how often each body uses its powers, how often it acts before approval, and how long its secrets stay secret, and look for real changes rather than chance ups and downs.*
+*In plain terms: the panel and the review office track how often each covered body uses its powers, how often it acts before approval, and how long its secrets stay secret, and look for real changes rather than chance ups and downs.*
 
-Each covered body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its exceptional powers at Class B or higher. The oversight panel and the review office see every chart. Each body watches at least these processes:
+Each covered body applies [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control) to its exceptional powers at Class B or higher. The oversight panel and the review office see every chart. Each covered body watches at least these processes:
 
 - **Use:** uses of force, detentions, and covert measures, by kind and by region;
 - **Acting first:** the share of measures taken before authorization, and the share of those a forum later found unjustified;
 - **Secrecy:** the number of withheld details, extensions past their first release date, and time to release;
 - **Complaints and reports:** complaints, internal reports, and claims of retaliation, and time to resolve each; and
-- **Outcomes:** deaths, injuries, and wrongful detentions, and findings against the body.
+- **Outcomes:** deaths, injuries, and wrongful detentions, and findings against the covered body.
 
 ---
 

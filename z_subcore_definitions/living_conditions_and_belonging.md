@@ -314,7 +314,7 @@ This file is the constitutional owner of definitions on **living conditions and 
 
 - **What it is**
   - **In scope:**
-    - **Covers:** The affirmative access floor for bodily-maintenance and healthcare services necessary to preserve life, function, and dignity, applied under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) across materially relevant bodies and substrates. The floor covers:
+    - **Covers:** The affirmative access floor for bodily-maintenance and healthcare services necessary to preserve life, function, and dignity, applied under [Sentience Non-Exclusion](sentience_and_personhood.md#defp14-sentience-non-exclusion) across materially relevant physical bodies and substrates. The floor covers:
       - preventive care;
       - acute care;
       - chronic care;

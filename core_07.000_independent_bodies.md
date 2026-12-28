@@ -493,25 +493,25 @@ Every Independent Body publishes how much work it can carry, on the terms below.
 <a id="611-what-it-publishes"></a>
 ##### 6.1.1 What It Publishes
 
-Each Independent Body publishes its live workload figures alongside two standing thresholds:
+Each Independent Body publishes its live workload figures alongside its capacity threshold and its lower alert threshold:
 
 - **Capacity figures:** its incoming work, work in hand, staffing, and time taken against its deadlines, published automatically from its working records as they change, with no decision needed to publish them, and used as they stand for its statistical process control;
 - **Capacity threshold:** its [capacity threshold](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i44-capacity-threshold), the level of those figures past which it can no longer do its work within its deadlines and to its standards; and
 - **Lower alert threshold:** a lower level, set far enough below the capacity threshold that a surge or a handover does not start and stop on small changes.
 
-<a id="612-how-thresholds-are-set"></a>
-##### 6.1.2 How Thresholds Are Set
+<a id="612-how-capacity-and-alert-thresholds-are-set"></a>
+##### 6.1.2 How Capacity and Alert Thresholds Are Set
 
-Thresholds are derived by a published method and independently verified before taking effect:
+The capacity threshold and the lower alert threshold are set by a published method and independently verified before they take effect:
 
-- **Published method:** both thresholds are set by a published method from the Independent Body's own figures, using the methods of [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);
-- **Verified:** the Public Audit Office verifies the figures and the method. A change to a threshold takes effect only once it is published and verified, and never during a surge or handover that it would start or end; and
-- **Interim thresholds:** where an Independent Body has no verified thresholds yet, such as when it is new or has changed its method, the Public Audit Office sets temporary thresholds from the Independent Body's published capacity figures. These apply until the Independent Body's own thresholds are verified, so that a surge or handover can still start and end by rule in the meantime.
+- **Published method:** the Independent Body works out both from its own capacity figures, using the methods of [Subcore 2-A — Process Monitoring and Statistical Process Control](subcore_02.010_process_monitoring_statistical_process_control.md#subcore-2-a-process-monitoring-and-statistical-process-control);
+- **Verified:** the Public Audit Office verifies the capacity figures and the method. A change to either threshold takes effect only once it is published and verified, and never during a surge or handover that it would start or end; and
+- **Interim capacity and alert thresholds:** where an Independent Body has no verified capacity and alert thresholds yet, such as when it is new or has changed its method, the Public Audit Office sets temporary ones from the Independent Body's published capacity figures. These apply until it has verified ones of its own, so that a surge or handover can still start and end by rule in the meantime.
 
 <a id="613-what-they-start"></a>
 ##### 6.1.3 What They Start
 
-Crossing the verified thresholds automatically starts lent staffing, surge capacity, or handover:
+Nearing or crossing the verified capacity threshold automatically starts lent staffing, surge capacity, or handover:
 
 - **Lent staff:** the Public Backup Office lends members of its reserve corps when the figures near the capacity threshold, under [Subcore 7-M §6.2 Watching Staffing](z_subcore_offices/subcore_07.130_public_backup_office.md#62-watching-staffing);
 - **Surge:** a surge under [§6 Emergency Capacity and Surge](#6-emergency-capacity-and-surge) starts when the figures pass the capacity threshold and ends when they fall below the lower alert threshold; and

@@ -2387,10 +2387,6 @@
       "snippet": "overlong | 4.1 Who May Use Force | - **An adopter under another sovereign's law:** where the adopting body is subject to the law of a n"
     },
     {
-      "key": "subcore_18.020_special_enforcement_procedure.md::7159964c101d",
-      "snippet": "overlong | 4.4 The Force Ladder | 2. **Indirect means:** steps that act on the surroundings rather than the body, such as barriers, ne"
-    },
-    {
       "key": "subcore_18.020_special_enforcement_procedure.md::73b7dc25c866",
       "snippet": "overlong | 4.5 Pace: Active Attack and Standoff | - <a id=\"active-attack\"></a>**Active attack:** where the sentient is attacking, or tries to take oth"
     },
@@ -2411,6 +2407,10 @@
       "snippet": "overlong | 4.5 Pace: Active Attack and Standoff | - <a id=\"standoff\"></a>**Standoff:** where a forum has found that a sentient is an active safety thr"
     },
     {
+      "key": "subcore_18.020_special_enforcement_procedure.md::f6a528d58bcb",
+      "snippet": "overlong | 4.4 The Force Ladder | 2. **Indirect means:** steps that act on the surroundings rather than the sentient's physical body, "
+    },
+    {
       "key": "subcore_18.030_domestic_violence_and_coercive_control.md::5f486429072a",
       "snippet": "overlong | 6.3 Statistical Process Control and Correction | - **Security incidents:** count, for its own cases, the exposures of protection data, unsafe contact"
     },
@@ -2419,16 +2419,16 @@
       "snippet": "ungrouped | 8. Act Records and Expiring Secrecy | - **Act Records:** each covered body keeps an Act Record of each use of an exceptional power as **Ar"
     },
     {
+      "key": "subcore_18.060_exceptional_powers_oversight.md::7cf5f129125b",
+      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Coverage:** which public bodies are covered (§3 *Which Bodies It Covers*);"
+    },
+    {
       "key": "subcore_18.060_exceptional_powers_oversight.md::ad357575a945",
       "snippet": "ungrouped | 13. Statistical Process Control | - **Use:** uses of force, detentions, and covert measures, by kind and by region;"
     },
     {
       "key": "subcore_18.060_exceptional_powers_oversight.md::c905b9447610",
       "snippet": "ungrouped | 12.2 What Closer Attention Means | - **Every case reviewed:** the Exceptional Powers Review Office reviews every case, not a sample;"
-    },
-    {
-      "key": "subcore_18.060_exceptional_powers_oversight.md::f6837dd167cd",
-      "snippet": "ungrouped | 1. Purpose, Role, and Scope | - **Coverage:** which bodies are covered (§3 *Which Bodies It Covers*);"
     },
     {
       "key": "subcore_18.070_defense.md::799258275f83",
@@ -2503,8 +2503,8 @@
       "snippet": "ungrouped | CF-15.410 §1 Purpose, Role, and Scope | - selection of a lawful and independent panel;"
     },
     {
-      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::cc75e8424087",
-      "snippet": "ungrouped | CF-15.410 §16 Independent Representative Appointment | - is a sentient or body with no material dependence on, ownership interest in, or employment "
+      "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::de8a6c69bacb",
+      "snippet": "ungrouped | CF-15.410 §16 Independent Representative Appointment | - is a sentient or institution with no material dependence on, ownership interest in, or empl"
     },
     {
       "key": "z_corpus_forum/cf_15.410_panel_formation_disclosure_recusal_bench_constitution.md::f05c66ce31e9",
@@ -2519,8 +2519,8 @@
       "snippet": "ungrouped | CF-15.415 §1 Purpose, Role, and Scope | - **CF-15.415 §3** (*Published Intake Classes*), **CF-15.415 §4** (*Intake Triage Body*): published "
     },
     {
-      "key": "z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::4fe7c805ef4a",
-      "snippet": "ungrouped | CF-15.415 §6 Capacity-Failure Routing | - The **Integrity** family is the default lead. Where Integrity is itself the body in question, the "
+      "key": "z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::6f0adf8c979b",
+      "snippet": "ungrouped | CF-15.415 §6 Capacity-Failure Routing | - The **Integrity** family is the default lead. Where Integrity is itself the institution in questio"
     },
     {
       "key": "z_corpus_forum/cf_15.415_routing_operations_transfer_certification_representative_treatment.md::b2c488b99332",
@@ -2995,16 +2995,16 @@
       "snippet": "ungrouped | CI-7.210 §2: Long-Term Risk Register Fields | - **Reference** and a short name;"
     },
     {
-      "key": "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::1ff00edfc659",
-      "snippet": "ungrouped | CI-7.210 §5: Stewardship Plan and Progress Report Templates | - **Focus risks:** the register risks and priorities that the outlook marks as materia"
-    },
-    {
       "key": "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::2f2a03b1047b",
       "snippet": "ungrouped | CI-7.210 §1: Yearly Stewardship Report and Long-Term Outlook Template | - **Population and wellbeing:** population size, age structure, and movement"
     },
     {
       "key": "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::4639983d0de5",
       "snippet": "ungrouped | CI-7.210 §6: Review and Alignment Rating Record | - the plan or report reviewed, with a link;"
+    },
+    {
+      "key": "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::8989af5d1d92",
+      "snippet": "ungrouped | CI-7.210 §5: Stewardship Plan and Progress Report Templates | - **Focus risks:** the register risks and priorities that the outlook marks as materia"
     },
     {
       "key": "z_corpus_institutions/ci_07.210_public_stewardship_office_templates_forms.md::a7c4d8532e2f",
@@ -3675,16 +3675,16 @@
       "snippet": "ungrouped | Def.P4.2 Expression | - **In scope:**"
     },
     {
+      "key": "z_subcore_definitions/agency_consent_expression.md::a8b4c310256c",
+      "snippet": "ungrouped | Def.P-S1.1 Coercion and Manipulation | - the physical body (bodily integrity);"
+    },
+    {
       "key": "z_subcore_definitions/agency_consent_expression.md::d513cdae25dd",
       "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - coercion;"
     },
     {
       "key": "z_subcore_definitions/agency_consent_expression.md::e03758e40259",
       "snippet": "ungrouped | Def.P-S1.3 Consent, Sexual | - sexual contact;"
-    },
-    {
-      "key": "z_subcore_definitions/agency_consent_expression.md::e9f46508a147",
-      "snippet": "ungrouped | Def.P-S1.1 Coercion and Manipulation | - the body (bodily integrity);"
     },
     {
       "key": "z_subcore_definitions/agency_consent_expression.md::faf36b2502f3",
@@ -4051,12 +4051,12 @@
       "snippet": "ungrouped | Def.A-S4.8 Material Control Line | - direct, approve, veto, or override the outcome;"
     },
     {
-      "key": "z_subcore_definitions/governance_architecture.md::ee41317d70aa",
-      "snippet": "ungrouped | Def.A-S4.3 Governance | - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](acco"
+      "key": "z_subcore_definitions/governance_architecture.md::e304a0d2257d",
+      "snippet": "ungrouped | Governance Architecture, Decentralization, and Concentration | - [Covered Body](governance_architecture.md#defa-s41-covered-body) — an organized bod"
     },
     {
-      "key": "z_subcore_definitions/governance_architecture.md::fbf9997c593f",
-      "snippet": "ungrouped | Governance Architecture, Decentralization, and Concentration | - [Covered Body](governance_architecture.md#defa-s41-covered-body) — a body that exer"
+      "key": "z_subcore_definitions/governance_architecture.md::ee41317d70aa",
+      "snippet": "ungrouped | Def.A-S4.3 Governance | - negate required [Oversight](apex_oversight_leg.md#oversight-constitutional), [Contestability](acco"
     },
     {
       "key": "z_subcore_definitions/harm_and_proportionality.md::1034acf5ecca",

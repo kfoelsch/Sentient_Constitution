@@ -40,7 +40,7 @@ The main interface and drafting homes are **CJS-0.110** (*Scope, purpose, and bo
   - Core [README](README.md) — constitutional reading order before joint-structure detail
 - **Other corpora:**
   - [Systems and Data](corpus_systems.md) — start here for typing, classification, and system protocols
-  - [Institutions](corpus_institutions.md) — start here for body formation, oversight, and institutional remedy
+  - [Institutions](corpus_institutions.md) — start here for forming an institution, oversight, and institutional remedy
   - [Forums](corpus_forum.md) — start here for panels, routing, appeals, and hearing operations
 - **Topic entry:**
   - [non-binding support index: topic router reader index](doc_architecture/generated/topic_router_reader_index.md) and [CJS-0.105 §1 Cross-File Routing](z_corpus_joint_structure/cjs_00.105_registry_and_reading_rules.md#cjs-0105-1-cross-file-routing) — topic-driven entry when you already know the subject; this router table is integrator/maintainer detail.

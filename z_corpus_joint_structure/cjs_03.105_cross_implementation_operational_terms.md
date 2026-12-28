@@ -131,9 +131,9 @@ Accountable role
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in accountable role.
 <a id="accountable-role-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** responsibility can be traced to a named role or body with power to act and a route for contest, correction, or replacement
+  - **Primary measure:** responsibility can be traced to a named role or institution with power to act and a route for contest, correction, or replacement
 
-    **Primary assessment:** Reviewers must verify that responsibility can be traced to a named role or body with power to act and a route for contest, correction, or replacement.
+    **Primary assessment:** Reviewers must verify that responsibility can be traced to a named role or institution with power to act and a route for contest, correction, or replacement.
 <a id="accountable-role-c"></a>
 - **What must hold**
   - **Primary failure:** Diffuse responsibility, unowned duties, or accountability without practical authority.
@@ -313,10 +313,10 @@ Oversight or support role
 <a id="role-holder"></a>
 Role holder
 
-*In plain terms: a role holder is the sentient, group, office, or body presently exercising an authorized role within its lawful scope.*
+*In plain terms: a role holder is the sentient, group, office, or institution presently exercising an authorized role within its lawful scope.*
 
 - **What it is**
-  - **In scope:** A role holder is the sentient, group, office, or body presently exercising an authorized role within its lawful scope.
+  - **In scope:** A role holder is the sentient, group, office, or institution presently exercising an authorized role within its lawful scope.
   - **Out of scope:** ordinary process talk, symbolic labels, or adjacent owner-file duties with no material stake in role holder.
 <a id="role-holder-a"></a>
 - **How to measure and assess**

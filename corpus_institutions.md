@@ -10,7 +10,7 @@ This page is the non-operative navigation home for the Institutions layer. The s
 
 - **Formation and operation:**
   - How institutional bodies are formed, authorized, staffed, and kept within constitutional limits
-  - How conflict, procedure, oversight, transparency, and participation duties scale with material impact once a body is operating
+  - How conflict, procedure, oversight, transparency, and participation duties scale with material impact once an institution is operating
   - How revenue, resources, and incentives are stewarded without capture or silent exclusion
 - **Domains, change, and the index:**
   - How institutional rules land in domain interfaces (care, health, markets, commons, place, science, and related)

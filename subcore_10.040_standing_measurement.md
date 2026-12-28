@@ -524,14 +524,14 @@ Consent, honest error, attribution, calibration, and non-coercion limit how LEQU
 Knowingly gaming a constitutional process puts others at risk by turning public power away from the fair process that protects them. It is measured as [LEQU at risk](#lequ-at-risk). The processes include public draws, elections and votes, forum rulings, certifications, audits, appointments, and amendments:
 
 - **The measure:** multiply these four, then convert the result to LEQU at one full lifespan per LEQU:
-  - **Reach:** the sentients whose lives the body or decision governs;
+  - **Reach:** the sentients whose lives the institution or decision governs;
   - **Time:** the years the gaming would have controlled, counting the whole term or period at stake and any lasting effect, even if it was caught early;
-  - **Share of control:** the part of the body's power it would have controlled. This is at least the share of the seats or votes gamed, and all of it where the gaming would decide the majority; and
-  - **Depth:** the part of a sentient's rights-consistent wellbeing that the body's power puts at stake, from none to all.
+  - **Share of control:** the part of the institution's power it would have controlled. This is at least the share of the seats or votes gamed, and all of it where the gaming would decide the majority; and
+  - **Depth:** the part of a sentient's rights-consistent wellbeing that the institution's power puts at stake, from none to all.
 - **Rules for the estimate:**
   - **Attempts:** a knowing attempt is measured as if it had succeeded, so that strong safeguards or early discovery do not make the violation look smaller. This replaces the likelihood step of [§6.2.2 How LEQU at Risk Is Measured](#622-how-lequ-at-risk-is-measured) for knowing gaming only;
-  - **Depth set in advance:** each adopter publishes a depth value for each kind of body, with reasons, open to challenge, and no body sets its own. The value in force when the conduct took place applies. Where none was published, the assessment states the value it uses and why; and
-  - **One decision only:** where the gaming aimed at a single ruling, certificate, or other decision, reach, time, and depth are those of that decision and not of the whole body.
+  - **Depth set in advance:** each adopter publishes a depth value for each kind of institution, with reasons, open to challenge, and no institution sets its own. The value in force when the conduct took place applies. Where none was published, the assessment states the value it uses and why; and
+  - **One decision only:** where the gaming aimed at a single ruling, certificate, or other decision, reach, time, and depth are those of that decision and not of the whole institution.
 - **Limits:**
   - **Never added to harm done:** where the gaming also caused verified loss, the slot follows the larger of the two under [§6.2.3 How LEQU at Risk Counts](#623-how-lequ-at-risk-counts);
   - **What is not gaming:** an honest error, dissent, lawful campaigning, or a good-faith challenge; and

@@ -1,6 +1,6 @@
 {
   "$schema": "../schemas/section_crossref.schema.json",
-  "generated_at": "2026-12-28T13:32:52+00:00",
+  "generated_at": "2026-12-28T13:36:52+00:00",
   "status": "process_support_not_binding",
   "cannot_narrow_core": true,
   "description": "Source-derived section-to-section Markdown reference graph.",
@@ -792,7 +792,7 @@
 [18,"#526-one-standard-for-every-public-reserve","5.2.6 One Standard for Every Public Reserve"],
 [18,"#53-shortfalls","5.3 Shortfalls"],
 [18,"#611-what-it-publishes","6.1.1 What It Publishes"],
-[18,"#612-how-thresholds-are-set","6.1.2 How Thresholds Are Set"],
+[18,"#612-how-capacity-and-alert-thresholds-are-set","6.1.2 How Capacity and Alert Thresholds Are Set"],
 [18,"#613-what-they-start","6.1.3 What They Start"],
 [18,"#62-starting-and-ending-a-surge","6.2 Starting and Ending a Surge"],
 [18,"#63-paying-for-a-surge","6.3 Paying for a Surge"],

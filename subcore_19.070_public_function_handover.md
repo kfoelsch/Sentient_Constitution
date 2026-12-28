@@ -33,7 +33,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 
 **Role:** Where it sits:
 
-- [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another body at the late body's cost. This file says how that work moves, automatically and without an order.
+- [Chapter Two §15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate) says what follows a missed window, including that the work moves to another institution at the late institution's cost. This file says how that work moves, automatically and without an order.
 - [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) says who fills a deciding seat in an emergency. This file governs the case files, costs, and return around that succession.
 - The Public Backup Office ([Subcore 7-M](z_subcore_offices/subcore_07.130_public_backup_office.md#subcore-7-m-public-backup-office)) keeps general reserve capacity and is a step in every handover line.
 
@@ -55,7 +55,7 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 
 - standing arrangements in which adopters share an Independent Body or use another adopter's body, which follow [Chapter Seven §3 What Makes a Body Independent](core_07.000_independent_bodies.md#3-what-makes-a-body-independent) (*Scaling*);
 - merged hosting and delegation inside one party, which follow [Chapter Six §7 Proportional Scaling and Merged Hosting](core_06.000_functional_independence_separation_of_duties.md#7-proportional-scaling-and-merged-hosting);
-- whether a body is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
+- whether an institution is dissolved or a consequence is ordered against it, which belongs to the forum that hears that matter; and
 - the powers of an emergency panel, which [Chapter Sixteen §7 Escalation Chain, Capacity, and Emergency Succession](core_16.000_forum_families_escalation_timeliness_support.md#7-escalation-chain-capacity-and-emergency-succession) sets.
 
 **Funding cycle:** every clock in this file counted in funding cycles uses the one-year [funding cycle](z_subcore_definitions/efficiency_capacity_dependency.md#defc-i17-funding-cycle) of [Chapter Nineteen §8 Continuity of Public Functions and Handover](core_19.000_governance.md#8-continuity-of-public-functions-and-handover).
@@ -72,18 +72,18 @@ Subcore 19-G is the constitutional owner of the **handover line**, the **standin
 
 <br>
 
-*In plain terms: a body that falls behind, is captured, or shuts down must not take the public's work down with it. If no one has planned where the work goes, it goes nowhere, or it goes to whoever is friendliest to the party that wants it.*
+*In plain terms: an institution that falls behind, is captured, or shuts down must not take the public's work down with it. If no one has planned where the work goes, it goes nowhere, or it goes to whoever is friendliest to the party that wants it.*
 
-This Constitution gives many institutions windows to act and says that a missed window is never a decision. That rule only works if the work can actually go somewhere. Without a plan made in advance, a handover is improvised under pressure: the receiver is chosen by whoever is in a hurry, the case files arrive late or not at all, no one knows who pays, and the sentients waiting fall between two bodies. Adopters already share bodies across borders, so the same plan has to work between adopters, not only inside one.
+This Constitution gives many institutions windows to act and says that a missed window is never a decision. That rule only works if the work can actually go somewhere. Without a plan made in advance, a handover is improvised under pressure: the receiver is chosen by whoever is in a hurry, the case files arrive late or not at all, no one knows who pays, and the sentients waiting fall between two institutions. Adopters already share institutions across borders, so the same plan has to work between adopters, not only inside one.
 
 **Grounded in:**
 
 - Preamble:
   - [Constitutional Tetrad](core_00.000_preamble.md#constitutional-tetrad):
-    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the body that holds it cannot;
+    - [Timeliness](z_subcore_definitions/apex_timeliness_leg.md#timeliness): a function keeps running when the institution that holds it cannot;
     - [Accountability](z_subcore_definitions/apex_accountability_leg.md#accountability): the institution whose work it is pays and answers for the handover;
     - [Oversight](z_subcore_definitions/apex_oversight_leg.md#oversight): no party chooses the receiver, and the receiver takes no direction;
-  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the bodies that hold them;
+  - [Two Constitutional Aims](core_00.000_preamble.md#two-constitutional-aims): [Continuity](core_00.000_preamble.md#continuity), because public functions survive the failure of the institutions that hold them;
 - Chapter Two (*Values and Principles*) principles:
   - [§15.7 Missed Windows Escalate](core_02.040_stewardship_capacity_principles.md#157-missed-windows-escalate);
   - [§15.8 Emergency Reserve Roster](core_02.040_stewardship_capacity_principles.md#158-emergency-reserve-roster);
@@ -132,7 +132,7 @@ An agreement between institutions, including institutions of different adopters,
 Handover lines must be tested regularly, kept current, and adapted for small adopters:
 
 - **Tested:** each institution tests its handover line with the receivers named in it at least once in each funding cycle, with the help of the Public Backup Office, and publishes the results. A forum tests it in the exercises of [CF-15.450 §10 Exercises and Testing](z_corpus_forum/cf_15.450_forum_continuity.md#cf-15450-10-exercises-and-testing).
-- **Kept current:** a line that names a body that no longer exists, has no capacity, or has not been tested is a breakdown to be repaired within the institution's class repair window.
+- **Kept current:** a line that names an institution that no longer exists, has no capacity, or has not been tested is a breakdown to be repaired within the institution's class repair window.
 - **Small adopters:** an adopter too small to have a second body of the same kind leaves out step 3, and its line runs from step 2 to step 4.
 
 <a id="4-starting-a-handover"></a>
@@ -179,7 +179,7 @@ Automatic transfer follows these rules:
 
 - **No order needed:** when a trigger is met, the work moves to the next receiver in the handover line at once. No forum, backup, or governing authority has to order it, and no one may hold it back.
 - **Asking early:** an institution that sees it will not finish in time or fairly hands the work over before the window ends, and publishes that it has done so. Handing over early is never held against it.
-- **Anyone may point it out:** any affected sentient, and any body that oversees the institution, may tell the institution and the next receiver that a trigger is met. Where the institution disputes it, the work moves meanwhile and the dispute goes to a forum.
+- **Anyone may point it out:** any affected sentient, and any institution that oversees the institution, may tell the institution and the next receiver that a trigger is met. Where the institution disputes it, the work moves meanwhile and the dispute goes to a forum.
 - **Forums only for disputes and chronic problems:** a forum takes part only to settle a dispute about a handover under §6 (*Sentients and Clocks*) or §7 (*Resources Follow the Work*), or, as an [Integrity Forum](core_16.000_forum_families_escalation_timeliness_support.md#35-integrity-forums), to examine an institution whose handovers have become chronic under §10 (*Watching Handover Patterns*).
 
 <a id="44-overflow"></a>

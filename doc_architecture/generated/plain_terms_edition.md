@@ -3524,11 +3524,11 @@ every independent body says in public how much work it can carry, measured the s
 
 [Source](../../core_07.000_independent_bodies.md#611-what-it-publishes)
 
-###### 6.1.2 How Thresholds Are Set
+###### 6.1.2 How Capacity and Alert Thresholds Are Set
 
 *(no plain-terms gloss in source)*
 
-[Source](../../core_07.000_independent_bodies.md#612-how-thresholds-are-set)
+[Source](../../core_07.000_independent_bodies.md#612-how-capacity-and-alert-thresholds-are-set)
 
 ###### 6.1.3 What They Start
 

@@ -115,7 +115,7 @@ Label homes: [CJS-0.110 §1](cjs_00.110_scope_purpose_boundary_interface.md#cjs-
 
 <br>
 
-*In plain terms: this package covers hybrid decision bodies for institutions and forums in two steps — **CJS-23.110 §1.1** (*Composition minimum*) says who must be on the body; **CJS-23.110 §1.2** (*Attachment publication*) says what the published rules must spell out about how long members serve. Both steps must be satisfied.*
+*In plain terms: this package covers hybrid decision bodies for institutions and forums in two steps — **CJS-23.110 §1.1** (*Composition minimum*) says who must be on the decision body; **CJS-23.110 §1.2** (*Attachment publication*) says what the published rules must spell out about how long members serve. Both steps must be satisfied.*
 
 A hybrid design that names home and rotating roles but omits **CJS-23.110 §1.2** (*Attachment publication*) publication mechanics does not satisfy **CJS-23.110 §1** (*Hybrid Delegated Authority (Delegated Binding Bodies)*). Naming the mix is not enough; the published term rules have to be there too.
 
@@ -302,7 +302,7 @@ For **CI-8.210 §3** (*Delegated Subunits, Institutional Design Class, and Attac
 
 Forum-specific detail, including forum families, routing, appeals, and specialist chamber doctrine, remains in [**CF-15.405**](../z_corpus_forum/cf_15.405_forum_formation_chamber_structure.md#cf-15405-forum-formation-forum-structure-mapping-and-chamber-structure) (*Forum formation, forum-structure mapping, and chamber structure*) and related **CF** sections. Where **CF-15.405 §8** (*Chamber Authority Composition and Service Mechanics*) states forum-specific delegated-authority duties or illustrations, **CF** text governs for **Chapter Fifteen** (*Standards, Routing, and Forum Cases*) forums. Where **CI** and **CF** obligations overlap, the clearly adopted rule with the [Fullest Protective Effect](../z_subcore_definitions/interpretation_and_compliance.md#defi-i8-fullest-protective-effect) governs under [Chapter Two §14.4.3 Incorporation Layer](../core_02.030_constitutional_interpretation.md#1443-incorporation-layer) (*Incorporation layer*, including the cross-file Fullest Protective Effect rule).
 
-It is non-compliant to treat a body or route as valid if the official records do not make lawful authority, independence safeguards, backup routes, and contest routes auditable where they materially apply.
+It is non-compliant to treat an institution or route as valid if the official records do not make lawful authority, independence safeguards, backup routes, and contest routes auditable where they materially apply.
 
 It is also non-compliant to use common-question procedures to suppress material sentient-specific contest rights required by owner rules.
 

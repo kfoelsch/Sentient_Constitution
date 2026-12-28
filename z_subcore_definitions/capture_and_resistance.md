@@ -199,7 +199,7 @@ This file is the constitutional owner of definitions on **capture and resistance
         - **Visibility, incentives, and challenge:**
           - showing who really controls decisions and who is trying to influence them, in a form outsiders can check ([Auditability](transparency_and_audit.md#defo11-auditability));
           - keeping [Incentive Alignment](markets_incentives_innovation.md#defi-s11-incentive-alignment) from letting rewards buy the referee; and
-          - keeping real ways to challenge decisions and get an independent review, including the safeguards for bodies that interpret this Constitution in [Article XXXI](../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
+          - keeping real ways to challenge decisions and get an independent review, including the safeguards for the institutions that interpret this Constitution in [Article XXXI](../core_04.060_rights_part_g.md#article-xxxi-constitutional-interpretation-review-and-anti-capture-safeguards) (*Constitutional Interpretation, Review, and Anti-Capture Safeguards*).
     - **Rule:** Install and keep in force foreseeable structural safeguards against System Capture.
     - **Not a defense:** A safeguard on paper alone does not establish an effective anti-capture duty.
   - **Out of scope:**
@@ -212,7 +212,7 @@ This file is the constitutional owner of definitions on **capture and resistance
 - **How to measure and assess**
   - **Primary measure:** [Continuity measurement family](apex_continuity_aim.md#measuring-continuity-preamble-measurement-family) — *Can sentients and systems endure — ecologically, dependably, and across failure?*
 
-    **Primary assessment:** Ask whether foreseeable capture pathways were identified before they hardened, and whether installed safeguards would still work under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), including the bodies and channels that settle disputes and decide rights claims for it. Check, scaled to [material stake](../core_00.000_preamble.md#material-stake):
+    **Primary assessment:** Ask whether foreseeable capture pathways were identified before they hardened, and whether installed safeguards would still work under [Adversarial, Scaled, and Exploited Conditions](materiality_and_scrutiny.md#defo-i3-adversarial-scaled-and-exploited-conditions), including the institutions and channels that settle disputes and decide rights claims for it. Check, scaled to [material stake](../core_00.000_preamble.md#material-stake):
     - whether acting and checking remain separated on [materially binding acts](governance_architecture.md#defa-s33-materially-binding-act);
     - whether more than one independent path can detect, review, and challenge;
     - whether beneficial control and influence routes are disclosed and auditable; and

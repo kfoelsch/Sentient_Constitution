@@ -473,7 +473,7 @@ It prevents status, best-interest, and scaling framings from being separated in 
 - [Developing Sentient](development_family_care.md#defp32-developing-sentient) — who counts as still emerging in capability; full Rights Floor attaches;
 - [Best-Interest Standard](development_family_care.md#defp31-best-interest-standard) — how decisions about them must be made;
 - [Graduated Capability](development_family_care.md#defp33-graduated-capability) — how participation and rights-exercise scale as capability develops;
-- [Youth Seat](development_family_care.md#defp34-youth-seat) — a reserved seat on a public body for a sentient who is, or recently was, developing;
+- [Youth Seat](development_family_care.md#defp34-youth-seat) — a reserved seat on an organized body for a sentient who is, or recently was, developing;
 - [Article VIII-F](../core_04.010_rights_part_b.md#article-viii-f-developing-sentients-best-interest-and-graduated-capability) (*Developing Sentients, Best-Interest, and Graduated Capability*), as the Rights-Floor owner.
 
 **Anti-bypass.** Compartments: status, care, education, and participation. Separating them is non-compliant where it preserves nominal Rights-Floor attachment while defeating best-interest reasoning or using age proxies to lock out participation. See [§14.1.1 Anti-Segmentation Principle](../core_02.030_constitutional_interpretation.md#1411-anti-segmentation-principle).
@@ -672,32 +672,32 @@ See **Anti-Segmentation Principle**.
   - [Subcore 7-Q §3 Independence and Placement](../z_subcore_offices/subcore_07.170_public_ecology_office.md#3-independence-and-placement);
   - [Article XIV-A](../core_04.020_rights_part_c.md#article-xiv-a-stakeholder-system-participation-and-representation) (*Stakeholder System Participation and Representation*), where it is the default representation pathway; and
   - [Subcore 19-D §4 Published Integrity Rules](../subcore_19.040_sortition_integrity.md#4-published-integrity-rules), for constitutional deliberation drawn by lot.
-- Boundary: this entry defines who may hold a youth seat. Which bodies must have one is set by the file that creates each body, or by **Article XIV-A** (*Stakeholder System Participation and Representation*) where the youth seat is the representation pathway. Whether and when a sentient is or stopped being a developing sentient is assessed under [Developing Sentient](development_family_care.md#defp32-developing-sentient).
+- Boundary: this entry defines who may hold a youth seat. Which organized bodies must have one is set by the file that creates each organized body, or by **Article XIV-A** (*Stakeholder System Participation and Representation*) where the youth seat is the representation pathway. Whether and when a sentient is or stopped being a developing sentient is assessed under [Developing Sentient](development_family_care.md#defp32-developing-sentient).
 </details>
 
 <br>
 
-*In plain terms: a youth seat is a seat on a public body kept for someone who will live longest with what the body decides. Youth is not judged by birthday. The seat goes to a sentient who is still developing, or who stopped developing within the youth-seat window. Because developing status is judged by what a sentient can actually do, the same rule works for every kind of mind, however fast or slow it grows.*
+*In plain terms: a youth seat is a seat on a public body kept for someone who will live longest with what the public body decides. Youth is not judged by birthday. The seat goes to a sentient who is still developing, or who stopped developing within the youth-seat window. Because developing status is judged by what a sentient can actually do, the same rule works for every kind of mind, however fast or slow it grows.*
 
 - **What it is**
   - **In scope:**
-    - **Covers:** a seat on a body this Constitution creates or requires, kept for a sentient who, when selected:
+    - **Covers:** a seat on an organized body this Constitution creates or requires, kept for a sentient who, when selected:
       - is a [Developing Sentient](development_family_care.md#defp32-developing-sentient); or
       - stopped being a developing sentient within the **youth-seat window** before selection.
       The youth-seat window is eight years. It runs from the end of developing status, never from birth, creation, or instantiation, so it is the same for every substrate.
     - **Rule:**
-      - **Minority:** youth seats are a minority of a body's seats, and no other seat on the body is closed to anyone by age, life stage, or developing status.
+      - **Minority:** youth seats are a minority of an organized body's seats, and no other seat on the organized body is closed to anyone by age, life stage, or developing status.
       - **Full term:** a holder who leaves the window during the term serves the term out.
-      - **Competency:** the holder meets the body's competency gate as scaled under [Graduated Capability](development_family_care.md#defp33-graduated-capability), with support from the body. The specialist fields of the competency gate are covered by the members together, and the holder of the youth seat need not cover one alone.
+      - **Competency:** the holder meets the organized body's competency gate as scaled under [Graduated Capability](development_family_care.md#defp33-graduated-capability), with support from the organized body. The specialist fields of the competency gate are covered by the members together, and the holder of the youth seat need not cover one alone.
       - **Equal voice:** the holder's vote and voice count the same as any other member's.
-    - **Not a defense:** a youth seat does not justify keeping young or developing sentients out of any other seat, and filling it does not show that a body has heard them.
+    - **Not a defense:** a youth seat does not justify keeping young or developing sentients out of any other seat, and filling it does not show that an organized body has heard them.
   - **Out of scope:**
     - calendar age, instantiation date, or a lifespan table for each substrate used as the test;
-    - which bodies must have a youth seat, and how many, which the file that creates each body or **Article XIV-A** (*Stakeholder System Participation and Representation*) sets; or
+    - which organized bodies must have a youth seat, and how many, which the file that creates each organized body or **Article XIV-A** (*Stakeholder System Participation and Representation*) sets; or
     - the assessment of developing status itself, which [Developing Sentient](development_family_care.md#defp32-developing-sentient) owns.
 <a id="youth-seat-constitutional-a"></a>
 - **How to measure and assess**
-  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the sentients who will live longest with a body's decisions have a real seat on it.
+  - **Primary measure:** [Participation measurement family](apex_participation_leg.md#measuring-participation-preamble-measurement-family) — *Can affected sentients take part fairly — voice, access, honest deliberation, learning, and privacy?* Use it here to ask whether the sentients who will live longest with an organized body's decisions have a real seat on it.
 
     **Primary assessment:** Substrate-agnostic.
     - Check the holder's eligibility against a reasoned assessment of when their developing status ended. Where none exists, the selecting body makes one, and it can be challenged under [Contestability](accountability_and_redress.md#defa-s17-contestability).
@@ -710,7 +710,7 @@ See **Anti-Segmentation Principle**.
   - **Primary failure:**
     - a youth seat filled by a sentient outside the window, or left empty while an eligible candidate is available;
     - a test that uses calendar age, instantiation date, or a substrate lifespan table in place of developing status; or
-    - a youth seat used to cap the number of young or developing sentients on a body, or to discount the holder's voice.
+    - a youth seat used to cap the number of young or developing sentients on an organized body, or to discount the holder's voice.
 
 ---
 
